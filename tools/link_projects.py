@@ -294,6 +294,50 @@ def attach_news(conn, rows, pipeline, mapping):
     print(f"news: {len(news)} linked articles attached to {linked} projects")
 
 
+DEP_REPORT_URL = "http://cedatareporting.pa.gov/Reportserver/Pages/ReportViewer.aspx?/Public/DEP/CW/SSRS/"
+DEP_PAGE = "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/wastewater-management/npdes-and-wqm-public-notice.html"
+ADDRESS_NAME = re.compile(r"^\d+[a-z]?\s+[\w .'-]+?\b(rd|road|st|street|ave|avenue|pike|hwy|highway|ln|lane|dr|drive|blvd|boulevard|way|ct|court|pl|place|tpke|turnpike)\b\.?", re.I)
+
+
+def add_dep_filings(conn, rows, resolve):
+    """Statewide DEP construction stormwater filings (tools/dep_permits.py) as project mentions: each joins a project already
+    found in reviews/agendas when its permit number, name or address matches, otherwise it starts one. Towns outside the
+    registries get a key built from town + county. Returns {key: {name, county}} for those towns."""
+    try:
+        deps = conn.execute("""select id, permit_no, report, permit_type, application_type, disposition, facility, applicant, county,
+                                      municipality, received::text, comment_end::text, final_action::text from dep_filings""").fetchall()
+    except Exception:
+        conn.rollback(); return {}
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", (t or "").lower()).strip("-")
+    extra = {}
+    for (fid, permit, report, ptype, atype, disp, facility, applicant, county, muni, received, comment_end, final) in deps:
+        cty = re.sub(r"\s*county$", "", county or "", flags=re.I).strip()
+        if not muni:
+            continue
+        m = resolve(muni, (cty.lower(),)) if cty else None
+        if m:
+            key, mname = m["key"], m["name"]
+        else:
+            base = re.sub(r"\s+(township|borough|city|town)$", "", muni, flags=re.I)
+            key = f"{slug(base)}-{slug(cty)}"
+            mname = re.sub(r"^(.*) City$", r"City of \1", muni)
+            extra[key] = {"name": mname, "county": cty}
+        name = re.sub(r"^PA[DI]\d{6}\s*", "", facility or "", flags=re.I).strip() or f"Construction site ({applicant})"
+        addr = ADDRESS_NAME.match(name)
+        applied = report == "application"
+        when = received if applied else final
+        req = f"{ptype} ({(atype or '').lower()})" + (f"; public comment until {comment_end}" if comment_end else "")
+        rows.append(dict(id=f"dep:{fid}", document_id=f"dep:{permit}", municipality_key=key, municipality=mname, board="PA DEP",
+                         meeting_date=when, plan_number=permit, name=name, address=addr.group(0) if addr else None, parcel=None,
+                         owner=None, applicant=applicant, request=req, zoning=None, size=None, acres=None, square_feet=None, use=None,
+                         category=None, stage="state permit applied" if applied else f"state permit {(disp or 'issued').lower()}",
+                         outcome=None if applied else disp, kind="permit",
+                         url=DEP_REPORT_URL + ("WMS_Applications_NOIS" if applied else "WMS_Final_NPDES_WQM_Actions"),
+                         source_page=DEP_PAGE, project_municipality=muni))
+    print(f"DEP filings added as mentions: {len(deps)} ({len(extra)} towns outside the tracked regions)")
+    return extra
+
+
 def main():
     sys.path.insert(0, os.path.dirname(__file__))
     from db import connect
@@ -314,11 +358,12 @@ def main():
             m = resolve(r.get("project_municipality"), REGIONAL_COUNTIES[r["municipality_key"]])
             if m:
                 r["municipality_key"], r["municipality"] = m["key"], m["name"]
+    extra_munis = add_dep_filings(conn, rows, resolve)
     pipeline, mapping = build(rows)
     attach_news(conn, rows, pipeline, mapping)
     with conn.transaction():
         for k in {p["municipality_key"] for p in pipeline} - {x[0] for x in conn.execute("select key from municipalities").fetchall()}:
-            m = reg.get(k, {"name": k, "county": None})
+            m = reg.get(k) or extra_munis.get(k) or {"name": k, "county": None}
             conn.execute("insert into municipalities (key, name, county) values (%s,%s,%s) on conflict do nothing",
                          (k, m["name"], m.get("county")))
         conn.execute("delete from pipeline")

@@ -20,8 +20,13 @@ from db import connect
 import addr
 
 URL = "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
-COUNTY_FIPS = {"lehigh": "077", "northampton": "095", "berks": "011"}
-DEFAULT_FIPS = set(COUNTY_FIPS.values())
+_PA = ("adams allegheny armstrong beaver bedford berks blair bradford bucks butler cambria cameron carbon centre chester clarion "
+       "clearfield clinton columbia crawford cumberland dauphin delaware elk erie fayette forest franklin fulton greene huntingdon "
+       "indiana jefferson juniata lackawanna lancaster lawrence lebanon lehigh luzerne lycoming mckean mercer mifflin monroe "
+       "montgomery montour northampton northumberland perry philadelphia pike potter schuylkill snyder somerset sullivan "
+       "susquehanna tioga union venango warren washington wayne westmoreland wyoming york").split()
+COUNTY_FIPS = {c: f"{2 * i + 1:03d}" for i, c in enumerate(_PA)}   # Pennsylvania county FIPS codes run alphabetically 001..133
+DEFAULT_FIPS = {COUNTY_FIPS[c] for c in ("lehigh", "northampton", "berks")}
 RETRY_AFTER = timedelta(days=30)
 
 # Mailing cities used by addresses in each municipality (tried in order after the municipality's own name)
