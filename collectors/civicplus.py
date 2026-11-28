@@ -37,6 +37,12 @@ MUNICIPALITIES = [
     {"key": "south-heidelberg-berks", "name": "South Heidelberg Township", "county": "Berks", "base": "https://www.shtwp.org"},
     {"key": "womelsdorf-berks", "name": "Womelsdorf Borough", "county": "Berks", "base": "https://www.womelsdorfborough.org"},
     {"key": "wyomissing-berks", "name": "Wyomissing Borough", "county": "Berks", "base": "https://wyomissingboro.org"},
+    # County planning commissions (statewide): only the planning board, projects filed under the town they're in
+    {"key": "lancaster-county", "name": "Lancaster County Planning", "county": "Lancaster", "base": "https://lancastercountyplanning.org", "boards": r"^planning commission"},
+    {"key": "cumberland-county", "name": "Cumberland County Planning", "county": "Cumberland", "base": "https://www.cumberlandcountypa.gov", "boards": r"^planning commission"},
+    {"key": "luzerne-county", "name": "Luzerne County Planning", "county": "Luzerne", "base": "https://www.luzernecounty.org", "boards": r"^planning commission"},
+    {"key": "centre-county", "name": "Centre County Planning", "county": "Centre", "base": "https://www.centrecountypa.gov", "boards": r"^planning commission"},
+    {"key": "butler-county", "name": "Butler County Planning", "county": "Butler", "base": "https://www.butlercountypa.gov", "boards": r"^planning( commission)?$"},
 ]
 # Boards worth reading for development activity; parks, library, pension, police etc. are skipped
 KEEP_BOARD = re.compile(r"planning|zoning|council|supervisors|commissioners|redevelop|historic|harb|land develop|subdivision|"
@@ -167,8 +173,10 @@ def collect(muni):
     listing = parse_agenda_center(sess.get(urljoin(muni["base"], "/AgendaCenter")).text, muni["base"])
     cutoff = date.today() - timedelta(days=LOOKBACK_DAYS)
     # new documents, plus earlier scanned documents that haven't been OCR'd yet
-    listing = [d for d in listing if KEEP_BOARD.search(d["board"]) and not SKIP_BOARD.search(d["board"])] \
-        if muni["key"] != "forks" else listing   # Forks keeps its existing all-boards history
+    if muni.get("boards"):   # county sites: only the named board(s)
+        listing = [d for d in listing if re.search(muni["boards"], d["board"].strip(), re.I)]
+    elif muni["key"] != "forks":   # Forks keeps its existing all-boards history
+        listing = [d for d in listing if KEEP_BOARD.search(d["board"]) and not SKIP_BOARD.search(d["board"])]
     todo = [d for d in listing if d["meeting_date"] >= cutoff.isoformat()
             and (d["doc_id"] not in index or (index[d["doc_id"]].get("needs_ocr") and not index[d["doc_id"]].get("ocr")))]
     FOUND[muni["key"]] = len(listing)

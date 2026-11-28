@@ -29,6 +29,10 @@ SITES = [
         ("https://www.readingpa.gov/planning-commission-1", PC),
         ("https://www.readingpa.gov/zoning-hearing-board", ZHB),
         ("https://www.readingpa.gov/council-meeting-minutes-and-agendas", "City Council")]),
+    # Cumberland County Planning posts each plan review report (one PDF per project)
+    ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
+        ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
+         {"doc": r"DocumentCenter/View/\d+", "match": r"Review[- ]Report", "kind": "review"})]),
     ("cumru-berks", "Cumru Township", "Berks", [
         ("http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html", "Board of Commissioners"),
         ("http://www.cumrutownship.com/boardscommissions/planningcommission.html", PC)]),
