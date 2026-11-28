@@ -1,29 +1,32 @@
-"""eFACTS check: connect with the operating system's certificate store (verification stays on), read robots.txt,
-list the public search pages, and look for an authorization search that can filter by type (PAG-02), county and date."""
-import re, ssl, socket, subprocess, requests, certifi
-# DEP's server sends its certificate without the intermediate. Fetch the intermediate from the issuer URL (AIA) named in
-# DEP's own certificate and add it to the normal trusted bundle: verification stays fully on.
-pem = ssl.get_server_certificate(("www.ahs.dep.pa.gov", 443))
-open("/tmp/leaf.pem", "w").write(pem)
-txt = subprocess.run(["openssl", "x509", "-in", "/tmp/leaf.pem", "-noout", "-text"], capture_output=True, text=True).stdout
-aia = re.findall(r"CA Issuers - URI:(\S+)", txt); print("AIA", aia, "| issuer:", re.search(r"Issuer: (.*)", txt).group(1)[:120])
-der = requests.get(aia[0], timeout=60).content
-inter = subprocess.run(["openssl", "x509", "-inform", "DER" if not der.startswith(b"-----") else "PEM", "-outform", "PEM"], input=der, capture_output=True).stdout.decode()
-open("/tmp/bundle.pem", "w").write(open(certifi.where()).read() + "\n" + inter)
-UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-S = requests.Session(); S.headers["User-Agent"] = UA; S.verify = "/tmp/bundle.pem"
-B = "https://www.ahs.dep.pa.gov"
-for u in [B + "/robots.txt", B + "/eFACTSWeb/", B + "/eFACTSWeb/default.aspx", B + "/eFACTSWeb/criteria_auth.aspx", B + "/eFACTSWeb/searchAuth.aspx"]:
+"""County planning probe: for candidate county sites, does /AgendaCenter exist (CivicPlus) and which boards does it list;
+and list PDF links on Chester's and Delaware's planning report pages."""
+import re, sys, requests
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession, parse_agenda_center
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+for base in ["https://lancastercountyplanning.org", "https://www.cumberlandcountypa.gov", "https://www.ycpc.org",
+             "https://www.montgomerycountypa.gov", "https://www.buckscounty.gov", "https://www.dauphincounty.gov",
+             "https://www.alleghenycounty.us", "https://www.chescoplanning.org", "https://www.westmorelandcountypa.gov",
+             "https://www.luzernecounty.org", "https://www.lackawannacounty.org", "https://www.lebanoncountypa.gov",
+             "https://www.franklincountypa.gov", "https://www.centrecountypa.gov", "https://www.butlercountypa.gov"]:
     try:
-        r = S.get(u, timeout=60); print("GET", u, r.status_code, len(r.text), re.sub(r"\s+", " ", re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S|re.I).group(1) if "<title" in r.text.lower() else r.text[:300])[:200])
-        if u.endswith("robots.txt"): print(r.text[:800])
-        for a, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', r.text, re.S|re.I)[:60]:
-            t = re.sub(r"<[^>]+>|\s+", " ", t).strip()
-            if t: print("   LINK", t[:60], "->", a[:120])
-        for sel in re.findall(r'<select[^>]*name="([^"]+)"[^>]*>(.*?)</select>', r.text, re.S|re.I)[:8]:
-            opts = re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel[1])
-            print("   SELECT", sel[0], [(v, x.strip()) for v, x in opts if re.search(r"102|PAG|stormwater|construction|county", x, re.I)][:10], "of", len(opts))
-        for i in re.findall(r'<input[^>]*name="([^"]+)"', r.text)[:30]:
-            if not i.startswith("__"): print("   INPUT", i)
+        s = PoliteSession(base); r = s.get(base + "/AgendaCenter")
+        docs = parse_agenda_center(r.text, base) if r.ok else []
+        boards = {}
+        for d in docs: boards.setdefault(d["board"], []).append(d["meeting_date"])
+        print("AC", base, r.status_code, len(docs), "docs;", {b: (len(v), max(v)) for b, v in boards.items() if re.search("plan|zon|develop|subdiv", b, re.I)})
     except Exception as e:
-        print("GET", u, "ERROR", str(e)[:200])
+        print("AC", base, "ERR", str(e)[:120])
+for page in ["https://www.chescoplanning.org/PlanReview/PlanReview.cfm", "https://www.chescoplanning.org/PlanReview/",
+             "https://www.chescoplanning.org/AboutUs/BoardPackets.cfm", "https://delcopa.gov/planning/about/planningcommission.html",
+             "https://delcopa.gov/meetings", "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla"]:
+    try:
+        s = PoliteSession(page.split("/", 3)[0] + "//" + page.split("/")[2]); r = s.get(page)
+        soup = BeautifulSoup(r.text, "html.parser")
+        links = [(a.get_text(" ", strip=True)[:60], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
+        hits = [l for l in links if re.search(r"\.pdf|report|agenda|packet|DocumentCenter", l[1] + l[0], re.I) and re.search(r"202[56]|report|agenda|activity|packet", l[0] + l[1], re.I)]
+        print("PG", page, r.status_code, len(links), "links;", len(hits), "hits")
+        for t, u in hits[:14]: print("     ", repr(t), u[:150])
+    except Exception as e:
+        print("PG", page, "ERR", str(e)[:120])
