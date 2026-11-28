@@ -1,32 +1,21 @@
-"""County planning probe: for candidate county sites, does /AgendaCenter exist (CivicPlus) and which boards does it list;
-and list PDF links on Chester's and Delaware's planning report pages."""
-import re, sys, requests
+"""Probe: list document links on Chester, Delaware and York county planning pages (read only)."""
+import re, sys
 sys.path.insert(0, "collectors")
-from civicplus import PoliteSession, parse_agenda_center
+from civicplus import PoliteSession
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin
-for base in ["https://lancastercountyplanning.org", "https://www.cumberlandcountypa.gov", "https://www.ycpc.org",
-             "https://www.montgomerycountypa.gov", "https://www.buckscounty.gov", "https://www.dauphincounty.gov",
-             "https://www.alleghenycounty.us", "https://www.chescoplanning.org", "https://www.westmorelandcountypa.gov",
-             "https://www.luzernecounty.org", "https://www.lackawannacounty.org", "https://www.lebanoncountypa.gov",
-             "https://www.franklincountypa.gov", "https://www.centrecountypa.gov", "https://www.butlercountypa.gov"]:
+PAGES = ["https://www.chescoplanning.org/PlanReview/Reports.cfm",
+         "https://delcopa.gov/planning/dev/agendas",
+         "https://www.ycpc.org/", "https://www.ycpc.org/sitemap.xml", "https://www.ycpc.org/DocumentCenter"]
+for page in PAGES:
     try:
-        s = PoliteSession(base); r = s.get(base + "/AgendaCenter")
-        docs = parse_agenda_center(r.text, base) if r.ok else []
-        boards = {}
-        for d in docs: boards.setdefault(d["board"], []).append(d["meeting_date"])
-        print("AC", base, r.status_code, len(docs), "docs;", {b: (len(v), max(v)) for b, v in boards.items() if re.search("plan|zon|develop|subdiv", b, re.I)})
-    except Exception as e:
-        print("AC", base, "ERR", str(e)[:120])
-for page in ["https://www.chescoplanning.org/PlanReview/PlanReview.cfm", "https://www.chescoplanning.org/PlanReview/",
-             "https://www.chescoplanning.org/AboutUs/BoardPackets.cfm", "https://delcopa.gov/planning/about/planningcommission.html",
-             "https://delcopa.gov/meetings", "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla"]:
-    try:
-        s = PoliteSession(page.split("/", 3)[0] + "//" + page.split("/")[2]); r = s.get(page)
+        host = "/".join(page.split("/")[:3]); s = PoliteSession(host); r = s.get(page)
         soup = BeautifulSoup(r.text, "html.parser")
-        links = [(a.get_text(" ", strip=True)[:60], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
-        hits = [l for l in links if re.search(r"\.pdf|report|agenda|packet|DocumentCenter", l[1] + l[0], re.I) and re.search(r"202[56]|report|agenda|activity|packet", l[0] + l[1], re.I)]
-        print("PG", page, r.status_code, len(links), "links;", len(hits), "hits")
-        for t, u in hits[:14]: print("     ", repr(t), u[:150])
+        links = [(a.get_text(" ", strip=True)[:70], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
+        locs = [l.get_text() for l in soup.find_all("loc")]
+        print("PG", page, r.status_code, len(links), "links", len(locs), "locs")
+        rx = r"\.pdf|DocumentCenter/View|staff|report|agenda|review|plan" 
+        for t, u in [l for l in links if re.search(rx, l[0] + l[1], re.I)][:40]: print("   ", repr(t), u[:160])
+        for u in [l for l in locs if re.search(r"staff|report|review|agenda|plan", l, re.I)][:40]: print("   LOC", u)
     except Exception as e:
-        print("PG", page, "ERR", str(e)[:120])
+        print("PG", page, "ERR", str(e)[:150])
