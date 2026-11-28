@@ -29,6 +29,14 @@ SITES = [
         ("https://www.readingpa.gov/planning-commission-1", PC),
         ("https://www.readingpa.gov/zoning-hearing-board", ZHB),
         ("https://www.readingpa.gov/council-meeting-minutes-and-agendas", "City Council")]),
+    # Chester County Planning: monthly activity reports (every subdivision/land development plan reviewed; ordinance reviews)
+    ("chester-county", "Chester County Planning", "Chester", [
+        ("https://www.chescoplanning.org/PlanReview/Reports.cfm", "County Planning Review",
+         {"match": r"/reports/20\d\d/\d\d-(SLDR|SDLD|Ordinances)", "ym": r"(?i)/reports/(20\d\d)/(0[1-9]|1[0-2])-", "kind": "review"})]),
+    # Delaware County Planning Commission: monthly agendas of Act 247 reviews
+    ("delaware-county", "Delaware County Planning", "Delaware", [
+        ("https://delcopa.gov/planning/dev/agendas", "County Planning Commission",
+         {"match": r"Agenda20\d{4}", "ym": r"(?i)agenda(20\d\d)(0[1-9]|1[0-2])", "kind": "agenda"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
@@ -206,7 +214,8 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         board = page_board or next((b for b, rx in BOARD_FROM_TEXT if rx.search(label)), None) or (opts or {}).get("default")
         if not board:
             continue
-        meeting = parse_date(text, fname) or fallback_date
+        ym = re.search((opts or {}).get("ym") or r"(?!x)x", url)   # per-page year/month pattern in the URL, e.g. Agenda202611.pdf
+        meeting = (_d(ym.group(1), ym.group(2), 1) if ym else None) or parse_date(text, fname) or fallback_date
         if not meeting:
             continue
         kind = kind_of(text, fname) or (opts or {}).get("kind") or "agenda"
