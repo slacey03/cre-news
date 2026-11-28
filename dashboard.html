@@ -530,6 +530,7 @@ async function renderActivity() {
   const cur = data.filter(r => r.quarter_end === latest), prev = Object.fromEntries(data.filter(r => r.quarter_end === prevEnd).map(r => [r.county, r]));
   const acres = r => r && r.disturbed_acres != null ? Number(r.disturbed_acres) : null;
   const both = cur.filter(r => acres(r) != null && acres(prev[r.county]) != null);
+  const all = cur.reduce((t, r) => t + (acres(r) || 0), 0);
   const tot = both.reduce((t, r) => t + acres(r), 0), ptot = both.reduce((t, r) => t + acres(prev[r.county]), 0);
   const pc = (a, b) => b ? Math.round((a / b - 1) * 100) : null;
   const chg = p => p == null ? '' : `<span class="${p >= 0 ? 'up' : 'down'}">${p >= 0 ? '▲' : '▼'} ${Math.abs(p)}%</span>`;
@@ -541,10 +542,10 @@ async function renderActivity() {
   const permits = cur.reduce((t, r) => t + (r.pag02_permits || 0) + (r.individual_permits || 0), 0);
   const el = document.getElementById('activity');
   el.innerHTML = `<div><div class="ak">Statewide construction activity · ${range}</div>
-      <div class="av">${num(Math.round(tot))} acres</div>
+      <div class="av">${num(Math.round(all))} acres</div>
       <div class="as">disturbed for construction across Pennsylvania this quarter${ptot ? `, ${chg(pc(tot, ptot))} vs. a year earlier` : ''}</div>
       <div class="an">${num(permits)} construction stormwater permits processed by county conservation districts. Every site of an acre or more needs one, so this shows where ground is actually moving. Source: PA DEP, updated quarterly.</div></div>
-    <div><div class="crow h"><span>County</span><span>Acres disturbed</span><span></span><span>vs ${String(q.getFullYear() - 1).slice(2)}</span><span>Permits</span></div>
+    <div><div class="crow h"><span>County</span><span>Acres disturbed</span><span></span><span>vs '${String(q.getFullYear() - 1).slice(2)}</span><span class="cp">Permits</span></div>
       ${top.map(r => { const p = prev[r.county]; return `<div class="crow"><span class="cn">${esc(r.county)}</span>
         <span class="cb">${acres(p) != null ? `<span class="b p" style="width:${acres(p) / mx * 100}%"></span>` : ''}<span class="b c" style="width:${acres(r) / mx * 100}%"></span></span>
         <span class="cv">${num(Math.round(acres(r)))} ac</span><span class="cc">${chg(acres(p) != null ? pc(acres(r), acres(p)) : null)}</span>
