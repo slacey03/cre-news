@@ -612,6 +612,10 @@ def parse_entry(source_name, entry):
     }
 
 
+MAX_AGE_DAYS = 365
+MIN_TS = datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86400
+
+
 def run_scraper(max_workers=8):
     """Fetch all feeds in parallel, score, dedupe, return article list."""
     all_articles = {}
@@ -620,7 +624,8 @@ def run_scraper(max_workers=8):
     # Build full task list: direct feeds + google news queries
     tasks = list(RSS_FEEDS)
     for q in GOOGLE_NEWS_QUERIES:
-        url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=US&ceid=US:en"
+        # when:1y asks Google News for the past year only (searches otherwise return years-old stories)
+        url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:1y')}&hl=en-US&gl=US&ceid=US:en"
         tasks.append((f"Google News: {q[:60]}", url))
 
     print(f"Fetching {len(tasks)} feeds with {max_workers} workers...")
@@ -642,6 +647,9 @@ def run_scraper(max_workers=8):
             for entry in entries:
                 art = parse_entry(name, entry)
                 if not art["title"] or not art["link"]:
+                    continue
+                # Drop stale stories: anything published more than MAX_AGE_DAYS ago
+                if art["published_ts"] and art["published_ts"] < MIN_TS:
                     continue
 
                 geo_hit, topic_score, matched = article_score(art["title"], art["summary"])
