@@ -625,44 +625,56 @@ def _norm(t):
     return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
 
 
+DATE_CACHE = "data/news_dates.json"   # article id -> {"published", "link"} from the outlet's own search
+CHECKS_PER_RUN = 8
+
+
 def fix_google_dates(articles):
     """Google News sometimes dates an old story by its last update (a 2018 WFMZ article showed as Nov 12, 2026).
-    For recent Google items from BLOX outlets, look the headline up in the outlet's own search feed and use the
-    original date and the real article link."""
+    For recent Google items from BLOX outlets, look the headline up in the outlet's own search feed once, remember
+    the original date and real link, and apply it on every run. A few lookups per run: the outlets rate-limit search."""
+    import os
+    cache = json.load(open(DATE_CACHE)) if os.path.exists(DATE_CACHE) else {}
     now_ts = datetime.now(timezone.utc).timestamp()
     todo = [a for a in articles if a["source"].startswith("Google News") and a.get("outlet") in BLOX_OUTLETS
-            and a["published_ts"] and now_ts - a["published_ts"] < CHECK_DAYS * 86400]
-    fixed = 0
-    for a in todo:
+            and a["published_ts"] and now_ts - a["published_ts"] < CHECK_DAYS * 86400 and a["id"] not in cache]
+    checked = 0
+    for a in todo[:CHECKS_PER_RUN]:
         headline = re.sub(r"\s+-\s+[^-]+$", "", a["title"])   # drop ' - WFMZ.com'
         url = f"https://www.{a['outlet']}/search/?f=rss&t=article&l=10&q={quote_plus(headline)}"
-        entries = None
-        for wait in (0, 20, 60):   # outlets rate-limit their search (HTTP 429): pace and back off
-            time.sleep(wait or 6)
-            try:
-                r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
-            except Exception:
-                continue
-            if r.status_code == 200:
-                entries = feedparser.parse(r.content).entries
-                break
-            if r.status_code != 429:
-                break
-        if entries is None:
-            print(f"  date check skipped (outlet search unavailable): {headline[:70]}")
+        time.sleep(6)
+        try:
+            r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+        except Exception:
             continue
-        for e in entries:
-            if _norm(e.get("title")) != _norm(headline):
-                continue
-            real = parse_entry(a["source"], e)
-            if real["published_ts"] and abs(real["published_ts"] - a["published_ts"]) > 7 * 86400:
-                print(f"  date fix: {headline[:70]}: {a['published'][:10]} -> {real['published'][:10]}")
-                a["published"], a["published_ts"] = real["published"], real["published_ts"]
-                fixed += 1
-            if real["link"]:
-                a["link"] = real["link"]
+        if r.status_code == 429:
+            print("  outlet search rate-limited; the rest wait for the next run")
             break
-    print(f"Checked {len(todo)} recent Google items against outlet dates; corrected {fixed}")
+        if r.status_code != 200:
+            continue
+        hit = {"published": None, "link": None}
+        for e in feedparser.parse(r.content).entries:
+            if _norm(e.get("title")) == _norm(headline):
+                real = parse_entry(a["source"], e)
+                hit = {"published": real["published"], "link": real["link"]}
+                break
+        cache[a["id"]] = hit
+        checked += 1
+    fixed = 0
+    for a in articles:
+        hit = cache.get(a["id"])
+        if not hit:
+            continue
+        if hit.get("link"):
+            a["link"] = hit["link"]
+        if hit.get("published"):
+            ts = dateparser.parse(hit["published"]).timestamp()
+            if a["published_ts"] and abs(ts - a["published_ts"]) > 7 * 86400:
+                a["published"], a["published_ts"] = hit["published"], ts
+                fixed += 1
+    os.makedirs(os.path.dirname(DATE_CACHE), exist_ok=True)
+    json.dump(cache, open(DATE_CACHE, "w"), indent=0)
+    print(f"Date check: {checked} looked up this run, {len(todo) - checked} waiting; {fixed} stories re-dated to their original date")
 
 
 def run_scraper(max_workers=8):
