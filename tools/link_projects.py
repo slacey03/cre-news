@@ -94,7 +94,14 @@ REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
-                     "bcpc": ("berks",), "berks-county": ("berks",)}
+                     "bcpc": ("berks",), "berks-county": ("berks",),
+                     # county planning commissions statewide (key: <county>-county)
+                     **{f"{c}-county": (c,) for c in ("adams allegheny armstrong beaver bedford blair bradford bucks butler cambria "
+                        "cameron carbon centre chester clarion clearfield clinton columbia crawford cumberland dauphin delaware elk erie "
+                        "fayette forest franklin fulton greene huntingdon indiana jefferson juniata lackawanna lancaster lawrence lebanon "
+                        "luzerne lycoming mckean mercer mifflin monroe montgomery montour northumberland perry philadelphia pike potter "
+                        "schuylkill snyder somerset sullivan susquehanna tioga union venango warren washington wayne westmoreland "
+                        "wyoming york").split()}}
 
 
 def load_registry():
@@ -299,6 +306,33 @@ DEP_PAGE = "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-wa
 ADDRESS_NAME = re.compile(r"^\d+[a-z]?\s+[\w .'-]+?\b(rd|road|st|street|ave|avenue|pike|hwy|highway|ln|lane|dr|drive|blvd|boulevard|way|ct|court|pl|place|tpke|turnpike)\b\.?", re.I)
 
 
+TRACKED_COUNTIES = {"lehigh", "northampton", "berks"}   # counties with a full municipality registry
+ABBR = [(r"\btwp\b\.?", "township"), (r"\bboro\b\.?", "borough"), (r"\bmt\.?\s", "mount "), (r"\bft\.?\s", "fort "),
+        (r"^e\.?\s", "east "), (r"^w\.?\s", "west "), (r"^n\.?\s", "north "), (r"^s\.?\s", "south "), (r"\bupr\.?\s", "upper "),
+        (r"\blwr\.?\s", "lower ")]
+
+
+def statewide_key(text, county):
+    """Key and display name for a town outside the registries, from text like 'Caln Township, Chester County',
+    'E. Whiteland Twp' or 'Coatesville City': town without its type + county ('caln-chester'). Same key whichever
+    source names it, so DEP permits and county reviews of one project meet. Returns (key, name) or (None, None)."""
+    t = re.split(r",|\(|\s-\s", text or "")[0].strip()
+    t = re.sub(r"\b(county|co\.)\b.*$", "", t, flags=re.I).strip() if re.search(r"\bcounty\b", t, re.I) and len(t.split()) > 2 else t
+    low = t.lower()
+    for rx, rp in ABBR:
+        low = re.sub(rx, rp, low)
+    kind = (re.search(r"\b(township|borough|city|town)\b", low) or [None])[0]
+    base = re.sub(r"^(city|borough|township|town) of\s+", "", low)
+    base = re.sub(r"\s+(township|borough|city|town)$", "", base).strip()
+    if not base or len(base) < 3 or re.search(r"various|multiple|county|countywide|n/a|unknown", base):
+        return None, None
+    slug = lambda x: re.sub(r"[^a-z0-9]+", "-", x.lower()).strip("-")
+    name = base.title() + (f" {kind.title()}" if kind and kind != "city" else "")
+    if kind == "city":
+        name = f"City of {base.title()}"
+    return f"{slug(base)}-{slug(county)}", name
+
+
 def add_dep_filings(conn, rows, resolve):
     """Statewide DEP construction stormwater filings (tools/dep_permits.py) as project mentions: each joins a project already
     found in reviews/agendas when its permit number, name or address matches, otherwise it starts one. Towns outside the
@@ -318,9 +352,9 @@ def add_dep_filings(conn, rows, resolve):
         if m:
             key, mname = m["key"], m["name"]
         else:
-            base = re.sub(r"\s+(township|borough|city|town)$", "", muni, flags=re.I)
-            key = f"{slug(base)}-{slug(cty)}"
-            mname = re.sub(r"^(.*) City$", r"City of \1", muni)
+            key, mname = statewide_key(muni, cty)
+            if not key:
+                continue
             extra[key] = {"name": mname, "county": cty}
         name = re.sub(r"^PA[DI]\d{6}\s*", "", facility or "", flags=re.I).strip() or f"Construction site ({applicant})"
         addr = ADDRESS_NAME.match(name)
@@ -353,12 +387,19 @@ def main():
         from projects p join documents d on d.id = p.document_id""").fetchall()
     resolve, reg = muni_resolver()
     regional = {r["municipality_key"] for r in rows if r["municipality_key"] in REGIONAL_COUNTIES}
+    extra_munis = {}
     for r in rows:  # file projects from regional documents (LVPC, BCPC, counties) under the town they are in
         if r["municipality_key"] in regional:
-            m = resolve(r.get("project_municipality"), REGIONAL_COUNTIES[r["municipality_key"]])
+            cties = REGIONAL_COUNTIES[r["municipality_key"]]
+            m = resolve(r.get("project_municipality"), cties)
             if m:
                 r["municipality_key"], r["municipality"] = m["key"], m["name"]
-    extra_munis = add_dep_filings(conn, rows, resolve)
+            elif len(cties) == 1 and cties[0] not in TRACKED_COUNTIES:   # a county outside the registries
+                key, name = statewide_key(r.get("project_municipality"), cties[0])
+                if key:
+                    r["municipality_key"], r["municipality"] = key, name
+                    extra_munis[key] = {"name": name, "county": cties[0].title()}
+    extra_munis.update(add_dep_filings(conn, rows, resolve))
     pipeline, mapping = build(rows)
     attach_news(conn, rows, pipeline, mapping)
     with conn.transaction():
