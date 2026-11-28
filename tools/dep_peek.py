@@ -1,28 +1,39 @@
-"""Look inside DEP's three NPDES/WQM public-notice report exports (CSV): columns, row counts, date range, and how many
-rows are construction stormwater (PAG-02 / individual construction NPDES), by county. One-off survey helper."""
-import csv, io, re, sys, collections
-import requests
-
+"""List DEP's public report-server catalog (SSRS ListChildren) and flag reports that look like permits/authorizations,
+then try a CSV export of the most promising ones and print their columns and a few construction stormwater rows."""
+import csv, io, re, requests
 UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-BASE = "http://cedatareporting.pa.gov/Reportserver?/Public/DEP/CW/SSRS/"
-for rep in ["WMS_APP_NOI_NO_COM_PRD", "WMS_Applications_NOIS", "WMS_Final_NPDES_WQM_Actions"]:
-    r = requests.get(BASE + rep + "&rs:Format=CSV", headers={"User-Agent": UA}, timeout=120)
-    text = r.content.decode("utf-8-sig", "ignore")
-    rows = list(csv.reader(io.StringIO(text)))
-    print(f"\n===== {rep}: {len(rows)} lines, {len(r.content)} bytes")
-    # SSRS CSV may hold several data regions; show the first few header-ish lines
-    for i, row in enumerate(rows[:3]):
-        print(f"  line{i}: {row[:30]}")
-    hdr = rows[0]; data = [dict(zip(hdr, x)) for x in rows[1:] if len(x) == len(hdr)]
-    blob = lambda d: " ".join(d.values())
-    cons = [d for d in data if re.search(r"PAG-?0?2|construction|PAG02|NSC|earth disturb", blob(d), re.I)]
-    print(f"  rows with matching header: {len(data)}; construction stormwater-looking rows: {len(cons)}")
-    for k in hdr:
-        vals = collections.Counter(d[k] for d in data)
-        print(f"  col {k!r}: {len(vals)} distinct, e.g. {[v for v, _ in vals.most_common(4)]}")
-    for d in cons[:6]:
-        print("  SAMPLE", {k: v for k, v in d.items() if v}.__repr__()[:700])
-    dates = sorted(v for d in data for k, v in d.items() if re.search(r"date", k, re.I) and re.match(r"\d", v or ""))
-    print(f"  date values range: {dates[:1]} .. {dates[-1:]}")
-    cc = collections.Counter(next((v for k, v in d.items() if re.search(r"county", k, re.I)), "?") for d in cons)
-    print(f"  construction rows by county (top 15): {cc.most_common(15)}")
+S = requests.Session(); S.headers["User-Agent"] = UA
+ROOT = "http://cedatareporting.pa.gov/Reportserver?"
+
+def children(path):
+    r = S.get(ROOT + path + "&rs:Command=ListChildren", timeout=60)
+    out = []
+    for href, name in re.findall(r'<A HREF="[^"]*\?([^"&]+)[^"]*">([^<]+)</A>', r.text, re.I):
+        out.append(href.replace("%2f", "/").replace("%2F", "/").replace("+", " "))
+    return out
+
+seen, queue, reports = set(), ["/Public/DEP"], []
+while queue and len(seen) < 400:
+    p = queue.pop(0)
+    if p in seen: continue
+    seen.add(p)
+    try: kids = children(p)
+    except Exception as e: print("!", p, e); continue
+    for k in kids:
+        if k in seen or not k.startswith("/Public"): continue
+        if re.search(r"/[A-Za-z0-9_ .-]+$", k) and "_" in k.rsplit("/", 1)[-1] or re.search(r"Report|RPT|rpt", k):
+            reports.append(k)
+        queue.append(k)
+print("FOLDERS/ITEMS seen:", len(seen))
+hits = [r for r in dict.fromkeys(reports) if re.search(r"permit|auth|storm|102|construct|erosion|ESCGP|NOI|application|issued|efacts|facilit", r, re.I)]
+for r in dict.fromkeys(reports): print("REPORT", r)
+print("HITS", len(hits))
+for r in hits[:25]:
+    try:
+        e = S.get(ROOT + r + "&rs:Format=CSV", timeout=120)
+        t = e.content.decode("utf-8-sig", "ignore"); rows = list(csv.reader(io.StringIO(t)))
+        cons = [x for x in rows if re.search(r"PAG-?02|Chapter 102|construction", " ".join(x), re.I)]
+        print(f"CSV {r}: status {e.status_code}, {len(rows)} rows, {len(cons)} construction rows; header {rows[0][:20] if rows else None}")
+        for x in cons[:3]: print("   ", x[:16])
+    except Exception as ex:
+        print(f"CSV {r}: {ex}")
