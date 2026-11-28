@@ -639,6 +639,8 @@ def fix_google_dates(articles):
     todo = [a for a in articles if a["source"].startswith("Google News") and a.get("outlet") in BLOX_OUTLETS
             and a["published_ts"] and now_ts - a["published_ts"] < CHECK_DAYS * 86400 and a["id"] not in cache]
     checked = 0
+    if todo:
+        time.sleep(60)   # let the outlets' rate limit reset after the feed fetches
     for a in todo[:CHECKS_PER_RUN]:
         headline = re.sub(r"\s+-\s+[^-]+$", "", a["title"])   # drop ' - WFMZ.com'
         url = f"https://www.{a['outlet']}/search/?f=rss&t=article&l=10&q={quote_plus(headline)}"
