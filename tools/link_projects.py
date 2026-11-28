@@ -375,7 +375,8 @@ def main():
                   p["owner"], p["applicant"], p["zoning"], p["use"], p["size"], p["acres"], p["square_feet"], p["category"],
                   p["stage"], p["outcome"], p["request"], p["boards"], p["first_seen"], p["last_seen"], p["mentions"],
                   Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first")) for p in pipeline])
-            cur.executemany("update projects set pipeline_id = %s where id = %s", [(v, k) for k, v in mapping.items()])
+            cur.executemany("update projects set pipeline_id = %s where id = %s",
+                            [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
     conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
     print("access rules applied (public teaser + members-only pipeline); members on list:",
           conn.execute("select count(*) from members").fetchone()[0])

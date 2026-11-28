@@ -36,10 +36,15 @@ create table if not exists county_activity (
   county text, quarter_end date, pag02_permits int, individual_permits int, disturbed_acres numeric, project_acres numeric,
   initial_plan_reviews int, collected_at timestamptz default now(), primary key (county, quarter_end));
 alter table county_activity enable row level security;
--- Public: DEP publishes these county totals openly
-create or replace view county_activity_pulse as
-  select county, quarter_end, pag02_permits, individual_permits, disturbed_acres, project_acres, initial_plan_reviews
-  from county_activity;
+-- Public: DEP publishes these county totals openly. Acreage that is wildly out of line with the county's own history
+-- (over 8x its median quarter and over 3,000 acres, e.g. a mistyped 600,000) is shown as unknown rather than skewing totals.
+drop view if exists county_activity_pulse;
+create view county_activity_pulse as
+  with med as (select county, percentile_cont(0.5) within group (order by disturbed_acres) as m from county_activity group by county)
+  select a.county, a.quarter_end, a.pag02_permits, a.individual_permits,
+         case when a.disturbed_acres > 3000 and a.disturbed_acres > 8 * greatest(med.m, 50) then null else a.disturbed_acres end as disturbed_acres,
+         a.initial_plan_reviews
+  from county_activity a join med using (county);
 grant select on county_activity_pulse to anon, authenticated;
 """
 
