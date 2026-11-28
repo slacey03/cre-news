@@ -1,21 +1,11 @@
-"""Probe: list document links on Chester, Delaware and York county planning pages (read only)."""
-import re, sys
-sys.path.insert(0, "collectors")
-from civicplus import PoliteSession
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-PAGES = ["https://www.chescoplanning.org/PlanReview/Reports.cfm",
-         "https://delcopa.gov/planning/dev/agendas",
-         "https://www.ycpc.org/", "https://www.ycpc.org/sitemap.xml", "https://www.ycpc.org/DocumentCenter"]
-for page in PAGES:
-    try:
-        host = "/".join(page.split("/")[:3]); s = PoliteSession(host); r = s.get(page)
-        soup = BeautifulSoup(r.text, "html.parser")
-        links = [(a.get_text(" ", strip=True)[:70], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
-        locs = [l.get_text() for l in soup.find_all("loc")]
-        print("PG", page, r.status_code, len(links), "links", len(locs), "locs")
-        rx = r"\.pdf|DocumentCenter/View|staff|report|agenda|review|plan" 
-        for t, u in [l for l in links if re.search(rx, l[0] + l[1], re.I)][:40]: print("   ", repr(t), u[:160])
-        for u in [l for l in locs if re.search(r"staff|report|review|agenda|plan", l, re.I)][:40]: print("   LOC", u)
-    except Exception as e:
-        print("PG", page, "ERR", str(e)[:150])
+"""Probe: what WFMZ's search feed returns for an old headline (read only)."""
+import feedparser, requests
+from urllib.parse import quote_plus
+UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+for q in ["3 development projects slated for South Whitehall Township", "South Whitehall development projects slated"]:
+    for extra in ["", "&s=start_time&sd=asc", "&d1=2018-01-01&d2=2019-12-31"]:
+        url = f"https://www.wfmz.com/search/?f=rss&t=article&l=10&q={quote_plus(q)}{extra}"
+        r = requests.get(url, headers=UA, timeout=30); f = feedparser.parse(r.content)
+        print("Q", q[:40], extra, r.status_code, len(f.entries))
+        for e in f.entries[:5]: print("   ", e.get("published"), e.get("title", "")[:80], e.get("link", "")[:110])
+r = requests.get("https://www.wfmz.com/robots.txt", headers=UA, timeout=30); print(r.text[:600])
