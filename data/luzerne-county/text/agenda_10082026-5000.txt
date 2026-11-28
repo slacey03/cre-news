@@ -1,0 +1,1297 @@
+ DOCKET 
+LUZERNE COUNTY PLANNING COMMISSION 
+COUNTY COUNCIL MEETING ROOM 
+October 8, 2026, 2:00 PM 
+200 N. River Street Wilkes-Barre, PA  18711 
+CALL TO ORDER: 
+ROLL CALL: 
+APPROVAL OF AGENDA: 
+APPROVAL OF JUNE 11, 2026 MINUTES: 
+ 
+OLD BUSINESS:   
+1. Update Zoning Ordinance Amendment Revisions and referral to County Council 
+ 
+STAFF REPORT: 
+PUBLIC COMMENT:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+      
+1 
+ 
+LUZERNE COUNTY, PENNSYLVANIA 
+ORDINANCE NO. _______ 
+AN ORDINANCE OF THE LUZERNE COUNTY COUNCIL, PENNSYLVANIA, 
+TO AMEND THE LUZERNE COUNTY ZONING ORDINANCE TO UPDATE 
+USE TABLES, DEFINE AND ADD SPECIFIC REQUIREMENTS FOR 
+BATTERY ENERGY STORAGE SYSTEMS, DATA CENTERS, DATA CENTER 
+ACCESSORY USES, ENERGY GENERATING FACILITIES, UPDATE 
+PROVISIONS RELATED TO ENVIRONMENTAL IMPACT STATEMENTS, 
+AND UPDATE PROVISIONS RELATED TO SPECIAL EXCEPTIONS WITHIN 
+MUNICIPALITIES UNDER LUZERNE COUNTYS ZONING ORDINANCE 
+JURISDICTION. 
+WHEREAS, Article VI of the Pennsylvania Municipalities Planning Code, 53 
+P.S. § 10601, et seq., authorizes LUZERNE COUNTY to enact, amend and repeal 
+Zoning Ordinances within the COUNTY and 
+WHEREAS, the LUZERNE COUNTY COUNCIL deems it to be in the best 
+interest and general welfare of the residents of LUZERNE COUNTY to update and 
+amend provisions of the LUZERNE COUNTY Zoning Ordinance to provide for Battery 
+Energy Storage Systems, Data Centers, Data Center Accessory Uses, and Energy 
+Generating Facilities; and 
+WHEREAS, the LUZERNE COUNTY COUNCIL deems it to be in the best 
+interest and general welfare of the residents of LUZERNE COUNTY to update and 
+amend provisions of the LUZERNE COUNTY Zoning Ordinance to provide for greater 
+consistency of special exception applications with the comprehensive plan, enactment of 
+community benefit agreements, and securing of financial security; and 
+NOW, THEREFORE, BE IT ORDAINED AND ENACTED, by the LUZERNE 
+COUNTY COUNCIL of LUZERNE COUNTY as follows: 
+ 
+Section 203 of the Luzerne County Zoning Ordinance, entitled Definitions, is amended to 
+add the following definitions regarding Battery Energy Storage Systems, Data Centers, 
+Data Center Accessory Uses and Energy Generating Facilities: 
+Augmentation: The process of supplementing or replacing some or all of the system 
+components to maintain the nameplate capacity (measured in megawatts).  
+
+      
+2 
+ 
+Battery Energy Storage Management System: An electronic regulator system that protects 
+energy storage systems from operating outside their safe operating parameters and disconnects 
+electrical power to the energy storage system or places it in a safe condition if potentially 
+hazardous temperatures or other conditions are detected.   
+Battery Energy Storage System (BESS): One or more devices, assembled together, 
+capable of storing and discharging electricity primarily intended to supply electricity to a 
+building or to the electrical grid. This includes, but is not limited to, the following: 
+battery cells; enclosures and dedicated-use buildings; thermal, battery, and energy 
+management system components; inverters; access roads; distribution, collection, and 
+feeder lines; wires and cables; conduit; footings; foundations; towers; poles; crossarms; 
+guy lines and anchors; substations; interconnection or switching facilities; circuit 
+breakers and transformers; overhead and underground control, communications and 
+radio relay systems, and telecommunications equipment; utility lines and installations; 
+and accessory equipment and structures. 
+Campus Development: a single site or group of contiguous parcels planned and 
+developed as one integrated Data Center Facility. 
+Closed Loop Cooling System: Designed to circulate fluid within a closed circuit, 
+allowing it to absorb heat from equipment and then release that heat through a heat 
+exchanger or cooling tower. This system minimizes water loss and reduces 
+environmental impact by reusing the same water repeatedly.  
+Commissioning: A systematic process that provides documented confirmation that a 
+battery energy storage system functions according to the intended design criteria and 
+complies with applicable code requirements. 
+Community Incentive Package: Programs or contributions to public safety, health, 
+education, community amenities, or infrastructure enhancements designed to offset 
+project impacts and promote County/Municipal welfare. Must be proportional to project 
+scope and impact, and enforceable via Developer’s Agreement. 
+Data Center: A building or buildings which are occupied primarily by computers 
+and/or telecommunications and related equipment where digital information is 
+processed, transferred and/or stored, primarily to and from offsite locations. This use 
+does not include computers or telecommunications related equipment that is secondary 
+and customarily incidental to an otherwise permitted use on the property, such as servers 
+associated with an office building. This use shall also include cryptocurrency mining, 
+blockchain transaction processing, server farms, general computing, and artificial 
+intelligence (AI) computing. The facility may also include air handlers, power 
+generators, water cooling and storage facilities, utility substations, and other associated 
+utility infrastructure to support sustained operations at the Data Center. A Data Center 
+may include Data Center Accessory Uses. 
+Modular Data Center: A mobile pre-engineered and/or prefabricated building, 
+complete with power and cooling infrastructure, used to house computer servers and 
+network equipment.  
+
+      
+3 
+ 
+Data Center Accessory Use: Ancillary uses or structures secondary and incidental to a 
+Data Center use, including but not limited to: administrative, logistical, fiber optic, 
+storage, and security buildings or structures; sources of electrical power such as 
+generators used to provide temporary power when the main source of power is 
+interrupted; electrical substations; utility lines; domestic and non-contact cooling water 
+and wastewater treatment facilities; water holding facilities; pump stations; water 
+towers; environmental controls (air conditioning or cooling towers, fire suppression, and 
+related equipment); security features, provided such data center accessory 
+uses/structures are located on the same tract or assemblage of adjacent parcels developed 
+as a unified development with a Data Center. The use shall not include energy 
+generation systems used or intended to be used to supply power to the Data Center 
+during normal operations. 
+Data Center Accessory Uses do not include a utility-scale electric generating plant or 
+other primary power production facility intended for sale/export of electricity or for 
+normal, continuous, non-emergency operations beyond the site, which shall be 
+regulated as a separate principal use.  
+Data Center Electrical Substation: A facility used for the transformation or 
+transmission and/or switching of voltages to distribution voltages which switches 
+circuits and distributes usable/consumable electric power, specifically for Data Center 
+users on the same or adjacent site, or on a site immediately across a road right-of-way. 
+Data Center Equipment: Equipment, systems, and appurtenances customarily 
+associated with and incidental to the operations of a Data Center, including: electrical 
+switchgear; transformers; uninterruptible power supply (UPS) systems; battery energy 
+storage systems (BESS) serving UPS or emergency functions; cooling and heat rejection 
+equipment (including chillers, cooling towers, dry coolers, pumps, and related 
+mechanical systems); standby/emergency generators; fuel storage tanks serving 
+standby/emergency generators; and associated enclosures of this Ordinance, including 
+noise, lighting, buffering/screening, stormwater, and safety requirements.  
+Data Center Campus: Two (2) or more Data Centers, together with associated Data 
+Center Accessory Uses, Data Center Equipment (DCE), and supporting infrastructure, 
+located on one parcel of land, planned and operated as an integrated facility pursuant to 
+a unified development plan.  
+Data Center Principal Building: A building that contains the office and/or data storage 
+functions of a Data Center. 
+Data Centers can fall under the three categories below: 
+• Hyperscale Data Center: Consists of a singular structure or a campus 
+comprising of a minimum of 100,000 ft2 and a maximum consumption of 200 
+MWs. 
+• Major Data Center: Consists of a singular structure or campus comprising a 
+minimum of 20,000 ft2 and strictly less than 100,000 ft2 and a maximum 
+consumption of 100 MWs.  
+
+      
+4 
+ 
+• Edge/Minor Data Center: Consists of a singular structure or campus with 
+an area strictly less than 20,000 ft2 (may include modular data centers) and a 
+maximum consumption of 20 MWs. 
+Decommissioning: The process of removing equipment and other infrastructure 
+associated with a project and restoring the site for viable reuse consistent with the 
+zoning district.  
+Dedicated-Use Building: A building that is only used for battery energy storage system 
+components and equipment, as defined in the NFPA 855 Standard for the Installation of 
+Stationary Energy Storage Systems 
+Developers Agreement: A written document prepared and submitted by the applicant 
+or developer at the time of application to the Zoning Hearing Board. The Agreement 
+includes: 
+• The applicant’s intent to provide a Community Incentive Package. 
+• An agreement to submit all reports and studies required by this ordinance 
+as prepared by an accredited or licensed professional.  
+• Any proposal to use “bring your own power,” alternative energy 
+resources, or renewable energy resources.  
+• A letter of understanding that financial security—such as bonds, letters of 
+credit, escrow accounts, cash, or other financial instruments acceptable to 
+the governing body—will be required before any land development plan 
+is submitted under the Luzerne County SALDO, in an amount 
+determined by the County Engineer, contracted engineering firm, or 
+designee.  
+• An affidavit confirming the applicant’s agreement to these provisions of 
+the application. 
+Energy Generating Facility: A facility, building or structure designed and operated for 
+the primary purpose of generating electricity for distribution to the public utility grid, 
+commercial sale, or on-site consumption by a principal use. Such facilities may utilize 
+fuels such as but not limited to hydroelectric, coal, oil, natural gas, nuclear energy, and 
+waste-to-energy. 
+Non-Participating Property: Real property that is not participating property.  
+Off-Site Battery Energy Storage System: A Battery Energy Storage System (BESS) 
+for the primary purpose of off-site use through the electrical grid.  
+• Small Off-Site Battery Energy Storage System: An Off-Site Battery Energy 
+Storage System (BESS) with a nameplate capacity of 20 MW or less.  
+• Medium Off-Site Battery Energy Storage System: An Off-Site Battery Energy 
+Storage System (BESS) with a nameplate capacity greater than 20 MW and less 
+than 50 MW. Off-Site BESS with a nameplate capacity of 50 MW or more but 
+with an energy discharge capability of less than 200 MWh are also considered 
+Medium Off-Site BESS.  
+
+      
+5 
+ 
+• Large Off-Site Battery Energy Storage System: An Off-Site Battery Energy 
+Storage System (BESS) with a nameplate capacity of 50 MW or more and an 
+energy discharge capability of 200 MWh or more. 
+Operator: Any person or entity that owns, leases, manages, operates, or controls a Data 
+Center or Data Center Campus, including any successor operator.    
+Participating Property: Real property that is either owned by an applicant or that is the 
+subject of an agreement that provides for the payment by an applicant to a landowner of 
+monetary compensation regardless of whether any part of the BESS system is 
+constructed on the property. 
+Repowering: The process of reconfiguring, supplementing, or replacing some or all of 
+the system components to increase the nameplate capacity (measured in megawatts). 
+SMR – Small Modular Reactor: The small modular reactor (SMR) is an energy 
+generating facility and class of small nuclear fission reactors, designed to be built in a 
+factory, shipped to operational sites for installation and then used to power buildings or 
+other commercial operations. SMR designs include pressurized water, generation 
+IV, thermal-neutron reactors, fast-neutron reactors, molten salt, and gas-cooled 
+reactor models, as examples.  An SMR must be of design fully licensed and permitted by 
+the Nuclear Regulatory Commission (NRC). Nuclear reactors similar to Susquehanna 
+Steam Electric Station, Three-Mile Island, and The Limerick Generating Station are 
+expressly excluded from the definition of an SMR. 
+Sensitive Receptors: Includes residential uses, schools, preschools, daycare centers, in-
+home daycares, long term care facilities, retirement and nursing homes, hospitals 
+(including but not limited to community care and urgent care facilities), animal rescues, 
+animal hospitals, kennels, community centers, places of worship, cemeteries, historical 
+sites, parks/park land (including trails/water trails),  recreational facilities, agricultural 
+lands, conservation lands (including state forests,  state game lands, ecological areas), 
+PA Fish and Boat Commission “Class A” and “Exceptional Value (EV)” waters, 
+fisheries, fish farms, campgrounds, prisons, dormitories, and any residence where such 
+residence is not located on a parcel with an existing industrial, commercial, or 
+unpermitted use as determined by the zoning officer, and any parcel where a residential 
+use is a use as a matter of right. This definition is based upon use, regardless of property 
+ownership.  
+Utility-scale Battery Energy Storage Facilities: One or more devices, assembled 
+together, capable of storing energy in order to supply electrical energy, including battery 
+cells used for absorbing, storing, and discharging electrical energy in a Utility-Scale 
+Battery Energy Storage System ("BESS") with a battery management system ("BMS").  
+Utility-scale Battery Energy Storage System: A physical container providing 
+secondary containment to battery cells that is equipped with cooling, ventilation, fire 
+suppression, and a battery management system.  
+ 
+
+      
+6 
+ 
+Section 414.2 B is amended to add notification of additional parking as a condition special 
+exception and parking requirements for Data Centers, Energy Generating Facilities, and 
+Battery Energy Storage Systems: 
+Additional parking spaces may be required as a condition imposed by a Special Exception 
+application.  
+USES | REQUIRED SPACES 
+Data Center: The lesser of 1 for each 8,000ft2 of floor area or 1 for every employee on the 
+maximum shift, plus an additional 5 spaces per unit. 
+Energy Generating Facility: 1 for every employee on the maximum shift, plus an additional 5 
+spaces 
+Battery Energy Storage Systems (On and Off Site): 1 for every employee on the maximum shift, 
+plus an additional 2 spaces 
+Article 5 (Standards for Specific Uses) is amended to add Section 552, Data Centers and 
+Data Center Accessory Uses:  
+SECTION 552 DATA CENTERS AND DATA CENTER ACCESSORY USES 
+A Developers Agreement and Environmental Impact Statement (EIS) shall be required in 
+addition to the individual studies, plans, and reports required under this Ordinance. The EIS 
+may contain a proposed Community Incentive Package as part of the application.  
+The studies specified herein including, but not limited to, noise, vibration, water, wastewater, 
+thermal impacts, power supply, emergency management, electronic waste, and 
+decommissioning analyses, are intended to supplement and augment the Environmental Impact 
+Statement by providing project‑specific technical detail necessary for review.  
+The EIS shall incorporate the findings of all required studies and demonstrate consistency with 
+Luzerne County’s Comprehensive Plan and applicable municipal plans. 
+552.1 DIMENSIONAL STANDARDS 
+The dimensional standards for Data Centers and their accessory uses shall follow the requirements 
+set forth in Section 308 for the applicable zoning district. The following exceptions shall apply: 
+A. Setbacks (All sides except where denoted) 
+1. Edge and Minor Data Centers  
+a. Minimum Setback Requirement (Principal Use): 500ft 
+b. Minimum Setback Requirement (Edge and Minor Data Center Accessory 
+Uses or as an Accessory Use): 300ft 
+2. Hyperscale and Major Data Centers 
+a. Minimum Setback Requirement (Principal Use): 1000ft 
+
+      
+7 
+ 
+b. Minimum Setback Requirement (Hyperscale and Major Data Center 
+Accessory Uses): 750ft 
+B. Maximum Building Height for Principal and Accessory Uses: 
+1. Height is inclusive of roof-mounted appurtenances and rooftop accessory uses.  
+2. 60ft if a height is not provided in Appendix 2. Fire department apparatus 
+requirements remain applicable.  
+3. Roof-mounted equipment shall be set back from the parapet at least as far as the 
+equipment’s height above the roof surface. 
+C. Guardhouse/Kiosk Exception:  
+1. A single-story guardhouse/security kiosk at the primary entrance driveway may 
+be located no closer than 75ft from the street right-of-way, provided it is not 
+closer than 200ft to any other exterior boundary of the parcel and does not 
+exceed 400ft2 of gross floor area.  
+D. Waterbodies: 
+1. 400ft to any body of water, perennial or intermittent stream or wetland.   
+2. Artificially created features, including but not limited to stormwater facilities, 
+mine drainage channels, detention/retention basins, and isolated or incidental 
+pooling of water, shall not be considered waterbodies for purposes of this 
+section. 
+ 
+552.2 SENSITIVE RECEPTORS 
+Data Centers and their accessory uses shall comply with the additional requirements regarding 
+sensitive receptors.  
+Additional sensitive receptor standards shall apply whenever a sensitive receptor is located on a 
+parcel, or when a parcel to which a data center is sited is adjacent to the boundary of a residential 
+zoning district, including Agricultural and Conservation districts containing a residence, or the 
+lot line of any property developed with a sensitive receptor. The following additional standards 
+shall apply: 
+A. Setbacks (all sides except where denoted): 
+1. Edge and Minor Data Centers  
+a. Minimum Setback Requirement (Principal Use): 650ft 
+b. Minimum Setback Requirement (Edge and Minor Data Center Accessory 
+Uses or as an Accessory Use): 350ft 
+2. Hyperscale and Major Data Centers 
+a. Minimum Setback Requirement (Principal Use): 1250ft 
+b. Minimum Setback Requirement (Hyperscale and Major Data Center 
+Accessory Uses): 750ft 
+B. Reduction in Setbacks: 
+If the applicant shows that the project will meet or exceed environmental standards, the zoning 
+hearing board may reduce the sensitive receptor standards up to the minimum dimensional 
+standards in 552.1. To qualify for this reduction, the project must: 
+1. Keep noise levels at or below the existing ambient conditions. 
+
+      
+8 
+ 
+2. Provide enhanced visual screening or aesthetic treatments that effectively hide the 
+data center. 
+3. Prevent any thermal air changes that could affect the nearest sensitive receptors. 
+ 
+552.3 LANDSCAPING AND BUFFERING 
+A. Buffering: 
+A landscape buffer is required between Data Centers, Data Center Accessory uses and any 
+adjoining residential zoning districts including agricultural and conservation zones with a 
+residence, sensitive receptor, or public roadway. The landscape buffer shall comply with the 
+following requirements: 
+1. The landscape buffer shall be at least 100ft in width and may be part of the 
+minimum setback distance. 
+2. If existing vegetation or topography provides sufficient screening of the Data 
+Center and its accessory uses from adjoining residences, sensitive receptors, or 
+public roadways, the Zoning Hearing Board, upon recommendation from the 
+Zoning Hearing Board’s designee, may determine that such existing features fulfill 
+all or part of the required buffer yard. 
+ 
+The Applicant shall submit a plan identifying vegetation/topography to remain, 
+construction protection measures including limits of disturbance and tree 
+protection, and any supplemental planting required to achieve equivalent 
+screening. Any credited vegetation removed or destroyed shall be replaced to 
+meet the requirements of this Section.   
+3. Buffer plantings shall consist of native, non-invasive species and consist of 
+pollinator habitat restoration to offset all habitat loss and planted as follows: 
+a. One (1) large evergreen tree per 25 linear feet of buffer. The size of large 
+evergreen trees shall be a minimum of eight (8) feet in height at the time 
+of planting.  
+b. One (1) deciduous canopy (shade) tree per 75 linear feet of buffer. Size of 
+canopy (shade) trees shall be a minimum of 2½ inch caliper at the time of 
+planting.  
+c. One ornamental/flowering tree per 50 linear feet of buffer. The size of 
+ornamental/flowering trees shall be a minimum of eight (8) feet in height 
+for multi-stemmed varieties, or 2½ inch caliper at the time of planting for 
+single-stemmed varieties.  
+d. Five (5) shrubs per 25 linear feet of buffer. Size of shrubs shall be fully 
+branched and minimum of three feet in height at the time of planting. 
+Shrubs shall be a combination of evergreen and deciduous species, with a 
+minimum of 50% being evergreen. 
+B. Landscape Bonding: 
+The developer or landowner shall provide deposit with the County a sum of money equal to 
+the amount necessary to cover the cost of purchasing, planting, maintaining, and replacing 
+
+      
+9 
+ 
+all vegetative materials for a period of (18) months. The landscape bonding shall comply 
+with the following requirements: 
+1. Any tree or shrub planted as a part of the landscape buffer requirements within (18) 
+months of planting or replanting is deemed, in the opinion of the County, not to 
+have survived or to have grown in a manner uncharacteristic of its type shall be 
+replaced in kind within ninety (90) days of County notice or by the end of the next 
+planting season, whichever is later. Substitutions for certain species of plants may 
+be made only when approved by the County. 
+2. In the case where berms are required and are not feasible due to utilities, 
+topography, or other valid constraints, the following alternative screening methods 
+may be approved: 
+a. Decorative walls with integrated landscaping (minimum of six (6) feet in 
+height). 
+b. Dense evergreen hedge planting (minimum of eight (8) feet in height at 
+maturity). 
+c. Combination of existing vegetation preservation and supplemental planting. 
+C. Pollinator Protection Plan: 
+The applicant shall include the creation and management of a Pollinator Protection Plan in 
+accordance with the Pennsylvania Pollinator Protection Plan (P4) from the Pennsylvania 
+Department of Agriculture, the Pennsylvania State University, and a consultant of the 
+county’s choosing. 
+552.4 SOUND AND VIBRATION 
+Sound studies are required for all Data Centers and Data Center Accessory Uses that may generate 
+measurable noise. The following studies shall be provided, and all Data Center and Data Center 
+Accessory Uses shall comply with the following requirements: 
+A. Noise/Sound Studies Required: 
+1. Pre-construction Noise Study: The applicant shall submit a pre-construction 
+noise study prepared by a third-party acoustical engineer establishing baseline 
+ambient noise and vibration levels and shall include different times of day. The 
+noise study shall include a narrative describing anticipated operational impacts 
+to sound levels and shall include an octave band analysis. The noise study shall 
+account for any proposed electrical substations, on-site energy generation 
+facilities, and other data center accessory uses that may generate noise. 
+2. Post-construction Noise Study: The applicant shall submit a noise study of 
+existing operations no sooner than one (1) month but no later than twelve (12) 
+months after the issuance of the first Certificate of Occupancy. 
+B. Methodology for Noise/Sound Studies: 
+1. Sound shall be measured at all property lines. The studies shall use full 
+spectrum modeling to address low-frequency noise. Such sound study shall be 
+
+      
+10 
+ 
+conducted using Sound Level Meters described in ANSI S1.4-2014 (or 
+successor) and generally accepted methodology.  
+2. Noise and sound studies shall evaluate, and report anticipated decibel levels 
+when all emergency power generation equipment is running, including backup 
+generators. 
+3. Each noise and sound study shall include a narrow band frequency analysis for 
+the purpose of identifying audible tones generated by the use. Audibility of 
+tones shall be calculated in accordance with International Organization for 
+Standardization Technical Specification (ISO/TS) 20065:2022 – Acoustics – 
+Objective Method for Assessing the Audibility of Tones in Noise – 
+Engineering Method. 
+C. Sound Level: 
+1. Property line sound levels shall not exceed 55 dB(A) and 65 dB(C). 
+2. If the pre‑construction Noise Study establishes a baseline ambient noise level 
+that exceeds the maximum sound levels permitted under this Chapter, the 
+post‑construction Noise Study shall demonstrate that operations of the 
+proposed use do not materially increase that baseline, and in no case shall 
+sound levels at the property line exceed the established baseline ambient noise 
+level for dB(A) or dB(C), unless specifically authorized as a condition of 
+approval. 
+D. Vibration Study Required: 
+1. The applicant shall provide a vibration study prepared by a qualified 
+professional that demonstrates that no vibration from the Data Center, Data 
+Center Accessory Uses, or associated equipment will be perceptible to the 
+human sense of feeling beyond the property line, and to mitigate any 
+negative impacts to wildlife and pollinator populations.  
+552.5 WATER AND SEWER 
+The following studies shall be provided, and all Data Center and Data Center Accessory Uses 
+shall comply with the following requirements: 
+A. Cooling: 
+1. Data centers shall be designed to include a closed-loop water circulation system 
+to cool data center processing equipment. An applicant may propose an 
+alternative cooling system that can be demonstrated to use less water and energy 
+than close-loop systems to the satisfaction of the county engineer, designee or 
+contracted engineering firm.  
+B. Public Water Requirements: 
+1. No principal use on a data center site shall use private groundwater wells or 
+direct withdrawals from surface watercourses as its primary source of water for 
+cooling purposes if a public water source is available. 
+2. If the use is served by a public water supply, the applicant shall submit certified 
+documentation from the public authority and/or utility company certifying that 
+the water provider will supply the water needed. 
+
+      
+11 
+ 
+C. Nonpublic Water Sources: 
+1. If the use is to rely upon nonpublic sources of water, the applicant shall provide 
+a stamped water feasibility study, prepared by a qualified professional. The 
+purpose of the study is to determine if there is an adequate supply of water is 
+present for the proposed data center’s water use and to estimate the impact of 
+the use on all existing wells, groundwater, and surface waters in the vicinity.  
+2. No Data Center shall be approved unless the water feasibility study 
+demonstrates that the anticipated water supply yield is adequate for the project 
+and that the proposed water withdrawals and discharges will not endanger or 
+adversely affect the quantity or quality of groundwater supplies or surface 
+waters in the vicinity. The water feasibility study shall include the following 
+information at a minimum: 
+a. The projected water demands of the Data Center, including seasonal 
+fluctuations; 
+b. The source of water to be used; 
+c. A description of how water will be used, including the amount or 
+proportion of water to be used for each purpose (e.g. cooling, humidity 
+control, fire suppression, and domestic usage); 
+d. The long-term safe yield of the water source; 
+e. A description of the amount or portion of water withdrawn that will be 
+recycled or discharged and by what means;  
+f. A geologic map of the area with a radius of at least one mile from the site 
+property boundary; 
+g. The location of all existing and proposed wells within one (1) mile of the 
+property boundary, with a notation of the capacity of all high-yield wells, 
+including residential and commercial wells not registered with the State of 
+Pennsylvania Department of Environmental Protection (DEP); 
+h. The location of all surface waters, including perennial and intermittent 
+streams, rivers, lakes, reservoirs, ponds, wetlands, springs, natural seeps, 
+and estuaries, within one (1) mile of the property boundary; 
+i. A determination that the proposed water supply system poses no adverse 
+impacts on the quantity and quality of water in nearby wells, streams, and 
+the groundwater table;  
+j. Identification of how water will be recycled, treated, or released into 
+surrounding water bodies; 
+k. A statement of the qualifications and the signature(s) of the person(s) 
+preparing the study. 
+D. Wastewater Disposal Analysis: 
+1. The applicant shall submit an analysis of wastewater disposal needs to either a 
+public sewer system or private system, indicating the quantity of wastewater 
+generation expected. Wastewater shall include sewage and water discharged as 
+part of the data center’s HVAC system. 
+2. Any untreated wastewater generated is prohibited from being discharged to 
+stormwater systems or surface waters.  
+
+      
+12 
+ 
+3. If wastewater will be conveyed and/or treated by a public system, the applicant 
+shall submit documentation certified by the public authority that the public 
+authority can support the conveyance and treatment needed.  
+4. If the data center is to rely upon a private system of wastewater disposal, a 
+wastewater feasibility study shall be required. The purpose of the study is to 
+determine if there is an adequate capacity to dispose of wastewater and that the 
+disposal technique does not pose adverse impacts on surrounding water bodies. 
+A wastewater feasibility study shall include the following information at a 
+minimum: 
+a. Calculations of the projected wastewater generation including sources of 
+the wastewater; 
+b. A geologic map of the area with a radius of at least 1 mile from the site 
+property boundary; 
+c. The location of all existing and proposed wells within 1000ft of the 
+property boundary, with reference to the capacity of all high-yield wells;  
+d. Identification of the process by which water will be recycled or released 
+into surrounding water bodies; 
+e. The location of all surface waters within 1000ft of the property boundary 
+and all known point sources of pollution; 
+f. A determination that the proposed wastewater disposal system has no 
+adverse impacts on the quantity and quality of water in nearby wells, 
+surface waters, and the groundwater table; 
+g. A statement of the qualifications and the signature(s) of the person(s) 
+preparing the study.  
+E. A Drought Contingency Plan shall be submitted accounting for water shortages due to a 
+drought emergency. 
+552.6 THERMAL IMPACTS 
+Thermal Impact Studies are required for all Data Centers and Data Center Accessory Uses.  
+A. A Thermal Impact Mitigation Plan shall be submitted with the zoning application, 
+including, at a minimum: 
+ 
+1. Identification of primary sources of waste heat (air- and water-based). 
+2. Evaluation of potential off-site thermal impacts (including plume/heat 
+discharge and localized heat islands) under representative seasonal conditions. 
+3. Description of design measures to minimize heat impacts (e.g., equipment 
+siting, shielding, landscaping, cool roofs/paving where applicable).  
+4. Evaluation of feasible opportunities for waste heat reuse. Where reuse is not 
+feasible, the reason(s) why should be given, in which case alternative mitigation 
+shall be identified (e.g., vegetative or green roof and/or site design 
+modifications). 
+5. Inclusion of a monitoring/verification approach if required by conditions of 
+approval based on proximity to sensitive receptors or site restraints. 
+6. The plan shall be prepared and certified by a professional engineer. 
+ 
+
+      
+13 
+ 
+552.7 POWER SUPPLY AND ENERGY GENERATION 
+The following studies shall be provided, and all Data Center and Data Center Accessory Uses 
+shall comply with the following requirements: 
+A. Energy Generation 
+1. On‑site energy generation systems (including solar, wind, natural gas, 
+renewable-fuel systems, or Small Modular Reactors) are permitted only in 
+zoning districts where such uses are listed as permitted or Special Exception 
+uses. 
+2. Energy generation facilities, battery energy storage systems, solar and wind may 
+be included within a unified Campus Development application with one review, 
+provided that each individual use complies with supplemental standards set forth 
+for each specific use. Setback requirements for the principal and accessory data 
+center use and uses shall govern the application unless the zoning hearing board 
+determines the required setbacks for each individual uses will be no more 
+impactful than the data center standards.  
+B. Power Supply: 
+1. If the applicant proposes connecting the Data Center to the electric grid, the 
+applicant shall provide documentation from the applicable electric service 
+provider certifying that that the necessary capacity is available, and that the 
+electric service provider will serve the Data Center.  
+2. All new electric lines on the site of a data center development, both transmission 
+and distribution, must be located underground if technically possible.  
+3. All building roofs shall be solar ready, which includes designing and 
+constructing buildings in a manner that facilitates and optimizes the installation 
+of roof-mounted solar energy systems at some point after the building has been 
+constructed. 
+4. Renewable energy sources are encouraged to be utilized to offset energy 
+consumption from offsite sources. Rooftop solar and onsite windmills can be 
+implemented to minimize power consumption from other sources and reduce 
+strain on the power grid. See § 542, 543,550 and 551 for all solar and wind 
+zoning regulations, dimensional standards will be regulated by data center 
+amendment. 
+C. Emergency Generators:  
+1. All generators, whether portable or fixed/permanent, shall be equipped with 
+functioning mufflers and enclosures to comply with applicable Data Center 
+noise standards and all other applicable noise restrictions contained within the 
+Luzerne County Zoning Ordinance and municipal sound ordinances. 
+2. Use for peak shaving or supplying power to the grid is prohibited. The 
+applicant shall design and locate emergency energy generation systems to limit 
+noise and visual impacts as much as possible. 
+3. Diesel generators shall meet Tier 4 emission standards of the U.S. 
+Environmental Protection Agency or applicable successor. 
+4. Backup generators shall not be operated between 5:00pm and 8:00am except 
+during declared emergencies as ordered by Luzerne County EMA, state and 
+
+      
+14 
+ 
+federal authorities, and/or grid/utility operator with applicable authority unless 
+the facility is deemed essential. 
+5. Routine maintenance and readiness testing of back-up fossil fuel-powered 
+generators is restricted to the hours of 8:00am through 5:00pm, Monday 
+through Friday excluding federal holidays. The applicant shall provide a 
+generator testing schedule to the host municipality and Luzerne County with 
+the zoning application and not exceed 100 hours of runtime annually.  
+6. All Bulk Fuel Storage must comply with the supplemental land use regulations 
+detailed in Section 508. 
+D. Energy Usage Plan:  
+1. An Energy Usage Plan (EUP) will be prepared and certified by a professional 
+engineer. The EUP shall include: 
+a. The use's projected annual electricity consumption in kilowatt hours 
+(kWh); 
+b. Impacts on electric rates or availability for other uses directly attributable 
+to the Data Center project;  
+c. Strategies to avoid having peak energy demand at the site coincide with 
+general consumer peak energy demand when possible; 
+d. A solar energy plan that includes the type, capacity, and location of 
+proposed solar energy systems. 
+ 
+552.8 EMERGENCY MANAGEMENT 
+No Data Center shall be approved unless the applicant demonstrates that procedures for fire 
+suppression, containment, ventilation, and evacuation are sufficiently protective of public 
+health, safety and welfare. The following studies shall be provided, and all Data Center and 
+Data Center Accessory Uses shall comply with the following requirements: 
+A. Emergency Response Plan: 
+1. The applicant shall submit an Emergency Response Plan (ERP) prepared by a 
+qualified professional. The ERP shall: 
+a. Include detailed procedures for fire suppression, containment, 
+ventilation, and evacuation; 
+b. Provide for 911 address to be obtained; 
+c. Include an evaluation of the access roads and hydrant locations within 
+the site to ensure suitable access for emergency equipment within the 
+site; 
+d. Ensure that all first responders receive adequate training, chemicals, and 
+supplies in the event of a fire emergency. The plan shall be specific to the 
+installed system and ensure the costs of such provisions are to be paid at 
+the expense of the applicant(s); 
+e. Include provisions for annual fire safety inspections demonstrating 
+compliance with fire safety standards to be performed by a qualified 
+professional on behalf of the Data Center; 
+
+      
+15 
+ 
+f. Include guidance on emergency preparedness provisions for residents 
+within 0.5 miles of a Data Center operation in the instance of a major 
+on‑site emergency event, including but not limited to fire, hazardous 
+materials release, or other conditions requiring protective action; 
+g. Coordinate with the Luzerne County Department of Emergency 
+Services 911 Coordinator to ensure there is adequate audio and visual 
+coverage, including but not limited to radio coverage and on-site 
+command center location(s) for emergency responders within all on-site 
+buildings and facilities. The plan shall be based upon the existing 
+coverage levels of the county Public Safety Radio Communications 
+System at the exterior of the building, and shall identify areas to install 
+enhancement systems as needed to meet compliance;  
+h. Provide locations of visible 24-hour emergency contact signage to be 
+erected at the access entrance. Signs shall include the company name (if 
+applicable), the owner/representative's name, the telephone number, and 
+the corresponding local power company's name and telephone number; 
+i. Include a campus security plan prepared in consultation with police and 
+local emergency officials;  
+j. Be provided to the Luzerne County Emergency Management agency, 
+municipal officials, and any emergency responders that serve that 
+community with a copy of an emergency response plan as part of the 
+zoning application process.  
+B. Battery Storage: 
+1. Any Data Center and/or Data Center Accessory use proposing battery storage or 
+any other device or group of devices capable of storing energy in order to supply 
+electrical energy at a later time, whether the energy is stored for use on-site or 
+off-site, shall demonstrate compliance with BESS standards in Section 553. 
+C. Safety: 
+1. The equipment used in any Data Center operation shall be housed in a metered, 
+electrically grounded, and pre-engineered metal-encased structure with a fire 
+rating designed to resist an internal electrical fire for at least 30 minutes. The 
+containment space shall contain baffles that automatically close in the event of 
+fire, independent of a possible electric system failure. 
+ 
+552.9 AESTHETIC REQUIREMENTS 
+Data Center and Data Center Accessory Uses shall comply with the following requirements: 
+A. Renderings Required: 
+1. Elevations/renderings of all principal building façades visible from off-site shall 
+be submitted with the zoning application. 
+B. Design Requirements: 
+1. Each principal building shall include an articulated main entrance. This entrance 
+shall be differentiated from the rest of the building with a change in building 
+
+      
+16 
+ 
+material, pattern, texture, color, or architectural accent. It shall also either project 
+or be recessed from the adjoining building plane.  
+2. Any Data Center and Data Center Accessory Use building façade that faces a road, 
+or existing residential use must incorporate at least two of the following design 
+elements every 150 horizontal feet: 
+a. External building materials shall be of colors that are low-reflective, 
+subtle, or earth tone. Fluorescent and metallic colors shall be prohibited 
+as exterior wall colors; 
+b. A change in building material, pattern, texture, or color;  
+c. A change in building height; 
+d. Building step-backs or recesses having a minimum depth of five (5) feet; 
+3. Uninterrupted blank wall façades shall be prohibited to the extent that they are 
+visible from a public right-of-way or a residential area. Design variations on long 
+exterior walls shall be employed in order to create visual interest. Examples of 
+such design variations include, but are not limited to, banding, windows, scoring 
+of building facades, color changes, texture or material changes, and a variety in 
+building height across a single building. 
+4. Exterior walls shall incorporate elements that create patterns of façade recession, 
+offsets, and extrusions along the entire length of the façade. For every 200 feet of 
+building length, a recession, offset, and/or extrusion must be incorporated at a 
+minimum of 20 feet in length and five (5) in depth. 
+5. On all four sides of each building, roof-mounted equipment shall be screened 
+with materials that are consistent and harmonious with the building’s façade and 
+character. Such screening shall be provided in order to conceal the equipment 
+from off-site view and to buffer sound generated by such equipment.   
+ 
+552.9 RECOMMENDED GREEN BUILDING TECHNIQUES 
+Data Centers are encouraged to implement low-impact development practices in site design and 
+energy efficiency, such as, but not limited to, the following: 
+A.  Site Design 
+1. Select sites that avoid sensitive lands such as wetlands, floodplains, and steep 
+slopes. 
+2. Minimize land disturbance. 
+3. Maximize tree preservation. 
+4. Minimize impervious surfaces. 
+5. Minimize potential nuisance impacts (noise, glare, vibration, etc.) on adjacent 
+properties, public roadways, and the vicinity. 
+ 
+B. Energy/Resource Efficiency 
+1. Orient buildings to take advantage of passive cooling and daylight opportunities. 
+
+      
+17 
+ 
+2. Utilize alternative energy sources (solar, wind, hydro, nuclear or other 
+alternative source) as much as possible, subject to obtaining all required 
+governmental approvals and permits. 
+3. Cover 50-80% of all unused roof space with solar arrays to offset a portion of 
+the demand on the electric grid and reduce onside emissions. 
+4. Explore battery storage as backup energy source for 50-100% of total onsite 
+back-up energy needs to reduce or eliminate the pollution associated with diesel 
+backup generation.  
+5. Provide an energy storage system to monitor and regulate usage of alternative 
+energy for usage during off peak hours. 
+6. Encourage systems that limit the use of finite natural resources and their 
+disposal. 
+7. Encourage fuel storage that limits impacts on the environment from potential 
+spills. 
+8. Install water-efficient landscape materials. 
+9. Utilize reclaimed water for cooling. 
+10. Implement energy management best practices and carbon reduction techniques 
+such as, but not limited to, those promoted through the U.S. Department of 
+Energy's Better Buildings initiative and current U.S. Green Building Council's 
+LEED (Leadership in Energy and Environmental Design) BD+C: Data Centers 
+rating system, or equivalent design standard, as approved by Luzerne County,  
+the Luzerne County Zoning Hearing Board or their designee.  
+552.10 DECOMMISSIONING AND ELECTRONIC WASTE 
+The following studies shall be provided, and all Data Center and Data Center Accessory Uses 
+shall comply with the following requirements:  
+A. Decommissioning and Electronic Waste Plan: 
+1. A Decommissioning and Electronic Waste Plan prepared by a qualified 
+professional shall be required at the time of application for all proposed data 
+centers under the jurisdiction of this zoning ordinance that: 
+a. Outlines procedures for safe shutdown; 
+b. Establishes detailed inventory, timelines, management and removal of 
+physical equipment, disposal of recycling materials, and plans for future 
+use or restoration of the site; 
+c. Outlines procedures for safe removal and recycling and/or disposal of 
+server infrastructure, hazardous materials, batteries, electronic waste, 
+and related products that meet all state and federal requirements, which 
+will apply in cases when the equipment within the data center is updated 
+or decommissioned. 
+B. Closure and Decommissioning Standards: 
+1. The owner shall submit a notification of closure if operations are permanently 
+ceased. Decommissioning must begin within one (1) year of discontinuation of 
+Data Center operations, or upon notice of abandonment by the operator, 
+
+      
+18 
+ 
+whichever occurs first. Decommissioning shall be completed within (18) months 
+thereafter unless extended by the County in writing for good cause. 
+2. Standards for Decommissioning: 
+a. Hazardous materials, including, but not limited to, batteries, fuel, or 
+refrigerants, shall be disposed of in compliance with state and federal 
+law; 
+b. Disturbed soils shall be stabilized and revegetated; 
+c. All utility providers must be notified of the discontinuation of operations, 
+utility connections shall be safely disconnected and capped. 
+C. Financial Security 
+1. Financial security in the form of bonds, letters of credit, escrow accounts, cash, 
+or other financial instruments will be a requirement for the decommissioning 
+plan. In no event shall the security be less than 100% of the estimated cost of 
+decommissioning. The owner shall provide a new estimate of the cost of 
+decommissioning every five (5) years thereafter and increase its security if the 
+cost increases. The estimated cost of decommissioning is not to include the 
+salvage value of equipment, etc.  
+2. The County is granted the right to seek injunctive relief to effect or complete 
+decommissioning, as well as the county’s right to seek reimbursement from the 
+owner or owner successor for decommissioning costs in excess of the amount 
+deposited in the account and to file a lien against any real estate owned by the 
+owner or owner successor, or in which they have an interest, for the amount of 
+the excess, and to take all steps allowed by law to enforce said lien.  
+552.11 PUBLIC ENGAGEMENT 
+The following public engagement standards shall apply to Data Centers: 
+A. The applicant shall hold a public meeting prior to the first Zoning Hearing Board 
+meeting where the Special Exception is discussed. The purpose of the meeting shall be 
+to inform the public about the nature of the proposed development, including the 
+location, scale, and general characteristics. A representative(s) of the applicant with 
+knowledge of the project and the ability to answer general questions from the public 
+about the project’s general locations, scale, and parameters shall participate in the 
+meeting. The public meeting shall be advertised consistent with “public notice” as 
+defined by the Pennsylvania Municipalities Planning Code. 
+B. The applicant shall create and maintain a project website for viewing by the general 
+public. The site shall explain the project parameters, including maps and 
+elevations/renderings, beginning at least two weeks prior to the meeting(s) discussed 
+above, and until the time of final land development approval. The site shall provide a 
+description of the proposed use, construction timelines and phasing plans, dates of 
+public meetings with municipal bodies, and status of permits.   
+
+      
+19 
+ 
+Article 5 (Standards for Specific Uses) is amended to add Section 553 ON SITE BATTERY 
+ENERGY STORAGE SYSTEMS (BESS) and BESS ACCESSORY USES: 
+SECTION 553 ON SITE BATTERY ENERGY STORAGE SYSTEMS (BESS) and BESS 
+ACCESSORY USES 
+A. On-Site BESS with an aggregate energy capacity of less than or equal to 600 kWh 
+are permitted as an accessory use in all zoning districts and shall follow the regulations 
+associated with accessory uses.  
+B. On‑Site Battery Energy Storage Systems (BESS) with an aggregate energy capacity 
+greater than 600 kWh shall be subject to all dimensional, performance, safety, and 
+operational standards applicable to Off‑Site BESS of the corresponding size category, 
+as defined in this Ordinance.  
+Article 5 (Standards for Specific Uses) is amended to add Section 554 OFF SITE 
+BATTERY ENERGY STORAGE SYSTEMS (BESS) and BESS ACCESSORY USES: 
+SECTION 554 OFF SITE BATTERY ENERGY STORAGE SYSTEMS (BESS) and BESS 
+ACCESSORY USES 
+554.1 DIMENSIONAL STANDARDS 
+The dimensional standards for Off-Site BESS follow the requirements set forth in Section 308 
+for the applicable zoning district. The following exceptions shall apply: 
+A. Setbacks: 
+1. Small Off-Site BESS 
+a. Distance from dwellings and community buildings: 150ft 
+2. Medium Off-Site BESS 
+a. Distance from dwellings and community buildings: 300ft 
+b. Minimum Setback Distance (all sides): 50ft 
+3. Large Off-Site BESS 
+a. Distance from dwellings and community buildings: 500ft 
+b. Minimum Setback Distance (all sides): 100ft 
+ 
+B. Building Height Provisions: 
+1. Maximum Building Height: 35 Feet 
+a. Other equipment (e.g., poles, substations, towers) is exempted from 
+height requirements if alternative design options are not feasible. 
+554.2 SOUND AND NOISE LEVELS 
+A. 55dB(A) and 65dB(C) at the property line. 
+1. If the pre‑construction Noise Study establishes a baseline ambient noise level 
+that exceeds the maximum sound levels permitted under this Chapter, the 
+
+      
+20 
+ 
+post‑construction Noise Study shall demonstrate that operations of the 
+proposed use do not materially increase that baseline, and in no case shall 
+sound levels at the property line exceed the established baseline ambient noise 
+level for dB(A) or dB(C), unless specifically authorized as a condition of 
+approval. 
+ 
+554.3 WIRING, SIGNAGE, BUFFERING AND SCREENING 
+A. Wiring:  
+1. All on-site utility lines shall be placed underground to the extent feasible, with 
+the exception of the main service connection at the utility company right-of-
+way and any new interconnection equipment, including without limitation, any 
+poles, with new easements and right-of-way. 
+B. Signage: 
+1. Safety Signage: Safety signage shall comply with NFPA 855 or other 
+applicable safety codes and is exempt from maximum sign surface area 
+calculations in Section 415. 
+2. Other Signage: Additional signage may be permitted subject to the 
+requirements of Section 415. 
+C. Required Landscape Buffer in Agricultural or Conservation Districts (all sides): 25ft  
+1. The landscape buffer may be utilized as part of the required setback. 
+D. Vegetation/Tree-Cutting:  
+1. All combustible vegetation or other combustible growth within 25 feet of an 
+Off-Site BESS enclosure shall be cleared and any tree stumps shall be 
+removed.  
+2. Single specimens of trees, shrubbery, or cultivated ground such as green grass, 
+ivy, or similar plants used as ground covers shall be permitted provided that 
+they do not form a means of readily transmitting fire.  
+554.4 REQUIRED CERTIFICATIONS, STUDIES, AND PLANS 
+A. The following requirements, plans, studies and confirmations shall be provided for and 
+met as part of the application for an Off-Site BESS: 
+1. System Certification: 
+a. All Off-Site BESS shall be in compliance with the latest edition of 
+NFPA 855 Standard for the Installation of Stationary Energy Storage 
+Systems at the time of application. Compliance includes that all system 
+components and equipment shall be listed by a Nationally Recognized 
+Testing Laboratory to UL 9540 (Standard for Energy Storage Systems 
+and Equipment) and that BESS are subject to UL 9540A (Test Method 
+
+      
+21 
+ 
+for Evaluating Thermal Runaway Fire Propagation in Battery Energy 
+Storage Systems), as applicable. 
+2. Enhanced Site Layout and Context: 
+a. The location and dimensions (including footprint and height) of all 
+BESS components proposed for the final stage of installation (i.e., 
+accounting for any future augmentation, if applicable), including 
+enclosures or dedicated-use buildings, ancillary structures and electric 
+equipment, buried or above ground wiring, utility connections, 
+temporary and permanent access drives; 
+b. The location of existing structures on participating property; 
+c. The location of existing dwellings and primary structures on non-
+participating properties within 1,000 feet of the property boundary. 
+d. Participating and non-participating property lines; 
+e. Setbacks; 
+f. Details of proposed fencing, screening/landscape, berm, and signage; 
+g. A photometric plan. 
+3. Environmental Impact Statement (EIS):  
+a. Required for: 
+1. Large Off-Site BESS 
+2. BESS in Conservation or Agriculture Districts 
+4. Confirmation that access drives shall be maintained to enable year-round 
+emergency vehicle access. 
+5. Decommissioning Plan: 
+a. The Decommissioning Plan shall meet requirements for 
+Decommissioning Plans outlined in NFPA 855; 
+b. An update of the Decommissioning Plan, including a review of the 
+amount of the financial security based on inflation and the current 
+removal costs, shall be completed every 5 years, for the duration of 
+commercial operations, and approved by the Zoning Officer. The 
+amount shall be calculated by a mutually agreed-upon third party with 
+expertise in decommissioning, hired by the BESS system owner. The 
+amended and approved Decommissioning Plan shall be provided to the 
+department. 
+6. Sound and Vibration pursuant to Section 552.4 
+a. Small Off-Site BESS shall be exempt from post-construction sound 
+study requirements where permitted by right. The Zoning Hearing 
+Board may waive post-construction sound study requirements for Small 
+Off-Site BESS where permitted by Special Exception.  
+b. All requirements referenced for Data Centers shall be deemed to apply 
+equally to BESS, where relevant and applicable. 
+
+      
+22 
+ 
+7. Preliminary Equipment Specification 
+a. Documents the proposed battery energy storage system components, 
+inverters, and associated electrical equipment that are to be installed. A 
+Final Equipment Specification Sheet shall be submitted as part of Post-
+Construction Reporting. 
+8. System Maintenance 
+a. A detailed maintenance schedule covering all affected equipment and 
+the activities performed as outlined in the NFPA 855 Standard for the 
+Installation of Stationary Energy Storage Systems 
+9. Augmentation Plan 
+a. Demonstrating through description and an annotated site plan the 
+anticipated augmentation phases, including which 
+structures/components are expected to be installed in which time 
+frames. 
+10. Confirmation of NFPA 855 Compliance 
+11. Emergency Management Plan: 
+a. Emergency response measures, evacuation control measures, and 
+community notification measures by contingency; 
+b. An identification of potential approach and departure routes to and 
+from the facility site for police, fire, ambulance, and other emergency 
+vehicles; 
+c. A commitment to review and update the ERP with fire department(s), 
+first responders, and county emergency management agency at least 
+once every 2 years; 
+d. An analysis of whether plans to be implemented in response to an 
+emergency can be fulfilled by existing local emergency response 
+capacity, and identification of any specific equipment or training 
+deficiencies in local emergency response capacity. 
+12. Fire Response Plan (FRP):  
+a. A description of all on-site equipment and systems to be provided to 
+prevent or handle fire emergencies; 
+b. A description of all contingency plans to be implemented in response to 
+the occurrence of a fire emergency, including evacuation control 
+measures and community notification measures; 
+c. The results of a toxic and flammable gas plume dispersion analysis for 
+the anticipated BESS equipment in a severe fire emergency scenario to 
+assess potential impacts on surrounding communities; 
+d. A commitment to offer to conduct, or provide funding to conduct, site-
+specific training drills with emergency responders before commencing 
+operation, and at least once per year while the facility is in operation, at 
+
+      
+23 
+ 
+the expense of the project owner. Training should familiarize the local 
+fire department(s) with the project, hazards, procedures, and current 
+best practices; 
+e. A commitment to review and update the FRP with fire department(s), 
+first responders, and county emergency managers at least once every 3 
+years; 
+f. An analysis of whether plans to be implemented in response to a fire 
+emergency can be fulfilled by existing local emergency response 
+capacity. The analysis should include identification of any specific 
+equipment or training deficiencies in local emergency response capacity 
+and recommendations for measures to mitigate deficiencies; 
+g. Copies of Fire and Emergency Response Plans shall be provided to the 
+host municipality, all adjacent municipalities, and maintained at an 
+approved on-site location accessible to facility personnel, the local fire 
+department, and emergency responders, which should be outside the 
+perimeter fence. 
+13. Statement of Public Benefit in Agricultural and Conservation Districts 
+a. For Off-Site BESS in Agricultural or Conservation Districts, a 
+statement explaining the expected public benefits of the proposed BESS 
+is required. Public benefits include, but are not limited to, any 
+contributions to meeting identified energy, capacity, reliability, or 
+resource adequacy needs of this jurisdiction. 
+B. Any Zoning Permit for any Off-Site BESS shall be conditioned upon the submission 
+of the following documents: 
+1. Final Equipment Specification Sheet: Documenting the final Battery Energy 
+Storage System components, inverters, and associated electrical equipment. 
+2. Contact Information: Name, address, and contact information of the system 
+installer and the owner and/or operator of the battery energy storage system. 
+3. Amended ERP and FRP (if applicable): Changes to the design, type, 
+manufacturer, etc. of BESS facilities or equipment after site plan approval must 
+be analyzed to determine if changes are necessary to the ERP or FRP. 
+Additional consultation with the fire department(s), first responders, and 
+county emergency managers is required for amended plans. 
+4. Commissioning Plan: A Commissioning Plan as outlined in NFPA 855. 
+5. Hazard Mitigation Analysis (HMA): A Hazard Mitigation Analysis as outlined 
+in NFPA 855. 
+C. The following post-construction documents shall be provided to Luzerne County, the 
+host municipality, and all adjacent municipalities. 
+1. Amendments or updates to any Pre-Construction Documents 
+2. Commissioning Report: A Commissioning Report as outlined in NFPA 855. 
+
+      
+24 
+ 
+3. Emergency Operations Plan: An Emergency Operations Plan as outlined in 
+NFPA 855. [An Emergency Operations Plan shall be required for all 
+applications, including applications for any facilities under the exclusive 
+control of electric utilities, notwithstanding any potential exemption of this 
+requirement provided by NFPA 855.] 
+554.5 REPAIR, AUGMENTATION, DECOMMISSIONING, AND ABANDONMENT 
+A. Repair, Augmentation and Repowering:  
+1. In addition to repairing or replacing BESS components to maintain the system, 
+an Off-Site BESS may at any time be augmented or repowered without the 
+need to submit a new site plan so long as the augmentation or repowering is 
+within the same footprint (e.g., same dedicated use building or on 
+footings/foundations in the same location) as the original permit and there is no 
+significant change in the battery chemistry (e.g., a change from one lithium-ion 
+battery type, such as Lithium Iron Phosphate, to another, such as Nickel 
+Manganese Cobalt). 
+2. A proposal to change the project footprint or a significant change in battery 
+chemistry shall be considered a new application, subject to the ordinance 
+standards at the time of the request. 
+B. Decommissioning Standards: 
+1. Decommissioning an Off-Site BESS, in accordance with an approved 
+Decommissioning Plan, must be completed within 18 months after 
+abandonment.  
+2. The Zoning Officer shall make a determination of abandonment in accordance 
+with this section. Any such determination may be appealed to the Zoning 
+Hearing Board pursuant to the Pennsylvania Municipalities Planning Code. 
+3. A BESS shall be considered operational when it is actively capable of storing 
+and discharging electricity and is interconnected to the electric grid or 
+otherwise available for dispatch. 
+a. A BESS that has not operated for a continuous period of twelve (12) 
+months shall be presumed to be discontinued and may be deemed 
+abandoned. 
+b. Where a BESS appears to have been inactive for such period, the 
+Zoning Officer may request documentation demonstrating continued 
+operation, including but not limited to interconnection status, system 
+activity, or other objective evidence. Failure to provide such 
+documentation within a reasonable time shall constitute prima facie 
+evidence of abandonment. 
+
+      
+25 
+ 
+c. Disconnection from the electric grid, termination of an interconnection 
+agreement, or other evidence that the system is no longer capable of 
+operating shall be considered evidence of discontinuance. 
+4. An Off-Site BESS owner may at any time: 
+a. Proceed with the approved Decommissioning Plan and remove the 
+system as indicated after prior notification of the Zoning Officer. 
+b. Submit proposed amendments to the Decommissioning Plan for Zoning 
+Officer approval; upon receiving approval, implement the revised plan 
+in accordance with the authorized changes 
+554.6 COLOCATION 
+If an Off-Site BESS is to be co-located with another energy facility the land uses may be 
+included in one application and each component shall be reviewed for compliance with the 
+appropriate standards. If the associated facility is a Special Exception use, the entire application 
+may be reviewed as a Special Exception so that all uses on the site can be considered 
+collectively as part of a unified campus. 
+Article 5 (Standards for Specific Uses) is amended to add Section 555 Energy Generating 
+Facilities: 
+SECTION 555 ENERGY GENERATING FACILITIES 
+Energy Generating Facilities shall comply with the following requirements. All requirements 
+referenced for Data Centers shall be deemed to apply equally to Energy Generating Facilities, 
+where relevant and applicable. 
+A. Dimensional Standards: 
+1. Minimum Setback Distance: 200ft from any property line, and 500ft from any 
+residential zoning district or property used for residential use. 
+2. Maximum Building Height: 40 feet 
+a. Exhaust stacks, ventilation structures, and similar appurtenances may 
+exceed the maximum building height only where demonstrated to be 
+functionally necessary for sound mitigation, safe operation or air 
+quality compliance. 
+b. Major generation equipment buildings, including turbine halls and heat 
+recovery steam generator structures, may exceed the maximum building 
+height where demonstrated to be functionally necessary for system 
+efficiency, emissions control, or sound attenuation. 
+B. Noise Levels:  
+1. 55dB(A) and 65dB(C) at the property line. 
+2. If the pre‑construction Noise Study establishes a baseline ambient noise level 
+that exceeds the maximum sound levels permitted under this Chapter, the 
+
+      
+26 
+ 
+post‑construction Noise Study shall demonstrate that operations of the 
+proposed use do not materially increase that baseline, and in no case shall 
+sound levels at the property line exceed the established baseline ambient noise 
+level for dB(A) or dB(C), unless specifically authorized as a condition of 
+approval. 
+C. Regulations for Buffering and Screening: 
+1. Ground-level equipment, supports, and associated mechanical appurtenances 
+shall be screened in accordance with this section to the maximum extent 
+practicable. 
+D. Required Studies/Plans: 
+1. The following plans/studies shall be provided as part of the application for an 
+Energy Generating Facility in addition to those already required as part of 
+approval: 
+a. Environmental Impact Statement pursuant to Section 808 
+b. Sound and Vibration pursuant to Section 552.4 
+c. Water and Sewer pursuant to Section 552.5 
+d. Thermal Impact pursuant to Section 552.6 
+e. Emergency Management pursuant to Section 552.8 
+F. Decommissioning: 
+1. Energy Generating Facilities shall comply with Decommissioning and 
+Electronic Waste plans standards pursuant to 552.10. 
+G. Public Engagement 
+1. Energy Generating Facilities shall comply with Public Engagement standards 
+pursuant to 552.11. 
+SECTION 803.2 APPLICATION REQUIREMENTS is amended to add provisions for 
+including financial security when required. 
+The applicant or developer shall provide financial security in the form of bonds, letters of credit, 
+escrow accounts, cash, or other financial instruments, in an amount sufficient to cover the costs 
+of all requirements not explicitly defined in this Ordinance. Financial security shall also be 
+required to cover any costs or liabilities incurred by the County as a result of the applicant’s or 
+developer’s failure to provide required documentation, reports, studies, or improvements. The 
+form, amount, and terms of such financial security shall be subject to approval by the County. 
+Section 808.11 IMPACT OF PROPOSED USE/DEVELOPMENT (SPECIAL 
+EXCEPTIONS) is amended to add provisions ensuring the consistency of an 
+Environmental Impact Statement with the Comprehensive Plan and provisions for 
+Community Incentive Packages:  
+J. Consistency with the Luzerne County and/or municipal Comprehensive Plan, including its 
+guidance on agricultural preservation, community character, environmental protection, water 
+
+      
+27 
+ 
+resources, and infrastructure capacity, with consideration of how the proposed use fits within or 
+mitigates impacts on the character of the surrounding area. 
+Any proposed development subject to an Environmental Impact Statement under this Ordinance 
+may, at the discretion of the Zoning Hearing Board, require a proposed Community Incentive 
+Package (CIP) for the municipality or municipalities in which the development is located, and/or 
+the local area or vicinity of the development.  
+The proposed Community Incentive Package shall, at a minimum, be based upon the impacts 
+identified in the EIS along with accompanying impact studies. The zoning hearing board may 
+require acceptance of a CIP as a condition of approval.  
+Section 808.14 A. REVIEW PROCEDURE OF ENVIRONMENTAL IMPACT 
+STATEMENT is amended to add provisions requiring supplemental or amended reports. 
+The county shall have the right to require supplemental or amended reports based upon 
+comments by the county or municipal entity prior to any zoning approval.   
+Appendix 1.1 (Luzerne County Districts and Uses) is amended to add Battery Energy 
+Storage Systems, Data Centers, Data Center Accessory Uses, and Energy Generating 
+Facilities:  
+HI Special Exception Uses 
+Large Off-Site BESS 
+Hyperscale Data Centers 
+Major Data Centers 
+Edge/Minor Data Centers 
+Data Center Accessory Uses 
+HI Permitted Uses 
+Small Off-Site BESS 
+Medium Off-Site BESS 
+MI Special Exception Uses 
+Energy Generating Facility 
+Large Off-Site BESS 
+Hyperscale Data Centers 
+Major Data Centers 
+Edge/Minor Data Centers 
+Data Center Accessory Uses 
+
+      
+28 
+ 
+Edge/Minor Data Center as an Accessory Use* 
+Energy Generating Facility as an Accessory Use 
+MI Permitted Uses 
+Medium Off-Site BESS 
+Small Off-Site BESS 
+LI Special Exception Uses 
+Medium Off-Site BESS 
+Edge/Minor Data Centers 
+Data Center Accessory Uses 
+LI Permitted Uses 
+Small Off-Site BESS 
+GB Special Exception Uses 
+Edge/Minor Data Centers 
+Data Center Accessory Uses 
+Edge/Minor Data Center as an Accessory Use* 
+GB Permitted Uses 
+Small Off-Site BESS 
+Medium Off-Site BESS 
+HB Special Exception Uses 
+Medium Off-Site BESS 
+Edge/Minor Data Centers 
+Data Center Accessory Uses 
+HB Permitted Uses 
+Small Off-Site BESS 
+CO Special Exception Uses 
+Medium Off-Site BESS 
+Small Off-Site BESS 
+
+      
+29 
+ 
+AG Special Exception Uses 
+Medium Off-Site BESS 
+Small Off-Site BESS 
+*If proposed development on same lot as existing energy generating facility. 
+Appendix 1.2 (Luzerne County Districts and Uses) is amended to correct a reference to Bulk 
+Fuel Storage Facility in MRB, and add BESS, Data Centers, Data Center Accessory Uses, 
+and Energy Generating Facilities 
+Symbol Key: P - PERMITTED 
+ SE – SPECIAL EXCEPTION 
+ Blank – NOT PERMITTED 
+ Line – UNDERLINE = NEW | STRIKETHROUGH = DELETE 
+LAND USE CO AG SR CB HB GB MI LI HI MRB 
+Battery Energy Storage 
+System (BESS) (Small) SE SE   P P P P P  
+Battery Energy Storage 
+System (BESS) 
+(Medium) 
+SE SE   SE SE P SE P  
+Battery Energy Storage 
+System (BESS) (Large) 
+      SE  SE  
+Bulk Fuel Storage 
+Facility 
+     P P P P N 
+Data Center 
+(Minor/Edge) 
+    SE SE SE SE SE  
+Data Center (Major)       SE  SE  
+Data Center (Hyper)       SE  SE  
+Energy Generating 
+Facility 
+      SE    
+ 
+Severability. If any sentence, clause, section, or part of this Ordinance or of the Zoning Ordinance 
+is for any reason found to be unconstitutional, illegal or invalid, such unconstitutionality, illegality 
+or invalidity shall not affect or impair any of the remaining provisions, sentences, clauses, 
+sections, or parts hereof. It is hereby declared as the intent of the Luzerne County Council that 
+this amendment to the Luzerne County Zoning Ordinance would not have been adopted had such 
+unconstitutional, illegal or invalid sentence, clause, section or part thereof not been included 
+herein.   
+Repealer. All Ordinances or parts of Ordinances conflicting with any provision of this Ordinance 
+are hereby repealed insofar as the same affects this Ordinance.  
+
+      
+30 
+ 
+Codification. Pursuant to the Luzerne County Charter and the Pennsylvania Municipalities 
+Planning Code, the Luzerne County Zoning Ordinance shall hereby be codified to incorporate the 
+above-referenced amendments.   
+Effective Date. This amendment to the Luzerne County Zoning Ordinance shall take effect fifteen 
+(15) days after its adoption.  
+DULY ADOPTED AND ENACTED by the Luzerne County Council, this ______ day of ______, 
+2026, in lawful session duly assembled. 
+ 
+        LUZERNE COUNTY COUNCIL 
+AYES: 
+NAYS: 
+ATTEST: 
+ 
+_______________________             _______________________________ 
+Sharon Lawrence,                   Jimmy Sabatino, Chair  
+Clerk to Council                 
+ 
+                                                                        _______________________________ 
+                                                                        Brittany Stephenson, Vice - Chair    

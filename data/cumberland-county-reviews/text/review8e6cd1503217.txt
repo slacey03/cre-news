@@ -1,0 +1,1433 @@
+ 
+ 
+Cumberland County  
+Subdivision and Land Development  
+Review Report 
+Cumberland County Planning Department 
+310 Allen Road, Suite 101 
+Carlisle, PA  17013 
+Telephone:  (717) 240-5362 
+  
+ 
+ 
+ 
+Page 1 of 2 
+ 
+Municipality: Date Received: Date Reviewed: Reviewed By: Plan Number: 
+Monroe Township 10/20/2026 11/4/2026 SH P26-761 
+Plan Title: 
+Kuhn Road 
+Plan Status: Plan Type: 
+Final Subdivision Plan 
+Comments and Recommendations: 
+1. Tree removal in excess of 2,500 square feet should meet the requirements for woodland 
+preservation (zoning 250-22.C-D and 78).  The township should determine whether the proposed 
+subdivision cumulatively impacts more than 2,500 square feet. 
+2. The plan should address the Pennsylvania DEP sewage planning requirements (zoning 250-58). 
+3. The township should review the proposed waiver request.  A 100 ft. setback from a well is required 
+by the Pennsylvania Department of Environmental Protection.  It appears that the applicant is 
+requesting a waiver of the requirement for a 100 ft. setback from adjacent properties.  The waiver 
+request should be clarified (SLDO 215-13.C.1). 
+4. Proposed lot 1 appears to include an existing gravel driveway that is used by several property 
+owners southwest of the site.  The township solicitor should review the existing right-of-way (Deed 
+Book 736, Page 3497) and determine whether a new joint use and maintenance agreement is 
+needed (SLDO 215-37.C). Will the owner of proposed lot 1 be responsible for liability and 
+maintaining the existing gravel drive and the storm pipe? 
+5. It appears that a sewer line is available along Kuhn Road.  The township should determine whether 
+connection to the line is feasible (SLDO 215-44). 
+6. The plan should address a dedication of recreation land or a fee in lieu of dedication (SLDO 215-47). 
+7. The property deeds should include a reference to all existing and proposed easements and rights-
+of-way. 
+a. The existing right-of-way on proposed lot 1 (referenced above). 
+b. The proposed storm/drainage easement.   
+c. The existing 20 ft. right-of-way on lot 4. 
+8. The township should determine whether the ordinance citations provided on the plan should refer 
+to the codified online ordinance. 
+9. This project appears to be a common plan of development or sale based on PA DEP’s “Common 
+Plan of Development or Sale National Pollutant Discharge Elimination System (NPDES) Permits for 
+
+ 
+ 
+ 
+ 
+ 
+Page 2 of 2 
+ 
+Stormwater Associated with Construction Activities Frequently Asked Questions (FAQ)”.  An NPDES 
+permit may be required under 25 Pa Code §102.5(a).  The Cumberland County Conservation District 
+should be contacted. 
+10. The township and the applicant should review the Delivery Growth Management Program as 
+developed by the United States Postal Service (USPS).  The plan is proposing a change to the USPS 
+mail delivery.  Certain requirements including mailbox clustering may apply.  It is recommended 
+that the plan be submitted to the USPS local growth coordinator prior to final approval.  For more 
+details, please review the following USPS website: https://about.usps.com/what/business-
+services/delivery-growth-management/welcome.htm  
+11. Providing complete and accurate addressing information to Cumberland County GIS when plans are 
+finalized, but before construction, ensures that they can be added to the Master Street Address 
+Guide (MSAG).  An up-to-date MSAG is critical to ensuring that addresses validate in the 9-1-1 
+system.  Other utility providers also depend on the MSAG to validate installations in new 
+developments.  If you have any questions regarding addressing or the MSAG, please contact 
+Garrett McKinney, MSAG Coordinator, at (717)240-6418 or 
+ghmckinney@cumberlandcountypa.gov.  
+12. Cumberland County strives to create the most accurate public records possible.  The following 
+electronic AutoCAD files (.dwg) are required by the Planning Department prior to or at the time of 
+recording any plan.  Please note that the Planning Department will not sign the plan for recording 
+until this information is emailed to planningreviews@cumberlandcountypa.gov.  Links to online 
+file downloads are acceptable.  Applicants are required to provide the following information: 
+a. Parcel boundaries 
+b. Lot lines 
+c. Building footprints 
+d. Road rights-of-ways 
+e. Edge of pavement 
+f. Declaration of planned communities/condominiums documents (including amendments) 
+ 
+
+© 2026 Microsoft Corporation © Maxar ©CNES (2026) Distribution Airbus DS © 2026 TMAP MOBILITY Earthstar Geographics  SIO © Mapbox 
+DATE JASON MARQUISS, PLS
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+01 - SDP COVERSHEET
+10/18/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-FN9NMGO\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0616 ROMANO KUHN ROAD\DWG\SDP\01 - SDP COVERSHEET.DWG.01 COVER SHEET.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+NSB
+ZEG
+AS NOTED
+26-0616
+of 03
+10/21/2026
+KUHN ROAD
+PROPOSED SUBDIVISION
+AT
+DATE ZANE GEIST, P.E. No. 93557
+I HEREBY CERTIFY THAT, TO THE BEST OF MY KNOWLEDGE, THIS PLAN IS ACCURATE AND CORRECT AS INDICATED.COVER SHEET
+01
+1.INFORMATION ON EXISTING UTILITIES AND STORM DRAINAGE SYSTEMS HAS BEEN COMPILED FROM AVAILABLE INFORMATION INCLUDING UTILITY COMPANY AND MUNICIPAL OR COUNTY OR STATE RECORD MAPS
+AND/OR FIELD SURVEY AND IS NOT GUARANTEED CORRECT OR COMPLETE.  UTILITIES AND STORM DRAINAGE SYSTEMS ARE SHOWN TO ALERT THE CONTRACTOR TO THEIR PRESENCE AND THE CONTRACTOR IS
+SOLELY RESPONSIBLE FOR DETERMINING ACTUAL LOCATIONS AND ELEVATIONS OF ALL UNDERGROUND AND OVERHEAD UTILITIES AND STORM DRAINAGE SYSTEMS INCLUDING SERVICES. PRIOR TO DEMOLITION OR
+CONSTRUCTION, THE CONTRACTOR SHALL CONTACT PA PENNSYLVANIA811 72 HOURS BEFORE COMMENCEMENT OF WORK AT PA (800) 242-1776 OR AT 811 AND VERIFY ALL UTILITY AND STORM DRAINAGE SYSTEM
+LOCATIONS. THE CONTRACTOR SHALL EMPLOY THE USE OF A UTILITY LOCATING COMPANY TO PROVIDE SUBSURFACE UTILITY ENGINEERING CONSISTING OF DESIGNATING UTILITIES AND STORM PIPING ON PRIVATE
+PROPERTY WITHIN THE CONTRACT LIMIT AND CONSISTING OF DESIGNATING AND LOCATING WHERE PROPOSED UTILITIES AND STORM PIPING CROSS EXISTING UTILITIES AND STORM PIPING WITHIN THE CONTRACT
+LIMITS. SHOULD ANY UNCHARTED OR INCORRECTLY CHARTED, EXISTING PIPING OR OTHER UTILITY BE UNCOVERED DURING EXCAVATION, CONSULT THE CIVIL ENGINEER IMMEDIATELY FOR DIRECTIONS BEFORE
+PROCEEDING FURTHER WITH WORK IN THIS AREA.
+2.IF PLANS AND OR SPECIFICATIONS ARE IN CONFLICT, THE MOST STRINGENT SHALL APPLY.
+3.ALL NOTES AND DIMENSIONS DESIGNATED “TYPICAL” APPLY TO ALL LIKE OR SIMILAR CONDITIONS THROUGHOUT THE PROJECT.
+4.THE OWNER IS RESPONSIBLE FOR OBTAINING ALL NECESSARY ZONING PERMITS REQUIRED BY GOVERNMENT AGENCIES PRIOR TO CONSTRUCTION. THE CONTRACTOR SHALL CONTACT AND OBTAIN FROM
+CUMBERLAND COUNTY AND MONROE TOWNSHIP ALL CONSTRUCTION PERMITS, INCLUDING ANY PENNDOT PERMITS, SEWER AND WATER CONNECTION PERMITS, AND ROADWAY CONSTRUCTION PERMITS. THE
+CONTRACTOR SHALL POST ALL BONDS, PAY ALL FEES, PROVIDE PROOF OF INSURANCE AND PROVIDE TRAFFIC CONTROL NECESSARY FOR THIS WORK.
+5.THE SITE IS NOT CURRENTLY SERVICED BY PUBLIC WATER AND PUBLIC SEWER.
+6.NO PART OF THE PROJECT PARCEL IS LOCATED WITHIN ANY FEMA DESIGNATED FLOOD HAZARD AREAS.
+7.THERE ARE NO WETLANDS LOCATED ON THE SITE AS INDICATED BY FIELD SURVEY.
+8.THERE WILL BE NO EARTH DISTURBANCE PERMITTED IN THE DESIGNATED STEEP SLOPE AREA IN THE ABSENCE OF AN APPROVED STEEP SLOPE REPORT. IF ANY CONSTRUCTION AND/OR MODIFICATION IS PROPOSED
+TO THE EXISTING TOPOGRAPHY AND/OR VEGETATIVE COVER WITHIN STEEP SLOPE AREAS BY ANY SUBSEQUENT PROPERTY OWNER, A STEEP SLOPE REPORT MUST FIRST BE SUBMITTED TO, AND APPROVED BY, THE
+TOWNSHIP.
+9. PRIOR TO CONSTRUCTION OF ANY PROPOSED IMPROVEMENTS, EACH LOT MUST FIRST APPLY FOR AND OBTAIN A BUILDING/ZONING PERMIT AND PROVIDE STORMWATER MANAGEMENT PLAN FOR REVIEW AND 
+APPROVAL BY THE TOWNSHIP.
+10. AT THE TIME AT WHICH CAPACITY FOR THE EXISTING SANITARY SEWER ALONG KUHN ROAD BECOMES AVAILABLE, THE PROPOSED LOTS MUST CONNECT IN ACCORDANCE WITH THE MUNICIPAL AUTHORITY RULES AND
+REGULATIONS.
+LAND SURVEYOR'S CERTIFICATION
+CIVIL ENGINEER'S CERTIFICATION
+GENERAL NOTES
+RECORDER OF DEEDS
+VICINITY MAP
+SCALE = 1" = 800'
+LOCATION MAP
+SCALE = 1" = 2,000'
+THE PURPOSE OF THIS PLAN IS TO PROPOSE THE SUBDIVISION OF THE EXISTING TRACT INTO FOUR (4) PROPOSED SINGLE FAMILY
+RESIDENTIAL LOTS.
+PLAN PURPOSE
+I HEREBY CERTIFY THAT, TO THE BEST OF MY KNOWLEDGE, THIS PLAN IS ACCURATE AND CORRECT AS INDICATED.
+FINAL SUBDIVISION PLAN
+MONROE TOWNSHIP
+CUMBERLAND COUNTY, PENNSYLVANIA
+PROPOSED SUBDIVISION
+AT
+KUHN ROAD
+SITE
+LOCATION SITE LOCATION
+SWOPE DRIVE
+KUHN ROAD
+UTILITIES:
+THE CONTRACTOR SHALL COMPLY WITH THE PROVISIONS OF ACT 287 OF 1974 AS AMENDED BY ACT 187 OF 1996 FOR NOTIFICATION OF
+UTILITIES BEFORE EXCAVATION IN CONTRACT AREA. THE ONE UNDERGROUND UTILITIES LOCATION CALL NUMBER IS 1-800-242-1776.  DESIGN
+SERIAL NUMBER IS 20262090668, SUBMITTED ON 08/12/2026.
+ISSUE DATE: OCTOBER 21, 2026
+MICHAEL AND AMY ROMANO
+1467 KUHN ROAD
+BOILING SPRINGS, PA 17007
+CONTACT:MIKE ROMANO
+TELEPHONE:717-386-7938
+EMAIL ADDRESS:MIKE.ROMANO@APPALACHIATECH.COM
+COMPANY:METROPOLITAN EDISON CO/FIRSTENERGY
+ADDRESS:341 WHITE POND DR
+AKRON, OH. 44320
+CONTACT:MELLYSSA ADAMS
+EMAIL:MADAMS@FIRSTENERGYCORP.COM
+PHONE:330-252-4013
+COMPANY:MONROE TOWNSHIP CUMBERLAND CO
+ADDRESS:1220 BOILING SPRINGS RD
+MECHANICSBURG, PA. 17055
+CONTACT:KAREN LOWERY
+EMAIL:KLOWERY@MONROETWP.NET
+PHONE:717-697-4613 EXT. 223
+COMPANY:MONROE TOWNSHIP
+ADDRESS:1220 BOILING SPRINGS RD
+MECHANICSBURG, PA. 170559794
+CONTACT:OFFICE PERSONNEL
+EMAIL:MONROETWP@MONROETWP.NET
+PHONE:717-258-6642
+EQUITABLE LANDOWNER AND DEVELOPER
+ACT 287 LIST OF UTILITIES
+PLAN DATE
+SHEET INDEX
+SITE
+LOCATION
+INTEGRATED CONSULTING
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+CONTACT:ZANE GEIST
+TELEPHONE:724-307-1043
+EMAIL ADDRESS:ZANE@INTEGRATEDDP.COM
+PLAN PREPARERS
+SCALE: 1"=
+0'
+2,000'
+2,000' 2,000'1,000'
+SCALE: 1"=
+0'
+800'
+800' 800'400'
+REVIEWED BY THE CUMBERLAND COUNTY PLANNING COMMISSION THIS ________ DAY OF ___________, 20___.
+COUNTY PLANNING COMMISSION
+DIRECTOR OF PLANNING:                                                                      (PRINT)
+RECORDED IN THE OFFICE FOR RECORDING OF DEEDS, IN AND FOR CUMBERLAND COUNTY, PENNSYLVANIA, IN
+PLAN BOOK _________, PAGE _________, THIS __________DAY OF____________, 20_____.
+#SHEET TITLE
+01COVER SHEET
+02EXISTING CONDITIONS PLAN
+03SUBDIVISION PLAN
+CERTIFICATION OF OWNERSHIP,
+ACKNOWLEDGEMENT OF PLAN
+OWNER:                                                                                               (PRINT)
+ON THIS, THE________ DAY OF ____________, 20____, BEFORE ME, THE UNDERSIGNED OFFICER, PERSONALLY APPEARED
+_____________________, WHO BEING DULY SWORN ACCORDING TO LAW, DEPOSES AND SAYS THAT HE/SHE IS THE OWNER OF THE PROPERTY
+SHOWN ON THIS PLAN, THAT THE PLAN THEREOF WAS MADE AT HIS/HER DIRECTION, THAT HE/SHE ACKNOWLEDGES THE SAME TO BE HIS/HER
+ACT AND PLAN, THAT HE/SHE DESIRES THE SAME TO BE RECORDED.
+MY COMMISSION EXPIRES , 20 ______.
+STATE OF _____________________
+COUNTY OF _____________________
+OWNER:                                                                                               (PRINT)
+NOTARY PUBLIC:                                                                                (PRINT)
+RECOMMENDED FOR APPROVAL BY THE MONROE TOWNSHIP PLANNING COMMISSION THIS ________ DAY OF ___________, 20___.
+REVIEWED BY MONROE TOWNSHIP ENGINEER THIS ____________ DAY OF ___________, 20___.
+APPROVED BY THE MONROE TOWNSHIP BOARD OF SUPERVISORS AT A MEETING HELD ON ________ DAY OF ___________, 20___.
+TOWNSHIP PLANNING COMMISSION
+TOWNSHIP BOARD OF SUPERVISORS
+TOWNSHIP ENGINEER
+CHAIRMAN:                                                                      (PRINT)
+CHAIRMAN:                                                                      (PRINT)SECRETARY:                                                                   (PRINT)
+TWP. ENGINEER:                                                                      (PRINT)
+AND ALL CONDITIONS IMPOSED WITH RESPECT TO SUCH APPROVAL WERE COMPLETED ON ________ DAY OF ___________, 20___.
+INDIAN PEG ROAD
+CREEK ROAD
+CREEK ROAD
+WAIVER TYPE:
+SECTION 620.7 ONE-HUNDRED FOOT (100') SETBACK FROM ON-LOT DISPOSAL SYSTEM
+ APPROVAL DATE
+THE APPLICANT IS HEREBY REQUESTING THE FOLLOWING WAIVER(S) FROM THE MONROE TOWNSHIP SUBDIVISION AND LAND DEVELOPMENT
+ORDINANCE:
+WAIVER REQUEST
+
+
+Sewer MH
+Rim = 529.27'
+Utility PoleSign "No Parking"
+Utility Pole
+Sign "No Parking"
+Sewer MHRim = 543.90'
+Utility Pole
+Sign "Reverse Curve"Sign "No Parking" Utility Pole
+Sewer MHRim = 557.02'
+Sign "No Parking"
+Utility Pole
+Utility Pole
+Sewer MHRim = 572.89'
+Utility Pole
+S
+S
+S
+S
+S
+S
+S
+S
+SSSSSSS
+SSSSS
+SSS
+540
+Perc
+Probe #1
+Probe #3
+Probe #2
+Perc
+Perc
+Perc
+Perc
+PercPerc Perc
+Perc
+Perc
+Perc
+Perc
+PercPerc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OETOETOETOETOET
+OETOET
+OET
+OET
+OET
+Perc
+Probe #10
+Probe #9
+Perc
+Perc
+Probe #11
+Probe #12
+Perc
+Perc
+Perc
+Storm PipeInv. 518.33 (10" SLCPP)
+Storm Pipe
+Inv. 518.08 (10" SLCPP)
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Gravel Driveway
+Perc
+Perc
+Perc Perc
+Perc
+Deciduous Tree Perc
+Perc
+Perc
+Conc. Mon. (Fnd)
+Probe #5
+Probe #4
+Fence Post
+Probe #6
+Probe #7
+Probe #8
+Probe #13
+Stone (Fnd)
+Conc. Mon. (Fnd)
+N/F United States of America
+Tax Parcel No. 22-12-0348-095EX
+Deed Book 34-S, Page 1130
+Steel Pipe (Fnd)
+Conc. Mon. (Fnd)
+Steel Pin (Fnd)
+20' Wide Right-of-Way
+per Deed Book 433, Page 795
+27' Cartway
+60' Wide
+Right-of-Way
+Deciduous Tree
+Deciduous Tree
+Nail (Fnd)
+N/F Stephen K. & Linda N. KreiserTax Parcel No. 22-12-0346-006A
+Deed Book 35-P, Page 788
+N/F Wilmer L. & Patricia A. HarrisTax Parcel No. 22-12-0346-048Deed Book 21-X, Page 825Plan Book 67, Page 57
+Metal Fence Postin Stone Pile
+Conc. Mon. (Fnd)
+Private Lane12' Wide Right-of-Wayper Deed Book 736, Page 3497
+N/F United States of America
+Tax Parcel No. 22-12-0348-095EX
+Deed Book 34-S, Page 1130
+N/F United States of America
+Tax Parcel No. 22-12-0346-014EXDeed Book 32-U, Page 424
+Sign Post
+Sign Post
+Sign "No Parking"
+Sign "Speed Limit 35"
+Sign "No Parking"Sign "No Parking"
+Sign "No Parking"Sign "Speed Limit 35"
+S27° 16' 17"E
+1106.28'
+S66° 32' 56"W
+319.78'
+N26° 42' 27"W
+1229.81'
+S86° 01' 51"E
+80.90'
+N86° 06' 46"E
+259.07'
+520
+520
+540
+540
+550
+550
+560
+560
+570
+570
+576
+564
+556
+552
+534538
+518
+528
+536
+546
+556
+566
+542
+538
+534
+526
+524
+LgD
+LdC
+LdB
+531
+535
+540
+545
+550
+555
+560
+565
+570
+575
+Kuhn Road (T651)
+(60' Wide Right-of-Way)
+N/F Michael & Amy RomanoTax Parcel No. 22-12-0346-066
+Inst. No. 202606737
+Containing:
+364,677 S.F. ≈ 8.3718 Acres
+WOODED AREA
+WOODED AREA
+WOODED AREA
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((
+(
+((
+(
+(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((
+(
+(
+(
+(
+PercProbe
+EXISTING SANITARY SEWER LINES
+EXISTING PROPERTY LINE
+EXISTING EDGE OF MACADAM
+EXISTING MINOR CONTOUR
+SOIL OR GEOLOGY TYPE
+LAIDIG CHANNERY LOAM, 3 TO 8 PERCENT SLOPES
+LdB
+LAIDIG VERY STONY LOAM, 8 TO 25 PERCENT SLOPES
+EXISTING SIGN
+LAIDIG CHANNERY LOAM, 8 TO 15 PERCENT SLOPES
+SURVEY NOTES
+EXISTING UTILITY POLE
+EXISTING MAJOR CONTOUR
+EXISTING PROPERTY CORNER
+SOIL TYPE BOUNDARY LINE
+HaB
+EXISTING STRIPING
+349
+EXISTING LIDAR CONTOUR
+EXISTING TREE OR SHRUB
+EXISTING RIGHT-OF-WAY LINE
+EXISTING PROBE LOCATION
+SOILS INFORMATIONLdC
+EXISTING ADJOINER LINE
+LEGENDLgD
+1.THIS SURVEY WAS PERFORMED AND MAPPING PREPARED WITHOUT THE BENEFIT OF A
+TITLE SEARCH.
+2.BOUNDARY AND TOPOGRAPHIC INFORMATION SHOWN ARE BASED ON A FIELD SURVEY
+PERFORMED BY INTEGRATED CONSULTING, COMPLETED IN AUGUST, 2026
+3.PROPERTY LINES SHOWN ARE BASED ON PROPERTY CORNER MARKERS AND OTHER
+EVIDENCE FOUND AND CURRENT DEEDS OF RECORD.
+4.CONTOURS AND ELEVATIONS ARE BASED ON NORTH AMERICAN VERTICAL DATUM OF
+1988 (NAVD 88).   PASDA LIDAR CONTOURS WERE UTILIZED TO DEPICT VERTICAL RELIEF
+IN AREAS OF  DENSE VEGETATION.
+5.BEARINGS ARE BASED ON PENNSYLVANIA STATE PLANE COORDINATES, SOUTH ZONE,
+NORTH AMERICAN DATUM OF 1983 - (NAD83).
+6.UNDERGROUND UTILITIES ARE SHOWN BASED UPON SURFACE INDICATIONS, PRIOR
+PLAN PREPARED BY OTHERS, UTILITY INFORMATION AND RECORDED INFORMATION.  AS
+SUCH, THESE LOCATIONS MUST BE CONSIDERED APPROXIMATE ONLY, AND MUST BE
+FIELD VERIFIED PRIOR TO ANY CONSTRUCTION ACTIVITY ON THIS SITE.  INFORMATION
+GATHERED FOR THIS SITE WAS BASED ON PENNSYLVANIA ONE-CALL MARKINGS
+EVIDENT AT THE TIME OF THE FIELD SURVEY. PA ONE-CALL SERIAL NO. 20262022335 WAS
+ASSIGNED ON JULY 21, 2026.
+7.A PORTION OF THE SUBJECT PROPERTY DESCRIBED AND SHOWN ON THIS SURVEY
+DOES LIE WITHIN THE 0.2 PCT ANNUAL CHANCE FLOOD HAZARD (ZONE X) AS DEFINED BY
+THE FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA) AND SHOWN ON THE FLOOD
+INSURANCE RATE MAP (FIRM) FOR TOWNSHIP OF MONROE, COMMUNITY PANEL NO.
+42041C0264F, EFFECTIVE DATE SEPTEMBER 7, 2023.
+350
+OETEXISTING OVERHEAD ELECTRIC & TELEPHONE
+EXISTING PERC LOCATION
+STEEP SLOPES 15-20%
+STEEP SLOPES >20%
+EXISTING TREE LINE
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+02 - EXISTING CONDITIONS
+10/18/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-FN9NMGO\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0616 ROMANO KUHN ROAD\DWG\SDP\02 - EXISTING CONDITIONS.DWG.02 EXISTING CONDITIONS PLAN.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+NSB
+ZEG
+AS NOTED
+26-0616
+of 03
+10/21/2026
+KUHN ROAD
+PROPOSED SUBDIVISION
+AT
+EXISTING
+CONDITIONS
+PLAN
+02
+SCALE: 1"=
+0'
+50'
+50' 50'25'
+
+Utility Pole
+Utility PoleUtility PoleUtility PoleUtility PoleUtility PoleUtility Pole
+S
+S
+S
+S
+S
+S
+S
+SS
+SS
+SSSSSSSSSS
+S
+S
+540
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OETOET
+OETOET
+OETOET
+OET
+OET
+OET
+OET
+Probe #3
+Probe #2
+Probe #1Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+PercPerc
+Perc
+Perc
+Perc
+Perc
+Perc
+PercPerc
+Perc
+Perc
+Perc
+Perc
+Perc
+PercPerc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Perc Perc
+Perc
+Perc
+Perc
+Perc
+Perc
+Probe #5
+Probe #4
+Probe #6
+Probe #10
+Probe #9
+Probe #7
+Probe #8
+Probe #11
+Probe #12
+Probe #13
+Storm Pipe
+Inv. 518.33 (10" SLCPP)
+Storm Pipe
+Inv. 518.08 (10" SLCPP)
+Steel Pipe (Fnd)
+Steel Pin (Fnd)
+Deciduous Tree
+Gravel Driveway
+Deciduous Tree
+Deciduous Tree
+Nail (Fnd)
+Conc. Mon. (Fnd)
+N/F Michael & Amy Romano
+Tax Parcel No. 22-12-0346-066
+Inst. No. 202606737
+Containing:
+364,677 S.F. ≈ 8.3718 Acres
+N/F Stephen K. & Linda N. Kreiser
+Tax Parcel No. 22-12-0346-006A
+Deed Book 35-P, Page 788
+N/F Wilmer L. & Patricia A. Harris
+Tax Parcel No. 22-12-0346-048
+Deed Book 21-X, Page 825
+Plan Book 67, Page 57
+Fence Post
+Metal Fence Post
+in Stone Pile
+Conc. Mon. (Fnd)
+Stone (Fnd)
+Private Lane
+12' Wide Right-of-Way
+per Deed Book 736, Page 3497
+Conc. Mon. (Fnd)
+N/F United States of America
+Tax Parcel No. 22-12-0348-095EX
+Deed Book 34-S, Page 1130
+N/F United States of America
+Tax Parcel No. 22-12-0348-095EX
+Deed Book 34-S, Page 1130
+N/F United States of America
+Tax Parcel No. 22-12-0346-014EXDeed Book 32-U, Page 424
+Conc. Mon. (Fnd)
+Sign Post
+20' Wide Right-of-Way
+per Deed Book 433, Page 795
+Sign Post
+27' Cartway
+60' Wide
+Right-of-Way
+Sign "No Parking"
+Sign "No Parking"
+Sign "CURVE S"Sign "No Parking"
+Sign "No Parking"Sign "No Parking"
+Sign "No Parking"Sign "Speed Limit 35"
+Sign "No Parking"
+Sign "No Parking"
+Sign "Speed Limit 35"
+535
+540
+545
+550
+555
+560
+565
+570
+575
+530
+540
+550
+540
+540
+530
+520
+520
+520
+530
+550
+560
+560
+570
+516
+518
+524
+534
+538
+542
+534
+536
+544
+548
+552
+556
+556
+554
+576
+572
+526
+528
+540
+530
+548
+550
+554
+560
+564
+570
+574
+580
+534
+538
+540
+550
+546
+560
+556
+Kuhn Road (T651)
+(60' Wide Right-of-Way)
+WOODED AREA
+WOODED AREA
+WOODED AREA
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((((
+((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((
+(
+(
+(
+(
+LOT 2
+87,624 SF
+2.01 ACRES
+LOT 4
+87,624 SF
+2.01 ACRES
+LOT 3
+87,624 SF
+2.01 ACRES
+LOT 1
+101,805 SF
+2.34 ACRES
+N63° 17' 33"E
+316.46
+S27° 16' 17"E
+262.81
+S27° 16' 17"E
+280.55
+S27° 16' 17"E
+278.11
+S27° 16' 17"E
+284.80
+S66° 32' 56"W
+319.78
+N26° 42' 27"W
+266.63
+N26° 42' 27"W
+278.09
+N26° 42' 27"W
+280.54
+N26° 42' 27"W
+404.56
+S86° 01' 51"E
+80.90
+N86° 06' 46"E
+259.07
+N63° 17' 33"E
+313.72
+N63° 17' 33"E
+310.96
+N63° 17' 33"E
+316.46
+N86° 06' 46"E
+259.07
+N63° 17' 33"E
+313.72
+N63° 17' 33"E
+310.96
+35'
+(TYP)
+35'
+(TYP)
+15'(TYP)
+15'(TYP)
+30'(TYP)
+35' FRONT YARD SETBACK LINE (TYP.)
+35' REAR YARD SETBACK LINE (TYP.)
+15' SIDE YARD SETBACK LINE (TYP.)
+PRIMARY
+SYSTEM
+(TYP)
+SEWAGE PERC
+HOLE (TYP)
+SECONDARY
+SYSTEM
+(TYP)
+SEWAGE
+PROBE
+(TYP)
+12'(TYP)
+W
+W
+W W
+100'(TYP)
+APPROX.
+SINGLE FAMILY
+RESIDENCE
+APPROX.
+SINGLE FAMILY
+RESIDENCE
+APPROX.
+SINGLE FAMILY
+RESIDENCEAPPROX. SINGLE FAMILY
+RESIDENCE
+PROPOSED CONCRETE
+MONUMENT  (TYP)
+PROPOSED
+CONCRETE
+MONUMENT)
+EXISTING
+PROPERTY
+CORNER TO
+REMAIN (TYP)
+EXISTING
+PROPERTY
+CORNER TO
+REMAIN (TYP)
+APPROXIMATE
+STORMWATER
+LOCATION
+(TYP)
+APPROXIMATE
+STORMWATER
+LOCATION
+(TYP)
+LOT #1
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (35 MPH)
+239' REQ'D. (W +3.7%)
+350' PROVIDED (W +3.7%)
+265' REQ'D. (E -4.0%)
+>265' PROVIDED (E -4.0%)
+LOT #2
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (35 MPH)
+236' REQ'D. (W +4.0%)
+>236' PROVIDED (W +4.0%)
+265' REQ'D. (E -4.0%)
+>265' PROVIDED (E -4.0%)
+LOT #3
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (35 MPH)
+236' REQ'D. (W +4.0%)
+>236' PROVIDED (W +4.0%)
+265' REQ'D. (E -4.0%)
+>265' PROVIDED (E -4.0%)
+LOT #4
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (35 MPH)
+236' REQ'D. (W +4.0%)
+>236' PROVIDED (W +4.0%)
+265' REQ'D. (E -4.0%)
+>265' PROVIDED (E -4.0%)
+R15'R30'R42'
+R15'
+R15'
+R15'
+12'
+12'12'
+12'
+75' CLEAR SIGHT TRIANGLE (TYP.)
+N86° 06' 46"E
+10.05
+S01° 11' 51"E
+59.42
+N01° 14' 17"W
+56.35
+S28° 00' 12"W
+28.87
+N28° 00' 12"E
+30.27
+N15° 38' 44"W
+51.59
+S15° 38' 44"E
+46.58
+N27° 03' 55"W
+251.12
+S27° 04' 18"E
+249.85
+N33° 08' 48"W
+257.07
+S33° 08' 56"E
+256.57
+N28° 25' 43"W
+278.02
+S28° 25' 43"E
+278.29
+N31° 23' 02"W
+159.48
+S31° 23' 32"E
+159.22
+N27° 29' 01"W
+113.58
+S27° 29' 01"E
+114.97
+S66° 32' 56"W
+10.02
+PROPOSED PROPERTY LINE
+PROPOSED YARD SETBACK LINE
+PROPOSED STANDARD DUTY
+PAVEMENT
+PROPOSED IRON PIN
+PROPERTY CORNER MARKER
+PROPOSED CONCRETE MONUMENT
+PROPERTY CORNER MARKER
+LEGEND
+EXISTING PROPERTY LINE
+EXISTING RIGHT-OF-WAY LINE
+PROPOSED ON-LOT WELL & BUFFERW
+PRIMARY
+SYSTEM
+ON-LOT SEWER PERC AND
+PROBE LOCATIONS
+SEWAGE PERC
+HOLE
+SECONDARY
+SYSTEM
+SEWAGE
+PROBE
+APPROXIMATE
+STORMWATER
+LOCATION
+PROPOSED BUILDING
+PROPOSED STORM/DRAINAGE EASEMENT
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+05 - SUBD PLAN
+10/18/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-FN9NMGO\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0616 ROMANO KUHN ROAD\DWG\SDP\05 - SUBD PLAN.DWG.03 SUBDIVISION PLAN.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+NSB
+ZEG
+AS NOTED
+26-0616
+of 03
+10/21/2026
+KUHN ROAD
+PROPOSED SUBDIVISION
+AT
+SUBDIVISION
+PLAN
+03
+SCALE: 1"=
+0'
+50'
+50' 50'25'

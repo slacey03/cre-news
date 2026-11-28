@@ -1,0 +1,1979 @@
+ 
+ 
+Cumberland County  
+Subdivision and Land Development  
+Review Report 
+Cumberland County Planning Department 
+310 Allen Road, Suite 101 
+Carlisle, PA  17013 
+Telephone:  (717) 240-5362 
+  
+ 
+ 
+ 
+Page 1 of 2 
+ 
+Municipality: Date Received: Date Reviewed: Reviewed By: Plan Number: 
+South Middleton Township 10/21/2026 10/28/2026 SH P26-763 
+Plan Title: 
+New Fieldhouse & Site Improvements South Middleton School District 
+Plan Status: Plan Type: 
+Preliminary/Final Land Development Plan 
+Comments and Recommendations: 
+1. Zoning information, including existing and proposed dimensional requirements, the proposed use 
+and the zoning district should be provided on sheet 2 (zoning article VIII and SLDO 501.b.12). 
+a. The plan should indicate that the project is located within the wellhead protection district 
+(zoning article XI and SLDO 501.b.12). 
+b. The setback lines should be provided on the site plan (SLDO 501.b.27). 
+2. A school is permitted in the residential moderate district by conditional use (zoning 802.5).  The 
+township should determine whether the proposed improvements will require a conditional use 
+hearing. 
+If applicable, the plan should include the hearing date and docket/case number.  Also, any 
+conditions associated with the proposed use should be provided along with proof of compliance 
+(SLDO 501.b.12). 
+3. The plan status (preliminary / final) and type (subdivision / land development) should be provided 
+with the title on the cover sheet (SLDO 501.b.1). 
+4. The index plan (sheet 2) should include a north arrow (SLDO 501.b.3). 
+5. A metes and bounds description of the property should be provided on the plan (SLDO 501.b.10).   
+6. The township should determine whether curbing should be provided with the proposed parking lot 
+improvements (SLDO 708.a). 
+7. Landscaping should be provided in the proposed parking area (SLDO 703.b.2.k). 
+8. Cumberland County strives to create the most accurate public records possible.  The following 
+electronic AutoCAD files (.dwg) are required by the Planning Department prior to or at the time of 
+recording any plan.  Please note that the Planning Department will not sign the plan for recording 
+until this information is emailed to planningreviews@cumberlandcountypa.gov.  Links to online 
+file downloads are acceptable.  Applicants are required to provide the following information: 
+a. Parcel boundaries 
+b. Lot lines 
+
+ 
+ 
+ 
+ 
+ 
+Page 2 of 2 
+ 
+c. Building footprints 
+d. Road rights-of-ways 
+e. Edge of pavement 
+f. Declaration of planned communities/condominiums documents (including amendments) 
+
+C-0.00
+COVER SHEET
+www.eadsgroup.com
+ENGINEERING ARCHITECTURE AND DESIGN SERVICES
+1126 Eighth Avenue, Altoona, PA 16602
+814-944-5035 (phone)
+814-944-4862 (fax)
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-0.00 COVER SHEET n NOTES.dwg, 10/20/2026 2:10:18 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+CERTIFICATION OF OWNERSHIP
+COMMONWEALTH OF PENNSYLVANIA SS:
+COUNTY OF BLAIR
+ON THIS ________________ DAY OF __________________ , 20___, BEFORE
+ME THE UNDERSIGNED OFFICER(S),  PERSONALLY APPEARED, WHO BEING DULY
+SWORN ACCORDING TO LAW, DEPOSE AND SAY THAT HE/SHE IS THE OWNER
+AND/OR EQUITABLE OWNER(S) OF THE PROPERTY SHOWN ON THE PLAN, AND THAT
+THEY ACKNOWLEDGE THE SAME TO BE THEIR ACT AND PLAN, AND DESIRE THE SAME
+TO RECORDED AS SUCH, ACCORDING TO LAW.
+OWNER/EQUIATBLE OWNER: :
+SIGNATURE / PRINTED NAME TITLE
+PROOF OF RECORDING
+NEW FIELDHOUSE & SITE
+IMPROVEMENTS
+SOUTH MIDDLETON SCHOOL DISTRICT
+4 ACADEMY STREET
+BOILING SPRINGS
+SOUTH MIDDLETON TOWNSHIP
+CUMBERLAND COUNTY, PA
+OCTOBER 2026
+OWNERSHIP SWM STATEMENT
+ENGINEERS CERTIFICATIONS
+SOUTH MIDDLETON BOARD OF SUPERVISORS
+CUMBERLAND COUNTY PLANNING COMMISSION
+
+X
+X
+X
+XX
+X
+X
+X
+324
+323
+322
+321
+320
+319
+318
+317
+316
+315
+314
+313
+312
+311
+310
+309
+308
+307
+306
+305
+304
+303
+302
+301
+300
+299
+298
+297
+296
+295
+294
+293
+292
+291
+290
+289
+288
+287
+286
+285
+284
+283
+282
+281
+280
+279
+278
+277
+276
+275
+274
+273
+272
+271
+270
+269
+268
+163
+162
+161
+160
+159
+158
+157
+156
+155
+267
+266
+265
+264
+263
+262
+261
+260
+259
+258
+257
+256
+255
+254
+253
+252
+251
+249
+250
+248
+247
+246
+245
+244
+243
+242
+241
+240
+239
+238
+237
+236
+235
+234
+233
+232
+231
+230
+229
+228
+227
+226
+225
+224
+223
+222
+221
+220
+219
+218
+217
+216
+215
+214
+213
+212
+211
+210
+209
+208
+207
+206
+205
+204
+203
+202
+201
+200
+199
+198
+197
+196
+195
+194
+193
+192
+191
+190
+189
+188
+187
+186
+185
+184
+183
+182
+181
+180
+179
+178
+177
+176
+175
+174
+173
+172
+171
+170
+169
+168
+167
+166
+165
+164
+154
+153
+152
+151
+150
+149
+148
+147
+146
+145
+144
+143
+142
+141
+140
+139
+138
+137
+136
+135
+134
+133
+132
+131
+130
+129
+128
+127
+126
+125
+124
+123
+122
+121
+120
+119
+118
+117
+116
+115
+114
+113
+112
+111
+110
+109
+339
+340
+341
+342
+343
+344
+345
+346
+347
+348
+349
+350
+351
+352
+353
+354
+355
+356
+357
+358325
+326
+327
+328
+329
+330
+331
+332
+333
+334
+335
+336
+108
+107
+106
+105
+104
+103
+102
+101
+100
+338
+337
+X
+X
+X
+ST
+S
+ST
+X
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+U/E
+U/E
+G
+G
+G
+G
+G
+G
+G
+G
+U/E
+W
+W
+W
+W
+W
+U/E
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+X
+X
+X
+WW
+W
+W
+W
+G
+E
+E E E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+C-0.01
+GENERAL NOTES / INDEX
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-0.00 COVER SHEET n NOTES.dwg, 10/20/2026 3:25:10 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+INDEX OF DRAWINGS
+SHEET TITLE
+LIST OF UTILITIES
+PA ONE CALL SYSTEM, INC.
+1-800-242-1776
+PENNSYLVANIA!  CALL 1-800-242-1776
+L
+O
+ST
+NSY NE
+P
+!
+D
+O
+RE Y
+U
+OFEB
+LA L
+P- C IG
+TS
+SLL Y E CNO I A AV N A
+,
+EM
+NI.C
+UNDERGROUND UTILITY LINE PROTECTION ACT
+BEFORE YOU DIG ANYWHERE IN
+1-800-242-1776
+PENNSYLVANIA 1 CALL SERIAL NUMBER:
+DESIGN LEVEL: 20261471202 05/27/2026 PRELIMINARY DESIGN
+NON-MEMBERS SHALL BE
+CONTACTED DIRECTLY PA ACT 187
+(1996) REQUIRES NOTIFICATION BY
+ANY PERSON PREPARING TO
+DISTURB THE EARTH'S SURFACE
+ANYWHERE IN THE
+COMMONWEALTH. PA. ACT 38
+(1991) REQUIRES THREE (3)
+WORKING DAYS NOTICE TO
+UTILITIES BEFORE YOU EXCAVATE,
+DRILL OR BLAST. OSHA 1926.651
+SPECIAL EXCAVATION
+REQUIREMENTS
+CONTRACTOR SHALL COMPLY WITH REQUIREMENTS OF PA ONE CALL ACT
+287 OF 1974 AS AMENDED BY  ACT 187 OF 1986.
+PA ACT 287 OF 1974 AS
+AMENDED BY ACT 187 OF
+1996 73 P.S. & 176 ET. SEQ.
+SITE DATAGENERAL NOTES
+“ ” 
+CABLE PROTECTION SERVICES INC
+PO BOX 4816
+MIDLOTHIAN, VA 23112
+DEBBIE KING
+debbie_king@cables.com
+804-562-3409
+BRIGHTSPEED
+1120 S TRYON ST SUITE 700
+CHARLOTTE, NC 28203
+LOCATE ESCALATIONS PERSONNEL
+relocations@brightspeed.com
+704-314-2499
+SOUTH MIDDLETON TOWNSHIP MUNICIPAL AUTH
+345 LEAR LANE
+PO BOX 8
+BOILING SPRINGS, PA 17007
+JOSHEPINE HALL
+jhall@smtma.net
+717-258-6476 ext 225
+PENNSYLVANIA ELECTRIC CO
+341 WHITE POND DRIVE
+AKRON, OH 44320
+MELLYSSA ADAMS
+madams@firstenergycorp.com
+330-252-4013
+UGI UTILITIES INC
+1301 AIP DR
+MIDDLETOWN, PA 17057
+GEOFFREY FERGUSON
+GFERGUSON@UGI.COM
+610-807-3118
+ 
+SHEET LAYOUT
+SWM NOTES:
+INDEX PLAN
+
+X
+X
+X X X X X X X X X X X X X X X X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X X X X X X X X X X X X X X X X X X X X X
+XXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X X X X X
+X
+X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+ST ST ST ST ST ST ST ST ST ST ST
+STSTSTSTSTSTSTSTST
+ST ST ST ST ST ST ST ST ST ST ST ST ST ST
+ST
+ST
+ST
+ST
+ST
+ST
+ST
+ST
+S S S S S
+ST
+X
+X
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S S S S S S S S S S S
+G
+G
+G
+G
+G
+G
+G
+UE UE UE UE UE UE UE UE UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+WWWWWWWW
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W W W WWWWWWWW
+W W
+W
+W
+W
+W
+W
+W W
+WWW
+UE
+UE
+UE
+UE
+UE
+UE
+UE
+UE UE UE UE UE UE UE UE UE UE UE UE UE UE
+UE
+UE
+ST ST ST ST ST ST ST ST
+X X X X
+X
+X
+XX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+ST
+ST
+ST
+ST
+ST
+ST
+ST ST ST ST ST ST ST ST ST
+ST
+ST
+W
+W
+WW
+W
+W
+W
+W
+W W
+W
+W
+W
+W
+W
+G
+G
+G
+G
+G
+G
+G
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E E
+E
+E
+EE
+E
+E
+E
+E E
+E
+E
+E
+E
+E
+E
+E
+E
+EEEEEEE
+E
+E
+E
+E
+E
+E
+E E
+E
+E
+EEEEEE
+E
+E
+E
+E
+EEE
+E
+E
+EE
+E E E E E E E E E E E E E E E E E E E EEE
+E
+E
+E
+EEEEE
+E
+E
+EE
+E E E E
+EEEEEEEEEEE
+E
+E
+E
+E
+E
+S
+S
+G
+G
+X X
+X
+W
+W
+W
+W
+G
+G
+G
+E
+E
+E
+E
+E
+E
+E
+C-1.00
+EXISTING CONDITIONS / DEMO
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-1.00 EX CONDITIONS n DEMO.dwg, 10/20/2026 1:31:27 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+
+DuA
+X
+X
+X G
+G
+G
+XX
+X
+XXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+DuA
+DuB
+Pe
+NeC
+DuA
+X
+XXXXXXXXXXXX
+X
+X
+X X
+X
+X
+XXXXX
+X
+X
+X X X X X X X X X X X X X X X X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X X X X
+X
+X
+XX
+X
+X
+X
+X
+X
+G
+G
+G
+G
+G
+G
+G
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-2.00 SITE PLAN.dwg, 10/20/2026 3:27:38 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+C-2.00
+SITE PLAN
+
+XX
+X
+XXXXX
+X
+X
+X
+X
+X X
+X
+X
+X
+X
+DuA
+DuB
+Pe
+NeC
+DuA
+X
+XXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+XXXXX
+UE&T UE&T UE&T UE&T UE&T
+UE&T UE&T
+UE&T
+X
+X
+X X X X X X X X X X X X X X X X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X X X X
+X
+X
+XX
+X
+X
+X
+X
+X
+DuA
+X X
+X
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-3.00 GRADING PLAN.dwg, 10/20/2026 3:27:03 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+C-3.00
+GRADING  PLAN
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SSSSS
+SS
+XX
+X
+XXXXX
+X
+X
+X
+X
+X X
+X
+X
+X
+X
+S
+S
+S
+S
+S
+DuA
+DuB
+Pe
+NeC
+DuA
+X
+XXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+XXXXX
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SSSSS
+SS
+U/T
+U/T
+U/T U/T U/T
+E
+UE&T UE&T UE&T UE&T UE&T
+UE&T UE&T
+UE&T
+X
+X
+X X X X X X X X X X X X X X X X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+S S S S S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S S S S S S S S S S S
+G
+G
+G
+G
+G
+G
+G
+WWWWWWWW
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W W W WWWWWWWW
+W W
+W
+W
+W
+W
+W
+W W
+WWW
+X X X X
+X
+X
+XX
+X
+X
+X
+X
+X
+W
+W
+WW
+W
+W
+W
+W
+W W
+W
+W
+W
+W
+W
+G
+G
+G
+G
+G
+G
+G
+EE
+E
+E
+E
+E E
+E
+E
+E
+E
+E
+E
+E
+E
+EEEEEEE
+E
+E
+E
+E
+E
+E
+E E
+E
+E
+EEEEEE
+E
+E
+E
+E
+EEE
+E
+E
+EE
+E E E E E E E E E E E E E E E E E E E EEE
+E
+E
+E
+EEEEE
+E
+E
+EE
+E E E E
+EEEEEEEEEEE
+E
+E
+E
+E
+E
+DuA
+U/T U/T
+S
+S
+G
+G
+X X
+X
+W
+W
+W
+W
+G
+G
+G
+E
+E
+E
+E
+E
+E
+E
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-4.00 SWM UTILITY  PLAN.dwg, 10/20/2026 3:26:30 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+C-4.00
+SWM / UTILITY PLAN
+
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-4.00 SWM UTILITY  PLAN.dwg, 10/20/2026 1:55:37 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+C-4.01
+UTILITY PROFILES
+
+FULL DEPTH PAVEMENT RESTORATION
+NOT TO SCALE
+EXISTING PAVEMENT OVERLAY
+NOT TO SCALE
+DISABLED SYMBOL PAINT STRIPING
+NOT TO SCALE
+HANDICAP PARKING LAYOUT
+NOT TO SCALE
+TYPICAL PARKING LAYOUT
+NOT TO SCALE
+HANDICAP ACCESS SIGN
+NOT TO SCALE
+CONCRETE PAVEMENT, WALKS
+NOT TO SCALE
+ISOLATION / EXPANSION JOINT - TYPICAL
+NOT TO SCALE
+C-5.00
+DETAILS
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-5.00 DETAILS.dwg, 10/20/2026 2:59:20 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+
+PAVING NOTCH OVERLAY TRANSITION TO EXISTING SURFACES
+NOT TO SCALE
+MONOLITHIC CURB AND SIDEWALK
+NOT TO SCALE
+6' CHAINLINK FENCE
+NOT TO SCALE
+FENCE GROUNDING
+NOT TO SCALE
+GATE LATCH
+NOT TO SCALE
+GATE HINGE
+NOT TO SCALE
+C-5.01
+DETAILS
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-5.00 DETAILS.dwg, 10/20/2026 2:59:37 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+
+PRECAST MANHOLE
+4'-0" INSIDE DIAMETER
+MANHOLE STEPS
+MANHOLE FRAME AND COVER
+NOT TO SCALE
+VIEWPORT
+NOT TO SCALE
+6" SERVICE CONNECTION
+NOT TO SCALE
+C-5.02
+DETAILS
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-5.00 DETAILS.dwg, 10/20/2026 2:59:50 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+
+TRENCH BEDDING AND BACKFILL
+STABILIZED AND NONSTABILIZED SURFACES
+NOT TO SCALE
+PIPE ZONE
+NOT TO SCALE
+TYPICAL TRENCH TRENCH RESTORATION
+NONSTABILIZED SURFACES
+NOT TO SCALE
+DOWNSPOUT CONNECTION
+NOT TO SCALE
+INLET BOX - 24" x 24"
+NOT TO SCALE
+RETAINING / CHEEK WALL
+NOT TO SCALE
+C-5.03
+DETAILS
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\C-5.00 DETAILS.dwg, 10/20/2026 3:00:05 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SSSSS
+SS
+XX
+X
+XXXXX
+X
+X
+X
+X
+X X
+X
+X
+X
+X
+S
+S
+S
+S
+S
+DuA
+DuB
+Pe
+NeC
+DuA
+X
+XXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+XXXXX
+LOD
+LOD
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+SSSSS
+SS
+LODLOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LODLOD
+LOD LOD
+LOD
+LOD LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LODLODLODLOD LOD LOD
+LOD
+LOD LOD LOD LOD LOD
+LOD LOD LOD LOD LOD LOD LOD
+LOD LOD LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD LOD LODLODLODLOD
+LOD
+LOD
+LODLOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LODLOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LOD
+LODLODLOD
+LODLODLODLODLODLODLOD
+LODLOD LOD
+LOD
+U/T
+U/T
+U/T U/T U/T
+E
+UE&T UE&T UE&T UE&T UE&T
+UE&T UE&T
+UE&T
+X
+X
+X X X X X X X X X X X X X X X X X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+XXXXXXXXXXXXXX
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+S S S S S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S
+S S S S S S S S S S S
+G
+G
+G
+G
+G
+G
+G
+WWWWWWWW
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W
+W W W WWWWWWWW
+W W
+W
+W
+W
+W
+W
+W W
+WWW
+X X X X
+X
+X
+XX
+X
+X
+X
+X
+X
+W
+W
+WW
+W
+W
+W
+W
+W W
+W
+W
+W
+W
+W
+G
+G
+G
+G
+G
+G
+G
+EE
+E
+E
+E
+E E
+E
+E
+E
+E
+E
+E
+E
+E
+EEEEEEE
+E
+E
+E
+E
+E
+E
+E E
+E
+E
+EEEEEE
+E
+E
+E
+E
+EEE
+E
+E
+EE
+E E E E E E E E E E E E E E E E E E E EEE
+E
+E
+E
+EEEEE
+E
+E
+EE
+E E E E
+EEEEEEEEEEE
+E
+E
+E
+E
+E
+(FS)
+(FS)
+(FS)
+DuA
+LOD LOD LODLODLODLODU/T U/T
+S
+S
+G
+G
+X X
+X
+W
+W
+W
+W
+G
+G
+G
+E
+E
+EE
+E
+E
+E
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\EnS PLANS.dwg, 10/20/2026 3:23:46 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+ES-1
+EROSION AND SEDIMENTATION
+CONTROL PLAN
+LOD
+UYB
+(FS)
+NOTES
+
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\EnS PLANS.dwg, 10/20/2026 3:24:05 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+ES-2
+EROSION AND SEDIMENTATION
+CONTROL NOTES
+STANDARD E&S NOTES
+’
+— — 
+STAGING OF EARTHMOVING ACTIVITIES
+RECYCLING MEASURES
+“ ”
+GENERAL EROSION CONTROL NOTES
+EROSION AND SEDIMENTATION POLLUTION
+CONTROL MAINTENANCE SCHEDULE
+GRADING STANDARDS
+CONSTRUCTION SEQUENCE
+
+Drawing No.
+Scale
+Client No.
+Checked By
+Drawn By
+Project No.
+Date
+AS NOTED
+OCTOBER 2026
+SCS / SMD
+DJB
+120-25-668
+NEW FIELD HOUSE & SITE
+IMPROVEMENTS
+FOR
+SOUTH MIDDLETON SD
+SOUTH MIDDLETON TOWNSHIP,
+CUMBERLAND COUNTY PA
+www.eadsgroup.com
+WITH OFFICES IN:
+PENNSYLVANIA / MARYLAND / WEST VIRGINIA
+phone: 814.944.5035 fax: 814.944.4862
+R:\2588 EI Assoc\25616 S Middleton SD New Fieldhouse_Site Imp\06 CADD\80 Site Dev\EnS PLANS.dwg, 10/20/2026 3:24:21 PM
+Date
+Seal
+No. Sheet Revisions Date
+xx/xx/2026
+2588
+ES-3
+EROSION AND SEDIMENTATION
+CONTROL DETAILS
+’
+’
+COMPOST FILTER SOCK
+NOT TO SCALE
+PUMPED WATER FILTER BAG (ABACT)
+NOT TO SCALE
+EROSION PROTECTION OF
+STOCKPILED MATERIAL
+NOT TO SCALE
+FILTER BAG INLET PROTECTION - TYPE M INLET
+NOT TO SCALE
