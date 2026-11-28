@@ -1,9 +1,17 @@
 """eFACTS check: connect with the operating system's certificate store (verification stays on), read robots.txt,
 list the public search pages, and look for an authorization search that can filter by type (PAG-02), county and date."""
-import re, ssl, requests, truststore
-truststore.inject_into_ssl()
+import re, ssl, socket, subprocess, requests, certifi
+# DEP's server sends its certificate without the intermediate. Fetch the intermediate from the issuer URL (AIA) named in
+# DEP's own certificate and add it to the normal trusted bundle: verification stays fully on.
+pem = ssl.get_server_certificate(("www.ahs.dep.pa.gov", 443))
+open("/tmp/leaf.pem", "w").write(pem)
+txt = subprocess.run(["openssl", "x509", "-in", "/tmp/leaf.pem", "-noout", "-text"], capture_output=True, text=True).stdout
+aia = re.findall(r"CA Issuers - URI:(\S+)", txt); print("AIA", aia, "| issuer:", re.search(r"Issuer: (.*)", txt).group(1)[:120])
+der = requests.get(aia[0], timeout=60).content
+inter = subprocess.run(["openssl", "x509", "-inform", "DER" if not der.startswith(b"-----") else "PEM", "-outform", "PEM"], input=der, capture_output=True).stdout.decode()
+open("/tmp/bundle.pem", "w").write(open(certifi.where()).read() + "\n" + inter)
 UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-S = requests.Session(); S.headers["User-Agent"] = UA
+S = requests.Session(); S.headers["User-Agent"] = UA; S.verify = "/tmp/bundle.pem"
 B = "https://www.ahs.dep.pa.gov"
 for u in [B + "/robots.txt", B + "/eFACTSWeb/", B + "/eFACTSWeb/default.aspx", B + "/eFACTSWeb/criteria_auth.aspx", B + "/eFACTSWeb/searchAuth.aspx"]:
     try:
