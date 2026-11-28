@@ -593,6 +593,9 @@ def parse_entry(source_name, entry):
     except Exception:
         pub_dt = None
 
+    src = entry.get("source") or {}
+    outlet = urlparse(src.get("href", "")).netloc.replace("www.", "") if hasattr(src, "get") else ""
+
     # Domain for display
     domain = ""
     try:
@@ -609,11 +612,46 @@ def parse_entry(source_name, entry):
         "domain": domain,
         "published": pub_dt.isoformat() if pub_dt else None,
         "published_ts": pub_dt.timestamp() if pub_dt else 0,
+        "outlet": outlet,
     }
 
 
-MAX_AGE_DAYS = 365
-MIN_TS = datetime.now(timezone.utc).timestamp() - MAX_AGE_DAYS * 86400
+# Outlets on the BLOX publishing system: their site search returns each article's original publish date
+BLOX_OUTLETS = {"wfmz.com", "lancasteronline.com", "cumberlink.com", "standardspeaker.com", "dailyitem.com"}
+CHECK_DAYS = 45   # only recent Google items need checking (they're the ones that surface as new)
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]+", " ", (t or "").lower()).strip()
+
+
+def fix_google_dates(articles):
+    """Google News sometimes dates an old story by its last update (a 2018 WFMZ article showed as Nov 12, 2026).
+    For recent Google items from BLOX outlets, look the headline up in the outlet's own search feed and use the
+    original date and the real article link."""
+    now_ts = datetime.now(timezone.utc).timestamp()
+    todo = [a for a in articles if a["source"].startswith("Google News") and a.get("outlet") in BLOX_OUTLETS
+            and a["published_ts"] and now_ts - a["published_ts"] < CHECK_DAYS * 86400]
+    fixed = 0
+    for a in todo:
+        headline = re.sub(r"\s+-\s+[^-]+$", "", a["title"])   # drop ' - WFMZ.com'
+        url = f"https://www.{a['outlet']}/search/?f=rss&t=article&l=10&q={quote_plus(headline)}"
+        _, entries, err = fetch_feed(a["outlet"], url)
+        if err:
+            continue
+        for e in entries:
+            if _norm(e.get("title")) != _norm(headline):
+                continue
+            real = parse_entry(a["source"], e)
+            if real["published_ts"] and abs(real["published_ts"] - a["published_ts"]) > 7 * 86400:
+                print(f"  date fix: {headline[:70]}: {a['published'][:10]} -> {real['published'][:10]}")
+                a["published"], a["published_ts"] = real["published"], real["published_ts"]
+                fixed += 1
+            if real["link"]:
+                a["link"] = real["link"]
+            break
+        time.sleep(1)
+    print(f"Checked {len(todo)} recent Google items against outlet dates; corrected {fixed}")
 
 
 def run_scraper(max_workers=8):
@@ -624,8 +662,7 @@ def run_scraper(max_workers=8):
     # Build full task list: direct feeds + google news queries
     tasks = list(RSS_FEEDS)
     for q in GOOGLE_NEWS_QUERIES:
-        # when:1y asks Google News for the past year only (searches otherwise return years-old stories)
-        url = f"https://news.google.com/rss/search?q={quote_plus(q + ' when:1y')}&hl=en-US&gl=US&ceid=US:en"
+        url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=US&ceid=US:en"
         tasks.append((f"Google News: {q[:60]}", url))
 
     print(f"Fetching {len(tasks)} feeds with {max_workers} workers...")
@@ -648,9 +685,6 @@ def run_scraper(max_workers=8):
                 art = parse_entry(name, entry)
                 if not art["title"] or not art["link"]:
                     continue
-                # Drop stale stories: anything published more than MAX_AGE_DAYS ago
-                if art["published_ts"] and art["published_ts"] < MIN_TS:
-                    continue
 
                 geo_hit, topic_score, matched = article_score(art["title"], art["summary"])
 
@@ -668,6 +702,7 @@ def run_scraper(max_workers=8):
 
     # Sort by composite: recency + score
     articles = list(all_articles.values())
+    fix_google_dates(articles)
     now_ts = datetime.now(timezone.utc).timestamp()
 
     def composite(a):
