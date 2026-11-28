@@ -27,6 +27,15 @@ if r.ok:
         name = re.search(r"<Name>(.*?)</Name>", p).group(1)
         vv = re.findall(r"<ValidValue><Label>(.*?)</Label><Value>(.*?)</Value></ValidValue>", p)
         out[name] = vv or out.get(name); print("PARAM2", name, vv[:8], "... total", len(vv))
+    for p in re.findall(r"<ItemParameter>(.*?)</ItemParameter>", r2.text, re.S):
+        if re.search(r"<Name>(P_COUNTY|P_BEGIN_DATE|P_END_DATE)</Name>", p): print("RAW", re.sub(r"\s+", " ", p)[:1500])
+    def vv(name):
+        for p in re.findall(r"<ItemParameter>(.*?)</ItemParameter>", r2.text, re.S):
+            if f"<Name>{name}</Name>" in p:
+                return re.findall(r"<ValidValue>(?:<Label>(.*?)</Label>)?\s*<Value>(.*?)</Value>\s*</ValidValue>", p)
+        return []
+    out["P_COUNTY"], out["P_BEGIN_DATE"], out["P_END_DATE"] = vv("P_COUNTY"), vv("P_BEGIN_DATE"), vv("P_END_DATE")
+    print("COUNTY", out["P_COUNTY"][:6], len(out["P_COUNTY"]), "BEGIN", out["P_BEGIN_DATE"][:3], out["P_BEGIN_DATE"][-3:], "END", out["P_END_DATE"][:3])
     counties = out.get("P_COUNTY") or []
     begins, ends = out.get("P_BEGIN_DATE") or [], out.get("P_END_DATE") or []
     if regions and counties and begins and ends:
