@@ -636,8 +636,20 @@ def fix_google_dates(articles):
     for a in todo:
         headline = re.sub(r"\s+-\s+[^-]+$", "", a["title"])   # drop ' - WFMZ.com'
         url = f"https://www.{a['outlet']}/search/?f=rss&t=article&l=10&q={quote_plus(headline)}"
-        _, entries, err = fetch_feed(a["outlet"], url)
-        if err:
+        entries = None
+        for wait in (0, 20, 60):   # outlets rate-limit their search (HTTP 429): pace and back off
+            time.sleep(wait or 6)
+            try:
+                r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+            except Exception:
+                continue
+            if r.status_code == 200:
+                entries = feedparser.parse(r.content).entries
+                break
+            if r.status_code != 429:
+                break
+        if entries is None:
+            print(f"  date check skipped (outlet search unavailable): {headline[:70]}")
             continue
         for e in entries:
             if _norm(e.get("title")) != _norm(headline):
@@ -650,7 +662,6 @@ def fix_google_dates(articles):
             if real["link"]:
                 a["link"] = real["link"]
             break
-        time.sleep(1)
     print(f"Checked {len(todo)} recent Google items against outlet dates; corrected {fixed}")
 
 
