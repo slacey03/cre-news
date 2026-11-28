@@ -1,0 +1,16 @@
+name: Site screenshots
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm i playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: mkdir -p shots && node tools/site_shot.js shots
+      - name: Publish screenshots to the 'shots' branch
+        run: |
+          cd shots && git init -q && git checkout -q -b shots && git add . && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm shots
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" shots
