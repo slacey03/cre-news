@@ -4,6 +4,7 @@ on:
     - cron: "17 10 * * *"   # daily, ~6:17am Eastern
   workflow_dispatch:
   push:
+    branches: [main]
     paths: ["collectors/**", ".github/workflows/collect-municipal.yml"]
 permissions:
   contents: write

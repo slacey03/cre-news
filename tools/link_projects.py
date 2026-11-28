@@ -94,7 +94,7 @@ REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
-                     "bcpc": ("berks",), "berks-county": ("berks",),
+                     "bcpc": ("berks",), "berks-county": ("berks",), "cumberland-county-reviews": ("cumberland",),
                      # county planning commissions statewide (key: <county>-county)
                      **{f"{c}-county": (c,) for c in ("adams allegheny armstrong beaver bedford blair bradford bucks butler cambria "
                         "cameron carbon centre chester clarion clearfield clinton columbia crawford cumberland dauphin delaware elk erie "
