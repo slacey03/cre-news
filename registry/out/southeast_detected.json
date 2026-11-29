@@ -1,0 +1,2159 @@
+[
+ {
+  "key": "lower-merion-montgomery",
+  "name": "Lower Merion Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.lowermerion.org/"
+  ],
+  "wiki": "Lower Merion Township",
+  "reachable": false,
+  "final_url": "https://www.lowermerion.org",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [
+   "http://www.lowermerion.org/: HTTP 403 (bot protection)",
+   "https://lowermerion.org: HTTP 403 (bot protection)"
+  ]
+ },
+ {
+  "key": "abington-montgomery",
+  "name": "Abington Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "https://www.abingtonpa.gov"
+  ],
+  "wiki": "Abington Township",
+  "reachable": true,
+  "final_url": "https://www.abingtonpa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.abingtonpa.gov/380/Agendas-Minutes"
+   ],
+   "minutes": [
+    "https://www.abingtonpa.gov/380/Agendas-Minutes"
+   ],
+   "meetings": [
+    "https://www.abingtonpa.gov/",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=11&day=30&CID=14,25",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=5&CID=14,25",
+    "https://www.abingtonpa.gov/Calendar.aspx?EID=877"
+   ],
+   "planning": [
+    "https://www.abingtonpa.gov/179/Land-Use"
+   ],
+   "zoning": [
+    "https://www.abingtonpa.gov/621/Code-Zoning"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.abingtonpa.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.abingtonpa.gov/AgendaCenter"
+ },
+ {
+  "key": "cheltenham-montgomery",
+  "name": "Cheltenham Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.cheltenhamtownship.org/"
+  ],
+  "wiki": "Cheltenham Township",
+  "reachable": true,
+  "final_url": "https://www.cheltenhamtownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/channel/ucu3abx9yrqri_uilnlc-0bw"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=3230&catid=26",
+    "https://www.cheltenhamtownship.org/agenda.aspx?id=3230&catid=26"
+   ],
+   "minutes": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=3230&catid=26",
+    "https://www.cheltenhamtownship.org/agenda.aspx?id=3230&catid=26"
+   ],
+   "meetings": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=3024&catid=26",
+    "https://www.cheltenhamtownship.org/calendar.aspx",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101862",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101777",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101629",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101801"
+   ],
+   "planning": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=27304&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=55033&catid=29",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=27304&catid=0",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=55033&catid=0"
+   ],
+   "zoning": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=3145&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=3538&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=29191&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=27240&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=55033&catid=29",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=55077&catid=29"
+   ],
+   "notices": [
+    "https://www.cheltenhamtownship.org/pview.aspx?id=29191&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=27240&catid=26",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=27240&catid=0",
+    "https://www.cheltenhamtownship.org/pview.aspx?id=29191&catid=0",
+    "https://www.cheltenhamtownship.org/newsview.aspx?nid=6689"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas and Minutes",
+   "url": "https://www.cheltenhamtownship.org/agenda.aspx?id=3230&catid=26"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "norristown-montgomery",
+  "name": "Norristown Municipality",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [
+   "http://www.norristown.org/"
+  ],
+  "wiki": "Norristown Municipality",
+  "reachable": true,
+  "final_url": "https://www.norristown.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@norristownpa19401"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://norristown.org/129/Agendas-Minutes"
+   ],
+   "minutes": [
+    "https://norristown.org/129/Agendas-Minutes"
+   ],
+   "meetings": [
+    "https://www.norristown.gov/CivicAlerts.aspx?AID=218",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?CID=14,27,26,35,37,42"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.norristown.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 57,
+   "newest_year": 2019,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.norristown.gov/AgendaCenter"
+ },
+ {
+  "key": "upper-merion-montgomery",
+  "name": "Upper Merion Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.umtownship.org"
+  ],
+  "wiki": "Upper Merion Township",
+  "reachable": false,
+  "final_url": "https://www.umtownship.org",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [
+   "http://www.umtownship.org: HTTP 403 (bot protection)",
+   "https://umtownship.org: HTTP 403 (bot protection)"
+  ]
+ },
+ {
+  "key": "horsham-montgomery",
+  "name": "Horsham Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.horsham.org"
+  ],
+  "wiki": "Horsham Township",
+  "reachable": true,
+  "final_url": "https://www.horsham.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/channel/uchdebqq7mdqwmzgohb45rkg"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.horsham.org/10492/Agendas-and-Meeting-Minutes",
+    "https://www.horsham.org/10531/Minutes-and-Agendas",
+    "https://www.horsham.org/agenda.aspx"
+   ],
+   "minutes": [
+    "https://www.horsham.org/10492/Agendas-and-Meeting-Minutes",
+    "https://www.horsham.org/10531/Minutes-and-Agendas",
+    "https://www.horsham.org/agenda.aspx"
+   ],
+   "meetings": [
+    "https://www.horsham.org/10483/Calendar",
+    "https://www.horsham.org/10492/Agendas-and-Meeting-Minutes",
+    "https://www.horsham.org/10494/meeting-schedule",
+    "https://www.horsham.org/43853/",
+    "https://www.horsham.org/10527/Calendar",
+    "https://www.horsham.org/calendar"
+   ],
+   "planning": [
+    "https://www.horsham.org/10673/planning-commission",
+    "https://www.horsham.org/calendar/83647/planning-commission-canceled"
+   ],
+   "zoning": [
+    "https://www.horsham.org/10677/zoning-hearing-board",
+    "https://www.horsham.org/10751/Zoning-Codes",
+    "https://www.horsham.org/43791/village-zoning-district",
+    "https://www.horsham.org/calendar/83579/zoning-board-meeting",
+    "https://www.horsham.org/document/32099",
+    "https://www.horsham.org/43791/Village-Zoning-District"
+   ],
+   "notices": [
+    "https://www.horsham.org/10677/zoning-hearing-board"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Meeting Minutes",
+   "url": "https://www.horsham.org/agenda.aspx"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "upper-dublin-montgomery",
+  "name": "Upper Dublin Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://upperdublin.net"
+  ],
+  "wiki": "Upper Dublin Township",
+  "reachable": false,
+  "final_url": "https://www.upperdublin.net/",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [
+   "http://upperdublin.net: HTTP 403 (bot protection)",
+   "https://www.upperdublin.net: HTTP 403 (bot protection)"
+  ]
+ },
+ {
+  "key": "lower-providence-montgomery",
+  "name": "Lower Providence Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.lowerprovidence.org"
+  ],
+  "wiki": "Lower Providence Township",
+  "reachable": true,
+  "final_url": "https://www.lowerprovidence.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.lowerprovidence.org/AgendaCenter"
+   ],
+   "minutes": [
+    "https://www.lowerprovidence.org/AgendaCenter"
+   ],
+   "meetings": [
+    "https://www.lowerprovidence.org/CivicAlerts.aspx?AID=51",
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14",
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=14",
+    "https://www.lowerprovidence.org/calendar.aspx?CID=14"
+   ],
+   "zoning": [
+    "https://pa-lowerprovidence.civicplus.com/624/Proposed-Zoning-Ordinance-Rewrite",
+    "https://www.lowerprovidence.org/251/RHD-Proposal"
+   ],
+   "notices": [
+    "https://www.lowerprovidence.org/253/Public-Notices"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.lowerprovidence.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 207,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.lowerprovidence.org/AgendaCenter"
+ },
+ {
+  "key": "montgomery-montgomery",
+  "name": "Montgomery Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.montgomerytwp.org"
+  ],
+  "wiki": "Montgomery Township",
+  "reachable": true,
+  "final_url": "https://www.montgomerytwp.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@montgomerytownship"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.montgomerytwp.org/board-government/agendas-minutes/"
+   ],
+   "minutes": [
+    "https://www.montgomerytwp.org/board-government/agendas-minutes/"
+   ],
+   "meetings": [
+    "https://events.montgomerytwp.org/boards/detail/2026-12-14-1900-Board-of-Supervisors-Meeting2",
+    "https://events.montgomerytwp.org/boards/detail/2026-12-16-1700-Sewer-Authority-Meeting"
+   ],
+   "planning": [
+    "https://www.montgomerytwp.org/departments/planning-zoning-code-enforcement/",
+    "https://www.montgomerytwp.org/departments/planning-and-zoning/applications-guidelines/",
+    "https://www.montgomerytwp.org/departments/planning-and-zoning/land-development/",
+    "https://www.montgomerytwp.org/departments/planning-zoning-code-enforcement/applications-guidelines/"
+   ],
+   "zoning": [
+    "https://www.montgomerytwp.org/departments/planning-zoning-code-enforcement/",
+    "https://www.montgomerytwp.org/departments/planning-and-zoning/applications-guidelines/",
+    "https://www.montgomerytwp.org/departments/planning-and-zoning/land-development/",
+    "https://www.montgomerytwp.org/departments/planning-zoning-code-enforcement/applications-guidelines/"
+   ],
+   "notices": [
+    "https://www.montgomerytwp.org/news/public-notices/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Minutes",
+   "url": "https://www.montgomerytwp.org/board-government/agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 3,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "limerick-montgomery",
+  "name": "Limerick Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.limerickpa.org"
+  ],
+  "wiki": "Limerick Township",
+  "reachable": true,
+  "final_url": "http://www.limerickpa.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@limericktownship1726"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "http://www.limerickpa.org/agendacenter"
+   ],
+   "minutes": [
+    "http://www.limerickpa.org/agendacenter"
+   ],
+   "meetings": [
+    "http://www.limerickpa.org/Calendar.aspx?EID=728",
+    "http://www.limerickpa.org/Calendar.aspx?EID=655",
+    "http://www.limerickpa.org/Calendar.aspx?EID=862",
+    "http://www.limerickpa.org/Calendar.aspx?EID=741",
+    "http://www.limerickpa.org/Calendar.aspx?EID=807",
+    "http://www.limerickpa.org/Calendar.aspx?EID=753"
+   ],
+   "planning": [
+    "http://www.limerickpa.org/Calendar.aspx?EID=753",
+    "http://www.limerickpa.org/153/Planning-Zoning"
+   ],
+   "zoning": [
+    "http://www.limerickpa.org/153/Planning-Zoning"
+   ],
+   "notices": [
+    "http://www.limerickpa.org/433/Public-Hearings",
+    "http://www.limerickpa.org/CivicAlerts.aspx?AID=437"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "http://www.limerickpa.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 152,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "http://www.limerickpa.org/AgendaCenter"
+ },
+ {
+  "key": "upper-providence-montgomery",
+  "name": "Upper Providence Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.uprov-montco.org"
+  ],
+  "wiki": "Upper Providence Township",
+  "reachable": true,
+  "final_url": "https://www.upperprovmcpa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.upperprovmcpa.gov/129/Agendas-Minutes"
+   ],
+   "minutes": [
+    "https://www.upperprovmcpa.gov/129/Agendas-Minutes"
+   ],
+   "meetings": [
+    "https://www.upperprovmcpa.gov/",
+    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=40",
+    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=40",
+    "https://www.upperprovmcpa.gov/calendar.aspx?CID=40",
+    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=32,14,24,34,25",
+    "https://www.upperprovmcpa.gov/calendar.aspx?CID=32,14,24,34,25"
+   ],
+   "planning": [
+    "https://www.upperprovmcpa.gov/176/Planning-Zoning"
+   ],
+   "zoning": [
+    "https://www.upperprovmcpa.gov/176/Planning-Zoning"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.upperprovmcpa.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.upperprovmcpa.gov/AgendaCenter"
+ },
+ {
+  "key": "plymouth-montgomery",
+  "name": "Plymouth Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "http://www.plymouthtownship.org/"
+  ],
+  "wiki": "Plymouth Township",
+  "reachable": true,
+  "final_url": "https://www.plymouthtownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://plymouthtownship.org/government/council/"
+   ],
+   "minutes": [
+    "https://plymouthtownship.org/government/council/"
+   ],
+   "meetings": [
+    "https://www.plymouthtownship.org/videos/2025-meeting-videos/",
+    "https://www.plymouthtownship.org/videos/2025-meeting-videos-2/",
+    "https://www.plymouthtownship.org/videos/2026-reorganization-meeting-videos/",
+    "https://www.plymouthtownship.org/videos/2026-council-special-meeting-videos/",
+    "https://www.plymouthtownship.org/videos/2026-business-meeting-videos/",
+    "https://www.plymouthtownship.org/videos/2025-reorganization-meeting-videos/"
+   ],
+   "planning": [
+    "https://www.plymouthtownship.org/videos/2026-planning-agency-videos/",
+    "https://www.plymouthtownship.org/videos/2025-planning-agency-video/",
+    "https://www.plymouthtownship.org/videos/2024-planning-agency-videos/",
+    "https://www.plymouthtownship.org/videos/2023-planning-agency-meetings/",
+    "https://www.plymouthtownship.org/videos/2022-planning-agency-videos/",
+    "https://www.plymouthtownship.org/videos/2021-planning-agency-videos/"
+   ],
+   "zoning": [
+    "https://www.plymouthtownship.org/departments/zoning-officer/",
+    "https://www.plymouthtownship.org/videos/2026-zoning-hearing-board-videos/",
+    "https://www.plymouthtownship.org/videos/2025-zoning-hearing-board-meetings/",
+    "https://www.plymouthtownship.org/videos/2024-zoning-hearing-board-videos/",
+    "https://www.plymouthtownship.org/videos/2023-zoning-hearing-board-meetings/",
+    "https://www.plymouthtownship.org/videos/2022-zoning-hearing-board-meeting/"
+   ],
+   "notices": [
+    "https://www.plymouthtownship.org/videos/2026-zoning-hearing-board-videos/",
+    "https://www.plymouthtownship.org/videos/2025-zoning-hearing-board-meetings/",
+    "https://www.plymouthtownship.org/videos/2024-zoning-hearing-board-videos/",
+    "https://www.plymouthtownship.org/videos/2023-public-hearing-videos/",
+    "https://www.plymouthtownship.org/videos/2023-zoning-hearing-board-meetings/",
+    "https://www.plymouthtownship.org/videos/2022-public-hearing-and-meeting-videos/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Plymouth Township Council Minutes & Agendas",
+   "url": "https://www.plymouthtownship.org/government/council/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 1,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Site Kit by Google 1.192.0",
+  "credit": "Munission"
+ },
+ {
+  "key": "whitpain-montgomery",
+  "name": "Whitpain Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [
+   "https://www.whitpaintownship.org/"
+  ],
+  "wiki": "Whitpain Township",
+  "reachable": true,
+  "final_url": "https://www.whitpaintownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?CID=14",
+    "https://www.whitpaintownship.org/Calendar.aspx"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.whitpaintownship.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 227,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.whitpaintownship.org/AgendaCenter"
+ },
+ {
+  "key": "lansdale-montgomery",
+  "name": "Lansdale Borough",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [
+   "http://www.lansdale.org"
+  ],
+  "wiki": "Lansdale Borough",
+  "reachable": true,
+  "final_url": "http://www.lansdale.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/channel/ucnsry__alc9muj3_2c0eapq"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "http://pa-lansdaleborough2.civicplus.com/AgendaCenter/Search/?term=&CIDs=all&startDate=&endDate=&dateRange=&dateSelector="
+   ],
+   "minutes": [
+    "http://pa-lansdaleborough2.civicplus.com/AgendaCenter/Search/?term=&CIDs=all&startDate=&endDate=&dateRange=&dateSelector="
+   ],
+   "meetings": [
+    "http://www.lansdale.org/CivicAlerts.aspx?AID=1",
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=24,27,19,26,25,22",
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=24,27,19,26,25,22",
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=5&CID=24,27,19,26,25,22",
+    "http://www.lansdale.org/calendar.aspx",
+    "http://www.lansdale.org/CivicMedia?CID=14"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "http://www.lansdale.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 384,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "http://www.lansdale.org/AgendaCenter"
+ },
+ {
+  "key": "pottstown-montgomery",
+  "name": "Pottstown Borough",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [
+   "http://www.pottstown.org"
+  ],
+  "wiki": "Pottstown Borough",
+  "reachable": true,
+  "final_url": "https://www.pottstown.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.pottstown.org/agendacenter"
+   ],
+   "minutes": [
+    "https://www.pottstown.org/agendacenter"
+   ],
+   "meetings": [
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14",
+    "https://www.pottstown.org/calendar.aspx?CID=14"
+   ],
+   "notices": [
+    "https://www.pottstown.org/CivicAlerts.aspx"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.pottstown.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 230,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.pottstown.org/AgendaCenter"
+ },
+ {
+  "key": "bensalem-bucks",
+  "name": "Bensalem Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "https://www.bensalempa.gov/"
+  ],
+  "wiki": "Bensalem Township",
+  "reachable": true,
+  "final_url": "https://bensalempa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://bensalempa.gov//meeting-agendas-and-minutes/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/council-members/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/counsel/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/zoning-hearing-board/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/planning-commission/"
+   ],
+   "minutes": [
+    "https://bensalempa.gov//meeting-agendas-and-minutes/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/council-members/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/counsel/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/zoning-hearing-board/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/planning-commission/"
+   ],
+   "meetings": [
+    "https://bensalempa.gov//meeting-agendas-and-minutes/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/council-members/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/council/counsel/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/zoning-hearing-board/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/planning-commission/"
+   ],
+   "planning": [
+    "https://bensalempa.gov//departments/building-and-planning/",
+    "https://bensalempa.gov//departments/building-and-planning/applications-inspections-and-requirements/",
+    "https://bensalempa.gov//meeting-agendas-and-minutes/planning-commission/",
+    "https://bensalempa.gov//boards-and-commissions/boards-and-commissions-planning-commission/"
+   ],
+   "zoning": [
+    "https://bensalempa.gov//meeting-agendas-and-minutes/zoning-hearing-board/",
+    "https://bensalempa.gov//boards-and-commissions/boards-and-commissions-zoning-hearing-board/",
+    "https://bensalempa.gov/meeting-agendas-and-minutes/zoning-hearing-board/"
+   ],
+   "notices": [
+    "https://bensalempa.gov//meeting-agendas-and-minutes/zoning-hearing-board/",
+    "https://bensalempa.gov//boards-and-commissions/boards-and-commissions-zoning-hearing-board/",
+    "https://bensalempa.gov/meeting-agendas-and-minutes/zoning-hearing-board/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meetings",
+   "url": "https://bensalempa.gov//meeting-agendas-and-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 1,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "bristol-bucks",
+  "name": "Bristol Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "https://www.bristoltwppa.gov/"
+  ],
+  "wiki": "Bristol Township",
+  "reachable": true,
+  "final_url": "https://www.bristoltwppa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@bristoltownship4817",
+    "youtube.com/@bristoltownship4817/streams"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.bristoltwppa.gov/AgendaCenter"
+   ],
+   "minutes": [
+    "https://www.bristoltwppa.gov/AgendaCenter"
+   ],
+   "meetings": [
+    "https://www.youtube.com/@bristoltownship4817/streams",
+    "https://www.bristoltwppa.gov/",
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=4&CID=39,37,36,38,35,14,34,28,33,30,31",
+    "https://www.bristoltwppa.gov/calendar.aspx?CID=39,37,36,38,35,14,34,28,33,30,31",
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=27,26,24,25,23",
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=27,26,24,25,23"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.bristoltwppa.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 110,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.bristoltwppa.gov/AgendaCenter"
+ },
+ {
+  "key": "middletown-bucks",
+  "name": "Middletown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.middletownbucks.org"
+  ],
+  "wiki": "Middletown Township",
+  "reachable": true,
+  "final_url": "https://middletownbucks.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes"
+   ],
+   "minutes": [
+    "https://middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes"
+   ],
+   "meetings": [
+    "https://middletownbucks.org/Community/News-Events/Calendar",
+    "https://middletownbucks.org/Departments/Building-Zoning/Calendar",
+    "https://middletownbucks.org/Departments/Parks-Recreation/Calendar",
+    "https://middletownbucks.org/Government/Board-of-Supervisors/Meeting-Videos",
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Environmental-Advisory-Council-Meeting",
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Planning-Commission-Meeting"
+   ],
+   "planning": [
+    "https://middletownbucks.org/Businesses/General-Info/Land-Development",
+    "https://middletownbucks.org/Community/Township-Info/Land-Developments",
+    "https://middletownbucks.org/Government/Boards-Commissions/Planning-Commission",
+    "https://www.ecode360.com/13024059",
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Planning-Commission-Meeting"
+   ],
+   "zoning": [
+    "https://middletownbucks.org/BZ",
+    "https://middletownbucks.org/Departments/Building-Zoning/Zoning-Information",
+    "https://middletownbucks.org/Departments/Building-Zoning/Apply-For-a-Permit",
+    "https://middletownbucks.org/Departments/Building-Zoning/Building-Permit-Documents",
+    "https://middletownbucks.org/Departments/Building-Zoning/Building-Regulations",
+    "https://middletownbucks.org/Departments/Building-Zoning/Calendar"
+   ],
+   "notices": [
+    "https://middletownbucks.org/Government/Boards-Commissions/Zoning-Hearing-Board"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Minutes",
+   "url": "https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes"
+  },
+  "doc_page_profile": {
+   "pdf_links": 286,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "no robots.txt",
+  "notes": [
+   "http://www.middletownbucks.org: HTTP 404"
+  ],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "lower-makefield-bucks",
+  "name": "Lower Makefield Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "https://www.lmt.org/"
+  ],
+  "wiki": "Lower Makefield Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "https://www.lmt.org/: ConnectTimeout",
+   "http://www.lmt.org/: ConnectTimeout",
+   "https://lmt.org: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "falls-bucks",
+  "name": "Falls Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.fallstwp.com"
+  ],
+  "wiki": "Falls Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "http://www.fallstwp.com: ConnectTimeout",
+   "https://fallstwp.com: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "northampton-bucks",
+  "name": "Northampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.northamptontownship.com"
+  ],
+  "wiki": "Northampton Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "http://www.northamptontownship.com: ConnectTimeout",
+   "https://northamptontownship.com: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "warminster-bucks",
+  "name": "Warminster Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.warminstertownship.org"
+  ],
+  "wiki": "Warminster Township",
+  "reachable": true,
+  "final_url": "https://warminstertownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://warminstertownship.org/meeting-minutes-and-agendas/"
+   ],
+   "minutes": [
+    "https://warminstertownship.org/meeting-minutes-and-agendas/"
+   ],
+   "meetings": [
+    "https://warminstertownship.org/meeting-minutes-and-agendas/",
+    "https://warminstertownship.org/calendar-of-events/",
+    "https://warminstertownship.org/meeting-rooms/",
+    "https://warminstertownship.org/calendar",
+    "https://warminstertownship.org/cancelled-planning-commission-meeting-8/",
+    "https://www.google.com/calendar/event?eid=MnJqamxkajlmOWcxbHZnNjFhN28zaGk2cmxfMjAyNjEyMDRUMDAwMDAwWiBjYWxlbmRhckB3YXJtaW5zdGVycGEub3Jn&ctz=America/New_York"
+   ],
+   "planning": [
+    "https://warminstertownship.org/cancelled-planning-commission-meeting-8/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Minutes & Agendas",
+   "url": "https://warminstertownship.org/meeting-minutes-and-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "NuCitrus"
+ },
+ {
+  "key": "warrington-bucks",
+  "name": "Warrington Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://warringtontownship.org"
+  ],
+  "wiki": "Warrington Township",
+  "reachable": true,
+  "final_url": "http://warringtontownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "Revize"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "http://warringtontownship.org/local_government/agendas_minutes.php",
+    "https://warringtontwppa.documents-on-demand.com/"
+   ],
+   "minutes": [
+    "http://warringtontownship.org/local_government/agendas_minutes.php",
+    "https://warringtontwppa.documents-on-demand.com/"
+   ],
+   "meetings": [
+    "http://warringtontownship.org/board_meeting_video.php",
+    "http://warringtontownship.org/news_detail_T5_R189.php",
+    "http://warringtontownship.org/./calendar.php"
+   ],
+   "planning": [
+    "http://warringtontownship.org/departments/planning_development_zoning/index.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/planning_commission.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/planning_zoning.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/proposed_subdivision.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/storm_water_management.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/upcoming_zoning_hearing_board_applications.php"
+   ],
+   "zoning": [
+    "https://www.ecode360.com/WA0807",
+    "http://warringtontownship.org/departments/planning_development_zoning/index.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/planning_commission.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/planning_zoning.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/proposed_subdivision.php",
+    "http://warringtontownship.org/departments/planning_development_zoning/storm_water_management.php"
+   ],
+   "notices": [
+    "http://warringtontownship.org/departments/planning_development_zoning/upcoming_zoning_hearing_board_applications.php",
+    "http://warringtontownship.org/local_government/advisory_boards/zoning_hearing_board.php",
+    "http://warringtontownship.org/news_detail_T5_R302.php",
+    "http://warringtontownship.org/news_detail_T5_R244.php"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas Minutes",
+   "url": "http://warringtontownship.org/local_government/agendas_minutes.php"
+  },
+  "doc_page_profile": {
+   "pdf_links": 4,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": "revize.  Government Website Experts"
+ },
+ {
+  "key": "doylestown-bucks",
+  "name": "Doylestown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.doylestownpa.org"
+  ],
+  "wiki": "Doylestown Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "http://www.doylestownpa.org: ConnectTimeout",
+   "https://doylestownpa.org: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "newtown-bucks",
+  "name": "Newtown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "https://newtownpa.gov/"
+  ],
+  "wiki": "Newtown Township",
+  "reachable": true,
+  "final_url": "https://newtownpa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress",
+   "Drupal",
+   "Joomla"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/"
+   ],
+   "minutes": [
+    "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/"
+   ],
+   "meetings": [
+    "https://newtownpa.gov/newtown-township-calendar-of-events-and-meetings-2/",
+    "https://www.youtube.com/channel/UCgo8xrJoU7OVWK6vtKhg0mg/featured"
+   ],
+   "planning": [
+    "https://newtownpa.gov/boards-and-committees/planning-commission/",
+    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/",
+    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/township-building-permits-related-forms/"
+   ],
+   "zoning": [
+    "https://newtownpa.gov/community/zoning-map/",
+    "https://newtownpa.gov/boards-and-committees/zoning-hearing-board/",
+    "https://ecode360.com/NE3758",
+    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/",
+    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/township-building-permits-related-forms/",
+    "https://newtownpa.gov/uncategorized/zhb-vacancy-notice-2/"
+   ],
+   "notices": [
+    "https://newtownpa.gov/boards-and-committees/zoning-hearing-board/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Minutes & Agendas",
+   "url": "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.0.9",
+  "credit": ""
+ },
+ {
+  "key": "buckingham-bucks",
+  "name": "Buckingham Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.buckinghampa.org"
+  ],
+  "wiki": "Buckingham Township",
+  "reachable": true,
+  "final_url": "https://www.buckinghampa.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.buckinghampa.org/AgendaCenter"
+   ],
+   "minutes": [
+    "https://www.buckinghampa.org/AgendaCenter"
+   ],
+   "meetings": [
+    "https://www.buckinghampa.org/calendar.aspx?CID=23",
+    "https://www.buckinghampa.org/",
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=11&day=30&CID=14",
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=14",
+    "https://www.buckinghampa.org/Calendar.aspx?EID=795"
+   ],
+   "zoning": [
+    "https://www.buckinghampa.org/179/Building-Zoning"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.buckinghampa.org/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 145,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.buckinghampa.org/AgendaCenter"
+ },
+ {
+  "key": "hilltown-bucks",
+  "name": "Hilltown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.hilltown.org"
+  ],
+  "wiki": "Hilltown Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "http://www.hilltown.org: ConnectTimeout",
+   "https://hilltown.org: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "lower-southampton-bucks",
+  "name": "Lower Southampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "http://www.lowersouthamptontownship.org"
+  ],
+  "wiki": "Lower Southampton Township",
+  "reachable": true,
+  "final_url": "https://lowersouthamptontownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://lowersouthamptontownship.org/agendas-minutes/"
+   ],
+   "minutes": [
+    "https://lowersouthamptontownship.org/agendas-minutes/"
+   ],
+   "meetings": [
+    "https://lowersouthamptontownship.org/november-18-2026-board-of-supervisors-meeting-video/",
+    "https://lowersouthamptontownship.org/board-of-supervisors-meeting-information-november-18-2026/",
+    "https://lowersouthamptontownship.org/november-4-2026-board-of-supervisors-meeting-video/",
+    "https://lowersouthamptontownship.org/october-28-2026-board-of-supervisors-meeting-video/",
+    "https://lowersouthamptontownship.org/board-of-supervisors-meeting-information-october-28-2026/",
+    "https://lowersouthamptontownship.org/"
+   ],
+   "planning": [
+    "https://lowersouthamptontownship.org/events/planning-commission-24/"
+   ],
+   "zoning": [
+    "https://lowersouthamptontownship.org/license-and-inspection/",
+    "https://lowersouthamptontownship.org/zoning-district-map/",
+    "https://lowersouthamptontownship.org/zoning-hearing-board-2/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-23/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-26/",
+    "https://lowersouthamptontownship.org/notices/legal-notice-adoption-of-ordinance-no-619-repealing-the-zoning-ordinance-zoning-map-and-adopting-a-new-ordinance-zoning-map/"
+   ],
+   "notices": [
+    "https://lowersouthamptontownship.org/zoning-hearing-board-2/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-23/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-26/",
+    "https://lowersouthamptontownship.org/notices/legal-notice-adoption-of-ordinance-no-619-repealing-the-zoning-ordinance-zoning-map-and-adopting-a-new-ordinance-zoning-map/",
+    "https://lowersouthamptontownship.org/notice-category/public-notice/",
+    "https://lowersouthamptontownship.org/notices/legal-notice-amended-parking-ordinance/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas and Minutes",
+   "url": "https://lowersouthamptontownship.org/agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "All in One SEO (AIOSEO) 5.0.1.1",
+  "credit": ""
+ },
+ {
+  "key": "upper-southampton-bucks",
+  "name": "Upper Southampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [
+   "https://www.ustwp.org/"
+  ],
+  "wiki": "Upper Southampton Township",
+  "reachable": false,
+  "final_url": null,
+  "status": null,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "",
+  "notes": [
+   "https://www.ustwp.org/: ConnectTimeout",
+   "http://www.ustwp.org/: ConnectTimeout",
+   "https://ustwp.org: ConnectTimeout"
+  ]
+ },
+ {
+  "key": "york-city-york",
+  "name": "City of York",
+  "county": "York",
+  "type": "city",
+  "urls": [
+   "http://www.yorkcity.org/"
+  ],
+  "wiki": "York",
+  "reachable": true,
+  "final_url": "https://www.yorkcity.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/c/whiterosecommunitytv"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.yorkcity.org/government/city-council/agendas/"
+   ],
+   "meetings": [
+    "https://www.yorkcity.org/calendar/",
+    "https://www.yorkcity.org/events/",
+    "https://www.youtube.com/watch?v=NKIExh6yxa8",
+    "https://www.youtube.com/watch?v=CfM3D_f8jpA",
+    "https://www.youtube.com/watch?v=CSMLauxdcKI",
+    "https://www.youtube.com/watch?v=QH_weXMpVZs"
+   ],
+   "planning": [
+    "https://www.yorkcity.org/decd/bureau-of-planning-and-zoning/"
+   ],
+   "zoning": [
+    "https://www.yorkcity.org/decd/bureau-of-planning-and-zoning/",
+    "https://www.youtube.com/watch?v=NKIExh6yxa8"
+   ],
+   "notices": [
+    "https://www.youtube.com/watch?v=NKIExh6yxa8"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Council Agendas",
+   "url": "https://www.yorkcity.org/government/city-council/agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 539,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Site Kit by Google 1.190.0",
+  "credit": ""
+ },
+ {
+  "key": "york-york",
+  "name": "York Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "http://www.yorktownship.com/"
+  ],
+  "wiki": "York Township",
+  "reachable": true,
+  "final_url": "http://www.yorktownship.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "springettsbury-york",
+  "name": "Springettsbury Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "http://www.springettsbury.com"
+  ],
+  "wiki": "Springettsbury Township",
+  "reachable": true,
+  "final_url": "https://springettsbury.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus",
+   "WordPress"
+  ],
+  "vendors": {
+   "NovusAgenda": [
+    "springettsbury.novusagenda.com"
+   ],
+   "Granicus (meetings)": [
+    "springettsbury.granicus.com"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://springettsbury.com/publicviewingaccess/",
+    "https://springettsbury.novusagenda.com/AgendaPublic/",
+    "https://springettsbury.com/township-document-archives/"
+   ],
+   "minutes": [
+    "https://springettsbury.com/township-document-archives/"
+   ],
+   "meetings": [
+    "https://springettsbury.com/wp-content/uploads/2025/12/2026-Filing-Deadline-and-Meeting-Schedule.pdf",
+    "https://springettsbury.com/meeting-video-archives/",
+    "https://springettsbury.com/wp-content/uploads/2025/05/2025_0519-Public-Open-House-Web-small.pdf",
+    "https://springettsbury.com/calendar-events/list/?shortcode=42cf1b8c",
+    "https://springettsbury.com/calendar-events/month/?shortcode=42cf1b8c",
+    "https://springettsbury.com/calendar-events/today/?shortcode=42cf1b8c"
+   ],
+   "planning": [
+    "https://springettsbury.com/construction/community-development/land-development-plans/",
+    "https://ecode360.com/5175442",
+    "https://springettsbury.com/construction/community-development/subdivision-process/",
+    "https://springettsbury.com/wp-content/uploads/2025/04/Camp-Security-Master-Planning-Project-Combined.pdf",
+    "https://springettsbury.com/series/planning-commission-meeting-2/",
+    "https://springettsbury.com/calendar-event/planning-commission-meeting-3-11/"
+   ],
+   "zoning": [
+    "https://springettsbury.com/wp-content/uploads/2024/12/ZoningMap.pdf",
+    "https://springettsbury.com/construction/community-development/zoning/",
+    "https://springettsbury.com/series/zoning-hearing-board/",
+    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-10/",
+    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-14/",
+    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-11/"
+   ],
+   "notices": [
+    "https://springettsbury.com/construction/community-development/legal-notices-and-bid-postings/",
+    "https://springettsbury.com/series/zoning-hearing-board/",
+    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-10/",
+    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-14/",
+    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-11/",
+    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-15/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Board of Supervisors Agenda Public Viewing Access",
+   "url": "https://springettsbury.com/publicviewingaccess/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 17,
+   "newest_year": 2025,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "EMPOWERED CREATIVE CAREERS PRIVACY POLICY"
+ },
+ {
+  "key": "spring-garden-york",
+  "name": "Spring Garden Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "http://www.springgardentwp.org/"
+  ],
+  "wiki": "Spring Garden Township",
+  "reachable": true,
+  "final_url": "http://www.springgardentwp.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.springgardentwp.org/meeting-minutes/",
+    "http://www.springgardentwp.org/meeting-minutes/"
+   ],
+   "minutes": [
+    "https://www.springgardentwp.org/meeting-minutes/",
+    "http://www.springgardentwp.org/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://www.springgardentwp.org/meeting-minutes/",
+    "https://www.springgardentwp.org/wp-content/uploads/2026-Spring-Garden-Township-Calendar.pdf",
+    "http://www.springgardentwp.org/meeting-minutes/",
+    "http://www.springgardentwp.org/calendar/"
+   ],
+   "planning": [
+    "https://www.springgardentwp.org/planning-commission/",
+    "https://www.springgardentwp.org/planning-zoning/",
+    "http://www.springgardentwp.org/wp-content/uploads/Res2023-1-SubDiv-Submission.pdf",
+    "http://www.springgardentwp.org/York%20County%20Planning%20Commission"
+   ],
+   "zoning": [
+    "https://www.springgardentwp.org/zoning-hearing-board/",
+    "https://www.springgardentwp.org/planning-zoning/",
+    "https://www.springgardentwp.org/building-permits/",
+    "http://www.springgardentwp.org/",
+    "https://ecode360.com/SP2461"
+   ],
+   "notices": [
+    "https://www.springgardentwp.org/zoning-hearing-board/",
+    "http://www.springgardentwp.org/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Minutes & Agendas",
+   "url": "https://www.springgardentwp.org/meeting-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Double Dog Communications"
+ },
+ {
+  "key": "west-manchester-york",
+  "name": "West Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "http://www.westmanchestertownship.com/"
+  ],
+  "wiki": "West Manchester Township",
+  "reachable": true,
+  "final_url": "https://westmanchestertownship.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://westmanchestertownship.com/public-notice-zoning-hearing-board-meeting-november-24-2026-2/",
+    "https://westmanchestertownship.com/wp-content/uploads/2026-PUBLIC-MEETING-SCHEDULE-UPDATE.pdf"
+   ],
+   "planning": [
+    "https://westmanchestertownship.com/boards-committees/planning-commission/",
+    "https://westmanchestertownship.com/upcoming-subdivision-land-development-plan-timelines/"
+   ],
+   "zoning": [
+    "https://westmanchestertownship.com/boards-committees/zoning-hearing-board/",
+    "https://westmanchestertownship.com/departments/zoning-codes/",
+    "https://westmanchestertownship.com/public-notice-zoning-hearing-board-meeting-november-24-2026-2/"
+   ],
+   "notices": [
+    "https://westmanchestertownship.com/boards-committees/zoning-hearing-board/",
+    "https://westmanchestertownship.com/category/legal-notices/",
+    "https://westmanchestertownship.com/public-notice-zoning-hearing-board-meeting-november-24-2026-2/"
+   ]
+  },
+  "doc_page": {
+   "kind": "planning",
+   "text": "Planning Commission",
+   "url": "https://westmanchestertownship.com/boards-committees/planning-commission/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 85,
+   "newest_year": 2027,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Double Dog Communications"
+ },
+ {
+  "key": "manchester-york",
+  "name": "Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://manchesterborough.gov/"
+  ],
+  "wiki": "Manchester Township",
+  "reachable": true,
+  "final_url": "https://manchesterborough.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://manchesterborough.gov/documents/meeting-minutes-agendas/",
+    "https://manchesterborough.gov/document/council-agenda-november-9th-2026/"
+   ],
+   "minutes": [
+    "https://manchesterborough.gov/documents/meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://manchesterborough.gov/calendar/",
+    "https://manchesterborough.gov/calendar/upcoming-events/",
+    "https://manchesterborough.gov/documents/meeting-minutes-agendas/",
+    "https://manchesterborough.gov/news/2026/11/dec-02-2026-special-public-meeting-announcement/",
+    "https://manchesterborough.gov/events/borough-council-meeting/?occurrence=2026-11-09"
+   ],
+   "zoning": [
+    "https://manchesterborough.gov/wp-content/uploads/2025/08/ManchesterBoro_2025_05_28_landscape.pdf"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Minutes & Agendas",
+   "url": "https://manchesterborough.gov/documents/meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 131,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Elementor 4.4.2; features: additional_custom_breakpoints; se",
+  "credit": ""
+ },
+ {
+  "key": "dover-york",
+  "name": "Dover Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://www.dovertownship.org/"
+  ],
+  "wiki": "Dover Township",
+  "reachable": true,
+  "final_url": "https://www.dovertownship.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.dovertownship.org/home/government/agendas-minutes/?agendas_year="
+   ],
+   "minutes": [
+    "https://www.dovertownship.org/home/government/agendas-minutes/?agendas_year="
+   ],
+   "meetings": [
+    "https://www.dovertownship.org/home/government/township-meetings-calendar/"
+   ],
+   "planning": [
+    "https://www.dovertownship.org/home/departments/parks-recreation/recreation-planning/",
+    "https://www.dovertownship.org/home/departments/planning-development/",
+    "https://www.dovertownship.org/home/departments/planning-development/planning/",
+    "https://www.dovertownship.org/home/departments/planning-development/zoning-land-use/",
+    "https://www.dovertownship.org/home/departments/planning-development/building-permits/",
+    "https://www.dovertownship.org/home/departments/planning-development/blight-management-code-enforcement/"
+   ],
+   "zoning": [
+    "https://www.dovertownship.org/home/departments/planning-development/zoning-land-use/"
+   ],
+   "notices": [
+    "https://www.dovertownship.org/home/government/public-notices/",
+    "https://www.dovertownship.org/government/public-notices/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Minutes",
+   "url": "https://www.dovertownship.org/home/government/agendas-minutes/?agendas_year="
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "windsor-york",
+  "name": "Windsor Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://www.windsortwp.com/"
+  ],
+  "wiki": "Windsor Township",
+  "reachable": true,
+  "final_url": "https://windsortwp.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://windsortwp.com/agendameeting-minutes/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/planning-commission-meeting-minutes-agenda/",
+    "https://windsortwp.com/zoning-hearing-board-agenda/"
+   ],
+   "minutes": [
+    "https://windsortwp.com/agendameeting-minutes/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/planning-commission-meeting-minutes-agenda/"
+   ],
+   "meetings": [
+    "https://windsortwp.com/agendameeting-minutes/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
+    "https://windsortwp.com/planning-commission-meeting-minutes-agenda/"
+   ],
+   "planning": [
+    "https://windsortwp.com/planning-commission-meeting-minutes-agenda/"
+   ],
+   "zoning": [
+    "https://windsortwp.com/zoning-hearing-board-agenda/",
+    "https://windsortwp.com/zoning-permits/"
+   ],
+   "notices": [
+    "https://windsortwp.com/zoning-hearing-board-agenda/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda/Meeting Minutes",
+   "url": "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 171,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Double Dog Communications"
+ },
+ {
+  "key": "hanover-york",
+  "name": "Hanover Borough",
+  "county": "York",
+  "type": "borough",
+  "urls": [
+   "https://hanoverboroughpa.gov/"
+  ],
+  "wiki": "Hanover Borough",
+  "reachable": true,
+  "final_url": "https://hanoverboroughpa.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://hanoverboroughpa.gov/AgendaCenter"
+   ],
+   "minutes": [
+    "https://hanoverboroughpa.gov/AgendaCenter"
+   ],
+   "meetings": [
+    "https://hanoverboroughpa.gov/CivicAlerts.aspx?AID=635",
+    "https://hanoverboroughpa.gov/calendar.aspx?CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=11&day=28&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://hanoverboroughpa.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 453,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://hanoverboroughpa.gov/AgendaCenter"
+ },
+ {
+  "key": "penn-york",
+  "name": "Penn Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "http://www.penntwp.com/"
+  ],
+  "wiki": "Penn Township",
+  "reachable": true,
+  "final_url": "https://penntwp.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress",
+   "GoDaddy Builder"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://penntwp.com/directory/meeting-agendas/"
+   ],
+   "minutes": [
+    "https://penntwp.com/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://penntwp.com/events-calendar/",
+    "https://penntwp.com/directory/meeting-agendas/",
+    "https://penntwp.com/meeting-times/",
+    "https://penntwp.com/meeting-minutes/",
+    "https://penntwp.com/event/finance-health-sanitation-committee-meetings-12/",
+    "https://penntwp.com/event/planning-commission-meeting-22/"
+   ],
+   "planning": [
+    "https://penntwp.com/commissions/planning-commission/",
+    "https://penntwp.com/event/planning-commission-meeting-22/"
+   ],
+   "zoning": [
+    "https://penntwp.com/directory/boards/zoning-hearing-board/",
+    "https://penntwp.com/directory/departments/zoning/",
+    "https://penntwp.com/wp-content/uploads/2026/08/ZHB-candidate-application.pdf"
+   ],
+   "notices": [
+    "https://penntwp.com/directory/boards/zoning-hearing-board/",
+    "https://penntwp.com/legal-notices-bid-postings/",
+    "https://penntwp.com/wp-content/uploads/2026/08/ZHB-candidate-application.pdf"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas",
+   "url": "https://penntwp.com/directory/meeting-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 123,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "Why Not Website Builder"
+ },
+ {
+  "key": "newberry-york",
+  "name": "Newberry Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://newberrytwp.com/"
+  ],
+  "wiki": "Newberry Township",
+  "reachable": true,
+  "final_url": "https://newberrytwp.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "GoDaddy Builder"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/2026%20Township%20Calendar%20Edit%20Version-108aa9a.pdf"
+   ],
+   "planning": [
+    "https://newberrytwp.com/land-development",
+    "https://newberrytwp.com/planning-commission",
+    "https://newberrytwp.com/planning-commis-archives"
+   ],
+   "zoning": [
+    "https://newberrytwp.com/",
+    "https://newberrytwp.com/zoning-public-hearing-1"
+   ],
+   "notices": [
+    "https://newberrytwp.com/zoning-public-hearing-1",
+    "https://newberrytwp.com/public-hearing-archives"
+   ]
+  },
+  "doc_page": {
+   "kind": "planning",
+   "text": "Land Development",
+   "url": "https://newberrytwp.com/land-development"
+  },
+  "doc_page_profile": {
+   "pdf_links": 3,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Starfield Technologies; Go Daddy Website Builder 8.0.0000",
+  "credit": ""
+ },
+ {
+  "key": "conewago-york",
+  "name": "Conewago Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://www.conewagotwp.com/"
+  ],
+  "wiki": "Conewago Township",
+  "reachable": true,
+  "final_url": "https://www.conewagotwp.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@officialconewagotownshipyorkco"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.conewagotwp.com/agendas-minutes/",
+    "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Agenda-August-20-2026.pdf",
+    "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Agenda-July-23-2026.pdf"
+   ],
+   "minutes": [
+    "https://www.conewagotwp.com/agendas-minutes/"
+   ],
+   "meetings": [
+    "https://www.conewagotwp.com/agendas-minutes/",
+    "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Agenda-August-20-2026.pdf",
+    "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Agenda-July-23-2026.pdf",
+    "https://www.conewagotwp.com/wp-content/uploads/Special-Meeting-Presentation-07.23.2026.pdf",
+    "https://files.dep.state.pa.us/PublicParticipation/Citizens%20Advisory%20Council/CACPortalFiles/Meetings/2025_01/PUC_Presentation_Data_Centers_DEP-CAC.pdf"
+   ],
+   "planning": [
+    "https://www.conewagotwp.com/planning-commission/"
+   ],
+   "zoning": [
+    "https://www.conewagotwp.com/zoning/",
+    "https://www.conewagotwp.com/wp-content/uploads/Ordinance-2026-03-Data-Center-Zoning-Overlay-District.pdf"
+   ],
+   "notices": [
+    "https://www.conewagotwp.com/zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas/Minutes",
+   "url": "https://www.conewagotwp.com/agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 62,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "Double Dog Communications"
+ },
+ {
+  "key": "east-manchester-york",
+  "name": "East Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [
+   "https://emanchestertwp.com/"
+  ],
+  "wiki": "East Manchester Township",
+  "reachable": true,
+  "final_url": "https://emanchestertwp.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@eastmanchestertownship/streams"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://emanchestertwp.com/boards-and-committees/"
+   ],
+   "minutes": [
+    "https://emanchestertwp.com/boards-and-committees/"
+   ],
+   "meetings": [
+    "https://emanchestertwp.com/boards-and-committees/",
+    "https://emanchestertwp.com/boards-and-committees/meetings-archive/",
+    "https://emanchestertwp.com/board-of-supervisor-meetings-quick-links/",
+    "https://www.youtube.com/@EastManchesterTownship/streams",
+    "https://emanchestertwp.com/township-calendar/",
+    "http://emanchestertwp.com/wp-content/uploads/2026/02/EastManchesterTwp2026.pdf"
+   ],
+   "planning": [
+    "https://emanchestertwp.com/boards-and-committees/planning-commission/",
+    "https://emanchestertwp.com/boards-and-committees/comprehensive-planning/"
+   ],
+   "zoning": [
+    "https://emanchestertwp.com/boards-and-committees/zoning-hearing-board/",
+    "https://emanchestertwp.com/musser-farm-proposed-rezoning-public-hearing-november-10-2026-6pm-township-building/",
+    "http://emanchestertwp.com/wp-content/uploads/2026/10/EMT-Notice-for-Kinsley-Musser-Rezoning-Ord.-2026-6-Newspaper.pdf",
+    "http://emanchestertwp.com/wp-content/uploads/2026/10/9_29_2026_MUSSER-FARM_REVISED-REZONING-MAP.pdf",
+    "https://emanchestertwp.com/tag/rezoning/",
+    "https://emanchestertwp.com/overview-of-data-centers-rezoning-public-comments/"
+   ],
+   "notices": [
+    "https://emanchestertwp.com/boards-and-committees/zoning-hearing-board/",
+    "https://emanchestertwp.com/musser-farm-proposed-rezoning-public-hearing-november-10-2026-6pm-township-building/",
+    "http://emanchestertwp.com/wp-content/uploads/2026/10/Spam-Notice.pdf",
+    "https://emanchestertwp.com/public-notice-neycsa-sewer-line-smoke-testing/",
+    "https://emanchestertwp.com/tag/public-hearing/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meetings/Agendas/Minutes",
+   "url": "https://emanchestertwp.com/boards-and-committees/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 1,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Webflare"
+ }
+]

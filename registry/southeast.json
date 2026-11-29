@@ -4,7 +4,9 @@
   "name": "Lower Merion Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.lowermerion.org/"
+  ],
   "wiki": "Lower Merion Township"
  },
  {
@@ -12,7 +14,9 @@
   "name": "Abington Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.abingtonpa.gov"
+  ],
   "wiki": "Abington Township"
  },
  {
@@ -20,7 +24,9 @@
   "name": "Cheltenham Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.cheltenhamtownship.org/"
+  ],
   "wiki": "Cheltenham Township"
  },
  {
@@ -28,7 +34,9 @@
   "name": "Norristown Municipality",
   "county": "Montgomery",
   "type": "borough",
-  "urls": [],
+  "urls": [
+   "http://www.norristown.org/"
+  ],
   "wiki": "Norristown Municipality"
  },
  {
@@ -36,7 +44,9 @@
   "name": "Upper Merion Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.umtownship.org"
+  ],
   "wiki": "Upper Merion Township"
  },
  {
@@ -44,7 +54,9 @@
   "name": "Horsham Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.horsham.org"
+  ],
   "wiki": "Horsham Township"
  },
  {
@@ -52,7 +64,9 @@
   "name": "Upper Dublin Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://upperdublin.net"
+  ],
   "wiki": "Upper Dublin Township"
  },
  {
@@ -60,7 +74,9 @@
   "name": "Lower Providence Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.lowerprovidence.org"
+  ],
   "wiki": "Lower Providence Township"
  },
  {
@@ -68,7 +84,9 @@
   "name": "Montgomery Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.montgomerytwp.org"
+  ],
   "wiki": "Montgomery Township"
  },
  {
@@ -76,7 +94,9 @@
   "name": "Limerick Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.limerickpa.org"
+  ],
   "wiki": "Limerick Township"
  },
  {
@@ -84,7 +104,9 @@
   "name": "Upper Providence Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.uprov-montco.org"
+  ],
   "wiki": "Upper Providence Township"
  },
  {
@@ -92,7 +114,9 @@
   "name": "Plymouth Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.plymouthtownship.org/"
+  ],
   "wiki": "Plymouth Township"
  },
  {
@@ -100,7 +124,9 @@
   "name": "Whitpain Township",
   "county": "Montgomery",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.whitpaintownship.org/"
+  ],
   "wiki": "Whitpain Township"
  },
  {
@@ -108,7 +134,9 @@
   "name": "Lansdale Borough",
   "county": "Montgomery",
   "type": "borough",
-  "urls": [],
+  "urls": [
+   "http://www.lansdale.org"
+  ],
   "wiki": "Lansdale Borough"
  },
  {
@@ -116,7 +144,9 @@
   "name": "Pottstown Borough",
   "county": "Montgomery",
   "type": "borough",
-  "urls": [],
+  "urls": [
+   "http://www.pottstown.org"
+  ],
   "wiki": "Pottstown Borough"
  },
  {
@@ -124,7 +154,9 @@
   "name": "Bensalem Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.bensalempa.gov/"
+  ],
   "wiki": "Bensalem Township"
  },
  {
@@ -132,7 +164,9 @@
   "name": "Bristol Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.bristoltwppa.gov/"
+  ],
   "wiki": "Bristol Township"
  },
  {
@@ -140,7 +174,9 @@
   "name": "Middletown Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.middletownbucks.org"
+  ],
   "wiki": "Middletown Township"
  },
  {
@@ -148,7 +184,9 @@
   "name": "Lower Makefield Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.lmt.org/"
+  ],
   "wiki": "Lower Makefield Township"
  },
  {
@@ -156,7 +194,9 @@
   "name": "Falls Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.fallstwp.com"
+  ],
   "wiki": "Falls Township"
  },
  {
@@ -164,7 +204,9 @@
   "name": "Northampton Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.northamptontownship.com"
+  ],
   "wiki": "Northampton Township"
  },
  {
@@ -172,7 +214,9 @@
   "name": "Warminster Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.warminstertownship.org"
+  ],
   "wiki": "Warminster Township"
  },
  {
@@ -180,7 +224,9 @@
   "name": "Warrington Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://warringtontownship.org"
+  ],
   "wiki": "Warrington Township"
  },
  {
@@ -188,7 +234,9 @@
   "name": "Doylestown Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.doylestownpa.org"
+  ],
   "wiki": "Doylestown Township"
  },
  {
@@ -196,7 +244,9 @@
   "name": "Newtown Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://newtownpa.gov/"
+  ],
   "wiki": "Newtown Township"
  },
  {
@@ -204,7 +254,9 @@
   "name": "Buckingham Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.buckinghampa.org"
+  ],
   "wiki": "Buckingham Township"
  },
  {
@@ -212,7 +264,9 @@
   "name": "Hilltown Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.hilltown.org"
+  ],
   "wiki": "Hilltown Township"
  },
  {
@@ -220,7 +274,9 @@
   "name": "Lower Southampton Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.lowersouthamptontownship.org"
+  ],
   "wiki": "Lower Southampton Township"
  },
  {
@@ -228,7 +284,9 @@
   "name": "Upper Southampton Township",
   "county": "Bucks",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.ustwp.org/"
+  ],
   "wiki": "Upper Southampton Township"
  },
  {
@@ -236,7 +294,9 @@
   "name": "City of York",
   "county": "York",
   "type": "city",
-  "urls": [],
+  "urls": [
+   "http://www.yorkcity.org/"
+  ],
   "wiki": "York"
  },
  {
@@ -244,7 +304,9 @@
   "name": "York Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.yorktownship.com/"
+  ],
   "wiki": "York Township"
  },
  {
@@ -252,7 +314,9 @@
   "name": "Springettsbury Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.springettsbury.com"
+  ],
   "wiki": "Springettsbury Township"
  },
  {
@@ -260,7 +324,9 @@
   "name": "Spring Garden Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.springgardentwp.org/"
+  ],
   "wiki": "Spring Garden Township"
  },
  {
@@ -268,7 +334,9 @@
   "name": "West Manchester Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.westmanchestertownship.com/"
+  ],
   "wiki": "West Manchester Township"
  },
  {
@@ -276,7 +344,9 @@
   "name": "Manchester Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://manchesterborough.gov/"
+  ],
   "wiki": "Manchester Township"
  },
  {
@@ -284,7 +354,9 @@
   "name": "Dover Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.dovertownship.org/"
+  ],
   "wiki": "Dover Township"
  },
  {
@@ -292,7 +364,9 @@
   "name": "Windsor Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.windsortwp.com/"
+  ],
   "wiki": "Windsor Township"
  },
  {
@@ -300,7 +374,9 @@
   "name": "Hanover Borough",
   "county": "York",
   "type": "borough",
-  "urls": [],
+  "urls": [
+   "https://hanoverboroughpa.gov/"
+  ],
   "wiki": "Hanover Borough"
  },
  {
@@ -308,7 +384,9 @@
   "name": "Penn Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "http://www.penntwp.com/"
+  ],
   "wiki": "Penn Township"
  },
  {
@@ -324,7 +402,9 @@
   "name": "Newberry Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://newberrytwp.com/"
+  ],
   "wiki": "Newberry Township"
  },
  {
@@ -332,7 +412,9 @@
   "name": "Conewago Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://www.conewagotwp.com/"
+  ],
   "wiki": "Conewago Township"
  },
  {
@@ -340,7 +422,9 @@
   "name": "East Manchester Township",
   "county": "York",
   "type": "township",
-  "urls": [],
+  "urls": [
+   "https://emanchestertwp.com/"
+  ],
   "wiki": "East Manchester Township"
  }
 ]
