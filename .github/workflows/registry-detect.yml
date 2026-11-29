@@ -4,7 +4,7 @@ on:
     inputs:
       region: { default: "berks" }
   push:
-    paths: ["registry/detect.py", "registry/berks.json"]
+    paths: ["registry/detect.py", "registry/berks.json", "registry/southeast.json"]
 permissions:
   contents: write
 jobs:
@@ -16,10 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests beautifulsoup4
-      - run: python registry/detect.py ${{ inputs.region || 'berks' }}
+      - run: python registry/detect.py ${{ inputs.region || 'southeast' }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add registry/out
+          git add registry/out registry/*.json
           git commit -m "Registry detection results $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

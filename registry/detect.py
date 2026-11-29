@@ -222,10 +222,46 @@ def summarize(d):
     }
 
 
+def wiki_site(m):
+    """Official website from the town's English Wikipedia infobox, trying the usual article titles."""
+    from urllib.parse import quote
+    base = re.sub(r"\s+(Township|Borough|Municipality|City)$", "", m["name"].replace("City of ", ""))
+    full = m.get("wiki") or m["name"]
+    tries = [f"{full}, {m['county']} County, Pennsylvania", f"{full}, Pennsylvania", f"{base}, Pennsylvania"]
+    for t in tries:
+        try:
+            r = requests.get("https://en.wikipedia.org/wiki/" + quote(t.replace(" ", "_")), headers={"User-Agent": UA}, timeout=30)
+        except Exception:
+            continue
+        time.sleep(1)
+        if r.status_code != 200 or f"{m['county']} County" not in r.text:
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        for row in soup.select("table.infobox tr"):
+            th = row.find("th")
+            if th and "website" in th.get_text(" ", strip=True).lower():
+                a = row.find("a", href=True)
+                if a and a["href"].startswith("http"):
+                    return a["href"]
+        a = soup.select_one("span.official-website a[href^=http]")
+        if a:
+            return a["href"]
+    return None
+
+
 if __name__ == "__main__":
     import sys
     region = sys.argv[1] if len(sys.argv) > 1 else "lehigh_valley"   # registry/<region>.json
-    munis = [m for m in json.load(open(os.path.join(HERE, f"{region}.json"))) if m.get("urls")]
+    allm = json.load(open(os.path.join(HERE, f"{region}.json")))
+    missing = [m for m in allm if not m.get("urls")]
+    if missing:   # towns listed without a website: take the official site from the town's Wikipedia infobox
+        for m in missing:
+            site = wiki_site(m)
+            print(f"  wiki {m['key']}: {site}")
+            if site:
+                m["urls"] = [site]
+        json.dump([{k: v for k, v in m.items()} for m in allm], open(os.path.join(HERE, f"{region}.json"), "w"), indent=1)
+    munis = [m for m in allm if m.get("urls")]
     with ThreadPoolExecutor(max_workers=8) as ex:  # different sites in parallel; each site is paced
         results = list(ex.map(detect, munis))
     os.makedirs(os.path.join(HERE, "out"), exist_ok=True)

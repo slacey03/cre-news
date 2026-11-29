@@ -1,0 +1,346 @@
+[
+ {
+  "key": "lower-merion-montgomery",
+  "name": "Lower Merion Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Lower Merion Township"
+ },
+ {
+  "key": "abington-montgomery",
+  "name": "Abington Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Abington Township"
+ },
+ {
+  "key": "cheltenham-montgomery",
+  "name": "Cheltenham Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Cheltenham Township"
+ },
+ {
+  "key": "norristown-montgomery",
+  "name": "Norristown Municipality",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [],
+  "wiki": "Norristown Municipality"
+ },
+ {
+  "key": "upper-merion-montgomery",
+  "name": "Upper Merion Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Upper Merion Township"
+ },
+ {
+  "key": "horsham-montgomery",
+  "name": "Horsham Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Horsham Township"
+ },
+ {
+  "key": "upper-dublin-montgomery",
+  "name": "Upper Dublin Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Upper Dublin Township"
+ },
+ {
+  "key": "lower-providence-montgomery",
+  "name": "Lower Providence Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Lower Providence Township"
+ },
+ {
+  "key": "montgomery-montgomery",
+  "name": "Montgomery Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Montgomery Township"
+ },
+ {
+  "key": "limerick-montgomery",
+  "name": "Limerick Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Limerick Township"
+ },
+ {
+  "key": "upper-providence-montgomery",
+  "name": "Upper Providence Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Upper Providence Township"
+ },
+ {
+  "key": "plymouth-montgomery",
+  "name": "Plymouth Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Plymouth Township"
+ },
+ {
+  "key": "whitpain-montgomery",
+  "name": "Whitpain Township",
+  "county": "Montgomery",
+  "type": "township",
+  "urls": [],
+  "wiki": "Whitpain Township"
+ },
+ {
+  "key": "lansdale-montgomery",
+  "name": "Lansdale Borough",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [],
+  "wiki": "Lansdale Borough"
+ },
+ {
+  "key": "pottstown-montgomery",
+  "name": "Pottstown Borough",
+  "county": "Montgomery",
+  "type": "borough",
+  "urls": [],
+  "wiki": "Pottstown Borough"
+ },
+ {
+  "key": "bensalem-bucks",
+  "name": "Bensalem Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Bensalem Township"
+ },
+ {
+  "key": "bristol-bucks",
+  "name": "Bristol Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Bristol Township"
+ },
+ {
+  "key": "middletown-bucks",
+  "name": "Middletown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Middletown Township"
+ },
+ {
+  "key": "lower-makefield-bucks",
+  "name": "Lower Makefield Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Lower Makefield Township"
+ },
+ {
+  "key": "falls-bucks",
+  "name": "Falls Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Falls Township"
+ },
+ {
+  "key": "northampton-bucks",
+  "name": "Northampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Northampton Township"
+ },
+ {
+  "key": "warminster-bucks",
+  "name": "Warminster Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Warminster Township"
+ },
+ {
+  "key": "warrington-bucks",
+  "name": "Warrington Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Warrington Township"
+ },
+ {
+  "key": "doylestown-bucks",
+  "name": "Doylestown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Doylestown Township"
+ },
+ {
+  "key": "newtown-bucks",
+  "name": "Newtown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Newtown Township"
+ },
+ {
+  "key": "buckingham-bucks",
+  "name": "Buckingham Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Buckingham Township"
+ },
+ {
+  "key": "hilltown-bucks",
+  "name": "Hilltown Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Hilltown Township"
+ },
+ {
+  "key": "lower-southampton-bucks",
+  "name": "Lower Southampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Lower Southampton Township"
+ },
+ {
+  "key": "upper-southampton-bucks",
+  "name": "Upper Southampton Township",
+  "county": "Bucks",
+  "type": "township",
+  "urls": [],
+  "wiki": "Upper Southampton Township"
+ },
+ {
+  "key": "york-city-york",
+  "name": "City of York",
+  "county": "York",
+  "type": "city",
+  "urls": [],
+  "wiki": "York"
+ },
+ {
+  "key": "york-york",
+  "name": "York Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "York Township"
+ },
+ {
+  "key": "springettsbury-york",
+  "name": "Springettsbury Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Springettsbury Township"
+ },
+ {
+  "key": "spring-garden-york",
+  "name": "Spring Garden Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Spring Garden Township"
+ },
+ {
+  "key": "west-manchester-york",
+  "name": "West Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "West Manchester Township"
+ },
+ {
+  "key": "manchester-york",
+  "name": "Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Manchester Township"
+ },
+ {
+  "key": "dover-york",
+  "name": "Dover Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Dover Township"
+ },
+ {
+  "key": "windsor-york",
+  "name": "Windsor Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Windsor Township"
+ },
+ {
+  "key": "hanover-york",
+  "name": "Hanover Borough",
+  "county": "York",
+  "type": "borough",
+  "urls": [],
+  "wiki": "Hanover Borough"
+ },
+ {
+  "key": "penn-york",
+  "name": "Penn Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Penn Township"
+ },
+ {
+  "key": "fairview-york",
+  "name": "Fairview Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Fairview Township"
+ },
+ {
+  "key": "newberry-york",
+  "name": "Newberry Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Newberry Township"
+ },
+ {
+  "key": "conewago-york",
+  "name": "Conewago Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "Conewago Township"
+ },
+ {
+  "key": "east-manchester-york",
+  "name": "East Manchester Township",
+  "county": "York",
+  "type": "township",
+  "urls": [],
+  "wiki": "East Manchester Township"
+ }
+]

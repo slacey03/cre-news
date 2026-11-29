@@ -90,7 +90,7 @@ def name_key(name):
     return k
 
 
-REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json")]
+REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json")]
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
@@ -330,6 +330,8 @@ def statewide_key(text, county):
     name = base.title() + (f" {kind.title()}" if kind and kind != "city" else "")
     if kind == "city":
         name = f"City of {base.title()}"
+    if kind == "city" and slug(base) == slug(county):   # York City vs York Township
+        return f"{slug(base)}-city-{slug(county)}", name
     return f"{slug(base)}-{slug(county)}", name
 
 
