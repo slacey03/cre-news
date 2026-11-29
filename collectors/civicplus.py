@@ -37,6 +37,18 @@ MUNICIPALITIES = [
     {"key": "south-heidelberg-berks", "name": "South Heidelberg Township", "county": "Berks", "base": "https://www.shtwp.org"},
     {"key": "womelsdorf-berks", "name": "Womelsdorf Borough", "county": "Berks", "base": "https://www.womelsdorfborough.org"},
     {"key": "wyomissing-berks", "name": "Wyomissing Borough", "county": "Berks", "base": "https://wyomissingboro.org"},
+    # Montgomery, Bucks, York: largest towns on CivicPlus
+    {"key": "abington-montgomery", "name": "Abington Township", "county": "Montgomery", "base": "https://www.abingtonpa.gov"},
+    {"key": "norristown-montgomery", "name": "Norristown Municipality", "county": "Montgomery", "base": "https://www.norristown.gov"},
+    {"key": "lower-providence-montgomery", "name": "Lower Providence Township", "county": "Montgomery", "base": "https://www.lowerprovidence.org"},
+    {"key": "limerick-montgomery", "name": "Limerick Township", "county": "Montgomery", "base": "https://www.limerickpa.org"},
+    {"key": "upper-providence-montgomery", "name": "Upper Providence Township", "county": "Montgomery", "base": "https://www.upperprovmcpa.gov"},
+    {"key": "whitpain-montgomery", "name": "Whitpain Township", "county": "Montgomery", "base": "https://www.whitpaintownship.org"},
+    {"key": "lansdale-montgomery", "name": "Lansdale Borough", "county": "Montgomery", "base": "https://www.lansdale.org"},
+    {"key": "pottstown-montgomery", "name": "Pottstown Borough", "county": "Montgomery", "base": "https://www.pottstown.org"},
+    {"key": "bristol-bucks", "name": "Bristol Township", "county": "Bucks", "base": "https://www.bristoltwppa.gov"},
+    {"key": "buckingham-bucks", "name": "Buckingham Township", "county": "Bucks", "base": "https://www.buckinghampa.org"},
+    {"key": "hanover-york", "name": "Hanover Borough", "county": "York", "base": "https://hanoverboroughpa.gov"},
     # County planning commissions (statewide): only the planning board, projects filed under the town they're in
     {"key": "lancaster-county", "name": "Lancaster County Planning", "county": "Lancaster", "base": "https://lancastercountyplanning.org", "boards": r"^planning commission"},
     {"key": "cumberland-county", "name": "Cumberland County Planning", "county": "Cumberland", "base": "https://www.cumberlandcountypa.gov", "boards": r"^planning commission"},
