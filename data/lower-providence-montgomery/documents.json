@@ -329,6 +329,21 @@
   "title": "Zoning Hearing Board Agenda",
   "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Agenda/_11242026-221"
  },
+ "agenda_12032026-225": {
+  "board": "Board of Supervisors",
+  "chars": 3762,
+  "collected_at": "2026-11-30T23:29:57+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12032026-225",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "Lower Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Meeting Agenda",
+  "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Agenda/_12032026-225"
+ },
  "minutes_06182026-185": {
   "board": "Board of Supervisors",
   "chars": 10738,

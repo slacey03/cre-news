@@ -1,4 +1,19 @@
 {
+ "agenda_01052027-520": {
+  "board": "Planning Commission",
+  "chars": 0,
+  "collected_at": "2026-11-30T23:29:03+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_01052027-520",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "SUBMISSION DEADLINE 12/22/2026",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_01052027-520"
+ },
  "agenda_05262026-498": {
   "board": "Board of Supervisors",
   "chars": 4033,

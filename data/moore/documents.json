@@ -17,6 +17,24 @@
   "text": "Board of Supervisors",
   "url": "https://mooretownship.org/agendas/bosagenda.pdf"
  },
+ "agenda_governing-body_2026-12-01_e57ae3efdb": {
+  "board": "Governing Body",
+  "chars": 1868,
+  "collected_at": "2026-11-30T23:35:50+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Moore Township",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 2,
+  "rolling": true,
+  "sha256": "e57ae3efdbd034e48943c4fd0481cc10e744fd2f54cffba71f780b2dbe0c065b",
+  "source_page": "https://mooretownship.org/",
+  "text": "Board of Supervisors",
+  "url": "https://mooretownship.org/agendas/bosagenda.pdf"
+ },
  "agenda_planning-commission_2026-09-28_5c0e1f7335": {
   "board": "Planning Commission",
   "chars": 1785,

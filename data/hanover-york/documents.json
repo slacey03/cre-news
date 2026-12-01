@@ -314,6 +314,21 @@
   "title": "Regular meeting of the Borough of Hanover Council",
   "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Agenda/_11242026-1024"
  },
+ "agenda_12022026-1025": {
+  "board": "4b Planning Commission",
+  "chars": 3148,
+  "collected_at": "2026-11-30T23:34:34+00:00",
+  "county": "York",
+  "doc_id": "agenda_12022026-1025",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "Hanover Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Regular meeting of the Borough of Hanover Planning Commission",
+  "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Agenda/_12022026-1025"
+ },
  "minutes_05272026-933": {
   "board": "1 Hanover Borough Council",
   "chars": 18215,
