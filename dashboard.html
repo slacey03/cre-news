@@ -495,7 +495,7 @@ async function loadData(session) {
 
 function matches(r) {
   if (!member) return true;
-  const q = document.getElementById('search').value.trim().toLowerCase();
+  const q = normText(document.getElementById('search').value);
   const town = document.getElementById('township').value;
   if (document.getElementById('hide-minor').checked && ['residential minor', 'property maintenance'].includes(r.category)) return false;
   if (town !== 'all' && r.municipality !== town) return false;
@@ -503,8 +503,8 @@ function matches(r) {
   if (unpinnedOnly && r.lat != null) return false;
   if (activeFilter !== 'all' && !GROUPS[activeFilter].includes(r.category)) return false;
   if (q) {
-    const hay = [r.name, r.address, r.parcel, r.applicant, r.owner, r.municipality, r.use, r.request, r.zoning, r.category, (r.plan_numbers || []).join(' '), (r.news || []).map(n => n.headline).join(' ')].join(' ').toLowerCase();
-    if (!searchHit(hay, q)) return false;
+    const hay = [r.name, r.address, r.parcel, r.applicant, r.owner, r.municipality, r.use, r.request, r.zoning, r.category, (r.plan_numbers || []).join(' '), (r.news || []).map(n => n.headline).join(' ')].join(' ');
+    if (!searchHit(normText(hay), q)) return false;
   }
   return true;
 }
@@ -516,7 +516,7 @@ const QSR_BRANDS = ["wawa", "sheetz", "mcdonald", "chick-fil-a", "chick fil a", 
 const SYNONYMS = [
   [/^(qsr|quick[\s-]*serv\w*|fast[\s-]*food)$/, () => [/fast[\s-]*food|quick[\s-]*serv|\bqsr\b|drive[\s-]*(thru|through)/, ...QSR_BRANDS]],
   [/^drive[\s-]*(thru|through|in)?$/, () => [/drive[\s-]*(thru|through)|drive[\s-]*up window|pick[\s-]*up window/]],
-  [/^(c[\s-]*store|convenience( store)?|gas station|fuel)$/, () => [/convenience|c-store|fuel|gas station|gasoline|wawa|sheetz|turkey hill|royal farms|rutter|quick ?chek|7-eleven|weis gas|giant gas/]],
+  [/^(c[\s-]*store|convenience( store)?|gas station|fuel)$/, () => [/convenience|c[\s-]*store|fuel|gas station|gasoline|wawa|sheetz|turkey hill|royal farms|rutter|quick ?chek|7[\s-]*eleven|weis gas|giant gas/]],
   [/^(mob|medical office( building)?)$/, () => [/medical office|\bmob\b|urgent care|outpatient|clinic|physician|dental office/]],
   [/^(self[\s-]*storage|mini[\s-]*storage|storage)$/, () => [/self[\s-]*storage|mini[\s-]*storage|storage units?|storage facility/]],
   [/^(warehouse|industrial|logistics|distribution)$/, () => [/warehouse|logistics|distribution|industrial|flex space|fulfillment/]],
@@ -524,9 +524,14 @@ const SYNONYMS = [
   [/^(car ?wash)$/, () => [/car[\s-]*wash|auto wash|express wash/]],
   [/^(data ?center)$/, () => [/data[\s-]*cent(er|re)|server farm|hyperscale/]],
 ];
+// Lowercase, drop apostrophes (phones type a curly ’), and turn other punctuation into spaces:
+// "Raising Cane’s" = "raising canes", "Chick-fil-A" = "chick fil a"
+function normText(s) {
+  return (s || '').toLowerCase().replace(/[’‘'`´]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+}
 function searchHit(hay, q) {
   for (const [rx, terms] of SYNONYMS)
-    if (rx.test(q)) return terms().some(t => typeof t === 'string' ? hay.includes(t) : t.test(hay));
+    if (rx.test(q)) return terms().some(t => typeof t === 'string' ? hay.includes(normText(t)) : t.test(hay));
   return hay.includes(q);
 }
 
