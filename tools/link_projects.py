@@ -17,7 +17,8 @@ DIRECTIONS = {"n": "n", "north": "n", "s": "s", "south": "s", "e": "e", "east": 
 NAME_NOISE = set("""the a an of and for at on in to plan plans preliminary final prelim sketch amended revised land development
     subdivision lot line adjustment minor major waiver waivers request requests review variance variances special exception
     conditional use appeal hearing application app update status rfp project proposed proposal approval approve
-    extension time sidewalk curb postponement llc inc co corp lp company""".split())
+    extension time sidewalk curb postponement llc inc co corp lp company resubmission resubmittal resubmitted tentative prd
+    public agreement agreements bond release performance financial security escrow modification modifications""".split())
 GENERIC_NAMES = {"zoning ordinance amendment", "ordinance amendment", "zoning amendment", "saldo amendment", "comprehensive plan",
                  "zoning text amendment", "text amendment", "ordinance", "budget"}
 CATEGORY_FIX = {"zoning text amendment": "zoning text or map amendment"}
@@ -82,7 +83,10 @@ def addr_keys(address, name=None):
 
 
 def name_key(name):
-    t = re.sub(r"[^a-z0-9 ]", " ", (name or "").lower())
+    t = re.sub(r"[’‘'`]", "", (name or "").lower())          # "Raising Cane's" = "Raising Canes"
+    t = re.sub(r"#\s*[a-z]{0,3}[\d][\w-]*|\b[a-z]{0,3}\d+[-/]\d+\b", " ", t)   # case numbers: #C1290, CU #26-08, 2026-14
+    t = re.sub(r"\([^)]*\)", " ", t)                        # parentheticals: (Preliminary), (Tentative Plan PRD)
+    t = re.sub(r"[^a-z0-9 ]", " ", t)
     toks = [w for w in t.split() if w not in NAME_NOISE and not re.fullmatch(r"(phase|ph)?", w)]
     k = " ".join(toks)
     if len(k) < 5 or k in GENERIC_NAMES or not re.search(r"[a-z]{3}", k):
@@ -151,6 +155,54 @@ def muni_resolver():
     return resolve, {m["key"]: m for m in reg}
 
 
+# Chains and national tenants: mentions of the same brand in one town are one project (unless their addresses differ)
+BRANDS = ["wawa", "sheetz", "mcdonald", "chick fil a", "chickfila", "starbucks", "dunkin", "taco bell", "wendys", "burger king", "popeyes",
+          "chipotle", "panera", "dutch bros", "7 brew", "7brew", "seven brew", "raising cane", "checkers", "arbys", "kfc", "five guys",
+          "jersey mike", "wingstop", "zaxby", "culvers", "white castle", "qdoba", "crumbl", "scooters coffee", "tim hortons",
+          "turkey hill", "royal farms", "rutters", "quickchek", "quick chek", "7 eleven", "walmart", "target store", "aldi", "lidl", "giant food",
+          "weis markets", "wegmans", "home depot", "lowes", "costco", "sams club", "bjs wholesale", "tractor supply", "dollar general",
+          "family dollar", "dollar tree", "autozone", "advance auto", "cvs", "rite aid", "walgreens", "planet fitness", "amazon",
+          "aspen dental", "take 5", "tommys express", "mister car wash", "chase bank", "wells fargo", "td bank", "pnc bank"]
+
+
+def brand_of(*texts):
+    t = re.sub(r"[’‘'`]", "", " ".join(x or "" for x in texts).lower())
+    t = " " + re.sub(r"[^a-z0-9]+", " ", t) + " "
+    for b in BRANDS:
+        if f" {b}" in t:
+            return b.replace("chickfila", "chick fil a").replace("7brew", "7 brew").replace("seven brew", "7 brew").replace("quickchek", "quick chek")
+    return None
+
+
+PROJECT_STATUS = ["active", "approved", "denied", "withdrawn", "stalled", "extension requested", "no recent update"]
+ZONING_CATS = ("zoning text or map amendment", "zoning text amendment")
+
+
+def status_of(stage, outcome, category, last_seen, today, direct=True):
+    """Where a project stands: a board decision when there is one, otherwise how recently it was heard."""
+    o = (outcome or "").lower()
+    if stage == "withdrawn" or re.match(r"\s*(application |plan |request )?withdrawn", o):
+        return "withdrawn"
+    if stage == "decision denied" or re.match(r"\s*(denied|disapproved|rejected)", o):
+        return "denied"
+    if stage in ("plan approved", "decision granted", "recorded", "state permit issued") or \
+            (stage in ("final plan", "ordinance/rezoning") and re.match(r"\s*(approved|adopted|enacted|granted)", o)):
+        return "approved"
+    from datetime import date
+    try:
+        quiet = (today - date.fromisoformat(str(last_seen)[:10])).days
+    except Exception:
+        quiet = 0
+    if quiet > 365:
+        if category in ZONING_CATS or stage == "ordinance/rezoning":
+            return "no recent update"      # ordinances don't 'die' the way projects do
+        # 'stalled' needs the town's own records: a county review is a one-time look, so silence there means nothing
+        return "stalled" if direct else "no recent update"
+    if stage == "extension/time request":
+        return "extension requested"
+    return "active"
+
+
 class UF:
     def __init__(s): s.p = {}
     def find(s, x):
@@ -180,6 +232,10 @@ def categorize(cats, texts, names=()):
     return "other"
 
 
+from datetime import date as _date
+TODAY = _date.today()
+
+
 def build(rows):
     """rows: dicts with id, municipality_key, meeting_date, plan_number, name, address, parcel, ... Returns (pipeline, mapping)."""
     uf = UF()
@@ -200,9 +256,19 @@ def build(rows):
         if nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
             keys.add(("name", nk))
         r["_keys"] = keys
+        r["_brand"] = brand_of(r.get("name"), r.get("applicant"))
         uf.find(r["id"])
         for k in keys:
             owners[(m,) + k].append(r["id"])
+    # same brand in the same town: one project, unless the mentions name more than one address
+    by_brand = defaultdict(list)
+    for r in rows:
+        if r["_brand"] and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment"):
+            by_brand[(r["municipality_key"], r["_brand"])].append(r)
+    for (m, b), rs in by_brand.items():
+        addrs = {frozenset(addr_keys(r.get("address"), r.get("name"))) for r in rs} - {frozenset()}
+        if len(rs) > 1 and len(addrs) <= 1:
+            owners[(m, "brand", b)] = [r["id"] for r in rs]
     for ids in owners.values():
         for i in ids[1:]:
             uf.union(ids[0], i)
@@ -244,9 +310,13 @@ def build(rows):
             category=categorize([r.get("category") for r in g], [r.get("name") for r in g] + [r.get("use") for r in g] + [r.get("request") for r in g],
                                 [r.get("name") for r in g]),
             stage=cur_stage, outcome=latest("outcome"), request=latest("request"),
+            status=status_of(cur_stage, latest("outcome"), None, g[-1].get("meeting_date"), TODAY,
+                             direct=any(str(r.get("document_id") or "").split("/")[0] == m for r in g)),
             boards=sorted({r["board"] for r in g if r.get("board")}),
             first_seen=g[0].get("meeting_date"), last_seen=g[-1].get("meeting_date"), mentions=len(g),
             timeline=timeline)
+        if rec["status"] == "stalled" and rec["category"] in ZONING_CATS:
+            rec["status"] = "no recent update"
         pipeline.append(rec)
         for r in g:
             mapping[r["id"]] = pid
@@ -263,6 +333,7 @@ alter table pipeline enable row level security;
 alter table projects add column if not exists pipeline_id text;
 alter table pipeline add column if not exists news jsonb;
 alter table pipeline add column if not exists news_first date;
+alter table pipeline add column if not exists status text;
 create index if not exists pipeline_muni on pipeline (municipality_key, last_seen desc);
 create index if not exists pipeline_cat on pipeline (category, last_seen desc);
 """
@@ -403,6 +474,19 @@ def main():
                     extra_munis[key] = {"name": name, "county": cties[0].title()}
     extra_munis.update(add_dep_filings(conn, rows, resolve))
     pipeline, mapping = build(rows)
+    if os.environ.get("LINK_DRY"):   # test mode: compare with what is saved now, change nothing
+        before = conn.execute("select count(*) from pipeline").fetchone()[0]
+        print(f"DRY RUN: {before} projects saved now -> {len(pipeline)} after this change")
+        print("DRY status:", Counter(p["status"] for p in pipeline).most_common())
+        for b in ("raising cane", "mcdonald", "wawa", "chick fil a", "7 brew"):
+            for p in pipeline:
+                if p["name"] and brand_of(p["name"]) == b:
+                    print(f"DRY  {b}: {p['municipality']} | {p['name'][:60]} | {p['mentions']}x | {p['status']}")
+        for p in [p for p in pipeline if p["status"] in ("denied", "withdrawn")][:10]:
+            print(f"DRY dead: {p['municipality']} | {(p['name'] or '')[:55]} | {p['status']} | {p['last_seen']}")
+        for p in [p for p in pipeline if p["status"] == "stalled" and p["category"] not in ("residential minor",)][:10]:
+            print(f"DRY stalled: {p['municipality']} | {(p['name'] or '')[:55]} | {p['stage']} | {p['last_seen']}")
+        return
     attach_news(conn, rows, pipeline, mapping)
     with conn.transaction():
         for k in {p["municipality_key"] for p in pipeline} - {x[0] for x in conn.execute("select key from municipalities").fetchall()}:
@@ -412,12 +496,12 @@ def main():
         conn.execute("delete from pipeline")
         with conn.cursor() as cur:
             cur.executemany("""insert into pipeline (id, municipality_key, municipality, name, address, parcel, plan_numbers, owner, applicant,
-                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first)
-                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first, status)
+                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
                 [(p["id"], p["municipality_key"], p["municipality"], p["name"], p["address"], p["parcel"], p["plan_numbers"],
                   p["owner"], p["applicant"], p["zoning"], p["use"], p["size"], p["acres"], p["square_feet"], p["category"],
                   p["stage"], p["outcome"], p["request"], p["boards"], p["first_seen"], p["last_seen"], p["mentions"],
-                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first")) for p in pipeline])
+                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"]) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
                             [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
     conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()

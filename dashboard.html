@@ -258,6 +258,8 @@
 
   .tag.dep { background: var(--third); color: #fff; border-color: var(--third); }
   .tag.open { background: #FFF4D6; color: #7a5a00; border-color: #f0d58a; }
+  .tag.dead { background: #F9E3E0; color: #8a2a1c; border-color: #e8b4ab; }
+  .tag.ok { background: #E3F1E6; color: #24603a; border-color: #b4d8be; }
   .activity { border: 1px solid var(--rule); border-radius: 4px; padding: 18px 20px; margin-bottom: 22px; display: grid; grid-template-columns: 300px 1fr; gap: 30px; }
   .activity .ak { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faded); }
   .activity .av { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 34px; line-height: 1; margin-top: 8px; }
@@ -392,6 +394,16 @@
       <button class="filter-btn" data-filter="zoning">Zoning Changes</button>
     </div>
     <select class="sort-select" id="township"><option value="all">All Municipalities</option></select>
+    <select class="sort-select" id="status">
+      <option value="all">All statuses</option>
+      <option value="live">Active &amp; approved</option>
+      <option value="dead">Dead or stalled (denied, withdrawn, stalled)</option>
+      <option value="extension requested">Extension requested</option>
+      <option value="approved">Approved</option>
+      <option value="denied">Denied</option>
+      <option value="withdrawn">Withdrawn</option>
+      <option value="stalled">Stalled 12+ months</option>
+    </select>
     <label class="check"><input type="checkbox" id="hide-minor" checked> Hide minor residential</label>
     <label class="check"><input type="checkbox" id="dep-only"> DEP permits only</label>
   </div>
@@ -508,6 +520,9 @@ function matches(r) {
   if (document.getElementById('hide-minor').checked && ['residential minor', 'property maintenance'].includes(r.category)) return false;
   if (town !== 'all' && r.municipality !== town) return false;
   if (document.getElementById('dep-only').checked && !isDep(r)) return false;
+  const st = document.getElementById('status').value;
+  if (st === 'dead' ? !DEAD.includes(r.status) : st === 'live' ? !['active', 'approved', 'extension requested'].includes(r.status)
+      : st !== 'all' && r.status !== st) return false;
   if (unpinnedOnly && r.lat != null) return false;
   if (activeFilter !== 'all' && !GROUPS[activeFilter].includes(r.category)) return false;
   if (q) {
@@ -547,6 +562,15 @@ const isNew = r => r.first_seen && (Date.now() - new Date(r.first_seen + 'T12:00
 
 // DEP construction stormwater permits (statewide, tools/dep_permits.py) show as a tag; an open public comment period gets its own
 function isDep(r) { return (r.boards || []).includes('PA DEP'); }
+// Where a project stands (tools/link_projects.py status_of): decisions, plus 12+ months of silence in the town's own records
+const DEAD = ['denied', 'withdrawn', 'stalled'];
+function statusTag(r) {
+  const s = r.status;
+  if (!s || s === 'active') return '';
+  const cls = DEAD.includes(s) ? 'dead' : s === 'approved' ? 'ok' : s === 'extension requested' ? 'open' : '';
+  const label = s === 'stalled' ? 'Stalled 12+ mo' : s.charAt(0).toUpperCase() + s.slice(1);
+  return `<span class="tag ${cls}">${esc(label)}</span>`;
+}
 function depTags(r) {
   if (!isDep(r)) return '';
   const m = /public comment until (\d{4}-\d{2}-\d{2})/.exec(r.request || '');
@@ -612,7 +636,7 @@ function renderFeed() {
       <div class="item-meta"><span class="source-name">${esc(r.municipality)}</span><span>${esc(fmtDate(r.last_seen))}</span></div>
       <div class="item-title">${esc(r.name)}</div>
       ${member && r.address ? `<div class="item-ai">${esc(r.address)}</div>` : ''}
-      <div class="tags">${isNew(r) ? '<span class="tag newwk">New this week</span>' : ''}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span>${r.mentions > 1 ? `<span class="tag">${r.mentions} meetings</span>` : ''}${member && (r.news || []).length ? `<span class="tag stage">In the news</span>` : ''}</div>
+      <div class="tags">${isNew(r) ? '<span class="tag newwk">New this week</span>' : ''}${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span>${r.mentions > 1 ? `<span class="tag">${r.mentions} meetings</span>` : ''}${member && (r.news || []).length ? `<span class="tag stage">In the news</span>` : ''}</div>
     </div>`).join('')
     + (list.length > 400 ? `<div class="more">Showing 400 of ${list.length}. Narrow with search or filters.</div>` : '')
     + (!member ? `<div class="lock"><h3>Hundreds more projects</h3><p>Join the waitlist to be first in line when full access opens.</p><a class="btn primary" href="/waitlist">Sign up for the waitlist</a></div>` : '');
@@ -639,7 +663,7 @@ function renderDetail() {
     <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
     <div class="detail-meta">${esc(r.municipality)} · first seen ${esc(fmtDate(r.first_seen))} · last activity ${esc(fmtDate(r.last_seen))}</div>
     <div class="detail-title">${esc(r.name)}</div>
-    <div class="tags" style="margin-bottom:22px">${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span><span class="tag">${r.mentions} meeting${r.mentions === 1 ? '' : 's'}</span></div>`;
+    <div class="tags" style="margin-bottom:22px">${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span><span class="tag">${r.mentions} meeting${r.mentions === 1 ? '' : 's'}</span></div>`;
   if (!member) {
     el.innerHTML = head + `
       <div class="fields blur">${field('Address', '1234 Example Road')}${field('Parcel', 'X00-0000-000')}${field('Applicant', 'Example Holdings LLC')}${field('Zoning', 'XX-0')}</div>
@@ -719,7 +743,7 @@ document.getElementById('filter-group').addEventListener('click', e => {
   document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active'); activeFilter = b.dataset.filter; renderFeed();
 });
-['search', 'township', 'hide-minor', 'dep-only'].forEach(id =>
+['search', 'township', 'status', 'hide-minor', 'dep-only'].forEach(id =>
   document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', renderFeed));
 
 // Breadcrumb: back to the whole list, or to this municipality's projects
