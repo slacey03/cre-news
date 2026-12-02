@@ -1,21 +1,16 @@
-"""Read-only: how many projects have a drive-through mentioned next to them in the source documents."""
+"""Read-only: project mix by category, and what the dashboard's QSR / drive-thru searches return."""
 import os, re, psycopg
-DRIVE = re.compile(r"drive[\s\-]*(thru|through)|drive[\s\-]*up window|pick[\s\-]*up window", re.I)
+BR = ["wawa","sheetz","mcdonald","chick-fil-a","chick fil a","chickfila","starbucks","dunkin","taco bell","wendy's","wendys","burger king","popeyes",
+      "chipotle","panera","dutch bros","7 brew","7brew","seven brew","raising cane","checkers","arby","kfc","five guys","jersey mike","primo",
+      "wingstop","sonic drive","zaxby","culver's","white castle","qdoba","crumbl","scooter's coffee","tim hortons"]
+QSR = re.compile(r"fast[\s-]*food|quick[\s-]*serv|\bqsr\b|drive[\s-]*(thru|through)")
+DRV = re.compile(r"drive[\s-]*(thru|through)|drive[\s-]*up window|pick[\s-]*up window")
 with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    docs = {i: b for i, b in c.execute("select id, body from documents where body ~* 'drive[[:space:]-]*(thru|through)'")}
-    print("DOCS with drive-through text:", len(docs))
-    rows = c.execute("select p.pipeline_id, p.document_id, coalesce(p.name,''), coalesce(p.address,'') from projects p where p.document_id = any(%s) and p.pipeline_id is not null", (list(docs),)).fetchall()
-    hit = set()
-    for pid, did, name, addr in rows:
-        body = docs[did]
-        keys = [k for k in (name[:28], addr[:22]) if len(k) >= 6]
-        for k in keys:
-            for m in re.finditer(re.escape(k), body, re.I):
-                if DRIVE.search(body[max(0, m.start() - 700): m.end() + 900]):
-                    hit.add(pid); break
-            if pid in hit: break
-    F = "concat_ws(' ', name, address, use, request)"
-    already = {r[0] for r in c.execute(f"select id from pipeline where {F} ~* 'drive[[:space:]-]*(thru|through)'")}
-    print("PROJECTS with drive-through near them in source docs:", len(hit), "| of those, searchable today:", len(hit & already))
-    for r in c.execute("select municipality, name from pipeline where id = any(%s) and not (id = any(%s)) order by last_seen desc limit 15", (list(hit), list(already))):
-        print("   ", r[0], "|", (r[1] or "")[:80])
+    rows = c.execute("select category, lower(concat_ws(' ', name, address, parcel, applicant, owner, municipality, use, request, zoning, category, array_to_string(plan_numbers,' '))), name, municipality from pipeline").fetchall()
+    print("TOTAL", len(rows))
+    from collections import Counter
+    for k, n in Counter(r[0] or "none" for r in rows).most_common(): print("CAT", n, k)
+    q = [r for r in rows if QSR.search(r[1]) or any(b in r[1] for b in BR)]
+    d = [r for r in rows if DRV.search(r[1])]
+    print("QSR_SEARCH", len(q)); print("DRIVE_SEARCH", len(d))
+    for r in sorted(q, key=lambda r: r[3] or "")[:60]: print("   ", r[3], "|", (r[2] or "")[:70])
