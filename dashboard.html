@@ -473,7 +473,15 @@ function renderAuth(session) {
 async function loadData(session) {
   member = false;
   if (session) {
-    const { data, error } = await sb.from('pipeline').select('*').order('last_seen', { ascending: false, nullsFirst: false }).limit(5000);
+    // The database returns at most 1,000 rows per request: page through until every project is loaded
+    const PAGE = 1000; let data = [], error = null;
+    for (let from = 0; ; from += PAGE) {
+      const res = await sb.from('pipeline').select('*').order('last_seen', { ascending: false, nullsFirst: false })
+        .order('id', { ascending: true }).range(from, from + PAGE - 1);
+      if (res.error) { error = res.error; break; }
+      data = data.concat(res.data || []);
+      if (!res.data || res.data.length < PAGE) break;
+    }
     if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = true; }
   }
   if (!member) {
