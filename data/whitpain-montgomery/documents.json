@@ -374,6 +374,21 @@
   "title": "Board of Supervisors WS Agenda - December 1, 2026",
   "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Agenda/_12012026-785"
  },
+ "agenda_12082026-786": {
+  "board": "Planning Commission",
+  "chars": 1156,
+  "collected_at": "2026-12-02T02:28:49+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12082026-786",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Whitpain Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Agenda - December 8, 2026",
+  "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Agenda/_12082026-786"
+ },
  "minutes_06022026-745": {
   "board": "Board of Supervisors",
   "chars": 5950,

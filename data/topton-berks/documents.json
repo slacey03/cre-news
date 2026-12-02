@@ -29,6 +29,21 @@
   "title": "October 14, 2026",
   "url": "https://toptonborough.com/wp-content/uploads/2026/10/PC-Agenda-October-14-2026.pdf"
  },
+ "agendaf2b53117022e": {
+  "board": "Borough Council",
+  "chars": 393,
+  "collected_at": "2026-12-02T03:28:10+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "Topton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://toptonborough.com/index.php/council-minutes/",
+  "title": "December 2, 2026",
+  "url": "https://toptonborough.com/wp-content/uploads/2026/12/PC-Agenda-December-2-2026.pdf"
+ },
  "minutes3802feb5a2d1": {
   "board": "Borough Council",
   "chars": 3266,

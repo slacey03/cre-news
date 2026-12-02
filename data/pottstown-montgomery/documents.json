@@ -374,6 +374,21 @@
   "title": "Planning Commission November 18th, 2026",
   "url": "https://www.pottstown.org/AgendaCenter/ViewFile/Agenda/_11182026-1179"
  },
+ "agenda_12022026-1182": {
+  "board": "Zoning Hearing Board",
+  "chars": 669,
+  "collected_at": "2026-12-02T02:29:11+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12022026-1182",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "Pottstown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Zoning Hearing - 232 King St.",
+  "url": "https://www.pottstown.org/AgendaCenter/ViewFile/Agenda/_12022026-1182"
+ },
  "minutes_06032026-1140": {
   "board": "Council Committee of the Whole",
   "chars": 9630,

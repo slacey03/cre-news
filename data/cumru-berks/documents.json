@@ -1,4 +1,19 @@
 {
+ "agenda7ec079a944b9": {
+  "board": "Planning Commission",
+  "chars": 7558,
+  "collected_at": "2026-12-02T03:23:42+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-06-09",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "http://www.cumrutownship.com/boardscommissions/planningcommission.html",
+  "title": "2387 Welsh Rd Subdivision",
+  "url": "http://www.cumrutownship.com/images/2387.WELSH_RD_SUB_SET_06-09-26.pdf"
+ },
  "minutes27ec64839c83": {
   "board": "Board of Commissioners",
   "chars": 25725,

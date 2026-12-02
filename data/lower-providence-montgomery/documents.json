@@ -344,6 +344,21 @@
   "title": "Board of Supervisors Meeting Agenda",
   "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Agenda/_12032026-225"
  },
+ "agenda_12032026-226": {
+  "board": "Board of Supervisors",
+  "chars": 4138,
+  "collected_at": "2026-12-02T02:25:04+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12032026-226",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "Lower Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Meeting Agenda",
+  "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Agenda/_12032026-226"
+ },
  "minutes_06182026-185": {
   "board": "Board of Supervisors",
   "chars": 10738,
@@ -448,5 +463,20 @@
   "pages": 2,
   "title": "Planning Commission Minutes",
   "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Minutes/_09232026-205"
+ },
+ "minutes_10152026-212": {
+  "board": "Board of Supervisors",
+  "chars": 11032,
+  "collected_at": "2026-12-02T02:25:14+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_10152026-212",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "Lower Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Minutes/_10152026-212"
  }
 }

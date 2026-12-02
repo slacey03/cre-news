@@ -1109,6 +1109,21 @@
   "title": "Nom & Appts Committee 7/06/2026",
   "url": "https://www.readingpa.gov/images/council_noms_appts_summary/Nom__Appts_Report_07-06-2026.pdf"
  },
+ "agendace9810c5bdda": {
+  "board": "City Council",
+  "chars": 33508,
+  "collected_at": "2026-12-02T02:46:08+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 15,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Summary 11/09/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_summaries/COW_summary_11-09-26.pdf"
+ },
  "agendad04d52f80ee1": {
   "board": "City Council",
   "chars": 16820,

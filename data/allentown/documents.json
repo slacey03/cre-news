@@ -8437,7 +8437,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 29,
+    "seq": 30,
     "title": "ORDINANCES FOR INTRODUCTION (To be referred to Committee with public comment prior to referral)"
    },
    {
@@ -8449,7 +8449,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 33,
+    "seq": 34,
     "title": "RESOLUTIONS FOR INTRODUCTION (Can be voted on or Referred to Committee):"
    },
    {
@@ -8461,7 +8461,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 34,
+    "seq": 35,
     "title": "NEW BUSINESS"
    },
    {
@@ -8473,7 +8473,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 35,
+    "seq": 36,
     "title": "GOOD AND WELFARE"
    },
    {
@@ -8485,7 +8485,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 36,
+    "seq": 37,
     "title": "ADJOURN"
    },
    {
@@ -8498,7 +8498,7 @@
     "number": null,
     "result": null,
     "seq": 17,
-    "title": "Bill 97\r\nAn Ordinance of the City of Allentown, County of Lehigh, and Commonwealth of Pennsylvania, adopting the Capital Projects Fund Budget for 2027."
+    "title": "Bill 97 - There is a proposed amendment to review and adjust the expenditure of the Police HQ (Project 2602) and Life Safety & Wellness Center (Project 2801) buildings listed in the Projected General Obligation Bond Capital Improvement Projects in order to review updated versions of the projects in 2027. \r\n\r\nAn Ordinance of the City of Allentown, County of Lehigh, and Commonwealth of Pennsylvania, adopting the Capital Projects Fund Budget for 2027."
    },
    {
     "action": null,
@@ -8641,7 +8641,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 30,
+    "seq": 31,
     "title": "Bill 102\r\nAmending Part II General Legislation, Chapter 660 Zoning"
    },
    {
@@ -8653,7 +8653,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 31,
+    "seq": 32,
     "title": "Bill 103\r\nAmending Part II General Legislation, Chapter 660 Zoning, Zoning Map of the City of Allentown, by rezoning certain parcels to GX-C, Residential-Office Mix Corridor."
    },
    {
@@ -8665,7 +8665,7 @@
     "minutes_note": null,
     "number": null,
     "result": null,
-    "seq": 32,
+    "seq": 33,
     "title": "Bill 104\r\nAmending Part II General Legislation, Chapter 350 Land Development and Subdivision, Section 350-12 Parkland dedication, Subsection 350-12.F Fees in lieu of dedication, to remove specific fees from the SALDO and add a reference to Chapter 270, Fees, and Appendix A and Appendix B to update certifications."
    },
    {
@@ -8715,13 +8715,25 @@
     "result": null,
     "seq": 28,
     "title": "R177 \r\nApproves the establishment of the Allentown Snow Patrol Pilot Program for 2026-2027 winter season."
+   },
+   {
+    "action": null,
+    "agenda_note": null,
+    "matter": "15-8898",
+    "matter_name": null,
+    "matter_type": "Resolution",
+    "minutes_note": null,
+    "number": null,
+    "result": null,
+    "seq": 29,
+    "title": "R178\r\nRequesting a Local Share Account (LSA) Grant for funding from the Pennsylvania Department of Community and Economic Development Services through the Commonwealth Financing Authority in the amount of Two Hundred Fifty-Four Thousand Three Hundred Dollars ($254,300) that will support a feasibility study that will help the City assess the redevelopment potential, explore economic development opportunities, and make informed decisions about future use of the City\u2019s Yard Waste site."
    }
   ],
   "agenda_pdf": "https://allentownpa.legistar1.com/allentownpa/meetings/2026/12/6179_A_City_Council_26-12-02_Meeting_Agenda.pdf",
   "agenda_status": "Final",
   "board": "City Council",
-  "chars": 7543,
-  "collected_at": "2026-11-30T23:38:15+00:00",
+  "chars": 8340,
+  "collected_at": "2026-12-02T02:33:25+00:00",
   "county": "Lehigh",
   "event_id": 6179,
   "kind": "agenda items",
@@ -8729,9 +8741,9 @@
   "meeting_time": "6:30 PM",
   "minutes_pdf": null,
   "minutes_status": "Draft",
-  "modified_utc": "2026-11-30T22:02:02.167",
+  "modified_utc": "2026-12-01T21:00:58.003",
   "municipality": "City of Allentown",
-  "sha256": "9653edfd056391011edb732bfbc16bf12d45fab93695a26091ddc18400feaa11",
+  "sha256": "3c7b6664aa2760667197ed32adf542e0605d93ea914be3111590f4dd4bf8a656",
   "source_page": "https://allentownpa.legistar.com/MeetingDetail.aspx?LEGID=6179&GID=582&G=8D1E2BEA-B6DB-43D0-87C6-049E237EFA18",
   "url": "https://webapi.legistar.com/v1/allentownpa/events/6179/eventitems"
  },
