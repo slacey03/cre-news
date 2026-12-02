@@ -229,5 +229,12 @@
 "found": 43,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-02T13:15:28+00:00",
+"status": "ok",
+"found": 45,
+"new": 20,
+"error": null
 }
 ]
