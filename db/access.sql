@@ -58,3 +58,14 @@ create or replace function public.can_login(email text) returns boolean
 $$;
 revoke all on function public.can_login(text) from public;
 grant execute on function public.can_login(text) to anon, authenticated;
+
+-- Saved copy of a source document (members only): the full text we collected, readable even after the town removes the file.
+create or replace function public.document_text(doc_id text)
+  returns table (id text, title text, municipality text, board text, kind text, meeting_date date, url text, source_page text,
+                 pages int, ocr boolean, body text, collected_at timestamptz)
+  language sql stable security definer set search_path = public as $$
+  select d.id, d.title, d.municipality, d.board, d.kind, d.meeting_date, d.url, d.source_page, d.pages, d.ocr, d.body, d.collected_at
+  from documents d where d.id = doc_id and public.is_member()
+$$;
+revoke all on function public.document_text(text) from public;
+grant execute on function public.document_text(text) to authenticated;

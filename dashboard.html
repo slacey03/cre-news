@@ -682,7 +682,11 @@ function renderDetail() {
   const nowItem = tl.find(t => !t.newsy);
   const link = t => {
     const u = (t.url || '').includes('webapi.legistar.com') ? t.source_page : (t.url || t.source_page);
-    return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Source document ↗</a>` : '';
+    const src = u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Source document ↗</a>` : '';
+    // our stored full text: still readable if the town takes the file down
+    const saved = !t.newsy && t.document_id && !String(t.document_id).startsWith('dep:')
+      ? `${src ? ' · ' : ''}<a href="/doc?id=${encodeURIComponent(t.document_id)}" target="_blank" rel="noopener">Read saved copy</a>` : '';
+    return src + saved;
   };
   el.innerHTML = head + `
     ${r.request ? `<div class="ai-box"><div class="label">✦ Latest request</div><div class="ai-text">${esc(r.request)}</div>${r.outcome ? `<div class="re-note">${esc(r.outcome)}</div>` : ''}</div>` : ''}

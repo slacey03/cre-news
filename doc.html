@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saved copy — ZoningTrack</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fff; --bg-alt:#F3F5F8; --ink:#111417; --ink-soft:#2B2F35; --ink-faded:#646B74; --rule:#E1E5EB; --primary:#2d5a3d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg-alt); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+  header { background: var(--bg); border-bottom: 1px solid var(--rule); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+  header a.brand { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 20px; color: var(--ink); text-decoration: none; }
+  header a.back { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--primary); text-decoration: none; }
+  main { max-width: 860px; margin: 24px auto; padding: 0 16px 60px; }
+  .card { background: var(--bg); border: 1px solid var(--rule); border-radius: 4px; padding: 22px 24px; }
+  .label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faded); }
+  h1 { font-family: 'Playfair Display', serif; font-size: 26px; line-height: 1.25; margin: 8px 0 10px; }
+  .meta { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+  .meta a { color: var(--primary); }
+  .note { margin-top: 14px; padding: 10px 12px; background: #F6F8F5; border: 1px solid #d9e6dc; border-radius: 3px; font-size: 13px; color: var(--ink-soft); }
+  .tools { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 0; }
+  .tools input { flex: 1; min-width: 180px; padding: 9px 11px; border: 1px solid var(--rule); border-radius: 3px; font: inherit; }
+  .tools span { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--ink-faded); align-self: center; }
+  pre { white-space: pre-wrap; word-wrap: break-word; font-family: 'DM Sans', sans-serif; font-size: 15px; line-height: 1.6; margin: 18px 0 0; }
+  mark { background: #FFE9A8; }
+  .empty { text-align: center; padding: 50px 20px; color: var(--ink-soft); }
+  .empty a { color: var(--primary); }
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">ZoningTrack</a><a class="back" href="/dashboard">← Dashboard</a></header>
+<main><div class="card" id="out"><div class="empty">Loading…</div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// Public project URL and publishable ("anon") key: safe to ship in a web page. The document text is members-only (db/access.sql).
+const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+const out = document.getElementById('out');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
+const id = new URLSearchParams(location.search).get('id');
+
+async function show(session) {
+  if (!id) { out.innerHTML = '<div class="empty">No document selected.</div>'; return; }
+  if (!session) { out.innerHTML = '<div class="empty">Saved copies are for members. <a href="/login">Log in</a> to read this document.</div>'; return; }
+  const { data, error } = await sb.rpc('document_text', { doc_id: id });
+  const d = data && data[0];
+  if (error || !d) { out.innerHTML = '<div class="empty">This document isn\'t available to your account.</div>'; return; }
+  const original = (d.url || '').includes('webapi.legistar.com') ? d.source_page : (d.url || d.source_page);
+  document.title = `${d.title || 'Document'} — ZoningTrack`;
+  out.innerHTML = `
+    <div class="label">Saved copy · ${esc(d.kind || 'document')}</div>
+    <h1>${esc(d.title || 'Untitled document')}</h1>
+    <div class="meta">${esc(d.municipality || '')}${d.board ? ' · ' + esc(d.board) : ''}${d.meeting_date ? ' · ' + esc(fmt(d.meeting_date)) : ''}${d.pages ? ' · ' + d.pages + ' pages' : ''}<br>
+      ${original ? `Original: <a href="${esc(original)}" target="_blank" rel="noopener">town website ↗</a> (may no longer be online)` : ''}</div>
+    <div class="note">The full text ZoningTrack collected${d.collected_at ? ' on ' + esc(new Date(d.collected_at).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })) : ''}${d.ocr ? ', read from a scanned document (minor recognition errors are possible)' : ''}. Drawings and images from the original are not included.</div>
+    <div class="tools"><input id="find" type="search" placeholder="Find in this document"><span id="hits"></span></div>
+    <pre id="body">${d.body ? esc(d.body) : 'No text could be read from this document.'}</pre>`;
+  const body = document.getElementById('body'), plain = d.body || '';
+  document.getElementById('find').addEventListener('input', e => {
+    const q = e.target.value.trim();
+    if (q.length < 2) { body.innerHTML = esc(plain); document.getElementById('hits').textContent = ''; return; }
+    let n = 0;
+    body.innerHTML = esc(plain).replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi'), m => (n++, `<mark>${m}</mark>`));
+    document.getElementById('hits').textContent = n ? `${n} match${n > 1 ? 'es' : ''}` : 'No matches';
+    const first = body.querySelector('mark'); if (first) first.scrollIntoView({ block: 'center' });
+  });
+}
+sb.auth.getSession().then(({ data }) => show(data.session));
+</script>
+</body>
+</html>
