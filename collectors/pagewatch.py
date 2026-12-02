@@ -29,6 +29,39 @@ SITES = [
         ("https://www.readingpa.gov/planning-commission-1", PC),
         ("https://www.readingpa.gov/zoning-hearing-board", ZHB),
         ("https://www.readingpa.gov/council-meeting-minutes-and-agendas", "City Council")]),
+    # ---- Montgomery / Bucks / York: largest towns not on CivicPlus ----
+    ("horsham-montgomery", "Horsham Township", "Montgomery", [
+        (f"https://www.horsham.org/list.aspx?categoryid={c}", "Township Meetings", {"doc": r"files\.municipalone\.com", "match": r"agenda|minutes"})
+        for c in (11761, 11803, 11802)]),
+    ("plymouth-montgomery", "Plymouth Township", "Montgomery", [
+        ("https://www.plymouthtownship.org/videos/{y}-planning-agency-videos/", "Planning Agency", {"match": r"/download/.*(agenda|minutes|packet)"}),
+        ("https://www.plymouthtownship.org/videos/{y}-zoning-hearing-board-videos/", "Zoning Hearing Board", {"match": r"/download/.*(agenda|minutes|packet)"}),
+        ("https://www.plymouthtownship.org/videos/{y}-business-meeting-videos/", "Township Council", {"match": r"/download/.*(agenda|minutes|packet)"})]),
+    ("bensalem-bucks", "Bensalem Township", "Bucks", [
+        ("https://bensalempa.gov/meeting-agendas-and-minutes/council/", "Township Council", {"match": r"agenda|minutes"}),
+        ("https://bensalempa.gov/zoning-hearing-board-agenda-archives/", "Zoning Hearing Board", {"match": r"agenda|minutes"})]),
+    ("york-city-york", "City of York", "York", [
+        ("https://www.yorkcity.org/government/city-council/agendas/", "City Council", {"match": r"agenda"}),
+        ("https://www.yorkcity.org/government/authorities-boards-and-commissions/planning-commission-board/", "Planning Commission", {"match": r"agenda|minutes"})]),
+    ("west-manchester-york", "West Manchester Township", "York", [
+        ("https://westmanchestertownship.com/boards-committees/board-of-supervisors/", "Board of Supervisors", {"match": r"agenda|minutes"}),
+        ("https://westmanchestertownship.com/boards-committees/planning-commission/", "Planning Commission", {"match": r"agenda|minutes"}),
+        ("https://westmanchestertownship.com/boards-committees/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"agenda|minutes"})]),
+    # Dover Township (York): its project plans carry no readable dates yet; not collected
+    ("windsor-york", "Windsor Township", "York", [
+        ("https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/", "Board of Supervisors", {"match": r"agenda|minutes"}),
+        ("https://windsortwp.com/planning-commission-meeting-minutes-agenda/", "Planning Commission", {"match": r"agenda|minutes|planning-commission"})]),
+    ("penn-york", "Penn Township", "York", [
+        ("https://penntwp.com/directory/meeting-agendas/", "Board of Commissioners", {"match": r"agenda"}),
+        ("https://penntwp.com/board-of-commissioners-meeting-minutes/", "Board of Commissioners", {"match": r"minutes"}),
+        ("https://penntwp.com/commissions/planning-commission/", "Planning Commission", {"match": r"planning"})]),
+    ("newberry-york", "Newberry Township", "York", [
+        ("https://newberrytwp.com/board-of-supervisors-info", "Board of Supervisors", {"doc": r"img1\.wsimg\.com", "match": r"agenda|minutes"})]),
+    ("conewago-york", "Conewago Township", "York", [
+        ("https://www.conewagotwp.com/bos-agendas-minutes-archive/", "Board of Supervisors", {"match": r"agenda|minutes"}),
+        ("https://www.conewagotwp.com/planning-commission-agendas-minutes-archive/", "Planning Commission", {"match": r"agenda|minutes"})]),
+    ("east-manchester-york", "East Manchester Township", "York", [
+        ("https://emanchestertwp.com/boards-and-committees/meetings-archive/", "Township Meetings", {"match": r"agenda|minutes"})]),
     # Chester County Planning: monthly activity reports (every subdivision/land development plan reviewed; ordinance reviews)
     ("chester-county", "Chester County Planning", "Chester", [
         ("https://www.chescoplanning.org/PlanReview/Reports.cfm", "County Planning Review",
@@ -148,6 +181,12 @@ def parse_date(*texts):
         m = re.search(r"(?<!\d)(0[1-9]|1[0-2])([0-3]\d)(20\d\d)(?!\d)", t)
         if m and (d := _d(m.group(3), m.group(1), m.group(2))):
             return d
+        m = re.search(r"(?<!\d)(20\d\d)[_\s]?(0[1-9]|1[0-2])([0-3]\d)(?!\d)", t)   # 2026_1111_Planning-Agency
+        if m and (d := _d(m.group(1), m.group(2), m.group(3))):
+            return d
+        m = re.search(r"(?<![\d.])(0[1-9]|1[0-2])([0-3]\d)(2[4-9])(?![\d])", t)   # Planning-Commission-111926
+        if m and (d := _d("20" + m.group(3), m.group(1), m.group(2))):
+            return d
         m = re.search(r"(?<!\d)(\d{1,2})(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(\d{2}|20\d\d)(?!\d)", t, re.I)
         if m and (d := _d(m.group(3), MONTHS[m.group(2).lower()], m.group(1))):
             return d
@@ -245,9 +284,12 @@ def collect(site):
         page_url, board, opts = (list(page) + [None])[:3]
         if "{y}" in page_url:
             d0 = date.today().replace(day=1)
+            done = set()
             for i in range(LOOKBACK_DAYS // 30 + 2):
                 m = (d0.month - 1 - i) % 12 + 1; y = d0.year + (d0.month - 1 - i) // 12
-                expanded.append((page_url.format(y=y, m=m), board, opts))
+                u = page_url.format(y=y, m=m)
+                if u not in done:   # a {y}-only page (one per year) is listed once
+                    done.add(u); expanded.append((u, board, opts))
         else:
             expanded.append((page_url, board, opts))
 
