@@ -503,10 +503,31 @@ function matches(r) {
   if (unpinnedOnly && r.lat != null) return false;
   if (activeFilter !== 'all' && !GROUPS[activeFilter].includes(r.category)) return false;
   if (q) {
-    const hay = [r.name, r.address, r.parcel, r.applicant, r.owner, r.municipality, r.use, r.request, r.zoning, (r.plan_numbers || []).join(' '), (r.news || []).map(n => n.headline).join(' ')].join(' ').toLowerCase();
-    if (!hay.includes(q)) return false;
+    const hay = [r.name, r.address, r.parcel, r.applicant, r.owner, r.municipality, r.use, r.request, r.zoning, r.category, (r.plan_numbers || []).join(' '), (r.news || []).map(n => n.headline).join(' ')].join(' ').toLowerCase();
+    if (!searchHit(hay, q)) return false;
   }
   return true;
+}
+
+// Search understands industry shorthand and spelling variants: "QSR" finds fast food, drive-throughs and the chains
+const QSR_BRANDS = ["wawa", "sheetz", "mcdonald", "chick-fil-a", "chick fil a", "chickfila", "starbucks", "dunkin", "taco bell", "wendy's", "wendys",
+  "burger king", "popeyes", "chipotle", "panera", "dutch bros", "7 brew", "7brew", "seven brew", "raising cane", "checkers", "arby", "kfc",
+  "five guys", "jersey mike", "primo", "wingstop", "sonic drive", "zaxby", "culver's", "white castle", "qdoba", "crumbl", "scooter's coffee", "tim hortons"];
+const SYNONYMS = [
+  [/^(qsr|quick[\s-]*serv\w*|fast[\s-]*food)$/, () => [/fast[\s-]*food|quick[\s-]*serv|\bqsr\b|drive[\s-]*(thru|through)/, ...QSR_BRANDS]],
+  [/^drive[\s-]*(thru|through|in)?$/, () => [/drive[\s-]*(thru|through)|drive[\s-]*up window|pick[\s-]*up window/]],
+  [/^(c[\s-]*store|convenience( store)?|gas station|fuel)$/, () => [/convenience|c-store|fuel|gas station|gasoline|wawa|sheetz|turkey hill|royal farms|rutter|quick ?chek|7-eleven|weis gas|giant gas/]],
+  [/^(mob|medical office( building)?)$/, () => [/medical office|\bmob\b|urgent care|outpatient|clinic|physician|dental office/]],
+  [/^(self[\s-]*storage|mini[\s-]*storage|storage)$/, () => [/self[\s-]*storage|mini[\s-]*storage|storage units?|storage facility/]],
+  [/^(warehouse|industrial|logistics|distribution)$/, () => [/warehouse|logistics|distribution|industrial|flex space|fulfillment/]],
+  [/^(multifamily|multi[\s-]*family|apartments?)$/, () => [/apartment|multi[\s-]*family|dwelling units|townhouse|townhome/]],
+  [/^(car ?wash)$/, () => [/car[\s-]*wash|auto wash|express wash/]],
+  [/^(data ?center)$/, () => [/data[\s-]*cent(er|re)|server farm|hyperscale/]],
+];
+function searchHit(hay, q) {
+  for (const [rx, terms] of SYNONYMS)
+    if (rx.test(q)) return terms().some(t => typeof t === 'string' ? hay.includes(t) : t.test(hay));
+  return hay.includes(q);
 }
 
 const isNew = r => r.first_seen && (Date.now() - new Date(r.first_seen + 'T12:00:00')) / 86400000 <= 7;

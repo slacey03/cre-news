@@ -34,7 +34,7 @@ FIELDS = {
     "size": "Acreage, square footage, units, stories, lots, etc. if stated, else null",
     "acres": "Total site/parcel acreage as a plain number (e.g. 12.5); convert from square feet if only that is given for land; null if not stated",
     "square_feet": "Building / floor area in square feet as a plain number (e.g. 10600); null if not stated",
-    "use": "Proposed or existing use (e.g. 'self storage', 'drive-thru coffee', 'warehouse', 'single-family home')",
+    "use": "Proposed or existing use, with the brand/tenant when named and notable features kept (e.g. 'Chick-fil-A restaurant with drive-through', 'convenience store with fuel (Wawa)', 'self storage', 'warehouse', 'single-family home'). Always say 'drive-through' when one is proposed",
     "category": "One of: retail (stores, auto sales, gas/car wash, tire/auto service, banks), restaurant (incl. drive-thru coffee), office, medical, hotel/hospitality, industrial/warehouse (incl. flex, self storage, distillery/brewery production), multifamily (apartments, townhouses, senior living), mixed-use, residential subdivision (new lots/homes), residential minor (shed/garage/fence/deck/addition/setback on one existing home), institutional (schools, churches, government, zoo), agricultural, infrastructure/utility, zoning text or map amendment, other. Use 'other' only when none fits; infer from the use and names when reasonable.",
     "stage": "One of: sketch/concept, preliminary plan, final plan, plan approved, hearing scheduled, hearing continued, decision granted, decision denied, withdrawn, extension/time request, recorded, ordinance/rezoning, other",
     "outcome": "Vote or decision if this document records one (e.g. 'Approved 5-0 with conditions'), else null",
