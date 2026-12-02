@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 10 * * *"   # daily, ~6:17am Eastern
   workflow_dispatch:
+    inputs:   # backfill: run one collector (or all) further back, for chosen towns
+      lookback_days: { description: "How far back (days); daily runs use 190", required: false, default: "" }
+      collector: { description: "all, civicplus, nastudios, revize, legistar, lvpc, bcpc or pagewatch", required: false, default: "all" }
+      keys: { description: "Town keys, space-separated (blank = every town of that collector)", required: false, default: "" }
   push:
     branches: [main]
     paths: ["collectors/**", ".github/workflows/collect-municipal.yml"]
@@ -14,7 +18,11 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: ${{ inputs.lookback_days != '' && 330 || 90 }}
+    env:
+      LOOKBACK_DAYS: ${{ inputs.lookback_days || '190' }}
+      LVPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
+      BCPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }   # a queued run starts from the latest saved data, not the commit that triggered it
@@ -22,14 +30,22 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils
       - run: pip install requests beautifulsoup4 "pypdf[crypto]" pdf2image pytesseract
-      - run: python collectors/civicplus.py
-      - run: python collectors/nastudios.py
-      - run: python collectors/revize.py
-      - run: python collectors/legistar.py
-      - run: python collectors/lvpc.py
-      - run: python collectors/bcpc.py
-      - run: python collectors/pagewatch.py
+      - run: python collectors/civicplus.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'civicplus') }}
+      - run: python collectors/nastudios.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'nastudios') }}
+      - run: python collectors/revize.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'revize') }}
+      - run: python collectors/legistar.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'legistar') }}
+      - run: python collectors/lvpc.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'lvpc') }}
+      - run: python collectors/bcpc.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'bcpc') }}
+      - run: python collectors/pagewatch.py ${{ inputs.keys }}
+        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'pagewatch') }}
       - name: Save collected documents
+        if: ${{ always() }}   # keep what was collected even if a long backfill is cut off
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
