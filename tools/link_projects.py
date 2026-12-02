@@ -174,10 +174,11 @@ def brand_of(*texts):
     return None
 
 
-PROJECT_STATUS = ["active", "approved", "denied", "withdrawn", "stalled", "extension requested"]
+PROJECT_STATUS = ["active", "approved", "denied", "withdrawn", "stalled", "extension requested", "no recent update"]
+ZONING_CATS = ("zoning text or map amendment", "zoning text amendment")
 
 
-def status_of(stage, outcome, category, last_seen, today):
+def status_of(stage, outcome, category, last_seen, today, direct=True):
     """Where a project stands: a board decision when there is one, otherwise how recently it was heard."""
     o = (outcome or "").lower()
     if stage == "withdrawn" or re.match(r"\s*(application |plan |request )?withdrawn", o):
@@ -193,7 +194,10 @@ def status_of(stage, outcome, category, last_seen, today):
     except Exception:
         quiet = 0
     if quiet > 365:
-        return "stalled"
+        if category in ZONING_CATS or stage == "ordinance/rezoning":
+            return "no recent update"      # ordinances don't 'die' the way projects do
+        # 'stalled' needs the town's own records: a county review is a one-time look, so silence there means nothing
+        return "stalled" if direct else "no recent update"
     if stage == "extension/time request":
         return "extension requested"
     return "active"
@@ -306,10 +310,13 @@ def build(rows):
             category=categorize([r.get("category") for r in g], [r.get("name") for r in g] + [r.get("use") for r in g] + [r.get("request") for r in g],
                                 [r.get("name") for r in g]),
             stage=cur_stage, outcome=latest("outcome"), request=latest("request"),
-            status=status_of(cur_stage, latest("outcome"), None, g[-1].get("meeting_date"), TODAY),
+            status=status_of(cur_stage, latest("outcome"), None, g[-1].get("meeting_date"), TODAY,
+                             direct=any(str(r.get("document_id") or "").split("/")[0] == m for r in g)),
             boards=sorted({r["board"] for r in g if r.get("board")}),
             first_seen=g[0].get("meeting_date"), last_seen=g[-1].get("meeting_date"), mentions=len(g),
             timeline=timeline)
+        if rec["status"] == "stalled" and rec["category"] in ZONING_CATS:
+            rec["status"] = "no recent update"
         pipeline.append(rec)
         for r in g:
             mapping[r["id"]] = pid
