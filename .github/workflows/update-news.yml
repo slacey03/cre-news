@@ -5,6 +5,8 @@ on:
     # Runs every hour, on the hour
     - cron: '0 * * * *'
   workflow_dispatch:  # Allows manual runs from the Actions tab
+    inputs:
+      recover: { description: "Also run the one-time month-by-month news recovery (yes/no)", required: false, default: "no" }
 
 permissions:
   contents: write  # Needed to commit the updated dashboard back to the repo
@@ -27,6 +29,10 @@ jobs:
 
       - name: Run scraper
         run: python scraper.py
+
+      - name: One-time news recovery (month by month since Dec 2024)
+        if: ${{ inputs.recover == 'yes' }}
+        run: python tools/news_backfill.py
 
       - name: Embed data into dashboard
         run: python embed_data.py

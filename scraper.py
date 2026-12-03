@@ -125,6 +125,11 @@ GOOGLE_NEWS_QUERIES = [
     'site:tiogapublishing.com (development OR commercial OR zoning)',
     'site:spotlightpa.org (development OR commercial OR zoning OR retail)',
     'site:mcall.com (opens OR "new location" OR lease OR developer OR zoning)',
+    # WFMZ blocks our direct feed (HTTP 429), so reach its stories through Google News
+    'site:wfmz.com ("could be coming" OR "planning commission" OR "zoning hearing" OR rezoning OR "land development")',
+    'site:wfmz.com (opens OR "new location" OR "now open" OR store OR restaurant OR warehouse OR apartments)',
+    'site:wfmz.com (Sheetz OR Wawa OR "Chick-fil-A" OR "7 Brew" OR Starbucks OR Aldi OR Lidl OR "Dollar General")',
+    'site:wfmz.com (developer OR "proposed" OR "plans call for" OR "site plan") "Lehigh Valley"',
 
     # County-by-county tenant news searches (added v6 — aggressive expansion)
     # These catch openings/closings/expansions that don't use formal CRE language
@@ -743,9 +748,33 @@ def run_scraper(max_workers=8):
     return articles, feed_status
 
 
+def keep_history(articles, path="articles.json"):
+    """The tracker remembers: every article found on an earlier run stays, even after it drops out of the feeds
+    and searches (Google only returns its current top results). New finds win over old copies of the same story."""
+    try:
+        old = json.load(open(path)).get("articles", [])
+    except Exception:
+        return articles
+    norm = lambda a: re.sub(r"[^a-z0-9]+", " ", re.sub(r"\s+-\s+[^-]+$", "", (a.get("title") or "").lower())).strip()
+    seen_ids = {a["id"] for a in articles}
+    seen_titles = {norm(a) for a in articles}
+    now_ts = datetime.now(timezone.utc).timestamp()
+    kept = 0
+    for a in old:
+        if a.get("id") in seen_ids or norm(a) in seen_titles:
+            continue
+        age_days = (now_ts - a["published_ts"]) / 86400 if a.get("published_ts") else 999
+        a["rank_score"] = round(a.get("topic_score", 0) * 2 + max(0, 30 - age_days) / 30 * 10, 2)
+        articles.append(a); seen_ids.add(a.get("id")); seen_titles.add(norm(a)); kept += 1
+    articles.sort(key=lambda a: a.get("rank_score", 0), reverse=True)
+    print(f"Kept {kept} articles from earlier runs that today's feeds no longer list")
+    return articles
+
+
 def main():
     start = time.time()
     articles, status = run_scraper()
+    articles = keep_history(articles)
     elapsed = round(time.time() - start, 1)
 
     result = {
