@@ -17,6 +17,24 @@
   "text": "here",
   "url": "https://bushkilltownship.com/forms/11_5_2026 BOS.pdf"
  },
+ "agenda_governing-body_2026-12-03_52d49ecddd": {
+  "board": "Governing Body",
+  "chars": 1350,
+  "collected_at": "2026-12-03T12:49:05+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "Bushkill Township",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "52d49ecddd9ebf22a38984f1aa0e9007aa8ba16bb832d80b6658590a234effcd",
+  "source_page": "https://bushkilltownship.com/",
+  "text": "here",
+  "url": "https://bushkilltownship.com/forms/12_3_2026 BOS.pdf"
+ },
  "agenda_planning-commission_2026-08-24_e8d9526920": {
   "board": "Planning Commission",
   "chars": 640,

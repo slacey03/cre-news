@@ -1048,5 +1048,20 @@
   "pages": 4,
   "title": "4b Planning Commission Minutes",
   "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Minutes/_10072026-1004"
+ },
+ "minutes_10282026-1013": {
+  "board": "1 Hanover Borough Council",
+  "chars": 17162,
+  "collected_at": "2026-12-03T12:47:14+00:00",
+  "county": "York",
+  "doc_id": "minutes_10282026-1013",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Hanover Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "1 Hanover Borough Council Minutes",
+  "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Minutes/_10282026-1013"
  }
 }

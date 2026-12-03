@@ -1814,6 +1814,36 @@
   "title": "City Council Minutes",
   "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Minutes/_10282026-760"
  },
+ "minutes_11162026-764": {
+  "board": "Zoning Hearing Board",
+  "chars": 6660,
+  "collected_at": "2026-12-03T12:41:37+00:00",
+  "county": "Northampton",
+  "doc_id": "minutes_11162026-764",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Minutes/_11162026-764"
+ },
+ "minutes_11232026-766": {
+  "board": "Zoning Hearing Board",
+  "chars": 9455,
+  "collected_at": "2026-12-03T12:41:27+00:00",
+  "county": "Northampton",
+  "doc_id": "minutes_11232026-766",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Minutes/_11232026-766"
+ },
  "minutes_11242026-771": {
   "board": "City Council",
   "chars": 10452,

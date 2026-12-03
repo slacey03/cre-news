@@ -26642,7 +26642,7 @@
     "number": null,
     "result": null,
     "seq": 17,
-    "title": "Bill 97 - There is a proposed amendment to review and adjust the expenditure of the Police HQ (Project 2602) and Life Safety & Wellness Center (Project 2801) buildings listed in the Projected General Obligation Bond Capital Improvement Projects in order to review updated versions of the projects in 2027. \r\n\r\nAn Ordinance of the City of Allentown, County of Lehigh, and Commonwealth of Pennsylvania, adopting the Capital Projects Fund Budget for 2027."
+    "title": "Bill 97 - There is an amendment to table the expenditures of the Police HQ (Project 2602) and Life Safety & Wellness Center (Project 2801) buildings listed in the Projected General Obligation Bond Capital Improvement Projects pending updates and in order to review updated versions of the projects. \r\nA special meeting will be scheduled for Wednesday January 27, 2027 solely for the purpose of reviewing all capital projects associated with bond procurement in March 2027, with a vote on those projects to take place at the following council meeting.\r\n\r\n\r\nAn Ordinance of the City of Allentown, County of Lehigh, and Commonwealth of Pennsylvania, adopting the Capital Projects Fund Budget for 2027."
    },
    {
     "action": null,
@@ -26876,8 +26876,8 @@
   "agenda_pdf": "https://allentownpa.legistar1.com/allentownpa/meetings/2026/12/6179_A_City_Council_26-12-02_Meeting_Agenda.pdf",
   "agenda_status": "Final",
   "board": "City Council",
-  "chars": 8340,
-  "collected_at": "2026-12-02T02:33:25+00:00",
+  "chars": 8586,
+  "collected_at": "2026-12-03T12:51:38+00:00",
   "county": "Lehigh",
   "event_id": 6179,
   "kind": "agenda items",
@@ -26885,9 +26885,9 @@
   "meeting_time": "6:30 PM",
   "minutes_pdf": null,
   "minutes_status": "Draft",
-  "modified_utc": "2026-12-01T21:00:58.003",
+  "modified_utc": "2026-12-03T02:21:36.553",
   "municipality": "City of Allentown",
-  "sha256": "3c7b6664aa2760667197ed32adf542e0605d93ea914be3111590f4dd4bf8a656",
+  "sha256": "09123c63aec87e3b6deb432607faa60acae03d07950c964d3c9b8f2bd1a2032b",
   "source_page": "https://allentownpa.legistar.com/MeetingDetail.aspx?LEGID=6179&GID=582&G=8D1E2BEA-B6DB-43D0-87C6-049E237EFA18",
   "url": "https://webapi.legistar.com/v1/allentownpa/events/6179/eventitems"
  },

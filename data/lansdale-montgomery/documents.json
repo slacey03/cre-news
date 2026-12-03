@@ -659,6 +659,21 @@
   "title": "Code Enforcement Agendas and Minutes",
   "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Agenda/_12022026-2125"
  },
+ "agenda_12152026-2126": {
+  "board": "Zoning Hearing Board",
+  "chars": 1901,
+  "collected_at": "2026-12-03T12:47:01+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12152026-2126",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Lansdale Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Zoning Hearing Board Agenda",
+  "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Agenda/_12152026-2126"
+ },
  "minutes_01192026-1983": {
   "board": "Planning Commission",
   "chars": 5838,
