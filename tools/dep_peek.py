@@ -1,8 +1,12 @@
-"""Check: the saved-copy function refuses the public key; a real document has text."""
-import os, requests, psycopg
-K = "sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX"; U = "https://jrlircehkzivwkcauzdt.supabase.co"
-with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    did, n = c.execute("select id, length(body) from documents where body is not null order by loaded_at desc limit 1").fetchone()
-print("SAMPLE doc has", n, "characters stored")
-r = requests.post(f"{U}/rest/v1/rpc/document_text", json={"doc_id": did}, headers={"apikey": K, "Content-Type": "application/json"}, timeout=30)
-print("ANON", r.status_code, r.text[:160])
+"""Read-only: robots.txt rules for Upper Macungie, Lower Macungie and Palmer's Granicus; what our collector's user agent may fetch."""
+import requests, urllib.robotparser as rp
+UA = "ZoningTrackBot/1.0 (+https://zoningtrack.com; hello@zoningtrack.com)"
+for host in ["https://www.uppermac.org", "https://uppermac.org", "https://www.lowermac.org", "https://lowermac.org", "https://palmertwp.granicus.com", "https://www.palmertwp.com"]:
+    try:
+        r = requests.get(host + "/robots.txt", headers={"User-Agent": UA}, timeout=30)
+        p = rp.RobotFileParser(); p.parse(r.text.splitlines())
+        home = requests.get(host + "/", headers={"User-Agent": UA}, timeout=30)
+        print("ROBOTS", host, r.status_code, "| allowed /:", p.can_fetch(UA, host + "/"), "| home", home.status_code, home.url[:60])
+        print("   ", r.text[:400].replace("\n", " ¶ "))
+    except Exception as e:
+        print("ROBOTS", host, "ERR", str(e)[:120])
