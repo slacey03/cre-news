@@ -1,4 +1,19 @@
 {
+ "agenda1f4e92a4c6f0": {
+  "board": "Governing Body",
+  "chars": 1841,
+  "collected_at": "2026-12-02T23:39:03+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-02-17",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "04. February 17, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=736"
+ },
  "agenda26e9031a5d31": {
   "board": "Governing Body",
   "chars": 2175,
@@ -28,6 +43,36 @@
   "source_page": "https://colebrookdale.org/meeting-minutes",
   "title": "12. June 15, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=770"
+ },
+ "agenda2b9851ad1fed": {
+  "board": "Governing Body",
+  "chars": 1926,
+  "collected_at": "2026-12-02T23:39:08+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-03-02",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "05. March 2, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=741"
+ },
+ "agenda323ad7b85557": {
+  "board": "Governing Body",
+  "chars": 2552,
+  "collected_at": "2026-12-02T23:38:20+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2025-01-06",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "1. January 6th, 2025 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=608"
  },
  "agenda4325cea66760": {
   "board": "Governing Body",
@@ -74,6 +119,21 @@
   "title": "11. June 1, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=768"
  },
+ "agenda6b39941bc96f": {
+  "board": "Governing Body",
+  "chars": 1779,
+  "collected_at": "2026-12-02T23:39:13+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-03-16",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "06. March 16, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=748"
+ },
  "agenda6c68a1424fef": {
   "board": "Governing Body",
   "chars": 1785,
@@ -88,6 +148,21 @@
   "source_page": "https://colebrookdale.org/meeting-minutes",
   "title": "19. October 5, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=799"
+ },
+ "agenda6fc9446cc93d": {
+  "board": "Governing Body",
+  "chars": 8957,
+  "collected_at": "2026-12-02T23:38:36+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-01-05",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "00. January 5, 2026 Reorganization Meeting",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=718"
  },
  "agenda79c144eafdcc": {
   "board": "Governing Body",
@@ -118,6 +193,36 @@
   "source_page": "https://colebrookdale.org/meeting-minutes",
   "title": "13. July 6, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=775"
+ },
+ "agenda7d51d17c1250": {
+  "board": "Governing Body",
+  "chars": 1498,
+  "collected_at": "2026-12-02T23:39:28+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-05-04",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "09. May 4, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=758"
+ },
+ "agenda7d9e37c4457d": {
+  "board": "Governing Body",
+  "chars": 2217,
+  "collected_at": "2026-12-02T23:38:58+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-01-20",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "02. January 20, 2026 Board of Commissioners Agenda Updated",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=728"
  },
  "agenda906162424e1d": {
   "board": "Governing Body",
@@ -164,6 +269,36 @@
   "title": "22. November 16, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=815"
  },
+ "agendabc3b9b196cc0": {
+  "board": "Planning Commission",
+  "chars": 698,
+  "collected_at": "2026-12-02T23:38:26+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2025-12-18",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "12. December 18, 2025 Planning Commission Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=704"
+ },
+ "agendac742e17e3315": {
+  "board": "Governing Body",
+  "chars": 2125,
+  "collected_at": "2026-12-02T23:38:31+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-01-05",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "01. January 5, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=717"
+ },
  "agendac7ee966e2d80": {
   "board": "Governing Body",
   "chars": 1719,
@@ -179,6 +314,51 @@
   "title": "21. November 2, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=809"
  },
+ "agendac83702c2ccc7": {
+  "board": "Governing Body",
+  "chars": 2414,
+  "collected_at": "2026-12-02T23:39:23+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-04-20",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "08. April 20, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=755"
+ },
+ "agendad70a01a97ae1": {
+  "board": "Governing Body",
+  "chars": 1884,
+  "collected_at": "2026-12-02T23:39:18+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-04-06",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "07. April 6, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=752"
+ },
+ "agendae4fdd97dd99f": {
+  "board": "Governing Body",
+  "chars": 1910,
+  "collected_at": "2026-12-02T23:38:58+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-02-02",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "03. February 2, 2026 Board of Commissioners Agenda",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=733"
+ },
  "agendae8bc6773e53a": {
   "board": "Governing Body",
   "chars": 2270,
@@ -193,5 +373,20 @@
   "source_page": "https://colebrookdale.org/meeting-minutes",
   "title": "15. August 3, 2026 Board of Commissioners Agenda",
   "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=782"
+ },
+ "minutes03d9acc748e2": {
+  "board": "Governing Body",
+  "chars": 11464,
+  "collected_at": "2026-12-02T23:38:41+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-01-05",
+  "municipality": "Colebrookdale Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://colebrookdale.org/meeting-minutes",
+  "title": "00. January 5, 2026 Reorganization Meeting Minutes",
+  "url": "https://colebrookdale.org/downloadmanager/download.aspx?downloadid=729"
  }
 }

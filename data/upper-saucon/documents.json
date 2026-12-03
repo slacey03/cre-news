@@ -14,6 +14,21 @@
   "title": "View Agenda",
   "url": "https://uppersaucon.org/wp-content/uploads/2026/01/BOS-Agenda-7-13-26-Meeting.pdf"
  },
+ "agenda1218266d3922": {
+  "board": "Planning Commission",
+  "chars": 768,
+  "collected_at": "2026-12-02T23:43:52+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-03-03",
+  "municipality": "Upper Saucon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uppersaucon.org/events/category/township-calendar/planning-commission/list/?eventDisplay=past",
+  "title": "View Agenda",
+  "url": "https://uppersaucon.org/wp-content/uploads/2026/01/PC-agenda-20260303.pdf"
+ },
  "agenda128975301e91": {
   "board": "Board of Supervisors",
   "chars": 505,
@@ -28,6 +43,21 @@
   "source_page": "https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past",
   "title": "View Agenda",
   "url": "https://uppersaucon.org/wp-content/uploads/2026/05/Agenda-PZ-Committee-Meeting-6-12-26.pdf"
+ },
+ "agenda3133a6cb50b0": {
+  "board": "Zoning Hearing Board",
+  "chars": 2546,
+  "collected_at": "2026-12-02T23:43:44+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-03-02",
+  "municipality": "Upper Saucon Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://uppersaucon.org/events/category/township-calendar/zoning-hearing-board/list/?eventDisplay=past",
+  "title": "View Agenda",
+  "url": "https://uppersaucon.org/wp-content/uploads/2026/01/ZHB-Notice-3-2-26.pdf"
  },
  "agenda429535e6654d": {
   "board": "Board of Supervisors",
@@ -88,6 +118,21 @@
   "source_page": "https://uppersaucon.org/events/category/township-calendar/zoning-hearing-board/list/?eventDisplay=past",
   "title": "View Agenda",
   "url": "https://uppersaucon.org/wp-content/uploads/2026/01/ZHB-Meeting-Notice-July-6-2026.pdf"
+ },
+ "agendaaf673112b006": {
+  "board": "Zoning Hearing Board",
+  "chars": 2003,
+  "collected_at": "2026-12-02T23:43:55+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-04-06",
+  "municipality": "Upper Saucon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uppersaucon.org/events/category/township-calendar/zoning-hearing-board/list/?eventDisplay=past",
+  "title": "View Agenda",
+  "url": "https://uppersaucon.org/wp-content/uploads/2026/01/ZHB-meeting-notice-April-6-2026.pdf"
  },
  "agendabbdec49f69b1": {
   "board": "Board of Supervisors",
