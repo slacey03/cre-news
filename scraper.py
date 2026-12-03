@@ -375,6 +375,10 @@ CRE_TERMS = {
 # Hard-exclude topics — these get rejected even if they pass geography/topic filters.
 # Expanded in v6 to actively reject the most common false-positive patterns.
 EXCLUDE_TERMS = [
+    # Government budgets and taxes ("proposed" pulls these in; they aren't projects)
+    "proposed budget", "budget proposal", "proposed 2026 budget", "proposed 2027 budget", "proposed 2028 budget",
+    "budget for the fiscal year", "fiscal year 2027", "tax hike", "tax increase", "tax bills", "property tax",
+    "millage", "spending plan", "budget increase", "balances budget", "balances proposed",
     # Sports
     "obituary", "obituaries", "high school sports", "college sports",
     "varsity", "football game", "basketball game", "baseball game",
@@ -800,6 +804,8 @@ def keep_history(articles, path="articles.json"):
     for a in old:
         if a.get("id") in seen_ids or norm(a) in seen_titles:
             continue
+        if any(t in normalize_text((a.get("title") or "") + " " + (a.get("summary") or "")) for t in EXCLUDE_TERMS):
+            continue   # filters added later also clean what's already saved
         age_days = (now_ts - a["published_ts"]) / 86400 if a.get("published_ts") else 999
         a["rank_score"] = round(a.get("topic_score", 0) * 2 + max(0, 30 - age_days) / 30 * 10, 2)
         articles.append(a); seen_ids.add(a.get("id")); seen_titles.add(norm(a)); kept += 1
