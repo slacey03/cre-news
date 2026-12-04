@@ -1,0 +1,32 @@
+{
+ "agenda01937e0eea9b": {
+  "board": "Township Meetings",
+  "chars": 520,
+  "collected_at": "2026-12-04T15:34:36+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-04-11",
+  "municipality": "Tredyffrin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.tredyffrin.gov/Boards-Commissions/Arts-Commission",
+  "title": "Rock Painting in George Lorimer Preserve: April 11, 2026 (PDF, 2MB)",
+  "url": "https://www.tredyffrin.gov/files/assets/township/v/1/document-central/boards-and-commissions-documents/arts-commission/kindness-rock-painting-flyer-april-11-2026.pdf"
+ },
+ "agenda1885b087a250": {
+  "board": "Township Meetings",
+  "chars": 2537,
+  "collected_at": "2026-12-04T15:34:31+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-02-01",
+  "municipality": "Tredyffrin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.tredyffrin.gov/Boards-Commissions/Arts-Commission",
+  "title": "Black and White Photography Exhibit: February 2026 through April 2026 (PDF, 188KB)",
+  "url": "https://www.tredyffrin.gov/files/assets/township/v/2/document-central/boards-and-commissions-documents/arts-commission/spring-2026-bw-photography-exhibit-website.pdf"
+ }
+}
