@@ -206,7 +206,13 @@ def run_batch(conn, client, limit):
 def main(mode="trial", limit="20"):
     client = anthropic.Anthropic()
     conn = connect()
-    conn.execute(SETUP_SQL); conn.commit()
+    # schema changes need a table lock; only run them when something is actually missing
+    have = conn.execute("""select count(*) from information_schema.columns where table_schema = 'public' and
+                           ((table_name = 'projects' and column_name in ('category', 'project_municipality', 'acres', 'square_feet'))
+                            or (table_name = 'documents' and column_name = 'extract_version'))""").fetchone()[0]
+    if have < 5 or not conn.execute("select to_regclass('public.extract_batches')").fetchone()[0]:
+        conn.execute(SETUP_SQL)
+    conn.commit()
     if mode == "redo-all":
         n = conn.execute("update documents set extracted_at = null, extract_version = null where extracted_at is not null").rowcount
         conn.commit(); print(f"{n} documents marked for re-extraction"); return
