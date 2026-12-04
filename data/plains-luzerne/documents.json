@@ -359,6 +359,21 @@
   "title": "Tax Payers Agenda November 13, 2025",
   "url": "https://www.plainstownship.org/wp-content/uploads/2025/11/Tax-Payers-Agenda-November-13-2025-1.pdf"
  },
+ "agenda96c0fac6df25": {
+  "board": "Township Meetings",
+  "chars": 745,
+  "collected_at": "2026-12-04T18:59:15+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Plains Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+  "title": "Work Session Agenda December 7, 2026",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Work-Session-Agenda-December-7-2026.pdf"
+ },
  "agendaa725415375df": {
   "board": "Township Meetings",
   "chars": 3140,
@@ -658,6 +673,21 @@
   "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
   "title": "PTPC Agenda January 2026",
   "url": "https://www.plainstownship.org/wp-content/uploads/2026/01/PTPC-Agenda-January-2026.pdf"
+ },
+ "minutes0f254f82b748": {
+  "board": "Planning Commission",
+  "chars": 1687,
+  "collected_at": "2026-12-04T18:59:04+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Plains Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/planning-meeting-minutes/",
+  "title": "PTPC Meeting Minutes November 2026",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/PTPC-Meeting-Minutes-November-2026.pdf"
  },
  "minutes179cdcb09ae8": {
   "board": "Township Meetings",

@@ -299,6 +299,21 @@
   "title": "View Agenda",
   "url": "https://colliertownship.net/wp-content/uploads/2026/10/Agenda-Collier-CSC-10-21-2026.pdf"
  },
+ "agenda3c371aa0910c": {
+  "board": "Board of Commissioners",
+  "chars": 361,
+  "collected_at": "2026-12-04T18:42:03+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Collier Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Agenda",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/December-8-2026-agenda.pdf"
+ },
  "agenda3f00d6545446": {
   "board": "Board of Commissioners",
   "chars": 2988,

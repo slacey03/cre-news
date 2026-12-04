@@ -119,6 +119,36 @@
   "title": "Download",
   "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/06/May-7-2026-1.pdf"
  },
+ "minutes523222477dc5": {
+  "board": "Township Meetings",
+  "chars": 4914,
+  "collected_at": "2026-12-04T18:46:29+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "East Donegal Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastdonegaltwp.com/about/meeting-minutes/",
+  "title": "Download",
+  "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/12/October-1-2026-1.pdf"
+ },
+ "minutes5262c6b2af15": {
+  "board": "Township Meetings",
+  "chars": 6459,
+  "collected_at": "2026-12-04T18:46:39+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "East Donegal Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastdonegaltwp.com/about/meeting-minutes/",
+  "title": "Download",
+  "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/12/November-5-2026.pdf"
+ },
  "minutes6f045385994b": {
   "board": "Township Meetings",
   "chars": 7002,
@@ -238,5 +268,35 @@
   "source_page": "https://eastdonegaltwp.com/about/meeting-minutes/",
   "title": "Download",
   "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/09/August-18-2026-Work-Session.pdf"
+ },
+ "minutesf0cc21f305fa": {
+  "board": "Township Meetings",
+  "chars": 4419,
+  "collected_at": "2026-12-04T18:46:44+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "East Donegal Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastdonegaltwp.com/about/meeting-minutes/",
+  "title": "Download",
+  "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/12/November-17-2026-Work-Session.pdf"
+ },
+ "minutesf379e81df332": {
+  "board": "Township Meetings",
+  "chars": 6423,
+  "collected_at": "2026-12-04T18:46:34+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "East Donegal Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastdonegaltwp.com/about/meeting-minutes/",
+  "title": "Download",
+  "url": "https://eastdonegaltwp.com/wp-content/uploads/2026/12/October-20-2026-Work-Session.pdf"
  }
 }
