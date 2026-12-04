@@ -1,1 +1,17 @@
-{}
+{
+ "agenda_10062025-2": {
+  "board": "City Council",
+  "chars": 1881,
+  "collected_at": "2026-12-04T05:33:23+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_10062025-2",
+  "kind": "agenda",
+  "meeting_date": "2025-10-06",
+  "municipality": "Swarthmore Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "10.6.2025 Council Meeting Agenda",
+  "url": "https://www.swarthmorepa.org/AgendaCenter/ViewFile/Agenda/_10062025-2"
+ }
+}
