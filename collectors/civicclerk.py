@@ -107,7 +107,7 @@ def collect(key):
 
 if __name__ == "__main__":
     from concurrent.futures import ThreadPoolExecutor
-    only = [k for k in sys.argv[1:] if k in SITES] or list(SITES)
+    only = [k for k in sys.argv[1:] if k in SITES] if sys.argv[1:] else list(SITES)   # ignore other collectors' towns
     def run(k):
         try:
             n = collect(k); record_health(k, new=n); return k, n
