@@ -262,12 +262,27 @@ def pdf_text(content):
     return "\n\n".join((p.extract_text() or "") for p in reader.pages), len(reader.pages)
 
 
+import threading
+_OCR_LOCK = threading.Lock()   # one scanned document at a time per job: OCR is memory-heavy
+OCR_MAX_PAGES = 150
+
+
 def ocr_text(content):
-    """Read text from a scanned PDF with Tesseract OCR (installed on the GitHub runner)."""
-    from pdf2image import convert_from_bytes
+    """Read text from a scanned PDF with Tesseract OCR (installed on the GitHub runner), one page at a time so a
+    long scanned packet can't exhaust the runner's memory."""
+    from pdf2image import convert_from_bytes, pdfinfo_from_bytes
     import pytesseract
-    pages = convert_from_bytes(content, dpi=300)
-    return "\n\n".join(pytesseract.image_to_string(img) for img in pages)
+    with _OCR_LOCK:
+        try:
+            n = int(pdfinfo_from_bytes(content).get("Pages", 0))
+        except Exception:
+            n = OCR_MAX_PAGES
+        out = []
+        for p in range(1, min(n, OCR_MAX_PAGES) + 1):
+            imgs = convert_from_bytes(content, dpi=200, first_page=p, last_page=p)
+            for img in imgs:
+                out.append(pytesseract.image_to_string(img)); img.close()
+        return "\n\n".join(out)
 
 
 def collect(muni):
