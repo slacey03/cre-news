@@ -18,7 +18,7 @@ for attempt in range(40):
     try:
         conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
         break
-    except psycopg.errors.LockNotAvailable:
+    except (psycopg.errors.LockNotAvailable, psycopg.errors.DeadlockDetected):
         conn.rollback(); print(f"  tables busy, retrying ({attempt + 1})"); time.sleep(20)
 else:
     raise SystemExit("tables stayed busy; try again later")
