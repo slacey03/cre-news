@@ -1,0 +1,47 @@
+{
+ "agenda50ad033724d7": {
+  "board": "Board of Supervisors",
+  "chars": 16739,
+  "collected_at": "2026-12-04T14:47:56+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2025-08-26",
+  "municipality": "Smithfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "source_page": "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
+  "title": "1-Agenda-08.26.2025_web.pdf",
+  "url": "https://smithfieldtownship.com/wp-content/uploads/2025/08/1-Agenda-08.26.2025_web.pdf"
+ },
+ "agenda80d51f96d568": {
+  "board": "Board of Supervisors",
+  "chars": 10091,
+  "collected_at": "2026-12-04T14:48:01+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2025-09-01",
+  "municipality": "Smithfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
+  "title": "0-2025-09.23-Agenda_web.pdf",
+  "url": "https://smithfieldtownship.com/wp-content/uploads/2025/09/0-2025-09.23-Agenda_web.pdf"
+ },
+ "minutes225c0658fdd8": {
+  "board": "Board of Supervisors",
+  "chars": 8713,
+  "collected_at": "2026-12-04T14:48:07+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2025-12-17",
+  "municipality": "Smithfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
+  "title": "2025-12-17-BOS-Minutes.pdf",
+  "url": "https://smithfieldtownship.com/wp-content/uploads/2026/01/2025-12-17-BOS-Minutes.pdf"
+ }
+}

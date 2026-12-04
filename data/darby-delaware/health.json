@@ -1,0 +1,9 @@
+[
+{
+"run_at": "2026-12-04T12:53:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://darbyborough.com/government/minutes/: HTTPSConnectionPool(host='darbyborough.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='darbyborough.com', port=443) at 0x7b1872f747a0>, 'Connection to darbyborough.com timed out. (connect "
+}
+]
