@@ -417,7 +417,6 @@
   </div>
   <div class="tools-bar" id="tools-bar" style="display:none">
     <span class="tb-count" id="tb-count"></span>
-    <button class="btn" type="button" id="csv-btn">Download CSV</button>
     <button class="btn primary" type="button" id="save-btn">Save search &amp; get alerts</button>
     <button class="btn" type="button" id="alerts-btn">My alerts</button>
   </div>
@@ -440,7 +439,7 @@
 
   <div class="colophon">
     <span>Updated daily from public municipal records</span>
-    <span><a href="/signup">Create a free account →</a></span>
+    <span><a href="/signup">Start a free 3-day trial →</a></span>
     <span>Powered by ZoningTrack · Dashboard v0.2</span>
   </div>
 </div>
@@ -460,7 +459,7 @@ const GROUPS = {
   residential: ['multifamily', 'residential subdivision', 'residential minor'],
   zoning: ['zoning text or map amendment'],
 };
-let ROWS = [], member = false, paid = false, freeCounty = null, activeId = null, activeFilter = 'all';
+let ROWS = [], member = false, paid = false, trial = null, activeId = null, activeFilter = 'all';
 
 document.getElementById('dateline').textContent =
   new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
@@ -487,19 +486,14 @@ function renderAuth(session) {
   if (nl) { nl.textContent = session ? 'Log out' : 'Log in'; nl.onclick = session ? (e => { e.preventDefault(); sb.auth.signOut(); }) : null; }
   if (!session) {
     bar.innerHTML = `<span><strong>Preview:</strong> the latest notable projects. Members see every project with address, parcel, applicant, timeline and source documents.</span>
-      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/signup">Create a free account</a><a class="btn" href="/login">Log in</a></span>`;
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/signup">Start free trial</a><a class="btn" href="/login">Log in</a></span>`;
   } else if (!member) {
-    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Pick your home county to see every project there, free:
-      <select class="sort-select" id="pick-county" onchange="pickCounty(this.value)"><option value="">Choose a county</option></select></span>
-      <button class="btn" onclick="sb.auth.signOut()">Sign out</button>`;
-    sb.from('county_counts').select('*').order('county').then(({ data }) => {
-      const el = document.getElementById('pick-county');
-      if (el) el.innerHTML += (data || []).map(c => `<option value="${esc(c.county)}">${esc(c.county)} County (${Number(c.projects).toLocaleString('en-US')})</option>`).join('');
-    });
-  } else if (!paid) {
-    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong> · free account: <strong>${esc(freeCounty)} County</strong>.
-      Pro adds every county, the map, email alerts and CSV export.</span>
-      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">Upgrade to Pro</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
+    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Your free trial has ended. Subscribe to keep full access to every project in Pennsylvania.</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">See plans</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
+  } else if (trial && trial.status === 'trial') {
+    const left = Math.max(0, new Date(trial.ends) - new Date()), d = Math.floor(left / 864e5), h = Math.floor(left % 864e5 / 36e5);
+    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong> · <strong>free trial</strong>: ${d ? d + ' day' + (d > 1 ? 's' : '') + ' ' : ''}${h} hour${h === 1 ? '' : 's'} left</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">Subscribe</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
   } else {
     bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong> · full access</span>
       <button class="btn" onclick="sb.auth.signOut()">Sign out</button>`;
@@ -511,7 +505,7 @@ const SLIM = 'id,municipality_key,municipality,county,name,address,parcel,plan_n
 async function loadTimeline(r) {
   if (r.timeline || r._loading) return;
   r._loading = true;
-  const { data } = await sb.from(paid ? 'pipeline' : 'pipeline_free').select('timeline').eq('id', r.id).single();
+  const { data } = await sb.from('pipeline').select('timeline').eq('id', r.id).single();
   r.timeline = (data && data.timeline) || []; r._loading = false;
   if (r.id === activeId) renderDetail();
 }
@@ -524,8 +518,11 @@ function fillTownships() {
 }
 
 async function loadData(session) {
-  member = false; paid = false; freeCounty = null;
+  member = false; paid = false; trial = null;
   if (session) {
+    // first sign-in starts the 3-day trial; later it reports trial / member / ended
+    const { data: t } = await sb.rpc('start_trial');
+    trial = t || null;
     // The database returns at most 1,000 rows per request: page through until every project is loaded
     const PAGE = 1000; let data = [], error = null;
     for (let from = 0; ; from += PAGE) {
@@ -537,7 +534,6 @@ async function loadData(session) {
       if (!res.data || res.data.length < PAGE) break;
     }
     if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = paid = true; }
-    if (!paid) await loadFree();
   }
   if (!member) {
     const { data } = await sb.from('pipeline_teaser').select('*');
@@ -547,13 +543,12 @@ async function loadData(session) {
   document.getElementById('controls').classList.toggle('member', member);
   if (member) {
     const counties = [...new Set(ROWS.map(r => r.county).filter(Boolean))].sort();
-    document.getElementById('county').innerHTML = (paid ? '<option value="all">All Counties</option>' : '') +
+    document.getElementById('county').innerHTML = '<option value="all">All Counties</option>' +
       counties.map(c => `<option value="${esc(c)}">${esc(c)} County</option>`).join('');
     fillTownships();
   }
   document.getElementById('tools-bar').style.display = paid ? '' : 'none';
   if (!paid) document.getElementById('alerts-panel').style.display = 'none';
-  document.getElementById('county').disabled = !paid;
   renderAuth(session);
   const wanted = new URLSearchParams(location.search).get('p');
   activeId = (wanted && ROWS.some(r => r.id === wanted)) ? wanted : (ROWS[0]?.id ?? null);
@@ -561,33 +556,6 @@ async function loadData(session) {
   // links from alert emails carry the saved search's filters (?f=...)
   const f = new URLSearchParams(location.search).get('f');
   if (paid && f) { try { applyFilters(JSON.parse(f)); } catch (e) {} }
-}
-
-// Free accounts: one home county, read from pipeline_free (no map coordinates)
-async function loadFree() {
-  let { data: county } = await sb.rpc('free_county');
-  const wanted = new URLSearchParams(location.search).get('home') || (() => { try { return localStorage.getItem('zt_home'); } catch (e) { return null; } })();
-  if (!county && wanted) {
-    const res = await sb.rpc('set_free_county', { c: wanted });
-    if (!res.error) { county = res.data; try { localStorage.removeItem('zt_home'); } catch (e) {} }
-  }
-  if (!county) return;
-  freeCounty = county;
-  let data = [];
-  for (let from = 0; ; from += 1000) {
-    const res = await sb.from('pipeline_free').select(SLIM.replace(',lat,lon', '')).order('last_seen', { ascending: false, nullsFirst: false })
-      .order('id', { ascending: true }).range(from, from + 999);
-    if (res.error) break;
-    data = data.concat(res.data || []);
-    if (!res.data || res.data.length < 1000) break;
-  }
-  ROWS = data; member = true;
-}
-async function pickCounty(c) {
-  if (!c) return;
-  const { error } = await sb.rpc('set_free_county', { c });
-  if (error) { alert(error.message); return; }
-  const { data } = await sb.auth.getSession(); loadData(data.session);
 }
 
 function matches(r) {
@@ -718,8 +686,7 @@ function renderFeed() {
       <div class="tags">${isNew(r) ? '<span class="tag newwk">New this week</span>' : ''}${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span>${r.mentions > 1 ? `<span class="tag">${r.mentions} meetings</span>` : ''}${member && (r.news || []).length ? `<span class="tag stage">In the news</span>` : ''}</div>
     </div>`).join('')
     + (list.length > 400 ? `<div class="more">Showing 400 of ${list.length}. Narrow with search or filters.</div>` : '')
-    + (!member ? `<div class="lock"><h3>Thousands more projects</h3><p>Create a free account to see every project in your home county, or go Pro for all of Pennsylvania.</p><a class="btn primary" href="/signup">Create a free account</a></div>`
-      : !paid ? `<div class="lock"><h3>Every county in Pennsylvania</h3><p>Your free account covers ${esc(freeCounty)} County. Pro adds every county, the project map, email alerts and CSV export.</p><a class="btn primary" href="/pricing">See Pro</a></div>` : '');
+    + (!member ? `<div class="lock"><h3>Thousands more projects</h3><p>Try everything free for 3 days: every project in Pennsylvania, the map and email alerts. No card needed.</p><a class="btn primary" href="/signup">Start free trial</a></div>` : '');
 }
 
 function field(label, val, fromNews) {
@@ -922,7 +889,7 @@ function renderMap() {
   lastActive = activeId;
 }
 
-// ---- Member tools: CSV download, saved searches with email alerts, weekly digest preference ----
+// ---- Member tools: saved searches with email alerts, weekly digest preference ----
 const val = id => document.getElementById(id).value, chk = id => document.getElementById(id).checked;
 function currentFilters() {
   return { q: val('search').trim(), county: val('county'), township: val('township'), status: val('status'),
@@ -948,28 +915,6 @@ function describeFilters(f) {
   if (f.status && f.status !== 'all') bits.push(document.querySelector(`#status option[value="${f.status}"]`)?.textContent || f.status);
   if (f.dep_only) bits.push('DEP permits');
   return bits.length ? bits.join(' · ') : 'All projects, statewide';
-}
-
-function csvCell(v) {
-  if (v == null) return '';
-  if (Array.isArray(v)) v = v.join('; ');
-  v = String(v);
-  if (/^[=+\-@]/.test(v)) v = "'" + v;            // keep spreadsheets from treating text as a formula
-  return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
-}
-function downloadCsv() {
-  const list = ROWS.filter(matches);
-  const cols = [['Project', 'name'], ['Address', 'address'], ['Municipality', 'municipality'], ['County', 'county'], ['Category', 'category'],
-    ['Status', 'status'], ['Stage', 'stage'], ['Outcome', 'outcome'], ['Request', 'request'], ['Use', 'use'], ['Size', 'size'], ['Acres', 'acres'],
-    ['Square feet', 'square_feet'], ['Zoning', 'zoning'], ['Parcel', 'parcel'], ['Plan numbers', 'plan_numbers'], ['Applicant', 'applicant'],
-    ['Owner', 'owner'], ['Boards', 'boards'], ['First seen', 'first_seen'], ['Last activity', 'last_seen'], ['Mentions', 'mentions']];
-  const lines = [cols.map(c => c[0]).concat('Link').join(',')].concat(list.map(r =>
-    cols.map(c => csvCell(r[c[1]])).concat(csvCell(location.origin + urlFor(r.id))).join(',')));
-  const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `zoningtrack-${new Date().toISOString().slice(0, 10)}.csv`;
-  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
 async function saveSearch() {
@@ -1003,7 +948,6 @@ async function setDigest(on) {
   const { data: { user } } = await sb.auth.getUser();
   if (user) await sb.from('email_prefs').upsert({ user_id: user.id, digest: on, updated_at: new Date().toISOString() });
 }
-document.getElementById('csv-btn').onclick = downloadCsv;
 document.getElementById('save-btn').onclick = saveSearch;
 document.getElementById('alerts-btn').onclick = () => renderAlerts();
 

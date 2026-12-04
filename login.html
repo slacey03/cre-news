@@ -268,11 +268,11 @@
     <button class="btn primary" type="submit" id="save">Save password and log in</button>
     <div class="msg" id="msg2"></div>
   </form>
-  <p class="note">New to ZoningTrack? <a href="/signup">Create a free account</a> and see every project in your county.</p>
+  <p class="note">New to ZoningTrack? <a href="/signup">Start a free 3-day trial</a>. No card needed.</p>
 
   <div class="colophon">
     <span>© 2026 ZoningTrack · Pennsylvania</span>
-    <span><a href="/signup">Create a free account →</a></span>
+    <span><a href="/signup">Start a free 3-day trial →</a></span>
     <span><a href="/about" class="mail" data-u="hello" data-d="zoningtrack.com" data-show>Email us</a></span>
   </div>
 </div>
@@ -299,7 +299,7 @@ sb.auth.getSession().then(({ data }) => {
 });
 
 // Before launch only emails on the members list can log in or get emails from this page.
-// Anyone can log in now: free accounts see their home county, paying members see everything.
+// Anyone can log in: the first sign-in starts a 3-day free trial; paying members see everything.
 async function allowed(email) { return !!email; }
 const emailVal = () => $('email').value.trim().toLowerCase();
 

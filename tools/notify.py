@@ -102,10 +102,10 @@ def recipients(conn, kind):
             on m.email_hash = encode(sha256(convert_to(lower(u.email), 'UTF8')), 'hex')
           left join email_prefs p on p.user_id = u.id
          where (m.expires_at is null or m.expires_at > now()) and u.email is not null""").fetchall()
-    if kind == "digest":   # free accounts get the weekly digest too
+    if kind == "digest":   # people whose free trial ended still get the weekly digest (unsubscribe link in every email)
         rows += conn.execute("""
             select u.id, u.email, coalesce(p.digest, true), p.token
-              from auth.users u join free_users f on f.user_id = u.id
+              from auth.users u join trials t on t.email_hash = encode(sha256(convert_to(lower(u.email), 'UTF8')), 'hex')
               left join email_prefs p on p.user_id = u.id
              where u.email is not null""").fetchall()
         seen = set(); rows = [r for r in rows if not (r[0] in seen or seen.add(r[0]))]

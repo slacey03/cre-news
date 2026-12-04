@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Create a free account — ZoningTrack</title>
+<title>Start your free trial — ZoningTrack</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZoningTrack">
 <meta property="og:title" content="Log in to ZoningTrack">
@@ -245,28 +245,26 @@
 
   <header class="masthead">
     <div class="masthead-meta">
-      <span>Free account</span>
+      <span>Free trial</span>
       <span>Pennsylvania</span>
     </div>
     <h1 class="section-title">Sign<span class="green">Up</span></h1>
-    <p class="section-subtitle">Free, no card needed. Pick your home county and see every project we track there.</p>
+    <p class="section-subtitle">Full access free for 3 days. No card needed.</p>
   </header>
 
   <ul class="perks">
-    <li>Every tracked project in your county, with address, parcel, applicant, status and full meeting history</li>
-    <li>The weekly digest: the biggest new projects across Pennsylvania, every Monday</li>
-    <li>Upgrade to Pro anytime for every county, the map, email alerts and CSV export</li>
+    <li>Every tracked project in Pennsylvania, with address, parcel, applicant, status and full meeting history</li>
+    <li>The project map, saved searches and email alerts</li>
+    <li>When the 3 days are up, subscribe to keep access. Nothing is charged automatically.</li>
   </ul>
 
   <form class="login-card" id="signup">
     <label for="email">Email</label>
     <input type="email" id="email" placeholder="you@company.com" autocomplete="email" required>
-    <label for="county">Home county</label>
-    <select id="county" required><option value="">Loading counties…</option></select>
-    <button class="btn primary" type="submit" id="go">Create my free account</button>
+    <button class="btn primary" type="submit" id="go">Start my free trial</button>
     <div class="msg" id="msg"></div>
   </form>
-  <p class="note">Already have an account? <a href="/login">Log in</a>. You can change your home county once every 30 days.</p>
+  <p class="note">Already have an account? <a href="/login">Log in</a>. One free trial per email address.</p>
 
   <div class="colophon">
     <span>© 2026 ZoningTrack · Pennsylvania</span>
@@ -281,25 +279,16 @@ const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const say = (text, ok) => { $('msg').className = 'msg' + (ok ? ' ok' : ''); $('msg').textContent = text; };
-sb.from('county_counts').select('*').order('county').then(({ data }) => {
-  $('county').innerHTML = '<option value="">Choose a county</option>' + (data || []).map(c =>
-    `<option value="${esc(c.county)}">${esc(c.county)} County (${Number(c.projects).toLocaleString('en-US')} projects)</option>`).join('');
-  const pre = new URLSearchParams(location.search).get('county');
-  if (pre) $('county').value = pre;
-});
 sb.auth.getSession().then(({ data }) => { if (data.session) location.replace('/dashboard'); });
 $('signup').onsubmit = async e => {
   e.preventDefault();
-  const email = $('email').value.trim().toLowerCase(), county = $('county').value;
-  if (!county) return say('Choose your home county.');
+  const email = $('email').value.trim().toLowerCase();
   $('go').disabled = true; say('Sending…');
-  // the county is applied on the first sign-in (the dashboard reads it back from the sign-in link)
-  try { localStorage.setItem('zt_home', county); } catch (e) {}
-  const redirect = location.origin + '/dashboard?home=' + encodeURIComponent(county);
+  const redirect = location.origin + '/dashboard';
   const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect, shouldCreateUser: true } });
   $('go').disabled = false;
   say(error ? 'Could not send the link: ' + error.message
-    : 'Check your inbox for a sign-in link (check junk too). Open it on this device and your account is ready.', !error);
+    : 'Check your inbox for a sign-in link (check junk too). Your 3-day trial starts when you open it.', !error);
 };
 </script>
 <script>
