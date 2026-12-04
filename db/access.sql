@@ -118,3 +118,57 @@ create table if not exists alert_sent (
   search_id bigint references saved_searches(id) on delete cascade, pipeline_id text, sent_at timestamptz default now(),
   primary key (search_id, pipeline_id));
 alter table alert_sent enable row level security;
+
+-- Free accounts: anyone can sign up and pick one home county. They see that county's projects in full
+-- (no map coordinates, no saved copies, no alerts or CSV); paying members see everything.
+create table if not exists free_users (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  county text not null,
+  created_at timestamptz default now(),
+  county_changed_at timestamptz default now());
+alter table free_users enable row level security;
+drop policy if exists own_free on free_users;
+create policy own_free on free_users for select to authenticated using (user_id = auth.uid());
+grant select on free_users to authenticated;
+
+create or replace function public.free_county() returns text
+  language sql stable security definer set search_path = public as $$
+  select county from free_users where user_id = auth.uid()
+$$;
+revoke all on function public.free_county() from public;
+grant execute on function public.free_county() to authenticated;
+
+-- Pick (or, once every 30 days, change) the home county.
+create or replace function public.set_free_county(c text) returns text
+  language plpgsql security definer set search_path = public as $$
+declare cur free_users;
+begin
+  if auth.uid() is null then raise exception 'sign in first'; end if;
+  if not exists (select 1 from pipeline where county = c) then raise exception 'unknown county'; end if;
+  select * into cur from free_users where user_id = auth.uid();
+  if not found then
+    insert into free_users (user_id, county) values (auth.uid(), c);
+  elsif cur.county <> c then
+    if cur.county_changed_at > now() - interval '30 days' then
+      raise exception 'home county can be changed once every 30 days';
+    end if;
+    update free_users set county = c, county_changed_at = now() where user_id = auth.uid();
+  end if;
+  return c;
+end $$;
+revoke all on function public.set_free_county(text) from public;
+grant execute on function public.set_free_county(text) to authenticated;
+
+-- What a free account reads: its own county only, without map coordinates.
+create or replace view public.pipeline_free as
+  select id, municipality_key, municipality, county, name, address, parcel, plan_numbers, owner, applicant, zoning, use, size,
+         acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, news, news_first, status, timeline
+    from pipeline where county = public.free_county();
+revoke all on public.pipeline_free from anon, authenticated;
+grant select on public.pipeline_free to authenticated;
+
+-- Counties to choose from at sign-up (public: just names and counts).
+create or replace view public.county_counts as
+  select county, count(*) as projects from pipeline where county is not null group by county;
+revoke all on public.county_counts from anon, authenticated;
+grant select on public.county_counts to anon, authenticated;

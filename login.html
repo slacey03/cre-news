@@ -233,7 +233,7 @@
       <a href="/newstracker">NewsTracker</a>
       <a href="/about">About</a>
       <a href="/login" class="nav-login active" id="nav-login">Log in</a>
-      <a href="/waitlist" class="nav-signup">Sign up</a>
+      <a href="/signup" class="nav-signup">Sign up</a>
     </nav>
   </div>
 
@@ -268,11 +268,11 @@
     <button class="btn primary" type="submit" id="save">Save password and log in</button>
     <div class="msg" id="msg2"></div>
   </form>
-  <p class="note">Member logins open at launch. Not a member yet? <a href="/waitlist">Sign up for the waitlist</a> to be first in line.</p>
+  <p class="note">New to ZoningTrack? <a href="/signup">Create a free account</a> and see every project in your county.</p>
 
   <div class="colophon">
     <span>© 2026 ZoningTrack · Pennsylvania</span>
-    <span><a href="/waitlist">Sign up for the waitlist →</a></span>
+    <span><a href="/signup">Create a free account →</a></span>
     <span><a href="/about" class="mail" data-u="hello" data-d="zoningtrack.com" data-show>Email us</a></span>
   </div>
 </div>
@@ -299,12 +299,8 @@ sb.auth.getSession().then(({ data }) => {
 });
 
 // Before launch only emails on the members list can log in or get emails from this page.
-async function allowed(email) {
-  const { data, error } = await sb.rpc('can_login', { email });
-  if (error) { say(msg, 'Something went wrong. Please try again in a minute.'); return false; }
-  if (!data) say(msg, WAIT, false, true);
-  return !!data;
-}
+// Anyone can log in now: free accounts see their home county, paying members see everything.
+async function allowed(email) { return !!email; }
 const emailVal = () => $('email').value.trim().toLowerCase();
 
 $('login').onsubmit = async e => {
