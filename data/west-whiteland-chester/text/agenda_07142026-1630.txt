@@ -1,0 +1,779 @@
+ 
+Etiquette for 
+hybrid meetings 
+ 
+WEST WHITELAND TOWNSHIP 
+Planning Commission 
+Agenda 
+Tuesday, July 14, 2026 
+7:00 P.M. 
+ 
+REVIEW OF MEETING MINUTES 
+ 
+Approval of Meeting Minutes: June 16, 2026 
+Approval of Meeting Minutes: June 30, 2026 
+ 
+PUBLIC COMMENT/CONCERNS/QUESTIONS 
+ 
+Comments or questions regarding issues NOT on the agenda should be raised at this time.  
+Members of the public will have an opportunity to ask questions and comment upon agenda 
+items during the discussion on those items. 
+ 
+PLANS 
+ 
+None 
+ 
+OLD BUSINESS 
+ 
+Recommendation regarding a proposed Zoning Ordinance amendment addressing data centers.  
+ 
+NEW BUSINESS 
+ 
+To review a proposed Zoning Ordinance amendment to the development regulations for the high-
+density single-family option in the O/R zoning district, regarding accessory decks. 
+ 
+ANNOUNCEMENTS 
+ 
+ 
+ADJOURNMENT 
+ 
+ 
+Next Meeting: July 28, 2026 
+ 
+Meeting will be held in-person and via Zoom 
+Register for Zoom Meeting 
+    Call by Phone: 1-646-558-8656    
+Meeting ID: 873 0897 0242 Passcode: 507637 
+Meeting Packets can be found on the Township website 
+ i d   i  i i   l  k l l  i  h  i h   
+ 
+
+1 
+ 
+MEMORANDUM 
+TO:  Planning Commission 
+FROM:  John R. Weller, AICP 
+   Director of Planning and Zoning 
+SUBJECT:  Proposed zoning regulations for data centers 
+ DATE:  July 10, 2026 
+ 
+The attached “red line” draft of the proposed amendment to the Zoning Ordinance shows revi-
+sions to the June 2026 version made by Staff in response to the discussion at the June 30 
+meeting.  As before, changes to the prior version that were approved are no longer highlighted; 
+the highlights indicate only the changes from the June version: 
+• p.2 – New §325-28.4.B(3) provides a definition for the term “facility.” 
+• p.3 – Requirement to include estimated rates of water consumption and wastewater dis-
+charge has been added to the information required with a conditional use application. 
+• p.5 – This is the most important change: §325-28.4.D(3) has been modified as per our 
+discussion to limit data centers to the area illustrated on Map 2, as was reviewed on June 
+30.  That is: a minimum separation distance of 1,000 ft. from the R-1 and O/R zoning dis-
+tricts and 1,000 ft. from properties accommodating churches and schools (or, “educational 
+use,” as it’s defined in §325-8).  New language specifically exempts playing fields 
+from the term “educational use” in order to avoid what we agreed was a problematic exclu-
+sion of eligible lands due to the Collegium Charter School playing fields on Clover Mill Rd.  
+Recall that we agreed that NO MAP of eligible lands was to be included in the Ordinance: 
+the maps reviewed on June 30 were solely for illustrative purposes to assist discussion. 
+• p.7 – New paragraphs (6) and (7) have been added to §325-28.4.D to require the condi-
+tional use application to provide information about atmospheric and other potentially 
+hazardous discharges. 
+• pp.9, 10 – The “Decommissioning Plan” is now the “Decommissioning and Closure Plan.”  
+Also: the Township Solicitor advises that the State has revised its regulations such that 
+amendments of this type now take effect immediately and not after five days; Section 7 has 
+been revised accordingly.  
+ 
+And that’s it!  If this is now satisfactory, it would be appropriate to act on a motion to recom-
+mend that  the Board of Supervisors adopt this proposed amendment to the West Whiteland 
+Township Zoning Ordinance. 
+ 
+ 
+Attachment: 
+ 
+1. Draft Ordinance red-line version, dated July 2026. 
+ 
+PC MMO’s – Miscellaneous\2026\260710 – data center zoning 
+
+
+ 
+DRAFT – JULY 2026 1 
+ 
+BOARD OF SUPERVISORS 
+WEST WHITELAND TOWNSHIP  
+CHESTER COUNTY, PENNSYLVANIA 
+ 
+ORDINANCE NO. _______ 
+ 
+AN ORDINANCE AMENDING CHAPTER 213, “NOISE DISTURBANCE,” AND 
+CHAPTER 325, “ZONING,” OF THE WEST WHITELAND TOWNSHIP CODE 
+OF ORDINANCES TO PROVIDE FOR THE REGULATION OF DATA CENTERS 
+AS A PERMITTED USE IN THE TOWNSHIP, INCLUDING DEFINITIONS OF 
+TERMS, ESTABLISHING PERMITTED LOCATIONS, CONDITIONS FOR 
+APPROVAL, OPERATIONAL STANDARDS, AND DECOMMISSIONING 
+  
+ 
+BE IT HEREBY ENACTED AND ORDAINED by the Board of Supervisors of West Whiteland Town-
+ship, Chester County, Commonwealth of Pennsylvania as follows: 
+ 
+Section 1. The chart in Paragraph (1) of Section 213-3.A, “Limits established,” of Chapter 
+213, “Noise Disturbance,” of the West Whiteland Township Code of Ordinances is hereby 
+amended to add a column headed “Sound Level Limit (dBC)” providing a limit of 50 dBC for 
+all Receiving Land Use Categories at all Times. 
+ 
+Section 2. Section 325-8, “Definitions,” of Chapter 325, “Zoning,” of the West Whiteland 
+Township Code of Ordinances is hereby amended to add definitions for the following terms: 
+ 
+CHURCH – Any place of worship, including any church, synagogue, temple, mosque, or 
+other building or facility, primarily used for religious worship.  The term “church” 
+does not include uses such as schools, recreational facilities, day-care or child-care 
+facilities, kindergartens, dormitories or other facilities for temporary or permanent 
+residence, as may be associated with the church operation or are located on the same 
+site, even if the curriculum or services offered as part of such use includes religious 
+instruction, services, or training. 
+ 
+DATA CENTER – A building or a portion of a building that houses computer systems and 
+associated components for the purpose of storage, management, processing, and/or 
+transmission of digital data.  These systems and components may include but are not 
+limited to servers, switches, routers, communication hardware, and back-up energy 
+sources, including but not limited to battery storage.  
+ 
+RESIDENTIAL USE – A lot improved with a structure or structures used or suitable for 
+use as a permanent dwelling or dwellings, including but not limited to convents, dor-
+mitories, life care facilities, monasteries, and personal care facilities.  This term does 
+not include hotels, inns, motels, and similar commercial operations providing accom-
+modation for a limited duration. 
+ 
+Section 3. Section 325-19, “I-2 General Industrial District,” of Chapter 325, “Zoning,” of 
+the West Whiteland Township Code of Ordinances is hereby amended by the addition of a new 
+Section 325-19.B(11)(l), as follows: 
+
+ 
+DRAFT – JULY 2026 2 
+ 
+ 
+l. Data centers with a total floor area of more than 20,000 sq.ft. or as the princi-
+pal use of a property, regardless of size, subject to the additional provisions of 
+§325-28.4 of this Chapter. 
+ 
+Section 4. Article VIII, “Supplementary Land Use Regulations,” of Chapter 325, “Zoning,” 
+of the West Whiteland Township Code of Ordinances is hereby amended by the addition of a 
+new Section 325-28.4, “Data Centers,” as follows: 
+ 
+§325-28.4: Data Centers  
+ 
+A. Purpose. 
+ 
+The purpose of this section is to assure that the operation of a data cen-
+ter will not adversely affect the health, safety, or general welfare of 
+the occupants of other properties or of the public. 
+ 
+B. Applicability. 
+ 
+(1) The provisions of this section apply to all data centers that are 
+the principal use of a property and to data centers that are 
+accessory to some other principal use of a property where the 
+total floor area occupied by the data center use is 20,000 square 
+feet or more.  Where a single building contains multiple areas 
+meeting the definition of a “data center,” the applicability of 
+this section shall be based upon the combined floor area of all 
+such data center areas.  
+ 
+(2) Data centers smaller than 20,000 sq.ft. are permitted as an 
+accessory use by right in all zoning districts. 
+ 
+(3) The terms “data center facility” and “facility,” where the con-
+text implies a data center facility, shall be interpreted to 
+include all structures housing the elements of a “data center,” 
+as that term is defined in §325-8 hereabove, as well as all acces-
+sory structures and site improvements that support the operation 
+and functionality of the data center.  
+ 
+C. Accessory uses. 
+ 
+Facilities and/or equipment designed and intended to be the primary 
+energy source for the data center are hereby prohibited as an accessory 
+use.  The following uses are specifically permitted when ancillary to the 
+data center operation: 
+ 
+(1) Administrative offices. 
+ 
+
+ 
+DRAFT – JULY 2026 3 
+ 
+(2) Security provisions, including offices and other accommodations 
+for security personnel, and security structures, including but not 
+limited to fences and barriers. 
+ 
+(3) Wireless communications facilities, subject to the provisions of 
+Article XXII of this Chapter. 
+ 
+(4) Storage facilities, except that outdoor storage is prohibited. 
+ 
+(5) Electrical substations. 
+ 
+(6) Equipment to provide emergency energy supply should any or all 
+of the utilities and/or other primary energy providers temporar-
+ily cease to provide energy. 
+ 
+(7) Roof-mounted solar energy systems, as provided for by §325-44 
+of this Chapter. 
+ 
+(8) Water treatment facilities, including facilities for storage of 
+water, provided that the Applicant can demonstrate to the satis-
+faction of the Township during the conditional use review pro-
+cess that such facilities will not present a hazard to any other 
+property or to the public. 
+ 
+(9) Any other use or structure required to support the data center 
+operation, provided that the Applicant can satisfy the Township 
+as to the need for such use or structure in the course of the con-
+ditional use review process, and that such use or structure will 
+not present a hazard to any other property or to the public. 
+ 
+D. Conditional use requirements. 
+ 
+In the course of the conditional use review required for data centers 
+subject to the provisions of this section, the applicant shall address the 
+following issues to the satisfaction of the Township, in addition to the 
+impact studies and statements required by §325-124.A of this Chapter. 
+ 
+(1) Water usage.  The conditional use application shall include a 
+description of the water needs of the data center and all pro-
+posed accessory uses.  This description shall be prepared by a 
+qualified professional satisfactory to the Township, and shall, as 
+a minimum: 
+ 
+(a) Provide estimates of the volume of water to be with-
+drawn and consumed, the rate of withdrawal, and of the 
+volume of wastewater to be discharged, and the rate of 
+wastewater discharge. 
+ 
+
+ 
+DRAFT – JULY 2026 4 
+ 
+(b) Identify the source(s) of all water to be used by the facil-
+ity.  Where the source(s) include a public utility, the 
+Applicant shall provide documentation from such utility 
+stating that they have the capacity to meet the needs of 
+the project. 
+ 
+(c) Quantify the impacts of usage and discharge upon the 
+environment and the existing users of the water 
+source(s), including the impacts upon groundwater and 
+surface waters, and the fiscal impact upon existing users 
+and the general public. 
+ 
+(2) Energy consumption.  The conditional use application shall 
+include a description of the energy needs of the data center and 
+all proposed accessory uses.  This description shall be prepared 
+by a qualified professional satisfactory to the Township, and 
+shall, as a minimum: 
+ 
+(a) Provide an estimate of both the average and peak energy 
+demands of the facility. 
+ 
+(b) Identify the source(s) that will meet the projected energy 
+needs of the facility.  Where the source(s) include a util-
+ity regulated or licensed by the Pennsylvania Public 
+Utility Commission, the Applicant shall provide documen-
+tation from such utility stating that they have the capac-
+ity to meet the needs of the project.  If the documenta-
+tion from the utility indicates the need for capital 
+improvements to the generation and/or distribution infra-
+structure in order to meet said needs, the estimated cost 
+of such improvements shall be noted. 
+ 
+(c) Describe the impact of the facility upon the energy infra-
+structure and the existing customers of any and all utili-
+ties that have agreed to supply the facility, including but 
+not limited to any impact upon service reliability and the 
+fiscal impact upon existing customers and the public. 
+ 
+(d) The data center operator shall be required to develop or 
+purchase sufficient new renewable energy to offset one 
+hundred percent (100%) of the projected electricity con-
+sumption of the data center operation.  The effects and 
+timing of such development and/or purchase shall be 
+included in the analysis required by §325-28.4.D(2)(d), 
+hereabove. 
+ 
+(e) Provide a description of provisions for back-up power 
+energy supply, should any or all of the energy providers 
+cease to provide energy temporarily. 
+
+ 
+DRAFT – JULY 2026 5 
+ 
+ 
+(3) Design requirements. 
+ 
+(a) The data center shall be in full compliance with the area 
+and bulk requirements of the zoning district within which 
+it is located.  The plan provided with the conditional use 
+application shall demonstrate the feasibility of full com-
+pliance with the landscaping requirements of Article IV of 
+Chapter 281, “Subdivision and Land Development,” of the 
+Township Code of Ordinances, including the provision of a 
+“screening buffer” around the perimeter of the site, 
+pursuant to §281-35.D of the said Article. 
+ 
+(b) No part of any data center structure, including structures 
+accommodating accessory uses as provided for above, 
+shall be closer than 1,000 feet to any property in the R-1 
+Residential or O/R Office/Residential zoning districts, or 
+to any property accommodating a church or educational 
+use in existence at the time of submission of the condi-
+tional use application.  This distance shall be measured 
+from the exterior walls of the data center or accessory 
+use structure to the zoning district boundary or to the 
+property line of the lot accommodating the church or 
+educational use.  Solely for the purposes of applying this 
+requirement, the term “educational use” shall be inter-
+preted to exclude outdoor recreational facilities, includ-
+ing both playing fields and structures ancillary to such 
+playing fields. 
+ 
+(4) Emergency response plan. 
+ 
+(a) The information submitted with the conditional use appli-
+cation shall include an emergency response plan (“ERP”) 
+outlining potential emergency situations, including, at a 
+minimum, fire, flooding and other weather-related 
+events, and structural damage to the building(s). 
+ 
+(b) The ERP shall include detailed procedures for responses 
+to all identified emergency situations, including a 
+description of on-site personnel with emergency response 
+duties and the equipment at their disposal within the 
+facility, provisions for fire suppression and containment, 
+evacuation of the buildings (and surrounding areas when 
+warranted), and notification of first responders and other 
+emergency service providers as may be needed in a given 
+situation. 
+ 
+(c) If the ERP identifies an emergency situation with the 
+potential to affect other properties, the ERP shall include 
+
+ 
+DRAFT – JULY 2026 6 
+ 
+a procedure for providing notice to the owners and occu-
+pants of those properties and to the public. 
+ 
+(d) The ERP shall include a recovery strategy that shall pro-
+vide for the safe disposal of waste generated by the 
+emergency event, the restoration of off-site property 
+damaged by both the emergency event and the response 
+to the event, and a schedule for such disposal and 
+restoration. 
+ 
+(e) The ERP shall be reviewed by and found satisfactory to 
+the Township’s Emergency Management Coordinator 
+(“EMC”).  Should the EMC require the services of a pro-
+fessional consultant to review the ERP, the cost of such 
+consultant shall be borne by the applicant. 
+ 
+(5) Noise and vibration. 
+ 
+(a) The information submitted with the conditional use appli-
+cation shall include a report on noise and vibration, pre-
+pared by a qualified professional acceptable to the 
+Township. 
+ 
+(b) The report shall include documentation of the noise and 
+vibration characteristics of the proposed data center 
+location and the surrounding area to establish the pre-
+construction conditions.  The physical extent of the area 
+to be analyzed shall be determined in consultation with 
+an acoustic engineer or similarly qualified professional 
+retained by the Township. 
+ 
+(c) The report shall include an estimate of the noise levels 
+and vibration generated by the data center operation 
+under all anticipated operating conditions, specifically 
+including but not limited to cooling equipment and 
+emergency power supplies. 
+ 
+(d) If the report determines that the data center will pro-
+duce noise in violation of Chapter 213, “Noise Disturb-
+ance,” of the Township Code of Ordinances, the report 
+shall identify mitigation measures sufficient to bring the 
+operation into compliance with the said Chapter. 
+ 
+(e) If the report determines that the data center will pro-
+duce any vibration perceptible to human sense or feeling 
+beyond the property line of the data center property, the 
+report shall identify mitigation measures sufficient to 
+reduce the vibration to the point where it is no longer 
+humanly perceptible. 
+
+ 
+DRAFT – JULY 2026 7 
+ 
+ 
+(f) Within three (3) months of the first August 31 that the 
+data center is operational, the data center operator shall 
+submit to the Township a post-construction report docu-
+menting the noise and vibration generated by the opera-
+tion, specifically noting the noise and vibration generated 
+during testing of back-up power equipment and of cooling 
+equipment during the period of highest demand. 
+ 
+(g) If the post-construction report finds that the data center 
+produces noise in violation of Chapter 213, “Noise 
+Disturbance,” and/or any vibration perceptible to human 
+sense or feeling beyond the property line of the data cen-
+ter property, the data center operator shall take immedi-
+ate steps to bring the operation into compliance. 
+ 
+(h) This reporting requirement shall not be interpreted to 
+prevent the Township from enforcing Chapter 213 or any 
+other Township ordinance or regulation prior to the 
+submission of the report. 
+ 
+(6) The conditional use application shall include a description of 
+what atmospheric discharges are anticipated from the data 
+center facility.  Such description shall note the composition, 
+frequency, and duration of the discharges 
+ 
+(7) The conditional use application shall include a list of all hazard-
+ous materials used or stored on the property that have the 
+potential to be released with any type of discharge from the 
+data center facility. 
+ 
+E. Operational requirements. 
+ 
+(1) Data centers shall operate in compliance with the physical per-
+formance standards established in §325-41 of this Chapter. 
+ 
+(2) Any accommodations for energy storage devices, including but 
+not limited to batteries, shall comply with National Fire Protec-
+tion Association Standard 855, “Installation of Stationary Energy 
+Storage Systems,” and shall be provided with a fire suppression 
+system(s) designed for the devices being used. 
+ 
+(3) Electronic waste and hazardous waste generated by a the data 
+center shall be disposed of through one or more entities special-
+izing in the recycling and safe disposal of such wastes.  Such 
+entity or entities shall be acceptable to the Township, and the 
+data center operator shall be required to maintain a log of all 
+such waste provided to such entity or entities.  This log shall be 
+available to the Township upon request. 
+
+ 
+DRAFT – JULY 2026 8 
+ 
+ 
+(4) The data center shall be inspected at least once annually to con-
+firm continuing compliance with fire safety standards. 
+ 
+(a) This inspection shall be conducted by or at the direction 
+of the Township Fire Marshal, or by a third-party entity 
+retained by the data center operator acceptable to the 
+Township Fire Marshal. 
+ 
+(b) In addition to documenting compliance with said stand-
+ards, the inspection shall note if any site-specific training 
+and/or equipment should be provided to first responders. 
+ 
+(c) Should any necessary, site-specific training and/or equip-
+ment for first responders be identified, such training 
+and/or equipment shall be provided to the first respond-
+ers at the expense of the data center operator and at no 
+cost to the first responders, the Township, or any other 
+public entity. 
+ 
+F. Community Benefits Agreement (“CBA”). 
+ 
+The Township shall have the right to require a CBA as a condition of 
+approval of a conditional use application for a data center.  The intent 
+of a CBA is to define how the data center operator will be required to 
+offset the impacts of the data center upon the community.  Benefits 
+required by a CBA shall be established in consideration of the following: 
+ 
+(1) Impacts upon the community identified by the impact studies 
+and statements required pursuant to §325-124.A and §325-28.4.D 
+of this Chapter, particularly including the impacts upon traffic, 
+the environment, other properties, and historic resources. 
+ 
+(2) The need for specialized equipment and/or training to monitor 
+compliance with the provisions of this Chapter as well as any 
+conditions imposed by the conditional use decision and order. 
+ 
+(3) The need for specialized equipment and/or training for emer-
+gency service providers as identified in the ERP or in consulta-
+tion with such providers. 
+ 
+(4) The potential for stream and floodway restoration projects that 
+will enhance stormwater management facilities, reduce flood 
+risk, and/or support the Township’s Pollution Reduction Plan. 
+ 
+(5) Options for enhancing public open spaces and recreational facili-
+ties, including but not necessarily limited to how best to satisfy 
+
+ 
+DRAFT – JULY 2026 9 
+ 
+the requirements established in §281-47 of Chapter 281, “Subdi-
+vision and Land Development,” of the Township Code of 
+Ordinances. 
+ 
+(6) Opportunities for the preservation, restoration, or adaptive re-
+use of historic resources upon or in proximity to the site. 
+ 
+(7) Other concerns as may arise in the course of the conditional use 
+hearing. 
+ 
+G. Decommissioning and closure. 
+ 
+The conditional use application shall include a Decommissioning and 
+Closure Plan for the safe shutdown, removal of equipment, disposal 
+and/or recycling of materials, and site restoration of the data center 
+buildings and property for implementation at such time that the data 
+center operation ceases. 
+ 
+(1) The Decommissioning and Closure Plan shall establish that the 
+decommissioning process will begin within one year of the 
+cessation of data center operations and that the entire process 
+will be completed within a period of eighteen months thereaf-
+ter, unless a longer period is agreed to by the Board of 
+Supervisors. 
+ 
+(2) The Decommissioning and Closure Plan shall provide for: 
+ 
+(a) The removal of all above-ground structures and equipment; 
+ 
+(b) The removal of sub-surface infrastructure, including but not lim-
+ited to building foundations, tanks and other provisions for 
+storage, and utilities, including pipelines and electric lines;  
+ 
+(c) The disposal of any hazardous materials and other waste in 
+accordance with applicable law; 
+ 
+(d) The safe disconnection of all utilities; and 
+ 
+(e) The stabilization and landscaping of disturbed areas and the res-
+toration of the site to a condition compatible with the surround-
+ing area to the satisfaction of the Township. 
+ 
+(3) The Board of Supervisors may exempt features from the above 
+removal requirements where they determine that there is public 
+benefit to such features remaining. 
+ 
+(4) The Decommissioning and Closure Plan shall include an 
+estimated cost for the decommissioning process. 
+
+ 
+DRAFT – JULY 2026 10 
+ 
+ 
+(5) As a condition of final approval of the land development plan for 
+the data center, the applicant shall be required to provide finan-
+cial security in a form acceptable to the Township sufficient to 
+cover the full cost of executing the Decommissioning and Closure 
+Plan. 
+ 
+(6) In the event that the Decommissioning and Closure Plan is not 
+executed to the satisfaction of the Township, the Township shall 
+have the right to draw upon the financial security to complete 
+the work.  Should the cost of completing the decommissioning 
+exceed the amount of the financial security, the Township shall 
+have the right to pursue all legal means to reimburse the Town-
+ship for costs incurred relative to the decommissioning, including 
+placing a lien upon the subject property. 
+ 
+(7) The Township shall have the right to direct the data center oper-
+ator to review the Decommissioning and Closure Plan from time 
+to time (but not more than once in a 24-month period) for the 
+purpose of confirming its viability, updating the cost estimate, 
+and adjusting the financial security accordingly. 
+ 
+Section 5.  Section 325-39.H(6) of Chapter 325, “Zoning,” of the West Whiteland Township 
+Code of Ordinances is hereby amended by the addition of the following to the chart in that 
+section. 
+ 
+  Data centers (20,000 sq.ft. or less)  2 spaces; or 1 space/4,000 sq.ft. 
+        of floor area, whichever is more 
+ 
+  Data centers (larger than 20,000 sq.ft.) As needed, to be determined in the 
+course of the conditional use hear-
+ing for the facility 
+ 
+Section 6. The provisions of this Ordinance are severable, and if any section, sentence, 
+clause, part, or provision thereof shall be held illegal, invalid, or unconstitutional by any court 
+of competent jurisdiction, such decision of the court shall not affect or impair the remaining 
+sections, sentences, clauses, parts, or provisions of this Ordinance. 
+ 
+Section 7. This Ordinance shall take effect and be in force five (5) days from the date of 
+immediately upon enactment. 
+ 
+ 
+
+ 
+DRAFT – JULY 2026 11 
+ 
+ENACTED AND ORDAINED this _____ day of _________ 2026. 
+ 
+BOARD of SUPERVISORS 
+WEST WHITELAND TOWNSHIP 
+ 
+ 
+  
+Brian Dunn, Chair 
+ 
+ 
+  
+Rajesh Kumbhardare, Vice-Chair 
+ 
+ 
+  
+Libby Madarasz, Supervisor 
+ATTEST: 
+ 
+ 
+                                                                          
+Pam Gural-Bear, Township Manager 
+
+1 
+ 
+MEMORANDUM 
+TO:  Planning Commission 
+FROM:  John R. Weller, AICP 
+   Director of Planning and Zoning 
+SUBJECT:  Proposed amendment to the development regulations for 
+the high-density single-family option in the O/R zoning 
+district 
+ DATE:  July 10, 2026 
+ 
+Background 
+ 
+There are a variety of ways that an amendment to the Zoning Ordinance may be initiated.  
+Among these is a petition from a property owner, allowed under §325-125.A.  On May 12, 
+2026, we received such an application from a resident of the Exton Walk community requesting 
+an amendment to §325-15.1.D(3)(d)[5] of the Zoning.  This section allows decks to extend a 
+maximum of ten feet into the required rear yard.  The request is to increase this permitted 
+intrusion to fifteen feet.  Nearly all of the homes in Exton Walk are built to the rear setback line, 
+so allowing decks to extend ten feet into the rear yard essentially allows a ten-foot-wide deck.  
+The residents advise that this is not enough to accommodate their needs, saying that a deck of 
+this size is too small to accommodate an outdoor dining area comfortably. 
+ 
+The resident who submitted the application is the President of the Exton Walk HOA.  Staff previ-
+ously met with him and a number of other Exton Walk residents who support the amendment.  
+Exton Walk was originally developed as “Ship Run” and was designed using the “high-density 
+single-family option,” which is allowed only in the O/R Office/Residential district and permits 
+single-family detached homes on lots as small as 7,000 sq.ft.  The regulations require a mini-
+mum rear yard setback of 25 ft. for the lots but allow decks to extend an additional ten feet into 
+that setback. 
+ 
+Where a proposed Zoning Ordinance amendment has not originated with the Board of Supervi-
+sors or the Township Planning Commission, §325-125.D of the Zoning directs the Board to refer 
+it to both the Township and County Planning Commissions for their review.   The Board made 
+such a referral at their meeting on June 8.  Both Commissions are to review and comment on 
+the proposed amendment and to advise the Board as to whether it is consistent with the Town-
+ship Comprehensive Plan and any other pertinent Township policies.  After that, the Board is to 
+pass a Resolution establishing the date, time, and place of a public hearing to receive public 
+comment upon and potentially adopt the amendment, and authorizing Staff to advertise that 
+hearing as required by law. 
+ 
+ 
+Staff Comment 
+ 
+While property owners always have the option of applying to the Zoning Hearing Board for a 
+variance relief, the basis for granting a variance request is hardship: a finding that a property is 
+either unusable without the requested relief, or that the regulations are more onerous upon a 
+
+
+2 
+ 
+particular property than upon other nearby properties in the same Zoning district.  Since the 
+Exton Walk properties are clearly useable under the current regulations, and since those regula-
+tions apply to all the properties equitably, there is no demonstrable hardship and therefore no 
+basis for the granting of a variance.  Staff therefore advised that the clearest path to address 
+the residents’ issue was to pursue an amendment to the Zoning Ordinance. 
+ 
+The attached draft amendment has been prepared with the assistance of Staff; we note: 
+1. Exton Walk is the only community in the Township that has been designed using the high-
+density single-family option, so this amendment will not impact any other community. 
+2. The limits on both building and impervious cover for this design option are applied over the 
+entire community and not to the residential lots individually.  It is our practice to include 
+decks in the calculation of building coverage, but not in the impervious cover calculation, 
+since rain can fall between the planks of a deck to the ground below.  Allowing larger decks 
+will therefore not affect the impervious coverage calculation or the stormwater management 
+facilities.  Regarding building coverage, our records show that the building coverage for the 
+Exton Walk community is just under 13% and the maximum allowed by the Zoning is 25%.  
+So, while larger decks will increase the building coverage, the current coverage is so far 
+below the limit, there is no possibility that the amendment would facilitate any violation, 
+even if every home built a larger deck. 
+3. The amendment would allow decks to extend further into the required rear yard of each 
+residential lot; that is, larger decks will still be entirely within the individual private lots and 
+will not intrude into any community open space. 
+4. The extension is allowed only into the rear yard; the decks will still need to comply with the 
+other setback requirements. 
+5. The current regulations include limitations on patios as well.  This has been eliminated as it 
+is inconsistent with how we regulate patios in the rest of the Township. 
+ 
+In conclusion, Staff has no objection to the requested amendment.  If Commission concerns are 
+resolved in the course of tonight’s discussion, Staff has no objection to your passing a motion 
+recommending that the Board of Supervisors establishing a hearing date for the adoption of this 
+amendment.  If you pass such a motion, Staff will forward the draft amendment to the County 
+Planning Commission for their review, as required by both our Zoning Ordinance and the 
+Pennsylvania Municipalities Planning Code, and request that the Supervisors pass a resolution to 
+establishing the date, time, and place for the required hearing. 
+ 
+ 
+Attachment 
+1. Draft of amending ordinance 
+ 
+PC MMO’s – Miscellaneous\2026\260710 – Exton Walk ZO amd 
+
+ 
+ 1 
+ 
+BOARD OF SUPERVISORS 
+WEST WHITELAND TOWNSHIP  
+CHESTER COUNTY, PENNSYLVANIA 
+ 
+ORDINANCE NO. ________ 
+ 
+AN ORDINANCE AMENDING SECTION 325-15.1, “OFFICE/RESIDENTIAL 
+DISTRICT,” OF CHAPTER 325, “ZONING,” OF THE WEST WHITELAND 
+TOWNSHIP CODE OF ORDINANCES TO EXPAND THE DISTANCE THAT A 
+DECK MAY EXTEND INTO THE REAR YARD SETBACK 
+  
+ 
+BE IT HEREBY ENACTED AND ORDAINED by the Board of Supervisors of West Whiteland 
+Township, Chester County, Commonwealth of Pennsylvania as follows: 
+ 
+Section 1. Sub-paragraph D(3)(d)[5] of Section 325-15.1 of Chapter 325, “Zoning,” of the 
+West Whiteland Township Code of Ordinances is hereby amended to read: 
+ 
+[5] Minimum rear yard: 25 feet.  Uncovered decks and decks that are not 
+permanently enclosed shall be permitted to project a maximum of 15 feet into 
+the rear yard setback. 
+ 
+Section 2. The provisions of this Ordinance are severable, and if any section, sentence, 
+clause, part, or provision thereof shall be held illegal, invalid, or unconstitutional by any court 
+of competent jurisdiction, such decision of the court shall not affect or impair the remaining 
+sections, sentences, clauses, parts, or provisions of this Ordinance. 
+ 
+Section 3. This Ordinance shall take effect and be in force immediately upon enactment. 
+ 
+ENACTED AND ORDAINED this _____ day of __________ 2026. 
+ 
+ 
+BOARD of SUPERVISORS 
+WEST WHITELAND TOWNSHIP 
+ 
+  
+Brian Dunn, Chair 
+ 
+  
+Rajesh Kumbhardare, Vice-Chair 
+ 
+  
+Libby Madarasz, Supervisor 
+ATTEST: 
+ 
+ 
+                                                                          
+Pam Gural-Bear, Township Manager 
