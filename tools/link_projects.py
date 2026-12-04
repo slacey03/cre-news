@@ -341,6 +341,7 @@ alter table projects add column if not exists pipeline_id text;
 alter table pipeline add column if not exists news jsonb;
 alter table pipeline add column if not exists news_first date;
 alter table pipeline add column if not exists status text;
+alter table pipeline add column if not exists county text;
 create index if not exists pipeline_muni on pipeline (municipality_key, last_seen desc);
 create index if not exists pipeline_cat on pipeline (category, last_seen desc);
 """
@@ -500,15 +501,18 @@ def main():
             m = reg.get(k) or extra_munis.get(k) or {"name": k, "county": None}
             conn.execute("insert into municipalities (key, name, county) values (%s,%s,%s) on conflict do nothing",
                          (k, m["name"], m.get("county")))
+        county_of = {k: ((reg.get(k) or extra_munis.get(k) or {}).get("county") or "").title() or None
+                     for k in {p["municipality_key"] for p in pipeline}}
         conn.execute("delete from pipeline")
         with conn.cursor() as cur:
             cur.executemany("""insert into pipeline (id, municipality_key, municipality, name, address, parcel, plan_numbers, owner, applicant,
-                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first, status)
-                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first, status, county)
+                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
                 [(p["id"], p["municipality_key"], p["municipality"], p["name"], p["address"], p["parcel"], p["plan_numbers"],
                   p["owner"], p["applicant"], p["zoning"], p["use"], p["size"], p["acres"], p["square_feet"], p["category"],
                   p["stage"], p["outcome"], p["request"], p["boards"], p["first_seen"], p["last_seen"], p["mentions"],
-                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"]) for p in pipeline])
+                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"],
+                  county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
                             [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
     conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
