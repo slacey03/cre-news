@@ -26,7 +26,7 @@ jobs:
           [ "$m" -ge 1 ] || { echo "FAIL market pulse"; fail=1; }
           l=$(get "pipeline_teaser?select=lat,lon&limit=1" | jq -r 'if type=="array" then "exposed" else "hidden" end'); echo "teaser map coordinates: $l"
           [ "$l" = "hidden" ] || { echo "FAIL: map coordinates are visible in the public teaser"; fail=1; }
-          for t in pipeline projects documents members municipalities extract_batches market_stats geocode_cache; do
+          for t in pipeline projects documents members municipalities extract_batches market_stats geocode_cache saved_searches email_prefs alert_sent project_found; do
             r=$(get "$t?select=*&limit=1" | jq -c 'if type=="array" then length else "refused" end')
             echo "$t: $r"
             [ "$r" = "0" ] || [ "$r" = '"refused"' ] || { echo "FAIL: $t is readable with the public key"; fail=1; }
@@ -34,4 +34,7 @@ jobs:
           c=$(curl -s -X POST -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"email":"nobody@example.com"}' "$URL/rpc/can_login")
           echo "can_login(unknown email): $c"
           [ "$c" = "false" ] || { echo "FAIL: login gate let an unknown email through"; fail=1; }
+          u=$(curl -s -X POST -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"t":"00000000-0000-0000-0000-000000000000","what":"all"}' "$URL/rpc/unsubscribe")
+          echo "unsubscribe(made-up link): $u"
+          [ "$u" = "false" ] || { echo "FAIL: unsubscribe accepted a made-up link"; fail=1; }
           exit $fail

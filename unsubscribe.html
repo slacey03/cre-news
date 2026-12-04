@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email preferences — ZoningTrack</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: #F3F5F8; color: #111417; font-family: 'DM Sans', sans-serif; }
+  .card { max-width: 480px; margin: 12vh auto; background: #fff; border: 1px solid #E1E5EB; border-radius: 4px; padding: 28px; }
+  a.brand { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 20px; color: #111417; text-decoration: none; }
+  h1 { font-family: 'Playfair Display', serif; font-size: 24px; margin: 18px 0 8px; }
+  p { color: #2B2F35; line-height: 1.6; }
+  button { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; padding: 10px 14px; border-radius: 3px;
+           border: 1px solid #2d5a3d; background: #fff; color: #2d5a3d; cursor: pointer; margin: 6px 6px 0 0; }
+  button.primary { background: #2d5a3d; color: #fff; }
+</style>
+</head>
+<body>
+<div class="card">
+  <a class="brand" href="/">ZoningTrack</a>
+  <h1 id="h">Unsubscribe</h1>
+  <p id="msg">Stop these emails?</p>
+  <div id="btns">
+    <button class="primary" id="one" type="button">Unsubscribe</button>
+    <button id="all" type="button">Stop all ZoningTrack emails</button>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+const qs = new URLSearchParams(location.search), t = qs.get('t'), w = qs.get('w') === 'alerts' ? 'alerts' : qs.get('w') === 'digest' ? 'digest' : 'all';
+const label = { alerts: 'saved-search alerts', digest: 'the weekly digest', all: 'all ZoningTrack emails' };
+document.getElementById('msg').textContent = `Stop ${label[w]}?`;
+if (w === 'all') document.getElementById('all').style.display = 'none';
+async function go(what) {
+  const { data, error } = await sb.rpc('unsubscribe', { t, what });
+  document.getElementById('btns').style.display = 'none';
+  document.getElementById('h').textContent = (!error && data) ? 'You\'re unsubscribed' : 'Link not recognized';
+  document.getElementById('msg').innerHTML = (!error && data)
+    ? `You won't get ${label[what]} anymore. You can turn emails back on any time from <a href="/dashboard">the dashboard</a> under My alerts.`
+    : 'This link may be old or incomplete. Sign in to <a href="/dashboard">the dashboard</a> and open My alerts to change your emails.';
+}
+if (!t) { document.getElementById('btns').style.display = 'none'; document.getElementById('msg').innerHTML = 'Sign in to <a href="/dashboard">the dashboard</a> and open My alerts to change your emails.'; }
+document.getElementById('one').onclick = () => go(w);
+document.getElementById('all').onclick = () => go('all');
+</script>
+</body>
+</html>

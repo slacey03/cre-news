@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — ZoningTrack</title>
+<meta name="description" content="ZoningTrack plans: every planning, zoning and council agenda across Pennsylvania, read and tracked from first sketch to final vote.">
+<meta property="og:title" content="ZoningTrack pricing">
+<meta property="og:image" content="https://zoningtrack.com/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fff; --bg-alt:#F3F5F8; --ink:#111417; --ink-soft:#2B2F35; --ink-faded:#646B74; --rule:#E1E5EB; --primary:#2d5a3d; --primary-dark:#1f3f2a; --accent:#4a8c61; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: 'DM Sans', sans-serif; font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+  .brand-bar { border-bottom: 1px solid var(--rule); padding: 18px 0 16px; display: flex; align-items: center; justify-content: space-between; }
+  .brand-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand-logo svg { width: 38px; height: 38px; }
+  .brand-logo .wordmark { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: var(--primary); }
+  .brand-nav { display: flex; gap: 28px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+  .brand-nav a { color: var(--ink-faded); text-decoration: none; }
+  .brand-nav a:hover { color: var(--ink); }
+  .head { padding: 56px 0 36px; text-align: center; }
+  .kicker { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-family: 'Playfair Display', serif; font-size: 44px; line-height: 1.12; font-weight: 800; margin: 12px auto 14px; max-width: 760px; }
+  .sub { color: var(--ink-soft); font-size: 17px; max-width: 640px; margin: 0 auto; }
+  .stats { display: flex; justify-content: center; gap: 40px; margin: 26px 0 0; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-faded); }
+  .stats b { display: block; font-family: 'Playfair Display', serif; font-size: 28px; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 20px 0 56px; align-items: stretch; }
+  .plan { border: 1px solid var(--rule); border-radius: 6px; padding: 28px 26px; display: flex; flex-direction: column; background: var(--bg); }
+  .plan.best { border: 2px solid var(--primary); box-shadow: 0 10px 30px rgba(45,90,61,.08); position: relative; }
+  .plan.best::before { content: "Most popular"; position: absolute; top: -12px; left: 24px; background: var(--primary); color: #fff; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; padding: 4px 10px; border-radius: 3px; }
+  .plan h2 { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faded); font-weight: 500; }
+  .price { font-family: 'Playfair Display', serif; font-size: 46px; font-weight: 700; margin: 10px 0 2px; }
+  .price small { font-family: 'DM Sans', sans-serif; font-size: 15px; color: var(--ink-faded); font-weight: 400; }
+  .who { color: var(--ink-soft); font-size: 14px; min-height: 44px; }
+  .plan ul { list-style: none; margin: 18px 0 24px; flex: 1; }
+  .plan li { padding: 7px 0 7px 24px; position: relative; font-size: 14.5px; border-top: 1px solid var(--rule); }
+  .plan li::before { content: "✓"; position: absolute; left: 2px; color: var(--accent); font-weight: 700; }
+  .plan li.muted { color: var(--ink-faded); }
+  .plan li.muted::before { content: "–"; color: var(--ink-faded); }
+  .cta { display: block; text-align: center; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; padding: 13px; border-radius: 3px; border: 1px solid var(--primary); color: var(--primary); }
+  .cta.primary { background: var(--primary); color: #fff; }
+  .cta:hover { background: var(--primary-dark); border-color: var(--primary-dark); color: #fff; }
+  .faq { max-width: 760px; margin: 0 auto 72px; }
+  .faq h3 { font-family: 'Playfair Display', serif; font-size: 26px; margin-bottom: 14px; }
+  .faq details { border-top: 1px solid var(--rule); padding: 14px 0; }
+  .faq summary { cursor: pointer; font-weight: 600; }
+  .faq p { color: var(--ink-soft); margin-top: 8px; }
+  footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; color: var(--ink-faded); font-size: 13px; text-align: center; }
+  footer a { color: var(--primary); }
+  @media (max-width: 860px) { .plans { grid-template-columns: 1fr; } h1 { font-size: 32px; } .brand-nav { gap: 14px; } .stats { gap: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="brand-bar">
+    <a href="/" class="brand-logo">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="3" width="58" height="58" rx="10" ry="10" fill="none" stroke="#2d5a3d" stroke-width="3"/>
+        <!-- Stylized zoning map grid lines -->
+        <path d="M 14 18 L 26 18 M 30 18 L 50 18 M 14 26 L 22 26 M 42 26 L 50 26 M 14 38 L 22 38 M 42 38 L 50 38 M 14 50 L 26 50 M 38 50 L 50 50 M 22 14 L 22 22 M 50 14 L 50 30 M 14 30 L 26 30 M 14 42 L 22 42 M 38 42 L 50 42 M 26 46 L 26 54 M 42 46 L 42 54"
+              stroke="#2d5a3d" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <!-- Location pin centered -->
+        <path d="M 32 18 C 27 18, 24 22, 24 27 C 24 33, 32 44, 32 44 C 32 44, 40 33, 40 27 C 40 22, 37 18, 32 18 Z"
+              fill="#4a8c61"/>
+        <circle cx="32" cy="27" r="3.5" fill="#ffffff"/>
+      </svg>
+      <span class="wordmark">ZoningTrack</span>
+    </a>
+    <nav class="brand-nav">
+      <a href="/dashboard">Dashboard</a>
+      <a href="/newstracker">NewsTracker</a>
+      <a href="/about">About</a>
+      <a href="/login" class="nav-login" id="nav-login">Log in</a>
+      <a href="/waitlist" class="nav-signup active">Sign up</a>
+    </nav>
+  </div>
+
+  <section class="head">
+    <div class="kicker">Pennsylvania development intelligence</div>
+    <h1>Know what's being built before the sign goes up</h1>
+    <p class="sub">Every planning commission, zoning hearing board and council agenda we can reach across Pennsylvania, read and tracked from first sketch plan to final vote.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="plans">
+    <div class="plan">
+      <h2>Free</h2>
+      <div class="price">$0</div>
+      <p class="who">See how it works.</p>
+      <ul>
+        <li>NewsTracker: PA commercial real estate news, updated daily</li>
+        <li>Live sample of the latest tracked projects</li>
+        <li>Statewide construction activity by county</li>
+        <li class="muted">Full project database and map</li>
+        <li class="muted">Alerts and downloads</li>
+      </ul>
+      <a class="cta" href="/dashboard">See the live sample</a>
+    </div>
+    <div class="plan best">
+      <h2>Pro</h2>
+      <div class="price">$49<small> / month</small></div>
+      <p class="who">For brokers, developers and investors who need to know first.</p>
+      <ul>
+        <li>Every tracked project statewide, with 24 months of history</li>
+        <li>Project map with satellite view</li>
+        <li>Status on every project: active, approved, denied, withdrawn or stalled</li>
+        <li>Saved searches with email alerts ("QSR in Berks County")</li>
+        <li>Weekly digest of the biggest new projects</li>
+        <li>CSV export of any search</li>
+        <li>Saved copies of source agendas and minutes, even after a town removes them</li>
+      </ul>
+      <a class="cta primary" data-plan="pro" href="/waitlist">Start Pro</a>
+    </div>
+    <div class="plan">
+      <h2>Firm</h2>
+      <div class="price">$149<small> / month</small></div>
+      <p class="who">For brokerage teams and development shops.</p>
+      <ul>
+        <li>Everything in Pro</li>
+        <li>Up to <span id="seats">5</span> team members</li>
+        <li>Each person gets their own sign-in, alerts and saved searches</li>
+        <li>One bill for the team</li>
+      </ul>
+      <a class="cta" data-plan="firm" href="/waitlist">Start Firm</a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h3>Questions</h3>
+    <details><summary>Where does the data come from?</summary><p>Public meeting agendas, minutes and packets posted by Pennsylvania townships, boroughs, cities and county planning commissions, plus state permit filings. We read every document and link each mention to the project it's about, so you see one project's full history in one place.</p></details>
+    <details><summary>How current is it?</summary><p>Towns are checked every day. New agendas usually show up within a day of being posted.</p></details>
+    <details><summary>Which towns are covered?</summary><p>Hundreds of municipalities across Pennsylvania and growing every week. Need a specific town? Tell us at <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a>.</p></details>
+    <details><summary>Can I cancel anytime?</summary><p>Yes. Plans are month to month. Cancel and you keep access through the end of the month you paid for.</p></details>
+    <details><summary>How do I sign in after I subscribe?</summary><p>Use the same email you paid with on the <a href="/login">log in</a> page. We email you a sign-in link; there's no password to remember.</p></details>
+  </section>
+</div>
+<footer>ZoningTrack · <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// Stripe Payment Links go here once Stripe is set up; until then the buttons go to the waitlist.
+const CHECKOUT = { pro: '', firm: '' };
+document.querySelectorAll('[data-plan]').forEach(a => { const u = CHECKOUT[a.dataset.plan]; if (u) a.href = u; });
+const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+sb.from('pipeline_stats').select('*').single().then(({ data }) => {
+  if (!data) return;
+  const f = n => Number(n).toLocaleString('en-US');
+  document.getElementById('stats').innerHTML = `<span><b>${f(data.projects)}</b>projects tracked</span><span><b>${f(data.municipalities)}</b>municipalities</span><span><b>${f(data.documents)}</b>documents read</span>`;
+});
+</script>
+</body>
+</html>

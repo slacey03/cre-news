@@ -193,6 +193,13 @@
   .auth-bar input { padding: 9px 12px; border: 1px solid var(--rule); border-radius: 3px; font-family: 'DM Sans', sans-serif; font-size: 14px; min-width: 240px; outline: none; }
   .auth-bar input:focus { border-color: var(--primary); }
   .auth-msg { font-size: 13px; color: var(--primary); }
+  .tools-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: flex-end; margin: -20px 0 24px; }
+  .tools-bar .tb-count { margin-right: auto; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+  .alerts-panel { margin: -12px 0 28px; padding: 18px; background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 4px; font-size: 14px; }
+  .alerts-panel h4 { margin: 0 0 10px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; }
+  .alerts-panel .ss { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule); }
+  .alerts-panel .ss small { display: block; color: var(--ink-soft); font-size: 12px; }
+  .alerts-panel .note { color: var(--ink-soft); font-size: 13px; margin: 12px 0 0; }
   .check { display: flex; align-items: center; gap: 6px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; cursor: pointer; }
   .controls.member { grid-template-columns: minmax(240px, 1fr) auto auto auto; }
   .fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); margin-bottom: 28px; }
@@ -408,6 +415,13 @@
     <label class="check"><input type="checkbox" id="hide-minor" checked> Hide minor residential</label>
     <label class="check"><input type="checkbox" id="dep-only"> DEP permits only</label>
   </div>
+  <div class="tools-bar" id="tools-bar" style="display:none">
+    <span class="tb-count" id="tb-count"></span>
+    <button class="btn" type="button" id="csv-btn">Download CSV</button>
+    <button class="btn primary" type="button" id="save-btn">Save search &amp; get alerts</button>
+    <button class="btn" type="button" id="alerts-btn">My alerts</button>
+  </div>
+  <div class="alerts-panel" id="alerts-panel" style="display:none"></div>
 
   <div class="map-panel" id="map-panel">
     <div class="map-head">
@@ -527,10 +541,15 @@ async function loadData(session) {
       counties.map(c => `<option value="${esc(c)}">${esc(c)} County</option>`).join('');
     fillTownships();
   }
+  document.getElementById('tools-bar').style.display = member ? '' : 'none';
+  if (!member) document.getElementById('alerts-panel').style.display = 'none';
   renderAuth(session);
   const wanted = new URLSearchParams(location.search).get('p');
   activeId = (wanted && ROWS.some(r => r.id === wanted)) ? wanted : (ROWS[0]?.id ?? null);
   renderFeed(); renderDetail();
+  // links from alert emails carry the saved search's filters (?f=...)
+  const f = new URLSearchParams(location.search).get('f');
+  if (member && f) { try { applyFilters(JSON.parse(f)); } catch (e) {} }
 }
 
 function matches(r) {
@@ -649,6 +668,7 @@ async function renderPulse() {
 
 function renderFeed() {
   const list = ROWS.filter(matches);
+  const tc = document.getElementById('tb-count'); if (tc) tc.textContent = member ? `${num(list.length)} projects match` : '';
   renderMap();
   const feed = document.getElementById('feed');
   if (!list.length) { feed.innerHTML = '<div class="empty">No projects match these filters.</div>'; return; }
@@ -862,6 +882,91 @@ function renderMap() {
   else if (activeId !== lastActive && markers[activeId] && !isPhone()) map.panTo(markers[activeId].getLatLng());
   lastActive = activeId;
 }
+
+// ---- Member tools: CSV download, saved searches with email alerts, weekly digest preference ----
+const val = id => document.getElementById(id).value, chk = id => document.getElementById(id).checked;
+function currentFilters() {
+  return { q: val('search').trim(), county: val('county'), township: val('township'), status: val('status'),
+           group: activeFilter, hide_minor: chk('hide-minor'), dep_only: chk('dep-only') };
+}
+function applyFilters(f) {
+  document.getElementById('search').value = f.q || '';
+  document.getElementById('county').value = f.county || 'all'; fillTownships();
+  document.getElementById('township').value = f.township || 'all';
+  document.getElementById('status').value = f.status || 'all';
+  document.getElementById('hide-minor').checked = f.hide_minor !== false;
+  document.getElementById('dep-only').checked = !!f.dep_only;
+  activeFilter = f.group || 'all';
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.filter === activeFilter));
+  renderFeed();
+}
+function describeFilters(f) {
+  const bits = [];
+  if (f.q) bits.push(`"${f.q}"`);
+  if (f.group && f.group !== 'all') bits.push({ commercial: 'Commercial', industrial: 'Industrial', residential: 'Residential', zoning: 'Zoning changes' }[f.group]);
+  if (f.township && f.township !== 'all') bits.push(f.township);
+  else if (f.county && f.county !== 'all') bits.push(f.county + ' County');
+  if (f.status && f.status !== 'all') bits.push(document.querySelector(`#status option[value="${f.status}"]`)?.textContent || f.status);
+  if (f.dep_only) bits.push('DEP permits');
+  return bits.length ? bits.join(' · ') : 'All projects, statewide';
+}
+
+function csvCell(v) {
+  if (v == null) return '';
+  if (Array.isArray(v)) v = v.join('; ');
+  v = String(v);
+  if (/^[=+\-@]/.test(v)) v = "'" + v;            // keep spreadsheets from treating text as a formula
+  return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
+}
+function downloadCsv() {
+  const list = ROWS.filter(matches);
+  const cols = [['Project', 'name'], ['Address', 'address'], ['Municipality', 'municipality'], ['County', 'county'], ['Category', 'category'],
+    ['Status', 'status'], ['Stage', 'stage'], ['Outcome', 'outcome'], ['Request', 'request'], ['Use', 'use'], ['Size', 'size'], ['Acres', 'acres'],
+    ['Square feet', 'square_feet'], ['Zoning', 'zoning'], ['Parcel', 'parcel'], ['Plan numbers', 'plan_numbers'], ['Applicant', 'applicant'],
+    ['Owner', 'owner'], ['Boards', 'boards'], ['First seen', 'first_seen'], ['Last activity', 'last_seen'], ['Mentions', 'mentions']];
+  const lines = [cols.map(c => c[0]).concat('Link').join(',')].concat(list.map(r =>
+    cols.map(c => csvCell(r[c[1]])).concat(csvCell(location.origin + urlFor(r.id))).join(',')));
+  const blob = new Blob(['﻿' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `zoningtrack-${new Date().toISOString().slice(0, 10)}.csv`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+async function saveSearch() {
+  const f = currentFilters();
+  const name = prompt('Name this search (you\'ll get an email when new projects match):', describeFilters(f));
+  if (name == null) return;
+  const { error } = await sb.from('saved_searches').insert({ name: name.trim() || describeFilters(f), filters: f, alert: 'daily' });
+  if (error) { alert('Could not save this search. Please try again.'); return; }
+  await renderAlerts(true);
+}
+async function renderAlerts(open) {
+  const el = document.getElementById('alerts-panel');
+  if (open === false || (open == null && el.style.display !== 'none')) { el.style.display = 'none'; return; }
+  const [{ data: ss }, { data: prefs }] = await Promise.all([
+    sb.from('saved_searches').select('*').order('created_at', { ascending: false }),
+    sb.from('email_prefs').select('*').maybeSingle()]);
+  const digest = prefs ? prefs.digest : true;
+  el.innerHTML = `<h4>Saved searches &amp; email alerts</h4>
+    ${(ss || []).length ? ss.map(x => `<div class="ss"><div><a href="#" onclick="applyFilters(${esc(JSON.stringify(x.filters))});return false">${esc(x.name)}</a>
+        <small>${esc(describeFilters(x.filters))}</small></div>
+      <select class="sort-select" onchange="setAlert(${x.id}, this.value)">
+        ${['daily', 'weekly', 'off'].map(v => `<option value="${v}" ${x.alert === v ? 'selected' : ''}>${v === 'off' ? 'No email' : v === 'daily' ? 'Email daily' : 'Email weekly'}</option>`).join('')}
+      </select><button class="btn" type="button" onclick="deleteSearch(${x.id})">Delete</button></div>`).join('')
+      : '<p class="note">No saved searches yet. Set the filters above, then press "Save search &amp; get alerts". You\'ll get an email when a new project matches.</p>'}
+    <label class="check" style="margin-top:14px"><input type="checkbox" id="digest-pref" ${digest ? 'checked' : ''} onchange="setDigest(this.checked)"> Send me the weekly digest (Monday mornings)</label>`;
+  el.style.display = '';
+}
+async function setAlert(id, v) { await sb.from('saved_searches').update({ alert: v }).eq('id', id); }
+async function deleteSearch(id) { if (!confirm('Delete this saved search?')) return; await sb.from('saved_searches').delete().eq('id', id); renderAlerts(true); }
+async function setDigest(on) {
+  const { data: { user } } = await sb.auth.getUser();
+  if (user) await sb.from('email_prefs').upsert({ user_id: user.id, digest: on, updated_at: new Date().toISOString() });
+}
+document.getElementById('csv-btn').onclick = downloadCsv;
+document.getElementById('save-btn').onclick = saveSearch;
+document.getElementById('alerts-btn').onclick = () => renderAlerts();
 
 loadStats();
 renderPulse(); renderActivity();

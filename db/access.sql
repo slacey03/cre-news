@@ -69,3 +69,52 @@ create or replace function public.document_text(doc_id text)
 $$;
 revoke all on function public.document_text(text) from public;
 grant execute on function public.document_text(text) to authenticated;
+
+-- Saved searches and email alerts (members only, each member sees only their own).
+create table if not exists saved_searches (
+  id bigserial primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  name text not null,
+  filters jsonb not null,                 -- {q, county, township, status, group, hide_minor, dep_only}
+  alert text not null default 'daily' check (alert in ('daily', 'weekly', 'off')),
+  created_at timestamptz default now(),
+  last_sent_at timestamptz default now());   -- alerts cover what's new after the search was saved
+alter table saved_searches enable row level security;
+drop policy if exists own_searches on saved_searches;
+create policy own_searches on saved_searches for all to authenticated
+  using (user_id = auth.uid() and public.is_member()) with check (user_id = auth.uid() and public.is_member());
+grant select, insert, update, delete on saved_searches to authenticated;
+grant usage on sequence saved_searches_id_seq to authenticated;
+
+-- Email preferences: weekly digest on by default; the token lets an email's unsubscribe link work without signing in.
+create table if not exists email_prefs (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  digest boolean not null default true,
+  alerts boolean not null default true,
+  token uuid not null default gen_random_uuid(),
+  updated_at timestamptz default now());
+alter table email_prefs enable row level security;
+drop policy if exists own_prefs on email_prefs;
+create policy own_prefs on email_prefs for all to authenticated
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+grant select, insert, update on email_prefs to authenticated;
+
+create or replace function public.unsubscribe(t uuid, what text) returns boolean
+  language plpgsql security definer set search_path = public as $$
+begin
+  update email_prefs set digest = case when what in ('digest', 'all') then false else digest end,
+                         alerts = case when what in ('alerts', 'all') then false else alerts end,
+                         updated_at = now()
+   where token = t;
+  return found;
+end $$;
+revoke all on function public.unsubscribe(uuid, text) from public;
+grant execute on function public.unsubscribe(uuid, text) to anon, authenticated;
+
+-- Bookkeeping for alerts and the digest (server only: no policies, so the site can't read these).
+create table if not exists project_found (id text primary key, found_at timestamptz not null default now());
+alter table project_found enable row level security;
+create table if not exists alert_sent (
+  search_id bigint references saved_searches(id) on delete cascade, pipeline_id text, sent_at timestamptz default now(),
+  primary key (search_id, pipeline_id));
+alter table alert_sent enable row level security;

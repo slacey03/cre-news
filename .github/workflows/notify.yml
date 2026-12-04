@@ -1,0 +1,30 @@
+name: Member emails
+on:
+  schedule:
+    - cron: "17 12 * * *"      # saved-search alerts, daily ~7:17am Eastern
+    - cron: "43 11 * * 1"      # weekly digest, Mondays ~6:43am Eastern
+  workflow_dispatch:
+    inputs:
+      mode: { description: "alerts, digest or preview", default: "preview" }
+concurrency: { group: notify, cancel-in-progress: false }
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "psycopg[binary]"
+      - name: Send
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then [ "${{ github.event.schedule }}" = "43 11 * * 1" ] && MODE=digest || MODE=alerts; fi
+          python tools/notify.py "$MODE"
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      - name: Keep the preview for one day (project data is members-only; deleted after review)
+        if: github.event.inputs.mode == 'preview'
+        uses: actions/upload-artifact@v4
+        with: { name: digest-preview, path: out/digest_preview.html, retention-days: 1 }
