@@ -196,9 +196,14 @@ MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct no
 def _d(y, m, d):
     y = int(y); y = y + 2000 if y < 100 else y
     try:
-        return date(y, int(m), int(d))
+        out = date(y, int(m), int(d))
     except ValueError:
         return None
+    # meetings are posted at most a few months ahead; anything later is a typo or a code in the file name
+    # (Silver Spring's "AgendaAmendedZHB 7.10.32.pdf" was 2023), so keep looking for another date
+    if out > date.today() + timedelta(days=180) or out.year < 2000:
+        return None
+    return out
 
 
 def parse_date(*texts):

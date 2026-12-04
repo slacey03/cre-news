@@ -43,6 +43,9 @@ STAGE_RANK = {"sketch/concept": 1, "ordinance/rezoning": 1, "preliminary plan": 
               "withdrawn": 6, "recorded": 7}
 
 
+FUTURE_CAP = str(__import__("datetime").date.today() + __import__("datetime").timedelta(days=180))
+
+
 def norm_plan(s):
     s = re.sub(r"[^A-Z0-9]", "", (s or "").upper())
     return s if len(s) >= 3 and not s.isdigit() or len(s) >= 5 else None
@@ -286,6 +289,9 @@ def build(rows):
 
     pipeline, mapping, used_ids = [], {}, set()
     for g in groups.values():
+        for r in g:   # a date far in the future is a misread file name, never a real meeting
+            if r.get("meeting_date") and str(r["meeting_date"]) > FUTURE_CAP:
+                r["meeting_date"] = None
         g.sort(key=lambda r: (r.get("meeting_date") or "", r["id"]))
         m = g[0]["municipality_key"]
         anchor = sorted(f"{k[0]}:{k[1]}" for r in g for k in r["_keys"]) or [f"row:{g[0]['document_id']}:{g[0]['name']}"]
