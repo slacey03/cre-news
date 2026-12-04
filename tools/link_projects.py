@@ -290,7 +290,7 @@ def build(rows):
         m = g[0]["municipality_key"]
         anchor = sorted(f"{k[0]}:{k[1]}" for r in g for k in r["_keys"]) or [f"row:{g[0]['document_id']}:{g[0]['name']}"]
         # two groups can share their first key (same brand in one town, different addresses): use the next key that's free
-        for a in anchor + ["|".join(anchor) + "|" + g[0]["id"]]:
+        for a in anchor + ["|".join(anchor) + "|" + str(g[0]["id"])]:
             pid = hashlib.md5(f"{m}|{a}".encode()).hexdigest()[:16]
             if pid not in used_ids:
                 break
