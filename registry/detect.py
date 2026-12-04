@@ -42,6 +42,7 @@ VENDORS = [
     ("Granicus (meetings)", r"[a-z0-9-]+\.granicus\.com"),
     ("Legistar", r"[a-z0-9-]+\.legistar\.com"),
     ("CivicClerk", r"[a-z0-9-]+\.(?:portal\.)?civicclerk\.com"),
+    ("CivicClerk", r"clerkEmbedProps\s*=\s*\{\s*tenant:\s*[\"']([A-Za-z0-9]+)[\"']"),   # embedded portal (e.g. Muhlenberg)
     ("eSCRIBE", r"[a-z0-9-]+\.escribemeetings\.com"),
     ("BoardDocs", r"go\.boarddocs\.com/[^\s\"'<>]+"),
     ("Municode Meetings", r"[a-z0-9-]+\.municodemeetings\.com"),
@@ -228,9 +229,12 @@ def wiki_site(m):
     base = re.sub(r"\s+(Township|Borough|Municipality|City)$", "", m["name"].replace("City of ", ""))
     full = m.get("wiki") or m["name"]
     tries = [f"{full}, {m['county']} County, Pennsylvania", f"{full}, Pennsylvania", f"{base}, Pennsylvania"]
+    if m.get("wiki_href"):   # the exact article, from the statewide list
+        tries = [m["wiki_href"].rsplit("/wiki/", 1)[-1]] + tries
     for t in tries:
         try:
-            r = requests.get("https://en.wikipedia.org/wiki/" + quote(t.replace(" ", "_")), headers={"User-Agent": UA}, timeout=30)
+            r = requests.get("https://en.wikipedia.org/wiki/" + (t if "%" in t or "_" in t and " " not in t else quote(t.replace(" ", "_"))),
+                             headers={"User-Agent": UA}, timeout=30)
         except Exception:
             continue
         time.sleep(1)
@@ -253,6 +257,11 @@ if __name__ == "__main__":
     import sys
     region = sys.argv[1] if len(sys.argv) > 1 else "lehigh_valley"   # registry/<region>.json
     allm = json.load(open(os.path.join(HERE, f"{region}.json")))
+    shard = os.environ.get("SHARD")   # "i/N": this job handles every N-th town (parallel statewide runs)
+    tag = region
+    if shard:
+        i, n = map(int, shard.split("/"))
+        allm = allm[i::n]; tag = f"{region}_{i:02d}"
     missing = [m for m in allm if not m.get("urls")]
     if missing:   # towns listed without a website: take the official site from the town's Wikipedia infobox
         for m in missing:
@@ -260,14 +269,17 @@ if __name__ == "__main__":
             print(f"  wiki {m['key']}: {site}")
             if site:
                 m["urls"] = [site]
-        json.dump([{k: v for k, v in m.items()} for m in allm], open(os.path.join(HERE, f"{region}.json"), "w"), indent=1)
+        if not shard:
+            json.dump([{k: v for k, v in m.items()} for m in allm], open(os.path.join(HERE, f"{region}.json"), "w"), indent=1)
     munis = [m for m in allm if m.get("urls")]
     with ThreadPoolExecutor(max_workers=8) as ex:  # different sites in parallel; each site is paced
         results = list(ex.map(detect, munis))
     os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
-    json.dump(results, open(os.path.join(HERE, "out", f"{region}_detected.json"), "w"), indent=1, default=list)
+    json.dump(results, open(os.path.join(HERE, "out", f"{tag}_detected.json"), "w"), indent=1, default=list)
     rows = [summarize(d) for d in results]
-    with open(os.path.join(HERE, "out", f"{region}_registry.csv"), "w", newline="") as f:
+    for r, m in zip(rows, munis):
+        r["population"] = m.get("population", "")
+    with open(os.path.join(HERE, "out", f"{tag}_registry.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     for r in rows:
         print(f"{r['name'][:34]:34} {r['collection_route'][:40]:40} {r['website_platform'][:28]}")

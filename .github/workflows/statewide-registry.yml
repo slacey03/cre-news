@@ -1,0 +1,72 @@
+name: Statewide registry
+# Every PA municipality: list from Wikipedia, then find each website and its platform in 20 parallel jobs.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 "psycopg[binary]"
+      - run: python -u tools/pa_registry.py
+      - uses: actions/upload-artifact@v4
+        with: { name: pa-list, path: registry/pa.json }
+  detect:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with: { name: pa-list, path: registry }
+      - run: python -u registry/detect.py pa
+        env: { SHARD: "${{ matrix.shard }}/20" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "pa-shard-${{ matrix.shard }}", path: "registry/out/pa_*" }
+  merge:
+    needs: detect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: pa-list, path: registry }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "pa-shard-*", path: registry/out, merge-multiple: true }
+      - name: Merge shards into one statewide registry
+        run: |
+          python - <<'PY'
+          import csv, glob, json
+          rows = []
+          for f in sorted(glob.glob("registry/out/pa_[0-9][0-9]_registry.csv")):
+              rows += list(csv.DictReader(open(f)))
+          rows.sort(key=lambda r: -int(r.get("population") or 0))
+          with open("registry/out/pa_registry.csv", "w", newline="") as f:
+              w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+          sites = {r["key"]: r["website"] for r in rows if r.get("website")}
+          pa = json.load(open("registry/pa.json"))
+          for m in pa:
+              if sites.get(m["key"]): m["urls"] = [sites[m["key"]]]
+          json.dump(pa, open("registry/pa.json", "w"), indent=1)
+          from collections import Counter
+          print(len(rows), "towns detected;", len(sites), "with websites")
+          for k, n in Counter(r["collection_route"].split(":")[0] for r in rows).most_common(): print(f"  {n:5} {k}")
+          PY
+          rm -f registry/out/pa_[0-9][0-9]_*
+      - name: Save
+        run: |
+          git config user.name "zoningtrack-bot"; git config user.email "actions@users.noreply.github.com"
+          git add registry/pa.json registry/out/pa_registry.csv
+          git commit -m "Statewide registry $(date -u +%Y-%m-%d)" || exit 0
+          git pull --rebase -X theirs origin main && git push
