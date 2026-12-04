@@ -49,17 +49,23 @@
    ],
    "meetings": [
     "https://www.abingtonpa.gov/",
-    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14,23",
-    "https://www.abingtonpa.gov/calendar.aspx?CID=14,23",
-    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=11&day=30&CID=14,25",
-    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=5&CID=14,25",
-    "https://www.abingtonpa.gov/Calendar.aspx?EID=877"
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=8&CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=10&CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=16&CID=14,23",
+    "https://www.abingtonpa.gov/calendar.aspx?view=list&year=2026&month=12&day=21&CID=14,23"
    ],
    "planning": [
-    "https://www.abingtonpa.gov/179/Land-Use"
+    "https://www.abingtonpa.gov/179/Land-Use",
+    "https://www.abingtonpa.gov/CivicAlerts.aspx?AID=179",
+    "https://www.abingtonpa.gov/Calendar.aspx?EID=810"
    ],
    "zoning": [
+    "https://www.abingtonpa.gov/Calendar.aspx?EID=806",
     "https://www.abingtonpa.gov/621/Code-Zoning"
+   ],
+   "notices": [
+    "https://www.abingtonpa.gov/Calendar.aspx?EID=806"
    ]
   },
   "doc_page": {
@@ -109,10 +115,10 @@
    "meetings": [
     "https://www.cheltenhamtownship.org/pview.aspx?id=3024&catid=26",
     "https://www.cheltenhamtownship.org/calendar.aspx",
-    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101862",
-    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101777",
-    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101629",
-    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101801"
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101801",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=86734",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=102851",
+    "https://www.cheltenhamtownship.org/calendarview.aspx?cid=101763"
    ],
    "planning": [
     "https://www.cheltenhamtownship.org/pview.aspx?id=27304&catid=26",
@@ -181,9 +187,14 @@
    ],
    "meetings": [
     "https://www.norristown.gov/CivicAlerts.aspx?AID=218",
-    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14,27,26,35,37,42",
-    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14,27,26,35,37,42",
-    "https://www.norristown.gov/calendar.aspx?CID=14,27,26,35,37,42"
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=8&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=9&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=10&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14,27,26,35,37,42",
+    "https://www.norristown.gov/calendar.aspx?view=list&year=2026&month=12&day=18&CID=14,27,26,35,37,42"
+   ],
+   "planning": [
+    "https://www.norristown.gov/Calendar.aspx?EID=1558"
    ]
   },
   "doc_page": {
@@ -265,14 +276,12 @@
     "https://www.horsham.org/calendar"
    ],
    "planning": [
-    "https://www.horsham.org/10673/planning-commission",
-    "https://www.horsham.org/calendar/83647/planning-commission-canceled"
+    "https://www.horsham.org/10673/planning-commission"
    ],
    "zoning": [
     "https://www.horsham.org/10677/zoning-hearing-board",
     "https://www.horsham.org/10751/Zoning-Codes",
     "https://www.horsham.org/43791/village-zoning-district",
-    "https://www.horsham.org/calendar/83579/zoning-board-meeting",
     "https://www.horsham.org/document/32099",
     "https://www.horsham.org/43791/Village-Zoning-District"
    ],
@@ -345,10 +354,11 @@
    ],
    "meetings": [
     "https://www.lowerprovidence.org/CivicAlerts.aspx?AID=51",
-    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
     "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14",
     "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=14",
-    "https://www.lowerprovidence.org/calendar.aspx?CID=14"
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=14&CID=14",
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14",
+    "https://www.lowerprovidence.org/calendar.aspx?view=list&year=2026&month=12&day=16&CID=14"
    ],
    "zoning": [
     "https://pa-lowerprovidence.civicplus.com/624/Proposed-Zoning-Ordinance-Rewrite",
@@ -364,7 +374,7 @@
    "url": "https://www.lowerprovidence.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 207,
+   "pdf_links": 210,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -395,10 +405,12 @@
   },
   "links": {
    "agendas": [
-    "https://www.montgomerytwp.org/board-government/agendas-minutes/"
+    "https://www.montgomerytwp.org/board-government/agendas-minutes/",
+    "https://www.montgomerytwp.org/news/posts/how-to-navigate-to-board-of-supervisors-agendas-minutes/"
    ],
    "minutes": [
-    "https://www.montgomerytwp.org/board-government/agendas-minutes/"
+    "https://www.montgomerytwp.org/board-government/agendas-minutes/",
+    "https://www.montgomerytwp.org/news/posts/how-to-navigate-to-board-of-supervisors-agendas-minutes/"
    ],
    "meetings": [
     "https://events.montgomerytwp.org/boards/detail/2026-12-14-1900-Board-of-Supervisors-Meeting2",
@@ -464,12 +476,12 @@
     "http://www.limerickpa.org/agendacenter"
    ],
    "meetings": [
-    "http://www.limerickpa.org/Calendar.aspx?EID=728",
     "http://www.limerickpa.org/Calendar.aspx?EID=655",
     "http://www.limerickpa.org/Calendar.aspx?EID=862",
     "http://www.limerickpa.org/Calendar.aspx?EID=741",
     "http://www.limerickpa.org/Calendar.aspx?EID=807",
-    "http://www.limerickpa.org/Calendar.aspx?EID=753"
+    "http://www.limerickpa.org/Calendar.aspx?EID=753",
+    "http://www.limerickpa.org/Calendar.aspx?EID=729"
    ],
    "planning": [
     "http://www.limerickpa.org/Calendar.aspx?EID=753",
@@ -489,7 +501,7 @@
    "url": "http://www.limerickpa.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 152,
+   "pdf_links": 154,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -525,11 +537,11 @@
    ],
    "meetings": [
     "https://www.upperprovmcpa.gov/",
-    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=40",
     "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=40",
-    "https://www.upperprovmcpa.gov/calendar.aspx?CID=40",
-    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=32,14,24,34,25",
-    "https://www.upperprovmcpa.gov/calendar.aspx?CID=32,14,24,34,25"
+    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=7&CID=40",
+    "https://www.upperprovmcpa.gov/calendar.aspx?view=list&year=2026&month=12&day=9&CID=40",
+    "https://www.upperprovmcpa.gov/Calendar.aspx?EID=3206",
+    "https://www.upperprovmcpa.gov/Calendar.aspx?EID=3214"
    ],
    "planning": [
     "https://www.upperprovmcpa.gov/176/Planning-Zoning"
@@ -645,10 +657,21 @@
   "vendors": {},
   "links": {
    "meetings": [
-    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14",
-    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
-    "https://www.whitpaintownship.org/calendar.aspx?CID=14",
-    "https://www.whitpaintownship.org/Calendar.aspx"
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=8&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=9&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=17&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=24&CID=14",
+    "https://www.whitpaintownship.org/calendar.aspx?view=list&year=2026&month=12&day=25&CID=14"
+   ],
+   "planning": [
+    "https://www.whitpaintownship.org/Calendar.aspx?EID=2261"
+   ],
+   "zoning": [
+    "https://www.whitpaintownship.org/Calendar.aspx?EID=2273"
+   ],
+   "notices": [
+    "https://www.whitpaintownship.org/Calendar.aspx?EID=2273"
    ]
   },
   "doc_page": {
@@ -657,7 +680,7 @@
    "url": "https://www.whitpaintownship.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 227,
+   "pdf_links": 231,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -697,11 +720,17 @@
    ],
    "meetings": [
     "http://www.lansdale.org/CivicAlerts.aspx?AID=1",
-    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=24,27,19,26,25,22",
     "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=24,27,19,26,25,22",
     "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=5&CID=24,27,19,26,25,22",
-    "http://www.lansdale.org/calendar.aspx",
-    "http://www.lansdale.org/CivicMedia?CID=14"
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=6&CID=24,27,19,26,25,22",
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=8&CID=24,27,19,26,25,22",
+    "http://www.lansdale.org/calendar.aspx?view=list&year=2026&month=12&day=15&CID=24,27,19,26,25,22"
+   ],
+   "zoning": [
+    "http://www.lansdale.org/Calendar.aspx?EID=4812"
+   ],
+   "notices": [
+    "http://www.lansdale.org/Calendar.aspx?EID=4812"
    ]
   },
   "doc_page": {
@@ -710,7 +739,7 @@
    "url": "http://www.lansdale.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 384,
+   "pdf_links": 406,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -745,9 +774,12 @@
     "https://www.pottstown.org/agendacenter"
    ],
    "meetings": [
-    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
     "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14",
-    "https://www.pottstown.org/calendar.aspx?CID=14"
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=8&CID=14",
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=9&CID=14",
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=14&CID=14",
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14",
+    "https://www.pottstown.org/calendar.aspx?view=list&year=2026&month=12&day=16&CID=14"
    ],
    "notices": [
     "https://www.pottstown.org/CivicAlerts.aspx"
@@ -759,7 +791,7 @@
    "url": "https://www.pottstown.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 230,
+   "pdf_links": 232,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -876,9 +908,15 @@
     "https://www.youtube.com/@bristoltownship4817/streams",
     "https://www.bristoltwppa.gov/",
     "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=4&CID=39,37,36,38,35,14,34,28,33,30,31",
-    "https://www.bristoltwppa.gov/calendar.aspx?CID=39,37,36,38,35,14,34,28,33,30,31",
-    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=27,26,24,25,23",
-    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=27,26,24,25,23"
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=14&CID=39,37,36,38,35,14,34,28,33,30,31",
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=15&CID=39,37,36,38,35,14,34,28,33,30,31",
+    "https://www.bristoltwppa.gov/calendar.aspx?view=list&year=2026&month=12&day=16&CID=39,37,36,38,35,14,34,28,33,30,31"
+   ],
+   "zoning": [
+    "https://www.bristoltwppa.gov/Calendar.aspx?EID=2804"
+   ],
+   "notices": [
+    "https://www.bristoltwppa.gov/Calendar.aspx?EID=2804"
    ]
   },
   "doc_page": {
@@ -924,15 +962,14 @@
     "https://middletownbucks.org/Departments/Building-Zoning/Calendar",
     "https://middletownbucks.org/Departments/Parks-Recreation/Calendar",
     "https://middletownbucks.org/Government/Board-of-Supervisors/Meeting-Videos",
-    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Environmental-Advisory-Council-Meeting",
-    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Planning-Commission-Meeting"
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Used-Tire-Collection-Event",
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Zoning-Hearing-Board-Meeting"
    ],
    "planning": [
     "https://middletownbucks.org/Businesses/General-Info/Land-Development",
     "https://middletownbucks.org/Community/Township-Info/Land-Developments",
     "https://middletownbucks.org/Government/Boards-Commissions/Planning-Commission",
-    "https://www.ecode360.com/13024059",
-    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Planning-Commission-Meeting"
+    "https://www.ecode360.com/13024059"
    ],
    "zoning": [
     "https://middletownbucks.org/BZ",
@@ -943,7 +980,8 @@
     "https://middletownbucks.org/Departments/Building-Zoning/Calendar"
    ],
    "notices": [
-    "https://middletownbucks.org/Government/Boards-Commissions/Zoning-Hearing-Board"
+    "https://middletownbucks.org/Government/Boards-Commissions/Zoning-Hearing-Board",
+    "https://middletownbucks.org/Community/News-Events/Calendar/2026/December/Zoning-Hearing-Board-Meeting"
    ]
   },
   "doc_page": {
@@ -1055,7 +1093,8 @@
   "vendors": {},
   "links": {
    "agendas": [
-    "https://warminstertownship.org/meeting-minutes-and-agendas/"
+    "https://warminstertownship.org/meeting-minutes-and-agendas/",
+    "https://warminstertownship.org/board-of-supervisors-agenda-12-03-26/"
    ],
    "minutes": [
     "https://warminstertownship.org/meeting-minutes-and-agendas/"
@@ -1065,11 +1104,17 @@
     "https://warminstertownship.org/calendar-of-events/",
     "https://warminstertownship.org/meeting-rooms/",
     "https://warminstertownship.org/calendar",
-    "https://warminstertownship.org/cancelled-planning-commission-meeting-8/",
-    "https://www.google.com/calendar/event?eid=MnJqamxkajlmOWcxbHZnNjFhN28zaGk2cmxfMjAyNjEyMDRUMDAwMDAwWiBjYWxlbmRhckB3YXJtaW5zdGVycGEub3Jn&ctz=America/New_York"
+    "https://warminstertownship.org/zoning-hearing-board-meeting-3/",
+    "https://warminstertownship.org/cancelled-planning-commission-meeting-8/"
    ],
    "planning": [
     "https://warminstertownship.org/cancelled-planning-commission-meeting-8/"
+   ],
+   "zoning": [
+    "https://warminstertownship.org/zoning-hearing-board-meeting-3/"
+   ],
+   "notices": [
+    "https://warminstertownship.org/zoning-hearing-board-meeting-3/"
    ]
   },
   "doc_page": {
@@ -1201,19 +1246,28 @@
   "vendors": {},
   "links": {
    "agendas": [
-    "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/"
+    "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/",
+    "https://newtownpa.gov/wp-content/uploads/2026/11/07-December-3.pdf",
+    "https://drive.google.com/file/d/1sxjcbMklAs1iHlQXJnf3eyhKlwOXTfAa/view"
    ],
    "minutes": [
     "https://newtownpa.gov/minutes-agendas-of-newtown-township-2/"
    ],
    "meetings": [
     "https://newtownpa.gov/newtown-township-calendar-of-events-and-meetings-2/",
-    "https://www.youtube.com/channel/UCgo8xrJoU7OVWK6vtKhg0mg/featured"
+    "https://www.youtube.com/channel/UCgo8xrJoU7OVWK6vtKhg0mg/featured",
+    "https://newtownpa.gov/wp-admin/admin-ajax.php?action=eventon_ics_download&event_id=9152&sunix=20261204T000000Z&eunix=20261204T045900Z&loca=&locn=",
+    "https://www.google.com/calendar/event?action=TEMPLATE&text=Zoning+Hearing+Board&dates=20261204T000000Z/20261204T045900Z&details=Click+here+for+the+Agneda%0D%0A%0D%0AFor+more+information+please+visit+the+Zoning+Hearing+Board+page&location= - ",
+    "https://newtownpa.gov/wp-admin/admin-ajax.php?action=eventon_ics_download&event_id=9153&sunix=20261210T000000Z&eunix=20261210T045000Z&loca=&locn=Newtown Township Public Meeting Room",
+    "https://www.google.com/calendar/event?action=TEMPLATE&text=Board+of+Supervisors&dates=20261210T000000Z/20261210T045000Z&details=For+more+information+please+view+the+Board+of+Supervisors+page%0D%0A%0D%0A%26nbsp%3B&location=Newtown+Township+Public+Meeting+Room - "
    ],
    "planning": [
     "https://newtownpa.gov/boards-and-committees/planning-commission/",
     "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/",
-    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/township-building-permits-related-forms/"
+    "https://newtownpa.gov/departments/code-enforcement-zoning-planning-department/township-building-permits-related-forms/",
+    "https://newtownpa.gov/events/planning-commission-meeting-8/",
+    "https://newtownpa.gov/newtown-township-planning-commission/",
+    "https://www.google.com/calendar/event?action=TEMPLATE&text=Planning+Commission+Meeting&dates=20261216T000000Z/20261216T045000Z&details=Please+visit+the+Planning+Commission+page&location=Newtown+Township+Public+Meeting+Room - "
    ],
    "zoning": [
     "https://newtownpa.gov/community/zoning-map/",
@@ -1224,7 +1278,10 @@
     "https://newtownpa.gov/uncategorized/zhb-vacancy-notice-2/"
    ],
    "notices": [
-    "https://newtownpa.gov/boards-and-committees/zoning-hearing-board/"
+    "https://newtownpa.gov/boards-and-committees/zoning-hearing-board/",
+    "https://newtownpa.gov/events/zoning-hearing-board-4/",
+    "https://newtownpa.gov/active-boards-and-commissions-of-newtown-township/zoning-hearing-board-of-newtown-township/",
+    "https://www.google.com/calendar/event?action=TEMPLATE&text=Zoning+Hearing+Board&dates=20261204T000000Z/20261204T045900Z&details=Click+here+for+the+Agneda%0D%0A%0D%0AFor+more+information+please+visit+the+Zoning+Hearing+Board+page&location= - "
    ]
   },
   "doc_page": {
@@ -1269,10 +1326,13 @@
    "meetings": [
     "https://www.buckinghampa.org/calendar.aspx?CID=23",
     "https://www.buckinghampa.org/",
-    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=11&day=30&CID=14",
-    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
     "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=4&CID=14",
-    "https://www.buckinghampa.org/Calendar.aspx?EID=795"
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=14&CID=14",
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14",
+    "https://www.buckinghampa.org/calendar.aspx?view=list&year=2026&month=12&day=24&CID=14"
+   ],
+   "planning": [
+    "https://www.buckinghampa.org/Calendar.aspx?EID=780"
    ],
    "zoning": [
     "https://www.buckinghampa.org/179/Building-Zoning"
@@ -1284,7 +1344,7 @@
    "url": "https://www.buckinghampa.org/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 145,
+   "pdf_links": 147,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -1350,24 +1410,20 @@
     "https://lowersouthamptontownship.org/board-of-supervisors-meeting-information-october-28-2026/",
     "https://lowersouthamptontownship.org/"
    ],
-   "planning": [
-    "https://lowersouthamptontownship.org/events/planning-commission-24/"
-   ],
    "zoning": [
     "https://lowersouthamptontownship.org/license-and-inspection/",
     "https://lowersouthamptontownship.org/zoning-district-map/",
     "https://lowersouthamptontownship.org/zoning-hearing-board-2/",
-    "https://lowersouthamptontownship.org/events/zoning-hearing-board-23/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-27/",
     "https://lowersouthamptontownship.org/events/zoning-hearing-board-26/",
     "https://lowersouthamptontownship.org/notices/legal-notice-adoption-of-ordinance-no-619-repealing-the-zoning-ordinance-zoning-map-and-adopting-a-new-ordinance-zoning-map/"
    ],
    "notices": [
     "https://lowersouthamptontownship.org/zoning-hearing-board-2/",
-    "https://lowersouthamptontownship.org/events/zoning-hearing-board-23/",
+    "https://lowersouthamptontownship.org/events/zoning-hearing-board-27/",
     "https://lowersouthamptontownship.org/events/zoning-hearing-board-26/",
     "https://lowersouthamptontownship.org/notices/legal-notice-adoption-of-ordinance-no-619-repealing-the-zoning-ordinance-zoning-map-and-adopting-a-new-ordinance-zoning-map/",
-    "https://lowersouthamptontownship.org/notice-category/public-notice/",
-    "https://lowersouthamptontownship.org/notices/legal-notice-amended-parking-ordinance/"
+    "https://lowersouthamptontownship.org/notice-category/public-notice/"
    ]
   },
   "doc_page": {
@@ -1438,10 +1494,9 @@
    "meetings": [
     "https://www.yorkcity.org/calendar/",
     "https://www.yorkcity.org/events/",
+    "https://www.youtube.com/watch?v=zWBaNKZkLcQ",
     "https://www.youtube.com/watch?v=NKIExh6yxa8",
-    "https://www.youtube.com/watch?v=CfM3D_f8jpA",
-    "https://www.youtube.com/watch?v=CSMLauxdcKI",
-    "https://www.youtube.com/watch?v=QH_weXMpVZs"
+    "https://www.youtube.com/watch?v=CfM3D_f8jpA"
    ],
    "planning": [
     "https://www.yorkcity.org/decd/bureau-of-planning-and-zoning/"
@@ -1460,13 +1515,13 @@
    "url": "https://www.yorkcity.org/government/city-council/agendas/"
   },
   "doc_page_profile": {
-   "pdf_links": 539,
+   "pdf_links": 541,
    "newest_year": 2026,
    "has_2026": true
   },
   "robots": "robots.txt present",
   "notes": [],
-  "generator": "Site Kit by Google 1.190.0",
+  "generator": "Site Kit by Google 1.193.0",
   "credit": ""
  },
  {
@@ -1539,22 +1594,20 @@
     "https://ecode360.com/5175442",
     "https://springettsbury.com/construction/community-development/subdivision-process/",
     "https://springettsbury.com/wp-content/uploads/2025/04/Camp-Security-Master-Planning-Project-Combined.pdf",
-    "https://springettsbury.com/series/planning-commission-meeting-2/",
-    "https://springettsbury.com/calendar-event/planning-commission-meeting-3-11/"
+    "https://springettsbury.com/events/meeting-access-planning-commission-meeting-11/",
+    "https://springettsbury.com/events/meeting-access-planning-commission-meeting-9/"
    ],
    "zoning": [
     "https://springettsbury.com/wp-content/uploads/2024/12/ZoningMap.pdf",
     "https://springettsbury.com/construction/community-development/zoning/",
     "https://springettsbury.com/series/zoning-hearing-board/",
-    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-10/",
-    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-14/",
-    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-11/"
+    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-11/",
+    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-15/",
+    "https://springettsbury.com/zoning-ordinance-land-development-landing-page/"
    ],
    "notices": [
     "https://springettsbury.com/construction/community-development/legal-notices-and-bid-postings/",
     "https://springettsbury.com/series/zoning-hearing-board/",
-    "https://springettsbury.com/calendar-event/zoning-hearing-board-5-10/",
-    "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-14/",
     "https://springettsbury.com/calendar-event/zoning-hearing-board-5-11/",
     "https://springettsbury.com/calendar-event/meeting-access-zoning-hearing-board-15/"
    ]
@@ -1711,7 +1764,7 @@
   "links": {
    "agendas": [
     "https://manchesterborough.gov/documents/meeting-minutes-agendas/",
-    "https://manchesterborough.gov/document/council-agenda-november-9th-2026/"
+    "https://manchesterborough.gov/document/council-agenda-december-2nd-2026/"
    ],
    "minutes": [
     "https://manchesterborough.gov/documents/meeting-minutes-agendas/"
@@ -1721,7 +1774,7 @@
     "https://manchesterborough.gov/calendar/upcoming-events/",
     "https://manchesterborough.gov/documents/meeting-minutes-agendas/",
     "https://manchesterborough.gov/news/2026/11/dec-02-2026-special-public-meeting-announcement/",
-    "https://manchesterborough.gov/events/borough-council-meeting/?occurrence=2026-11-09"
+    "https://manchesterborough.gov/events/borough-council-meeting/?occurrence=2026-12-14"
    ],
    "zoning": [
     "https://manchesterborough.gov/wp-content/uploads/2025/08/ManchesterBoro_2025_05_28_landscape.pdf"
@@ -1733,7 +1786,7 @@
    "url": "https://manchesterborough.gov/documents/meeting-minutes-agendas/"
   },
   "doc_page_profile": {
-   "pdf_links": 131,
+   "pdf_links": 132,
    "newest_year": null,
    "has_2026": false
   },
@@ -1887,10 +1940,10 @@
    "meetings": [
     "https://hanoverboroughpa.gov/CivicAlerts.aspx?AID=635",
     "https://hanoverboroughpa.gov/calendar.aspx?CID=14",
-    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=11&day=28&CID=14",
-    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=1&CID=14",
-    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=2&CID=14",
-    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=3&CID=14"
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=5&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=10&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=12&CID=14",
+    "https://hanoverboroughpa.gov/calendar.aspx?view=list&year=2026&month=12&day=14&CID=14"
    ]
   },
   "doc_page": {
@@ -1899,7 +1952,7 @@
    "url": "https://hanoverboroughpa.gov/AgendaCenter"
   },
   "doc_page_profile": {
-   "pdf_links": 453,
+   "pdf_links": 461,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -1939,21 +1992,21 @@
     "https://penntwp.com/directory/meeting-agendas/",
     "https://penntwp.com/meeting-times/",
     "https://penntwp.com/meeting-minutes/",
-    "https://penntwp.com/event/finance-health-sanitation-committee-meetings-12/",
-    "https://penntwp.com/event/planning-commission-meeting-22/"
+    "https://penntwp.com/event/public-safety-public-works-committee-meeting-5/"
    ],
    "planning": [
-    "https://penntwp.com/commissions/planning-commission/",
-    "https://penntwp.com/event/planning-commission-meeting-22/"
+    "https://penntwp.com/commissions/planning-commission/"
    ],
    "zoning": [
     "https://penntwp.com/directory/boards/zoning-hearing-board/",
     "https://penntwp.com/directory/departments/zoning/",
+    "https://penntwp.com/event/zoning-hearing-board-23/",
     "https://penntwp.com/wp-content/uploads/2026/08/ZHB-candidate-application.pdf"
    ],
    "notices": [
     "https://penntwp.com/directory/boards/zoning-hearing-board/",
     "https://penntwp.com/legal-notices-bid-postings/",
+    "https://penntwp.com/event/zoning-hearing-board-23/",
     "https://penntwp.com/wp-content/uploads/2026/08/ZHB-candidate-application.pdf"
    ]
   },
@@ -1963,7 +2016,7 @@
    "url": "https://penntwp.com/directory/meeting-agendas/"
   },
   "doc_page_profile": {
-   "pdf_links": 123,
+   "pdf_links": 124,
    "newest_year": 2026,
    "has_2026": true
   },
@@ -1991,7 +2044,7 @@
   "vendors": {},
   "links": {
    "meetings": [
-    "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/2026%20Township%20Calendar%20Edit%20Version-108aa9a.pdf"
+    "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/2026%20Township%20Calendar%20Edit%20Version-90d68b6.pdf"
    ],
    "planning": [
     "https://newberrytwp.com/land-development",
@@ -2020,7 +2073,7 @@
   "robots": "robots.txt present",
   "notes": [],
   "generator": "Starfield Technologies; Go Daddy Website Builder 8.0.0000",
-  "credit": ""
+  "credit": "Website Cookie Notice Newberry Township u"
  },
  {
   "key": "conewago-york",
