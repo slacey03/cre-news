@@ -393,6 +393,7 @@
       <button class="filter-btn" data-filter="residential">Residential</button>
       <button class="filter-btn" data-filter="zoning">Zoning Changes</button>
     </div>
+    <select class="sort-select" id="county"><option value="all">All Counties</option></select>
     <select class="sort-select" id="township"><option value="all">All Municipalities</option></select>
     <select class="sort-select" id="status">
       <option value="all">All statuses</option>
@@ -482,13 +483,31 @@ function renderAuth(session) {
   }
 }
 
+const SLIM = 'id,municipality_key,municipality,county,name,address,parcel,plan_numbers,owner,applicant,zoning,use,size,acres,square_feet,category,stage,outcome,request,boards,first_seen,last_seen,mentions,news,news_first,status,lat,lon';
+
+async function loadTimeline(r) {
+  if (r.timeline || r._loading) return;
+  r._loading = true;
+  const { data } = await sb.from('pipeline').select('timeline').eq('id', r.id).single();
+  r.timeline = (data && data.timeline) || []; r._loading = false;
+  if (r.id === activeId) renderDetail();
+}
+
+function fillTownships() {
+  const c = document.getElementById('county').value, sel = document.getElementById('township'), cur = sel.value;
+  const munis = [...new Set(ROWS.filter(r => c === 'all' || r.county === c).map(r => r.municipality).filter(Boolean))].sort();
+  sel.innerHTML = '<option value="all">All Municipalities</option>' + munis.map(m => `<option>${esc(m)}</option>`).join('');
+  if (munis.includes(cur)) sel.value = cur;
+}
+
 async function loadData(session) {
   member = false;
   if (session) {
     // The database returns at most 1,000 rows per request: page through until every project is loaded
     const PAGE = 1000; let data = [], error = null;
     for (let from = 0; ; from += PAGE) {
-      const res = await sb.from('pipeline').select('*').order('last_seen', { ascending: false, nullsFirst: false })
+      // the list needs everything but each project's meeting history; that loads when a project is opened
+      const res = await sb.from('pipeline').select(SLIM).order('last_seen', { ascending: false, nullsFirst: false })
         .order('id', { ascending: true }).range(from, from + PAGE - 1);
       if (res.error) { error = res.error; break; }
       data = data.concat(res.data || []);
@@ -503,9 +522,10 @@ async function loadData(session) {
   document.getElementById('controls').style.display = member ? '' : 'none';
   document.getElementById('controls').classList.toggle('member', member);
   if (member) {
-    const sel = document.getElementById('township');
-    const munis = [...new Set(ROWS.map(r => r.municipality).filter(Boolean))].sort();
-    sel.innerHTML = '<option value="all">All Municipalities</option>' + munis.map(m => `<option>${esc(m)}</option>`).join('');
+    const counties = [...new Set(ROWS.map(r => r.county).filter(Boolean))].sort();
+    document.getElementById('county').innerHTML = '<option value="all">All Counties</option>' +
+      counties.map(c => `<option value="${esc(c)}">${esc(c)} County</option>`).join('');
+    fillTownships();
   }
   renderAuth(session);
   const wanted = new URLSearchParams(location.search).get('p');
@@ -516,7 +536,8 @@ async function loadData(session) {
 function matches(r) {
   if (!member) return true;
   const q = normText(document.getElementById('search').value);
-  const town = document.getElementById('township').value;
+  const town = document.getElementById('township').value, county = document.getElementById('county').value;
+  if (county !== 'all' && r.county !== county) return false;
   if (document.getElementById('hide-minor').checked && ['residential minor', 'property maintenance'].includes(r.category)) return false;
   if (town !== 'all' && r.municipality !== town) return false;
   if (document.getElementById('dep-only').checked && !isDep(r)) return false;
@@ -658,6 +679,7 @@ function renderDetail() {
   const r = ROWS.find(x => x.id === activeId);
   const el = document.getElementById('detail');
   if (!r) { el.innerHTML = ''; return; }
+  if (member && !r.timeline) loadTimeline(r);   // shows the rest now; the meeting history fills in when it arrives
   const head = `
     <button class="btn back-btn" onclick="closeDetail()">← Back to list</button>
     <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
@@ -747,8 +769,8 @@ document.getElementById('filter-group').addEventListener('click', e => {
   document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active'); activeFilter = b.dataset.filter; renderFeed();
 });
-['search', 'township', 'status', 'hide-minor', 'dep-only'].forEach(id =>
-  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', renderFeed));
+['search', 'county', 'township', 'status', 'hide-minor', 'dep-only'].forEach(id =>
+  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => { if (id === 'county') fillTownships(); renderFeed(); }));
 
 // Breadcrumb: back to the whole list, or to this municipality's projects
 function crumbTo(town) {
@@ -835,7 +857,7 @@ function renderMap() {
     });
     pinLayer.addLayer(m); markers[r.id] = m;
   });
-  const key = [activeFilter, document.getElementById('township').value, document.getElementById('hide-minor').checked, document.getElementById('dep-only').checked, document.getElementById('search').value].join('|');
+  const key = [activeFilter, document.getElementById('county').value, document.getElementById('township').value, document.getElementById('hide-minor').checked, document.getElementById('dep-only').checked, document.getElementById('search').value].join('|');
   if (key !== fitKey && pinned.length) { map.fitBounds(L.latLngBounds(pinned.map(r => [r.lat, r.lon])), { padding: [24, 24], maxZoom: 15 }); fitKey = key; }
   else if (activeId !== lastActive && markers[activeId] && !isPhone()) map.panTo(markers[activeId].getLatLng());
   lastActive = activeId;
