@@ -1,0 +1,195 @@
+1
+WHITEMARSH TOWNSHIP
+PLANNING COMMISSION MEETING (IN-PERSON)
+MEETING MINUTES
+August 11th, 2026
+6:30 PM
+Attendees/Participants: Scott Quitel, Donald Norbeck, Sherri Glantz Patchen, Dave Shula (Vice Chair), Aaron Kostyk
+(Chair), Krista Heinrich (Township Engineer), Charlie Guttenplan (Director of Planning and Zoning), Dave Sander (Solicitor’s
+Office), Vince Manuele (BOS Liaison), Tim Konetchy (MCPC), Samantha Zrillo (Township Planner)
+1. CALL TO ORDER Chair Kostyk called the meeting to order at 6:33 PM.
+2. ANNOUNCEMENTS & CORRESPONDENCE
+ Mr. Guttenplan reminded everyone to speak directly into the microphone. 
+ Mr. Guttenplan explained that there are a few emails in front of all the members that we received
+concerning the ordinance that will be discussed tonight. 
+3. APPROVAL OF MINUTES
+ July 15th, 2026
+Mr. Norbeck motioned to approve the minutes as presented, Mr. Shula seconded. Motion carried 
+with 4-0-1(Ms. Glantz Patchen abstained; she was not at the previous meeting).
+4. ZONING HEARING BOARD APPEALS (None)
+5. CONDITIONAL USE APPLICATIONS (None)
+6.  SUBDIVISION &/OR LAND DEVELOPMENT APPLICATION (None)
+7. OLD BUSINESS
+ Review Final Draft Data Center Ordinance and Potential Suitability Siting Analysis
+The Commission discussed the final review of the draft Data Center Ordinance and potential
+suitability siting analysis. It was noted that the Planning Commission previously reviewed the
+proposed ordinance at its July meeting, incorporated public comments, and requested revisions.
+Those revisions have been incorporated into the current draft. The purpose of the meeting was to
+consider recommending that the Board of Supervisors authorize advertisement of the ordinance
+for a public hearing. It was further explained that, following adoption, the ordinance would be added
+to the Township’s zoning review schedule and revisited as needed based on relevant case law,
+newly adopted ordinances, applications, and emerging best practices.
+Mr. Guttenplan introduced Mr. Tim Konetchy of the Montgomery County Planning Commission,
+who reviewed the revisions made to the ordinance since the July 15 meeting. Mr. Konetchy
+explained that the revisions incorporated the Planning Commission’s recommendations and public
+comments received following the prior meeting. He noted that the ordinance would continue to be
+reviewed following adoption and that additional amendments could be considered as new
+information and best practices would become available.
+Mr. Konetchy reviewed revisions to the definitions of “critical functions” and “emergency outage,”
+explaining that the definitions were added to clarify their application throughout the ordinance,
+particularly in the backup power generation and energy use provisions. The definition of
+“emergency outage” excludes routine maintenance, readiness testing, scheduled service
+interruptions, generator testing, and demand-responsive events for peak shaving. A Commission
+Member raised comments received from Mr. Joel Adler regarding the definition of “critical functions”
+and questioned whether the definition should place greater emphasis on public safety. Mr.
+Konetchy explained that the definition also needs to account for cybersecurity, data protection, and
+
+2
+prevention of system failures. He noted that the definition could be revisited during the future review
+of the ordinance. It was clarified that the Commission was considering the ordinance as presented
+for purposes of moving it forward for advertisement, with additional revisions to be considered in
+the future.
+Mr. Konetchy reviewed revisions to the aesthetic standards, including a requirement for renderings
+or elevations for both principal and accessory buildings and screening of rooftop HVAC systems,
+mechanical equipment, and other utilitarian equipment from ground-level view. Revisions to the
+landscape buffer provisions added native, drought-tolerant, and heat-tolerant plantings and an
+18-month guarantee period for plant material. Mr. Konetchy noted that additional revisions to the
+landscape requirements may be considered following completion of the Township’s Chapter 55
+Tree Protection Standards.
+The energy use standards were revised to require LEED certification under the current USGBC
+LEED Version 5 rating system for data center building design and construction. Applicants would
+also be required to annually report power usage effectiveness, water usage effectiveness,
+renewable energy factor, and carbon usage effectiveness in accordance with ISO/IEC 30134
+standards. Additional requirements were added to the energy usage plan regarding identification
+of critical functions, curtailment of non-critical functions during emergency outages, anticipated
+power demand for critical functions, and proposed backup power sources. The ordinance was also
+revised to require documentation from the electric utility provider regarding available capacity, the
+anticipated date that capacity would be available, and the proposed connection and energization
+dates.
+Mr. Konetchy explained that the renewable energy provisions were strengthened to require
+buildings to be designed to accommodate rooftop solar installations and, to the greatest extent
+feasible, use available roof space for solar arrays. Battery storage was prioritized as a backup
+energy source before the use of diesel generators. Renewable energy requirements were extended
+to facilities below 50 megawatts, while the requirement for facilities above 50 megawatts was
+increased from 10% to 25%. Mr. Konetchy noted that the treatment of power purchase agreements
+and renewable energy credits may be further reviewed during a future update to the ordinance.
+The backup power generation standards were revised to prioritize battery storage before diesel-
+fueled backup generation and to require backup energy generation during emergency outages to
+be used solely for critical functions. Applicants would also be required to provide the Township with
+at least 72 hours’ advance notice of scheduled routine maintenance or readiness testing involving
+backup generators. The Township may issue public notifications or public health advisories when
+warranted. Mr. Konetchy also noted that a future review would consider whether a maximum
+duration should be established for emergency outage use of backup generators.
+The groundwater withdrawal provisions were revised to require applicants proposing groundwater
+withdrawal to provide first-class mail notice to property owners or occupants within 1,000 feet of a
+proposed groundwater well who are served by private groundwater wells. An affidavit identifying
+the notified property owners or occupants, their addresses, and the dates of notification would also
+be required.
+The noise and vibration standards were strengthened to require pre-construction noise studies to
+address anticipated operational impacts, proposed noise and vibration mitigation measures, and
+an octave band analysis. The study would also account for electrical substations, on-site power
+generation, backup power generation facilities, and other accessory uses that may generate noise.
+The Township would have the ability to require supplemental information based on its review prior
+to zoning approval.
+The decommissioning standards were revised to clarify that the property owner is responsible for
+all costs associated with decommissioning. If a facility is abandoned and the property owner fails
+to complete the required decommissioning, the Township may undertake or cause the
+decommissioning to be completed and recover associated costs through remedies available under
+applicable law.
+
+3
+Mr. Konetchy then provided an update to the potential suitability siting analysis. Community centers
+at Miles Park and Koontz Park were added to the analysis. He explained that several residential
+district buffers had not previously been displayed correctly and were corrected, resulting in a
+reduction of some areas identified as potentially suitable. Additional adjustments were made to
+account for required buffers from zoning districts and sensitive areas. It was noted that certain
+areas shown as potentially suitable are located within flood-prone areas and may not ultimately be
+developable for data centers. The community centers did not change the overall suitability results
+because they were already within residential district buffers.
+Mr. Konetchy outlined the anticipated next steps, including a recommendation to the Board of
+Supervisors to authorize advertisement of the proposed ordinance, issuance of the required public
+notices, Montgomery County Planning Commission review pursuant to the Pennsylvania
+Municipalities Planning Code, and a public hearing before the Board of Supervisors. The proposed
+schedule identified the Board of Supervisors’ August 13 meeting for authorization to advertise, a
+public hearing on September 10, and consideration of adoption following the public hearing.
+Mr. Guttenplan explained that Montgomery County Planning Commission review is required for
+zoning amendments under the Pennsylvania Municipalities Planning Code, including when the
+County Planning Commission assisted in drafting the ordinance. He noted that a formal
+recommendation letter would be provided prior to the public hearing.
+A Commission Member expressed support for the revisions and asked about the effective date of
+the ordinance. Mr. Sander reviewed Section 405 of the Whitemarsh Township Home Rule Charter
+and confirmed that the ordinance would take effect the day after adoption by the Board of
+Supervisors, unless a later date is prescribed.
+A Commission Member asked whether the corrected residential buffers significantly reduced the
+areas potentially suitable for data center development. Mr. Konetchy stated that site-specific
+analyses indicated that sufficient developable area remained on the properties reviewed and that
+the revisions did not make the affected properties unusable for other purposes.
+The Commission discussed the ongoing data center proceedings in Plymouth Township and
+whether the matter could provide information for future revisions to the ordinance. Mr. Konetchy
+emphasized the importance of requiring studies and supporting information early in the process.
+Mr. Sander explained that the Plymouth Township matter is proceeding without a specific data
+center ordinance and noted that the Township should continue monitoring the proceedings as they
+develop.
+The Commission discussed that the proposed ordinance would establish specific standards for data
+centers and require review by the Planning Commission and Board of Supervisors rather than the
+Zoning Hearing Board. Members noted the importance of establishing measurable standards for
+water use, carbon emissions, and electrical efficiency. Mr. Guttenplan noted that the draft ordinance
+was informed by model ordinances and other resources and could continue to be refined as
+additional information becomes available.
+Public Comment:
+Mr. Roy Wilson (previous Township resident on the Corson tract) questioned whether
+cryptocurrency mining should be permitted as part of a data center use and expressed concerns
+regarding the substantial electricity, water, and backup generation needs associated with data
+centers. He also raised concerns regarding generator noise and groundwater withdrawal,
+particularly the potential impacts on private wells.
+Joel Alder (2111 Barren Hill Road) questioned the extent to which state or federal legislation could
+affect the Township’s ability to regulate data centers. The Commission and Mr. Sander discussed
+potential state preemption and noted that future state legislation could affect local regulations. Mr.
+Sander explained that data centers are an established use in Pennsylvania, although the scale
+and intensity of current proposals have resulted in municipalities developing specific regulations.
+
+4
+The Commission discussed whether cryptocurrency mining would be included within the definition
+of a data center. It was noted that the applicability would depend on the specific proposal and its
+operations. Members acknowledged the concerns raised regarding cryptocurrency mining and
+agreed that different types of data centers and their uses could be evaluated as part of a future
+amendment to the ordinance.
+Steve Kaufman (Harts Ridge Road) commended the Planning Commission and Mr. Konetchy for
+their work on the ordinance and incorporation of public comments. He asked that the Commission
+establish a goal for revisiting the ordinance. Mr. Konetchy recommended reviewing the ordinance
+within approximately six months, with January suggested as a reasonable timeframe. The
+Commission agreed that the ordinance should be added to the Planning Commission’s zoning
+update schedule for review within six months.
+Sydell Zove (Harts Ridge Road) expressed appreciation for the opportunity for public comment
+and for the incorporation of public input into the ordinance. She also expressed support for the
+revised suitability analysis and stated that she was relieved that the reduction in potentially suitable
+acreage did not appear to create a validity challenge.
+Joel Adler (2111 Barren Hill Road) asked about the Planning Commission’s authority regarding
+public welfare. A Commission Member explained that the Commission may conduct studies, site
+inspections, and other activities related to land development and the public interest and noted that
+the Commission would continue to monitor data center development in surrounding municipalities
+and consider whether additional Planning Commission action is appropriate.
+Public comment was closed. There being no further questions or comments from the Commission,
+the Chair requested a motion to recommend approval of the draft Data Center Ordinance and
+authorize its advertisement for a public hearing for the Board of Supervisors. Mr. Norbeck made
+the motion, and Ms. Patchen seconded it. Motion carried 5-0-0.
+A separate motion was requested to add the Data Center Ordinance to the Planning Commission’s
+zoning update schedule and review the ordinance within six months. Mr. Quittel made the motion,
+and Mr. Norbeck seconded it. Motion carried 5-0-0.
+8. NEW BUSINESS
+A Commission Member confirmed that there were no new data center applications. Another Commission
+Member answered, no. 
+9. PLANNING COMMISSION MEMBER COMMENTS (None)
+10. PUBLIC COMMENT FOR NON-AGENDA ITEMS (None)
+11. ADJOURNMENT
+With no further comments from members or the public, a motion to adjourn was made by Ms. Glantz
+Patchen, seconded by Mr. Norbeck, and passed 5-0. The meeting was adjourned at 7:46 PM.
+
+5
+                                                                                                                           Respectfully submitted,
+Charles L. Guttenplan, AICP
+Director of Planning & Zoning
+The Planning Commission is appointed as an advisory group to the Board of Supervisors and the Zoning Hearing Board with
+respect to comprehensive land use planning, existing land use, and various land use and zoning applications in Whitemarsh
+Township. No formal decisions are rendered by the Planning Commission. Formal decisions are rendered by the Board of
+Supervisors or Zoning Hearing Board, as prescribed by law, based on the type of application.

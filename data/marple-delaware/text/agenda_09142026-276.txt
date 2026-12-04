@@ -1,0 +1,2821 @@
+MARPLE TOWNSHIP
+DELAWARE COUNTY, PENNSYLVANIA
+ORDINANCE NO. 2026-
+
+AN ORDINANCE OF THE TOWNSHIP OF MARPLE, DELAWARE
+COUNTY, PENNSYLVANIA PURSUANT TO ARTICLE VI OF THE
+PENNSYLVANIA MUNICIPALITIES PLANNING CODE AMENDING
+CHAPTER 300 ZONING, TO DEFINE AND ADD SPECIFIC
+REQUIREMENTS FOR DATA CENTERS AND DATA CENTER
+ACCESSORY USES.
+
+WHEREAS, Article VI of the Pennsylvania Municipalities Planning Code, 53 P.S. §
+10601, ef seqg., authorizes Marple Township to enact, amend and repeal Zoning Ordinances within
+the Township; and
+
+WHEREAS, the Board of Commissioners deems it to be in the best interest and general
+welfare of the residents of the Township to update and amend provisions of the Marple Township
+Zoning Ordinance to provide for Data Centers and Data Center Accessory Uses; and
+
+WHEREAS, the Board of Commissioners of the Township desires to add provisions to
+the Zoning Ordinance relating to Data Centers and Data Center Accessory Uses;
+
+NOW, THEREFORE, BE IT ORDAINED AND ENACTED AS FOLLOWS:
+
+SECTION I. Chapter 300 Zoning, § 300-14 of the Marple Township Code of Ordinances, entitled
+Definitions, is amended to add the following definitions:
+
+Data Center: A building or buildings which are occupied primarily by computers
+and/or telecommunications and related equipment where digital information is
+processed, transferred and/or stored, primarily to and from offsite locations. This
+use does not include computers or telecommunications related equipment that is
+secondary and customarily incidental to an otherwise permitted use on the property,
+such as servers associated with an office building. This use shall also include
+cryptocurrency mining, blockchain transaction processing, and server farms. A
+Data Center may include Data Center Accessory Uses. The facility may also
+include air handlers, power generators, water cooling and storage facilities, utility
+substations, and other associated utility infrastructure to support sustained
+operations at the Data Center._Data Center shall include but not be limited to
+Enterprise, Colocation or Managed, Hyperscale. Edge and Modular data centers (as
+such data center uses are described in the Data Center Toolkit (May 2026 edition)
+published by the Commonwealth of Pennsylvania Department of Community and
+Economic Development
+
+Data Center Accessory Use: Ancillary uses or structures secondary and incidental
+to a Data Center use, including but not limited to: administrative, logistical, fiber
+optic, storage, and security buildings or structures; sources of electrical power such
+as prime power generators and generators used to provide temporary power when
+the main source of power is interrupted: _energy storage systems; electrical
+substations; utility lines; domestic and non-contact cooling water and wastewater
+treatment facilities; water holding facilities; pump stations; water towers;
+
+1
+
+
+
+environmental controls (air conditioning or cooling towers, fire suppression, and
+related equipment); security features, provided such data center accessory
+uses/structures are located on the same tract or assemblage of adjacent parcels
+developed as a unified development with a Data Center. Accessory renewable
+energy systems including battery storage or on-site solar generations serving the
+Data Center are permitted.
+
+Data center electrical substation - A facility used for the transformation or
+transmission and/or switching of voltages to distribution voltages which switches
+circuits and distributes usable/consumable electric power, specifically for Data
+Center users on the same or adjacent site, or on a site immediately across a road
+right-of-way.
+
+Data center operator: The person or entity responsible for the post-construction
+operation of a data center.
+
+Sensitive receptor any residential use, school, preschool, child or adult day-care
+center, hospital, assisted-living facility, long term care facility, nursing home,
+personal care home, retirement community, treatment center, community center,
+place of worship, park (excluding trails), campground, or dormitory.
+
+Sustainable yield: The amount of ground water that can be safely withdrawn from
+an aquifer annually without producing an undesirable result. Undesirable results
+include, but are not limited to, depletion of groundwater storage, the intrusion of
+water of undesirable quality, the contravention of existing water rights, excessive
+depletion of surface waters by induced infiltration, and land subsidence.
+
+SECTION II. Chapter 300 Zoning, Article IV Industrial District shall be and is hereby amended
+to add Data Centers as a use permitted in the I Light Industrial District by Conditional Use.
+
+SECTION III. Chapter 300 Zoning, Article TV Industrial District §300-45: Permitted Uses and
+Attachment 7 Permitted Uses — Industrial shall be amended by the addition of the following new
+use classifications:
+
+Use Classification: Data Centers and Data Center Accessory Uses permitted in I
+District by Conditional Use (CU).
+
+SECTION IV. CHAPTER 300 Zoning, § 300-47 (C) (I Light Industrial District - Conditional
+Uses) shall be and is hereby amended to add § 300-47(C)(2), Data Centers and Data Center
+Accessory Uses, as follows:
+
+§300-47(C)(2) — Data Centers and Data Center Accessory Uses
+
+A. Data Centers and Data Center Accessory Uses shall be permitted by CONDITIONAL
+USE in the I LIGHT INDUSTRIAL Zoning District pursuant to Board of
+Commissioners’ approval and in accordance with the specific standards set forth
+below:._Data Centers and Data Center Accessory Uses are not permitted in any other
+zoning district.
+
+B. Dimensional Standards. The dimensional standards of Data Centers and Data Center
+Accessory Uses shall be in accordance with I LIGHT INDUSTRIAL Zoning District
+with the following exceptions:
+
+
+
+1, The minimum lot area shall be 2 acres.
+
+The maximum building height for a Data Center shall be 35 feet, plus up to 10
+additional feet for roof-mounted equipment such as cooling and ventilation
+systems, HVAC units, and cooling towers.
+
+The maximum height of Data Center Accessory Uses shall be no greater than
+the height of the principal building, exclusive of roof-mounted equipment.
+
+Data Centers and Data Center Accessory Uses shall be set back a minimum of
+1,000 feet from the boundary of residential use or residential zoning districts or
+the lot line of any property developed with a Sensitive Receptor.
+
+Data Centers and Data Center Accessory Uses shall be set back a minimum of
+1,000 feet from all other adjoining property lines and road rights-of-way.
+
+Data Center Electric Utility substations shall maintain the following setback
+distances:
+
+(a) Property lines, road rights of way - 1,000 feet from all adjoining properties
+and public road right of ways.
+
+(b) Residential structures or other occupied buildings - 1,000 feet from any
+existing residential structure not located on the project parcel or any sensitive
+receptor.
+
+(c) Parking lots - 50 feet from public read-rights-ofway-andtrontall
+i king lot on the project parcel,
+
+(d) Waterbodies - 200 feet to any body of water, perennial or intermittent
+stream or wetland.
+
+C. Landscape Buffer; Fencing. A landscape buffer is required between Data Centers and
+Data Center Accessory uses and any adjoining fresidential use or residential zoning
+district}, Sensitive Receptor, or public roadway. The landscape buffer shall comply
+with the following requirements:
+
+iff
+
+The landscape buffer shall be at least 50 feet in width and may be part of the
+minimum setback distance.
+
+The landscape buffer shall be free of structures, dumpsters, storage or display
+areas, signs, materials, loading or unloading areas, and vehicle parking.
+
+The landscape buffer shall include plantings to achieve a dense, opaque, four-
+season screen and shall consist of native species planted as follows:
+
+One (1) large evergreen tree per 25 linear feet of buffer. The size of large
+evergreen trees shall be a minimum of eight (8) feet in height at the time of
+planting.
+
+
+5. One (1) deciduous canopy (shade) tree per 75 linear feet of buffer. Size of
+canopy (shade) trees shall be a minimum of 2% inch caliper at the time of
+planting.
+
+6. One ornamental/flowering tree per 50 linear feet of buffer. The size of
+ornamental/flowering trees shall be a minimum of eight (8) feet in height for
+multi-stemmed varieties, or 2% inch caliper at the time of planting for single-
+stemmed varieties.
+
+7. Five (5) shrubs per 25 linear feet of buffer. Size of shrubs shall be fully branched
+and minimum of three feet in height at the time of planting. Shrubs shall be a
+combination of evergreen and deciduous species, with a minimum of 50% being
+evergreen,
+
+8. All plantings shall conform to the standards of the Marple Township’s list of
+acceptable plant species, or shall be approved by the Board of Commissioners
+upon recommendation by the Township Engineer, and/or Pennsylvania-
+registered landscape architect, or certified arborist.
+
+9. A variety of species shall be used in order to prevent monocultural plantings.
+American arborvitae and similar weak-stem plants shall not be used to meet the
+buffer yard requirements. If more than 20 evergreen plants are proposed, no
+more than 50% shall be of one species.
+
+10. A monotonous straight row of the same species shall not be permitted. A more
+naturalistic form of planting with a mix of species shall be provided.
+
+11. In the event that existing topography and/or vegetation is adequate to meet the
+intent of the required buffer yard, such existing topography and/or vegetation
+may constitute all or part of the required buffer yard.
+
+12. All buffer yard plantings shall be perpetually maintained by the property owner.
+Any plant material that dies, is removed, is diseased, or is severely damaged
+shall be replaced by the current property owner, on a one-to-one basis, as soon
+as is practical considering growing seasons, within a maximum of 150 days.
+
+13, All buffer yard screening shall be assured by a performance guarantee posted
+with the Board of Commissioners in an amount equal to the estimated cost of
+all such trees, shrubs, plantings, and installation. Such guarantee shall be
+released only after passage of the second growing season following planting.
+
+14. Fencing of the property is permitted, provided that fencing along public and
+private roadways is not chain-link, with or without slatted inserts, and does not
+include barbed wire or other similarly visibly intrusive deterrence device. An
+applicant shall not be required to comply with this requirement if fencing is
+fully screened from view by one or more of the means identified in
+subparagraph | above.
+
+D. Equipment Screening
+1. To provide visual screening and reduce noise levels, ground-mounted and roof-
+mounted equipment used for cooling, ventilating, or otherwise operating the facility,
+
+4
+
+
+
+including backup power generation equipment, that is located within 1,000 feet of a
+public roadway, residential use or residential zoning districts, or the lot line of any
+Sensitive Receptor must be fully enclosed, except where not mechanically feasible
+based on the manufacturer’s specifications. If it is not mechanically feasible to fully
+enclose the equipment, it must be fully screened from view using one or more of the
+following means:
+
+a. The landscape buffer required by subsection (C) above.
+b. By existing vegetation that will remain on the property.
+c. By the principal Data Center building or an accessory building
+
+d. A berm averaging a minimum of five (5) feet in height above the adjacent
+average ground level with a maximum side slope of 3:1, provided that the berm
+shall be covered by a well-maintained all season natural ground cover and any
+required screening plantings shall be arranged on the outside and top of the
+berm.
+
+e. A visually solid fence, screen wall or panel, parapet wall, or other visually solid
+screen that shall be constructed of materials compatible with those used in the
+exterior construction of the principal building.
+
+Noise and Vibration
+
+No Data Center or Data Center Accessory Use, or any combination of Data Center and
+Data Center Accessory Uses developed as part of a unified development, shall cause or
+contribute to sound levels in violation of the standards established by this section.
+Where there is a conflict between this section and any other section of this chapter, the
+provisions of this section shall apply.
+
+Definitions. The following definitions shall apply to this section:
+
+a, A-weighted fast response maximum sound level (Lax). The maximum sound
+pressure level in decibels (dB) measured over a given period of time, with A-
+frequency weighting and fast response time-weighting applied.
+
+b, Compliance metric: Leg, Lax, Lex, or Let.
+
+c. Daytime Hours: the hours between 7:00 am and 6:00 pm on weekdays and
+between 9:00 am and 6:00 pm on weekends and holidays
+
+d. Equivalent continuous sound level (Leg). The steady sound pressure level in
+decibels (dB) which, over a given period of time, has the same total energy as the
+fluctuating noise measured over the same period of time.
+
+e. Evening Hours: the hours between 6:00 pm and 10:00 pm
+
+Log Average Level (LALax): The logarithmic average of the interval
+measurements of a compliance metric, computed as follows:
+
+LALsx= 10 logio[ Fz iar PP 10'**0]
+
+= 10 logio [ao +107. 10%} /n]
+5
+
+.
+;
+.
+
+
+m.
+
+Where:
+
+LAL = log average level in dBA or dB where Lux represents either Leg, Lasax,
+Lex, or Let.
+
+Ly = level of the first interval measurement in dBA or dB
+
+Lx = level of the second interval measurement in dBA or dB
+
+Lyn = level of the n" interval measurement in dBA or dB
+
+n= the number of measurement intervals
+
+Po= standard reference pressure of 20 micro pascals
+
+A minimum of 20 intervals of one minute each measured over a single period of 24
+hours shall be used, however, intervals need not be contiguous. Intervals with
+louder, and preferably the loudest noise, should be used.
+
+Natural Environmental Sounds: Environmental sounds that are inherent to the
+area and due to naturally occurring sounds such as insects, rustling leaves, wind,
+wild birds, wild animals, frogs, rain, lightning, or weather, but not including the
+noise of domesticated animals.
+
+Normal Community Sound: Sound that is inherent to and consistent with the
+norms of the community and which the average resident would reasonably expect
+to occur in their community. Normal Community Sound may include, but is not
+limited to, children playing, occasional dog barks, domestic power tools, residential
+HVAC equipment, and reasonable transportation sounds that meet state, federal,
+and local noise requirements and limits.
+
+Nighttime Hours: the hours between 10:00 pm and 7:00 am on weekdays and
+between 10:00 pm and 9:00 am on weekends and holidays.
+
+Pure tone: A sound occurring at a discrete frequency as determined by a Fast
+Fourier Transform measurement (narrow band analysis) of'a sound using a dynamic
+analyzer with at least 1 Hz and preferable 1/8 Hz resolution, a Hanning window,
+and sufficient averaging to determine the magnitude of the pure tone level that is
+exceeded 5% of the time (i.e. an exceedance rate of Ls).
+
+Pure Tone Level (Lert). The magnitude in decibels (dB) of a pure tone, with no
+weighting applied.
+
+Receiving Property: Real property impacted by noise generated by a Data Center
+and/or Data Center Accessory Uses. A Receiving Property need not be directly
+adjacent to the parcel or collection of parcels on which the Data Center or Data
+Center Accessory Use(s) are located but shall not include any real property
+incorporated as part of a unified design with the Data Center whose compliance is
+being evaluated.
+
+Un-weighted peak sound pressure level (Lex). The maximum instantaneous
+sound pressure level in decibels (dB) that occurs during a stated time interval, with
+no weighting applied.
+
+3. Sound level limits.
+
+
+
+a. For purposes of compliance with this subsection, sound shall be measured at the
+point, at any elevation, on the Receiving Property where the Log Average Level of
+the relevant Compliance Metric is highest.
+
+b. LALgg shall not exceed the following values:
+
+Table 1: Equivalent Continuous Sound Level (Leg) Limits
+
+Zoning District Daytime Evening Nighttime
+
+hours hours hours
+
+Rural Residential, Low-Density Residential
+
+Districts, Properties containing Sensitive Receptors 50 dB 45 dB 45 dB
+Medium- and High-Density Residential Districts 55 dB 50 dB 45 dB
+Mixed Use, Commercial, Industrial Districts 65 dB 60 dB 55 dB
+
+c. LALsax shall not exceed the decibel value of the Equivalent Continuous Sound
+Level (Leg) for the zoning district and time of day, as provided in Table 1, by more
+than 10 dB.
+
+d. LALpx shall not exceed the decibel value of the Equivalent Continuous Sound
+Level (Leg) for the zoning district and time of day, as provided in Table 1, by more
+than 20 dB.
+
+e. All LALptts shall be at least 10 dB below the nominal PTLxx curve at the
+corresponding frequency, as set forth in Table 2 below, where the value represented
+by “xx” is the Leg limit (in dB) set forth in Table | for the appropriate zoning
+district and time of day. Where the applicable Leg limit is not a multiple of 5, the
+PTL curve corresponding to the next highest 5 dB increment shall be used;
+interpolation between PTL curves is not permitted.
+
+Each identified pure tone shall be evaluated independently, and where more than
+one pure tone is present, compliance shall be determined separately for each tone.
+Logarithmic averaging of tonal levels across frequencies shall not be used.
+
+Table 2: Maximum allowable LALpriin dB by Tone Frequency and Leg limit
+
+Octave Band Frequency (Hz) of Pure Tone
+
+PTLxx curve | 16 | 32 | 63 | 125 | 250 | 500 | 1000 | 2000 | 4000 | 8000
+| PTL70 101} 96 | 91 86 | 81 76 | 72 | 68 | 64 | 60
+
+PTL65 96 | 91 86 | 81 76 | 71 67 | 63 59 | 55
+
+PTLOO 91] 86 | 81 76 | 71 66 | 62 | 58 54 50
+
+PTLSS 86 | 81 | 76 | 71 66 | 61 57 | 53 | 49 | 45
+
+PTLSO 81 | 76 | 71 66 | 61 56 | 53 | 48 | 44 | 40
+
+PTL45 79 | 74 | 68 | 62 | S6 | SI 47 | 43 39 35
+
+
+
+PTL40 78 | 71 64; 58 | Sl 46 | 42 | 38 34 | 30
+PTL35 76 | 69 | 61 54 | 46 | 41 37 | 33 29 | 25
+PTL30 74 | 66 | 58 | 49 | 41 36 | 32 | 28 | 24 | 20
+PTL25 73 | 64 | S4) 45 | 36 | 31 27 | 23 19 15
+PTL20 71] 61 51} 41 31 26 | 22 18 14 10
+PTLI5S 69 | 59 | 48 | 37 | 26 | 21 17 13 9 5
+PTLIO 68 | 56 | 44 | 33 | 21 16 12 8 4 0
+
+4, Exceptions, The above sound level limits do not apply to sound originating from:
+
+a.
+
+Motor vehicles operated legally and in compliance with the noise regulations of the
+Pennsylvania Department of Transportation
+
+Safety and protective devices where noise suppression would defeat the safety
+intent of the device when being used for its intended purpose
+
+Any device intended to provide public warning of potentially hazardous,
+emergency, or illegal activities such as commercial, residential, or vehicle burglar
+alarms; back-up signals on regulated and licensed motor vehicles; fire alarms; law
+enforcement and fire vehicles, and similar devices
+
+Emergency equipment and emergency work necessary in the interest of public
+health, safety, or welfare or law enforcement
+
+Emergency standby generators during emergency use. Routine testing of generators
+shall comply with the sound level limits unless such testing occurs between 7:00
+am and 6:00 pm on weekdays and between 9:00 am and 6:00 pm on weekends and
+holidays, during which time generators may exceed the sound level limits by no
+more than 20 dBA (20 dB for Lex) for up to one (1) cumulative hour per seven (7)
+calendar day period.
+
+Construction noise, including site preparation, assembly, erection, demolition,
+substantial repair, maintenance, alteration or similar action for structures or other
+site improvements, provided that such construction occurs during Daytime Hours
+and that reasonable noise controls such as proper muffling of all engines, motors,
+or turbine-driven equipment, and pneumatic devices; noise enclosed air
+compressors and generators; sound barriers; and lagging are employed.
+
+5. Measurement
+
+a.
+
+Terminology and measurement practices shall follow applicable ANSI S1 & S12
+standards. Compliance measurements shall be made using a calibrated ANSI Type
+1 or Type 2 integrating sound level meter with a dynamic range of at least 60 dB.
+For each measurement, the signal-to-noise ratio shall be at least]0 dB.
+
+The contribution of wind noise to each compliance measurement shall not exceed
+5 dBA (or dB). Measurements shall be made with properly installed windscreens,
+
+8
+
+
+
+and any measurement influenced by wind noise exceeding this limit shall be
+discarded or repeated under acceptable conditions.
+
+c. Measurements shall exclude significant effects of Natural Environmental Sounds
+and Normal Community Sounds. The signal-to-noise ratio of the combined effect
+of Natural Environmental Sounds and Normal Community Sounds shall be at least
+5 dBA (or dB) and preferably at least 10 dBA (or dB).
+
+d. Impact or impulse-type sounds shall be measured with the un-weighted Peak Sound
+Pressure Level (Lpx) using a meter specifically designed for peak measurements
+and conforming to the applicable ANSI S1 standards. RMS (root mean square)
+measurements using the “fast” response setting or any legacy “impulse” function
+shall not be used.
+
+6. Vibration. No source of mechanical vibration or acoustically induced vibration shall
+cause or induce vibration on any property or in any structure (ground-borne or
+structural vibration) that exceeds the ISO 2631-2 Residential Day criteria. Vibration
+shall be measured as particle velocity in any one-third octave band and shall not exceed
+200 j1m/s RMS in any band.
+
+7. Sound and vibration study. The applicant shall demonstrate through a sound study
+conducted by a professional acoustical expert that the sound and vibration generated
+by a Data Center and/or Data Center Accessory Uses comply with the requirements of
+this section. The sound study shall be conducted using generally accepted methodology
+in the following phases:
+
+a. A sound modeling study shall be conducted to demonstrate that the proposed use
+will comply with applicable noise requirements of this section. The sound modeling
+shall be performed according to ISO 9613-2 series methods or other generally
+accepted engineering methods for outdoor sound propagation. All significant noise
+sources associated with the proposed Data Center and Data Center Accessory
+Uses(s) shall be included. The sound modeling study shall be submitted with the
+[conditional use/special exception/land development application].
+
+b. An as-built sound study shall be conducted six months after issuance of the
+certificate of occupancy and prior to the final escrow release for any land
+development phase. An as-built sound study may also be required thereafter by the
+friunieipatity} | ‘ownship. If it is determined by the as-built sound study that there
+is a violation of the aforesaid noise limits, it shall be considered a violation of this
+Ordinance.
+
+F. Water Supply —Water Feasibility Study. No Data Center shall be approved unless
+the applicant demonstrates that there is an adequate supply of water for the proposed
+use and that proposed water withdrawals and discharges will not endanger or adversely
+affect the quantity or quality of groundwater supplies or surface waters in the vicinity.
+
+1, Public water supply. If the use will be served by a public water supply, the
+applicant shall submit documentation from the public authority certifying that
+the public authority will supply the water needed.
+
+
+2. River basin commission approval If the use is to rely upon nonpublic sources
+
+of water and satisfies either of the below conditions, the applicant shall provide
+proof of review and approval from the Delaware River Basin Commission and
+shall not be required to provide an additional water feasibility study.
+
+a. Water withdrawals of 100,000 gallons per day (gpd) or more over a 30-day
+average from any source or combination of sources within the
+Delaware/Susquehanna River Basin; or
+
+b. Any consumptive water use of 20,000 gpd or more over a 30-day average
+from any water source.
+
+. Water Feasibility Study. If the use is to rely upon a nonpublic groundwater
+source or is to rely on surface water withdrawal, the applicant shall provide a
+water feasibility study. The purpose of the water feasibility study is to determine
+if there is an adequate supply of water for the proposed use and to estimate the
+impact of the use on existing wells, groundwater, and surface waters in the
+vicinity.
+
+. Contents of water feasibility study. The water feasibility study shall include
+the following information at a minimum:
+
+a. The projected water demands of the Data Center, including both average
+and peak daily consumption;
+
+b. The source of water to be used;
+
+A description of how water will be used, including the amount or proportion
+of water to be used for each purpose (e.g. cooling, humidity control, fire
+suppression, and domestic usage);
+
+d. A description of the amount or portion of water withdrawn that will be
+recycled or discharged and by what means and at what temperature;
+
+e, A topographic map of the area with a radius of at least one-half mile from
+the site including;
+
+i. The location of all existing and proposed wells within 3,000 feet of the
+property boundary, or, in the case of an assemblage of parcels, 3,000
+feet of the exterior lines of the assemblage of parcels, including test
+wells and monitoring wells, with a notation of the capacity of all high-
+yield wells. This distance shall be increased to encompass the diversion
+and recharge areas of the proposed groundwater source if the
+hydrological setting analysis required by subsection (5)(a) below
+indicates either area will extend beyond 3,000 feet from the property
+boundary;
+
+ii. The location of all existing and proposed on-lot sewage disposal
+systems as well as all sewage treatment system surface water
+discharges;
+
+iii. The location of all surface waters, including perennial and intermittent
+streams, rivers, lakes, reservoirs, ponds, wetlands, springs, natural
+
+10
+
+
+
+5. Gi
+
+seeps, and estuaries and the use classification thereof (Cold Water
+Fishes, High Quality, Exceptional Value, etc.), if applicable, as set
+forth in Chapters 93 and 105 of Title 25 of the Pennsylvania Code;
+
+iv. Any known or potential habitats for threatened or endangered species;
+and;
+
+v. The information applicable to groundwater withdrawals or surface
+water withdrawals, as appropriate, as required by subsections (5) and
+(6), below.
+
+vi. A statement of the qualifications and the signature(s) of the person(s)
+preparing the study.
+
+roundwater withdrawals. For groundwater sources, the water feasibility
+
+study shall include a hydrogeologic report prepared by a registered professional
+geologist licensed by the Commonwealth of Pennsylvania analyzing the long-
+term sustainable yield of the water source. The hydrogeologic report shall
+include:
+
+a.
+
+d.
+
+A hydrological setting analysis which includes a hydrogeologic cross
+section, delineation of the portion of the aquifer through which water is
+diverted to the well (area of diversion), delineation of the area providing
+groundwater recharge to the diversion area (recharge area), and
+identification of water resources located within the diversion and recharge
+areas.
+
+The results of an aquifer test conducted in accordance with Pennsylvania
+Department of Environmental Protection, Bureau of Safe Drinking Water,
+Document No. 394-2125-001, Aquifer Testing Guidance for Public Water
+System, or other generally accepted methodology. Data shall include, at a
+minimum, precipitation data, static water levels immediately prior to yield
+testing, linear hydrographs of water levels and test responses of all
+monitoring points through background, testing, and recovery monitoring
+periods, residual drawdown graphs and logarithmic hydrographs of the
+production well and any monitoring points that had observable drawdown
+as a result of operating the production well. Field notes showing original
+observations, water levels and flow readings and the time readings were
+taken shall be included.
+
+Analysis and interpretation of the aquifer test data, including a
+determination of the aquifer’s hydraulic conductivity and specific capacity;
+aquifer transmissivity and storage coefficient; estimation of the horizontal
+extent of the cone of depression; and determination of a safe yield for the
+well, including analysis of the effects of 180 days of pumping with no
+recharge; and a groundwater availability analysis providing potential
+availability in a one-in-ten year drought.
+
+Test results from any wells tested in accordance with Section G, below
+
+Bt
+
+
+
+e. A determination of the effects of the proposed withdrawal on the quantity
+and quality of water in wells, surface waters, and the groundwater table
+within the horizontal extent of the cone of depression and how those impacts
+will be mitigated or remediated.
+
+6. Surface water withdrawals. SEE SUPPLEMENTARY SHEET AT THE END OF
+THIS DOCUMENT-'-.
+
+G. Water Supply — Pre-construction well testing
+
+1, If the use is to rely upon a nonpublic groundwater source and will withdraw and/or
+discharge 50,000 gallons per day (gpd)? or more over any consecutive 30-day period,
+the applicant shall notify each property owner within 3,000 feet of the property
+boundary or within the horizontal extent of the any production well’s cone of
+depression, as determined by the hydrogeologic study, whichever is greater, of the
+proposed project and shall offer to test the owner’s well for baseline water quality, total
+depth of the well, static water level and operating pumping water level.
+
+2. Ifthe property owner grants permission to allow for water quality and well testing, the
+applicant shall hire and pay the full cost of a certified lab and professional geologist
+with a focus on hydrogeology to collect the laboratory samples and well information.
+Alternatively, the property owner may elect to hire a certified lab and professional
+geologist of his own choosing to collect the laboratory samples and well information,
+in which case the applicant shall pay the full cost of such services.
+
+3. Notifications shall be sent via certified mail, shall include the name and contact
+information of the person to whom to respond, and shall allow sufficient time for
+property owners to respond and for testing to be conducted prior to commencement of
+the constant-rate aquifer test.
+
+4. The applicant shall include all test results obtained pursuant to this section in the water
+feasibility study.
+
+H. Water Supply — Post-construction monitoring and reporting
+
+1, For purposes of this section, area of influence (AOI) shall mean the greater of
+the horizontal extent of the production well(s)’ cone of depression, as
+determined by the hydrogeologic report, or the area within 3,000 feet of the
+property boundary of the proposed project, or, in the case of an assemblage of
+parcels, within 3,000 feet of the exterior lines of the assemblage of parcels.
+
+2. Groundwater monitoring plan.> The applicant shall submit a Groundwater
+Monitoring Plan prepared by a professional licensed hydrogeologist with
+expertise in groundwater resource planning and management or another
+
+? This threshold should match the threshold that triggers the need for a feasibility study.
+3 Language in this section is based in part on 25 Pa. Code § 89.34, 25 Pa. Code § 273.282, 25 Pa. Code § 110.501, and
+wetland monitoring conditions incorporated into certain NPDES permits.
+
+12
+
+
+qualified professional or professionals approved by the
+fraunicipality}-Township. The Groundwater Monitoring Plan shall include:
+
+a. An inventory of existing wells, springs, and other groundwater resources
+within the AOI, including information on the location, ownership, depth to
+water, and usage for all wells;
+
+b. Description of a groundwater monitoring system that ensures accurate
+characterization of groundwater flow, groundwater quantity and quality,
+and flow systems within the AOI. The system shall consist of the following
+at aminimum:
+
+i. At least one monitoring well at a point hydraulically upgradient
+from the point(s) of withdrawal in the direction of increasing static
+head that is capable of providing representative data of groundwater
+not affected by the facility, except when the facility occupies the
+most upgradient position in the flow system. In that case, sufficient
+downgradient monitoring wells shall be placed to determine the
+extent of adverse effects on groundwater from the facility; and
+
+ii, Atleast three monitoring wells at points hydraulically downgradient
+in the direction of decreasing static head from the point(s) of
+withdrawal.
+
+c. Benchmark data collected prior to commencement of water withdrawal
+against which the impact of the water withdrawal may be compared in the
+future. Benchmark data shall include groundwater levels in all monitoring
+wells recorded as a distance from the elevation at the well head referenced
+to mean sea level based on United States Geological Survey datum.
+
+d. Any additional information the fmunicipatity] lownship deems necessary to
+effectively assess the impact of the proposed development on groundwater
+supplies.
+
+. Inspection of wells, The Data Center Operator shall inspect monitoring wells,
+including water level loggers, at least monthly to ensure that they are not
+damaged and are functioning properly. If a damaged or malfunctioning well is
+identified, the fmunieipality{fownship shall be contacted immediately in
+writing, and the well shall be restored to its design specifications within two
+weeks, unless weather conditions do not permit and/or this period is extended
+in writing by the fmunieipatity}-Township. In the event that the water table falls
+below the bottom of a monitoring well and the water level logger in that well
+becomes inoperable, the well shall be inspected at a minimum of once every
+two weeks and the data logger shall be re-installed once the water table is again
+observed in the well.
+
+. Reporting. The Data Center Operator shall submit to the
+fmunicipatity|Township quarterly reports on forms and in a manner prescribed
+by the {munieipalits}-Township. Reports shall include the following:
+
+13
+
+
+a. The quantity of all withdrawals, measured by means of a continuous-recording
+device, flow meter, or other method accurate to within 5% of actual flow, on a
+daily basis or such other frequency as may be approved by the
+
+fmunieipality};Township:
+
+b. Groundwater levels at all monitoring wells; measured on a daily basis or such
+other frequency as may be approved by the fmunicipatity}; Township:
+
+c. Precipitation data, measured on a daily basis or such other frequency as may be
+approved by the frunieipatity}: Township:
+
+d. Certification of the accuracy of all measuring devices and methods to within
+5% of actual flow;
+
+e. Any loss of measuring or recording capabilities that occurred during the
+reporting period;
+
+f. Arunning comparison of monitoring data comparing the data for the recording
+period to the data for the same period in each of the previous five years;
+
+g. Any additional information the fmenieipatity}/fownship deems necessary to
+determine whether the data center’s water withdrawal adversely impacts water
+supply.
+
+I. Adverse Groundwater Impacts; Presumptions; Hearing’
+
+1, Adverse Impacts. The Data Center shall not cause an adverse impact to the
+water rights or water supply of others, including, but not limited to, by reducing
+the existing rate of flow of wells, causing contamination of wells, or depleting
+surface water resources of surrounding properties.
+
+2. Process for Complaints.
+
+a. Any owner of a well or other person who believes a Data Center in the
+fmunicipatity}Township has caused an adverse impact to such person’s water
+rights or water supply may file a complaint in writing with the
+fmunieipatity}Township ona form prescribed by the fmunieipatity}; Township.
+
+b. Upon receiving a complaint pursuant to paragraph (a), the
+
+freunieipatity{Township shall notify the Data Center Operator in writing
+within five (5) business days.
+
+c. Within 60 days from the date of receipt of the complaint, the
+{municipality} Township shall decide whether the Data Center has caused the
+alleged adverse impact unless the complainant has agreed in writing to an
+extension of time or a hearing has been requested pursuant to paragraph (e), in
+which case the timelines set forth in paragraph (4) shall govern.
+
+3. Presumptions; burdens. The following presumptions shall apply to the
+[municipality’s] decision:
+
+
+
+a. A Data Center Operator shall be presumed to be responsible for any adverse
+impacts to any water supply well within the AIO that occurs within 60 months
+following the date any production well is put into full production and shall have
+the burden of proving otherwise.
+
+b. The Data Center Operator shall not be presumed to be responsible for any
+adverse impact to any well that is located outside the AIO or which takes place
+more than 60 months from the date the well or wells are put into full production.
+In such cases, any person claiming adverse impacts shall have the burden of
+proving said adverse impacts and that they are caused by the data center’s
+withdrawal.
+
+4. Hearing.
+
+a, A Data Center Operator who asserts that an alleged adverse impact is not
+caused by the Data Center’s well(s), any owner of a well outside the AIO who
+alleges an adverse water supply impact, and any owner of a well within the
+AIO who alleges an adverse impact more than 60 months from the date the
+data center’s well or wells are put into full production, may request a hearing
+to be held before the Board of Commissioners pursuant to the Pennsylvania
+Local Agency Law, 2 Pa. C.S.A. § 551, et seq., to overcome the presumption(s)
+set forth in Paragraph 3 by offering such evidence as they believe rebuts the
+presumption(s).
+
+b. If the complainant requests a hearing, such request shall be made at the time
+of the filing of the complaint. If the the Data Center Operator alleged to have
+caused the adverse impact requests a hearing, the request shall be made within
+30 days of the mailing of the notice required by paragraph 2(b). The hearing
+request shall include proof of service thereof on either the Data Center
+Operator or upon the complainant, as the case may be.
+
+c. The Board of Commissioners shall schedule and conduct a hearing and make
+a decision in accordance with, and pursuant to the timeline set forth in, Section
+908 of the Pennsylvania Municipalities Planning Code, 53 P.S. § 10908, except
+references therein to the zoning hearing board shall be construed as references
+to the Board of Commissioners.
+
+5, Decision.
+
+a. The Board of Commissioners shall decide, based on presumptions set forth in
+Paragraph 3, and the testimony and evidence presented at any hearing
+conducted pursuant to Paragraph 4, whether the Data Center has caused the
+alleged adverse impact.
+
+b. Each decision shall be accompanied by written findings of fact and conclusions
+based thereon, together with the reasons therefor. Conclusions based on any
+provisions of any ordinance, rule or regulation shall contain a reference to the
+provision relied on and the reasons why the conclusion is deemed appropriate
+in the light of the facts found.
+
+15
+
+
+
+6. Remediation. In the event that the Board of Commissioners determines
+
+pursuant to the provisions of this Section that a Data Center is responsible for
+an adverse impact to the water supply of others, the Data Center Operator shall
+alleviate the adverse impact, at no expense to the affected property owner(s), so
+as to furnish reasonable quantity and quality of water. Remediation may include
+deepening the impacted well, drilling a new well, connecting the affected
+property to a public water supply, or any other measures as_ the
+
+fmunicipatity] Township may approve as just and equitable under the individual
+circumstances.
+
+J. Enforcement
+
+iE
+
+In the event that that the Data Center Operator does not commence to remedy
+the adversely impacted water supply within [5] days of when the Board of
+Commissioners finally determines that the Data Center Operator is responsible
+for an adverse impact, the fmunieipality]Township may draw down the
+financial security posted pursuant to this Section and apply such security as the
+frunicipatity] | rownship deems necessary to cure the problem. In the event that
+the financial security is not sufficient to cure the problem, the Data Center
+Operator shall be responsible for any additional expense, including legal,
+engineering and administrative costs, which are incurred in curing the problem.
+
+The fmnicipalit{2ownship may at its option, in addition to any other remedies
+available to it, institute an action in equity to enjoin, or any other appropriate
+action or proceedings, to restrain or prevent any violation of the provisions of
+this Section.
+
+K. Financial Security
+
+The Applicant shall deposit with the {municipality} Township at the time of land
+development approval financial security in an amount determined by
+multiplying $10,000 by the number of all other groundwater wells within the
+Hydrologic Environment. The security shall be in the form of a term bond or
+the deposit of funds in escrow or a federal- or commonwealth-chartered lending
+institution irrevocable letter of credit and restrictive or escrow accounts.
+
+Sixty (60) months after the date that the Data Center Operator’s well(s) reaches
+full production, the fmusieipatity}Township shall return to the Applicant all
+financial security posted pursuant to this Section upon written request, except
+such security as may be necessary to remedy any pending claims of adversely
+impacted wells which have not been finally determined.
+
+L. Power Supply
+
+k
+
+If the applicant proposes to connect the Data Center to the electric grid, the
+applicant shall provide documentation from the applicable electric service
+provider certifying that that the necessary capacity is available and that electric
+service provider will serve the Data Center. Known impacts on electric rates or
+availability for other uses directly attributable to the Data Center project shall
+be noted.
+
+16
+
+
+2. Any energy generation system designed or used to supply power directly to a
+Data Center during normal operations, including solar, wind, fossil fuel, or
+nuclear energy generating systems, shall not be considered part of the Data
+Center use. Such systems shall be considered a separate use and shall be
+approved according to the zoning regulations applicable to such use.
+
+M. Emergency Management
+
+1. The applicant shall submit an Emergency Response Plan (ERP) prepared by a
+qualified professional. The ERP shall:
+
+a. Be reviewed and accepted by the local fire department and emergency
+management services as part of the [conditional use/special exception/land
+development] process;
+
+b. Include detailed procedures for fire suppression, containment, ventilation, and
+evacuation;
+
+c. Include an evaluation of the access roads and hydrant locations within the site
+to ensure suitable access for emergency equipment within the site;
+
+d. Ensure that all first responders receive adequate training specific to the
+installed system;
+
+e. Include provisions for annual fire safety inspections demonstrating compliance
+with fire safety standards to be performed by a qualified professional on behalf
+of the Data Center.
+
+2. Any Data Center use proposing battery storage or any other device or group of
+devices capable of storing energy in order to supply electrical energy at a later
+time, whether the energy is stored for use on-site or off-site, shall demonstrate
+compliance with National Fire Protection Association (NFPA) Standard 855,
+Installation of Stationary Energy Storage Systems, or similar standards and
+must include fire suppression systems designed specifically for battery storage.
+
+3. No Data Center shall be approved unless the applicant demonstrates that
+procedures for fire suppression, containment, ventilation, and evacuation are
+sufficiently protective of public health, safety and welfare.
+
+4, Each Data Center operation shall provide 24-hour emergency contact signage
+visible at the access entrance. Signs shall include the company name (if
+applicable), the owner/representative's name, the telephone number, and the
+corresponding local power company's name and telephone number.
+
+N. Aesthetics
+
+1, Any Data Center and Data Center Accessory Use building fagade that faces a
+road, [ZONING DISTRICT], or existing residential use must incorporate at
+least two of the following design elements every 150 horizontal feet:
+
+a. A change in building material, pattern, texture, or color;
+b. A change in building height;
+
+c. Building step-backs or recesses having a minimum depth of five (5) feet;
+17
+
+
+O. Parking
+
+1. Data Centers are to be provided with at least one parking space per 8,000 squares —| Formatted: Indent: Left: 1”
+
+feet of floor area designed and intended to be accessible regularly by
+employees, or one parking space for every one employee, based upon the
+maximum number of employees on site during the largest shift, whichever is
+lesser.
+
+P., Power Lines and Data Center Electric Utility Substations
+
+1, Data Center Electric Utility Substations must include year-round opaque+——{ Formatted: Indent: Left: 1", Hanging: 0.31"
+landscaping or a screen wall a minimum of eight feet in height to minimize
+visual impact.
+
+2. Electric Utility Substations on the same property as the Data Center they serve
+must be located on the side or rear of a Data Center Principal Building so they
+are screened from public view and must not be located in a required front yard.
+On-site substations do not require a buffer or screening between the Data
+Center Principal Building and the substation.
+
+3, -All new and enhanced electric lines, both transition and distribution, must be
+located underground if technically possible. On-site power lines of 34.5 kV
+and below must be buried.
+
+4. -The Data Center Electric Utility Substation shall be setback 20081000 fi from
+all adjoining properties lines and roadways. The setback for residential
+structures shall be 56981000 ft from the residential structure not on the project
+parcel. Setbacks shall be measured from the edge of the compound containing
+the substation to the property boundary of the lot it occupies.
+
+Q. On-site Power Generation
+
+1. On-site or behind the meter generation using natural gas, renewable fuels, o Formatted: Indent: Left: 1", Hanging: 0.31"
+other clean sources when used to improve reliability, efficiency, or
+sustainability is permissible. All systems shall meet environmental, safety, and
+utility interconnection standards.
+
+2. The applicant shall use Tier 4 or greater generators that are subject to stringent
+emission standards aimed at reducing pollutants and improving air quality and
+that operate at the lowest dBA levels.
+
+3. All building roofs shall be solar ready, which includes designing and
+constructing buildings in a manner that facilitates and optimizes the
+installation of roof-mounted solar energy systems.
+
+4. The applicant shall submit a Solar Energy Plan prepared by a qualified
+professional demonstrating:
+
+a. The use's projected annual electricity consumption in kilowatt hourse—{ Formatted: Indent: Left: 1.25", Hanging: 0.31" )
+(kWh);
+
+18
+
+
+b. The type, capacity, and location of proposed solar energy systems;
+
+Calculations showing how much of the projected annual consumption that
+the proposed systems will generate;
+
+d. A timeline for installation of solar energy systems, which shall be
+completed no later than 12 months following issuance of the certificate of
+occupancy for the Data Center.
+
+Impact Study. in mantace with all the tates, pontine a an
+environmental engineer suitable to the Township. The Environmental
+Impact Study s! ini dress the followi iteria:
+
+ble-shooti of ihe Dat ce nter includi but not limite
+
+to. during periods of emergency power fi, and fire suppression
+
+contral on groundwater, creeks
+
+ra’ Study:
+
+1. An applicant shall submit, as part of an application for a Conditional
+Use authorization for a proposed Data Center, a Traffic Impact
+Study. prepared by a licensed professional engineer, addressing the
+following criteria:
+
+a. Traffi ic impact on all roadways, intersections, and a
+i -half-mil ius _ i -
+i ex! tion of thi
+Engineer.
+b.__ Description of traffic characteristics of the proposed development.
+
+19
+
+
+c.__ Traffic volumes for average daily traffic at_peak hours,
+before and after proposed development, including through
+residential areas.
+
+d, Source of trip generation rates used.
+
+e. Level of Service for nearby intersections and site access locations.
+f. Origin and destination analysis of projected traffic.
+
+g. Documentation of on-site and off-site improvements proposed
+
+to mitigate any adverse impacts.
+
+h.__Parking demand for the Data Center. including parking for
+employees, deliveries. inde: t_contractors, visitors
+large truck deliveries.
+
+j._All___ other information. findings. conclusions __and
+recommendations nas, to produce a complete analysis i in
+
+compliance with generally accepted traffic _ engineering
+inciples ai actices.
+
+k. Potential _t hazards and/ tion identified _by
+oie impact aeaek shall_be snl = ae in
+mpi vi
+miniles-and_praies to the sifation of the Board of
+Commissioners.
+Economic _Impa H i shall_submit._as
+ication for a Conditi thorizati Data C
+nomic impact stu whit | include the following criteria:
+1A ith estimate of a i by the
+Townshi: d in emergen dne:
+
+administrative costs, poli fire prot
+
+S$ ition iti U ization
+| Dati _ r, i isfaction of
+Board of C ers, enter i or more written Communit
+Benefit FT (hereinafter. sactaealt and_ collectively.
+“CBAs”). CBA: inten —
+id Energy Technology (DCE 7 iocat
+
+and infrastructure including, but_not limited to. parma
+resources, _historical_resources. emergency responders __(fire.
+
+20
+
+
+
+emergency medical services and police), roads. sanitary sewer and
+local government administration. The terms of a CBA may include,
+not limited t vation of r more historic
+ithin the Township: ion of or improvements ic
+and recreation facilities: first responder equipment_and_ training:
+LEED certification for Data Centers or other DCET buildings:
+protection or preservation of natural resources (including, but not
+limited to, farmland, woodlands and waterways): monitoring of
+environmental conditions on and around the DCET tract: stream
+bank restoration: first_responder training and equipment: public
+
+infrastructure improvements: mitigating impacts to the community
+identi ii ffic_analysi: id_study(ies). enviro: tal
+impac y. water feasibility study: in lieu thereof,
+
+Use authorization for a Data Center, a sketch plan identifying all
+parcels intended to be developed as part of a Data Center, If the
+
+Conditional Use is granted for the Data Center. parcels may only be
+added or removed from the Data Center Plan by a subsequent
+Conikiional Use Application. The sketch plan for the Data Center
+
+shal followi
+¢ location of al! t d uses. accesso!
+ta cent ter acc
+ackup generator power stot energy ge! i ms and
+substations. i i i water
+¢ and man: ste ly. storage
+and___management____systems, ___wastewater —
+tem: i iL ms, in! ofa
+ion of ildi ti how!
+
+b._ Proposed public and private roadways. conservation areas,
+floodplains, steep slopes. relationships to other properties,
+proposed setbacks, proposed buffers and landscaping (including
+
+i E n ed D idewalk:
+proposed emersency access locations shall _be shown. An
+adequate second means of ingress and egress for emergency
+access to the site, acceptable to the Township Engineer, must be
+depicted and provided.
+
+c._A boundary and topographic survey plan signed and sealed by a
+Pennsylvania-licensed surveyor shall be included.
+
+d._ Soils, wet waterws ineation maps and pl I! _be incl
+
+21
+
+
+for the ie shave-saiaaed conceals impacts that result fom Data Centers: Volunteer
+fire companies likely will require specialized equipment. regular equipment
+
+upgrades, and ongoing specialized training to ensure they are prepared to safely
+fire call at a data center. Addition: wer grids that
+
+or near capacity, or may be stressed during peak months may require upgrades. A
+
+Developer Agreement will_serve to _document_necessary_preemptive public
+
+improvement upgrades provided by the Data Center operator that will offset the
+
+impacts of the Data Center.
+
+lingSystem: i hall ide 5 ooled-
+technology. Open-loop or "once-through" evaporative chilling are re probed .
+tensiv. a_wate ion_standpoint_and_ le
+contributes to heat island effect.
+
+x ~ r: Power rati hould be mitigate: nitored
+(see Annual Compliance Reporting comment below). Power generation may be
+ul il i
+
+n-site water ing to re cons i wi 1
+
+before releasing to for sewer nt (specifi for PFAS) is re
+ilment Agreem licant shal! V ‘ownship wit
+an ©: — Curtailment Aten that _stipulates when cunder_a_"Grid
+Em "Pe and Event" o i Ri ictio’ cility shall
+il i a ai
+10% of no al ional capacity). Ev ch as those previ
+i lated di tai i istic: t_be docu
+withi 1 Compli rt_(see Ann lianc Te)
+comment).
+BB. Site D: ioni : The Data Cente: licant_shoul:
+
+provide pare for r= event that the Data Center _needs to be
+
+Leewapreee or upgraded. Specific details —_ <4 to removal and
+| of unneeded or obsolete electronic m: Jpfront_bonding to
+
+emer to__ cover _ sal burden _of ___ site
+
+ommissioni: ust
+
+Data Center operator
+
+to provide 1) iling the u of the various utilities on a
+
+
+
+monthly basis including analysis of efficiency. Explanation must_be given
+generator usage. drops in efficiency. and spikes in energy and/or water usage
+
++; Formatted: Indent: Left: 0”
+
+SECTION V: Severability. If any sentence, clause, section, or part of this Ordinance or of the
+Zoning Ordinance is for any reason found to be unconstitutional, illegal or invalid, such
+unconstitutionality, illegality or invalidity shall not affect or impair any of the remaining
+provisions, sentences, clauses, sections, or parts hereof. It is hereby declared as the intent of the
+Township of Marple that this Ordinance and the Zoning Ordinance would have been adopted had
+such unconstitutional, illegal or invalid sentence, clause, section or part thereof not been included
+herein,
+
+SECTION VI. Repealer. All Ordinances or parts of Ordinances conflicting with any provision
+of this Ordinance are hereby repealed insofar as the same affects this Ordinance.
+
+SECTION VIL. Effective Date. This Ordinance shall take effect five (5) days after its adoption.
+
+ENACTED AND ORDAINED this day of ——————2026.
+TOWNSHIP OF MARPLE
+By:
+
+Joseph Rufo, President
+Board of Commissioners
+
+ATTEST:
+
+Sharon Angelaccio
+Township Secretary
+
+23
+
+
+SUPPLEMENT - SURFACE WATER WITHDRAWAL STANDARDS
+
+DELAWARE RIVER BASIN
+
+e. For surface water sources, the water feasibility study shall demonstrate that withdrawals
+will comply with the standards set forth in Table 1:
+
+Table l
+Parameter Drainage area of stream at point of withdrawal
+<10 sq. mi. 10-200 sq. mi > 200 sq. mile
+Floods Maintain magnitude and frequency of 20-year, 5-year, and 2-year floods
+
+Monthly high flow
+
+No greater than 10% change in magnitude in any month
+
+Monthly median
+flow
+
+No change
+
+No greater than 10% change in magnitude in any month
+
+Monthly low flow | No change No greater than 10% change in magnitude in any month
+
+Upper monthly | No greater than 20% change in magnitude in any month
+
+flow range
+
+Middle — monthly | No change No greater than 10%J|No greater than 15%
+
+flow range change in magnitude in any | change in magnitude in
+month any month
+
+Lower monthly | No change No greater than 10% change in magnitude in any month
+
+flow range
+
+1, Terms used in Table I shall have the following meanings:
+
+i, 20-year flood: Peak streamflow level having a 5% chance of occurrence in
+
+any given year
+
+ii. 5-year flood; Peak streamflow level having a 20% chance of occurrence in
+
+iii.
+
+z
+
+<
+
+vi.
+
+vii.
+
+any given year
+
+2-year flood: Peak streamflow level having a 50% chance of occurrence in
+
+any given year
+
+Percent exceedance value. The probability that a given flow will be
+equaled or exceeded in the stream at the point of withdrawal within a given
+month, expressed as Px. For example, the probability that the P75 flow for
+a given month will be exceeded at some point during the month is 75%.
+
+Monthly flow duration curve: a cumulative curve showing percent
+exceedance values for flows over a calendar month
+
+Monthly high flow: flow having a percent exceedance value of P10
+
+Monthly median flow: flow having a percent exceedance value of P50
+
+24
+
+
+viii. Monthly low flew: For streams with drainage areas less than 10 miles, flow
+having a percent exceedance value of P75, for all other streams, flow having
+a percent exceedance value of P90
+
+ix. Upper monthly flow range: The area under the stream’s monthly flow
+duration curve between P10 and P50
+
+x, Middle monthly flow range: The area under the stream’s monthly flow
+duration curve between P50 and P75
+
+xi. Lower monthly flow range: The area under the stream’s monthly flow
+duration curve between P75 and P99
+
+2. Baseline streamflow calculation.’ Baseline streamflow statistics and flow
+duration curves shall be calculated using generally accepted methodology based on
+aminimum of ten (10) recent years of record, with representative wet, normal, and
+dry periods sufficiently represented.
+
+3. Use of reference stream gage. Where data does not exist for the location from
+which withdrawal is proposed, data from an appropriate USGS reference stream
+gage shall be used to calculate baseline flow statistics. The reference stream shall
+be unregulated and of a similar drainage area size, physiographic province and
+geology, and mean annual precipitation and evapotranspiration, and ideally located
+on the same stream or on a nearby stream. Best professional judgment shall be used
+in selecting a reference stream that best represents the project site. Flow statistics
+from the reference gage shall be transferred to the project site using the drainage
+area ratio method.
+
+4, De minimis withdrawals. An applicant is exempt from the requirement to
+demonstrate compliance with Table | if the feasibility study demonstrates that
+withdrawals will be de minimis. A withdrawal is de mtinimis if it does not exceed
+5% of P95 for any calendar month for streams having a drainage between 10 and
+1,000 square miles at the point of withdrawal or 10% of P95 for any calendar month
+for streams having a drainage area greater than or equal to 1,000 square miles at the
+point of withdrawal. No withdrawal shall be considered de minimis for streams
+having a drainage area less than 10 square miles at the point of withdrawal.
+
+5 Susquehanna River Basin Commission, TECHNICAL GUIDANCE FOR LOW FLOW PROTECTION RELATED TO
+WITHDRAWAL APPROVALS UNDER POLICY NO. 2012-11 at 6-7 (2012).
+
+25
+
+
+26
+
+
+
+
+28
+
+
+GREAT LAKES BASIN
+
+e. For surface water sources, the water feasibility study shall demonstrate that withdrawals
+will comply with the standards set forth in Table 1:
+
+‘Tributaries to the Great Lakes
+
+July-October November-June
+Drainage area of | Withdrawal Passby flow | Withdrawal limit | Passby flow
+surface water limit requirement requirement
+<50 sq. mi. 10% of P50 P50 10% of P50 P70
+50-200 sq. mi 10% of P75 P70 10% of P75 P80
+200-1,000 sq. mi. | 15% of P75 P70 15% of P75 P80
+> 1,000 sq. mile 20% of P75 P85 | 20% of P75 P80
+
+1. Terms used in Table | shall have the following meanings:
+
+Px - Percent exceedance value. The probability that a given flow will be
+equaled or exceeded in the stream at the point of withdrawal within a given
+month, expressed as Px. For example, the probability that the P75 flow for
+a given month will be exceeded at some point during the month is 75%.
+
+Passby flow. The prescribed quantity of water that must be allowed to pass
+the point of withdrawal at all times during which withdrawal is occurring.
+
+iii, Withdrawal limit. The maximum quantity of water that may be withdrawn
+at any time during which withdrawal is occurring.
+
+2. Baseline streamflow calculation.’ Baseline streamflow statistics and flow
+
+duration curves shall be calculated using generally accepted methodology based on
+aminimum of ten (10) recent years of record, with representative wet, normal, and
+dry periods sufficiently represented.
+
+3. Use of reference stream gage. Where data does not exist for the location from
+which withdrawal is proposed, data from an appropriate USGS reference stream
+gage shall be used to calculate baseline flow statistics. The reference stream shall
+be unregulated and of a similar drainage area size, physiographic province and
+geology, and mean annual precipitation and evapotranspiration, and ideally located
+on the same stream or on a nearby stream. Best professional judgment shall be used
+in selecting a reference stream that best represents the project site. Flow statistics
+from the reference gage shall be transferred to the project site using the drainage
+area ratio method.
+
+4. De minimis withdrawals. An applicant is exempt from the requirement to
+demonstrate compliance with Table 1 if the feasibility study demonstrates that
+
+7 Susquehanna River Basin Commission, TECHNICAL GUIDANCE FOR Low FLOW PROTECTION RELATED TO
+WITHDRAWAL APPROVALS UNDER POLicy No. 2012-11 at 6-7 (2012).
+
+29
+
+
+withdrawals will be de minimis. A withdrawal is de minimis if it does not exceed
+5% of P95 for any calendar month for streams having a drainage between 10 and
+1,000 square miles at the point of withdrawal or 10% of P95 for any calendar month
+for streams having a drainage area greater than or equal to 1,000 square miles at the
+point of withdrawal. No withdrawal shall be considered de minimis for streams
+having a drainage area less than 10 square miles at the point of withdrawal.
+
+30
+
+
+OTHER RIVER BASINS®
+
+P= 6 Formatted: Not Highlight
+
+e. For surface water sources classified by PADEP as Exceptional Value (EV), High Quality
+(HQ) or Cold Water Fishes (CWF), the water feasibility study shall demonstrate using the
+Pennsylvania-Maryland Instream Flow Study (PA-MD IFS) model that withdrawals will
+not cause habitat loss in excess of the following:
+
+1,
+
+For Exceptional Value and High Quality streams, withdrawal shall not cause annual
+instream habitat loss greater than 5%
+
+For streams classified as Cold Water Fishes and as Class B wild trout streams by
+the PA Fish and Boat Commission, withdrawal shall not cause annual instream
+habitat loss greater than 10%
+
+For streams classified as Cold Water Fishes and as Class C or D wild trout streams
+by the PA Fish and Boat Commission, , withdrawal shall not cause instream annual
+habitat loss greater than 15%
+
+In no case shall passby flow in any stream be less than the lowest seven-day average
+flow that occurs on average once every ten years (Q7-i0) at the point of withdrawal
+
+For surface water sources classified by PADEP as Warm Water Fishes (WWF), the
+water feasibility study shall demonstrate that passby flow shall meet or exceed 20%
+of annual average daily flow (ADF) for the surface water or the lowest seven-day
+average flow that occurs on average once every ten years (Q7-10) at the point of
+withdrawal, whichever is higher.
+
+8 This provision is appropriate for streams with drainage areas of less than 100 miles that are designated as Cold Water
+Fisheries, High Quality, or Exceptional Value and are located in the river basins not covered by the provisions above.
+
+31
+
+
+
+MARPLE TOWNSHIP
+DELAWARE COUNTY, PENNSYLVANIA
+ORDINANCE NO. 2026-
+
+AN ORDINANCE OF THE TOWNSHIP OF MARPLE, DELAWARE
+COUNTY, PENNSYLVANIA PURSUANT TO ARTICLE VI OF THE
+PENNSYLVANIA MUNICIPALITIES PLANNING CODE AMENDING
+CHAPTER 300 ZONING, TO DEFINE AND ADD_ SPECIFIC
+REQUIREMENTS FOR DATA CENTERS AND DATA CENTER
+ACCESSORY USES.
+
+WHEREAS, Article VI of the Pennsylvania Municipalities Planning Code, 53 P.S. §
+10601, ef seg., authorizes Marple Township to enact, amend and repeal Zoning Ordinances within
+the Township; and
+
+WHEREAS, the Board of Commissioners deems it to be in the best interest and general
+welfare of the residents of the Township to update and amend provisions of the Marple Township
+Zoning Ordinance to provide for Data Centers and Data Center Accessory Uses; and
+
+WHEREAS, the Board of Commissioners of the Township desires to add provisions to
+the Zoning Ordinance relating to Data Centers and Data Center Accessory Uses;
+
+NOW, THEREFORE, BE IT ORDAINED AND ENACTED AS FOLLOWS:
+
+SECTION I. Chapter 300 Zoning, § 300-14 of the Marple Township Code of Ordinances, entitled
+Definitions, is amended to add the following definitions:
+
+Data Center: A building or buildings which are occupied primarily by computers
+and/or telecommunications and related equipment where digital information is
+processed, transferred and/or stored, primarily to and from offsite locations. This
+use does not include computers or telecommunications related equipment that is
+secondary and customarily incidental to an otherwise permitted use on the property,
+such as servers associated with an office building. This use shall also include
+cryptocurrency mining, blockchain transaction processing, and server farms. A
+Data Center may include Data Center Accessory Uses. The facility may also
+include air handlers, power generators, water cooling and storage facilities, utility
+substations, and other associated utility infrastructure to support sustained
+operations at the Data Center.
+
+Data Center Accessory Use: Ancillary uses or structures secondary and incidental
+to a Data Center use, including but not limited to: administrative, logistical, fiber
+optic, storage, and security buildings or structures; sources of electrical power such
+as generators used to provide temporary power when the main source of power is
+interrupted; electrical substations; utility lines; domestic and non-contact cooling
+water and wastewater treatment facilities; water holding facilities; pump stations;
+water towers; environmental controls (air conditioning or cooling towers, fire
+suppression, and related equipment); security features, provided such data center
+accessory uses/structures are located on the same tract or assemblage of adjacent
+parcels developed as a unified development with a Data Center. Accessory
+
+1
+
+
+renewable energy systems including battery storage or on-site solar generations
+serving the Data Center are permitted.
+
+Data center electrical substation - A facility used for the transformation or
+transmission and/or switching of voltages to distribution voltages which switches
+circuits and distributes usable/consumable electric power, specifically for Data
+Center users on the same or adjacent site, or on a site immediately across a road
+right-of-way.
+
+Data center operator: The person or entity responsible for the post-construction
+operation of a data center.
+
+Sensitive receptor any residential use, school, preschool, child or adult day-care
+center, hospital, assisted-living facility, long term care facility, nursing home,
+personal care home, retirement community, treatment center, community center,
+place of worship, park (excluding trails), campground, or dormitory.
+
+Sustainable yield: The amount of ground water that can be safely withdrawn from
+an aquifer annually without producing an undesirable result. Undesirable results
+include, but are not limited to, depletion of groundwater storage, the intrusion of
+water of undesirable quality, the contravention of existing water rights, excessive
+depletion of surface waters by induced infiltration, and land subsidence.
+
+SECTION II. Chapter 300 Zoning, Article IV Industrial District shall be and is hereby amended
+to add Data Centers as a use permitted in the I Light Industrial District by Conditional Use.
+
+SECTION III. Chapter 300 Zoning, Article IV Industrial District §300-45: Permitted Uses and
+Attachment 7 Permitted Uses — Industrial shall be amended by the addition of the following new
+use classifications:
+
+Use Classification: Data Centers and Data Center Accessory Uses permitted in I
+District by Conditional Use (CU).
+
+SECTION IV. CHAPTER 300 Zoning, § 300-47 (C) (I Light Industrial District - Conditional
+Uses) shall be and is hereby amended to add § 300-47(C)(2), Data Centers and Data Center
+Accessory Uses, as follows:
+
+§300-47(C)(2) — Data Centers and Data Center Accessory Uses
+
+A. Data Centers shall be permitted by CONDITIONAL USE in the I LIGHT
+INDUSTRIAL Zoning District pursuant to Board of Commissioners’ approval and in
+accordance with the specific standards set forth below:
+
+B. Dimensional Standards. The dimensional standards of Data Centers and Data Center
+Accessory Uses shall be in accordance with I LIGHT INDUSTRIAL Zoning District
+with the following exceptions:
+
+1. The minimum lot area shall be 2 acres.
+
+2. The maximum building height for a Data Center shall be 35 feet, plus up to 10
+additional feet for roof-mounted equipment such as cooling and ventilation
+systems, HVAC units, and cooling towers.
+
+
+The maximum height of Data Center Accessory Uses shall be no greater than
+the height of the principal building, exclusive of roof-mounted equipment.
+
+Data Centers and Data Center Accessory Uses shall be set back a minimum of
+1,000 feet from the boundary of residential use or residential zoning districts or
+the lot line of any property developed with a Sensitive Receptor.
+
+Data Centers and Data Center Accessory Uses shall be set back a minimum of
+1,000 feet from all other adjoining property lines and road rights-of-way.
+
+Data Center Electric Utility substations shall maintain the following setback
+distances:
+
+(a) Property lines, road rights of way - 1,000 feet from all adjoining properties
+and public road right of ways.
+
+(b) Residential structures or other occupied buildings - 1,000 feet from any
+existing residential structure not located on the project parcel or any sensitive
+receptor.
+
+(c) Parking lots - 50 feet from public road rights-of-way, and from all
+property lines.
+
+(d) Waterbodies - 200 feet to any body of water, perennial or intermittent
+stream or wetland.
+
+C. Landscape Buffer; Fencing. A landscape buffer is required between Data Centers and
+Data Center Accessory uses and any adjoining [residential zoning district], Sensitive
+Receptor, or public roadway. The landscape buffer shall comply with the following
+
+requirements:
+
+1. The landscape buffer shall be at least 50 feet in width and may be part of the
+minimum setback distance.
+
+2. The landscape buffer shall be free of structures, dumpsters, storage or display
+areas, signs, materials, loading or unloading areas, and vehicle parking.
+
+3. The landscape buffer shall include plantings to achieve a dense, opaque, four-
+season screen and shall consist of native species planted as follows:
+
+4. One (1) large evergreen tree per 25 linear feet of buffer. The size of large
+evergreen trees shall be a minimum of eight (8) feet in height at the time of
+planting.
+
+5. One (1) deciduous canopy (shade) tree per 75 linear feet of buffer. Size of
+canopy (shade) trees shall be a minimum of 2% inch caliper at the time of
+planting.
+
+6. One ornamental/flowering tree per 50 linear feet of buffer. The size of
+
+ornamental/flowering trees shall be a minimum of eight (8) feet in height for
+
+
+13.
+
+14.
+
+multi-stemmed varieties, or 2% inch caliper at the time of planting for single-
+stemmed varieties.
+
+Five (5) shrubs per 25 linear feet of buffer. Size of shrubs shall be fully branched
+and minimum of three feet in height at the time of planting. Shrubs shall be a
+combination of evergreen and deciduous species, with a minimum of 50% being
+evergreen.
+
+All plantings shall conform to the standards of the Marple Township’s list of
+acceptable plant species, or shall be approved by the Board of Commissioners
+upon recommendation by the Township Engineer, and/or Pennsylvania-
+registered landscape architect, or certified arborist.
+
+A variety of species shall be used in order to prevent monocultural plantings.
+American arborvitae and similar weak-stem plants shall not be used to meet the
+buffer yard requirements. If more than 20 evergreen plants are proposed, no
+more than 50% shall be of one species.
+
+. A monotonous straight row of the same species shall not be permitted. A more
+
+naturalistic form of planting with a mix of species shall be provided.
+
+. In the event that existing topography and/or vegetation is adequate to meet the
+
+intent of the required buffer yard, such existing topography and/or vegetation
+may constitute all or part of the required buffer yard.
+
+. All buffer yard plantings shall be perpetually maintained by the property owner.
+
+Any plant material that dies, is removed, is diseased, or is severely damaged
+shall be replaced by the current property owner, on a one-to-one basis, as soon
+as is practical considering growing seasons, within a maximum of 150 days.
+
+All buffer yard screening shall be assured by a performance guarantee posted
+with the Board of Commissioners in an amount equal to the estimated cost of
+all such trees, shrubs, plantings, and installation. Such guarantee shall be
+released only after passage of the second growing season following planting.
+
+Fencing of the property is permitted, provided that fencing along public and
+private roadways is not chain-link, with or without slatted inserts, and does not
+include barbed wire or other similarly visibly intrusive deterrence device. An
+applicant shall not be required to comply with this requirement if fencing is
+fully screened from view by one or more of the means identified in
+subparagraph | above.
+
+D. Equipment Screening
+
+1.
+
+To provide visual screening and reduce noise levels, ground-mounted and roof-
+mounted equipment used for cooling, ventilating, or otherwise operating the facility,
+including backup power generation equipment, that is located within 1,000 feet of a
+public roadway, residential use or residential zoning districts, or the lot line of any
+Sensitive Receptor must be fully enclosed, except where not mechanically feasible
+based on the manufacturer’s specifications. If it is not mechanically feasible to fully
+enclose the equipment, it must be fully screened from view using one or more of the
+following means:
+
+4
+
+
+a. The landscape buffer required by subsection (C) above.
+
+b. By existing vegetation that will remain on the property.
+
+c. By the principal Data Center building or an accessory building
+
+d. A berm averaging a minimum of five (5) feet in height above the adjacent
+
+average ground level with a maximum side slope of 3:1, provided that the berm
+shall be covered by a well-maintained all season natural ground cover and any
+required screening plantings shall be arranged on the outside and top of the
+berm.
+
+e. A visually solid fence, screen wall or panel, parapet wall, or other visually solid
+screen that shall be constructed of materials compatible with those used in the
+exterior construction of the principal building.
+
+E. Noise and Vibration
+
+1.
+
+No Data Center or Data Center Accessory Use, or any combination of Data Center and
+Data Center Accessory Uses developed as part of a unified development, shall cause or
+contribute to sound levels in violation of the standards established by this section.
+Where there is a conflict between this section and any other section of this chapter, the
+provisions of this section shall apply.
+
+Definitions. The following definitions shall apply to this section:
+
+a. A-weighted fast response maximum sound level (Lax). The maximum sound
+pressure level in decibels (dB) measured over a given period of time, with A-
+frequency weighting and fast response time-weighting applied.
+
+b. Compliance metric: Leg, Laax, Lex, or Lee.
+
+c. Daytime Hours: the hours between 7:00 am and 6:00 pm on weekdays and
+between 9:00 am and 6:00 pm on weekends and holidays
+
+d. Equivalent continuous sound level (Leg). The steady sound pressure level in
+decibels (dB) which, over a given period of time, has the same total energy as the
+fluctuating noise measured over the same period of time.
+
+e. Evening Hours: the hours between 6:00 pm and 10:00 pm
+
+Log Average Level (LALyx): The logarithmic average of the interval
+measurements of a compliance metric, computed as follows:
+
+LAL x= 10 logio Fes Dr, P2 10%xk/20]
+oO
+
+=10 logio [{10% +108 10%} /n
+Where:
+
+LALyx = log average level in dBA or dB where L,x represents either Leg, Laax,
+Lpx, or Lett.
+
+Lx: = level of the first interval measurement in dBA or dB
+
+Lx2 = level of the second interval measurement in dBA or dB
+
+5
+
+
+Lyn = level of the n" interval measurement in dBA or dB
+n= the number of measurement intervals
+Po= standard reference pressure of 20 micro pascals
+
+A minimum of 20 intervals of one minute each measured over a single period of 24
+hours shall be used, however, intervals need not be contiguous. Intervals with
+louder, and preferably the loudest noise, should be used.
+
+g. Natural Environmental Sounds: Environmental sounds that are inherent to the
+area and due to naturally occurring sounds such as insects, rustling leaves, wind,
+wild birds, wild animals, frogs, rain, lightning, or weather, but not including the
+noise of domesticated animals.
+
+h. Normal Community Sound: Sound that is inherent to and consistent with the
+norms of the community and which the average resident would reasonably expect
+to occur in their community. Normal Community Sound may include, but is not
+limited to, children playing, occasional dog barks, domestic power tools, residential
+HVAC equipment, and reasonable transportation sounds that meet state, federal,
+and local noise requirements and limits.
+
+i. Nighttime Hours: the hours between 10:00 pm and 7:00 am on weekdays and
+between 10:00 pm and 9:00 am on weekends and holidays.
+
+j. Pure tone: A sound occurring at a discrete frequency as determined by a Fast
+Fourier Transform measurement (narrow band analysis) of a sound using a dynamic
+analyzer with at least 1 Hz and preferable 1/8 Hz resolution, a Hanning window,
+and sufficient averaging to determine the magnitude of the pure tone level that is
+exceeded 5% of the time (i.e. an exceedance rate of Ls).
+
+k. Pure Tone Level (Lert). The magnitude in decibels (dB) of a pure tone, with no
+weighting applied.
+
+l. Receiving Property: Real property impacted by noise generated by a Data Center
+and/or Data Center Accessory Uses. A Receiving Property need not be directly
+adjacent to the parcel or collection of parcels on which the Data Center or Data
+Center Accessory Use(s) are located but shall not include any real property
+incorporated as part of a unified design with the Data Center whose compliance is
+being evaluated.
+
+m. Un-weighted peak sound pressure level (Lex). The maximum instantaneous
+sound pressure level in decibels (dB) that occurs during a stated time interval, with
+no weighting applied.
+
+3. Sound level limits.
+
+a. For purposes of compliance with this subsection, sound shall be measured at the
+point, at any elevation, on the Receiving Property where the Log Average Level of
+the relevant Compliance Metric is highest.
+
+b. LALegg shall not exceed the following values:
+
+Table 1: Equivalent Continuous Sound Level (Leg) Limits
+
+
+
+Zoning District Daytime Evening Nighttime
+hours hours hours
+
+Rural Residential, Low-Density Residential
+
+Districts, Properties containing Sensitive Receptors 50 dB 45 dB 45 dB
+
+Medium- and High-Density Residential Districts 55 dB 50 dB 45 dB
+
+Mixed Use, Commercial, Industrial Districts 65 dB 60 dB 55 dB
+
+c. LALmax shall not exceed the decibel value of the Equivalent Continuous Sound
+Level (Leg) for the zoning district and time of day, as provided in Table 1, by more
+than 10 dB.
+
+d. LALpx shall not exceed the decibel value of the Equivalent Continuous Sound
+Level (Leg) for the zoning district and time of day, as provided in Table 1, by more
+than 20 dB.
+
+e. All LALptts shall be at least 10 dB below the nominal PTLxx curve at the
+
+Table 2: Maximum allowable LALprz in dB by Tone Frequency and Leg limit
+
+corresponding frequency, as set forth in Table 2 below, where the value represented
+by “xx” is the Leg limit (in dB) set forth in Table 1 for the appropriate zoning
+district and time of day. Where the applicable Leg limit is not a multiple of 5, the
+PTL curve corresponding to the next highest 5 dB increment shall be used;
+interpolation between PTL curves is not permitted.
+
+Each identified pure tone shall be evaluated independently, and where more than
+one pure tone is present, compliance shall be determined separately for each tone.
+Logarithmic averaging of tonal levels across frequencies shall not be used.
+
+Octave Band Frequency (Hz) of Pure Tone
+
+PTLxx curve | 16 | 32 63 125 | 250
+
+500 | 1000 | 2000 | 4000 | 8000
+
+PTL70 101 | 96 91 86 81 76 72 68 64 60
+PTL65 96 | 91 86 81 76 71 67 63 59 55
+PTL60 91 | 86 81 76 7i 66 62 58 54 50
+PTLSS5 86 | 81 76 71 66 61 57 53 49 45
+PTLS0 81 | 76 71 2 66 61 56 53 48 44 40
+PTL45 79 | 74 68 62 56 51 47 43 39 35
+PTL40 78 | 71 64 58 51 46 42 38 34 30
+PTL35 76 | 69 61 54 46 41 37 33 29 25
+PTL30 74 | 66 58 49 41 36 32 28 24 20
+PTL25 73 | 64 54 45 36 31 27 23 19 15
+
+
+
+PTL20 71 | 61 51 4] 31 26 | 22 18 14 10
+
+PTLIS 69 | 59 | 48 37 26 21 | 17 13 9 5
+
+PTLIO 68 | 56 44 33 21 16 12 8 4 0
+
+4. Exceptions. The above sound level limits do not apply to sound originating from:
+
+a
+
+Motor vehicles operated legally and in compliance with the noise regulations of the
+Pennsylvania Department of Transportation
+
+Safety and protective devices where noise suppression would defeat the safety
+intent of the device when being used for its intended purpose
+
+Any device intended to provide public warning of potentially hazardous,
+emergency, or illegal activities such as commercial, residential, or vehicle burglar
+alarms; back-up signals on regulated and licensed motor vehicles; fire alarms; law
+enforcement and fire vehicles, and similar devices
+
+Emergency equipment and emergency work necessary in the interest of public
+health, safety, or welfare or law enforcement
+
+Emergency standby generators during emergency use. Routine testing of generators
+shall comply with the sound level limits unless such testing occurs between 7:00
+am and 6:00 pm on weekdays and between 9:00 am and 6:00 pm on weekends and
+holidays, during which time generators may exceed the sound level limits by no
+more than 20 dBA (20 dB for Lpx) for up to one (1) cumulative hour per seven (7)
+calendar day period.
+
+Construction noise, including site preparation, assembly, erection, demolition,
+substantial repair, maintenance, alteration or similar action for structures or other
+site improvements, provided that such construction occurs during Daytime Hours
+and that reasonable noise controls such as proper muffling of all engines, motors,
+or turbine-driven equipment, and pneumatic devices; noise enclosed air
+compressors and generators; sound barriers; and lagging are employed.
+
+5. Measurement
+
+a.
+
+Terminology and measurement practices shall follow applicable ANSI S1 & S12
+standards. Compliance measurements shall be made using a calibrated ANSI Type
+1 or Type 2 integrating sound level meter with a dynamic range of at least 60 dB.
+For each measurement, the signal-to-noise ratio shall be at least10 dB.
+
+The contribution of wind noise to each compliance measurement shall not exceed
+5 dBA (or dB). Measurements shall be made with properly installed windscreens,
+and any measurement influenced by wind noise exceeding this limit shall be
+discarded or repeated under acceptable conditions.
+
+Measurements shall exclude significant effects of Natural Environmental Sounds
+and Normal Community Sounds. The signal-to-noise ratio of the combined effect
+of Natural Environmental Sounds and Normal Community Sounds shall be at least
+5 dBA (or dB) and preferably at least 10 dBA (or dB).
+
+8
+
+
+d. Impact or impulse-type sounds shall be measured with the un-weighted Peak Sound
+Pressure Level (Lex) using a meter specifically designed for peak measurements
+and conforming to the applicable ANSI S1 standards. RMS (root mean square)
+measurements using the “fast” response setting or any legacy “impulse” function
+shall not be used.
+
+6. Vibration. No source of mechanical vibration or acoustically induced vibration shall
+cause or induce vibration on any property or in any structure (ground-borne or
+structural vibration) that exceeds the [SO 2631-2 Residential Day criteria. Vibration
+shall be measured as particle velocity in any one-third octave band and shall not exceed
+200 m/s RMS in any band.
+
+7. Sound and vibration study. The applicant shall demonstrate through a sound study
+conducted by a professional acoustical expert that the sound and vibration generated
+by a Data Center and/or Data Center Accessory Uses comply with the requirements of
+this section. The sound study shall be conducted using generally accepted methodology
+in the following phases:
+
+a. A sound modeling study shall be conducted to demonstrate that the proposed use
+will comply with applicable noise requirements of this section. The sound modeling
+shall be performed according to ISO 9613-2 series methods or other generally
+accepted engineering methods for outdoor sound propagation. All significant noise
+sources associated with the proposed Data Center and Data Center Accessory
+Uses(s) shall be included. The sound modeling study shall be submitted with the
+[conditional use/special exception/land development application].
+
+b. An as-built sound study shall be conducted six months after issuance of the
+certificate of occupancy and prior to the final escrow release for any land
+development phase. An as-built sound study may also be required thereafter by the
+[municipality]. Ifit is determined by the as-built sound study that there is a violation
+of the aforesaid noise limits, it shall be considered a violation of this Ordinance.
+
+F. Water Supply —Water Feasibility Study. No Data Center shall be approved unless
+the applicant demonstrates that there is an adequate supply of water for the proposed
+use and that proposed water withdrawals and discharges will not endanger or adversely
+affect the quantity or quality of groundwater supplies or surface waters in the vicinity.
+
+1. Public water supply. If the use will be served by a public water supply, the
+applicant shall submit documentation from the public authority certifying that
+the public authority will supply the water needed.
+
+2. River basin commission approval If the use is to rely upon nonpublic sources
+of water and satisfies either of the below conditions, the applicant shall provide
+proof of review and approval from the Delaware River Basin Commission and
+shall not be required to provide an additional water feasibility study.
+
+a. Water withdrawals of 100,000 gallons per day (gpd) or more over a 30-day
+average from any source or combination of sources within the
+Delaware/Susquehanna River Basin; or
+
+
+b. Any consumptive water use of 20,000 gpd or more over a 30-day average
+from any water source.
+
+3. Water Feasibility Study. If the use is to rely upon a nonpublic groundwater
+source or is to rely on surface water withdrawal, the applicant shall provide a
+water feasibility study. The purpose of the water feasibility study is to determine
+if there is an adequate supply of water for the proposed use and to estimate the
+impact of the use on existing wells, groundwater, and surface waters in the
+
+vicinity.
+
+4. Contents of water feasibility study. The water feasibility study shall include
+the following information at a minimum:
+
+a.
+
+The projected water demands of the Data Center, including both average
+and peak daily consumption;
+
+The source of water to be used;
+
+A description of how water will be used, including the amount or proportion
+of water to be used for each purpose (e.g. cooling, humidity control, fire
+suppression, and domestic usage);
+
+A description of the amount or portion of water withdrawn that will be
+recycled or discharged and by what means and at what temperature;
+
+A topographic map of the area with a radius of at least one-half mile from
+the site including;
+
+i.
+
+ii.
+
+iii.
+
+iv.
+
+The location of all existing and proposed wells within 3,000 feet of the
+property boundary, or, in the case of an assemblage of parcels, 3,000
+feet of the exterior lines of the assemblage of parcels, including test
+wells and monitoring wells, with a notation of the capacity of all high-
+yield wells. This distance shall be increased to encompass the diversion
+and recharge areas of the proposed groundwater source if the
+hydrological setting analysis required by subsection (5)(a) below
+indicates either area will extend beyond 3,000 feet from the property
+boundary;
+
+The location of all existing and proposed on-lot sewage disposal
+systems as well as all sewage treatment system surface water
+discharges;
+
+The location of all surface waters, including perennial and intermittent
+streams, rivers, lakes, reservoirs, ponds, wetlands, springs, natural
+seeps, and estuaries and the use classification thereof (Cold Water
+Fishes, High Quality, Exceptional Value, etc.), if applicable, as set
+forth in Chapters 93 and 105 of Title 25 of the Pennsylvania Code;
+
+Any known or potential habitats for threatened or endangered species;
+and;
+
+10
+
+
+v. The information applicable to groundwater withdrawals or surface
+
+water withdrawals, as appropriate, as required by subsections (5) and
+(6), below.
+
+vi. A statement of the qualifications and the signature(s) of the person(s)
+
+preparing the study.
+
+5. Groundwater withdrawals. For groundwater sources, the water feasibility
+study shall include a hydrogeologic report prepared by a registered professional
+geologist licensed by the Commonwealth of Pennsylvania analyzing the long-
+term sustainable yield of the water source. The hydrogeologic report shall
+include:
+
+a.
+
+A hydrological setting analysis which includes a hydrogeologic cross
+section, delineation of the portion of the aquifer through which water is
+diverted to the well (area of diversion), delineation of the area providing
+groundwater recharge to the diversion area (recharge area), and
+identification of water resources located within the diversion and recharge
+areas.
+
+The results of an aquifer test conducted in accordance with Pennsylvania
+Department of Environmental Protection, Bureau of Safe Drinking Water,
+Document No. 394-2125-001, Aquifer Testing Guidance for Public Water
+System, or other generally accepted methodology. Data shall include, at a
+minimum, precipitation data, static water levels immediately prior to yield
+testing, linear hydrographs of water levels and test responses of all
+monitoring points through background, testing, and recovery monitoring
+periods, residual drawdown graphs and logarithmic hydrographs of the
+production well and any monitoring points that had observable drawdown
+as a result of operating the production well. Field notes showing original
+observations, water levels and flow readings and the time readings were
+taken shall be included.
+
+Analysis and interpretation of the aquifer test data, including a
+determination of the aquifer’s hydraulic conductivity and specific capacity;
+aquifer transmissivity and storage coefficient; estimation of the horizontal
+extent of the cone of depression; and determination of a safe yield for the
+well, including analysis of the effects of 180 days of pumping with no
+recharge; and a groundwater availability analysis providing potential
+availability in a one-in-ten year drought.
+
+Test results from any wells tested in accordance with Section G, below
+
+A determination of the effects of the proposed withdrawal on the quantity
+and quality of water in wells, surface waters, and the groundwater table
+within the horizontal extent of the cone of depression and how those impacts
+will be mitigated or remediated.
+
+li
+
+
+
+Surface water withdrawals. SEE SUPPLEMENTARY SHEET AT THE END OF
+THIS DOCUMENT '
+
+. Water Supply — Pre-construction well testing
+
+If the use is to rely upon a nonpublic groundwater source and will withdraw and/or
+discharge Sot pallens per aantGeay’ or more over any consecutive 30-day period,
+the applicant shall notify each property owner within 3,000 feet of the property
+boundary or within the horizontal extent of the any production well’s cone of
+depression, as determined by the hydrogeologic study, whichever is greater, of the
+proposed project and shall offer to test the owner’s well for baseline water quality, total
+depth of the well, static water level and operating pumping water level.
+
+If the property owner grants permission to allow for water quality and well testing, the
+applicant shall hire and pay the full cost of a certified lab and professional geologist
+with a focus on hydrogeology to collect the laboratory samples and well information.
+Alternatively, the property owner may elect to hire a certified lab and professional
+geologist of his own choosing to collect the laboratory samples and well information,
+in which case the applicant shall pay the full cost of such services.
+
+Notifications shall be sent via certified mail, shall include the name and contact
+information of the person to whom to respond, and shall allow sufficient time for
+property owners to respond and for testing to be conducted prior to commencement of
+the constant-rate aquifer test.
+
+The applicant shall include all test results obtained pursuant to this section in the water
+feasibility study.
+
+. Water Supply — Post-construction monitoring and reporting
+
+1. For purposes of this section, area of influence (AOI) shall mean the greater of
+the horizontal extent of the production well(s)’ cone of depression, as
+determined by the hydrogeologic report, or the area within 3,000 feet of the
+property boundary of the proposed project, or, in the case of an assemblage of
+parcels, within 3,000 feet of the exterior lines of the assemblage of parcels.
+
+2. Groundwater monitoring plan? The applicant shall submit a Groundwater
+Monitoring Plan prepared by a professional licensed hydrogeologist with
+expertise in groundwater resource planning and management or another
+qualified professional or professionals approved by the [municipality]. The
+Groundwater Monitoring Plan shall include:
+
+' Penn Future has devised surface water withdrawal provisions specific to each of Pennsylvania’s major river basins
+based on The Nature Conservancy’s Ecosystem Flow Recommendations. They are included in a supplemental section
+at the end of this document. Municipalities should incorporate the relevant river basin standard and omit the others.
+
+? This threshold should match the threshold that triggers the need for a feasibility study.
+
+3 Language in this section is based in part on 25 Pa. Code § 89.34, 25 Pa. Code § 273.282, 25 Pa. Code § 110.501, and
+wetland monitoring conditions incorporated into certain NPDES permits.
+
+12
+
+
+a. An inventory of existing wells, springs, and other groundwater resources
+within the AOI, including information on the location, ownership, depth to
+water, and usage for all wells;
+
+b. Description of a groundwater monitoring system that ensures accurate
+characterization of groundwater flow, groundwater quantity and quality,
+and flow systems within the AOI. The system shall consist of the following
+at a minimum:
+
+i. At least one monitoring well at a point hydraulically upgradient
+from the point(s) of withdrawal in the direction of increasing static
+head that is capable of providing representative data of groundwater
+not affected by the facility, except when the facility occupies the
+most upgradient position in the flow system. In that case, sufficient
+downgradient monitoring wells shall be placed to determine the
+extent of adverse effects on groundwater from the facility; and
+
+ii. At least three monitoring wells at points hydraulically downgradient
+in the direction of decreasing static head from the point(s) of
+withdrawal.
+
+c. Benchmark data collected prior to commencement of water withdrawal
+against which the impact of the water withdrawal may be compared in the
+future. Benchmark data shall include groundwater levels in all monitoring
+wells recorded as a distance from the elevation at the well head referenced
+to mean sea level based on United States Geological Survey datum.
+
+d. Any additional information the [municipality] deems necessary to
+effectively assess the impact of the proposed development on groundwater
+supplies.
+
+3. Inspection of wells. The Data Center Operator shall inspect monitoring wells,
+including water level loggers, at least monthly to ensure that they are not
+damaged and are functioning properly. If a damaged or malfunctioning well is
+identified, the [municipality] shall be contacted immediately in writing, and the
+well shall be restored to its design specifications within two weeks, unless
+weather conditions do not permit and/or this period is extended in writing by
+the [municipality]. In the event that the water table falls below the bottom of a
+monitoring well and the water level logger in that well becomes inoperable, the
+well shall be inspected at a minimum of once every two weeks and the data
+logger shall be re-installed once the water table is again observed in the well.
+
+4. Reporting. The Data Center Operator shall submit to the [municipality]
+quarterly reports on forms and in.a manner prescribed by the [municipality].
+Reports shall include the following:
+
+a. The quantity of all withdrawals, measured by means of a continuous-recording
+device, flow meter, or other method accurate to within 5% of actual flow, on a
+daily basis or such other frequency as may be approved by the [municipality];
+
+13
+
+
+b. Groundwater levels at all monitoring wells; measured on a daily basis or such
+other frequency as may be approved by the [municipality];
+
+c. Precipitation data, measured on a daily basis or such other frequency as may be
+approved by the [municipality];
+
+d. Certification of the accuracy of all measuring devices and methods to within
+5% of actual flow;
+
+e. Any loss of measuring or recording capabilities that occurred during the
+reporting period;
+
+f. A running comparison of monitoring data comparing the data for the recording
+period to the data for the same period in each of the previous five years;
+
+g. Any additional information the [municipality] deems necessary to determine
+whether the data center’s water withdrawal adversely impacts water supply.
+
+1. Adverse Impacts. The Data Center shall not cause an adverse impact to the
+water rights or water supply of others, including, but not limited to, by reducing
+the existing rate of flow of wells, causing contamination of wells, or depleting
+surface water resources of surrounding properties.
+
+2. Process for Complaints.
+
+a. Any owner of a well or other person who believes a Data Center in the
+[municipality] has caused an adverse impact to such person’s water rights or
+water supply may file a complaint in writing with the [municipality] on a form
+prescribed by the [municipality].
+
+b. Upon receiving a complaint pursuant to paragraph (a), the [municipality] shall
+notify the Data Center Operator in writing within five (5) business days.
+
+c. Within 60 days from the date of receipt of the complaint, the [municipality]
+shall decide whether the Data Center has caused the alleged adverse impact
+unless the complainant has agreed in writing to an extension of time or a
+hearing has been requested pursuant to paragraph (e), in which case the
+timelines set forth in paragraph (4) shall govern.
+
+3. Presumptions; burdens. The following presumptions shall apply to the
+[municipality’s] decision:
+
+a. A Data Center Operator shall be presumed to be responsible for any adverse
+impacts to any water supply well within the AIO that occurs within 60 months
+following the date any production well is put into full production and shall have
+the burden of proving otherwise.
+
+b. The Data Center Operator shall not be presumed to be responsible for any
+adverse impact to any well that is located outside the AIO or which takes place
+
+4 These provisions are based on the Jim Thorpe Borough, Carbon County, Code of Ordinances § 500-112, and the
+Buckingham Township, Bucks County, Well Ordinance (No. 2003-06).
+14
+
+
+4,
+
+a.
+
+5.
+
+a.
+
+6.
+
+more than 60 months from the date the well or wells are put into full production.
+In such cases, any person claiming adverse impacts shall have the burden of
+proving said adverse impacts and that they are caused by the data center’s
+withdrawal.
+
+Hearing.
+
+A Data Center Operator who asserts that an alleged adverse impact is not
+caused by the Data Center’s well(s), any owner of a well outside the AIO who
+alleges an adverse water supply impact, and any owner of a well within the
+AIO who alleges an adverse impact more than 60 months from the date the
+data center’s well or wells are put into full production, may request a hearing
+to be held before the Board of Commissioners pursuant to the Pennsylvania
+Local Agency Law, 2 Pa. C.S.A. § 551, et seq., to overcome the presumption(s)
+set forth in Paragraph 3 by offering such evidence as they believe rebuts the
+presumption(s).
+
+If the complainant requests a hearing, such request shall be made at the time
+of the filing of the complaint. If the the Data Center Operator alleged to have
+caused the adverse impact requests a hearing, the request shall be made within
+30 days of the mailing of the notice required by paragraph 2(b). The hearing
+request shall include proof of service thereof on either the Data Center
+Operator or upon the complainant, as the case may be.
+
+The Board of Commissioners shall schedule and conduct a hearing and make
+a decision in accordance with, and pursuant to the timeline set forth in, Section
+908 of the Pennsylvania Municipalities Planning Code, 53 P.S. § 10908, except
+references therein to the zoning hearing board shall be construed as references
+to the Board of Commissioners.
+
+Decision.
+
+The Board of Commissioners shall decide, based on presumptions set forth in
+Paragraph 3, and the testimony and evidence presented at any hearing
+conducted pursuant to Paragraph 4, whether the Data Center has caused the
+alleged adverse impact.
+
+Each decision shall be accompanied by written findings of fact and conclusions
+based thereon, together with the reasons therefor. Conclusions based on any
+provisions of any ordinance, rule or regulation shall contain a reference to the
+provision relied on and the reasons why the conclusion is deemed appropriate
+in the light of the facts found.
+
+Remediation. In the event that the Board of Commissioners determines
+pursuant to the provisions of this Section that a Data Center is responsible for
+an adverse impact to the water supply of others, the Data Center Operator shall
+alleviate the adverse impact, at no expense to the affected property owner(s), so
+as to furnish reasonable quantity and quality of water. Remediation may include
+deepening the impacted well, drilling a new well, connecting the affected
+property to a public water supply, or any other measures as the [municipality]
+may approve as just and equitable under the individual circumstances.
+
+15
+
+
+J. Enforcement
+
+1,
+
+In the event that that the Data Center Operator does not commence to remedy
+the adversely impacted water supply within [5] days of when the Board of
+Commissioners finally determines that the Data Center Operator is responsible
+for an adverse impact, the [municipality] may draw down the financial security
+posted pursuant to this Section and apply such security as the [municipality]
+deems necessary to cure the problem. In the event that the financial security is
+not sufficient to cure the problem, the Data Center Operator shall be responsible
+for any additional expense, including legal, engineering and administrative
+costs, which are incurred in curing the problem.
+
+The [municipality] may at its option, in addition to any other remedies available
+to it, institute an action in equity to enjoin, or any other appropriate action or
+proceedings, to restrain or prevent any violation of the provisions of this
+Section.
+
+K. Financial Security
+
+1.
+
+The Applicant shall deposit with the [municipality] at the time of land
+development approval financial security in an amount determined by
+multiplying $10,000 by the number of all other groundwater wells within the
+Hydrologic Environment. The security shall be in the form of a term bond or
+the deposit of funds in escrow or a federal- or commonwealth-chartered lending
+institution irrevocable letter of credit and restrictive or escrow accounts.
+
+Sixty (60) months after the date that the Data Center Operator’s well(s) reaches
+full production, the [municipality] shall return to the Applicant all financial
+security posted pursuant to this Section upon written request, except such
+security as may be necessary to remedy any pending claims of adversely
+impacted wells which have not been finally determined.
+
+L. Power Supply
+
+1.
+
+If the applicant proposes to connect the Data Center to the electric grid, the
+applicant shall provide documentation from the applicable electric service
+provider certifying that that the necessary capacity is available and that electric
+service provider will serve the Data Center. Known impacts on electric rates or
+availability for other uses directly attributable to the Data Center project shall
+be noted.
+
+Any energy generation system designed or used to supply power directly to a
+Data Center during normal operations, including solar, wind, fossil fuel, or
+nuclear energy generating systems, shall not be considered part of the Data
+Center use. Such systems shall be considered a separate use and shall be
+approved according to the zoning regulations applicable to such use.
+
+M. Emergency Management
+
+1.
+
+The applicant shall submit an Emergency Response Plan (ERP) prepared by a
+qualified professional. The ERP shall:
+
+16
+
+
+2.
+
+Be reviewed and accepted by the local fire department and emergency
+management services as part of the [conditional use/special exception/land
+development] process;
+
+Include detailed procedures for fire suppression, containment, ventilation, and
+evacuation;
+
+Include an evaluation of the access roads and hydrant locations within the site
+to ensure suitable access for emergency equipment within the site;
+
+Ensure that all first responders receive adequate training specific to the
+installed system;
+
+Include provisions for annual fire safety inspections demonstrating compliance
+with fire safety standards to be performed by a qualified professional on behalf
+of the Data Center.
+
+Any Data Center use proposing battery storage or any other device or group of
+devices capable of storing energy in order to supply electrical energy at a later
+time, whether the energy is stored for use on-site or off-site, shall demonstrate
+compliance with National Fire Protection Association (NFPA) Standard 855,
+Installation of Stationary Energy Storage Systems, or similar standards and
+must include fire suppression systems designed specifically for battery storage.
+
+No Data Center shall be approved unless the applicant demonstrates that
+procedures for fire suppression, containment, ventilation, and evacuation are
+sufficiently protective of public health, safety and welfare.
+
+Each Data Center operation shall provide 24-hour emergency contact signage
+visible at the access entrance. Signs shall include the company name (if
+applicable), the owner/representative's name, the telephone number, and the
+corresponding local power company's name and telephone number.
+
+N. Aesthetics
+
+1.
+
+a.
+
+Any Data Center and Data Center Accessory Use building fagade that faces a
+road, [ZONING DISTRICT], or existing residential use must incorporate at
+least two of the following design elements every 150 horizontal feet:
+
+A change in building material, pattern, texture, or color;
+
+b. Achange in building height;
+
+Cc.
+
+Building step-backs or recesses having a minimum depth of five (5) feet;
+
+O. Parking
+
+1.
+
+Data Centers are to be provided with at least one parking space per 8,000 square feet
+of floor area designed and intended to be accessible regularly by employees, or one
+parking space for every one employee, based upon the maximum number of employees
+on site during the largest shift, whichever is lesser.
+
+P.. Power Lines and Data Center Electric Utility Substations
+
+17
+
+
+1. Data Center Electric Utility Substations must include year-round opaque
+landscaping or a screen wall a minimum of eight feet in height to minimize visual impact.
+
+2. Electric Utility Substations on the same property as the Data Center they serve
+must be located on the side or rear of a Data Center Principal Building so they are screened
+from public view and must not be located in a required front yard. On-site substations do
+not require a buffer or screening between the Data Center Principal Building and the
+substation.
+
+3. All new and enhanced electric lines, both transition and distribution, must be
+located underground if technically possible. On-site power lines of 34.5 kV and below must
+be buried.
+
+4. The Data Center Electric Utility Substation shall be setback 200ft from all
+adjoining properties lines and roadways. The setback for residential structures shall be
+500ft from the residential structure not on the project parcel. Setbacks shall be measured
+from the edge of the compound containing the substation to the property boundary of the
+lot it occupies.
+
+Q. On-site Power Generation
+
+1, On-site or behind the meter generation using natural gas, renewable fuels, or other
+clean sources when used to improve reliability, efficiency, or sustainability is permissible.
+All systems shall meet environmental, safety, and utility interconnection standards.
+
+2. The applicant shall use Tier 4 or greater generators that are subject to stringent
+emission standards aimed at reducing pollutants and improving air quality and that operate
+at the lowest dBA levels.
+
+3. All building roofs shall be solar ready, which includes designing and constructing
+buildings in a manner that facilitates and optimizes the installation of roof-mounted solar
+energy systems.
+
+4. The applicant shall submit a Solar Energy Plan prepared by a qualified professional
+demonstrating:
+
+The use's projected annual electricity consumption in kilowatt hours (kWh);
+b. The type, capacity, and location of proposed solar energy systems;
+
+c. Calculations showing how much of the projected annual consumption that the
+proposed systems will generate;
+
+d. A timeline for installation of solar energy systems, which shall be completed no
+later than 12 months following issuance of the certificate of occupancy for the Data
+Center.
+
+SECTION IV: Severability. If any sentence, clause, section, or part of this Ordinance or of the
+Zoning Ordinance is for any reason found to be unconstitutional, illegal or invalid, such
+unconstitutionality, illegality or invalidity shall not affect or impair any of the remaining
+provisions, sentences, clauses, sections, or parts hereof. It is hereby declared as the intent of the
+
+18
+
+
+Township of Marple that this Ordinance and the Zoning Ordinance would have been adopted had
+such unconstitutional, illegal or invalid sentence, clause, section or part thereof not been included
+herein.
+
+SECTION V. Repealer. Ali Ordinances or parts of Ordinances conflicting with any provision of
+this Ordinance are hereby repealed insofar as the same affects this Ordinance.
+
+SECTION VI. Effective Date. This Ordinance shall take effect five (5) days after its adoption.
+
+ENACTED AND ORDAINED this day of 2026,
+TOWNSHIP OF MARPLE
+By:
+
+Joseph Rufo, President
+
+Board of Commissioners
+
+ATTEST:
+
+Sharon Angelaccio
+
+Township Secretary
+
+19
+
+
+SUPPLEMENT — SURFACE WATER WITHDRAWAL STANDARDS
+
+DELAWARE RIVER BASIN
+
+e. For surface water sources, the water feasibility study shall demonstrate that withdrawals
+will comply with the standards set forth in Table 1:
+
+Table 1
+Parameter Drainage area of stream at point of withdrawal
+<10 sq. mi. 10-200 sq. mi > 200 sq. mile
+Floods Maintain magnitude and frequency of 20-year, 5-year, and 2-year floods
+Monthly high flow | No greater than 10% change in magnitude in any month
+Monthly median | No change No greater than 10% change in magnitude in any month
+flow
+Monthly low flow | No change No greater than 10% change in magnitude in any month
+
+Upper monthly | No greater than 20% change in magnitude in any month
+flow range
+
+Middle monthly | No change No greater than 10%J|No greater than 15%
+
+flow range change in magnitude in any | change in magnitude in
+month any month
+
+Lower monthly | No change No greater than 10% change in magnitude in any month
+
+flow range
+
+1. Terms used in Table 1 shall have the following meanings:
+
+i. 20-year flood: Peak streamflow level having a 5% chance of occurrence in
+any given year
+
+ii. 5-year flood: Peak streamflow level having a 20% chance of occurrence in
+any given year
+
+me
+
+ii. 2-year flood: Peak streamflow level having a 50% chance of occurrence in
+any given year
+
+_.
+
+y. Percent exceedance value. The probability that a given flow will be
+equaled or exceeded in the stream at the point of withdrawal within a given
+month, expressed as Px. For example, the probability that the P75 flow for
+a given month will be exceeded at some point during the month is 75%.
+
+<
+
+Monthly flow duration curve: a cumulative curve showing percent
+exceedance values for flows over a calendar month
+
+vi. Monthly high flow: flow having a percent exceedance value of P10
+
+vii. Monthly median flow: flow having a percent exceedance value of P50
+
+20
+
+
+viii. Monthly low flow: For streams with drainage areas less than 10 miles, flow
+having a percent exceedance value of P75, for all other streams, flow having
+a percent exceedance value of P90
+
+ix. Upper monthly flow range: The area under the stream’s monthly flow
+duration curve between P10 and P50
+
+x. Middle monthly flow range: The area under the stream’s monthly flow
+duration curve between P50 and P75
+
+xi. Lower monthly flow range: The area under the stream’s monthly flow
+duration curve between P75 and P99
+
+2. Baseline streamflow calculation.’ Baseline streamflow statistics and flow
+
+duration curves shall be calculated using generally accepted methodology based on
+a minimum of ten (10) recent years of record, with representative wet, normal, and
+dry periods sufficiently represented.
+
+3. Use of reference stream gage. Where data does not exist for the location from
+which withdrawal is proposed, data from an appropriate USGS reference stream
+gage shall be used to calculate baseline flow statistics. The reference stream shall
+be unregulated and of a similar drainage area size, physiographic province and
+geology, and mean annual precipitation and evapotranspiration, and ideally located
+on the same stream or on a nearby stream. Best professional judgment shall be used
+in selecting a reference stream that best represents the project site. Flow statistics
+from the reference gage shall be transferred to the project site using the drainage
+area ratio method.
+
+4. De minimis withdrawals. An applicant is exempt from the requirement to
+demonstrate compliance with Table 1 if the feasibility study demonstrates that
+withdrawals will be de minimis. A withdrawal is de minimis if it does not exceed
+5% of P95 for any calendar month for streams having a drainage between 10 and
+1,000 square miles at the point of withdrawal or 10% of P95 for any calendar month
+for streams having a drainage area greater than or equal to 1,000 square miles at the
+point of withdrawal. No withdrawal shall be considered de minimis for streams
+having a drainage area less than 10 square miles at the point of withdrawal.
+
+5 Susquehanna River Basin Commission, TECHNICAL GUIDANCE FOR LOW FLOW PROTECTION RELATED TO
+WITHDRAWAL APPROVALS UNDER POLICY NO, 2012-11 at 6-7 (2012).
+
+21
+
+
+OHIO RIVER BASIN
+
+e. For surface water sources, the water feasibility study shall demonstrate that withdrawals
+will comply with the standards set forth in Table 1:
+
+Table 1
+Parameter Drainage area of surface water
+<40 sq. mi 40-200 sq. mi. > 200 sq. mi.
+20-yr flood Maintain magnitude and frequency for 20-year, 5-year, and 2-year floods
+Monthly high flow | No greater than 10% change in magnitude in any month
+Monthly median | No change No greater than 10% |No_ greater than 15%
+flow change in magnitude in any | change in magnitude in any
+month month
+Monthly low flow | No change No greater than 10%
+change in magnitude in any
+month
+Upper = monthly | No greater than 20% change in magnitude in any month
+flow range
+Middle monthly | No change No greater than 10% {No greater than 15%
+flow range change in magnitude in any | change in magnitude in any
+month month
+Lower monthly | No change No greater than 10% change in magnitude in any month
+flow range
+
+1. Terms used in Table 1 shall have the following meanings:
+
+i,
+
+ili,
+
+vi.
+
+vii.
+
+20-year flood: Peak streamflow level having a 5% chance of occurrence in
+any given year
+
+. 5-year flood: Peak streamflow level having a 20% chance of occurrence in
+
+any given year
+
+2-year flood: Peak streamflow level having a 50% chance of occurrence in
+any given year
+
+Percent exceedance value. The probability that a given flow will be
+equaled or exceeded in the stream at the point of withdrawal within a given
+month, expressed as Px. For example, the probability that the P75 flow for
+a given month will be exceeded at some point during the month is 75%.
+
+Monthly flow duration curve: a cumulative curve showing percent
+exceedance values for flows over a calendar month
+
+Monthly high flow: flow having a percent exceedance value of P10
+
+Monthly median flow: flow having a percent exceedance value of P50
+
+22
+
+
+viii. Monthly low flow: For streams with drainage areas less than 40 miles at
+the point of withdrawal, flow having a percent exceedance value of P75, for
+all other streams, flow having a percent exceedance value of P90
+
+ix. Upper monthly flow range: The area under the stream’s monthly flow
+duration curve between P10 and P50
+
+x. Middle monthly flow range: The area under the stream’s monthly flow
+duration curve between P50 and P75
+
+xi. Lower monthly flow range: The area under the stream’s monthly flow
+duration curve between P75 and P99
+
+2. Baseline streamflow calculation.® Baseline streamflow statistics and flow
+
+duration curves shall be calculated using generally accepted methodology based on
+a minimum of ten (10) recent years of record, with representative wet, normal, and
+dry periods sufficiently represented.
+
+3. Use of reference stream gage. Where data does not exist for the location from
+which withdrawal is proposed, data from an appropriate USGS reference stream
+gage shall be used to calculate baseline flow statistics. The reference stream shall
+be unregulated and of a similar drainage area size, physiographic province and
+geology, and mean annual precipitation and evapotranspiration, and ideally located
+on the same stream or on a nearby stream. Best professional judgment shall be used
+in selecting a reference stream that best represents the project site. Flow statistics
+from the reference gage shall be transferred to the project site using the drainage
+area ratio method.
+
+4. De minimis withdrawals. An applicant is exempt from the requirement to
+demonstrate compliance with Table 1 if the feasibility study demonstrates that
+withdrawals will be de minimis. A withdrawal is de minimis if it does not exceed
+5% of P95 for any calendar month for streams having a drainage between 10 and
+1,000 square miles at the point of withdrawal or 10% of P95 for any calendar month
+for streams having a drainage area greater than or equal to 1,000 square miles at the
+point of withdrawal. No withdrawal shall be considered de minimis for streams
+having a drainage area less than 10 square miles at the point of withdrawal.
+
+© Susquehanna River Basin Commission, TECHNICAL GUIDANCE FOR LOW FLOW PROTECTION RELATED TO
+WITHDRAWAL APPROVALS UNDER POLICY No. 2012-11 at 6-7 (2012).
+
+23
+
+
+GREAT LAKES BASIN
+
+e. For surface water sources, the water feasibility study shall demonstrate that withdrawals
+will comply with the standards set forth in Table 1:
+
+Tributaries to the Great Lakes
+July-October November-June
+
+Drainage area of | Withdrawal Passby flow | Withdrawal limit | Passby flow
+surface water limit requirement requirement
+<50 sq. mi. 10% of P50 P50 10% of P50 P70
+50-200 sq. mi 10% of P75 P70 10% of P75 P80
+200-1,000 sq. mi. | 15% of P75 P70 15% of P75 P80
+> 1,000 sq. mile 20% of P75 P85 20% of P75 P80
+
+1. Terms used in Table 1 shall have the following meanings:
+
+2. Baseline streamflow calculation.
+
+i, Px - Percent exceedance value. The probability that a given flow will be
+equaled or exceeded in the stream at the point of withdrawal within a given
+month, expressed as Px. For example, the probability that the P75 flow for
+a given month will be exceeded at some point during the month is 75%.
+
+ii. Passby flow. The prescribed quantity of water that must be allowed to pass
+the point of withdrawal at all times during which withdrawal is occurring.
+
+iii, Withdrawal limit. The maximum quantity of water that may be withdrawn
+at any time during which withdrawal is occurring.
+
+7 Baseline streamflow statistics and flow
+
+duration curves shall be calculated using generally accepted methodology based on
+a minimum of ten (10) recent years of record, with representative wet, normal, and
+dry periods sufficiently represented.
+
+Use of reference stream gage. Where data does not exist for the location from
+which withdrawal is proposed, data from an appropriate USGS reference stream
+gage shall be used to calculate baseline flow statistics. The reference stream shall
+be unregulated and of a similar drainage area size, physiographic province and
+geology, and mean annual precipitation and evapotranspiration, and ideally located
+on the same stream or on a nearby stream. Best professional judgment shall be used
+in selecting a reference stream that best represents the project site. Flow statistics
+from the reference gage shall be transferred to the project site using the drainage
+area ratio method.
+
+De minimis withdrawals. An applicant is exempt from the requirement to
+demonstrate compliance with Table 1 if the feasibility study demonstrates that
+
+7 Susquehanna River Basin Commission, TECHNICAL GUIDANCE FOR LOW FLOW PROTECTION RELATED TO
+WITHDRAWAL APPROVALS UNDER POLICY NO. 2012-11 at 6-7 (2012).
+
+24
+
+
+withdrawals will be de minimis. A withdrawal is de minimis if it does not exceed
+5% of P95 for any calendar month for streams having a drainage between 10 and
+1,000 square miles at the point of withdrawal or 10% of P95 for any calendar month
+for streams having a drainage area greater than or equal to 1,000 square miles at the
+point of withdrawal. No withdrawal shall be considered de minimis for streams
+having a drainage area less than 10 square miles at the point of withdrawal.
+
+25
+
+
+e. For surface water sources classified by PADEP as Exceptional Value (EV), High Quality
+(HQ) or Cold Water Fishes (CWF), the water feasibility study shall demonstrate using the
+Pennsylvania-Maryland Instream Flow Study (PA-MD IFS) model that withdrawals will
+not cause habitat loss in excess of the following:
+
+1. For Exceptional Value and High Quality streams, withdrawal shall not cause annual
+instream habitat loss greater than 5%
+
+2. For streams classified as Cold Water Fishes and as Class B wild trout streams by
+the PA Fish and Boat Commission, withdrawal shall not cause annual instream
+habitat loss greater than 10%
+
+3. For streams classified as Cold Water Fishes and as Class C or D wild trout streams
+by the PA Fish and Boat Commission, , withdrawal shall not cause instream annual
+habitat loss greater than 15%
+
+4. Inno case shall passby flow in any stream be less than the lowest seven-day average
+flow that occurs on average once every ten years (Q7-10) at the point of withdrawal
+
+5. For surface water sources classified by PADEP as Warm Water Fishes (WWF), the
+water feasibility study shall demonstrate that passby flow shall meet or exceed 20%
+of annual average daily flow (ADF) for the surface water or the lowest seven-day
+average flow that occurs on average once every ten years (Q7-10) at the point of
+withdrawal, whichever is higher.
+
+8 This provision is appropriate for streams with drainage areas of less than 100 miles that are designated as Cold Water
+Fisheries, Hiqh Quality, or Exceptional Value and are located in the river basins not covered by the provisions above.
+
+26
