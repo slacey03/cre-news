@@ -1,21 +1,18 @@
-"""Read-only: CivicClerk portal for Muhlenberg — robots rules and the public events/files API."""
-import requests, json, urllib.robotparser as rp
+"""Read-only: CivicClerk past meetings and their published files (Muhlenberg)."""
+import requests, json
 UA = "ZoningTrackBot/1.0 (+https://zoningtrack.com; hello@zoningtrack.com)"
-T = "muhlenbergtwppa"
-for host in [f"https://{T}.portal.civicclerk.com", f"https://{T}.api.civicclerk.com"]:
-    try:
-        t = requests.get(host + "/robots.txt", headers={"User-Agent": UA}, timeout=30)
-        p = rp.RobotFileParser(); p.parse(t.text.splitlines())
-        print("ROBOTS", host, t.status_code, "allowed /:", p.can_fetch(UA, host + "/"), "| v1:", p.can_fetch(UA, host + "/v1/Events"), "|", t.text[:160].replace("\n", " ¶ "))
-    except Exception as e:
-        print("ROBOTS", host, "ERR", str(e)[:100])
-u = f"https://{T}.api.civicclerk.com/v1/Events?$filter=startDateTime ge 2024-12-01T00:00:00Z&$orderby=startDateTime desc&$top=15"
-r = requests.get(u, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=40)
-print("EVENTS", r.status_code, r.headers.get("content-type"))
-try:
-    d = r.json(); items = d.get("value", d) if isinstance(d, dict) else d
-    print("COUNT", len(items), "| keys:", list(items[0].keys())[:25] if items else None)
-    for e in items[:15]:
-        print("  ", str(e.get("startDateTime"))[:10], "|", e.get("eventName") or e.get("name"), "|", e.get("categoryName"), "| files:", [ (f.get("type"), f.get("fileId")) for f in (e.get("publishedFiles") or [])][:3])
-except Exception as ex:
-    print("BODY", r.text[:300])
+A = "https://muhlenbergtwppa.api.civicclerk.com/v1"
+u = A + "/Events?$filter=startDateTime ge 2025-06-01T00:00:00Z and startDateTime le 2026-12-03T00:00:00Z&$orderby=startDateTime desc&$top=40"
+d = requests.get(u, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=40).json()
+items = d.get("value", [])
+print("PAST", len(items), "| next:", d.get("@odata.nextLink", "")[:120])
+shown = 0
+for e in items:
+    pf = e.get("publishedFiles") or []
+    print("  ", e["startDateTime"][:10], "|", e["eventName"][:50], "|", e["categoryName"], "| files:", [(f.get("type"), f.get("name"), f.get("fileId")) for f in pf][:3])
+    if pf and shown < 1:
+        print("FILEKEYS", list(pf[0].keys())); shown = 1
+        fid = pf[0]["fileId"]
+        for url in [f"{A}/Meetings/GetMeetingFileStream(fileId={fid},plainText=false)", f"{A}/Meetings/GetMeetingFile(fileId={fid},plainText=false)"]:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
+            print("DL", url[-60:], r.status_code, r.headers.get("content-type"), len(r.content), r.content[:8])
