@@ -1,0 +1,62 @@
+{
+ "agenda_10282026-1669": {
+  "board": "Board of Supervisors",
+  "chars": 308973,
+  "collected_at": "2026-12-04T03:23:21+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_10282026-1669",
+  "kind": "agenda",
+  "meeting_date": "2026-10-28",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 138,
+  "title": "2026-10-28 Meeting Packet",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_10282026-1669"
+ },
+ "agenda_11102026-1673": {
+  "board": "Board of Supervisors",
+  "chars": 231920,
+  "collected_at": "2026-12-04T02:35:34+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_11102026-1673",
+  "kind": "agenda",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 67,
+  "title": "2026-11-10 Meeting Packet",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_11102026-1673"
+ },
+ "agenda_11242026-1677": {
+  "board": "Board of Supervisors",
+  "chars": 330932,
+  "collected_at": "2026-12-04T02:35:07+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_11242026-1677",
+  "kind": "agenda",
+  "meeting_date": "2026-11-24",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 124,
+  "title": "2026-11-24 Meeting Packet",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_11242026-1677"
+ },
+ "minutes_11102026-1673": {
+  "board": "Board of Supervisors",
+  "chars": 10345,
+  "collected_at": "2026-12-04T02:35:41+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-1673",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Minutes/_11102026-1673"
+ }
+}
