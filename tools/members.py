@@ -6,6 +6,10 @@ sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
 
 conn = connect()
+conn.execute("set statement_timeout = '10min'"); conn.execute("set lock_timeout = '3min'")
+for r in conn.execute("""select pid, state, now() - xact_start, left(query, 100) from pg_stat_activity
+                         where datname = current_database() and pid <> pg_backend_pid() and xact_start < now() - interval '1 minute'"""):
+    print("  long-running session:", r)
 conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
 print("access rules applied")
 for h, note, exp, active in conn.execute(
