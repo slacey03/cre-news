@@ -1,0 +1,5398 @@
+[
+ {
+  "key": "adams-butler",
+  "name": "Adams Township",
+  "county": "Butler",
+  "population": "12361",
+  "pages": [
+   [
+    "https://adamstwp.org/township-meeting-minutes-and-agendas/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://adamstwp.org/archived-agendas-and-meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "akron-lancaster",
+  "name": "Akron Borough",
+  "county": "Lancaster",
+  "population": "3909",
+  "pages": [
+   [
+    "https://www.akron-pa.com/communications/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "allegheny-blair",
+  "name": "Allegheny Township",
+  "county": "Blair",
+  "population": "6727",
+  "pages": [
+   [
+    "https://www.alleghenytownship.us/index.php/government/meeting-agendas",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "allegheny-westmoreland",
+  "name": "Allegheny Township",
+  "county": "Westmoreland",
+  "population": "8290",
+  "pages": [
+   [
+    "https://alleghenytownship.net/agendas-minutes/bos/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://alleghenytownship.net/agendas-minutes/pc/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "altoona-blair",
+  "name": "City of Altoona",
+  "county": "Blair",
+  "population": "44728",
+  "pages": [
+   [
+    "https://www.altoonapa.gov/government/city-council/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "annville-lebanon",
+  "name": "Annville Township",
+  "county": "Lebanon",
+  "population": "4832",
+  "pages": [
+   [
+    "https://annvilletwp.com/commissioners-meeting-minutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://annvilletwp.com/township-authority-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://annvilletwp.com/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "archbald-lackawanna",
+  "name": "Archbald Borough",
+  "county": "Lackawanna",
+  "population": "7083",
+  "pages": [
+   [
+    "https://www.archbaldpa.gov/government/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.archbaldpa.gov/agenda_detail_T7_R207.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "arnold-westmoreland",
+  "name": "City of Arnold",
+  "county": "Westmoreland",
+  "population": "5095",
+  "pages": [
+   [
+    "https://www.cityofarnoldpa.org/agenda-and-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "aston-delaware",
+  "name": "Aston Township",
+  "county": "Delaware",
+  "population": "16819",
+  "pages": [
+   [
+    "https://astontownship.net/government/committees-boards-commissions/aston-ambulance-authority/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://astontownship.net/government/committees-boards-commissions/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://astontownship.net/government/committees-boards-commissions/aston-township-board-of-commissioners-2/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "athens-bradford",
+  "name": "Athens Township",
+  "county": "Bradford",
+  "population": "5246",
+  "pages": [
+   [
+    "https://athenstownship.org/agendas/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://athenstownship.org/minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "beaver-falls-beaver",
+  "name": "City of Beaver Falls",
+  "county": "Beaver",
+  "population": "8785",
+  "pages": [
+   [
+    "https://beaverfallspa.org/government/council-and-administration/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bellefonte-centre",
+  "name": "Bellefonte Borough",
+  "county": "Centre",
+  "population": "6311",
+  "pages": [
+   [
+    "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bellefonte.net/government/authorities-boards-and-commissions/bellefonte-water-authority/bellefonte-authority-agenda-and-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bellefonte.net/government/mayor-borough-council/mayors-welcome/proclamations/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://bellefonte.net/historic-preservation/harb/harb-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "benner-centre",
+  "name": "Benner Township",
+  "county": "Centre",
+  "population": "6541",
+  "pages": [
+   [
+    "https://bennertownship.org/planning-zoning/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "berwick-columbia",
+  "name": "Berwick Borough",
+  "county": "Columbia",
+  "population": "10365",
+  "pages": [
+   [
+    "https://www.berwickborough.org/FIND...-314.htm",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bethel-lebanon",
+  "name": "Bethel Township",
+  "county": "Lebanon",
+  "population": "5096",
+  "pages": [
+   [
+    "https://betheltwplebanon.gov/?page_id=5081",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://betheltwplebanon.gov/?page_id=5075",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blair-blair",
+  "name": "Blair Township",
+  "county": "Blair",
+  "population": "4553",
+  "pages": [
+   [
+    "https://blairtownship-pa.org/planning-commission-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blakely-lackawanna",
+  "name": "Blakely Borough",
+  "county": "Lackawanna",
+  "population": "6549",
+  "pages": [
+   [
+    "https://blakelyborough.com/nav/new_page/meeting___agenda.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://blakelyborough.com/departments/planning___zoning.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brecknock-lancaster",
+  "name": "Brecknock Township",
+  "county": "Lancaster",
+  "population": "7327",
+  "pages": [
+   [
+    "https://www.brecknocktownship.us/boards-and-commissions/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.brecknocktownship.us/boards-and-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bridgeville-allegheny",
+  "name": "Bridgeville Borough",
+  "county": "Allegheny",
+  "population": "5142",
+  "pages": [
+   [
+    "https://bridgevilleboro.com/council-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://bridgevilleboro.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://bridgevilleboro.com/shade-tree-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brighton-beaver",
+  "name": "Brighton Township",
+  "county": "Beaver",
+  "population": "8240",
+  "pages": [
+   [
+    "https://brightontwp.org/departments/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://brightontwp.org/meetings-and-minutes/sewage-authority-btsa-meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brightontwp.org/meetings-and-minutes/planning-commission-meetings/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brightontwp.org/meetings-and-minutes/municipal-authority-btma-meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brightontwp.org/meetings-and-minutes/parks-recreation-meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "buffalo-butler",
+  "name": "Buffalo Township",
+  "county": "Butler",
+  "population": "7315",
+  "pages": [
+   [
+    "https://buffalotownship.com/meeting-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://buffalotownship.com/2025-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://buffalotownship.com/2025-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://buffalotownship.com/minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "butler-butler",
+  "name": "Butler Township",
+  "county": "Butler",
+  "population": "17134",
+  "pages": [
+   [
+    "https://butlertwp.org/about/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "caln-chester",
+  "name": "Caln Township",
+  "county": "Chester",
+  "population": "14032",
+  "pages": [
+   [
+    "https://www.calntownship.org/news/archives/11-2026",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.calntownship.org/agendas-boc.html",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.calntownship.org/zoning-update-task-force.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "carlisle-cumberland",
+  "name": "Carlisle Borough",
+  "county": "Cumberland",
+  "population": "18880",
+  "pages": [
+   [
+    "https://www.carlislepa.org/government/agendas_minutes/2025_agendas_and_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.carlislepa.org/government/agendas_minutes/2026_agendas_and_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carnegie-allegheny",
+  "name": "Carnegie Borough",
+  "county": "Allegheny",
+  "population": "7961",
+  "pages": [
+   [
+    "https://carnegieborough.com/government/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://carnegieborough.com/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carroll-perry",
+  "name": "Carroll Township",
+  "county": "Perry",
+  "population": "5240",
+  "pages": [
+   [
+    "https://carrolltwp.org/agendas-minutes-2025/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://carrolltwp.org/agendas/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carroll-york",
+  "name": "Carroll Township",
+  "county": "York",
+  "population": "6045",
+  "pages": [
+   [
+    "https://www.carrolltownship.com/bos-agenda-2026/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.carrolltownship.com/bos-agendas-2/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.carrolltownship.com/bos-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.carrolltownship.com/bos-minutes-2026-2/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.carrolltownship.com/pc-agendas/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "castle-shannon-allegheny",
+  "name": "Castle Shannon Borough",
+  "county": "Allegheny",
+  "population": "8304",
+  "pages": [
+   [
+    "https://www.csboro.org/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "center-beaver",
+  "name": "Center Township",
+  "county": "Beaver",
+  "population": "11781",
+  "pages": [
+   [
+    "https://ctbos.com/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "center-butler",
+  "name": "Center Township",
+  "county": "Butler",
+  "population": "7855",
+  "pages": [
+   [
+    "https://centertownship.net/home/minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chanceford-york",
+  "name": "Chanceford Township",
+  "county": "York",
+  "population": "6121",
+  "pages": [
+   [
+    "http://www.chancefordtwp.com/MinArch.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.chancefordtwp.com/Minutes.html",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chartiers-washington",
+  "name": "Chartiers Township",
+  "county": "Washington",
+  "population": "7913",
+  "pages": [
+   [
+    "http://www.chartierstwp.com/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.chartierstwp.com/agendas-2/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.chartierstwp.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://www.chartierstwp.com/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chester-delaware",
+  "name": "City of Chester",
+  "county": "Delaware",
+  "population": "34031",
+  "pages": [
+   [
+    "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.chestercity.com/ceremonials/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.chestercity.com/boards/aggregated-pension-fund-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.chestercity.com/authorities/chester-economic-development-authority/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chippewa-beaver",
+  "name": "Chippewa Township",
+  "county": "Beaver",
+  "population": "7741",
+  "pages": [
+   [
+    "https://chippewa-twp.org/meeting-agendas-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clairton-allegheny",
+  "name": "City of Clairton",
+  "county": "Allegheny",
+  "population": "6767",
+  "pages": [
+   [
+    "http://cityofclairton.com/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clarion-clarion",
+  "name": "Clarion Borough",
+  "county": "Clarion",
+  "population": "5154",
+  "pages": [
+   [
+    "https://clarionboro.org/minutes-agendas/2026-minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://clarionboro.org/minutes-agendas/2025-minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clay-lancaster",
+  "name": "Clay Township",
+  "county": "Lancaster",
+  "population": "6500",
+  "pages": [
+   [
+    "https://claytwp.com/agenda-board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://claytwp.com/meeting-minutes-board-of-supervisors/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://claytwp.com/agenda-planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://claytwp.com/meeting-minutes-planning-commission/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://claytwp.com/agenda-zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "codorus-york",
+  "name": "Codorus Township",
+  "county": "York",
+  "population": "3863",
+  "pages": [
+   [
+    "https://codorustownship.org/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "collegeville-montgomery",
+  "name": "Collegeville Borough",
+  "county": "Montgomery",
+  "population": "5144",
+  "pages": [
+   [
+    "https://www.collegeville-pa.gov/meeting-dates-agendas-ctma-ctjpw/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.collegeville-pa.gov/government/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.collegeville-pa.gov/government/meeting-dates-agendas-borough-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.collegeville-pa.gov/government/meeting-dates-planning-zoning/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "collier-allegheny",
+  "name": "Collier Township",
+  "county": "Allegheny",
+  "population": "7433",
+  "pages": [
+   [
+    "https://colliertownship.net/minutes-agendas/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "columbia-lancaster",
+  "name": "Columbia Borough",
+  "county": "Lancaster",
+  "population": "10381",
+  "pages": [
+   [
+    "https://www.columbiapa.net/government/legal_notices/published_.php",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.columbiapa.net/departments/documents.php",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "conestoga-lancaster",
+  "name": "Conestoga Township",
+  "county": "Lancaster",
+  "population": "3804",
+  "pages": [
+   [
+    "https://conestogatwp.com/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://conestogatwp.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://conestogatwp.com/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "conewago-adams",
+  "name": "Conewago Township",
+  "county": "Adams",
+  "population": "7096",
+  "pages": [
+   [
+    "https://conewagotwp.us/public-safety-committee-meeting-agendas-and-reports/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://conewagotwp.us/board-of-supervisors-meeting-agendas-and-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://conewagotwp.us/finance-operations-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://conewagotwp.us/board-of-supervisors-workshop-agendas-and-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://conewagotwp.us/planning-commission-meeting-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "connellsville-fayette",
+  "name": "City of Connellsville",
+  "county": "Fayette",
+  "population": "7583",
+  "pages": [
+   [
+    "https://www.connellsville.us/agendasandminutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cranberry-venango",
+  "name": "Cranberry Township",
+  "county": "Venango",
+  "population": "6608",
+  "pages": [
+   [
+    "https://cranberrytwp.org/boards/supervisors-meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cumberland-adams",
+  "name": "Cumberland Township",
+  "county": "Adams",
+  "population": "6168",
+  "pages": [
+   [
+    "http://www.cumberlandtownship.com/departments/bosmeetings/bosmeetings2025",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.cumberlandtownship.com/departments/bosmeetings/bosmeetings2026-79e2543986cb31502e4b23ac63cb8f03",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.cumberlandtownship.com/departments/pcmeetings/pcmeeting2025",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://www.cumberlandtownship.com/departments/pcmeetings/pcmeeting2026-c47fb4ec17d81782534e49d6f0e5c2c0",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dallas-luzerne",
+  "name": "Dallas Township",
+  "county": "Luzerne",
+  "population": "9057",
+  "pages": [
+   [
+    "https://dallastwp.org/meetings/supervisor-meetings/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dallastwp.org/meetings/planning-commission-meetings/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dallastwp.org/meetings/zoning-hearing-board-meetings/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "dallastown-york",
+  "name": "Dallastown Borough",
+  "county": "York",
+  "population": "4026",
+  "pages": [
+   [
+    "https://dallastownboro.com/meetings-agendas-minutes/agenda-archive/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dallastownboro.com/meetings-agendas-minutes/archive/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "darby-delaware",
+  "name": "Darby Borough",
+  "county": "Delaware",
+  "population": "10682",
+  "pages": [
+   [
+    "https://darbyborough.com/government/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://darbyborough.com/government/agendas-and-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "delaware-northumberland",
+  "name": "Delaware Township",
+  "county": "Northumberland",
+  "population": "4478",
+  "pages": [
+   [
+    "https://delawaretownship.org/agendas",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://delawaretownship.org/meeting-mintues",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "delaware-pike",
+  "name": "Delaware Township",
+  "county": "Pike",
+  "population": "7315",
+  "pages": [
+   [
+    "https://www.delawaretownshippa.gov/departments-services/supervisors",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.delawaretownshippa.gov/departments-services/planning-department",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "derry-westmoreland",
+  "name": "Derry Township",
+  "county": "Westmoreland",
+  "population": "14425",
+  "pages": [
+   [
+    "https://www.derrytownship.com/meetingminutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "dickinson-cumberland",
+  "name": "Dickinson Township",
+  "county": "Cumberland",
+  "population": "5273",
+  "pages": [
+   [
+    "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dickinsontownship.org/parks-rec/parks-recreation-board-meetings-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dickinsontownship.org/municipal-authority/municipal-authority-board-meetings-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://dickinsontownship.org/zoning-hearing-board/zoning-hearing-board-meetings/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dickson-city-lackawanna",
+  "name": "Dickson City Borough",
+  "county": "Lackawanna",
+  "population": "6063",
+  "pages": [
+   [
+    "https://www.dicksoncityborough.org/en-US",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dingman-pike",
+  "name": "Dingman Township",
+  "county": "Pike",
+  "population": "11842",
+  "pages": [
+   [
+    "https://www.dingmantownship.org/board-of-supervisors.html",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.dingmantownship.org/agendas--minutes-20251.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.dingmantownship.org/agendas--minutes-2025.html",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.dingmantownship.org/agendas--minutes-20252.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.dingmantownship.org/planning-commission.html",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dubois-clearfield",
+  "name": "DuBois city (comb.) Township",
+  "county": "Clearfield",
+  "population": "18339",
+  "pages": [
+   [
+    "https://duboispa.gov/agenda-2-0/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dunmore-lackawanna",
+  "name": "Dunmore Borough",
+  "county": "Lackawanna",
+  "population": "14069",
+  "pages": [
+   [
+    "https://dunmorepa.gov/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "earl-lancaster",
+  "name": "Earl Township",
+  "county": "Lancaster",
+  "population": "7106",
+  "pages": [
+   [
+    "https://earltownship.com/boards-commissions-and-authoritys-agendas/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://earltownship.com/boards-commissions-and-authoritys-agendas-prior-years/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://earltownship.com/minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://earltownship.com/earl-township-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://earltownship.com/western-heights-water-authority-minutes-2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "east-buffalo-union",
+  "name": "East Buffalo Township",
+  "county": "Union",
+  "population": "6394",
+  "pages": [
+   [
+    "https://ebtwp.org/government/meeting-minutes-and-agenda-2/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://ebtwp.org/departments/planning-and-zoning/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-coventry-chester",
+  "name": "East Coventry Township",
+  "county": "Chester",
+  "population": "6745",
+  "pages": [
+   [
+    "https://eastcoventry-pa.gov/index.asp?SEC=24FBE1B1-A02D-42B0-AACF-63FAD9363A4F",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastcoventry-pa.gov/index.asp?SEC=0068F9CF-3D14-42B2-9D4A-519A3F4AF5EB",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastcoventry-pa.gov/index.asp?SEC=4797BE6D-8A28-4EFD-BC1C-54698388698C",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://eastcoventry-pa.gov/index.asp?SEC=57A3B5D7-59C4-4BE6-A8AF-575A74A0AC9F",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "east-donegal-lancaster",
+  "name": "East Donegal Township",
+  "county": "Lancaster",
+  "population": "7983",
+  "pages": [
+   [
+    "https://eastdonegaltwp.com/about/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://eastdonegaltwp.com/minutetype/board-of-supervisors/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://eastdonegaltwp.com/about/meeting-agendas/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-earl-lancaster",
+  "name": "East Earl Township",
+  "county": "Lancaster",
+  "population": "6624",
+  "pages": [
+   [
+    "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=1&Itemid=1087",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=2&Itemid=1087",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-franklin-armstrong",
+  "name": "East Franklin Township",
+  "county": "Armstrong",
+  "population": "4050",
+  "pages": [
+   [
+    "https://www.eastfranklintownship.com/government/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-goshen-chester",
+  "name": "East Goshen Township",
+  "county": "Chester",
+  "population": "18152",
+  "pages": [
+   [
+    "https://eastgoshen.org/boards/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://eastgoshen.org/boards/municipal-authority/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastgoshen.org/boards/conservancy-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastgoshen.org/boards/sustainability-advisory-committee/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://eastgoshen.org/boards/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-lampeter-lancaster",
+  "name": "East Lampeter Township",
+  "county": "Lancaster",
+  "population": "16696",
+  "pages": [
+   [
+    "https://eastlampetertownship.org/2025-archives/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://eastlampetertownship.org/2026-meeting-archives/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://eastlampetertownship.org/about/archive/archives-zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-norriton-montgomery",
+  "name": "East Norriton Township",
+  "county": "Montgomery",
+  "population": "13991",
+  "pages": [
+   [
+    "https://www.eastnorritontwp.org/index.asp?SEC=B8CE2B33-C1BB-4AC3-AF8D-8459B68C0D53&DE=9D456BB0-5FEA-4D04-897B-B76569E92B97",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastnorritontwp.org/index.asp?SEC=B8CE2B33-C1BB-4AC3-AF8D-8459B68C0D53&DE=1B295005-61B6-4C2A-9FFE-29B91DAD50E8",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastnorritontwp.org/index.asp?SEC=B8CE2B33-C1BB-4AC3-AF8D-8459B68C0D53&DE=8CE16B2C-F64E-47AE-9D93-7139597F7301",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastnorritontwp.org/index.asp?SEC=B8CE2B33-C1BB-4AC3-AF8D-8459B68C0D53&DE=4286BDA9-8D2D-4742-ABDA-32D8458768FD",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "east-pennsboro-cumberland",
+  "name": "East Pennsboro Township",
+  "county": "Cumberland",
+  "population": "20827",
+  "pages": [
+   [
+    "http://www.eastpennsboro.net/government/townshipmeetings.php",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.eastpennsboro.net/government/townshipmeetings.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-stroudsburg-monroe",
+  "name": "East Stroudsburg Borough",
+  "county": "Monroe",
+  "population": "9867",
+  "pages": [
+   [
+    "https://eaststroudsburgboro.org/borough-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://eaststroudsburgboro.org/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://eaststroudsburgboro.org/public-relations-and-beautification-committee-virtual-link/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eaststroudsburgboro.org/planning-and-zoning-committee-virtual-link/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://eaststroudsburgboro.org/borough-planning-commission-agendas/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-vincent-chester",
+  "name": "East Vincent Township",
+  "county": "Chester",
+  "population": "6851",
+  "pages": [
+   [
+    "https://www.eastvincent.org/index.asp?SEC=4BD70FF7-55D9-48B6-91B3-0A0DB180246F&DE=6C1563EA-1E8C-42C3-B333-6AC94A9684BE",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastvincent.org/index.asp?SEC=B6FC788B-9520-4C30-BD17-2BC84C94EC45&DE=D6F242A1-D660-4216-B698-E8DC03F4E1C1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastvincent.org/index.asp?SEC=EF4EBC91-6B6A-4C91-9518-64DC20206839&DE=381EB551-820B-40BA-9B58-591F615A8D59",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastvincent.org/index.asp?SEC=273986D6-1C82-4708-B42E-99BFB57C3392&DE=47025709-78CA-4E86-8BF9-B43655A9441D",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastvincent.org/index.asp?SEC=4BE9338B-7992-4C05-AE31-391B76100AA1&DE=ED7CBDDF-6EF1-4A4E-BDCC-988B96E98909",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "east-whiteland-chester",
+  "name": "East Whiteland Township",
+  "county": "Chester",
+  "population": "10655",
+  "pages": [
+   [
+    "https://www.eastwhiteland.org/government/agenda_minutes/parks_recreation_board.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastwhiteland.org/government/agenda_minutes/board_of_supervisors.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastwhiteland.org/government/departments/planning_development/sentinel,_green_fig_data_center_on_swedesford_road.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.eastwhiteland.org/government/agenda_minutes/planning_commission.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastwhiteland.org/government/agenda_minutes/historical_commission.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "edgmont-delaware",
+  "name": "Edgmont Township",
+  "county": "Delaware",
+  "population": "4030",
+  "pages": [
+   [
+    "https://edgmont.org/index.asp?SEC=A10F1B4C-A126-4A40-82D8-4B7047B75B7D&DE=063DD9FA-455C-4F68-8E0C-60F9BF1306F0",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://edgmont.org/index.asp?SEC=A10F1B4C-A126-4A40-82D8-4B7047B75B7D&DE=73998DC4-D628-4504-8932-CD31F973008F",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://edgmont.org/index.asp?SEC={6045113F-7F71-4EC0-84D3-90D229A16886}",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://edgmont.org/index.asp?SEC=16794000-4EC1-4F94-A59E-87891F4902DD",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://edgmont.org/index.asp?SEC=C6CB94DB-9520-4ED1-87AC-A8D6436C3DF3",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "edinboro-erie",
+  "name": "Edinboro Borough",
+  "county": "Erie",
+  "population": "6447",
+  "pages": [
+   [
+    "https://www.edinboro.net/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.edinboro.net/meetings",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "edwardsville-luzerne",
+  "name": "Edwardsville Borough",
+  "county": "Luzerne",
+  "population": "4802",
+  "pages": [
+   [
+    "https://edwardsvilleborough.com/agenda-and-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elizabeth-lancaster",
+  "name": "Elizabeth Township",
+  "county": "Lancaster",
+  "population": "3926",
+  "pages": [
+   [
+    "https://elizabethtownship.net/meeting-information/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "exeter-luzerne",
+  "name": "Exeter Borough",
+  "county": "Luzerne",
+  "population": "5641",
+  "pages": [
+   [
+    "https://exeterborough.com/meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://exeterborough.com/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://exeterborough.com/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://exeterborough.com/2026/09/23/september-24-2026-planning-commission-meeting-agenda-items/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "folcroft-delaware",
+  "name": "Folcroft Borough",
+  "county": "Delaware",
+  "population": "6611",
+  "pages": [
+   [
+    "https://www.folcroftborough.com/meeting-agendas-2025",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.folcroftborough.com/meeting-agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.folcroftborough.com/2025-meeting-minutes-and-recordings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.folcroftborough.com/meeting-minutes-recordings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "forest-hills-allegheny",
+  "name": "Forest Hills Borough",
+  "county": "Allegheny",
+  "population": "6512",
+  "pages": [
+   [
+    "https://www.foresthillspa.gov/borough_council_agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.foresthillspa.gov/environmental_advisory_council.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.foresthillspa.gov/arts_and_culture_advisory_council.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.foresthillspa.gov/planning_commission.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "foster-mckean",
+  "name": "Foster Township",
+  "county": "McKean",
+  "population": "4292",
+  "pages": [
+   [
+    "https://fostertownship.jimdofree.com/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-adams",
+  "name": "Franklin Township",
+  "county": "Adams",
+  "population": "4876",
+  "pages": [
+   [
+    "https://franklintwp.us/municipal-water-authority-minutes-archive/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://franklintwp.us/planning-commission-minutes-archive/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-beaver",
+  "name": "Franklin Township",
+  "county": "Beaver",
+  "population": "4044",
+  "pages": [
+   [
+    "https://franklintwpbeavercopa.gov/minutes-agendas/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-carbon",
+  "name": "Franklin Township",
+  "county": "Carbon",
+  "population": "4242",
+  "pages": [
+   [
+    "https://www.franklintownshipcarboncounty.com/copy-of-fts-agendas-2024-1",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.franklintownshipcarboncounty.com/copy-of-fts-agendas-2025",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.franklintownshipcarboncounty.com/copy-of-minutes-2025",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.franklintownshipcarboncounty.com/copy-of-pc-agendas-2024",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-greene",
+  "name": "Franklin Township",
+  "county": "Greene",
+  "population": "7131",
+  "pages": [
+   [
+    "https://franklintownshipgreenecounty.com/agendas/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-venango",
+  "name": "City of Franklin",
+  "county": "Venango",
+  "population": "6445",
+  "pages": [
+   [
+    "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://franklinpa.gov/index.asp?SEC=6F6DC6E5-D2E7-4EE1-94DE-EBFC202B8B3E",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-york",
+  "name": "Franklin Township",
+  "county": "York",
+  "population": "4877",
+  "pages": [
+   [
+    "https://franklintownship.org/meeting-minutes-agendas/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://franklintownship.org/planning-commission-meeting-minutesagendas/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://franklintownship.org/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "german-fayette",
+  "name": "German Township",
+  "county": "Fayette",
+  "population": "5056",
+  "pages": [
+   [
+    "https://germantownship.org/agendas/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "girard-erie",
+  "name": "Girard Township",
+  "county": "Erie",
+  "population": "5083",
+  "pages": [
+   [
+    "https://www.girardtownship.com/agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.girardtownship.com/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "glassport-allegheny",
+  "name": "Glassport Borough",
+  "county": "Allegheny",
+  "population": "4470",
+  "pages": [
+   [
+    "https://glassportborough.net/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://glassportborough.net/meeting-agendas",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "green-tree-allegheny",
+  "name": "Green Tree Borough",
+  "county": "Allegheny",
+  "population": "4431",
+  "pages": [
+   [
+    "https://www.greentreeboro.com/government/borough_council_mayor/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greentreeboro.com/government/boards___commissions/planning_commission/agendas_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "greencastle-franklin",
+  "name": "Greencastle Borough",
+  "county": "Franklin",
+  "population": "4019",
+  "pages": [
+   [
+    "https://greencastlepa.gov/documents/?collection_list=Other Committee/Commission Agendas and Minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://greencastlepa.gov/documents/?page=2&collection_list=Borough Council Agendas|Borough Council Minutes|Borough Manager Reports&sort_order=-title",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://greencastlepa.gov/documents/?collection_list=Mayor Reports",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://greencastlepa.gov/documents/?collection_list=Borough Council Agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://greencastlepa.gov/documents/?collection_list=Borough Council Minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "greene-franklin",
+  "name": "Greene Township",
+  "county": "Franklin",
+  "population": "17209",
+  "pages": [
+   [
+    "https://greenetwp.org/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://greenetwp.org/planning-commission-agendas/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "greene-pike",
+  "name": "Greene Township",
+  "county": "Pike",
+  "population": "3908",
+  "pages": [
+   [
+    "https://greenetownship.org/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "greenfield-blair",
+  "name": "Greenfield Township",
+  "county": "Blair",
+  "population": "4164",
+  "pages": [
+   [
+    "https://www.greenfieldtownshippa.gov/2025-board-meeting-minutes-and-agenda/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greenfieldtownshippa.gov/2026-board-meeting-minutes-and-agenda/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gregg-union",
+  "name": "Gregg Township",
+  "county": "Union",
+  "population": "4958",
+  "pages": [
+   [
+    "https://greggtwp.org/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "grove-city-mercer",
+  "name": "Grove City Borough",
+  "county": "Mercer",
+  "population": "8232",
+  "pages": [
+   [
+    "https://grovecityonline.com/documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "guilford-franklin",
+  "name": "Guilford Township",
+  "county": "Franklin",
+  "population": "14586",
+  "pages": [
+   [
+    "https://www.guilfordtwp.us/departments/supervisors/2025Minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.guilfordtwp.us/departments/supervisors/2025Agenda",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.guilfordtwp.us/departments/supervisors/2026agenda",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.guilfordtwp.us/departments/supervisors/2026minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.guilfordtwp.us/departments/zoning/2025PCAgenda",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hamilton-franklin",
+  "name": "Hamilton Township",
+  "county": "Franklin",
+  "population": "10964",
+  "pages": [
+   [
+    "https://twphamiltonfranklinpa.org/meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hanover-luzerne",
+  "name": "Hanover Township",
+  "county": "Luzerne",
+  "population": "11078",
+  "pages": [
+   [
+    "https://www.hanovertownship.org/meetings.html",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.hanovertownship.org/minutes.html",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "harrisburg-dauphin",
+  "name": "City of Harrisburg",
+  "county": "Dauphin",
+  "population": "49279",
+  "pages": [
+   [
+    "https://harrisburgpa.gov/government/boards_commissions/architectural_review_board.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://harrisburgpa.gov/government/boards_commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://harrisburgpa.gov/government/boards_commissions/zoning_hearing_board.php",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harrison-allegheny",
+  "name": "Harrison Township",
+  "county": "Allegheny",
+  "population": "10468",
+  "pages": [
+   [
+    "https://harrisontwp.com/planning-commission-meeting-documents/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://harrisontwp.com/recreation-board-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hatboro-montgomery",
+  "name": "Hatboro Borough",
+  "county": "Montgomery",
+  "population": "7382",
+  "pages": [
+   [
+    "https://myhatboro.org/november-16-2026-committee-council-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://myhatboro.org/october-26-2026-committee-council-meeting-agenda/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "haverford-delaware",
+  "name": "Haverford Township",
+  "county": "Delaware",
+  "population": "48689",
+  "pages": [
+   [
+    "https://www.havtwp.org/Agendas_and_Minutes.html",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hazle-luzerne",
+  "name": "Hazle Township",
+  "county": "Luzerne",
+  "population": "9598",
+  "pages": [
+   [
+    "https://www.hazletownship.com/municipal-government/cass-township-public-meeting-dates",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://hazletownship.com/municipal-government/cass-township-public-meeting-dates",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hazletownship.com/documents/hazle-twp-land-bank",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://hazletownship.com/documents/hazle-twp-land-bank",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.hazletownship.com/municipal-government/meeting-minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hazleton-luzerne",
+  "name": "City of Hazleton",
+  "county": "Luzerne",
+  "population": "25224",
+  "pages": [
+   [
+    "http://www.hazletoncity.org/authorities-boards-and-commissions",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hellam-york",
+  "name": "Hellam Township",
+  "county": "York",
+  "population": "6034",
+  "pages": [
+   [
+    "https://www.hellamtownship.gov/zoning-decisions/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.hellamtownship.gov/meetings/board-of-supervisors-december-3-2026/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hollidaysburg-blair",
+  "name": "Hollidaysburg Borough",
+  "county": "Blair",
+  "population": "5826",
+  "pages": [
+   [
+    "https://hollidaysburgpa.org/borough-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hopewell-beaver",
+  "name": "Hopewell Township",
+  "county": "Beaver",
+  "population": "12596",
+  "pages": [
+   [
+    "https://hopewelltwp.com/document-tag/zoning/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://hopewelltwp.com/document-category/workshop-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://hopewelltwp.com/document-category/workshop-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "huntingdon-huntingdon",
+  "name": "Huntingdon Borough",
+  "county": "Huntingdon",
+  "population": "7073",
+  "pages": [
+   [
+    "https://huntingdonboro.com/2025-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://huntingdonboro.com/2026-borough-council-committee-meeting-and-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://huntingdonboro.com/huntingdon-borough-committee-meetings-agendas-reports/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "indiana-allegheny",
+  "name": "Indiana Township",
+  "county": "Allegheny",
+  "population": "7309",
+  "pages": [
+   [
+    "https://indianatownship.com/pc-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "irwin-westmoreland",
+  "name": "Irwin Borough",
+  "county": "Westmoreland",
+  "population": "3933",
+  "pages": [
+   [
+    "https://www.irwinborough.org/council-meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.irwinborough.org/planning-and-zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jessup-lackawanna",
+  "name": "Jessup Borough",
+  "county": "Lackawanna",
+  "population": "4658",
+  "pages": [
+   [
+    "https://www.jessupborough.com/government/council/council-meetings/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jessupborough.com/government/council/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jessupborough.com/planning-zoning/jessup-planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kennett-square-chester",
+  "name": "Kennett Square Borough",
+  "county": "Chester",
+  "population": "6113",
+  "pages": [
+   [
+    "https://www.kennettsq.org/government/minutes/index.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.kennettsq.org/government/borough_documents.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kiskiminetas-armstrong",
+  "name": "Kiskiminetas Township",
+  "county": "Armstrong",
+  "population": "4752",
+  "pages": [
+   [
+    "https://kiskitownship-pa.gov/meeting-agendas-2025/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://kiskitownship-pa.gov/meeting-agendas-2026/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lancaster-lancaster",
+  "name": "Lancaster Township",
+  "county": "Lancaster",
+  "population": "16863",
+  "pages": [
+   [
+    "https://www.twp.lancaster.pa.us/government/elected_officials/board_of_supervisors/agendas___minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.twp.lancaster.pa.us/government/boards___commissions/planning_commission/agendas___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.twp.lancaster.pa.us/government/boards___commissions/zoning_hearing_board/agendas___minutes.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.twp.lancaster.pa.us/government/boards___commissions/historical_commission/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "latrobe-westmoreland",
+  "name": "City of Latrobe",
+  "county": "Westmoreland",
+  "population": "8235",
+  "pages": [
+   [
+    "https://cityoflatrobe.com/governments/agendas___minutes_.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lawrence-park-erie",
+  "name": "Lawrence Park Township",
+  "county": "Erie",
+  "population": "3945",
+  "pages": [
+   [
+    "https://www.lawrenceparktwp.org/board-meetings/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lebanon-city-lebanon",
+  "name": "City of Lebanon",
+  "county": "Lebanon",
+  "population": "25554",
+  "pages": [
+   [
+    "https://lebanonpa.org/government/city-council/meeting-agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://lebanonpa.org/government/city-council/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://lebanonpa.org/government/boards-commissions-and-authorities/planning-commision",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lehighton-carbon",
+  "name": "Lehighton Borough",
+  "county": "Carbon",
+  "population": "5435",
+  "pages": [
+   [
+    "https://www.lehightonborough.org/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lehman-pike",
+  "name": "Lehman Township",
+  "county": "Pike",
+  "population": "10563",
+  "pages": [
+   [
+    "https://www.lehmantownship.com/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lemoyne-cumberland",
+  "name": "Lemoyne Borough",
+  "county": "Cumberland",
+  "population": "4611",
+  "pages": [
+   [
+    "https://lemoynepa.com/agendas/12-03-26-council-work-session/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lewisburg-union",
+  "name": "Lewisburg Borough",
+  "county": "Union",
+  "population": "5763",
+  "pages": [
+   [
+    "https://www.lewisburgborough.org/government/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lewistown-mifflin",
+  "name": "Lewistown Borough",
+  "county": "Mifflin",
+  "population": "8360",
+  "pages": [
+   [
+    "https://lewistownborough.com/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ligonier-westmoreland",
+  "name": "Ligonier Township",
+  "county": "Westmoreland",
+  "population": "6556",
+  "pages": [
+   [
+    "https://www.ligoniertownship.com/minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "little-britain-lancaster",
+  "name": "Little Britain Township",
+  "county": "Lancaster",
+  "population": "4162",
+  "pages": [
+   [
+    "https://www.littlebritain.org/zoning-hearing-minutes",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lock-haven-clinton",
+  "name": "City of Lock Haven",
+  "county": "Clinton",
+  "population": "9797",
+  "pages": [
+   [
+    "https://www.lockhavenpa.gov/government/city-council/agenda-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "london-grove-chester",
+  "name": "London Grove Township",
+  "county": "Chester",
+  "population": "7938",
+  "pages": [
+   [
+    "https://londongrove.org/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://londongrove.org/agendas/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "londonderry-dauphin",
+  "name": "Londonderry Township",
+  "county": "Dauphin",
+  "population": "5221",
+  "pages": [
+   [
+    "https://londonderrypa.org/government/board_of_supervisors.php",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://londonderrypa.org/government/planning_commission/index.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://londonderrypa.org/government/resolutions.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lower-allen-cumberland",
+  "name": "Lower Allen Township",
+  "county": "Cumberland",
+  "population": "18029",
+  "pages": [
+   [
+    "https://www.latwp.org/government/agendas_minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.latwp.org/government/recreation_parks_board/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.latwp.org/government/stormwater_authority/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.latwp.org/government/development_authority/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.latwp.org/government/planning_commission/agendas_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lower-moreland-montgomery",
+  "name": "Lower Moreland Township",
+  "county": "Montgomery",
+  "population": "13093",
+  "pages": [
+   [
+    "https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lower-oxford-chester",
+  "name": "Lower Oxford Township",
+  "county": "Chester",
+  "population": "5254",
+  "pages": [
+   [
+    "https://loweroxfordtownship.org/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://loweroxfordtownship.org/pc-meeting-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lower-pottsgrove-montgomery",
+  "name": "Lower Pottsgrove Township",
+  "county": "Montgomery",
+  "population": "12136",
+  "pages": [
+   [
+    "https://www.lowerpottsgrove.org/government/boards___commissions/board_of_commissioners.php",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.lowerpottsgrove.org/government/agendas___minutes/../boards___commissions/sewer_authority.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lowerpottsgrove.org/government/boards___commissions/zoning_hearing_board.php",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.lowerpottsgrove.org/government/boards___commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.lowerpottsgrove.org/government/agendas___minutes/../boards___commissions/parks___recreation_board.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lower-windsor-york",
+  "name": "Lower Windsor Township",
+  "county": "York",
+  "population": "7399",
+  "pages": [
+   [
+    "https://lowerwindsor.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://lowerwindsor.com/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "luzerne-fayette",
+  "name": "Luzerne Township",
+  "county": "Fayette",
+  "population": "5976",
+  "pages": [
+   [
+    "https://luzernetownship.com/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mahoning-carbon",
+  "name": "Mahoning Township",
+  "county": "Carbon",
+  "population": "4284",
+  "pages": [
+   [
+    "https://mahoningtownshiponline.com/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "manor-armstrong",
+  "name": "Manor Township",
+  "county": "Armstrong",
+  "population": "4237",
+  "pages": [
+   [
+    "https://www.manortownshippa.com/public-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.manortownshippa.com/copy-of-public-meetings",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "martic-lancaster",
+  "name": "Martic Township",
+  "county": "Lancaster",
+  "population": "5210",
+  "pages": [
+   [
+    "https://www.martictownship.com/zhb-agenda",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.martictownship.com/pc-agendas",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "meadville-crawford",
+  "name": "City of Meadville",
+  "county": "Crawford",
+  "population": "13263",
+  "pages": [
+   [
+    "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofmeadville.org/government/authorities_boards___commissions/housing_authority_.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.cityofmeadville.org/government/authorities_boards___commissions/redevelopment_authority_.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.cityofmeadville.org/government/authorities_boards___commissions/market_authority_.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.cityofmeadville.org/government/authorities_boards___commissions/environmental_advisory_committee_.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middle-paxton-dauphin",
+  "name": "Middle Paxton Township",
+  "county": "Dauphin",
+  "population": "5013",
+  "pages": [
+   [
+    "https://www.middlepaxtontwp.org/index.php/meetings-agenda/minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.middlepaxtontwp.org/index.php/meetings-agenda/agendas/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middlesex-cumberland",
+  "name": "Middlesex Township",
+  "county": "Cumberland",
+  "population": "7187",
+  "pages": [
+   [
+    "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://middlesextwp.com/board-of-supervisors/board-of-supervisor-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middlesextwp.com/planning/planning-commission-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://middlesextwp.com/planning/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middlesextwp.com/parks-recreation/recreation-advisory-board-agendas/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middletown-delaware",
+  "name": "Middletown Township",
+  "county": "Delaware",
+  "population": "15865",
+  "pages": [
+   [
+    "https://middletowndelcopa.gov/index.asp?SEC=3D639883-B7C9-4AB9-BA07-F24EA4F4BF5F&DE=49CD612D-9C4B-495A-8DA1-601FDD1AE607",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middletowndelcopa.gov/index.asp?SEC=3D639883-B7C9-4AB9-BA07-F24EA4F4BF5F&DE=B99E1330-DD64-4082-B605-B06DD3C910D0",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middletowndelcopa.gov/index.asp?SEC=3D639883-B7C9-4AB9-BA07-F24EA4F4BF5F&DE=CB2C63BD-A409-4087-BAB2-13EAAB7020FF",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middletowndelcopa.gov/index.asp?SEC=3D639883-B7C9-4AB9-BA07-F24EA4F4BF5F&DE=71FC1E4C-92FE-48DE-B53E-8F46A8725887",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "milford-bucks",
+  "name": "Milford Township",
+  "county": "Bucks",
+  "population": "9928",
+  "pages": [
+   [
+    "https://milfordtownship.org/board-of-supervisors-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://milfordtownship.org/planning-commission/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://milfordtownship.org/park-board-agenda-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://milfordtownship.org/zoning-hearing-board-agenda/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "millcreek-lebanon",
+  "name": "Millcreek Township",
+  "county": "Lebanon",
+  "population": "3949",
+  "pages": [
+   [
+    "https://millcreektwp.org/agendas-minutes-archive-2025/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://millcreektwp.org/agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "milton-northumberland",
+  "name": "Milton Borough",
+  "county": "Northumberland",
+  "population": "7025",
+  "pages": [
+   [
+    "https://www.miltonpa.org/government/council-meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.miltonpa.org/government/council-meetings/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "monessen-westmoreland",
+  "name": "City of Monessen",
+  "county": "Westmoreland",
+  "population": "7625",
+  "pages": [
+   [
+    "https://www.cityofmonessen.com/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "monroe-cumberland",
+  "name": "Monroe Township",
+  "county": "Cumberland",
+  "population": "5892",
+  "pages": [
+   [
+    "https://monroetwp.net/government/board_of_supervisors/index.php",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://monroetwp.net/rec_board_meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetwp.net/government/board_of_supervisors/meeting_minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetwp.net/planning_commission/index.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://monroetwp.net/departments/planning_commission/meeting_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "monroe-snyder",
+  "name": "Monroe Township",
+  "county": "Snyder",
+  "population": "3959",
+  "pages": [
+   [
+    "https://monroetwpsnydercopa.com/meeting-archive/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://monroetwpsnydercopa.com/meeting-documents/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetwpsnydercopa.com/businesszoning/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://monroetwpsnydercopa.com/planning-commission-meeting-archive/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "montoursville-lycoming",
+  "name": "Montoursville Borough",
+  "county": "Lycoming",
+  "population": "4627",
+  "pages": [
+   [
+    "https://montoursvilleborough.org/borough/boards-commissioners/meeting-minutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mount-lebanon-allegheny",
+  "name": "Mt. Lebanon Township",
+  "county": "Allegheny",
+  "population": "33102",
+  "pages": [
+   [
+    "https://mtlebanon.org/about/agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "nanticoke-luzerne",
+  "name": "City of Nanticoke",
+  "county": "Luzerne",
+  "population": "10419",
+  "pages": [
+   [
+    "https://www.nanticokecity.com/agpage",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.nanticokecity.com/planning-zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "narberth-montgomery",
+  "name": "Narberth Borough",
+  "county": "Montgomery",
+  "population": "4295",
+  "pages": [
+   [
+    "https://narberthpa.gov/government/projects/narberth_ave_bridge_reconstruction.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://narberthpa.gov/government/projects/montgomery_avenue_corridor_traffic_calming___safety_action_plan/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "nether-providence-delaware",
+  "name": "Nether Providence Township",
+  "county": "Delaware",
+  "population": "13747",
+  "pages": [
+   [
+    "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://netherprovidence.org/township-boards-committees/environmental-advisory-committee/eac-agenda-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://netherprovidence.org/township-boards-committees/environmental-advisory-committee/bird-town/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-cumberland-cumberland",
+  "name": "New Cumberland Borough",
+  "county": "Cumberland",
+  "population": "7260",
+  "pages": [
+   [
+    "https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newcumberlandborough.com/government/planning-commission-meetings/planning-commission-meetings-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://newcumberlandborough.com/government/planning-commission-meetings/planning-commission-meetings-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newcumberlandborough.com/government/recreation-board-meetings/recreation-board-meeting-agendas/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-freedom-york",
+  "name": "New Freedom Borough",
+  "county": "York",
+  "population": "4525",
+  "pages": [
+   [
+    "https://newfreedomboro.org/documents/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://newfreedomboro.org/meeting-information/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://newfreedomboro.org/2025-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newfreedomboro.org/2026-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-holland-lancaster",
+  "name": "New Holland Borough",
+  "county": "Lancaster",
+  "population": "5409",
+  "pages": [
+   [
+    "https://newhollandborough.org/meetings/minutesagendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-london-chester",
+  "name": "New London Township",
+  "county": "Chester",
+  "population": "5779",
+  "pages": [
+   [
+    "https://newlondontwp.net/meeting-schedule/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-sewickley-beaver",
+  "name": "New Sewickley Township",
+  "county": "Beaver",
+  "population": "7487",
+  "pages": [
+   [
+    "https://newsewickley.com/legislative-center/meeting-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://newsewickley.com/legislative-center/reports-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newsewickley.com/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "newport-luzerne",
+  "name": "Newport Township",
+  "county": "Luzerne",
+  "population": "5454",
+  "pages": [
+   [
+    "https://www.newporttownship.org/agpage",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.newporttownship.org/newport-twp-authority",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.newporttownship.org/zoning-planning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-braddock-allegheny",
+  "name": "North Braddock Borough",
+  "county": "Allegheny",
+  "population": "4847",
+  "pages": [
+   [
+    "https://northbraddockborough.com/notices-base/council-meeting-audio/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-codorus-york",
+  "name": "North Codorus Township",
+  "county": "York",
+  "population": "8911",
+  "pages": [
+   [
+    "https://northcodorustwp.org/board-of-supervisors-3/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://northcodorustwp.org/planning-commission-2/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-cornwall-lebanon",
+  "name": "North Cornwall Township",
+  "county": "Lebanon",
+  "population": "7698",
+  "pages": [
+   [
+    "https://www.nctown.org/boards-commissions/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.nctown.org/boards-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-coventry-chester",
+  "name": "North Coventry Township",
+  "county": "Chester",
+  "population": "7926",
+  "pages": [
+   [
+    "https://northcoventrytownship.com/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://northcoventrytownship.com/meeting-minutes/?cp=2",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-east-erie",
+  "name": "North East Township",
+  "county": "Erie",
+  "population": "6410",
+  "pages": [
+   [
+    "http://www.northeasttwp.org/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.northeasttwp.org/Planning-Zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-franklin-washington",
+  "name": "North Franklin Township",
+  "county": "Washington",
+  "population": "4588",
+  "pages": [
+   [
+    "https://northfranklin.org/2025-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://northfranklin.org/2026-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-lebanon-lebanon",
+  "name": "North Lebanon Township",
+  "county": "Lebanon",
+  "population": "11593",
+  "pages": [
+   [
+    "https://northlebanontwppa.gov/board-of-supervisors-archives/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://northlebanontwppa.gov/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://northlebanontwppa.gov/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://northlebanontwppa.gov/municipal-authority/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://northlebanontwppa.gov/planning-commission-meeting-minutes-archives/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-londonderry-lebanon",
+  "name": "North Londonderry Township",
+  "county": "Lebanon",
+  "population": "8202",
+  "pages": [
+   [
+    "https://www.nlondtwp.com/about/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-sewickley-beaver",
+  "name": "North Sewickley Township",
+  "county": "Beaver",
+  "population": "5593",
+  "pages": [
+   [
+    "https://www.northsewickleytownship.com/copy-of-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ohio-allegheny",
+  "name": "Ohio Township",
+  "county": "Allegheny",
+  "population": "5609",
+  "pages": [
+   [
+    "https://www.ohiotwp.org/index.asp?SEC=501C3BEE-BD1A-4FD9-917F-6DF551A71B1F",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.ohiotwp.org/index.asp?SEC=355225DA-534A-4BEC-BAB4-AB53B5B392DA",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.ohiotwp.org/index.asp?SEC=F5A05E90-A41B-4672-8B6A-7E8E429F211C",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.ohiotwp.org/index.asp?SEC=4D92C053-02C9-4767-8993-BE18F11A0CE2",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.ohiotwp.org/index.asp?SEC=BA7DAE30-5FB0-4CF1-BB6A-5DCB16524564",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "paradise-york",
+  "name": "Paradise Township",
+  "county": "York",
+  "population": "3830",
+  "pages": [
+   [
+    "https://paradisetwpyorkco.com/board-of-supervisors-meeting-agendas-and-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://paradisetwpyorkco.com/planning-commission-meeting-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "peach-bottom-york",
+  "name": "Peach Bottom Township",
+  "county": "York",
+  "population": "4836",
+  "pages": [
+   [
+    "https://www.peachbottomtownship.org/meeting-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.peachbottomtownship.org/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "penn-butler",
+  "name": "Penn Township",
+  "county": "Butler",
+  "population": "5060",
+  "pages": [
+   [
+    "https://penntownship.org/documents/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://penntownship.org/document-category/2026-board-of-supervisorsagenda/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://penntownship.org/document-category/2026-board-of-supervisor-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://penntownship.org/document-category/2025-board-of-supervisor-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://penntownship.org/document-category/2025-planning-commission-meeting-agendas/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "penn-forest-carbon",
+  "name": "Penn Forest Township",
+  "county": "Carbon",
+  "population": "9709",
+  "pages": [
+   [
+    "https://pennforesttownship.org/supervisor-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://pennforesttownship.org/planning-commission-meeting/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "penn-hills-allegheny",
+  "name": "Penn Hills Township",
+  "county": "Allegheny",
+  "population": "42302",
+  "pages": [
+   [
+    "https://pennhillspa.gov/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://pennhillspa.gov/bulletin-board/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "penn-lancaster",
+  "name": "Penn Township",
+  "county": "Lancaster",
+  "population": "8998",
+  "pages": [
+   [
+    "https://penntwplanco.org/agendas-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://penntwplanco.org/agendas-minutes/archive-center/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "penn-westmoreland",
+  "name": "Penn Township",
+  "county": "Westmoreland",
+  "population": "19904",
+  "pages": [
+   [
+    "https://penntwp.org/proposed-zoning-changes/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "plains-luzerne",
+  "name": "Plains Township",
+  "county": "Luzerne",
+  "population": "9936",
+  "pages": [
+   [
+    "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.plainstownship.org/meeting-info/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plainstownship.org/meeting-info/planning-meeting-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plainstownship.org/meeting-info/planning-commission-agenda/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "plumstead-bucks",
+  "name": "Plumstead Township",
+  "county": "Bucks",
+  "population": "12627",
+  "pages": [
+   [
+    "https://www.plumstead.org/bos-minutes.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plumstead.org/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pocono-monroe",
+  "name": "Pocono Township",
+  "county": "Monroe",
+  "population": "10981",
+  "pages": [
+   [
+    "https://www.poconopa.gov/board-of-commissioners",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.poconopa.gov/planning-commission",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.poconopa.gov/civil-service-commission",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.poconopa.gov/environmental-advisory-council",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pocopson-chester",
+  "name": "Pocopson Township",
+  "county": "Chester",
+  "population": "4683",
+  "pages": [
+   [
+    "https://pocopson.org/bos-minutes-agendas/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://pocopson.org/government/planning-commission/meeting-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "providence-lancaster",
+  "name": "Providence Township",
+  "county": "Lancaster",
+  "population": "6932",
+  "pages": [
+   [
+    "https://providencetownship.com/meeting-agendas/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://providencetownship.com/meeting-minutes-2/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://providencetownship.com/agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://providencetownship.com/meeting-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://providencetownship.com/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "punxsutawney-jefferson",
+  "name": "Punxsutawney Borough",
+  "county": "Jefferson",
+  "population": "5904",
+  "pages": [
+   [
+    "https://www.punxsutawneyboro.com/agendas-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ralpho-northumberland",
+  "name": "Ralpho Township",
+  "county": "Northumberland",
+  "population": "4342",
+  "pages": [
+   [
+    "https://www.ralphotownship.org/meeting-minutes/2021-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.ralphotownship.org/meeting-minutes/2026-2030/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "rapho-lancaster",
+  "name": "Rapho Township",
+  "county": "Lancaster",
+  "population": "10822",
+  "pages": [
+   [
+    "https://www.raphotownship.gov/government/board_of_supervisors/agendas_minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.raphotownship.gov/government/agendas_and_minutes/planning_commission.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.raphotownship.gov/government/agendas_and_minutes/board_of_supervisors_work_session_.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.raphotownship.gov/government/agendas_and_minutes/zoning_hearing_board.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.raphotownship.gov/government/agendas_and_minutes/board_of_auditors.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "reading-adams",
+  "name": "Reading Township",
+  "county": "Adams",
+  "population": "5791",
+  "pages": [
+   [
+    "https://readingtownship.net/board-of-supervisors-meeting-agendas-and-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://readingtownship.net/planning-commission-meeting-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "richland-bucks",
+  "name": "Richland Township",
+  "county": "Bucks",
+  "population": "13115",
+  "pages": [
+   [
+    "https://www.richlandtownship.org/bos-minutes.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "richland-cambria",
+  "name": "Richland Township",
+  "county": "Cambria",
+  "population": "12636",
+  "pages": [
+   [
+    "https://www.richlandtwp.com/about/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.richlandtwp.com/about/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.richlandtwp.com/about/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ridgway-elk",
+  "name": "Ridgway Borough",
+  "county": "Elk",
+  "population": "4006",
+  "pages": [
+   [
+    "https://ridgwayborough.com/council-meetings/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ridley-park-delaware",
+  "name": "Ridley Park Borough",
+  "county": "Delaware",
+  "population": "7006",
+  "pages": [
+   [
+    "https://ridleyparkborough.org/ridley-park-government/council-meeting-minutes-2017-present/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ross-monroe",
+  "name": "Ross Township",
+  "county": "Monroe",
+  "population": "5884",
+  "pages": [
+   [
+    "https://rosstwpmcpa.gov/board-of-supervisors",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://rosstwpmcpa.gov/planning-commission",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "salem-luzerne",
+  "name": "Salem Township",
+  "county": "Luzerne",
+  "population": "4253",
+  "pages": [
+   [
+    "https://www.salemtwp.org/agenda-s-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "salem-westmoreland",
+  "name": "Salem Township",
+  "county": "Westmoreland",
+  "population": "6608",
+  "pages": [
+   [
+    "https://salemtownshippa.com/previous-minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://salemtownshippa.com/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "scott-allegheny",
+  "name": "Scott Township",
+  "county": "Allegheny",
+  "population": "17017",
+  "pages": [
+   [
+    "https://scott-twp.com/government/agendas-and-minutes/?meeting_year=2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://scott-twp.com/government/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://scott-twp.com/government/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://scott-twp.com/government/planning-commission/?meeting_year=2025",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "scott-columbia",
+  "name": "Scott Township",
+  "county": "Columbia",
+  "population": "5095",
+  "pages": [
+   [
+    "http://scott-township.com/?page_id=6",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://scott-township.com/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "scottdale-westmoreland",
+  "name": "Scottdale Borough",
+  "county": "Westmoreland",
+  "population": "4329",
+  "pages": [
+   [
+    "https://scottdaleborough.com/documents/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://scottdaleborough.com/documents/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://scottdaleborough.com/documents/resolutions/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "selinsgrove-snyder",
+  "name": "Selinsgrove Borough",
+  "county": "Snyder",
+  "population": "5583",
+  "pages": [
+   [
+    "https://selinsgrove.org/government/borough-council-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sellersville-bucks",
+  "name": "Sellersville Borough",
+  "county": "Bucks",
+  "population": "4244",
+  "pages": [
+   [
+    "https://www.sellersvilleboro.org/council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shamokin-northumberland",
+  "name": "City of Shamokin",
+  "county": "Northumberland",
+  "population": "7316",
+  "pages": [
+   [
+    "http://www.shamokincity.org/council_minutes.htm",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sharon-hill-delaware",
+  "name": "Sharon Hill Borough",
+  "county": "Delaware",
+  "population": "5696",
+  "pages": [
+   [
+    "https://sharonhillboro.com/council-meeting-minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shenandoah-schuylkill",
+  "name": "Shenandoah Borough",
+  "county": "Schuylkill",
+  "population": "4998",
+  "pages": [
+   [
+    "http://shenandoahpa.org/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "shrewsbury-york",
+  "name": "Shrewsbury Township",
+  "county": "York",
+  "population": "6608",
+  "pages": [
+   [
+    "https://shrewsburyborough.org/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "silver-spring-cumberland",
+  "name": "Silver Spring Township",
+  "county": "Cumberland",
+  "population": "14484",
+  "pages": [
+   [
+    "https://www.sstwp.org/government/resolutions/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "slippery-rock-butler",
+  "name": "Slippery Rock Township",
+  "county": "Butler",
+  "population": "5592",
+  "pages": [
+   [
+    "https://srtwp.com/bos-agendas/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://srtwp.com/bos-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://srtwp.com/pc-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://srtwp.com/pc-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://srtwp.com/zhb-agendas/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "smithfield-monroe",
+  "name": "Smithfield Township",
+  "county": "Monroe",
+  "population": "7348",
+  "pages": [
+   [
+    "https://smithfieldtownship.com/boards-and-commissions/environmental-advisory-council-2025/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://smithfieldtownship.com/boards-and-commissions/environmental-advisory-council-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "solebury-bucks",
+  "name": "Solebury Township",
+  "county": "Bucks",
+  "population": "8699",
+  "pages": [
+   [
+    "https://soleburytwp.org/bos-minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://soleburytwp.org/environmental-advisory-council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://soleburytwp.org/planning",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://soleburytwp.org/historical-architectural-review-board",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-hanover-dauphin",
+  "name": "South Hanover Township",
+  "county": "Dauphin",
+  "population": "6503",
+  "pages": [
+   [
+    "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.southhanover.org/government/boards_and_commissions/planning_commission/index.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.southhanover.org/government/boards_and_commissions/public_safety_advisory_board/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/bos_pc_workshops/index.php",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-lebanon-lebanon",
+  "name": "South Lebanon Township",
+  "county": "Lebanon",
+  "population": "9579",
+  "pages": [
+   [
+    "http://twp.south-lebanon.pa.us/1033/Board-of-Supervisors",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "http://twp.south-lebanon.pa.us/1025/Boards-Commissions",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-londonderry-lebanon",
+  "name": "South Londonderry Township",
+  "county": "Lebanon",
+  "population": "7162",
+  "pages": [
+   [
+    "https://www.southlondonderry.org/agendas--minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southlondonderry.org/agendas--minutes2.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southlondonderry.org/agendas--minutes1.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southlondonderry.org/agendas--minutes4.html",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southlondonderry.org/agenda--minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "springfield-delaware",
+  "name": "Springfield Township",
+  "county": "Delaware",
+  "population": "24255",
+  "pages": [
+   [
+    "https://www.springfielddelco.org/meeting-agenda-minutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.springfielddelco.org/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.springfielddelco.org/zoning-hearing-board-meetings/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "springfield-york",
+  "name": "Springfield Township",
+  "county": "York",
+  "population": "5268",
+  "pages": [
+   [
+    "https://springfieldyork.org/meeting-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://springfieldyork.org/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "st-marys-elk",
+  "name": "City of St. Marys",
+  "county": "Elk",
+  "population": "12913",
+  "pages": [
+   [
+    "https://stmaryspa.gov/city-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "steelton-dauphin",
+  "name": "Steelton Borough",
+  "county": "Dauphin",
+  "population": "5960",
+  "pages": [
+   [
+    "http://www.steeltonpa.com/documents/council-agendas-minutes-2026/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.steeltonpa.com/documents/council-agendas-minutes-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "strasburg-lancaster",
+  "name": "Strasburg Township",
+  "county": "Lancaster",
+  "population": "4214",
+  "pages": [
+   [
+    "https://www.strasburgtownship.com/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.strasburgtownship.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.strasburgtownship.com/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "stroud-monroe",
+  "name": "Stroud Township",
+  "county": "Monroe",
+  "population": "19052",
+  "pages": [
+   [
+    "https://www.stroudtownship.org/meeting-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sugarcreek-venango",
+  "name": "Sugarcreek Borough",
+  "county": "Venango",
+  "population": "5238",
+  "pages": [
+   [
+    "https://sugarcreekborough.us/main/council/past-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "summit-butler",
+  "name": "Summit Township",
+  "county": "Butler",
+  "population": "4865",
+  "pages": [
+   [
+    "https://summittwp.org/2025-agenda-%26-minutes-3",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://summittwp.org/2026-agenda-%26-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://summittwp.org/2026-agenda-%26-minutes-1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://summittwp.org/2025-agenda-%26-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://summittwp.org/2025-agenda-%26-minutes-4",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "summit-erie",
+  "name": "Summit Township",
+  "county": "Erie",
+  "population": "6725",
+  "pages": [
+   [
+    "https://summittownship.com/boardofsupervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://summittownship.com/planningcommission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://summittownship.com/meeting-minutes-for-zoning-hearing-board-meetings/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "swatara-dauphin",
+  "name": "Swatara Township",
+  "county": "Dauphin",
+  "population": "23741",
+  "pages": [
+   [
+    "https://swataratwp.com/all-board-of-commissioners-meeting-audios/2026-board-of-commissioners-meeting-agendas/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://swataratwp.com/all-board-of-commissioners-meeting-audios/2025-board-of-commissioners-meeting-agendas/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "swatara-lebanon",
+  "name": "Swatara Township",
+  "county": "Lebanon",
+  "population": "4618",
+  "pages": [
+   [
+    "https://swataratownshiplebanon.org/meetings/2025/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://swataratownshiplebanon.org/meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tarentum-allegheny",
+  "name": "Tarentum Borough",
+  "county": "Allegheny",
+  "population": "4521",
+  "pages": [
+   [
+    "https://tarentumboro.com/resources/meetings/2026-02-10-regular-council-meeting",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://tarentumboro.com/resources/meetings/2025-07-08-regular-council-meeting",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://tarentumboro.com/resources/meetings/2025-03-11-regular-council-meeting",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://tarentumboro.com/resources/meetings/2026-03-10-regular-council-meeting",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://tarentumboro.com/resources/meetings/2026-04-14-regular-council-meeting",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tinicum-bucks",
+  "name": "Tinicum Township",
+  "county": "Bucks",
+  "population": "3985",
+  "pages": [
+   [
+    "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tinicumtownship.org/2025-board-of-supervisors-meetings/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tinicumtownship.org/2026-park-rec-agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tinicumtownship.org/2026-zoning-hearing-board-agendas/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://tinicumtownship.org/lpc-agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tinicum-delaware",
+  "name": "Tinicum Township",
+  "county": "Delaware",
+  "population": "4095",
+  "pages": [
+   [
+    "https://www.tinicumtwpdelco.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tobyhanna-monroe",
+  "name": "Tobyhanna Township",
+  "county": "Monroe",
+  "population": "8531",
+  "pages": [
+   [
+    "https://tobyhannatownshippa.gov/board-of-supervisors-2025/ ",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "towamensing-carbon",
+  "name": "Towamensing Township",
+  "county": "Carbon",
+  "population": "4480",
+  "pages": [
+   [
+    "https://www.towamensingtownship.com/bos-archive-minutes.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.towamensingtownship.com/bos-minutes.html",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tredyffrin-chester",
+  "name": "Tredyffrin Township",
+  "county": "Chester",
+  "population": "29457",
+  "pages": [
+   [
+    "https://www.tredyffrin.gov/Boards-Commissions/Arts-Commission",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "turtle-creek-allegheny",
+  "name": "Turtle Creek Borough",
+  "county": "Allegheny",
+  "population": "5335",
+  "pages": [
+   [
+    "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.turtlecreekborough.us/index.php/government/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tyrone-blair",
+  "name": "Tyrone Borough",
+  "county": "Blair",
+  "population": "5451",
+  "pages": [
+   [
+    "https://tyroneboropa.com/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "union-washington",
+  "name": "Union Township",
+  "county": "Washington",
+  "population": "5749",
+  "pages": [
+   [
+    "https://uniontwp.com/board-of-supervisors-meeting-docs/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "upper-allen-cumberland",
+  "name": "Upper Allen Township",
+  "county": "Cumberland",
+  "population": "18397",
+  "pages": [
+   [
+    "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.uatwp.org/government/agendas___minutes/stormwater_authority.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.uatwp.org/government/agendas___minutes/sewer_advisory_board.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.uatwp.org/government/agendas___minutes/planning_commission.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.uatwp.org/government/agendas___minutes/zoning_hearing_board.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "upper-makefield-bucks",
+  "name": "Upper Makefield Township",
+  "county": "Bucks",
+  "population": "8254",
+  "pages": [
+   [
+    "https://uppermakefield.org/reports/boards-commissions/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://uppermakefield.org/reports/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "upper-pottsgrove-montgomery",
+  "name": "Upper Pottsgrove Township",
+  "county": "Montgomery",
+  "population": "5377",
+  "pages": [
+   [
+    "https://uptownship.org/board-commissions/board-of-commissioners/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://uptownship.org/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://uptownship.org/civil-service-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "vandergrift-westmoreland",
+  "name": "Vandergrift Borough",
+  "county": "Westmoreland",
+  "population": "5140",
+  "pages": [
+   [
+    "https://vandergriftborough.com/2025-agenda.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://vandergriftborough.com/2026-agenda.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://vandergriftborough.com/2025-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://vandergriftborough.com/2026-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "warren-city-warren",
+  "name": "City of Warren",
+  "county": "Warren",
+  "population": "9530",
+  "pages": [
+   [
+    "https://www.cityofwarrenpa.gov/index.asp?SEC=A3CC57C7-87EA-4276-8CA7-7A581E66ECE8&DE=936484EC-3207-4953-95E7-1E82784FE8D1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofwarrenpa.gov/index.asp?SEC=A3CC57C7-87EA-4276-8CA7-7A581E66ECE8&DE=DB0494D6-3AC4-4A79-BE11-2BF2556AD6F5",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "warwick-bucks",
+  "name": "Warwick Township",
+  "county": "Bucks",
+  "population": "14583",
+  "pages": [
+   [
+    "https://warwick-bucks.com/agendas/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "waterford-erie",
+  "name": "Waterford Township",
+  "county": "Erie",
+  "population": "3947",
+  "pages": [
+   [
+    "https://waterfordtownship.net/agenda-2/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://waterfordtownship.net/meeting-minutes/2025-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://waterfordtownship.net/meeting-minutes/meeting_minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-cocalico-lancaster",
+  "name": "West Cocalico Township",
+  "county": "Lancaster",
+  "population": "7308",
+  "pages": [
+   [
+    "https://westcocalicotownship.com/authority-minutes-10-13-26/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westcocalicotownship.com/authority-minutes-9-08-26/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westcocalicotownship.com/authority-minutes-8-11-26/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westcocalicotownship.com/authority-minutes-7-14-26/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westcocalicotownship.com/authority-minutes-6-9-26/",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-hempfield-lancaster",
+  "name": "West Hempfield Township",
+  "county": "Lancaster",
+  "population": "16297",
+  "pages": [
+   [
+    "http://www.westhempfield.org/subpage.php?link=agendas_bos",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "http://www.westhempfield.org/subpage.php?link=minutes_bos",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.westhempfield.org/subpage.php?link=agendas_pc",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.westhempfield.org/subpage.php?link=minutes_pc",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.westhempfield.org/subpage.php?link=agendas_zh",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "westtown-chester",
+  "name": "Westtown Township",
+  "county": "Chester",
+  "population": "10885",
+  "pages": [
+   [
+    "https://westtownpa.org/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "white-deer-union",
+  "name": "White Deer Township",
+  "county": "Union",
+  "population": "4567",
+  "pages": [
+   [
+    "https://whitedeertownship.org/supervisor-minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitedeertownship.org/planning-com-minute",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitedeertownship.org/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "whitehall-allegheny",
+  "name": "Whitehall Borough",
+  "county": "Allegheny",
+  "population": "13938",
+  "pages": [
+   [
+    "https://whitehallboro.gov/agendas-meeting-minutes/recreation/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitehallboro.gov/agendas-meeting-minutes/zhb/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitehallboro.gov/agendas-meeting-minutes/planning-commission/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitehallboro.gov/agendas-meeting-minutes/council/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://whitehallboro.gov/agendas-meeting-minutes/parks-committee/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wright-luzerne",
+  "name": "Wright Township",
+  "county": "Luzerne",
+  "population": "5670",
+  "pages": [
+   [
+    "https://wrighttownship.org/meeting-dates",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "yeadon-delaware",
+  "name": "Yeadon Borough",
+  "county": "Delaware",
+  "population": "11496",
+  "pages": [
+   [
+    "https://yeadonborough.com/government/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://yeadonborough.com/borough-council-legislative-meeting-thursday-november-19-at-700-pm/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ }
+]
