@@ -1,0 +1,17 @@
+{
+ "agenda_12032026-119": {
+  "board": "City Council",
+  "chars": 2306,
+  "collected_at": "2026-12-04T02:24:27+00:00",
+  "county": "Luzerne",
+  "doc_id": "agenda_12032026-119",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "City of Wilkes-Barre",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "12/3/26 Combined Session",
+  "url": "https://www.wilkes-barre.city/AgendaCenter/ViewFile/Agenda/_12032026-119"
+ }
+}
