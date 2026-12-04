@@ -1,1 +1,17 @@
-{}
+{
+ "agenda_03122026-19": {
+  "board": "Planning Commission",
+  "chars": 502,
+  "collected_at": "2026-12-04T05:49:48+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_03122026-19",
+  "kind": "agenda",
+  "meeting_date": "2026-03-12",
+  "municipality": "Aldan Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Regular Meeting Agenda",
+  "url": "https://www.aldanpa.gov/AgendaCenter/ViewFile/Agenda/_03122026-19"
+ }
+}
