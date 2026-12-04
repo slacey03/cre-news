@@ -33,7 +33,7 @@ MUNICIPALITIES = [
     # Berks County (Nov 2026)
     {"key": "boyertown-berks", "name": "Boyertown Borough", "county": "Berks", "base": "https://www.boyertownborough.org"},
     {"key": "marion-berks", "name": "Marion Township", "county": "Berks", "base": "https://www.mariontwpberks.com"},
-    {"key": "muhlenberg-berks", "name": "Muhlenberg Township", "county": "Berks", "base": "https://www.muhlenbergtwp.com"},
+    # Muhlenberg (Berks) moved its agendas to CivicClerk: collected by civicclerk.py
     {"key": "south-heidelberg-berks", "name": "South Heidelberg Township", "county": "Berks", "base": "https://www.shtwp.org"},
     {"key": "womelsdorf-berks", "name": "Womelsdorf Borough", "county": "Berks", "base": "https://www.womelsdorfborough.org"},
     {"key": "wyomissing-berks", "name": "Wyomissing Borough", "county": "Berks", "base": "https://wyomissingboro.org"},
