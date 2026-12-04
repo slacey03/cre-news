@@ -181,6 +181,7 @@ def collect_batches(conn, client):
                         where id=%s""", (tin, tout, cost, b["id"])); conn.commit()
         print(f"\nBATCH {b['id']} DONE: {ok}/{len(ids)} documents, {nproj} project records, "
               f"{tin} in + {tout} out tokens = ${cost:.2f} (batch pricing)")
+    conn.commit()   # never sit "idle in transaction" while waiting: it blocks table changes elsewhere
     return running
 
 
@@ -200,6 +201,7 @@ def run_batch(conn, client, limit):
         print("No pending documents to submit.")
     deadline = time.time() + int(os.environ.get("WAIT_MIN", "50")) * 60
     while collect_batches(conn, client) and time.time() < deadline:
+        conn.commit()
         time.sleep(60)
 
 
