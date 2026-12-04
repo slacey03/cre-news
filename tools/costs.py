@@ -15,6 +15,6 @@ for m, n, cost, tin, tout, first in rows:
 conn.execute("set statement_timeout = '5min'")
 size = conn.execute("""select pg_size_pretty(pg_database_size(current_database())), pg_database_size(current_database()),
                               pg_size_pretty(pg_total_relation_size('documents'))""").fetchone()
-print(f"DATABASE size={size[0]} documents_table={size[2]} (free plan limit 500 MB; Pro includes 8 GB)")
+print(f"DATABASE size={size[0]} documents_table={size[2]} (Pro plan: 8 GB included)")
 docs = conn.execute("select count(*), count(extracted_at) from documents").fetchone()
 print(f"DOCUMENTS total={docs[0]} read={docs[1]}")
