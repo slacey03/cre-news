@@ -1,0 +1,1028 @@
+ 
+ 
+ 
+ 
+ 
+ ENVIRONMENTAL HEALTH & SAFETY PLAN 
+FOR 
+15 SOUTH BACTON HILL ROAD  
+UNIVERSAL PARCEL ID (UPI) #s 42-3-130.1 & 42-3-130.2 
+EAST WHITELAND TOWNSHIP  
+AND 
+215 VALLEY CREEK BOULEVARD 
+UPI # 41-3-4 
+WEST WHITELAND TOWNSHIP 
+CHESTER COUNTY, PENNSYLVANIA 
+ 
+ 
+Prepared for: 
+ 
+Sentinel Green Fig, LLC  
+505 Fifth Avenue, 27th Floor 
+New York, NY 10017 
+ 
+ 
+ 
+ 
+ 
+Prepared by: 
+ 
+EcolSciences, Inc. 
+75 Fleetwood Drive, Suite 250 
+Rockaway, New Jersey 07866 
+(973) 366-9500 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+July 10, 2026 
+Rev. D 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+2 
+TABLE OF CONTENTS 
+Page 
+1.0 SCOPE & BACKGROUND ................................................................................................3 
+1.1 Site Background ........................................................................................................3 
+1.2 Remediation Summary .............................................................................................5 
+1.3  Status of Implementation .......................................................................................7 
+1.4  Institutional Controls Review ...............................................................................10 
+2.0 PROJECT PERSONNEL...................................................................................................12 
+2.1 Commitment to Safety Statement ...........................................................................12 
+2.2  Primary Roles and Responsibilities ......................................................................12 
+2.3 Sub-Contractor Roles and Responsibilities ............................................................12 
+2.4 Qualifications ..........................................................................................................12 
+3. HAZARDS .........................................................................................................................14 
+3.1 Identification of Onsite Environmental Hazards ....................................................14 
+3.2 Site Hazards ............................................................................................................14 
+3.3 Chemical Hazards ...................................................................................................15 
+3.4 Exposure Limits & Monitoring Procedures ............................................................17 
+3.5 Contractor Materials Storage and Bulk Fuel Storage Areas ...................................18 
+4. TASKS ...............................................................................................................................20 
+4.1 Grading and Soil Movement Activities ..................................................................20 
+4.2 Utility Installations .................................................................................................20 
+4.3 Foundation Installations ..........................................................................................20 
+5.0 CONTROLS, TRAINING REQUIREMENTS, & Notifications ......................................22 
+5.1 Zones .......................................................................................................................22 
+5.2 Communications .....................................................................................................22 
+5.3 Training Requirements for Onsite Workers ...........................................................22 
+5.4 Medical Surveillance ..............................................................................................22 
+5.5 Incident Reporting and Analysis ............................................................................23 
+5.6 Safety Meetings and Job Briefings .........................................................................23 
+5.7 EHASP Review/Disclosure of Contamination .......................................................23 
+6.0 PERSONAL PROTECTIVE EQUIPMENT (PPE) ...........................................................24 
+6.1 Recommended Levels of Protection: ......................................................................24 
+6.2 General Environmental Safety Procedures: ............................................................24 
+7. EMERGENCY INFORMATION ......................................................................................26 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+3 
+1.0 SCOPE & BACKGROUND 
+ This Environmental Health and Safety Plan (EHASP) has been prepared to manage potential 
+environmental health and safety concerns during earthwork and excavation conducted within the a 
+portion of the former Foote Mineral Superfund Site (the ‘Site’) located at 15 South Bacton Hill Road 
+identified as UPI numbers 42-3-130.1 and 42-3-130.2 in the Township of East Whiteland and UPI 
+number 41-3-4 in the Township of West Whiteland, Chester County, Pennsylvania. Another parcel 
+that is part of the Foote Mineral Superfund Site, UPI number 42-3-130, is not part of the 
+redevelopment activities, will not be disturbed, and is not discussed herein.  This EHASP is 
+limited to managing potential environmental contamination concerns associated with 
+redevelopment of the Site and does not address general construction health and safety (i.e. 
+equipment operation, etc.) that would otherwise be associated with normal construction/earth 
+working activities.  It is the responsibility of Sentinel Green Fig, LLC and their contractors to 
+comply with all appropriate and applicable Health and Safety Plans, procedures, and associated 
+monitoring and to comply with safe work practices in accordance with 29 CFR 1926.  This 
+EHASP is intended to educate onsite personnel as to the site-specific safety procedures related solely 
+to environmental hazards stemming from potential hazardous substances that may be encountered.  
+This EHASP has been specifically prepared with regard to the upcoming redevelopment of parcels 
+42-3-130.1, 42-3-130.2, and 41-3-4 including the oversight of potential excavation and 
+consolidation of contaminated soil during cutting and grading activities in accordance with 
+EcolSciences’ Soils Management Plan for the Site. 
+  
+ The following subsections present the Site background and remedial summary, and are taken 
+directly from the USEPA’s  Third Five Year Review (2024).  The Record of Decision (ROD) 
+and Third Five year Review are also presented as attachments to the Soils Management Plan 
+(SMP).   
+ 
+1.1 Site Background  
+ From 1941 to 1991, the Foote Mineral Company, the Cyprus Foote Mineral Company and 
+the U.S. Department of Defense operated at the Frazer Facility at the Site. During operations, the Site 
+included a large chemical processing area once occupied by over 50 buildings, three settling ponds, 
+and two former limestone quarries. Operations at the facility included crushing and sizing minerals 
+and alloys, manufacturing lithium chemicals in both solid and liquid forms, and processing lithium 
+metals. These operations generated large amounts of waste, which was disposed of in several 
+locations on the Property, including the two former limestone quarries, the three settling ponds, a 
+burn pit in the southwest portion of the Property, and an unlined pond on the northwest portion of the 
+Property. Additionally, six discrete areas containing soil contaminated with low-level radiation were 
+identified during Remedial Investigation (RI); this contamination was believed to be the residual dust 
+from mineral ores processed at the Site. The North Quarry received construction and demolition 
+debris, wastewater, and some municipal wastes. The South Quarry received spent mineral waste 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+4 
+slurries and process waters. The settling ponds were used to remove magnetic iron from lepidolite 
+ore, resulting in residual lithium contamination. The burn pit was used to burn pyrophoric wastes 
+including diethyl ether, n-hexane, n-pentene, benzene, tetrahydrofuran, and methanol. The unlined 
+pond was utilized to wash production equipment. All these areas were subsequently backfilled 
+following waste disposal activities. Facility operations and waste disposal practices contaminated 
+soil and groundwater. The western part of the property was historically used for farming. The EPA 
+determined this farming area was not impacted based on the analytical soil sample results collected 
+during the RI. 
+ 
+ After ceasing operations in 1991, the Site owner at the time, Cyprus Foote Mineral Company, 
+arranged for the removal of equipment and for demolition of remaining buildings down to their 
+foundations. In 1998, Frazer Exton Development, LP (FED) purchased the original Property (Parcel 
+42-3-130) and assumed responsibility for cleaning up the Site. FED also installed a single cap over 
+both the North Quarry and South Quarry as part of cleanup activities. In December 2016, Whiteland 
+Holdings, LP (WH), the holder of the first mortgage on the Property, foreclosed and acquired the 
+Property from FED. In a deed recorded on August 15, 2019, WH sold parcel 42-3-130.2 to Green Fig 
+Land LLC, and on January 31, 2022, WH sold parcel 42-3-130 to Green Fig 11.33 LLC. T he 42-3-
+130 and 42-3-130.2 parcel owner had, on several occasions, permitted a local electric company to use 
+some uncapped areas of the Site as a laydown space to store lumber. The area is not in constant use. 
+The current 42-3-130 and 42-3-130.2 parcel owner intends to redevelop parcel 42-3-130.2 as the 
+location for a data farm facility. In 2024, construction activities for the data farm facility were initiated 
+on parcel 42-3-130.2. 
+ 
+ Groundwater in the Chester Valley flows primarily through fractures in the bedrock and 
+can be observed beginning between approximately 45 and 60 below ground surface (bgs). These 
+fractures may be oriented in many directions so that flow direction in specific locations is variable. 
+The predominant orientation of the fractures is east-northeast in the area of the Site, and local 
+groundwater generally flows west to east through the Ledger dolomite. Contaminants that migrated 
+from Site-related sources follow this groundwater path, resulting in a long and narrow groundwater 
+plume. Contamination concentrations are evaluated from groundwater monitoring wells in the 
+shallow and deep aquifers in bedrock. Off-Property, downgradient monitoring wells are nested to 
+draw from shallow depths ranging from 80 to 126 feet bgs, intermediate depths ranging from 115 
+to 225 feet bgs, and deep wells ranging from 240 to 303 feet bgs. The area overlying the plume 
+and surrounding the Site are a mix of commercial and residential developed properties that are 
+supplied by public water. Impacted residential wells were abandoned when properties were 
+connected to public water in 2004. Groundwater also discharges to surface water at locations along 
+West Valley Creek and East Valley Creek. Both West and East Valley Creek were sampled during 
+the RI and it was determined that West Valley Creek was not impacted by Site-related 
+contamination but East Valley Creek was impacted. West Valley Creek flows east to west, is 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+5 
+located near the western border of the Property, and it receives surface drainage from the Property. 
+East Valley Creek is located to the north and east of the Site. Some of the groundwater, and its 
+associated contamination, that flows under the Site eventually discharges to a section of East 
+Valley Creek near Mill Lane. 
+ 
+1.2 Remediation Summary 
+ At a routine Site inspection in 1969, Pennsylvania Department of Environmental Resources 
+(PADER), the predecessor to PADEP, discovered that the facility was discharging wastewater into the 
+South Quarry. The state then required monitoring of groundwater at the Site and nearby residential 
+wells. After PADER conducted multiple investigations confirming the presence of lithium and other 
+contaminants in groundwater at the Site, the state requested the EPA’s assistance. The EPA completed 
+an initial Site investigation in November 1988 and confirmed lithium contamination in groundwater. 
+ 
+ From 1996 through 2006, a RI was conducted in several phases and confirmed the presence 
+of additional Site-related soil and groundwater contamination. The EPA determined actual or 
+threatened releases of hazardous substances from the Site, if not addressed, may present an imminent 
+and substantial endangerment to public health via ingestion of groundwater or via direct contact with 
+soil.  
+ 
+ The final RI concluded in 2006 and showed on-Site disposal areas of waste and soil 
+contamination, discrete areas of soil contaminated with low-level radiation believed to be the residual 
+dust from certain mineral ores, and a plume of groundwater contaminated with lithium, chromium, 
+boron, and bromate extending from the Site to the east. The media of concern evaluated in the human 
+health risk assessment were soil, surface water, groundwater, and sediments. The assessment 
+estimated risks based on hypothetical exposure groups that could be exposed to Site contaminants via 
+direct contact with soils and/or ingestion of groundwater, including future on-Site workers, future on-
+Site child residents, future on-Site adult residents, and occasional trespassers. 
+ Low levels of Site-related contaminants were also found in the downgradient surface water of 
+East Valley Creek, believed to be a result of groundwater discharges to the creek. An ecological risk 
+assessment showed elevated levels of lithium and boron in East Valley Creek and subtle alterations 
+of fish tissue and differences in fish communities, which appeared to be correlated with contaminant 
+levels. This finding supported the decision to remediate the contaminant source, thereby eliminating 
+further contamination of the groundwater and ultimately reducing contaminant discharge into surface 
+water. 
+ 
+ After discovery of contamination in 1969 and the EPA’s initial 1988 investigation, the EPA 
+entered an Administrative Order on Consent (AOC) in June 1990 with Cyprus Foote Mineral 
+Company, a PRP for the Site, to conduct an extensive groundwater survey of the area, provide an 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+6 
+alternate drinking water source to affected residents and conduct a five-year-long monitoring program 
+to ensure the continued safety of private drinking water supplies. The EPA added the Site to the 
+National Priorities List (NPL) in October 1992. 
+ In 1996, the EPA entered another AOC with Cyprus Foote Mineral Company to conduct the 
+Site’s RI and feasibility study (FS). The Site’s RI began in 1996 and expanded in scope in 2001 to 
+accommodate the discovery of a new chemical contaminant, bromate, in downgradient groundwater. 
+Drinking water wells that had previously demonstrated acceptable levels of lithium were found to 
+have unacceptable levels of bromate. Local groundwater flow directions suggested that the Site was 
+the most likely source of the contaminant. The EPA expanded its investigation of the Site and, with 
+the highest concentrations found at the Site and no other apparent sources, bromate was determined 
+to be a Site-related contaminant. 
+ 
+ In 2002, the EPA and the Property owner at that time, FED, signed another AOC requiring 
+alternate water supply provision and installation of a waterline extension to connect impacted 
+residences along Swedesford Road to public water. The Removal Order also required the sampling of 
+six additional residential wells located further downgradient of the Site and the provision of bottled 
+water to any residence whose well was found to have unacceptable levels of Site-related 
+contaminants. In addition to the eight residences originally designated in the Removal Order, FED 
+connected two more to public water after finding they had unacceptable concentrations of Site-related 
+contaminants. All impacted, and potentially impacted, downgradient residential wells were 
+abandoned when public water was furnished. FED completed the waterline in 2004. 
+ The EPA documented the Selected Remedy in the 2006 ROD. Under the 2006 ROD, the 
+remedial action objectives (RAOs) are as follows: 
+ 
+• Reduce or eliminate risk posed by direct human contact with the waste 
+materials in the quarries and contaminated soils present at the Site. 
+• Reduce or eliminate the potential for direct human or ecological exposure to 
+radiologically contaminated soils. 
+• Minimize the potential human and ecological exposure to contaminated groundwater. 
+• Reduce the contamination leaching into the groundwater to allow contaminated 
+groundwater in the downgradient plume area to be returned to beneficial use. 
+• Comply with applicable or relevant and appropriate requirements (ARARs). 
+ The Selected Remedy addresses the threats from exposure to the waste materials and 
+contaminants in on-Site soils and in downgradient groundwater. The major components of the 
+Selected Remedy in the 2006 ROD include: 
+ 
+• Excavation and off-Site disposal of radiation-contaminated soils at an 
+appropriately permitted facility. 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+7 
+• In-situ soil stabilization of the process tailing wastes in the South Quarry. 
+• Excavation and consolidation of contaminated soils, waste materials and debris 
+into the North Quarry and South Quarry to prevent direct contact threats. 
+• Capping of the North Quarry and South Quarry to contain and reduce 
+contaminant migration from the waste in the quarries to the groundwater. 
+• Long-term monitoring of the groundwater to determine if the above source 
+control measures are effective in reducing contaminant concentrations in 
+groundwater to drinking water standards. 
+• Removal of LNAPL from groundwater in MW-2 to prevent its migration into the 
+groundwater. 
+• Institutional controls (ICs) to prevent residential use of impacted 
+groundwater, to prevent residential use of the capped quarry areas and to 
+preserve the integrity of the remedy. 
+ During field activities conducted after the 2006 ROD, it was determined that the volume of 
+debris, waste materials, and soil would exceed the available capacity in the two quarries. As a result, 
+the EPA issued an Explanation of Significant Differences (ESD) in April 2008 to modify the 2006 
+ROD, authorizing three changes: 
+• Expansion of the horizontal extent of capping outside the current limits of the 
+quarries and increasing the elevation above surrounding grade for the final 
+capped area. 
+• Use of less stringent numerical soil cleanup standards for antimony, 
+arsenic, lithium and thallium. 
+• Use of low-permeability barriers, consisting of a single layer geomembrane, to be 
+installed horizontally at depths of 15 feet or greater below the final ground surface 
+in some of the areas of soil contamination. These barriers would minimize 
+downward migration of any residual contamination at depth. 
+ 
+ Consolidation and capping of the wastes aimed to minimize the sources of contamination 
+that pose a direct contact threat or that can migrate to the underlying groundwater. Groundwater 
+cleanup goals were based on Safe Drinking Water Act maximum contaminant levels (MCLs), 
+maximum contaminant level goals (MCLGs), and human health risk-based standards (RBR) in the 
+absence of an MCL. Soil cleanup aimed to allow the future residential use of uncapped parts of the 
+Site. Soil cleanup goals were generated by modeling assumptions and alternate soil cleanup goals 
+were developed using actual leaching tests. Ultimately, the depths of contaminated soils were 
+found to be less than 15 feet in most areas, so the change to use low-permeability barriers over 
+soil contamination at depths of 15 feet or greater selected in the 2008 ESD was not implemented. 
+  
+1.3  Status of Implementation 
+ In July 2008, the EPA entered into a Consent Decree with FED for the remedial design and 
+implementation of the remedial action at the Site. Per the Consent Decree, FED continues to be 
+responsible for long-term operation and maintenance (O&M) activities at the Site. 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+8 
+ 
+ FED excavated all soils with above-background radiation levels and disposed of them at an 
+appropriately permitted disposal facility in accordance with the Multi-Agency Radiation Survey and 
+Site Investigation Manual (MARSSIM) decommissioning methodology. A surface radiation survey 
+determined that the ambient background level was 12.2 microroentgens per hour (µR/hour). 
+ FED excavated and consolidated demolished building foundations and contaminated soils 
+into the North Quarry. Prior to consolidation, the North Quarry was prepared to accept the 
+consolidated materials with a 30-foot layer of clean soil backfill in the bottom of the North Quarry to 
+minimize the potential for contact with the underlying groundwater and contaminant migration from 
+the consolidated wastes. FED excavated soils to cleanup criteria specified in the 2006 ROD and as 
+modified by the ESD. All identified contaminated areas were excavated and sampled to confirm they 
+achieved the cleanup criteria, with the final sample analyses submitted to the EPA for approval. 
+During excavation, some areas overlapped and were combined. Ultimately, the EPA approved the 
+excavation and consolidation of 36 individual and combined areas into the quarries in a letter dated 
+September 28, 2010. 
+ 
+ In the South Quarry, FED stabilized the previously disposed slurry waste materials with a 
+cement slag reagent to reduce permeability and prevent leaching to the groundwater. The average 
+permeability of the waste mass after treatment was calculated at 1.5 x 10-7 centimeters per second, 
+almost seven times lower than the requirement in the 2006 ROD, and two orders of magnitude lower 
+than the untreated waste. The EPA approved the final Remedial Action Report detailing the 
+implementation of the in-situ stabilization process and certifying the area treated and the final 
+permeability in a letter dated May 10, 2010. 
+  
+ Following stabilization and consolidation, the quarry area was graded and covered with an 
+engineered impermeable cap and a vegetated topsoil layer. Capping prevents direct contact with waste 
+materials and minimizes or eliminates infiltration of water into and through the waste. The design of 
+the cap system included drainage and discharge features to address increased runoff and to avoid 
+erosion issues and adverse impacts to adjacent properties. Construction of the cap finished in October 
+2010. 
+ The remedy includes long-term monitoring of inorganic contaminants in the downgradient 
+groundwater plume, in accordance with the July 2008 Groundwater Monitoring Plan (GMP), to 
+determine if the source control measures are effective in reducing contaminant concentrations to 
+drinking water standards. The 2008 GMP selected six existing on-Site monitoring wells for continued 
+monitoring of inorganics, as well as monitoring of VOCs in one well: MW-22. Although unacceptable 
+concentrations of organics were detected in groundwater at MW-2 during the RI, the 2008 GMP only 
+selected LNAPL measurement, not groundwater sampling for VOCs, at this well. Despite organics 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+9 
+monitoring being excluded from the 2008 GMP outside of MW-22, monitoring results for VOCs will 
+be used to determine the potential for vapor intrusion impacts on any proposed future buildings that 
+may be planned for construction above the contaminated groundwater plume. 
+ 
+ In 2010, in accordance with the 2008 GMP, 10 more groundwater monitoring wells were 
+installed at varying depths in four locations, designated GMZ-1 through GMZ-4, to the east-northeast 
+(downgradient) of the source areas. These downgradient wells are monitored for inorganics. Four 
+surface water locations upgradient and downgradient of likely groundwater discharge points on East 
+Valley Creek are also sampled to determine downgradient surface water quality. The 2008 GMP 
+required quarterly sampling of these groundwater monitoring wells and surface water locations for 
+the first two years of operation, followed by semi-annual sampling in subsequent years. Sampling of 
+the wells and surface water for the long-term monitoring program began in December 2010, in 
+accordance with the 2008 GMP, and took place quarterly through March 2012. Due to financial 
+constraints, FED discontinued groundwater and surface water sampling after the March 2012 event. 
+At the EPA’s direction, FED resumed quarterly groundwater and surface water monitoring September 
+2013 through December 2016, missing only the third quarter in 2014. FED submitted a request to the 
+EPA for a reduction in monitoring from quarterly to semi-annual in 2015, and semi-annual monitoring 
+began in 2017 and continued through 2019. In 2020, only one sampling event was conducted in 
+March 2020, but FED submitted another request to the EPA to reduce monitoring from semi-annual 
+to annual, and annual sampling officially began in 2021. Monitoring did not occur in 2022, therefore 
+FED conducted semi-annual monitoring in May 2023 and November 2023 to account for the missed 
+2022 annual monitoring event. FED submitted summary reports for each monitoring event. 
+ 
+ Five sampling events took place during the current FYR period: October 2019, March 2020, 
+November 2021, May 2023, and November 2023. All the impacted, and potentially impacted, 
+downgradient residential wells were abandoned when public water was furnished. Site contaminants 
+of concern, primarily lithium and boron, continue to exceed risk-based screening levels in on-Property 
+and downgradient monitoring wells. Groundwater and surface water sampling is ongoing, and the 
+most recent data are discussed in more detail in the Data Review section of this report. 
+ 
+ The 2006 ROD also required the removal of the LNAPL in MW-2 with a passive recovery 
+device or oil-absorbent boom placed in the well. However, no LNAPL was observed in MW-2 
+during the remedial action and long-term monitoring; it is likely that the source of the LNAPL was 
+removed during the extensive excavations in the area surrounding the well. The 2008 GMP 
+required initial quarterly monitoring of MW-2 for two years, but the well has only been gauged 
+for the presence of LNAPL thickness during all long-term monitoring events. Conducting VOC 
+monitoring within MW-2 is recommended to determine if VOCs are still present within this well.  
+(EcolSciences Note: recent sampling in March 2026 consultation with the USEPA conducted by 
+the property owner confirmed that VOCs are present in MW-22, but not in any of the other 8 wells 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+10 
+on Site, including MW-2, and no LNAPL was identified in any wells).  
+ 
+1.4  Institutional Controls Review 
+ The 2006 ROD required ICs to prevent residential use of impacted groundwater, prevent 
+residential use of the capped quarry area, notify current and future owners of the Property about the 
+affected groundwater, soil contamination and Quarry fill left at the conclusions of the remedial 
+actions, and to preserve the integrity of the remedy. 
+ In 2006, EPA provided the Chester County Health Department with a groundwater plume map 
+that identified the extent of contamination at that time. The Health Department defined this area as a 
+Groundwater Management Zone in accordance with Chapter 500, Section 501 of the Chester County 
+Health Department Rules and Regulations, Water Well Construction, Monitoring Wells, and 
+Individual Semi-Public and Public Water Supplies and Geothermal Boreholes. The Groundwater 
+Management Zone requires groundwater testing and restricts the installation of new wells in the area 
+of groundwater contamination. Regular follow-up with the Health Department with respect to the 
+extent of contamination (area of the plume) is recommended in order to update the extent of 
+Groundwater Management Zone. 
+ 
+ In 2017, WH, the Property owner at the time, filed an Environmental Covenant related to 
+parcel 42-3-130, the parcel that contains the capped quarry area (2017 Environmental Covenant). The 
+2017 Environmental Covenant prohibits residential development on the quarry area, prohibits any 
+installation, construction or other alterations to the quarry area without prior the EPA’s approval, 
+prohibits any excavation or invasive activities in the quarry area that could compromise the integrity 
+of the cap, and prohibits any damage or disruption to the vegetative cover over the quarry cap. 
+Subsequently, in 2019, WH subdivided the Property into three separate parcels: 42-3-130, 42-3-
+130.1, and 42-3-130.2. Because WH recorded the 2017 Environmental Covenant only with respect 
+to parcel 42-3-130, there are no ICs currently in place to restrict land use on the other two parcels on 
+the Property, parcels 42-3-130.1 and 42-3-130.2. Additional ICs are necessary for these two parcels. 
+At this time, the Property in its entirety is zoned as commercial, however, an IC to restrict land-use 
+of the uncapped parcels is needed to ensure residential development does not occur on the Property 
+without additional soil contaminant characterization and/or risk evaluations being taken. 
+Additionally, an IC is needed in order to ensure protection of the Selected Remedy, as there are Site-
+related monitoring wells present on both of these parcels. 
+ 
+ Soil cleanup goals for the Site were intended to support residential land use for uncapped areas 
+outside the quarry area. However, this FYR performed a screening-level risk review and found that 
+the cleanup goals used are not protective of either residential (specifically, a child resident) or 
+commercial/industrial use in which a composite worker is present. Additional assessment, such as soil 
+sampling, of the potential risk posed by residual soil contamination is needed prior to approval of any 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+11 
+on-Site development supporting commercial/industrial use in which composite workers are present 
+or residential use.  The composite worker scenario is a long-term receptor exposed during the 
+workday who is a full-time employee working on-site and spends most of the workday conducting 
+maintenance activities outdoors. The activities for this receptor (e.g., moderate digging, landscaping) 
+typically involve on-site exposure to surface soils (https://www.epa.gov/risk/regional-screening-
+levels-rsls-users-guide#compositeworker).  (EcolSciences note: Neither residential use or 
+composite worker scenarios are proposed).  
+ 
+ During the RI, all Site-related wells were sampled for VOCs and MW-2 and MW-22 were the 
+only wells with VOC exceedances. MW-22, located in a central area of the Site, is the only well that 
+has been consistently sampled for VOCs since the long-term monitoring plan has been implemented 
+at the Site. Since no other wells besides MW-22 have been sampled for VOCs since the RI, the extent 
+of VOC contamination is currently unknown. Because of this, the potential for vapor intrusion cannot 
+be ruled out, and VOC sampling of all Site-related wells should be performed prior to any construction 
+of enclosed buildings. At a minimum, the 2008 GMP should be updated to include additional VOC 
+sampling in groundwater to delineate the extent of VOC contamination. Alternatively, or in addition, 
+an IC requiring a vapor barrier in any new on-Site buildings could be evaluated (EcolSciences note: 
+Vapor Mitigation Systems are being installed beneath each building). 
+ 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+12 
+2.0 PROJECT PERSONNEL 
+  
+2.1 Commitment to Safety Statement 
+EcolSciences, Inc. is committed to identifying and mitigating environmental site risks during 
+field activities. This EHASP is intended to educate onsite personnel as to the site-specific safety 
+procedures related to the earthwork activities associated with the Site.   
+ 
+2.2  Primary Roles and Responsibilities 
+ 
+• Peter A. Hansen, Principal-in-Charge, Office: 973-366-9500: Mr. Hansen is 
+responsible for overall project supervision, client coordination, and regulatory 
+oversight. 
+ 
+• David Loeffler, Senior Vice President, Office: 973-366-9500: Mr. Loeffler is 
+responsible for coordination with the client, preparation of documents and 
+coordination with the USEPA.  Mr. Loeffler is the primary point of contact for 
+environmentally related concerns. 
+ 
+• Dean Zandomenega, Environmental Health and Safety Officer (EHSO), Office: 
+973-366-9500; or other EcolSciences staff: Mr. Zandomenega is an EcolSciences 
+Environmental Health and Safety Officer (EHSO) and is capable of recognizing and 
+evaluating potential exposure to hazardous substances or other unsafe conditions.  
+Mr. Zandomenega is responsible for monitoring for and recognizing potential 
+environmental hazards during earthwork related activities.  Additional EcolSciences 
+employees may function as the Environmental Health and Safety Officer in the 
+project, whom are similarly qualified. 
+ 
+• Mr. Alan Frastai, Sentinel Green Fig, LLC: Mr. Frastai is the primary point of 
+contact for EcolSciences to receive communication regarding potential environmental 
+concerns. 
+ 
+2.3 Sub-Contractor Roles and Responsibilities 
+ Sub-contractors hired by EcolSciences’ and the Client are responsible for following all safety 
+and environmental requirements outlined in this EHASP as well as their own Health and Safety Plan 
+(HASP). 
+   
+2.4 Qualifications 
+ Soils at the Site have been previously remediated.  Although not anticipated, it is possible 
+that potentially contaminated materials may be identified during earthwork activities.  Protocols for 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+13 
+addressing potential contamination are discussed in the June 2026 Soils Management Plan prepared 
+by EcolSciences, Inc.  The training requirements are as follows: 
+   
+• Environmental Monitoring and Supervision – Occupational Safety and Health 
+Administration (OSHA) 40-hour Hazardous Waste Operations and Emergency 
+Response (HAZWOPER) Certified Personnel with the additional 8-hour Supervisor 
+training should oversee and monitor all work within any areas containing 
+contaminated soil.   
+ 
+• General Earthwork Personnel – General earthwork personnel working within 
+contaminated areas where conditions are well understood by the supervisory 
+personnel and no exceedances of OSHA Permissible Exposure Limits (PELs) are 
+anticipated and conditions are being monitored are required to receive OSHA 10-hour 
+and/or 30-hour construction training.   
+ 
+• Contaminated Materials Management – If contaminated materials are encountered 
+during earthwork activities and the potential exists for OSHA PEL exceedances, the 
+earthwork should be completed by 40-hour HAZWOPER Certified Personnel.  
+ 
+ 
+ 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+14 
+ 
+3. HAZARDS 
+ Hazards are classified into five major categories: A) physical, B) chemical, C) stress, D) 
+biological, and E) radiation.   
+ 
+A) Physical hazards include close proximity to unsafe buildings and/or structures, motor vehicle and 
+heavy equipment, hand and power tools, electric hazards (i.e. overhead wires, underground utilities) 
+and falls (i.e. slip, trip and fall in open trenches). 
+ 
+B) Chemical hazards include accidental exposure to a hazardous chemical through any route of entry 
+including dermal, ingestion, and inhalation. 
+ 
+C) Stress hazards include heat stress and cold stress. 
+ 
+D) Biological hazards include animals, insects and contact with irritant plants. 
+ 
+E) Radiation hazards include exposure to different sources of  radiation. 
+ 
+3.1 Identification of Onsite Environmental Hazards 
+ 
+Chemical Hazards: 
+ 
+Chemical Types: Solids    X     Liquid   X    Sludge       Vapor   X    
+ 
+Chemical Characteristics:  Volatile X (potential)  Ignitable      Toxic  X (potential)  
+     Corrosive       Caustic       Other        
+ 
+Stress hazards: Heat  X      Cold   X    Noise       
+ 
+Biological hazards: Animals   X    Insects   X    Plants  X   
+ 
+Radiation hazards: Ionizing     Internal     External     
+ 
+3.2 Site Hazards 
+ The redevelopment work includes the movement of soil as well as the import and placement 
+of clean soils and quarry materials.  This work will be conducted by appropriately trained personnel 
+as noted above.  General earthwork within potentially impacted areas as part of the redevelopment 
+will be conducted by properly trained construction personnel.  Hazards include potential chemical 
+compounds within the soil and groundwater including metals and volatile organic compounds, which 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+15 
+are further discussed in Section 3.3, below.  Stress (heat and cold) and biological (animals, insects, 
+and plants) risks are also present at any Site where work is being conducted outdoors, although these 
+risks are not specific to the environmental concerns associated with the Site, and as such are not further 
+discussed here.  It will be the responsibility of the EHSO, Site Owner Representatives, and 
+earthwork contractors to determine if potentially contaminated material requiring OSHA 40-hour 
+HAZWOPER trained personnel is identified during redevelopment.   
+ 
+ Excavated soils will be continuously observed for potential contamination by the earthwork 
+team.  If potential contamination is identified (e.g., odors or staining, etc.) the contractor shall 
+notify the EHSO and the potentially impacted materials will be evaluated and addressed in 
+accordance with Section 4.4.1 of the Soils Management Plan.     
+ 
+ Organic vapors are not anticipated during earthwork since the soil at the Site has been 
+remediated.  However, groundwater onsite is contaminated with several contaminants of concern 
+(COCs) related to the Foote Mineral Superfund Site, including select volatile organic compounds 
+(VOCs) (specifically tetrachloroethene [PCE] and trichloroethene [TCE]), select metals 
+(specifically lithium), and select inorganic anions (specifically bromate), with the volatile organic 
+contamination identified at the location of groundwater monitoring well MW-22.  Special 
+consideration and specific PID screening will be implemented during excavation activities in the 
+vicinity of MW-22 as discussed in the SMP, Section 4.3.4.  Specifically, excavations that occur 
+within a 100-foot radius of the MW-22 location will be continuously screened with the PID.  The 
+well locations are shown on the redevelopment plans included in Attachment C of the SMP.   
+ 
+ During earthwork groundwater is not anticipated to be encountered, given the depth to 
+water is 40 to 70 feet below ground surface.  If groundwater is encountered, it will be managed 
+in accordance with Section 4.4.5 of the Soil Management Plan.  
+ 
+3.3 Chemical Hazards 
+ Ambient environmental conditions will be routinely monitored to assure that onsite 
+personnel are not exposed to potential harmful constituents of onsite soils during the earthwork 
+associated with the redevelopment activities.  Exposure limits for the potential contaminants of 
+concern are discussed below.  
+ 
+Definitions 
+Industry-wide standard definitions of National Institute of Occupational Safety and Health 
+(NIOSH) exposure limits are defined as follows: 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+16 
+PELs – Permissible Exposure Limits (PELs) are found in 290 CFR 1910.1000, Subpart Z, 
+General Industry Standards for Toxic and Hazardous Substances.  Unless noted otherwise, 
+exposure limits are 8-hour time-weighted average (TWA) concentrations. 
+ 
+TLVs – Threshold Limit Values (TLVs) are assigned by the American Conference of 
+Governmental Industrial Hygienists (ACGIH).  TLVs are 8-hour time-weighted average 
+guideline values.  ACGIH designates those substances that have been proved to be human 
+carcinogens and also listed suspected carcinogens. 
+ 
+IDLH – Immediately Dangerous to Life or Health (IDLH) is defined as the maximum ambient 
+concentration of a chemical from which on-site personnel could escape within 30 minutes 
+without experiencing any escape-impairing or irreversible health effects. 
+ 
+LEL – Lower Explosion Limit (LEL) is the lowest concentration of a gas or vapor in air by 
+volume that will explode or burn when an ignition source is present. 
+ 
+NFPA – NFPA is the National Fire Prevention Association; NFPA classifies substances as to 
+their fire and explosion hazard as follows: 0 = minimal; 1 = slight; 2 = moderate; 3 = serious; and 
+4 = severe. 
+ 
+Action Levels 
+Action levels for the various tasks that may be performed on-site as part of the redevelopment 
+activities were compiled from three sources.  These sources include: 
+ 
+29 CFR 1910.1000, Subpart Z, General Industry Standards for Toxic and Hazardous Substances. 
+ 
+Rapid Guide to Hazardous Chemicals in the Workplace, Van Nostrand Reinhold, New York, 
+c1995. 
+ 
+NIOSH Pocket Guide to Chemical Hazards, US Department of Health and Human Services, 
+Washington, D.C., c2015. 
+ 
+Other sources for toxicity characteristics used in preparation of this Health and Safety Plan included 
+the New Jersey Department of Health, Hazardous Substance Fact Sheets, and NIOSH Registry of 
+Toxic Effects of Chemical Substances prepared by the U.S. Department of Health and Human 
+Services. 
+ 
+Action levels for the various tasks that may be performed on site as part of the remedial activities are 
+as follows. 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+17 
+ 
+3.4 Exposure Limits & Monitoring Procedures 
+ The following subsections describe the exposure limits and monitoring procedures associated 
+with the redevelopment activities.  
+ 
+3.4.1 Dust Monitoring 
+ The U.S. Environmental Protection Agency's (EPA) National Ambient Air Quality Standards 
+(NAAQS), established by the clean air act, Particulate Matter smaller than 10 micrometers in diameter 
+(PM10) standard of 150 micrograms per cubic meter (ug/ m3, or 0.150 mg/m3), will be used sitewide 
+as the fugitive dust emission exposure limit.   
+ 
+ To add additional context to the use of 150 ug/m3 as the appropriate monitoring threshold for 
+total dust, an evaluation of the potential metals contaminants including arsenic, hexavalent chromium, 
+manganese, thallium, and lithium, which were specifically discussed by USEPA in the most recent five 
+year review was conducted.  The 2006 Record of Decision (ROD) standards, which were modified 
+for some parameters in 2008, are shown on the following table.  Converting the ROD/ESD Limits to 
+a % weight (dividing the mg/kg concentration by 10,000), and by dividing the TWA by the percent 
+fraction, allows us to calculate what the total dust particulate concentration would need to be in order 
+to exceed the TWA for the individual compounds.  As shown in the table below, all of the total 
+particulate concentrations would need to be substantially higher than the 150 ug/m3 threshold in order 
+to exceed the TWA’s for the individual compounds.   
+ 
+Contaminant TWA (ug/m3) ROD/ESD Limits (mg/kg) % weight Total Particulates in Air Concentration to Exceed TWA (ug/m3) 
+arsenic 500 12 0.0012 41,666,667 
+hexavalent chromium 5 20.5 0.00205 243,902 
+thallium 100 6.2 0.00062 16,129,032 
+manganese* 1,000 31,000 3.1 32,258 
+lithium** 150 130 0.013 1,153,846 
+*NIOSH REL-TWA (10-hour)     
+**default limit of 150 ug/m3    
+ 
+ Dust monitoring will be performed during redevelopment activities involving the disturbance 
+of Site soils.  Monitoring equipment will include a Real-Time Aerosol Monitor (i.e., a DataRam PDR 
+Model pDR-1500 or TSI SidePak Personal Aerosol Monitor) or equivalent as well as a 
+photoionization Detector (PID).  Three dust monitors will be utilized for monitoring purposes.  One 
+monitor will remain proximal to the location of active earthwork activities and/or with the EHSO that 
+will be observing the earthwork.  The PID will also be utilized in the areas of active earthwork.  The 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+18 
+other two monitors will be placed in relative upwind and prevailing downwind directions to ensure 
+that dust emissions are not migrating offsite.   
+ 
+ The Real Time aerosol monitors measure the deviation of a narrow beam of near infrared 
+light that is scattered by particulates (i.e., fugitive dust in air).  The light scattering sensing 
+configuration has been optimized for the measurement of the inhalable (PM10) fraction of airborne 
+dust, smoke, and fumes.  The particulate/dust readings will be continuous.  The Real Time 
+aerosol monitors are factory-calibrated (at least yearly) using a representative dust and are 
+maintained in accordance with manufacturer specifications.   
+ 
+ In general, if dust readings exceed 150 µg/m3 in ambient air within areas of the Site where 
+earthwork is being conducted, earthwork activities will be temporarily suspended until dust emissions 
+are reduced.  Dust control measures will involve wetting of the soil with water or other management 
+techniques as discussed in the Soils Management Plan. 
+ 
+3.4.2 Volatile Organics Monitoring 
+ The Potential for volatile organic compound impacts, particularly in the vicinity of MW-22, 
+will be evaluated with a PID.  100 ppm will be utilized as the VOC threshold exposure limit, and the 
+specific exposure limits for the potential VOC contaminants of concern are shown on the table below.  
+ 
+Contaminant TWA-PEL PEL-C (ceiling) 
+PCE 100 ppm 200 ppm 
+TCE 100 ppm 200 ppm 
+ 
+ The PID measures volatile organics using a high energy ultraviolet lamp to ionize gas 
+molecules to create a current between two electrodes, producing a concentration reading in parts per 
+million (ppm).  The PID will remain with the EHSO and will be employed when excavation activities 
+are being conducted in the vicinity of MW-22 and if suspected volatile organic contamination (e.g., 
+staining, odors) are observed elsewhere.  As discussed above, and in the Soils Management Plan, if 
+suspected volatile organic contamination is encountered, USEPA and PADEP will be notified 
+immediately and a stop work order will be issued, and an exclusion zone (see Section 5) will be set 
+by the EHSO using the PID.  
+ 
+3.5 Contractor Materials Storage and Bulk Fuel Storage Areas 
+ Contractors may use certain potentially hazardous materials (such as construction materials 
+contain solvents, lubricating oils, etc.) and bulk fuel storage areas at the Site.  These areas should be 
+regularly inspected for evidence of environmental impacts such as staining or odors associated with 
+leakage or spills.  If impacts are observed, the bulk fuel storage area may need to be further 
+characterized through sampling for (but not limited to) Total Petroleum Hydrocarbons (TPH) and/or 
+volatile organic materials such as benzene, toluene, ethylbenzene, cumene, methyl tertiary butyl ether 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+19 
+(MTBE), naphthalene, 1,2,4 trimethylbenzene, and 1,3,5-trimehtylbenzene and xylene.  The 
+analytical results and a sketch of the sample locations, if necessary, should be maintained till the end 
+of the project.  All designated bulk fuel storage areas will be sampled at the conclusion of Site 
+development activities to confirm the absence of any impacts associated with fueling during 
+development.  The analytical results and a sketch of these sample locations will be prepared and 
+maintained with the project files.  
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+20 
+ 
+4. TASKS 
+The Site redevelopment activities will include, but are not limited to, the following earthwork 
+related tasks where potential contamination could be encountered at the Site and Activity Hazard 
+Analyses (AHAs) for each task are indicated below: 
+ 
+4.1 Grading and Soil Movement Activities 
+ Grading and soil movement activities will include the use of heavy machinery including 
+but not limited to excavators, dump trucks, bulldozers, and compactors to move and place soil at 
+specified areas across the Site. The environmental hazards associated with these activities include 
+potential exposure to the contaminants identified in Section 3.3.  The majority of grading and soil 
+moving activities will involve placing additional soils across the portions of the Site that were 
+formerly used for industrial purposes, to raise the Site grade in these areas in accordance with the 
+engineering designs.     
+ 
+ PPE to be employed during the Grading and Soil Movement Activities includes level D 
+PPE, as specified in Section 6.  Controls to be utilized during these activities include monitoring 
+and wetting the soil to mitigate potential dust generation. 
+ 
+4.2 Utility Installations 
+Utility Installation will typically include the use of heavy machinery including but not 
+limited to excavators, dump trucks and compactors as well as hand tools to remove soils, install 
+the utility, and backfill the utility trench.  The environmental hazards associated with these 
+activities include potential exposure to the contaminants identified in Section 3.3.    
+ 
+ PPE to be employed during the Utility installations includes level D PPE, as specified in 
+Section 6.  Controls to be utilized during these activities include monitoring and wetting the soil 
+to mitigate potential dust generation.  In areas where deeper excavations are planned for utility 
+installations and those installations that occur in the vicinity of MW-22, the PID will also be 
+specifically utilized for screening purposes.   
+ 
+4.3 Foundation Installations 
+Foundation installations at the Site will typically include heavy machinery including but 
+not limited to excavators, dump trucks, drill rigs, and compactors.  The environmental hazards 
+associated with these activities include potential exposure to the contaminants identified in Section 
+3.3.    
+ 
+ PPE to be employed during the Foundation installations includes level D PPE, as specified 
+in Section 6.  Controls to be utilized during these activities include monitoring and wetting the 
+soil to mitigate potential dust generation.  In areas where drilling for foundation installations is 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+21 
+necessary, and foundation work in the vicinity of MW-22, the PID will also be specifically utilized 
+for screening purposes.   
+ 
+ Although unlikely, if groundwater is encountered during redevelopment the foundation 
+installation activities represent the most likely scenario where groundwater may be encountered.  
+If groundwater is encountered, it will be managed in accordance with Section 4.4.5 of the SMP.   
+  
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+22 
+5.0 CONTROLS, TRAINING REQUIREMENTS, & NOTIFICATIONS 
+ All field activities associated with the redevelopment of the Site must be conducted in 
+accordance with Occupational Safety and Health Administration (OSHA) regulations (29 CFR 
+1910.120 and 29 CFR 1926.65) as well as all applicable State and local regulations.  
+ 
+5.1 Zones 
+ In the event that suspected contamination is identified, a stop work order will be issued for 
+the area of the suspected contamination, and the EHSO will set up an exclusion zone around the 
+suspected contamination by utilizing temporary controls, such as fencing or cones. EcolSciences 
+personnel will notify Sentinel Green Fig, LLC and their representatives, the USEPA, PADEP, and 
+East Whiteland Township.  The potential contamination will be evaluated and managed in 
+accordance with the Soils Management Plan.  Work will not resume in the exclusion zone until the 
+suspected contamination is evaluated and managed in accordance with the SMP.  
+ 
+5.2 Communications 
+ The contractors will communicate directly with the onsite EHSO when potential 
+contamination is identified.  The EHSO will notify the personnel described in Section 2.  The 
+USEP, PADEP, and East Whiteland Township will also be immediately notified as indicated in the 
+Soils Management Plan and throughout this EHASP.  
+ 
+5.3 Training Requirements for Onsite Workers 
+ All field activities associated with the redevelopment of the Site must be conducted in 
+accordance with Occupational Safety and Health Administration (OSHA) regulations (29 CFR 
+1910.120 and 29 CFR 1926.65) as well as all applicable State and local regulations.  All 
+personnel involved with the activities in areas of identified contamination will have undergone 
+minimum training requirements as mandated by 29 CFR 1926.21. 
+ 
+5.4 Medical Surveillance 
+ If an employee has the potential to be exposed to PEL exceedances more than 30 days per 
+year or if respiratory protection is required, a baseline medical examination as required by OSHA 
+29 CFR 1910.120 (b)(4)(ii)(D), including an evaluation of the worker's ability to wear respiratory 
+protective equipment, and revisions to this EHASP will be implemented.  Medical records are to 
+be kept on file by the respective contractors/employers of the on-site workers.  Based on 
+EcolSciences’ evaluation of the earthwork associated with work redevelopment, the minimum 
+threshold for medical surveillance (e.g., being exposed to concentrations above the PELs for a 
+minimum of 30 days per year) is not anticipated to be met at this Site and therefore will not be 
+required.  In the event that unknown contamination is identified and medical surveillance maybe 
+warranted, EcolSciences personnel will notify Sentinel Green Fig, LLC, the USEPA, PADEP, and 
+East Whiteland Township, and workers with the appropriate medical monitoring will be utilized. 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+23 
+ 
+ 
+5.5 Incident Reporting and Analysis 
+ Incidents will be reported to the respective emergency agency (if needed), local authorities (if 
+needed), EcolSciences, Inc., the contractor, the Client, the USEPA, PADEP, and East Whiteland 
+Township. 
+ 
+5.6 Safety Meetings and Job Briefings 
+ Site safety meetings will be held as needed and prior to the start of redevelopment at the Site, 
+and immediately upon identifying potential contamination onsite.  Daily Environmental Health & 
+Safety tailgate meetings will be conducted if work is occurring in areas of potentially contaminated 
+soil.   
+ 
+5.7 EHASP Review/Disclosure of Contamination  
+Environmental health and safety procedures will be discussed with all contractors working 
+in direct contact with potential onsite environmental impacts.  A copy of the EHASP will be 
+distributed to all appropriate parties, including to each contractor responsible for the earthwork 
+activities.  A log will be kept to list all parties that have received copies of the EHASP, and an 
+example log is attached at the end of this document.  The individual contractors will be 
+responsible for notifying their employees as to the potential contact with the onsite contaminants, 
+and will be responsible for keeping a log of the hours worked on-site as per OSHA 29 CFR 
+1910.20.   
+ 
+ 
+ 
+ 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+24 
+ 
+6.0 PERSONAL PROTECTIVE EQUIPMENT (PPE)  
+ Use of Personal Protective Equipment (PPE) is designed to minimize potential exposure of 
+onsite personnel to both chemical and physical hazards.  Selection of protective equipment is based 
+upon one or all of the following considerations: 
+ 
+• Work functions 
+• Concentration of contaminant in question 
+• Physical state of contaminant(s) 
+• Toxicity of contaminant(s) 
+• Permeability of contaminant through PPE 
+• Abrasion resistance of PPE 
+• Work load 
+ 
+6.1 Recommended Levels of Protection: 
+ Based upon the remediation completed and discussed above, which meet PADEP non-
+residential standards, Level D Protection is required for all onsite workers.  Level D protection is 
+primarily a work uniform which includes the following: 
+ 
+• Typical high-visibility work clothing; 
+• Protective gloves (as needed); 
+• Leather or rubber boots with steel toe and steel shank; 
+• Hard hat;  
+• Safety eye wear. 
+• Hearing protection, as needed (see below) 
+ 
+If suspected contamination is identified, the EHSO, in consultation with EcolSciences 
+management will determine if additional PPE is warranted.  
+ 
+ PPE use/limitations, maintenance/storage, and decontamination are as per manufacturer 
+instructions, and as per OSHA requirements.  Each employer/employee is responsible for 
+ensuring appropriate use and handling of PPE and associated training as per OSHA requirements. 
+ 
+6.2 General Environmental Safety Procedures: 
+ The following general procedures will be implemented to minimize contact with potential soil 
+and/or groundwater contaminants: 
+ 
+• Potential contact with the potential soil contaminants will be minimized through the use of 
+proper workwear noted above. 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+25 
+ 
+• Eating, drinking, chewing gum or tobacco, taking medication, and smoking/vaping will be 
+prohibited in work areas where the possibility for the transfer of potential contaminants 
+exists. 
+ 
+• A copy of EcolSciences’ site-specific EHASP will be provided to the client and site-
+contractors prior to commencing work.  All onsite personnel will read and sign the site-
+specific environmental health and safety plan prior to commencing work. 
+ 
+• Upon leaving the work area, hands and face will be thoroughly washed and a boot brush 
+will be available for soil removal from footwear prior to leaving the Site.  Contractors 
+must provide adequate facilities for washing or disposable towelettes as well as boot 
+brushes; and 
+ 
+• Any accidents or injuries occurring during the site activities will be reported to the 
+contractor and the EHSO, who will also notify Sentinel Green Fig, LLC.  All injured 
+personnel will submit a return to work approval signed by a physician. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+26 
+ 
+7. EMERGENCY INFORMATION 
+In the event of an emergency at the Site (fire, weather, medical), emergency information is 
+provided below.   
+ 
+Ambulance (Name):  
+East Whiteland Medical Unit      Phone: 911 (or 610-644-8558) 
+West Whiteland Ambulance Services (Good Fellowship Medical Services):  
+        Phone: 911 (or 610 431-3132 
+ 
+Police (Name):  East Whiteland Police Dept.  Phone: 911 (or 610-647-2100) 
+   West Whiteland Police Dept.   Phone: 911 (or 610-363-6671) 
+ 
+Fire (Name):   East Whiteland Fire Dept.  Phone: 911 (or 610-644-8558) 
+   West Whiteland Fire Dept.   Phone: 911 (or 610-363-9066) 
+ 
+Poison Control:  1-800-222-1222 
+        
+West Chester Occupational Health Center    1-610-738-2450 
+ 
+There are two hospitals in close proximity to the Site: Paoli Hospital (approximately five miles east 
+of the Site) and Chester County Hospital (approximately six and a half miles south of the Site).  
+Depending upon the time of day and traffic conditions, one may be closer than the other, and in the 
+event of an emergency, traffic conditions should be assessed.  Mapping and directions to each 
+Hospital, based upon Google mapping, is included on Pages 14 and 15.  
+ 
+ Hospital:  Paoli Hospital 
+ Phone:  484-565-1000 
+ Address:  255 West Lancaster Avenue, Paoli, Pennsylvania 19301  
+ Direction to Hospital (See Page 14) 
+ 
+ Hospital:  Chester County Hospital 
+ Phone:  610-431-5000 
+ Address:  701 East Marshall Street, West Chester, PA 19380  
+ Direction to Hospital (See Page 15) 
+                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+ Utilities   
+      Philadelphia Electric Company (PECO)    1-800-494-4000 
+ 
+ East Whiteland Township Department of Public Works:  610-648-0388 
+ West Whiteland Township Department of Public Works:  484-875-6020 
+     
+ Office Resource: EcolSciences Office, Rockaway  973-366-9500 
+ 
+ 
+ 
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+27 
+ 
+ONSITE PERSONNEL LIST 
+ 
+Name Signature Affiliation (Company) Date 
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        
+        
+        
+ 
+By signing above, site personnel have acknowledge that they have read this Environmental Health 
+and Safety Plan and are familiar with its contents.
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+28 
+Route-to-Hospital Map: Paoli Hosptial 
+ 
+ 
+ 
+
+
+F:\Jobs2025\HW25-174 - Malvern\Reports\EHASP & Soils Management Plans\07-2026 update\2026-07-10_EHASP Foote Mineral Site.docx 
+29 
+Route-to-Hospital Map: Chester County Hospital: 
+ 
+ 
+ 
+ 

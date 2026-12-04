@@ -1,0 +1,47 @@
+{
+ "agenda290754322bbc": {
+  "board": "Planning Commission",
+  "chars": 626,
+  "collected_at": "2026-12-04T16:08:29+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "Lower Moreland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting",
+  "title": "here.",
+  "url": "https://www.lowermoreland.org/UserFiles/Servers/Server_15465051/File/PC%20Agenda%20December%203,%202026.pdf"
+ },
+ "agenda45a69ba34779": {
+  "board": "Planning Commission",
+  "chars": 637,
+  "collected_at": "2026-12-04T16:08:25+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-09-24",
+  "municipality": "Lower Moreland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting",
+  "title": "PC Agenda 9.24.26.pdf",
+  "url": "https://www.lowermoreland.org/UserFiles/Servers/Server_15465051/File/PC%20Agenda%209.24.26.pdf"
+ },
+ "agendadd2eec1ab8cd": {
+  "board": "Planning Commission",
+  "chars": 625,
+  "collected_at": "2026-12-04T16:08:24+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-09-24",
+  "municipality": "Lower Moreland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting",
+  "title": "PC Agenda September 24, 2026.pdf",
+  "url": "https://lowermorelandpa.hosted.civiclive.com/UserFiles/Servers/Server_15465051/File/PC%20Agenda%20September%2024,%202026.pdf"
+ }
+}

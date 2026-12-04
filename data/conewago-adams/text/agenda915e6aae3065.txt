@@ -1,0 +1,390 @@
+Report
+
+SAVES Report
+
+Count of Total Incidents
+
+Total Count of Incidents
+
+Al
+
+Total Personnel EMS Personnel
+
+Total Personnel Total EMS Personnel ...
+
+156 26
+
+Call Time Totals
+
+District Total Time
+
+Conewago Township 05h:09m:18s
+McSherrystown Boro 01h:13m:50s
+Mt Pleasant Township 01h:15m:50s
+Mutual Aid 08h:46m:15s
+
+Average Responders Per All Calls
+
+5
+
+Suppression Personnel Other Personell
+
+Total Suppression Pe... Total Other Personn...
+
+92 38
+
+Call by District
+
+District Calls per box
+
+area
+Conewago Township 14
+McSherrystown Boro 3
+Mt Pleasant Township 2
+
+Mutual Aid 8
+
+
+Report
+
+Mutual Aid N/A are SAVES first due calls
+
+Aided Agency
+
+Hanover Area Fire Rescue - 79
+
+Pleasant Hill Volunteer Fire Company - YC 52
+United Hook and Ladder - 33
+
+NVA
+
+Incident Total
+
+21
+
+
+District...
+
+Conew...
+Towns...
+
+McShe...
+Boro
+
+Mt
+Pleasant
+Towns...
+
+Incident
+Number
+
+2025-
+00000360
+
+2025-
+00000366
+
+2025-
+00000367
+
+2025-
+00000368
+
+2025-
+00000371
+
+2025-
+00000372
+
+2025-
+00000373
+
+2025-
+00000377
+
+2025-
+00000378
+
+2025-
+00000379
+
+2025-
+00000380
+
+2025-
+00000383
+
+2025-
+00000384
+
+2025-
+00000388
+
+2025-
+00000359
+
+2025-
+00000364
+
+2025-
+00000375
+
+2025-
+00000358
+
+Incident Type >
+
+Group
+
+600 - Good Intent
+Call
+
+300 - Rescue & EMS
+600 - Good Intent
+Call
+
+300 - Rescue & EMS
+500 - Service Call
+300 - Rescue & EMS
+300 - Rescue & EMS
+400 - Hazardous
+
+Condition
+600 - Good Intent
+
+Call
+
+300 - Rescue & EMS
+300 - Rescue & EMS
+700 - False Alarm
+600 - Good Intent
+Call
+
+300 - Rescue & EMS
+300 - Rescue & EMS
+300 - Rescue & EMS
+600 - Good Intent
+
+Call
+100 - Fire
+
+Initial Dispatch Code
+
+Alarm - Commercial Fire
+Cardiac/Respiratory Arrest
+-Echo
+
+Alarm - Residential Fire
+Cardiac/Respiratory Arrest
+-Echo
+
+Req for Line Officer
+Cardiac/Respiratory Arrest
+-1
+
+Sick Person - 3
+
+Utility Wires
+Cardiac/Respiratory Arrest
+-1
+
+MVA - BLS
+
+MVA - ALS
+
+Alarm - Residential Fire
+Alarm - Commercial Fire
+Sick Person - 1
+
+Syncope - 1
+
+MVA - BLS
+
+Fire - Small Vehicle
+
+Investigation Inside
+
+Total Time Alarm to
+Last Unit Cleared
+
+00h:09m:56s
+
+00h:12m:01s
+
+00h:07m:44s
+
+00h:07m:04s
+
+00h:19m:20s
+
+00h:24m:24s
+
+00h:37m:46s
+
+00h:32m:30s
+
+00h:00m:57s
+
+00h:47m:38s
+
+00h:53m:44s
+
+00h:21m:10s
+
+00h:17m:06s
+
+00h:17m:58s
+
+00h:18m:49s
+
+00h:47m:48s
+
+00h:07m:13s
+
+00h:29m:32s
+
+Total
+
+Personnel
+
+Count
+
+12
+
+
+District...
+
+Mt
+Pleasant
+Towns...
+
+Mutual
+Aid
+
+N\A
+
+Incident
+Number
+
+2025-
+00000374
+
+2025-
+00000361
+
+2025-
+00000365
+
+2025-
+00000369
+
+2025-
+00000370
+
+2025-
+00000376
+
+2025-
+00000381
+
+2025-
+00000385
+
+2025-
+00000387
+
+2025-
+00000382
+
+2025-
+00000386
+
+Incident Type
+Group
+
+100 - Fire
+
+500 - Service Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+100 - Fire
+
+600 - Good Intent
+Call
+
+500 - Service Call
+500 - Service Call
+
+Other
+
+Other
+
+Initial Dispatch Code
+
+Fire - Barn
+
+Req for Fire Police
+
+Fire - Residential
+
+Outside Fire
+
+Fire - Brush
+
+Fire - Commercial
+
+Utility Wires
+
+Transfer/Standby
+
+MVA - ALS
+
+Transfer/Standby
+
+Transfer/Standby
+
+2/2
+
+Total Time Alarm to
+
+Last Unit Cleared
+
+00h:46m:18s
+
+00h:58m:48s
+
+00h:10m:51s
+
+00h:15m:51s
+
+00h:05m:22s
+
+02h:03m:35s
+
+00h:03m:42s
+
+04h:26m:32s
+
+00h:41m:34s
+
+00h:17m:22s
+
+00h:16m:52s
+
+Total
+Personnel
+Count
+
+12
+
+11
+
+10

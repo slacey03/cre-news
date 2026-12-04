@@ -1,0 +1,685 @@
+Report
+
+SAVES Report
+
+Count of Total Incidents
+
+Total Count of Incidents
+
+61
+
+Total Personnel EMS Personnel
+
+Total Personnel Total EMS Personnel Count
+
+346 ibe.
+
+Average Responders Per All Calls
+
+Suppression Personnel
+
+Total Suppression Personnel ...
+
+211
+
+5
+
+Other Personnel
+
+Total Other Personnel Count
+
+120
+
+
+Report
+
+Call Time Totals
+
+District Total Time
+
+Conewago Township 18h:44m:25s
+McSherrystown Boro 03h:52m:49s
+Mt Pleasant Township 01h:37m:25s
+Mutual Aid 16h:58m:38s
+Union Township 00h:18m:36s
+
+Mutual Aid N/A are SAVES first due calls
+
+Aided Agency
+
+Alpha Fire Company - 20
+Conewago Township Police
+Gettysburg Fire Department - 1
+Hanover Area Fire Rescue - 79
+Irishtown Fire Company - 14
+Manchester CC Station 4
+McSherrystown Police Department
+Pleasant Valley Fire Company - CC 6
+Tanytown Fire Company - CC 5
+United Hook and Ladder - 33
+
+N\A
+
+Incident Total
+
+40
+
+Call by District
+
+District Calls per box
+area
+
+Conewago Township
+McSherrystown Boro
+Mt Pleasant Township
+Mutual Aid
+
+Union Township
+
+25
+
+27
+
+
+District...
+
+Conew...
+Towns...
+
+Incident
+Number
+
+2025-
+00000435
+
+2025-
+00000436
+
+2025-
+00000437
+
+2025-
+00000440
+
+2025-
+00000443
+
+2025-
+00000444
+
+2025-
+00000445
+
+2025-
+00000446
+
+2025-
+00000447
+
+2025-
+00000453
+
+2025-
+00000458
+
+2025-
+00000465
+
+2025-
+00000466
+
+2025-
+00000467
+
+2025-
+00000468
+
+2025-
+00000470
+
+2025-
+00000472
+
+2025-
+00000476
+
+Incident Type 7
+
+Group
+
+100 - Fire
+
+100 - Fire
+
+300 - Rescue & EMS
+
+300 - Rescue & EMS
+
+400 - Hazardous
+Condition
+
+600 - Good Intent
+Call
+
+500 - Service Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+300 - Rescue & EMS
+
+500 - Service Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+700 - False Alarm
+500 - Service Call
+
+600 - Good Intent
+Call
+
+100 - Fire
+
+300 - Rescue & EMS
+
+Initial Dispatch Code
+
+Outside Fire
+
+Outside Fire
+Cardiac/Respiratory Arrest
+-Echo
+
+Heart Problems - 1
+Helicopter Standby
+Trouble Breathing - 1
+Req for Fire Police
+
+Fire - Brush
+
+Alarm - Commercial Fire
+MVA - BLS
+
+Public Service - Fire
+Alarm - Residential Fire
+Public Service - Fire
+Alarm - Residential Fire
+Req for Fire Police
+
+Req for Line Officer
+
+Fire - Residential
+
+Trouble Breathing - 1
+
+1/4
+
+Total Time Alarm to Total
+
+Last Unit Cleared
+
+Count
+
+00h:46m:39s
+
+00h:39m:18s
+
+00h:40m:59s
+
+00h:35m:03s
+
+00h:28m:59s
+
+00h:13m:10s
+
+00h:10m:18s
+
+00h:11m:30s
+
+00h:04m:29s
+
+00h:08m:14s
+
+02h:12m:47s
+
+00h:23m:36s
+
+00h:09m:22s
+
+00h:11m:38s
+
+06h:14m:54s
+
+00h:01m:03s
+
+01h:17m:39s
+
+00h:14m:10s
+
+Personnel
+
+
+District...
+
+Conew...
+Towns...
+
+McShe...
+Boro
+
+Mt
+Pleasant
+Towns...
+
+Mutual
+Aid
+
+Incident
+Number
+
+2025-
+00000482
+
+2025-
+00000484
+
+2025-
+00000485
+
+2025-
+00000487
+
+2025-
+00000488
+
+2025-
+00000489
+
+2025-
+00000495
+
+2025-
+00000449
+
+2025-
+00000454
+
+2025-
+00000469
+
+2025-
+00000474
+
+2025-
+00000492
+
+2025-
+00000493
+
+2025-
+00000441
+
+2025-
+00000477
+
+2025-
+00000439
+
+2025-
+00000442
+
+2025-
+00000448
+
+Incident Type fF
+
+Group
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+100 - Fire
+
+300 - Rescue & EMS
+600 - Good Intent
+Call
+
+700 - False Alarm
+300 - Rescue & EMS
+300 - Rescue & EMS
+300 - Rescue & EMS
+500 - Service Call
+300 - Rescue & EMS
+300 - Rescue & EMS
+500 - Service Call
+400 - Hazardous
+Condition
+
+300 - Rescue & EMS
+600 - Good Intent
+
+Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+Initial Dispatch Code
+
+Sick Person - 1
+
+Diabetic Emergency - 1Int
+Fire - Residential w/
+Entrapment
+
+MVA - BLS
+
+Investigation Inside
+
+Alarm - CO
+
+Trouble Breathing - 1
+Cardiac/Respiratory Arrest
+-Echo
+
+MVA - BLS
+
+Public Service - Fire
+
+MVA - w/ Entrapment
+Cardiac/Respiratory Arrest
+-Echo
+
+Req for Line Officer
+Investigation Inside
+
+Sick Person - 2
+
+Fire - Brush Impg on
+Structure
+
+MVA - BLS
+
+Req for Fire Police
+
+2/4
+
+Total Time Alarm to
+Last Unit Cleared
+
+00h:10m:45s
+
+N\A
+
+02h:36m:29s
+
+00h:15m:16s
+
+00h:16m:32s
+
+00h:23m:54s
+
+00h:17m:41s
+
+00h:07m:52s
+
+00h:37m:28s
+
+01h:09m:41s
+
+00h:25m:21s
+
+01h:04m:05s
+
+00h:28m:22s
+
+01h:04m:27s
+
+00h:32m:58s
+
+00h:15m:27s
+
+01h:05m:47s
+
+00h:19m:32s
+
+Total
+Personnel
+Count
+
+24
+
+13
+
+10
+
+10
+
+
+District...
+
+Mutual
+Aid
+
+Incident
+Number
+
+2025-
+00000450
+
+2025-
+00000451
+
+2025-
+00000452
+
+2025-
+00000455
+
+2025-
+00000456
+
+2025-
+00000457
+
+2025-
+00000459
+
+2025-
+00000460
+
+2025-
+00000461
+
+2025-
+00000462
+
+2025-
+00000463
+
+2025-
+00000464
+
+2025-
+00000471
+
+2025-
+00000473
+
+2025-
+00000475
+
+2025-
+00000478
+
+2025-
+00000479
+
+2025-
+00000480
+
+Incident Type 7 F
+
+Group
+
+500 - Service Call
+
+600 - Good Intent
+Call
+
+500 - Service Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+100 - Fire
+
+600 - Good Intent
+Call
+
+600 - Good Intent
+Call
+
+300 - Rescue & EMS
+500 - Service Call
+500 - Service Call
+600 - Good Intent
+
+Call
+600 - Good Intent
+
+Call
+500 - Service Call
+500 - Service Call
+
+300 - Rescue & EMS
+
+600 - Good Intent
+Call
+
+Initial Dispatch Code
+
+Req for Fire Police
+Fire - Residential w/
+Entrapment
+Transfer/Standby
+Fire - Residential
+Req for Fire Police
+Fire - Residential
+Fire - Brush Impg on
+Structure
+
+Fire - Commercial
+
+Unknown Problem - 3
+
+Cardiac/Respiratory Arrest
+
+-Echo
+
+Req for Fire Police
+
+Transfer/Standby
+
+Transfer/Standby
+
+Fire - Brush
+
+Fire - Small Vehicle
+
+Req for Fire Police
+
+MVA - BLS
+
+Req for Fire Police
+
+3/4
+
+Total Time Alarm to Total
+
+Last Unit Cleared
+
+Count
+
+01h:08m:57s
+
+00h:17m:59s
+
+02h:01m:02s
+
+00h:00m:46s
+
+00h:12m:25s
+
+00h:20m:36s
+
+01h:12m:19s
+
+00h:07m:18s
+
+00h:01m:03s
+
+00h:41m:47s
+
+00h:44m:50s
+
+03h:28m:01s
+
+00h:06m:46s
+
+00h:11m:51s
+
+01h:38m:15s
+
+00h:53m:52s
+
+00h:11m:08s
+
+00h:04m:32s
+
+Personnel
+
+12
+
+
+‘ District... Incident. Incident Type , om Initial Dispatch Code — “Total Time Alarm to Total
+
+i Number Group Last Unit Cleared Personnel
+: : : : ' Count
+- Mutual —-2025- 600-Good Intent —_Investigation Inside 00h:27m:45s )
+Aid 00000481 Call :
+2025- 600 - Good Intent Fire - Residential 00h:13m:53s 9
+00000483 Call
+2025- 600-Good Intent _. Fire - Residential 00h:27m:08s 11
+00000490 ~—SCalll
+2025- 500 - Service Call Transfer/Standby 00h:37m:28s 11
+00000491 :
+2025- 600-Good Intent _ Fire - Residential 00h:08m:11s 10
+00000494 Call : ;
+2025- _ 100 - Fire _ Fire - Residential N\A 8.
+00000496
+_ Union 2025- 400 - Hazardous : Fire - Residential 00h:18m:36s ; 6
+
+, Towns...
+
+; 00000486 Condition
+
+44

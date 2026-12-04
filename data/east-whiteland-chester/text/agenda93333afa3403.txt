@@ -1,0 +1,282 @@
+ 
+SECTION 1. Purpose and Intent. 
+A. The purpose of this Article is to regulate Data Centers in order to protect the public 
+health, safety, and welfare; preserve the Township's character; prevent adverse Noise, 
+vibration, visual, utility, environmental, natural resources, and infrastructure impacts; and 
+ensure that such facilities are sited, designed, operated, and decommissioned in a manner 
+compatible with surrounding uses. 
+B. This Article is intended to allow Data Centers only in the Industrial  Zoning District 
+and only under strict, objective, performance-based conditions consistent with the 
+Pennsylvania Municipalities Planning Code, while preventing undue burdens on Township 
+residents, utilities, natural resources, and historic resources. These standards are 
+designed to permit appropriately scaled and designed Data Centers that are compatible 
+with the Township, and not to prohibit the use outright. 
+C. Feasibility and Non-Exclusionary Statement. 
+1. The Board of Supervisors ﬁnds that Data Centers are a high-impact industrial use 
+that can impose signiﬁcant burdens on public health, safety, welfare, historic resources, 
+watershed integrity, grid reliability, and character when not strictly regulated. 
+2. These standards are designed to permit Data Centers only in the Industrial Zoning 
+District and only where the Applicant demonstrates, through objective, site-speciﬁc 
+evidence veriﬁed by qualiﬁed Professional Consultant, that the facility will produce no 
+Adverse Effects on the protected interests identiﬁed in this Article. 
+3. Nothing in this Article shall be construed to prohibit Data Centers Township-wide; 
+approval shall be contingent upon full compliance with the objective and  
+performance-based standards of this Article, which are adopted to safeguard public 
+health, safety, welfare, and the Township's historic and environmental resources. 
+D. Protection of Historic Resources. The Board of Supervisors recognizes that the 
+Township's Landscape forms a constituent part of the Brandywine Battleﬁeld National 
+Historic Landmark. Accordingly, any proposed Data Center must demonstrate through the 
+ECIA (Section 14) that it will not result in an Adverse Effect upon the historic integrity of 
+setting, including visual, auditory, or thermal intrusions (e.g., heat-shimmer, steam 
+plumes, mechanical hum). Any such intrusion that fails to mitigate impacts on 
+documented historic or scenic characteristics- as measured objectively in the ECIA using 
+3D thermal modeling, acoustic simulations, and viewshed analysis veriﬁed through the 
+Conditional Use Process.  
+E. Technological Evolution and Best Practices. 
+
+ 
+ 
+1. Data Centers are a rapidly evolving land use characterized by continual changes in 
+the following, but not limited to: computing hardware, power consumption, generation, and 
+storage, cooling systems, energy efficiency measures, noise and vibration mitigation, and 
+operational design. The standards of this Article are intended to be applied in light of 
+current, and demonstrably effective technologies and best practices available at the time 
+of facility design, construction, and major equipment replacement, to ensure ongoing 
+compatibility with surrounding uses and protection of the Township's public health, safety, 
+and welfare. 
+2. The Board may approve equivalent or superior technologies upon demonstration 
+through Substantial Evidence that the alternative meets or exceeds the performance 
+standards of this Article. 
+3. All replacement of equipment or infrastructure shall be subject to Township review 
+and approval to ensure that the new equipment meets or exceeds the speciﬁc 
+performance standards including but not limited to noise, vibration, water use, and thermal 
+emissions established at the time of the original Conditional Use approval. 
+F.  Where a proposed Data Center is Located within a Historic Overlay District, the 
+standards of this Article shall be supplemental to the requirements of Article XX 
+(Historic Overlay District). A Certiﬁcate of Appropriateness shall be a prerequisite for any 
+Building permit. Nothing in this Article shall be construed to limit or supersede the 
+requirements of any applicable Historic Overlay District requirement.[CR1.1] 
+SECTION 2. Deﬁnitions. 
+As used in this Article, the following words and phrases shall have the meanings given 
+herein: 
+1. Administrative & Security: Logistical, ﬁber optic, storage, and security Buildings or 
+fencing. 
+2. Electrical Infrastructure: Switchgear, transformers, electrical substations, utility 
+lines, battery energy storage systems (BESS), and uninterruptible power supplies (UPS). 
+3. Backup Power: Generators used to provide temporary power only when the main 
+source of power is interrupted. This use shall not include any on-site, primary energy 
+generation facility as an Accessory Use; such facilities are considered a separate industrial 
+use. 
+
+ 
+4. Environmental & Water Controls: Air handling units (AHUs), heat exchangers, pump 
+stations, water holding facilities for ﬁre suppression, and on-site wastewater pre-treatment 
+facilities.[CR2.1] 
+Adverse Effect: Adverse Effect: An objective, quantiﬁable impact on public health, safety, 
+welfare, historic resources, watershed integrity, environmental quality, natural  resources, 
+Sensitive Receptors, measured using industry-accepted methodologies. Adverse Effects 
+are determined through empirical data, modeling, or expert analysis as speciﬁed in this 
+Article, and include but are not limited to: 
+• Noise  
+• Thermal 
+• Water 
+• Visual/Historic 
+• Vibration 
+• Grid 
+• Other: Any other measurable environmental, infrastructure, or community impact 
+documented in the ECIA (Section 14). 
+Colocation Facility. A Data Center where multiple unaffiliated tenants lease space, power, 
+and cooling infrastructure for their own hardware. [CR3.1] 
+Data Center: A principal or accessory land use consisting of a building, a group of 
+buildings, a corporate campus, or modular containment structures speciﬁcally designed, 
+adapted, or utilized primarily to house computer servers, data storage networks, 
+telecommunications infrastructure, and digital routing equipment for the centralized 
+processing, storage, management, or transmission of digital data. 
+This term includes, but is not limited to: 
+Accessory Use (Data Center as an Accessory Use): A Data Center shall not be considered 
+an Accessory Use to another principal use if it occupies more than 15% of Gross Floor Area 
+or requires electrical infrastructure exceeding 1MW. 
+Accessory Use (Accessory use to a Data Center): A secondary and incidental use to a Data 
+Center, located on the same Tract or assemblage of parcels developed as a uniﬁed 
+development, which may be functionally required for its operation. The inclusion of these 
+items as "Accessory Uses" does not waive the mandatory requirement for Closed-Loop 
+
+ 
+technology or the prohibitions on evaporative cooling towers as set forth in Section 8. This 
+includes, but is not limited to: 
+1.  Hyperscale Data Centers: Facilities exceeding 100,000 square feet of Gross Floor Area 
+or 50 megawatts (MW) of power capacity. 
+2. Edge Data Centers: Smaller, decentralized facilities used for low-latency 
+processing. 
+3. Colocation Facilities: Facilities where multiple tenants lease space for their own 
+hardware. 
+4. High-Density Digital Processing (HOOP): Facilities using specialized hardware for 
+cryptocurrency mining, blockchain transaction processing, artiﬁcial intelligence (Al) model 
+training, or similar intensive digital computation. 
+5. High-Intensity Data Center: Any facility with a power density exceeding 200 watts 
+per square foot, regardless of total Building size. Such facilities shall be subject to all 
+environmental and Noise standards of this Article. 
+Gross Floor Area: For the purpose of this article, for the speciﬁc purpose of calculating 
+Impact fees and Water Usage caps under this Article, Gross Floor Area shall include the 
+sum of all ﬂoor levels, including mezzanines, equipment platforms, and internal utility 
+vaults.[CR4.1] 
+Imminent Threat: A condition that, if not immediately remedied, presents a substantial 
+probability of serious bodily injury, or signiﬁcant environmental contamination, based on 
+objective evidence. 
+Sensitive Receptor. Any land use particularly sensitive to Noise, vibration, or thermal 
+emissions, including residential dwellings and zoning districts; educational facilities (pre­ 
+kindergarten through university); licensed daycare or elder care facilities; hospitals; places 
+of worship; public parks; and open space/parks. Sensitive Receptor includes any property 
+within XXX feet of the Data Center property Line that is occupied by or zoned for one of the 
+uses listed above, regardless of whether that receptor is located within or outside the 
+Township boundaries to the extent that such impacts (Noise, vibration, thermal) crossing 
+the Township line would constitute a public nuisance under Pennsylvania law 
+Substantial Evidence: Objective, credible information sufficient for a reasonable person to 
+form a conclusion, including but not limited to peer-reviewed studies, engineering 
+analyses, expert reports, empirical data, modeling results, and third-party veriﬁcation, as 
+required by the Pennsylvania Municipalities Planning Code and applicable case law. 
+
+ 
+Examples of acceptable documentation include: 
+• Utility interconnection studies or "Will Serve" letters 
+• Acoustic modeling reports per ANSI S12.9 
+• Hydrologic modeling per USGS or DRBC guidelines 
+• Visual simulations per Section 5.M 
+• Third-party veriﬁcation of compliance with performance standards 
+Pure Tone. A sound characterized by a single pitch where any one-third octave band sound 
+pressure level exceeds the arithmetic average of the two contiguous bands by 3 decibels 
+(dB), measured at the Property Line of any Sensitive Receptor. The presence of a Pure Tone 
+shall be determined using one-third octave band analysis in accordance with ANSI S12.9- 
+Part 4. 
+SECTION 3. Authorization and Applicability. 
+A. Data Centers shall be permitted only as a Conditional Use in the Industrial Zoning 
+District. 
+B. Facilities primarily devoted to High-Density Digital Processing (HDDP) as deﬁned 
+herein shall be subject to the same standards as a Data Center, with the additional 
+requirement of demonstrating that the concentrated heat and noise outputs of such 
+hardware are fully mitigated at the Property Line. 
+E. Aggregation and Anti-Circumvention.[CR6.1] 
+For purposes of this Article, all Buildings, structures, equipment, and phases located on a 
+single parcel or on contiguous parcels under common ownership or operational control 
+shall be deemed a single Data Center. All standards shall apply to the aggregate facility 
+regardless of the timing of development. Aggregation applies regardless of whether parcels 
+are under common ownership at the time of application or later consolidated via transfer, 
+lease, or operational control. 
+F.  Material Modiﬁcations. Any modiﬁcation to the facility that increases the intensity of 
+the use or alters external impacts shall require an amendment to the Conditional Use 
+approval. A modiﬁcation shall be deemed "Material" and require a new public hearing if it 
+results in any of the following: 
+1. Any increase in approved Noise emissions (dBAor dBC) at the Property Line. 
+
+ 
+2. An increase in peak electrical demand exceeding 10% of the originally approved 
+load. 
+3. Any increase in daily water consumption or discharge. 
+4. The addition of new outdoor mechanical equipment, rooftop appurtenances, or an 
+increase in Building height/footprint. 
+Modiﬁcations that reduce external impacts (e.g., replacing equipment with quieter models, 
+reducing water consumption) shall require only zoning permit veriﬁcation of continued 
+compliance, not amendment of the Conditional Use. 
+G. Routine Maintenance and Efficiency Upgrades. Routine maintenance, "in-kind" 
+equipment replacement (deﬁned as replacement with hardware of equal or lesser acoustic 
+and thermal output), or internal software/logic upgrades that do not increase external 
+impacts (including but not limited to noise, water usage, power consumption, etc.) shall 
+not constitute a material modiﬁcation. Such activities shall require permitting to verify that 
+the replacement equipment meets the current performance standards of this Article. 
+H. All Data Centers shall comply with the historic and viewshed protection 
+requirements in Section 1.D and the Historic Resource Impact Study I Viewshed Analysis 
+required in the ECIA (Section 14.B.3)[CR7.1] 
+I. The standards of this Article shall apply equally to new construction and the 
+substantial improvement as determined by the Township or adaptive reuse of existing 
+structures for Data Center purposes. Any change of use to a Data Center shall be treated 
+as a new Conditional Use. 
+J. Any Conditional Use approval for a Data Center shall expire if substantial 
+construction has not commenced within 12 months of approval, consistent with §135-
+189(C), unless the Applicant demonstrates that delays are due to third-party utility 
+interconnection queues (PJM/PECO) and that the Applicant is diligently pursuing all 
+necessary permits.[CR8.1] 
+K. Small-Scale Data Center Provisions. 
+1. Applicability: This subsection applies to Data Centers not exceeding 5MW peak 
+electrical demand on an aggregate basis (as calculated per Section 3.E). 
+2. Reduced Administrative Burden: For qualifying small-scale Data Centers, the 
+following simpliﬁed procedures apply: 
+(a) Administrative Escrow: Initial deposit of $10,000 (rather than $25,000 per Section 
+20.A.2); 
+
+ 
+(b) Mitigation Fund: Initial deposit of $15,000/MW (rather than $25,000/MW per Section 
+12.C), with ﬁnal determination not to exceed $30,000/MW (rather than $50,000/MW per 
+Section 12.B.2); 
+(c) Decommissioning Bond: May be calculated at 125% (rather than 150% per Section 
+17.A.1) if Applicant demonstrates lower environmental risk through Limited battery storage 
+and simpliﬁed electrical infrastructure; 
+(d) ECIA Timeline: Township shall complete review within 60 days (rather than 90 days 
+per Section 14.E), with one 30-day extension. 
+3. Performance Standards: All performance standards in this Article (Noise, water, 
+Setbacks, ﬁre safety, etc.) apply equally to small-scale Data Centers. Reduced 
+administrative costs do not waive substantive compliance requirements. 
+4. Expansion: Any expansion beyond 5MW aggregate capacity shall trigger full 
+compliance with all administrative requirements and fees calculated on the expanded 
+capacity. 
+L. Colocation Facilities. 
+1. Applicability: The provisions of this subsection apply to Colocation Facilities as 
+deﬁned in Section 2, where multiple unaffiliated tenants lease space within a single Data 
+Center. 
+2. Operator Responsibility: The facility Owner/Operator shall be responsible for 
+compliance with all performance standards of this Article (including but not limited to 
+Noise, water use, thermal emissions, and electrical demand) regardless of tenant 
+activities, lease arrangements, or equipment ownership. The presence of multiple tenants 
+shall not relieve the Owner of liability for violations attributable to tenant operations. 
+3. Tenant Changes and Equipment Modiﬁcations: 
+(a) Tenant turnover, equipment changes by existing tenants, or rack reconﬁgurations shall 
+not constitute Material Modiﬁcations under Section 3.F, provided that such changes do not 
+result in increased external impacts {Noise, water consumption, electrical demand, or 
+thermal emissions) at the Property Line. 
+(b) The Owner shall notify the Zoning Officer within 30 days of any tenant change that 
+increases aggregate facility power consumption by more than 5% of approved capacity. 
+(c) Any tenant equipment installation or modiﬁcation that increases Noise levels by more 
+than 2 dBA at any Property Line, increases daily water consumption, or increases peak 
+
+ 
+electrical demand beyond approved levels shall constitute a Material Modiﬁcation 
+requiring amendment of the Conditional Use approval per Section 3.F. 
+4. Monitoring and Veriﬁcation: 
+{a) The Owner shall maintain real-time monitoring systems tracking aggregate power 
+consumption, water use, and Noise levels to ensure tenant activities do not exceed 
+approved performance caps. 
+{b) Monitoring data shall be accessible to the Township Engineer via web portal as required 
+under Sections 7.E.3 {Noise) and 8.A.3{d) {water). 
+{c) The Owner shall implement lease provisions requiring tenants to comply with the 
+facility's approved performance standards and authorizing the Owner to curtail or 
+disconnect non-compliant tenant equipment. 
+5. Annual Compliance Reporting:  
+(a) The annual compliance certiﬁcation required under Section 7.E.3 shall include 
+tenant-by-tenant power consumption data, presented in aggregate form (individual tenant 
+identities need not be disclosed, but data shall be sufficient to verify no single tenant 
+exceeds approved allocations and all tenants combined remain within facility caps). 
+(b) The Owner shall certify that all tenant equipment installations during the reporting 
+period complied with approved Noise, thermal, and water use standards. 
+6. Lease Disclosure: As a condition of approval, the Applicant shall provide a template 
+tenant lease agreement demonstrating that tenants are contractually bound to comply 
+with the performance standards of this Article and that the Owner retains authority to 
+enforce compliance through equipment disconnection or lease termination. 
+SECTION 4. Dimensional Standards. 
+SECTION 5. Setbacks and Site Design. 
+SECTION 6. landscaping  and  lighting  
+SECTION 7. Noise, Vibration, and Nuisance. 
+SECTION 8. Water Use and Utilities 
+SECTION 10. Hardware Containment and Thermal Isolation. 
+SECTION 11. Emergency Services and Safety. 
+SECTION 12. Public Safety & Infrastructure Mitigation Fund 
+
+ 
+SECTION 13. Emergency Contact Signage: 
+SECTION 14. Impact Analysis (ECIA) 
+SECTION 15. Conditional Use Approval Criteria 
+SECTION 16: Operational Transparency 
+SECTION 17. Decommissioning and Financial Security 
+SECTION 18. Grid Reliability and Residential Priority 
+SECTION 19: Right of Entry and Inspection 
+SECTION 20. Administrative Escrow and Consultant Fees 
+SECTION 21. Violations and Penalties. 
+SECTION 22. Severability. 

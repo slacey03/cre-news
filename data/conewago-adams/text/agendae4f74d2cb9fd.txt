@@ -1,0 +1,182 @@
+Fire Incident Count (NERIS) Fire Incidents (NERIS)
+
+Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Fire Incident Count (NERIS)
+
+Count of Incidents by month, day, hour of day, station, shift, and unit
+
+Count of Total Incidents
+
+Count of Incidents
+
+a2
+
+1/8
+
+
+Fire Incident Count (NERIS) Fire Incidents (NERIS)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Incident Count By Month (This Year) Incident Count By Month (This Year)
+
+Months in Core incident onset date/time Co
+
+08/2026 32
+
+Count of Incidents fe}
+Aug 26
+
+2/8
+
+
+Fire Incident Count (N ERIS) f AN. Fire Incidents (NERIS)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Incident Count by Day of Week Incident Count by Hour of Day
+
+sun
+
+Sat
+
+Mon
+
+Fri
+
+Wed
+
+Tue
+
+Thu
+
+02:00 05:00 07:00 08:00 09:00 11:00 13:00 15:00 16:00 17:00 19:00 22:00
+
+3/8
+
+
+Fire Incident Count (NERIS) 55), 202561527 aw Fire incidents (veRts)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Incidents by Shift Incidents by Zone
+
+ADAMS - BER... a 1
+
+ADAMS - CON... eee
+ADAMS - LITTL... | 2
+
+ADAMS - MCS... bo
+
+ADAMS - MOU... ees +
+
+ADAMS - OXFO.... | 1
+
+ADAMS - UNIO... [ae] 2
+
+YORK - HEIDEL... | 1
+
+YORK - PENN T... lesa Z
+
+Volunteer
+
+4/8
+
+Incidents by District
+
+Conewago To...
+
+McSherrystow...
+
+Mt Pleasant To...
+
+Mutual Aid
+
+Union Township
+
+| §
+
+
+
+Fire Incident Count (NERIS) 1597 AM Fire Incidents (NERIS)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Incidents by Station Incidents by Battalion
+
+Southeastern Adams Vo...
+
+5/8
+
+
+Fire Incident Count (NERIS) 1, 26 5.37 4M. Fire Incidents (NERIS)
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Incident Count by Unit
+
+5
+
+CO29FR FP29 MA29 OFC29 QT29 R29 U29
+
+6/8
+
+
+Fire Incident Count (NERIS) AM. Fire Incidents (NERIS)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+Count of Incident Responses Percent of Incident Responses by Incident Type
+
+Station Shift Unit Incide
+2026
+
+Southeastern Adams Vol Emergency Services Volunteer CO29FR
+
+E29
+
+ET29
+
+FP29
+
+MA29
+
+OFC29
+
+QT29
+R29 Count of Incidents
+
+u29 32
+
+N\A N\A CO29FR
+E29
+ET29
+FP29
+MA29
+OFC29
+R29
+U29
+
+Volunteer R29
+78
+
+
+Fire Incident Count (NERIS) Fire Incidents (NERIS)
+
+Filter statement
+
+Filters Days in Incident times dispatch call creation date/time 8/1/26 to 8/31/26
+
+8/8
