@@ -466,11 +466,11 @@ def add_dep_filings(conn, rows, resolve):
 
 def main():
     sys.path.insert(0, os.path.dirname(__file__))
-    from db import connect
+    from db import connect, run_ddl
     from psycopg.rows import dict_row
     from psycopg.types.json import Jsonb
     conn = connect()
-    conn.execute(SQL_SETUP); conn.execute("alter table projects add column if not exists project_municipality text"); conn.commit()
+    run_ddl(conn, SQL_SETUP + "\nalter table projects add column if not exists project_municipality text;")
     rows = conn.cursor(row_factory=dict_row).execute("""
         select p.id, p.document_id, p.municipality_key, p.board, p.meeting_date::text as meeting_date, p.plan_number, p.name,
                p.address, p.parcel, p.owner, p.applicant, p.request, p.zoning, p.size, p.acres::float as acres,
@@ -526,7 +526,7 @@ def main():
                   county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
                             [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
-    conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
+    run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
     print("access rules applied (public teaser + members-only pipeline); members on list:",
           conn.execute("select count(*) from members").fetchone()[0])
     report(rows, pipeline)
