@@ -1,8 +1,10 @@
-"""Read-only: the dashboard's slim select works; counties filled."""
 import os, psycopg
-SLIM = "id,municipality_key,municipality,county,name,address,parcel,plan_numbers,owner,applicant,zoning,use,size,acres,square_feet,category,stage,outcome,request,boards,first_seen,last_seen,mentions,news,news_first,status,lat,lon"
-with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    n, size = c.execute(f"select count(*), pg_size_pretty(sum(pg_column_size(row({SLIM})))) from pipeline").fetchone()
-    print("SLIM", n, "projects, list size", size)
-    print("NOCOUNTY", c.execute("select count(*) from pipeline where county is null").fetchone()[0])
-    for r in c.execute("select county, count(*) from pipeline group by 1 order by 2 desc limit 25"): print("  ", r)
+c = psycopg.connect(os.environ["SUPABASE_DB_URL"], autocommit=True)
+print("size", c.execute("select pg_size_pretty(pg_database_size(current_database()))").fetchone())
+for r in c.execute("""select pid, usename, state, now()-xact_start as xact_age, now()-query_start as q_age, wait_event_type, left(regexp_replace(query,'\\s+',' ','g'),140)
+                      from pg_stat_activity where datname = current_database() and pid <> pg_backend_pid() and state <> 'idle' order by xact_start nulls last"""):
+    print(r)
+print("locks on pipeline:")
+for r in c.execute("""select l.pid, l.mode, l.granted from pg_locks l join pg_class t on t.oid = l.relation where t.relname in ('pipeline','projects','documents')"""):
+    print(r)
+print("count", c.execute("select count(*) from pipeline").fetchone())
