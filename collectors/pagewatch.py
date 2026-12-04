@@ -38,6 +38,24 @@ SITES = [
         ("https://www.wilsonborough.org/boards-and-commissions/zoning-board/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"/uploads/20\d\d/"})]),
     ("nazareth", "Nazareth Borough", "Northampton", [
         ("https://www.nazarethboroughpa.com/council-minutes", "Borough Council", {"match": r"/minutes/", "kind": "minutes"})]),
+    # ---- Berks corridor towns (Dec 2026) ----
+    ("tilden-berks", "Tilden Township", "Berks", [
+        ("https://tildentownship.com/category/agendas", "Board of Supervisors", {"match": r"/wp-content/uploads/"}),
+        ("https://tildentownship.com/category/minutes/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
+        ("https://tildentownship.com/category/planning-commission-minutes", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("caernarvon-berks", "Caernarvon Township", "Berks", [
+        ("http://www.caernarvon.org/government/board_of_supervisors/meeting_minutes.php", "Board of Supervisors", {"match": r"Board.of.Supervis"}),
+        ("http://www.caernarvon.org/government/planning_commission/planning_commission_minutes.php", "Planning Commission", {"match": r"Planning.Commission.Meeting", "kind": "minutes"}),
+        ("http://www.caernarvon.org/government/hearing_documents.php", "Hearings", {"match": r"Zoning|Hearing|Ordinance|Exhibit"})]),
+    ("upper-bern-berks", "Upper Bern Township", "Berks", [
+        ("https://upperberntownship.org/", "Board of Supervisors", {"match": r"BOS|Supervisor"}),
+        ("https://upperberntownship.org/planning-commission/", "Planning Commission", {"match": r"pc-|planning"})]),
+    ("west-reading-berks", "West Reading Borough", "Berks", [
+        ("https://westreadingborough.com/borough-council/borough-council-meeting-agendas/", "Borough Council", {"match": r"/wp-content/uploads/"}),
+        ("https://westreadingborough.com/borough-council/borough-council-meeting-minutes/", "Borough Council", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
+        ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
+        ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     # ---- Montgomery / Bucks / York: largest towns not on CivicPlus ----
     ("horsham-montgomery", "Horsham Township", "Montgomery", [
         (f"https://www.horsham.org/list.aspx?categoryid={c}", "Township Meetings", {"doc": r"files\.municipalone\.com", "match": r"agenda|minutes"})
