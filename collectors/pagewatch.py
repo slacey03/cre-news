@@ -29,6 +29,15 @@ SITES = [
         ("https://www.readingpa.gov/planning-commission-1", PC),
         ("https://www.readingpa.gov/zoning-hearing-board", ZHB),
         ("https://www.readingpa.gov/council-meeting-minutes-and-agendas", "City Council")]),
+    # ---- Lehigh Valley: more towns (Dec 2026) ----
+    ("wilson", "Wilson Borough", "Northampton", [
+        ("https://www.wilsonborough.org/boards-and-commissions/council/council-meeting-agendas/", "Borough Council", {"match": r"/uploads/20\d\d/"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/council/meetings-minutes/", "Borough Council", {"match": r"/uploads/20\d\d/", "kind": "minutes"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/agenda/", "Planning Commission", {"match": r"/uploads/20\d\d/"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/minutes/", "Planning Commission", {"match": r"/uploads/20\d\d/", "kind": "minutes"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/zoning-board/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"/uploads/20\d\d/"})]),
+    ("nazareth", "Nazareth Borough", "Northampton", [
+        ("https://www.nazarethboroughpa.com/council-minutes", "Borough Council", {"match": r"/minutes/", "kind": "minutes"})]),
     # ---- Montgomery / Bucks / York: largest towns not on CivicPlus ----
     ("horsham-montgomery", "Horsham Township", "Montgomery", [
         (f"https://www.horsham.org/list.aspx?categoryid={c}", "Township Meetings", {"doc": r"files\.municipalone\.com", "match": r"agenda|minutes"})
