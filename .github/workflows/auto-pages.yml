@@ -1,0 +1,43 @@
+name: Auto page-watcher
+# Find meeting pages on the most populous custom-site towns statewide, then propose page-watcher entries for review.
+on:
+  workflow_dispatch:
+    inputs:
+      top: { description: "How many of the most populous custom-site towns", default: "400" }
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 pypdf
+      - run: python -u tools/auto_pages.py discover pa
+        env: { TOP: "${{ inputs.top }}", SHARD: "${{ matrix.shard }}/20" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "pages-${{ matrix.shard }}", path: registry/out/pages/ }
+  build:
+    needs: discover
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 pypdf
+      - uses: actions/download-artifact@v4
+        with: { pattern: "pages-*", path: registry/out/pages, merge-multiple: true }
+      - run: python -u tools/auto_pages.py build pa
+      - name: Save
+        run: |
+          git config user.name "zoningtrack-bot"; git config user.email "actions@users.noreply.github.com"
+          git add registry/out/auto_sites_candidate.json registry/out/pages
+          git commit -m "Auto page-watcher candidates $(date -u +%F)" || exit 0
+          git pull --rebase -X theirs origin main && git push
