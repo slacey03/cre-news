@@ -29,7 +29,7 @@ def run_ddl(conn, sql, tries=40, wait=15):
     import time, psycopg
     for attempt in range(tries):
         try:
-            conn.execute("set lock_timeout = '4s'")
+            conn.execute("set statement_timeout = '10min'"); conn.execute("set lock_timeout = '4s'")
             conn.execute(sql); conn.commit()
             conn.execute("set lock_timeout = 0"); return
         except (psycopg.errors.LockNotAvailable, psycopg.errors.DeadlockDetected):

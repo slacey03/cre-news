@@ -13,15 +13,8 @@ conn.execute("set lock_timeout = '4s'")
 for r in conn.execute("""select pid, state, now() - xact_start, left(query, 100) from pg_stat_activity
                          where datname = current_database() and pid <> pg_backend_pid() and xact_start < now() - interval '1 minute'"""):
     print("  long-running session:", r)
-import time, psycopg
-for attempt in range(40):
-    try:
-        conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
-        break
-    except (psycopg.errors.LockNotAvailable, psycopg.errors.DeadlockDetected):
-        conn.rollback(); print(f"  tables busy, retrying ({attempt + 1})"); time.sleep(20)
-else:
-    raise SystemExit("tables stayed busy; try again later")
+from db import run_ddl
+run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
 print("access rules applied")
 for h, note, exp, active in conn.execute(
         "select email_hash, note, expires_at, (expires_at is null or expires_at > now()) from members order by added_at"):
