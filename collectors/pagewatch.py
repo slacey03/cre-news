@@ -56,6 +56,12 @@ SITES = [
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("fleetwood-berks", "Fleetwood Borough", "Berks", [
+        ("https://www.fleetwoodboro.com/officials-minutes/", "Borough Council", {"match": r"/wp-content/uploads/.*(agenda|minutes)"})]),
+    ("richmond-berks", "Richmond Township", "Berks", [
+        ("https://www.richmond-township.org/bos-minutes.html", "Board of Supervisors", {"match": r"/minutes/", "kind": "minutes"})]),
+    ("oley-berks", "Oley Township", "Berks", [
+        ("https://oleytownship.org/wrp/minutes/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     # ---- Montgomery / Bucks / York: largest towns not on CivicPlus ----
     ("horsham-montgomery", "Horsham Township", "Montgomery", [
         (f"https://www.horsham.org/list.aspx?categoryid={c}", "Township Meetings", {"doc": r"files\.municipalone\.com", "match": r"agenda|minutes"})

@@ -37,19 +37,6 @@
   ]
  },
  {
-  "key": "allegheny-blair",
-  "name": "Allegheny Township",
-  "county": "Blair",
-  "population": "6727",
-  "pages": [
-   [
-    "https://www.alleghenytownship.us/index.php/government/meeting-agendas",
-    "Board of Supervisors",
-    {}
-   ]
-  ]
- },
- {
   "key": "allegheny-westmoreland",
   "name": "Allegheny Township",
   "county": "Westmoreland",
@@ -95,13 +82,6 @@
    [
     "https://annvilletwp.com/commissioners-meeting-minutes/",
     "Board of Commissioners",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://annvilletwp.com/township-authority-minutes/",
-    "Township Meetings",
     {
      "kind": "minutes"
     }
@@ -156,11 +136,6 @@
   "county": "Delaware",
   "population": "16819",
   "pages": [
-   [
-    "https://astontownship.net/government/committees-boards-commissions/aston-ambulance-authority/",
-    "Township Meetings",
-    {}
-   ],
    [
     "https://astontownship.net/government/committees-boards-commissions/zoning-hearing-board/",
     "Zoning Hearing Board",
@@ -220,23 +195,9 @@
     }
    ],
    [
-    "https://bellefonte.net/government/authorities-boards-and-commissions/bellefonte-water-authority/bellefonte-authority-agenda-and-meeting-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://bellefonte.net/government/mayor-borough-council/mayors-welcome/proclamations/",
     "Borough Council",
     {}
-   ],
-   [
-    "https://bellefonte.net/historic-preservation/harb/harb-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
    ]
   ]
  },
@@ -262,28 +223,6 @@
    [
     "https://www.berwickborough.org/FIND...-314.htm",
     "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ]
-  ]
- },
- {
-  "key": "bethel-lebanon",
-  "name": "Bethel Township",
-  "county": "Lebanon",
-  "population": "5096",
-  "pages": [
-   [
-    "https://betheltwplebanon.gov/?page_id=5081",
-    "Planning Commission",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://betheltwplebanon.gov/?page_id=5075",
-    "Zoning Hearing Board",
     {
      "kind": "minutes"
     }
@@ -356,11 +295,6 @@
     "https://bridgevilleboro.com/planning-commission/",
     "Planning Commission",
     {}
-   ],
-   [
-    "https://bridgevilleboro.com/shade-tree-commission/",
-    "Township Meetings",
-    {}
    ]
   ]
  },
@@ -376,13 +310,6 @@
     {}
    ],
    [
-    "https://brightontwp.org/meetings-and-minutes/sewage-authority-btsa-meetings/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://brightontwp.org/meetings-and-minutes/planning-commission-meetings/",
     "Planning Commission",
     {
@@ -390,15 +317,8 @@
     }
    ],
    [
-    "https://brightontwp.org/meetings-and-minutes/municipal-authority-btma-meetings/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://brightontwp.org/meetings-and-minutes/parks-recreation-meetings/",
-    "Township Meetings",
+    "https://brightontwp.org/meetings-and-minutes/zoning-hearing-board-meetings/",
+    "Zoning Hearing Board",
     {
      "kind": "minutes"
     }
@@ -691,16 +611,6 @@
    ],
    [
     "https://www.chestercity.com/ceremonials/",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.chestercity.com/boards/aggregated-pension-fund-board/",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.chestercity.com/authorities/chester-economic-development-authority/",
     "Township Meetings",
     {}
    ]
@@ -1147,23 +1057,16 @@
     }
    ],
    [
-    "https://dickinsontownship.org/parks-rec/parks-recreation-board-meetings-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://dickinsontownship.org/municipal-authority/municipal-authority-board-meetings-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://dickinsontownship.org/zoning-hearing-board/zoning-hearing-board-meetings/",
     "Zoning Hearing Board",
     {}
+   ],
+   [
+    "https://dickinsontownship.org/environmental-advisory-council-meetings-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
    ]
   ]
  },
@@ -1254,16 +1157,6 @@
   "population": "7106",
   "pages": [
    [
-    "https://earltownship.com/boards-commissions-and-authoritys-agendas/",
-    "Board of Supervisors",
-    {}
-   ],
-   [
-    "https://earltownship.com/boards-commissions-and-authoritys-agendas-prior-years/",
-    "Board of Supervisors",
-    {}
-   ],
-   [
     "https://earltownship.com/minutes/",
     "Board of Supervisors",
     {
@@ -1273,13 +1166,6 @@
    [
     "https://earltownship.com/earl-township-minutes/",
     "Board of Supervisors",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://earltownship.com/western-heights-water-authority-minutes-2/",
-    "Township Meetings",
     {
      "kind": "minutes"
     }
@@ -1410,23 +1296,23 @@
     {}
    ],
    [
-    "https://eastgoshen.org/boards/municipal-authority/",
-    "Township Meetings",
-    {}
-   ],
-   [
     "https://eastgoshen.org/boards/conservancy-board/",
     "Township Meetings",
     {}
    ],
    [
-    "https://eastgoshen.org/boards/sustainability-advisory-committee/",
-    "Borough Council",
+    "https://eastgoshen.org/boards/planning-commission/",
+    "Planning Commission",
     {}
    ],
    [
-    "https://eastgoshen.org/boards/planning-commission/",
-    "Planning Commission",
+    "https://eastgoshen.org/boards/pipeline-task-force/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastgoshen.org/boards/board-of-supervisors/resolutions/",
+    "Board of Supervisors",
     {}
    ]
   ]
@@ -1498,11 +1384,6 @@
   "pages": [
    [
     "http://www.eastpennsboro.net/government/townshipmeetings.php",
-    "Board of Commissioners",
-    {}
-   ],
-   [
-    "https://www.eastpennsboro.net/government/townshipmeetings.php",
     "Board of Commissioners",
     {}
    ]
@@ -1593,13 +1474,6 @@
   "population": "10655",
   "pages": [
    [
-    "https://www.eastwhiteland.org/government/agenda_minutes/parks_recreation_board.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://www.eastwhiteland.org/government/agenda_minutes/board_of_supervisors.php",
     "Board of Supervisors",
     {
@@ -1619,8 +1493,15 @@
     }
    ],
    [
-    "https://www.eastwhiteland.org/government/agenda_minutes/historical_commission.php",
+    "https://www.eastwhiteland.org/government/agenda_minutes/open_space_trails_committee.php",
     "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eastwhiteland.org/government/agenda_minutes/environmental_advisory_council.php",
+    "Borough Council",
     {
      "kind": "minutes"
     }
@@ -1729,11 +1610,6 @@
     }
    ],
    [
-    "https://exeterborough.com/",
-    "Borough Council",
-    {}
-   ],
-   [
     "https://exeterborough.com/2026/09/23/september-24-2026-planning-commission-meeting-agenda-items/",
     "Planning Commission",
     {}
@@ -1786,11 +1662,6 @@
     }
    ],
    [
-    "https://www.foresthillspa.gov/environmental_advisory_council.php",
-    "Borough Council",
-    {}
-   ],
-   [
     "https://www.foresthillspa.gov/arts_and_culture_advisory_council.php",
     "Borough Council",
     {}
@@ -1823,13 +1694,6 @@
   "county": "Adams",
   "population": "4876",
   "pages": [
-   [
-    "https://franklintwp.us/municipal-water-authority-minutes-archive/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
    [
     "https://franklintwp.us/planning-commission-minutes-archive/",
     "Planning Commission",
@@ -1936,11 +1800,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://franklintownship.org/",
-    "Board of Supervisors",
-    {}
    ]
   ]
  },
@@ -2116,19 +1975,6 @@
   ]
  },
  {
-  "key": "gregg-union",
-  "name": "Gregg Township",
-  "county": "Union",
-  "population": "4958",
-  "pages": [
-   [
-    "https://greggtwp.org/",
-    "Planning Commission",
-    {}
-   ]
-  ]
- },
- {
   "key": "grove-city-mercer",
   "name": "Grove City Borough",
   "county": "Mercer",
@@ -2244,13 +2090,6 @@
     "https://harrisontwp.com/planning-commission-meeting-documents/",
     "Planning Commission",
     {}
-   ],
-   [
-    "https://harrisontwp.com/recreation-board-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
    ]
   ]
  },
@@ -2299,39 +2138,11 @@
     {}
    ],
    [
-    "http://hazletownship.com/municipal-government/cass-township-public-meeting-dates",
-    "Planning Commission",
-    {}
-   ],
-   [
-    "https://www.hazletownship.com/documents/hazle-twp-land-bank",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "http://hazletownship.com/documents/hazle-twp-land-bank",
-    "Township Meetings",
-    {}
-   ],
-   [
     "https://www.hazletownship.com/municipal-government/meeting-minutes",
     "Board of Supervisors",
     {
      "kind": "minutes"
     }
-   ]
-  ]
- },
- {
-  "key": "hazleton-luzerne",
-  "name": "City of Hazleton",
-  "county": "Luzerne",
-  "population": "25224",
-  "pages": [
-   [
-    "http://www.hazletoncity.org/authorities-boards-and-commissions",
-    "Township Meetings",
-    {}
    ]
   ]
  },
@@ -2542,13 +2353,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://www.twp.lancaster.pa.us/government/boards___commissions/historical_commission/agendas___minutes.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
    ]
   ]
  },
@@ -2597,11 +2401,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://lebanonpa.org/government/boards-commissions-and-authorities/planning-commision",
-    "Planning Commission",
-    {}
    ]
   ]
  },
@@ -2629,19 +2428,6 @@
    [
     "https://www.lehmantownship.com/meetings/",
     "Township Meetings",
-    {}
-   ]
-  ]
- },
- {
-  "key": "lemoyne-cumberland",
-  "name": "Lemoyne Borough",
-  "county": "Cumberland",
-  "population": "4611",
-  "pages": [
-   [
-    "https://lemoynepa.com/agendas/12-03-26-council-work-session/",
-    "Borough Council",
     {}
    ]
   ]
@@ -2778,32 +2564,28 @@
     }
    ],
    [
-    "https://www.latwp.org/government/recreation_parks_board/agendas_minutes.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://www.latwp.org/government/stormwater_authority/agendas_minutes.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://www.latwp.org/government/development_authority/agendas_minutes.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://www.latwp.org/government/planning_commission/agendas_minutes.php",
     "Planning Commission",
     {
      "kind": "minutes"
     }
+   ],
+   [
+    "https://www.latwp.org/government/zoning_hearing_board/hearing_notices_decisions.php",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.latwp.org/government/agendas_and_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.latwp.org/agenda_detail_T12_R353.php",
+    "Zoning Hearing Board",
+    {}
    ]
   ]
  },
@@ -2854,13 +2636,6 @@
     {}
    ],
    [
-    "https://www.lowerpottsgrove.org/government/agendas___minutes/../boards___commissions/sewer_authority.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://www.lowerpottsgrove.org/government/boards___commissions/zoning_hearing_board.php",
     "Zoning Hearing Board",
     {}
@@ -2869,13 +2644,6 @@
     "https://www.lowerpottsgrove.org/government/boards___commissions/planning_commission.php",
     "Planning Commission",
     {}
-   ],
-   [
-    "https://www.lowerpottsgrove.org/government/agendas___minutes/../boards___commissions/parks___recreation_board.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
    ]
   ]
  },
@@ -2973,26 +2741,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://www.cityofmeadville.org/government/authorities_boards___commissions/housing_authority_.php",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.cityofmeadville.org/government/authorities_boards___commissions/redevelopment_authority_.php",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.cityofmeadville.org/government/authorities_boards___commissions/market_authority_.php",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.cityofmeadville.org/government/authorities_boards___commissions/environmental_advisory_committee_.php",
-    "Township Meetings",
-    {}
    ]
   ]
  },
@@ -3047,7 +2795,7 @@
     }
    ],
    [
-    "https://middlesextwp.com/parks-recreation/recreation-advisory-board-agendas/",
+    "https://middlesextwp.com/public-works/separate-storm-sewer-system-ms4/meetings-training/",
     "Planning Commission",
     {}
    ]
@@ -3336,11 +3084,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://netherprovidence.org/township-boards-committees/environmental-advisory-committee/bird-town/",
-    "Township Meetings",
-    {}
    ]
   ]
  },
@@ -3375,8 +3118,8 @@
     }
    ],
    [
-    "https://newcumberlandborough.com/government/recreation-board-meetings/recreation-board-meeting-agendas/",
-    "Township Meetings",
+    "https://newcumberlandborough.com/government/zoning-hearing-board-meetings/zoning-hearing-board-meetings-agenda/",
+    "Zoning Hearing Board",
     {}
    ]
   ]
@@ -3482,11 +3225,6 @@
     }
    ],
    [
-    "https://www.newporttownship.org/newport-twp-authority",
-    "Township Meetings",
-    {}
-   ],
-   [
     "https://www.newporttownship.org/zoning-planning",
     "Planning Commission",
     {}
@@ -3571,8 +3309,8 @@
   "population": "6410",
   "pages": [
    [
-    "http://www.northeasttwp.org/",
-    "Township Meetings",
+    "http://www.northeasttwp.org/Home/ModuleID/382/ItemID/292/mctl/EventDetails",
+    "Planning Commission",
     {}
    ],
    [
@@ -3628,16 +3366,16 @@
     {}
    ],
    [
-    "https://northlebanontwppa.gov/municipal-authority/",
-    "Township Meetings",
-    {}
-   ],
-   [
     "https://northlebanontwppa.gov/planning-commission-meeting-minutes-archives/",
     "Planning Commission",
     {
      "kind": "minutes"
     }
+   ],
+   [
+    "https://northlebanontwppa.gov/zoning-hearing-board/",
+    "Zoning Hearing Board",
+    {}
    ]
   ]
  },
@@ -3740,11 +3478,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://www.peachbottomtownship.org/",
-    "Planning Commission",
-    {}
    ]
   ]
  },
@@ -3908,7 +3641,7 @@
     }
    ],
    [
-    "https://www.plumstead.org/",
+    "https://www.plumstead.org/index.html?scrollto=agendas",
     "Township Meetings",
     {}
    ]
@@ -3928,16 +3661,6 @@
    [
     "https://www.poconopa.gov/planning-commission",
     "Planning Commission",
-    {}
-   ],
-   [
-    "https://www.poconopa.gov/civil-service-commission",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://www.poconopa.gov/environmental-advisory-council",
-    "Borough Council",
     {}
    ]
   ]
@@ -3993,11 +3716,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://providencetownship.com/",
-    "Zoning Hearing Board",
-    {}
    ]
   ]
  },
@@ -4216,11 +3934,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://salemtownshippa.com/",
-    "Planning Commission",
-    {}
    ]
   ]
  },
@@ -4252,26 +3965,6 @@
    [
     "https://scott-twp.com/government/planning-commission/?meeting_year=2025",
     "Planning Commission",
-    {}
-   ]
-  ]
- },
- {
-  "key": "scott-columbia",
-  "name": "Scott Township",
-  "county": "Columbia",
-  "population": "5095",
-  "pages": [
-   [
-    "http://scott-township.com/?page_id=6",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "http://scott-township.com/",
-    "Township Meetings",
     {}
    ]
   ]
@@ -4362,19 +4055,6 @@
   ]
  },
  {
-  "key": "shenandoah-schuylkill",
-  "name": "Shenandoah Borough",
-  "county": "Schuylkill",
-  "population": "4998",
-  "pages": [
-   [
-    "http://shenandoahpa.org/",
-    "Township Meetings",
-    {}
-   ]
-  ]
- },
- {
   "key": "shrewsbury-york",
   "name": "Shrewsbury Township",
   "county": "York",
@@ -4396,16 +4076,16 @@
   "population": "14484",
   "pages": [
    [
-    "https://www.sstwp.org/government/resolutions/index.php",
-    "Township Meetings",
-    {}
-   ],
-   [
     "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
     "Zoning Hearing Board",
     {
      "kind": "minutes"
     }
+   ],
+   [
+    "https://www.sstwp.org/government/resolutions/index.php",
+    "Township Meetings",
+    {}
    ],
    [
     "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
@@ -4460,16 +4140,6 @@
   "population": "7348",
   "pages": [
    [
-    "https://smithfieldtownship.com/boards-and-commissions/environmental-advisory-council-2025/",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://smithfieldtownship.com/boards-and-commissions/environmental-advisory-council-2026/",
-    "Borough Council",
-    {}
-   ],
-   [
     "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
     "Board of Supervisors",
     {}
@@ -4490,18 +4160,8 @@
     }
    ],
    [
-    "https://soleburytwp.org/environmental-advisory-council",
-    "Borough Council",
-    {}
-   ],
-   [
     "https://soleburytwp.org/planning",
     "Planning Commission",
-    {}
-   ],
-   [
-    "https://soleburytwp.org/historical-architectural-review-board",
-    "Township Meetings",
     {}
    ]
   ]
@@ -4851,17 +4511,17 @@
     {}
    ],
    [
-    "https://tarentumboro.com/resources/meetings/2025-03-11-regular-council-meeting",
-    "Borough Council",
-    {}
-   ],
-   [
     "https://tarentumboro.com/resources/meetings/2026-03-10-regular-council-meeting",
     "Borough Council",
     {}
    ],
    [
     "https://tarentumboro.com/resources/meetings/2026-04-14-regular-council-meeting",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://tarentumboro.com/resources/meetings/2025-03-11-regular-council-meeting",
     "Borough Council",
     {}
    ]
@@ -5033,13 +4693,6 @@
     }
    ],
    [
-    "https://www.uatwp.org/government/agendas___minutes/stormwater_authority.php",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
     "https://www.uatwp.org/government/agendas___minutes/sewer_advisory_board.php",
     "Township Meetings",
     {
@@ -5056,6 +4709,13 @@
    [
     "https://www.uatwp.org/government/agendas___minutes/zoning_hearing_board.php",
     "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.uatwp.org/government/agendas_minutes/../agendas___minutes/public_improvements_stormwater_improvements_committee.php",
+    "Township Meetings",
     {
      "kind": "minutes"
     }
@@ -5094,11 +4754,6 @@
    [
     "https://uptownship.org/planning-commission/",
     "Planning Commission",
-    {}
-   ],
-   [
-    "https://uptownship.org/civil-service-commission/",
-    "Township Meetings",
     {}
    ]
   ]
@@ -5206,35 +4861,35 @@
   "population": "7308",
   "pages": [
    [
-    "https://westcocalicotownship.com/authority-minutes-10-13-26/",
+    "https://westcocalicotownship.com/supervisors-minutes-11-05-26/",
     "Board of Supervisors",
     {
      "kind": "minutes"
     }
    ],
    [
-    "https://westcocalicotownship.com/authority-minutes-9-08-26/",
+    "https://westcocalicotownship.com/supervisors-minutes-10-28-26/",
     "Board of Supervisors",
     {
      "kind": "minutes"
     }
    ],
    [
-    "https://westcocalicotownship.com/authority-minutes-8-11-26/",
+    "https://westcocalicotownship.com/supervisors-minutes-10-20-26/",
     "Board of Supervisors",
     {
      "kind": "minutes"
     }
    ],
    [
-    "https://westcocalicotownship.com/authority-minutes-7-14-26/",
+    "https://westcocalicotownship.com/supervisors-minutes-10-23-26/",
     "Board of Supervisors",
     {
      "kind": "minutes"
     }
    ],
    [
-    "https://westcocalicotownship.com/authority-minutes-6-9-26/",
+    "https://westcocalicotownship.com/supervisors-minutes-10-01-26/",
     "Board of Supervisors",
     {
      "kind": "minutes"
@@ -5311,11 +4966,6 @@
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://whitedeertownship.org/",
-    "Planning Commission",
-    {}
    ]
   ]
  },
@@ -5325,13 +4975,6 @@
   "county": "Allegheny",
   "population": "13938",
   "pages": [
-   [
-    "https://whitehallboro.gov/agendas-meeting-minutes/recreation/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ],
    [
     "https://whitehallboro.gov/agendas-meeting-minutes/zhb/",
     "Zoning Hearing Board",

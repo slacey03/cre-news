@@ -23,7 +23,14 @@ MIN_RECENT = 3
 SINCE = date(2025, 1, 1)
 
 NOT_MEETING_PAGE = re.compile(r"form|permit|application|newsletter|ordinance|code|budget|financ|audit|job|employ|bid|rfp|"
-                              r"recycl|trash|parks?\b|recreation|library|police|fire|tax|utilit|sewer|water|calendar-of-events", re.I)
+                              r"recycl|trash|parks?\b|recreation|library|police|fire|tax|utilit|sewer|water|calendar-of-events|authorit|land.bank|pension|"
+                              r"civil.service|historic|environmental|shade.tree|emergency", re.I)
+
+
+def norm(u):
+    """Same page whether http/https, with or without www or a trailing slash."""
+    u = urlparse(u)
+    return (u.netloc.lower().removeprefix("www.") + u.path.rstrip("/") + ("?" + u.query if u.query else "")).lower()
 BOARDS = [
     ("Zoning Hearing Board", re.compile(r"zoning.hearing|\bzhb\b|zoning.board", re.I)),
     ("Planning Commission", re.compile(r"planning|\bpc[-_ ]", re.I)),
@@ -31,6 +38,7 @@ BOARDS = [
     ("Board of Supervisors", re.compile(r"supervisor|\bbos\b", re.I)),
     ("Board of Commissioners", re.compile(r"commissioner|\bboc\b", re.I)),
 ]
+HARD_SKIP = re.compile(r"authorit|land.bank|pension|library|recreation|historic", re.I)   # meetings, but not development
 MEETINGISH = re.compile(r"agenda|minute|meeting|hearing|packet|session", re.I)
 
 
@@ -75,7 +83,13 @@ def build(region):
     for f in sorted(glob.glob(os.path.join(PAGES, "*.json"))):
         t = json.load(open(f)); stats["towns"] += 1
         kept = []
+        seen_pages = set()
         for p in t["pages"]:
+            if urlparse(p["url"]).path.strip("/") == "" or norm(p["url"]) in seen_pages:
+                continue                    # homepages and http/https copies of the same page
+            seen_pages.add(norm(p["url"]))
+            if HARD_SKIP.search(urlparse(p["url"]).path + " " + p.get("title", "")):
+                continue
             if NOT_MEETING_PAGE.search(urlparse(p["url"]).path + " " + p.get("title", "")) and not MEETINGISH.search(p["url"]):
                 continue
             recent = set()
@@ -85,7 +99,7 @@ def build(region):
                     continue
                 d = parse_date(text, fname)
                 if d and SINCE <= d <= date.today():
-                    recent.add(href)
+                    recent.add(norm(href))
             if len(recent) >= MIN_RECENT:
                 kept.append((p, recent))
         # drop pages whose recent documents are all listed on a bigger page already kept
