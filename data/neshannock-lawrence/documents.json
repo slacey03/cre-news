@@ -1,4 +1,19 @@
 {
+ "agenda_01192026-38": {
+  "board": "Planning Commission",
+  "chars": 641,
+  "collected_at": "2026-12-04T05:32:40+00:00",
+  "county": "Lawrence",
+  "doc_id": "agenda_01192026-38",
+  "kind": "agenda",
+  "meeting_date": "2026-01-19",
+  "municipality": "Neshannock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Regular Meeting Agenda (PDF)",
+  "url": "https://www.neshannock.org/AgendaCenter/ViewFile/Agenda/_01192026-38"
+ },
  "agenda_06092026-53": {
   "board": "Zoning Hearing Board",
   "chars": 1217,
