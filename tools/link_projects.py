@@ -527,6 +527,12 @@ def main():
             cur.executemany("update projects set pipeline_id = %s where id = %s",
                             [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
     run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
+    conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
+    try:
+        conn.execute("vacuum (analyze) pipeline")
+    except Exception as ex:
+        print("  vacuum skipped:", str(ex)[:80])
+    conn.autocommit = False
     print("access rules applied (public teaser + members-only pipeline); members on list:",
           conn.execute("select count(*) from members").fetchone()[0])
     report(rows, pipeline)

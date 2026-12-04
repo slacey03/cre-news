@@ -40,6 +40,7 @@ create or replace view public.pipeline_teaser as
     and last_seen <= current_date + 60
   order by last_seen desc nulls last
   limit 15;
+create index if not exists pipeline_last_seen_idx on pipeline (last_seen desc nulls last);   -- keeps the teaser and dashboard fast
 create or replace view public.pipeline_stats as
   select (select count(*) from pipeline) as projects,
          (select count(distinct municipality_key) from pipeline) as municipalities,
