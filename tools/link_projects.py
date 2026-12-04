@@ -284,12 +284,17 @@ def build(rows):
     for r in rows:
         groups[uf.find(r["id"])].append(r)
 
-    pipeline, mapping = [], {}
+    pipeline, mapping, used_ids = [], {}, set()
     for g in groups.values():
         g.sort(key=lambda r: (r.get("meeting_date") or "", r["id"]))
         m = g[0]["municipality_key"]
         anchor = sorted(f"{k[0]}:{k[1]}" for r in g for k in r["_keys"]) or [f"row:{g[0]['document_id']}:{g[0]['name']}"]
-        pid = hashlib.md5(f"{m}|{anchor[0]}".encode()).hexdigest()[:16]
+        # two groups can share their first key (same brand in one town, different addresses): use the next key that's free
+        for a in anchor + ["|".join(anchor) + "|" + g[0]["id"]]:
+            pid = hashlib.md5(f"{m}|{a}".encode()).hexdigest()[:16]
+            if pid not in used_ids:
+                break
+        used_ids.add(pid)
 
         def latest(field):
             for r in reversed(g):
