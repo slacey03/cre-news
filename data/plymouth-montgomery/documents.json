@@ -44,6 +44,21 @@
   "title": "Agenda",
   "url": "https://www.plymouthtownship.org/download/Citizen%20Boards/zoning_hearing_board/2026/agendas/April-2026-ZHB-Agenda2.pdf"
  },
+ "agenda2d0e9caf2e0f": {
+  "board": "Planning Agency",
+  "chars": 514,
+  "collected_at": "2026-12-04T01:16:36+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "Plymouth Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plymouthtownship.org/videos/2026-planning-agency-videos/",
+  "title": "Agenda",
+  "url": "https://www.plymouthtownship.org/download/Citizen%20Boards/plymouth_township_planning_agency/2026/agendas/2026_1202_Planning-Agency-Agenda.pdf"
+ },
  "agenda305d6389337c": {
   "board": "Zoning Hearing Board",
   "chars": 910,
@@ -568,6 +583,21 @@
   "source_page": "https://www.plymouthtownship.org/videos/2026-planning-agency-videos/",
   "title": "Minutes",
   "url": "https://www.plymouthtownship.org/download/Citizen%20Boards/plymouth_township_planning_agency/2026/minutes/February-2026-PA-Minutes.pdf"
+ },
+ "minutesc67a3398bafb": {
+  "board": "Township Council",
+  "chars": 20609,
+  "collected_at": "2026-12-04T01:16:20+00:00",
+  "county": "Montgomery",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Plymouth Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "source_page": "https://www.plymouthtownship.org/videos/2026-business-meeting-videos/",
+  "title": "Minutes",
+  "url": "https://www.plymouthtownship.org/download/Plymouth%20Council/2026/business_meeting_minutes/PTREGMEETING-10-13-26.pdf"
  },
  "minuteseb9a6ccc3d9f": {
   "board": "Township Council",

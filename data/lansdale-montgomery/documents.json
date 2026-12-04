@@ -1063,5 +1063,20 @@
   "pages": 16,
   "title": "Economic Development Committee Minutes",
   "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Minutes/_10262026-2105"
+ },
+ "minutes_11042026-2108": {
+  "board": "Code Enforcement & Land Planning Committee",
+  "chars": 3453,
+  "collected_at": "2026-12-04T00:57:12+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_11042026-2108",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Lansdale Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Code Enforcement & Land Planning Committee Minutes",
+  "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Minutes/_11042026-2108"
  }
 }

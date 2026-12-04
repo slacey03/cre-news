@@ -1319,6 +1319,21 @@
   "title": "Planning Commission Regular Meeting Agenda (PDF)",
   "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_12022026-770"
  },
+ "agenda_12212026-772": {
+  "board": "Zoning Hearing Board",
+  "chars": 2328,
+  "collected_at": "2026-12-04T00:51:40+00:00",
+  "county": "Northampton",
+  "doc_id": "agenda_12212026-772",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Zoning Hearing Board Regular Meeting Agenda (PDF)",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_12212026-772"
+ },
  "minutes_01022026-656": {
   "board": "City Council",
   "chars": 4500,
@@ -1813,6 +1828,21 @@
   "pages": 7,
   "title": "City Council Minutes",
   "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Minutes/_10282026-760"
+ },
+ "minutes_11042026-763": {
+  "board": "Planning Commission",
+  "chars": 15293,
+  "collected_at": "2026-12-04T00:51:30+00:00",
+  "county": "Northampton",
+  "doc_id": "minutes_11042026-763",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Minutes/_11042026-763"
  },
  "minutes_11162026-764": {
   "board": "Zoning Hearing Board",

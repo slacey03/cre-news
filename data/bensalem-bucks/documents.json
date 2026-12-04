@@ -284,6 +284,21 @@
   "title": "Agenda",
   "url": "https://bensalempa.gov/wp-content/uploads/2026/05/Council-Agenda-052626-update.pdf"
  },
+ "agenda6d4a09ab6f2d": {
+  "board": "Township Council",
+  "chars": 2731,
+  "collected_at": "2026-12-04T01:17:01+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Bensalem Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://bensalempa.gov/meeting-agendas-and-minutes/council/",
+  "title": "Council Agenda 120726 Budget",
+  "url": "https://bensalempa.gov/wp-content/uploads/2026/12/Council-Agenda-120726-Budget.pdf"
+ },
  "agenda6d95edce5fb5": {
   "board": "Township Council",
   "chars": 3265,
