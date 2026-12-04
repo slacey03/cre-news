@@ -19,6 +19,10 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 # key: (name, county, tenant)
 SITES = {
     "muhlenberg-berks": ("Muhlenberg Township", "Berks", "muhlenbergtwppa"),
+    "state-college-centre": ("State College Borough", "Centre", "statecollegepa"),
+    "hampden-cumberland": ("Hampden Township", "Cumberland", "hampdentwppa"),
+    "west-chester-chester": ("West Chester Borough", "Chester", "westchesterpa"),
+    "fox-chapel-allegheny": ("Fox Chapel Borough", "Allegheny", "foxchapelpa"),
 }
 
 FILE_KINDS = re.compile(r"agenda|minutes|packet", re.I)

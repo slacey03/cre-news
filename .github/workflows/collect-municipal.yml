@@ -17,40 +17,50 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
+    # Parallel jobs: each collector (CivicPlus and the page watcher split further) saves only its own towns' folders
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ inputs.lookback_days != '' && 330 || 90 }}
+    timeout-minutes: ${{ inputs.lookback_days != '' && 330 || 120 }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { collector: civicplus, shard: "0/4" }
+          - { collector: civicplus, shard: "1/4" }
+          - { collector: civicplus, shard: "2/4" }
+          - { collector: civicplus, shard: "3/4" }
+          - { collector: pagewatch, shard: "0/3" }
+          - { collector: pagewatch, shard: "1/3" }
+          - { collector: pagewatch, shard: "2/3" }
+          - { collector: civicclerk, shard: "" }
+          - { collector: nastudios, shard: "" }
+          - { collector: revize, shard: "" }
+          - { collector: legistar, shard: "" }
+          - { collector: lvpc, shard: "" }
+          - { collector: bcpc, shard: "" }
     env:
       LOOKBACK_DAYS: ${{ inputs.lookback_days || '190' }}
       LVPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
       BCPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
+      SHARD: ${{ matrix.shard }}
+      RUN_IT: ${{ inputs.collector == '' || inputs.collector == 'all' || inputs.collector == matrix.collector }}
     steps:
       - uses: actions/checkout@v4
-        with: { ref: main }   # a queued run starts from the latest saved data, not the commit that triggered it
+        if: env.RUN_IT == 'true'
+        with: { ref: main }   # start from the latest saved data, not the commit that triggered the run
       - uses: actions/setup-python@v5
+        if: env.RUN_IT == 'true'
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils
-      - run: pip install requests beautifulsoup4 "pypdf[crypto]" pdf2image pytesseract
-      - run: python collectors/civicplus.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'civicplus') }}
-      - run: python collectors/nastudios.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'nastudios') }}
-      - run: python collectors/revize.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'revize') }}
-      - run: python collectors/legistar.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'legistar') }}
-      - run: python collectors/lvpc.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'lvpc') }}
-      - run: python collectors/bcpc.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'bcpc') }}
-      - run: python collectors/civicclerk.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'civicclerk') }}
-      - run: python collectors/pagewatch.py ${{ inputs.keys }}
-        if: ${{ !cancelled() && (inputs.collector == '' || inputs.collector == 'all' || inputs.collector == 'pagewatch') }}
+        if: env.RUN_IT == 'true'
+      - run: pip install requests beautifulsoup4 "pypdf[crypto]" pdf2image pytesseract python-docx
+        if: env.RUN_IT == 'true'
+      - run: python -u collectors/${{ matrix.collector }}.py ${{ inputs.keys }}
+        if: env.RUN_IT == 'true'
       - name: Save collected documents
-        if: ${{ always() }}   # keep what was collected even if a long backfill is cut off
+        if: ${{ always() && env.RUN_IT == 'true' }}   # keep what was collected even if a long backfill is cut off
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add data
-          git commit -m "Collect municipal documents $(date -u +%F)" || exit 0
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          git commit -m "Collect ${{ matrix.collector }} ${{ matrix.shard }} $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase origin main && git push && break; sleep $((i * 7)); done

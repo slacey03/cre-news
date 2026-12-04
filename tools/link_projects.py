@@ -94,7 +94,7 @@ def name_key(name):
     return k
 
 
-REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json")]
+REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json", "pa.json")]
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
@@ -112,7 +112,11 @@ def load_registry():
     out = []
     for f in REGISTRIES:
         if os.path.exists(f):
-            out += json.load(open(f))
+            rows = json.load(open(f))
+            if f.endswith("pa.json"):   # statewide list: lower priority when a bare town name is ambiguous
+                for m in rows:
+                    m["_statewide"] = True
+            out += rows
     return out
 
 
@@ -133,7 +137,8 @@ def muni_resolver():
             return None
         t = text.lower()
         head = norm(re.split(r"[,(;]", text)[0])
-        cands = by.get(head) or [m for k, ms in by.items() for m in ms if k and re.search(rf"\b{re.escape(k)}\b", norm(text))]
+        exact = {id(m): m for m in (by.get(head) or []) + (bare.get(head) or [])}   # 'Hanover Township (Northampton)' too
+        cands = list(exact.values()) or [m for k, ms in by.items() for m in ms if k and re.search(rf"\b{re.escape(k)}\b", norm(text))]
         if counties:  # a county planning commission's report only covers its own county
             inc = lambda m: any(c in (m.get("county") or "").lower() for c in counties)
             cands = [m for m in cands if inc(m)]
@@ -149,6 +154,8 @@ def muni_resolver():
                 cands = [m for m in cands if m.get("type") == kind] or cands
             cty = [m for m in cands if (m.get("county") or "").lower() in t]
             cands = cty or cands
+            if not cty and not counties:   # no county to go on: keep to our core regions over same-named towns statewide
+                cands = [m for m in cands if not m.get("_statewide")] or cands
             # prefer the longest name match ('lower macungie' over 'macungie')
             cands.sort(key=lambda m: -len(norm(m["name"])))
         return cands[0]

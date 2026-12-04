@@ -368,11 +368,15 @@ def collect(site):
 
 
 if __name__ == "__main__":
+    from concurrent.futures import ThreadPoolExecutor
+    from civicplus import shard_of
     only = sys.argv[1:]
-    for s in SITES:
-        if not only or s[0] in only:
-            try:
-                record_health(s[0], new=collect(s))
-            except Exception as e:
-                print(f"[{s[0]}] SKIPPED: {e}")
-                record_health(s[0], error=e)
+    todo = shard_of([x for x in SITES if not only or x[0] in only], lambda x: x[0])
+    def run(site):
+        try:
+            record_health(site[0], new=collect(site))
+        except Exception as e:
+            print(f"[{site[0]}] SKIPPED: {e}")
+            record_health(site[0], error=e)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        list(ex.map(run, todo))
