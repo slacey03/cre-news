@@ -19,7 +19,7 @@ jobs:
           fail=0
           get() { curl -s -H "apikey: $KEY" "$URL/$1"; }
           n=$(get "pipeline_teaser?select=id" | jq 'if type=="array" then length else -1 end'); echo "teaser rows: $n"
-          [ "$n" -ge 1 ] && [ "$n" -le 15 ] || { echo "FAIL teaser"; fail=1; }
+          [ "$n" -ge 1 ] && [ "$n" -le 15 ] || { echo "FAIL teaser: $(get 'pipeline_teaser?select=id' | head -c 300)"; fail=1; }
           s=$(get "pipeline_stats?select=projects" | jq -r '.[0].projects // "none"'); echo "stats projects: $s"
           [ "$s" != "none" ] || { echo "FAIL stats"; fail=1; }
           m=$(get "market_pulse?select=month&limit=50" | jq 'if type=="array" then length else -1 end'); echo "market pulse months: $m"
