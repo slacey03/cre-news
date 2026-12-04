@@ -1,9 +1,8 @@
-"""Read-only: dashboard payload size per project."""
+"""Read-only: the dashboard's slim select works; counties filled."""
 import os, psycopg
+SLIM = "id,municipality_key,municipality,county,name,address,parcel,plan_numbers,owner,applicant,zoning,use,size,acres,square_feet,category,stage,outcome,request,boards,first_seen,last_seen,mentions,news,news_first,status,lat,lon"
 with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    n, avg, tot = c.execute("select count(*), avg(pg_column_size(p.*))::int, pg_size_pretty(sum(pg_column_size(p.*))) from pipeline p").fetchone()
-    print("ROWS", n, "avg bytes", avg, "total", tot)
-    print("COLS", c.execute("""select string_agg(a.attname || ':' || coalesce(avg_width,0), ', ' order by avg_width desc)
-        from pg_attribute a left join pg_stats s on s.tablename='pipeline' and s.attname=a.attname
-        where a.attrelid='pipeline'::regclass and a.attnum>0 and not a.attisdropped""").fetchone()[0][:600])
-    print("COUNTIES", c.execute("select count(distinct county) from pipeline").fetchone())
+    n, size = c.execute(f"select count(*), pg_size_pretty(sum(pg_column_size(row({SLIM})))) from pipeline").fetchone()
+    print("SLIM", n, "projects, list size", size)
+    print("NOCOUNTY", c.execute("select count(*) from pipeline where county is null").fetchone()[0])
+    for r in c.execute("select county, count(*) from pipeline group by 1 order by 2 desc limit 25"): print("  ", r)
