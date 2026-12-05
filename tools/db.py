@@ -23,7 +23,7 @@ def connect():
     sys.exit(1)
 
 
-def run_ddl(conn, sql, tries=40, wait=15):
+def run_ddl(conn, sql, tries=150, wait=15):
     """Run table changes without stalling the site: wait at most 4s for a lock, then step aside and retry.
     (A lock request that waits makes every dashboard read queue up behind it.)"""
     import time, psycopg
