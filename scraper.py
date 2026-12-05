@@ -583,7 +583,7 @@ CITY_COUNTY = {
     "williamsport": "Lycoming", "lock haven": "Clinton", "chambersburg": "Franklin", "gettysburg": "Adams",
     "hanover pa": "York", "york": "York", "carlisle": "Cumberland", "mechanicsburg": "Cumberland", "harrisburg": "Dauphin",
     "hershey": "Dauphin", "lebanon": "Lebanon", "lancaster": "Lancaster", "reading": "Berks", "wyomissing": "Berks",
-    "allentown": "Lehigh", "bethlehem": "Northampton", "easton": "Northampton", "scranton": "Lackawanna",
+    "lehigh valley": "Lehigh", "allentown": "Lehigh", "bethlehem": "Northampton", "easton": "Northampton", "scranton": "Lackawanna",
     "wilkes-barre": "Luzerne", "hazleton": "Luzerne", "stroudsburg": "Monroe", "pottsville": "Schuylkill",
     "philadelphia": "Philadelphia", "king of prussia": "Montgomery", "norristown": "Montgomery", "doylestown": "Bucks",
     "west chester": "Chester", "exton": "Chester", "media pa": "Delaware", "sunbury": "Northumberland",
@@ -640,17 +640,27 @@ def tag_place(article):
     """Counties and region a story is about (for the NewsTracker filters). 'Statewide' when no county is named."""
     text = normalize_text((article.get("title") or "") + " " + (article.get("summary") or ""))
     found = []
+    other_state = any(m in text for m in OTHER_STATE_MARKERS) or any(m in text for m in (" n.j.", " nj ", "new jersey", " ohio", "n.y.", " md."))
     for c in ALL_COUNTIES:
         if _word_match(f"{c.lower()} county", text) and c not in found:
+            if c in AMBIGUOUS_COUNTIES and other_state:
+                continue
+            if c == "Warren" and any(k in text for k in ("lehighvalleylive", "phillipsburg", "lehigh valley")):
+                continue   # Warren County, N.J., across the river from Easton
             found.append(c)
     for city, c in CITY_COUNTY.items():
         if c not in found and _word_match(city, text):
+            if city == "new castle" and "new castle county" in text:
+                continue   # Delaware
             found.append(c)
     if not found:
         if not TOWNS:
             TOWNS.update(_town_index())
         for town, c in TOWNS.items():
-            if town in text and _word_match(town, text) and c not in found:
+            if town not in text or c in found:
+                continue
+            if (" " in town and _word_match(town, text)) or _word_match(town + " township", text) or _word_match(town + " borough", text) \
+                    or _word_match(town + " twp", text):
                 found.append(c)
                 if len(found) >= 3:
                     break
