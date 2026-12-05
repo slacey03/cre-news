@@ -1,5 +1,5 @@
 import os, psycopg
 c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-for pat in ["%imperial way%", "%ruppsville%", "%sunset orchard%"]:
-    for r in c.execute("select municipality, name, address, status, last_seen, lat is not null from pipeline where lower(coalesce(address,'')||' '||name) like %s limit 5", (pat,)):
-        print(pat, r)
+print("HOW", c.execute("select how, count(*) from news_reads group by 1 order by 2 desc").fetchall())
+for r in c.execute("select outlet, left(url,70), how from news_reads limit 20"): print("READ", r)
+for r in c.execute("select name, address, municipality, county, category, stage from news_mentions limit 18"): print("PROJ", r)
