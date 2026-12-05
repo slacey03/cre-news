@@ -711,6 +711,12 @@
       <button class="filter-btn" data-filter="industrial">Industrial</button>
       <button class="filter-btn" data-filter="medical">Medical</button>
     </div>
+    <select class="sort-select" id="region">
+      <option value="all">All of Pennsylvania</option>
+      <option>Southeast</option><option>Lehigh Valley</option><option>Northeast</option><option>South Central</option>
+      <option>North Central</option><option>Southwest</option><option>Northwest</option><option>Statewide</option>
+    </select>
+    <select class="sort-select" id="county"><option value="all">All counties</option></select>
     <select class="sort-select" id="sort">
       <option value="rank">Sort: Relevance</option>
       <option value="date">Sort: Newest</option>
@@ -38972,6 +38978,7 @@ let DATA = null;
 let activeFilter = 'all';
 let activeSort = 'rank';
 let searchTerm = '';
+let activeRegion = 'all', activeCounty = 'all';
 let currentPage = 1;
 const PAGE_SIZE = 36;
 
@@ -39071,6 +39078,23 @@ function matchesFilter(article, filter) {
   return true;
 }
 
+// Region / county (tagged by the scraper; older stories without tags count as statewide)
+function matchesPlace(a) {
+  const regions = a.regions || ['Statewide'], counties = a.counties || [];
+  if (activeRegion !== 'all' && !regions.includes(activeRegion)) return false;
+  if (activeCounty !== 'all' && !counties.includes(activeCounty)) return false;
+  return true;
+}
+function fillCounties() {
+  const sel = document.getElementById('county'), keep = activeCounty, n = {};
+  DATA.articles.forEach(a => (a.counties || []).forEach(c => {
+    if (activeRegion === 'all' || (a.regions || []).includes(activeRegion)) n[c] = (n[c] || 0) + 1;
+  }));
+  sel.innerHTML = '<option value="all">All counties</option>' + Object.keys(n).sort()
+    .map(c => `<option value="${c}">${c} County (${n[c]})</option>`).join('');
+  sel.value = n[keep] ? keep : 'all'; activeCounty = sel.value;
+}
+
 function matchesSearch(article, term) {
   if (!term) return true;
   const t = term.toLowerCase();
@@ -39089,6 +39113,7 @@ function render() {
   DATA.articles.forEach(cleanArticle);
   const list = DATA.articles
     .filter(a => matchesFilter(a, activeFilter))
+    .filter(matchesPlace)
     .filter(a => matchesSearch(a, searchTerm));
 
   if (activeSort === 'date') {
@@ -39227,6 +39252,7 @@ function escapeHtml(s) {
 }
 
 function renderStats() {
+  fillCounties();
   document.getElementById('stat-count').innerHTML = DATA.articles.length;
   document.getElementById('stat-high').innerHTML = DATA.articles.filter(a => a.topic_score >= HIGH_SIGNAL).length;
 
@@ -39290,6 +39316,13 @@ document.getElementById('filter-group').addEventListener('click', e => {
     currentPage = 1;
     render();
   }
+});
+
+document.getElementById('region').addEventListener('change', e => {
+  activeRegion = e.target.value; currentPage = 1; fillCounties(); render();
+});
+document.getElementById('county').addEventListener('change', e => {
+  activeCounty = e.target.value; currentPage = 1; render();
 });
 
 document.getElementById('sort').addEventListener('change', e => {

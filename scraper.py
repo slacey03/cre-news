@@ -7,6 +7,7 @@ scores articles, outputs JSON for the dashboard.
 import feedparser
 import requests
 import json
+import os
 import re
 import time
 from datetime import datetime, timezone
@@ -558,6 +559,136 @@ def _word_match(needle, text):
     return re.search(pattern, text) is not None
 
 
+
+# ===== STATEWIDE (v9, Dec 2026) =====
+# All 67 counties, grouped into regions for the NewsTracker filters.
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+from pa_regions import REGIONS, COUNTY_REGION  # noqa: E402
+
+ALL_COUNTIES = sorted(COUNTY_REGION)
+# County names that also exist in nearby states: they count only with a Pennsylvania signal nearby.
+AMBIGUOUS_COUNTIES = {"Adams", "Armstrong", "Beaver", "Bedford", "Butler", "Cameron", "Crawford", "Elk", "Erie", "Fayette",
+                      "Forest", "Franklin", "Fulton", "Greene", "Indiana", "Jefferson", "Lawrence", "Mercer", "Perry",
+                      "Somerset", "Warren", "Washington"}
+# Cities and towns -> county, for tagging stories that never name the county.
+CITY_COUNTY = {
+    "pittsburgh": "Allegheny", "monroeville": "Allegheny", "mckeesport": "Allegheny", "bethel park": "Allegheny",
+    "cranberry township": "Butler", "wexford": "Allegheny", "robinson township": "Allegheny", "north shore": "Allegheny",
+    "greensburg": "Westmoreland", "latrobe": "Westmoreland", "murrysville": "Westmoreland", "irwin": "Westmoreland",
+    "canonsburg": "Washington", "southpointe": "Washington", "uniontown": "Fayette", "waynesburg": "Greene",
+    "altoona": "Blair", "johnstown": "Cambria", "erie": "Erie", "meadville": "Crawford", "new castle": "Lawrence",
+    "hermitage": "Mercer", "sharon": "Mercer", "grove city": "Mercer", "oil city": "Venango", "franklin pa": "Venango",
+    "bradford pa": "McKean", "st. marys": "Elk", "dubois": "Clearfield", "state college": "Centre", "bellefonte": "Centre",
+    "williamsport": "Lycoming", "lock haven": "Clinton", "chambersburg": "Franklin", "gettysburg": "Adams",
+    "hanover pa": "York", "york": "York", "carlisle": "Cumberland", "mechanicsburg": "Cumberland", "harrisburg": "Dauphin",
+    "hershey": "Dauphin", "lebanon": "Lebanon", "lancaster": "Lancaster", "reading": "Berks", "wyomissing": "Berks",
+    "allentown": "Lehigh", "bethlehem": "Northampton", "easton": "Northampton", "scranton": "Lackawanna",
+    "wilkes-barre": "Luzerne", "hazleton": "Luzerne", "stroudsburg": "Monroe", "pottsville": "Schuylkill",
+    "philadelphia": "Philadelphia", "king of prussia": "Montgomery", "norristown": "Montgomery", "doylestown": "Bucks",
+    "west chester": "Chester", "exton": "Chester", "media pa": "Delaware", "sunbury": "Northumberland",
+    "bloomsburg": "Columbia", "lewisburg": "Union", "selinsgrove": "Snyder", "huntingdon": "Huntingdon",
+    "butler pa": "Butler", "beaver falls": "Beaver", "indiana pa": "Indiana", "kittanning": "Armstrong",
+    "somerset pa": "Somerset", "bedford pa": "Bedford", "warren pa": "Warren", "clarion": "Clarion",
+}
+UNAMBIGUOUS_WEST = ["pittsburgh", "monroeville", "mckeesport", "cranberry township", "latrobe", "murrysville", "canonsburg",
+                    "southpointe", "altoona", "meadville", "state college", "bellefonte", "chambersburg", "gettysburg",
+                    "western pennsylvania", "western pa", "southwestern pennsylvania", "northwestern pennsylvania",
+                    "central pennsylvania", "central pa", "allegheny county", "westmoreland county", "cambria county",
+                    "blair county", "huntingdon county", "juniata county", "mifflin county", "clearfield county",
+                    "mckean county", "venango county", "clarion county"]
+EASTERN_PA_TERMS += [f"{c.lower()} county" for c in ALL_COUNTIES if f"{c.lower()} county" not in EASTERN_PA_TERMS]
+EASTERN_PA_TERMS += [t for t in UNAMBIGUOUS_WEST + ["erie", "johnstown", "greensburg", "uniontown", "new castle", "hermitage",
+                                                     "grove city", "oil city", "dubois", "carlisle", "mechanicsburg", "hershey"]
+                     if t not in EASTERN_PA_TERMS]
+PA_STRONG_SIGNALS |= set(UNAMBIGUOUS_WEST)
+AMBIGUOUS_CITIES |= {f"{c.lower()} county" for c in AMBIGUOUS_COUNTIES} | {
+    "erie", "johnstown", "greensburg", "uniontown", "new castle", "hermitage", "grove city", "oil city", "dubois",
+    "carlisle", "mechanicsburg", "hershey"}
+PA_STRONG_SIGNALS -= {f"{c.lower()} county" for c in AMBIGUOUS_COUNTIES}
+
+
+def _town_index():
+    """Town name -> county from our municipality lists, for tagging only (a story must already be Pennsylvania news).
+    Uses names that belong to exactly one county and aren't common words ('Washington', 'Franklin', 'Union' are skipped)."""
+    import glob, collections
+    seen = collections.defaultdict(set)
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "registry", "*.json")):
+        try:
+            rows = json.load(open(f))
+        except Exception:
+            continue
+        for r in rows if isinstance(rows, list) else []:
+            n = re.sub(r"^(city|borough|township|town) of ", "", (r.get("name") or "").lower())
+            n = re.sub(r" (township|borough|city|town)$", "", n).strip()
+            c = (r.get("county") or "").split("/")[0].strip().title()
+            if c == "Mckean":
+                c = "McKean"
+            if len(n) >= 6 and c in COUNTY_REGION:
+                seen[n].add(c)
+    common = {c.lower() for c in ALL_COUNTIES} | {"washington", "franklin", "jackson", "jefferson", "lincoln", "madison",
+              "monroe", "union", "center", "centre", "springfield", "fairview", "summit", "liberty", "freedom", "independence",
+              "lawrence", "clinton", "hamilton", "harrison", "milford", "salem", "dover", "chester", "media", "berlin",
+              "hanover", "lebanon", "reading", "lancaster", "york", "easton", "warren", "erie", "beaver", "indiana", "butler"}
+    return {n: next(iter(cs)) for n, cs in seen.items() if len(cs) == 1 and n not in common}
+
+
+TOWNS = {}
+
+
+def tag_place(article):
+    """Counties and region a story is about (for the NewsTracker filters). 'Statewide' when no county is named."""
+    text = normalize_text((article.get("title") or "") + " " + (article.get("summary") or ""))
+    found = []
+    for c in ALL_COUNTIES:
+        if _word_match(f"{c.lower()} county", text) and c not in found:
+            found.append(c)
+    for city, c in CITY_COUNTY.items():
+        if c not in found and _word_match(city, text):
+            found.append(c)
+    if not found:
+        if not TOWNS:
+            TOWNS.update(_town_index())
+        for town, c in TOWNS.items():
+            if town in text and _word_match(town, text) and c not in found:
+                found.append(c)
+                if len(found) >= 3:
+                    break
+    article["counties"] = found[:4]
+    regions = []
+    for c in found:
+        if COUNTY_REGION[c] not in regions:
+            regions.append(COUNTY_REGION[c])
+    article["regions"] = regions or ["Statewide"]
+    return article
+
+
+# Statewide searches run in rotation (Google News limits how many searches we can make at once):
+# each hourly run takes one slice; every county and outlet is covered every few hours.
+EARLY = '("could be coming" OR "plans filed" OR "seeks approval" OR "eyes site" OR "proposed" OR "sketch plan" OR "wants to build" OR "plans call for")'
+STATEWIDE_OUTLETS = ["post-gazette.com", "triblive.com", "bizjournals.com/pittsburgh", "nextpittsburgh.com", "wesa.fm",
+                     "goerie.com", "altoonamirror.com", "tribdem.com", "butlereagle.com", "timesonline.com",
+                     "observer-reporter.com", "heraldstandard.com", "indianagazette.com", "meadvilletribune.com",
+                     "sharonherald.com", "ncnewsonline.com", "publicopiniononline.com", "gettysburgtimes.com",
+                     "eveningsun.com", "centredaily.com", "statecollege.com", "pghcitypaper.com", "poconorecord.com",
+                     "timesleader.com", "thetimes-tribune.com", "republicanherald.com"]
+ROTATING_QUERIES = (
+    [f'("{c} County" PA) {EARLY}' for c in ALL_COUNTIES]
+    + [f'"{c} County" PA (opens OR "new location" OR "now open" OR closes OR closing)' for c in ALL_COUNTIES]
+    + [f'"{c} County" PA (zoning OR rezoning OR "land development" OR "planning commission" OR warehouse)' for c in ALL_COUNTIES]
+    + [f'site:{o} (development OR developer OR zoning OR rezoning OR "planning commission" OR retail OR warehouse OR {EARLY[1:-1]})'
+       for o in STATEWIDE_OUTLETS]
+    + ['Pittsburgh (commercial real estate OR developer OR "mixed-use" OR warehouse OR "office building")',
+       '"Western Pennsylvania" (development OR warehouse OR "data center" OR retail OR groundbreaking)',
+       'Erie PA (development OR developer OR zoning OR retail OR warehouse)',
+       '"Central Pennsylvania" (development OR warehouse OR retail OR groundbreaking)'])
+ROTATION_SLICES = 6
+
+
+def rotating_queries(now=None):
+    slot = int((now or time.time()) // 3600) % ROTATION_SLICES
+    return ROTATING_QUERIES[slot::ROTATION_SLICES]
+
 def article_score(title, summary):
     """Score article relevance. Returns (geo_hit, topic_score, matched_terms).
 
@@ -732,7 +863,7 @@ def run_scraper(max_workers=8):
 
     # Build full task list: direct feeds + google news queries
     tasks = list(RSS_FEEDS)
-    for q in GOOGLE_NEWS_QUERIES:
+    for q in GOOGLE_NEWS_QUERIES + rotating_queries():
         url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-US&gl=US&ceid=US:en"
         tasks.append((f"Google News: {q[:60]}", url))
 
@@ -818,6 +949,7 @@ def main():
     start = time.time()
     articles, status = run_scraper()
     articles = keep_history(articles)
+    articles = [tag_place(a) for a in articles]   # counties + region for the page filters (old stories too)
     elapsed = round(time.time() - start, 1)
 
     result = {
