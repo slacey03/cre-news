@@ -163,7 +163,10 @@ def collect_batches(conn, client):
             print(f"batch {b['id']}: {info.processing_status} ({c.succeeded} done, {c.processing} processing)")
             running += 1; continue
         ids = b["doc_ids"]  # custom_id -> document id
-        docs = {r["id"]: r for r in cur.execute("select * from documents where id = any(%s)", (list(ids.values()),)).fetchall()}
+        # read the saved documents 100 at a time (one big read can exceed the database's time limit under load)
+        docs, want = {}, list(ids.values())
+        for i in range(0, len(want), 100):
+            docs.update({r["id"]: r for r in cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()})
         tin = tout = nproj = ok = 0
         for res in client.messages.batches.results(b["id"]):
             d = docs.get(ids.get(res.custom_id))
