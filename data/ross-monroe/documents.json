@@ -1,4 +1,19 @@
 {
+ "agenda0173bc65a8c6": {
+  "board": "Planning Commission",
+  "chars": 849,
+  "collected_at": "2026-12-05T00:21:17+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-09-15",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "SEPTEMBER 15, 2026 - PC AGENDA (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/8e077325-6ca0-4d29-a916-6457244f0e39/SEPTEMBER%2015%2C%202026%20-%20PC%20AGENDA.pdf?ver=1796422613765"
+ },
  "agenda026a0389d4d8": {
   "board": "Planning Commission",
   "chars": 383,
@@ -13,6 +28,36 @@
   "source_page": "https://rosstwpmcpa.gov/planning-commission",
   "title": "JUNE-17-2025-PC-AGENDA (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/f68d39f6-2ee4-45b7-b61f-cc61cffccbfd/JUNE-17-2025-PC-AGENDA.pdf?ver=1796057531522"
+ },
+ "agenda03086fa1471c": {
+  "board": "Board of Supervisors",
+  "chars": 8698,
+  "collected_at": "2026-12-05T00:22:09+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - DECEMBER 7, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/b4590910-467d-4485-be98-22959f1ec29d/BOS%20MEETING%20AGENDA%20-%20DECEMBER%207%2C%202026.pdf?ver=1796422613072"
+ },
+ "agenda07bf736da8df": {
+  "board": "Planning Commission",
+  "chars": 624,
+  "collected_at": "2026-12-05T00:20:02+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-07-21",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "JULY 21, 2026 - PC AGENDA (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/dfb5ba1b-892a-4955-8dc0-3636c8bd86ca/JULY%2021%2C%202026%20-%20PC%20AGENDA.pdf?ver=1796422613764"
  },
  "agenda0870a0f079fb": {
   "board": "Board of Supervisors",
@@ -134,6 +179,36 @@
   "title": "BOS SPECIAL MEETING MAY 18, 2026 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/30b62815-3d1e-4bb4-b973-ffdc0930ed04/BOS%20SPECIAL%20MEETING%20MAY%2018%2C%202026.pdf?ver=1796057530549"
  },
+ "agenda2156287be887": {
+  "board": "Board of Supervisors",
+  "chars": 618,
+  "collected_at": "2026-12-05T00:21:37+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-10-20",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "2027 BUDGET WORKSHOP MEETING AGENDA -OCTOBER 20,2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/26b8ae90-687d-4659-8bac-331535c1ef68/2027%20BUDGET%20WORKSHOP%20MEETING%20AGENDA%20-OCTOBER%202.pdf?ver=1796422613072"
+ },
+ "agenda22e057a3ce13": {
+  "board": "Board of Supervisors",
+  "chars": 1585,
+  "collected_at": "2026-12-05T00:21:27+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-10-05",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - OCTOBER 5, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/31f53153-aeca-4ab9-95fd-a9d644170206/BOS%20MEETING%20AGENDA%20-%20OCTOBER%205%2C%202026.pdf?ver=1796422613072"
+ },
  "agenda236cd30261b6": {
   "board": "Board of Supervisors",
   "chars": 1034,
@@ -148,6 +223,21 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "FEBRUARY-3-2025-BOS-AGENDA (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/0b9abf11-8638-46a1-97d5-00bef12b2add/FEBRUARY-3-2025-BOS-AGENDA.pdf?ver=1796057530830"
+ },
+ "agenda23a7abd89afc": {
+  "board": "Board of Supervisors",
+  "chars": 1493,
+  "collected_at": "2026-12-05T00:21:06+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "AMENDED-BOS MEETING AGENDA - SEPTEMBER 8 , 2026 -ON LETTER HEAD (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/dd6e0d29-cab9-49fc-b107-c99e1f975c3d/AMENDED-BOS%20MEETING%20AGENDA%20-%20SEPTEMBER%208%20%2C%20202.pdf?ver=1796422613072"
  },
  "agenda2a0a90384014": {
   "board": "Board of Supervisors",
@@ -208,6 +298,21 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "SPECIAL-MEETING-FRIDAY-APRIL-11-2025 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/983dd01a-a0d4-4fa6-ae0e-1a4742f13e41/SPECIAL-MEETING-FRIDAY-APRIL-11-2025.pdf?ver=1796057530831"
+ },
+ "agenda3387ef3ca3b9": {
+  "board": "Board of Supervisors",
+  "chars": 4493,
+  "collected_at": "2026-12-05T00:21:53+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-11-02",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "AMENDED-BOS MEETING AGENDA - NOVEMBER 2 ,2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/f8815bd3-c378-48bf-9d1f-5d47fd2ed755/AMENDED-BOS%20MEETING%20AGENDA%20-%20NOVEMBER%202%20%2C2026.pdf?ver=1796422613072"
  },
  "agenda3984b807b049": {
   "board": "Board of Supervisors",
@@ -404,6 +509,21 @@
   "title": "BOS-MEETING-FEBRUARY-3-2025 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/93673431-b51e-45fa-aeb3-3af33096cb85/BOS-MEETING-FEBRUARY-3-2025.pdf?ver=1796057531004"
  },
+ "agenda5ce477c5dc62": {
+  "board": "Planning Commission",
+  "chars": 707,
+  "collected_at": "2026-12-05T00:20:47+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-08-18",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "August 18, 2026 - PC AGENDA ADDENDUM (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/66b6568d-9eb1-41cb-9338-3b205b22027a/August%2018%2C%202026%20-%20PC%20AGENDA%20ADDENDUM.pdf?ver=1796422613765"
+ },
  "agenda5d61055ec8dd": {
   "board": "Planning Commission",
   "chars": 642,
@@ -433,6 +553,36 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "BOS MEETING AGENDA - JUNE 1, 2026 -- REVISED (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/539bea9a-e0f9-4b03-8af7-3cd29b60a336/BOS%20MEETING%20AGENDA%20-%20JUNE%201%2C%202026%20--%20REVISED.pdf?ver=1796057530549"
+ },
+ "agenda5f0023e2ca7f": {
+  "board": "Board of Supervisors",
+  "chars": 1222,
+  "collected_at": "2026-12-05T00:18:53+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-06-01",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - JUNE 1, 2026 -- REVISED (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/539bea9a-e0f9-4b03-8af7-3cd29b60a336/BOS%20MEETING%20AGENDA%20-%20JUNE%201%2C%202026%20--%20REVISED.pdf?ver=1796422613072"
+ },
+ "agenda62d860a06156": {
+  "board": "Planning Commission",
+  "chars": 642,
+  "collected_at": "2026-12-05T00:22:03+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "NOVEMBER 17, 2026 - PC AGENDA (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/1662cad3-bbb7-4863-9cba-8ca710763b68/NOVEMBER%2017%2C%202026%20-%20PC%20AGENDA.pdf?ver=1796422613765"
  },
  "agenda674c77644fb5": {
   "board": "Planning Commission",
@@ -569,6 +719,21 @@
   "title": "APRIL-15-2025-PC-MEETINGS (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/5c5e0ee9-f047-4373-b153-8b9fee177a32/APRIL-15-2025-PC-MEETINGS.pdf?ver=1796057531584"
  },
+ "agenda89c2f41b0d26": {
+  "board": "Board of Supervisors",
+  "chars": 1157,
+  "collected_at": "2026-12-05T00:20:26+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-08-03",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - AUGUST 3, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/889f52f7-4679-4919-99d8-1a42560b0feb/BOS%20MEETING%20AGENDA%20-%20AUGUST%203%2C%202026.pdf?ver=1796422613072"
+ },
  "agenda96f9b8393285": {
   "board": "Planning Commission",
   "chars": 507,
@@ -584,6 +749,21 @@
   "title": "JULY 15, 2025 - PC AGENDA (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/f7493a8c-c90a-4dec-a304-fe13b5f9e6a9/JULY%2015%2C%202025%20-%20PC%20AGENDA.pdf?ver=1796057531522"
  },
+ "agenda9a1e8c125fab": {
+  "board": "Board of Supervisors",
+  "chars": 1499,
+  "collected_at": "2026-12-05T00:21:06+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA- SEPTEMBER 8,2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/131e265c-917c-49e8-8699-dbcadaa4ea2a/BOS%20MEETING%20AGENDA-%20SEPTEMBER%208%2C2026.pdf?ver=1796422613072"
+ },
  "agenda9d047067368b": {
   "board": "Planning Commission",
   "chars": 707,
@@ -598,6 +778,21 @@
   "source_page": "https://rosstwpmcpa.gov/planning-commission",
   "title": "August 18, 2026 - PC AGENDA ADDENDUM (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/66b6568d-9eb1-41cb-9338-3b205b22027a/August%2018%2C%202026%20-%20PC%20AGENDA%20ADDENDUM.pdf?ver=1796057531331"
+ },
+ "agendaa58a5bae95dd": {
+  "board": "Planning Commission",
+  "chars": 604,
+  "collected_at": "2026-12-05T00:19:18+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-06-16",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "JUNE 16, 2026 - PC AGENDA (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/fcdc9057-3831-49cd-9b30-32cef6cd1b89/JUNE%2016%2C%202026%20-%20PC%20AGENDA.pdf?ver=1796422613764"
  },
  "agendaa8b2df0cff2b": {
   "board": "Board of Supervisors",
@@ -929,6 +1124,36 @@
   "title": "BOS MEETING AGENDA - JULY 6, 2026 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/b3fe0b14-9e68-4250-84d8-1650f4baebc9/BOS%20MEETING%20AGENDA%20-%20JULY%206%2C%202026.pdf?ver=1796057530549"
  },
+ "agendaf3c9f4d58fd3": {
+  "board": "Board of Supervisors",
+  "chars": 4687,
+  "collected_at": "2026-12-05T00:21:58+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-11-02",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - NOVEMBER 2, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/d1caba49-2934-4fcd-b1f0-803853ad4d43/BOS%20MEETING%20AGENDA%20-%20NOVEMBER%202%2C%202026.pdf?ver=1796422613072"
+ },
+ "agendafc9024d1a606": {
+  "board": "Board of Supervisors",
+  "chars": 1481,
+  "collected_at": "2026-12-05T00:19:37+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-07-06",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "BOS MEETING AGENDA - JULY 6, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/b3fe0b14-9e68-4250-84d8-1650f4baebc9/BOS%20MEETING%20AGENDA%20-%20JULY%206%2C%202026.pdf?ver=1796422613072"
+ },
  "minutes0388a34afd85": {
   "board": "Board of Supervisors",
   "chars": 9120,
@@ -1124,6 +1349,21 @@
   "title": "FEBRUARY 2, 2026 - BOS MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/984e7ac5-608c-4f57-a925-156237f99f35/FEBRUARY%202%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796057530680"
  },
+ "minutes57631e107192": {
+  "board": "Planning Commission",
+  "chars": 11980,
+  "collected_at": "2026-12-05T00:20:17+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-07-21",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "PC MINUTES - JULY 21, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/d96aa9b5-61ed-40f3-b5f8-84cf4a86c8eb/PC%20MINUTES%20-%20JULY%2021%2C%202026.pdf?ver=1796422613844"
+ },
  "minutes594ff77fd2ff": {
   "board": "Planning Commission",
   "chars": 17810,
@@ -1138,6 +1378,21 @@
   "source_page": "https://rosstwpmcpa.gov/planning-commission",
   "title": "AUGUST 19, 2025 - PC MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/d799d64a-014a-4e45-ae94-9eb9aded3b6e/AUGUST%2019%2C%202025%20-%20PC%20MINUTES.pdf?ver=1796057531584"
+ },
+ "minutes5ad58d7d6102": {
+  "board": "Board of Supervisors",
+  "chars": 6473,
+  "collected_at": "2026-12-05T00:21:11+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-08",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "SEPTEMBER 8,2026 BOS MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/cf5452ac-c13b-4777-be0b-41358ed87913/SEPTEMBER%208%2C2026%20BOS%20MINUTES.pdf?ver=1796422613228"
  },
  "minutes6872d9f71b67": {
   "board": "Planning Commission",
@@ -1168,6 +1423,21 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "MAY 4, 2026 - BOS MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/fa3006eb-f502-4771-b80c-b19318f95457/MAY%204%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796057530680"
+ },
+ "minutes84e7808648bd": {
+  "board": "Board of Supervisors",
+  "chars": 7082,
+  "collected_at": "2026-12-05T00:21:43+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "OCTOBER 20,2026 BOS 2027 BUDGET WORKSHOP MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/717697c5-9aff-438b-9e4d-4f903373d208/OCTOBER%2020%2C2026%20BOS%202027%20BUDGET%20WORKSHOP%20MINUT.pdf?ver=1796422613228"
  },
  "minutes914762cc2ec3": {
   "board": "Planning Commission",
@@ -1214,6 +1484,21 @@
   "title": "PC MINUTES - MARCH 17, 2026 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/2de28a08-434e-40a4-801e-bfd4311b8eec/PC%20MINUTES%20-%20MARCH%2017%2C%202026.pdf?ver=1796057531434"
  },
+ "minutesa3f5b400a633": {
+  "board": "Board of Supervisors",
+  "chars": 9564,
+  "collected_at": "2026-12-05T00:19:40+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-07-06",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "JULY 6, 2026 - BOS MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/9faca27f-060e-4653-a40c-abcffce62ce4/JULY%206%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796422613228"
+ },
  "minutesa796aea82d71": {
   "board": "Planning Commission",
   "chars": 7640,
@@ -1244,6 +1529,51 @@
   "title": "PC MINUTES - OCTOBER 20, 2026 (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/a42e20c1-81d2-4b62-861d-16322fb41b58/PC%20MINUTES%20-%20OCTOBER%2020%2C%202026.pdf?ver=1796057531434"
  },
+ "minutesadd93f6fe32e": {
+  "board": "Planning Commission",
+  "chars": 11064,
+  "collected_at": "2026-12-05T00:21:23+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-15",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "PC MINUTES - SEPTEMBER 15, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/4cf961a2-bb98-4c9d-b616-0bc79eeb8658/PC%20MINUTES%20-%20SEPTEMBER%2015%2C%202026.pdf?ver=1796422613844"
+ },
+ "minutesbd71840c9db5": {
+  "board": "Planning Commission",
+  "chars": 18728,
+  "collected_at": "2026-12-05T00:21:48+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "PC MINUTES - OCTOBER 20, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/a42e20c1-81d2-4b62-861d-16322fb41b58/PC%20MINUTES%20-%20OCTOBER%2020%2C%202026.pdf?ver=1796422613844"
+ },
+ "minutesc173a8b7fade": {
+  "board": "Board of Supervisors",
+  "chars": 6767,
+  "collected_at": "2026-12-05T00:21:33+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "OCTOBER 5, 2026 BOS MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/90fcd0e1-db2b-4474-ac92-395c7d3e9ec5/OCTOBER%205%2C%202026%20BOS%20MINUTES.pdf?ver=1796422613228"
+ },
  "minutesc28d2baa6f5b": {
   "board": "Board of Supervisors",
   "chars": 13613,
@@ -1259,6 +1589,21 @@
   "title": "APRIL 6, 2026 - BOS MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/32760926-88fc-4567-886f-a5b4f977cfb8/APRIL%206%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796057530680"
  },
+ "minutesc443df7d6713": {
+  "board": "Board of Supervisors",
+  "chars": 9120,
+  "collected_at": "2026-12-05T00:18:55+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-06-01",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "JUNE 1, 2026 - BOS MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/6bdafd12-c133-4700-98fe-02d6fcb53c9c/JUNE%201%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796422613228"
+ },
  "minutesc90d333f0542": {
   "board": "Board of Supervisors",
   "chars": 6473,
@@ -1273,6 +1618,36 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "SEPTEMBER 8,2026 BOS MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/cf5452ac-c13b-4777-be0b-41358ed87913/SEPTEMBER%208%2C2026%20BOS%20MINUTES.pdf?ver=1796057530680"
+ },
+ "minutescf62383d6f45": {
+  "board": "Planning Commission",
+  "chars": 4896,
+  "collected_at": "2026-12-05T00:21:00+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-18",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "PC MINUTES - AUGUST 18, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/baa40171-bd3f-4cf4-a15b-86e874a3cc2b/PC%20MINUTES%20-%20AUGUST%2018%2C%202026.pdf?ver=1796422613844"
+ },
+ "minutesd2a7646710c8": {
+  "board": "Board of Supervisors",
+  "chars": 6023,
+  "collected_at": "2026-12-05T00:20:46+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-03",
+  "municipality": "Ross Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
+  "title": "AUGUST 3, 2026 - BOS MINUTES (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/bd9adf0b-dc41-4f47-9ec8-65c998332fa1/AUGUST%203%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796422613228"
  },
  "minutesd3673382bff7": {
   "board": "Board of Supervisors",
@@ -1318,6 +1693,21 @@
   "source_page": "https://rosstwpmcpa.gov/board-of-supervisors",
   "title": "JANUARY 5, 2026 - BOS MINUTES (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/886e61dd-9194-4a0e-8ea9-38dfe193b823/JANUARY%205%2C%202026%20-%20BOS%20MINUTES.pdf?ver=1796057530680"
+ },
+ "minutesf72d625ad761": {
+  "board": "Planning Commission",
+  "chars": 9554,
+  "collected_at": "2026-12-05T00:19:19+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-06-16",
+  "municipality": "Ross Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://rosstwpmcpa.gov/planning-commission",
+  "title": "PC MINUTES - JUNE 16, 2026 (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/24a0604e-a1ae-4a1c-a3c5-e7ae7465f31b/downloads/c4d7f251-e23b-4433-8a44-198ff71a1432/PC%20MINUTES%20-%20JUNE%2016%2C%202026.pdf?ver=1796422613844"
  },
  "minutesfa13bfdb39c0": {
   "board": "Planning Commission",

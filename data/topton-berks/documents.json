@@ -974,6 +974,21 @@
   "title": "June 09, 2025",
   "url": "https://toptonborough.com/wp-content/uploads/2025/07/06.09.2025-FINAL.pdf"
  },
+ "minutese06cf6657102": {
+  "board": "Borough Council",
+  "chars": 2418,
+  "collected_at": "2026-12-05T00:13:15+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Topton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://toptonborough.com/index.php/council-minutes/",
+  "title": "December 07, 2026",
+  "url": "https://toptonborough.com/wp-content/uploads/2026/12/12.07.2026.pdf"
+ },
  "minutese2006c60117f": {
   "board": "Borough Council",
   "chars": 271,
@@ -1003,6 +1018,21 @@
   "source_page": "https://toptonborough.com/index.php/council-minutes/",
   "title": "January 12, 2026 Minutes",
   "url": "https://toptonborough.com/wp-content/uploads/2026/04/01.12.2026-Municipal-Authority.pdf"
+ },
+ "minutesead788b3fd92": {
+  "board": "Borough Council",
+  "chars": 1360,
+  "collected_at": "2026-12-05T00:13:10+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "Topton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://toptonborough.com/index.php/council-minutes/",
+  "title": "October 14, 2026",
+  "url": "https://toptonborough.com/wp-content/uploads/2026/12/PC-Meeting-Minutes-October-14-2026.pdf"
  },
  "minutesf033914db8f3": {
   "board": "Borough Council",
