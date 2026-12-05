@@ -19,5 +19,12 @@
 "found": 146,
 "new": 15,
 "error": null
+},
+{
+"run_at": "2026-12-05T18:57:40+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.westwhiteland.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westwhiteland.org', port=443) at 0x7bd232d61dc0>, 'Connection to www.westwhiteland.org timed out. (connect timeout=60)'))"
 }
 ]
