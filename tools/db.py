@@ -31,7 +31,7 @@ def run_ddl(conn, sql, tries=150, wait=15):
         try:
             conn.execute("set statement_timeout = '10min'"); conn.execute("set lock_timeout = '4s'")
             conn.execute(sql); conn.commit()
-            conn.execute("set lock_timeout = 0"); return
+            conn.execute("set lock_timeout = 0"); conn.commit(); return
         except (psycopg.errors.LockNotAvailable, psycopg.errors.DeadlockDetected):
             conn.rollback(); print(f"  tables busy, retrying ({attempt + 1})"); time.sleep(wait)
     raise SystemExit("tables stayed busy; try again later")

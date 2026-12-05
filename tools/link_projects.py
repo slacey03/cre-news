@@ -527,7 +527,7 @@ def main():
             cur.executemany("update projects set pipeline_id = %s where id = %s",
                             [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
     run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
-    conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
+    conn.commit(); conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
     try:
         conn.execute("vacuum (analyze) pipeline")
     except Exception as ex:
