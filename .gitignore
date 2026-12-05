@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# NewsTracker stories live in the members-only database (tools/news_db.py), never in the public repo or site
+articles.json

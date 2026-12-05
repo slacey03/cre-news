@@ -54,4 +54,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/news_dates.json registry/pa_places.json
           git diff --staged --quiet || git commit -m "Update news $(date -u +%Y-%m-%d)"
+          git stash -u -q || true
           git pull --rebase -X theirs origin main && git push
