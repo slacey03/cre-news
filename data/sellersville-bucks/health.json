@@ -26,5 +26,12 @@
 "found": null,
 "new": null,
 "error": "https://www.sellersvilleboro.org/council-minutes.html: HTTPSConnectionPool(host='www.sellersvilleboro.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sellersvilleboro.org', port=443) at 0x77dbbdf50260>, 'Connection to www.sellersv"
+},
+{
+"run_at": "2026-12-05T09:13:09+00:00",
+"status": "ok",
+"found": 19,
+"new": 0,
+"error": null
 }
 ]

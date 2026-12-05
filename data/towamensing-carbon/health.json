@@ -26,5 +26,12 @@
 "found": null,
 "new": null,
 "error": "https://www.towamensingtownship.com/bos-archive-minutes.html: HTTPSConnectionPool(host='www.towamensingtownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.towamensingtownship.com', port=443) at 0x77dbc9087350>, 'Connection to"
+},
+{
+"run_at": "2026-12-05T09:15:07+00:00",
+"status": "ok",
+"found": 115,
+"new": 0,
+"error": null
 }
 ]
