@@ -562,7 +562,7 @@ def main():
                   Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"],
                   county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
-                            [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
+                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:"))])
     run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
     conn.commit(); conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
     try:
