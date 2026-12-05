@@ -19,5 +19,12 @@
 "found": 123,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-05T02:32:45+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.carrolltownship.com/bos-agenda-2026/: HTTPSConnectionPool(host='www.carrolltownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.carrolltownship.com', port=443) at 0x77dbc8ed9c10>, 'Connection to www.carrolltownship"
 }
 ]
