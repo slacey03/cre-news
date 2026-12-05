@@ -295,10 +295,12 @@ function showSetPassword() {
 sb.auth.onAuthStateChange(event => { if (event === 'PASSWORD_RECOVERY') showSetPassword(); });
 sb.auth.getSession().then(({ data }) => {
   if (recovering) { if (data.session) showSetPassword(); return; }
-  if (data.session) location.replace('/dashboard');
+  if (data.session) location.replace(NEXT);
 });
 
 // Before launch only emails on the members list can log in or get emails from this page.
+// After logging in, go back to the page that sent you here (only pages on this site).
+const NEXT = (() => { const n = new URLSearchParams(location.search).get('next') || ''; return /^\/dashboard(\?|$)/.test(n) ? n : '/dashboard'; })();
 // Anyone can log in: the first sign-in starts a 3-day free trial; paying members see everything.
 async function allowed(email) { return !!email; }
 const emailVal = () => $('email').value.trim().toLowerCase();
@@ -315,7 +317,7 @@ $('login').onsubmit = async e => {
       : 'Could not log in: ' + error.message);
     go.disabled = false; return;
   }
-  location.replace('/dashboard');
+  location.replace(NEXT);
 };
 
 $('forgot').onclick = async e => {
@@ -335,6 +337,7 @@ $('magic').onclick = async e => {
   if (!email) { say(msg, 'Enter your email above first.'); $('email').focus(); return; }
   say(msg, 'Checking…');
   if (!(await allowed(email))) return;
+  try { if (NEXT !== '/dashboard') localStorage.setItem('zt_next', NEXT); } catch (e) {}
   const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + '/dashboard', shouldCreateUser: true } });
   say(msg, error ? 'Could not send the link: ' + error.message
     : 'Check your inbox for a sign-in link. It signs in the device you open it on.', !error);
@@ -349,7 +352,7 @@ $('setpw').onsubmit = async e => {
   const { error } = await sb.auth.updateUser({ password: p1 });
   if (error) { say(m2, 'Could not save the password: ' + error.message); $('save').disabled = false; return; }
   say(m2, 'Password saved. Taking you to the dashboard…', true);
-  setTimeout(() => location.replace('/dashboard'), 900);
+  setTimeout(() => location.replace(NEXT), 900);
 };
 </script>
 <script>

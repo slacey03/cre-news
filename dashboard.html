@@ -552,9 +552,24 @@ async function loadData(session) {
   document.getElementById('tools-bar').style.display = paid ? '' : 'none';
   if (!paid) document.getElementById('alerts-panel').style.display = 'none';
   renderAuth(session);
+  // came back from an emailed sign-in link: return to the project they were opening
+  if (member && !location.search) {
+    let n = null; try { n = localStorage.getItem('zt_next'); localStorage.removeItem('zt_next'); } catch (e) {}
+    if (n && /^\/dashboard\?/.test(n)) { history.replaceState(null, '', n); }
+  }
   const wanted = new URLSearchParams(location.search).get('p');
-  activeId = (wanted && ROWS.some(r => r.id === wanted)) ? wanted : (ROWS[0]?.id ?? null);
+  const found = !!(wanted && ROWS.some(r => r.id === wanted));
+  activeId = found ? wanted : (ROWS[0]?.id ?? null);
   renderFeed(); renderDetail();
+  if (found) {                       // a link from an email or a shared link: open that project
+    showDetail(true);
+    const d = document.querySelector('.detail'); if (d) d.scrollIntoView({ block: 'start' });
+  } else if (wanted && !member) {    // logged out: ask to log in, then come straight back here
+    const next = encodeURIComponent(location.pathname + location.search);
+    document.getElementById('auth-bar').innerHTML = `<span><strong>Log in to see this project.</strong> It's in the full ZoningTrack database.</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/login?next=${next}">Log in</a><a class="btn" href="/signup">Start free trial</a></span>`;
+    window.scrollTo({ top: 0 });
+  }
   // links from alert emails carry the saved search's filters (?f=...)
   const f = new URLSearchParams(location.search).get('f');
   if (paid && f) { try { applyFilters(JSON.parse(f)); } catch (e) {} }
