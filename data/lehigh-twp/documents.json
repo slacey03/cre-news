@@ -35,6 +35,24 @@
   "text": "click here",
   "url": "https://www.lehightownship.com/bosagenda.pdf"
  },
+ "agenda_governing-body_2026-12-08_4cd470f1d7": {
+  "board": "Governing Body",
+  "chars": 1176,
+  "collected_at": "2026-12-05T00:13:02+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Lehigh Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "4cd470f1d72dcac6a1a77b0e3f5e50d45fab69e9f90cf1a99a62b3668c4c9394",
+  "source_page": "https://www.lehightownship.com/bos_minutes.html",
+  "text": "click here",
+  "url": "https://www.lehightownship.com/bosagenda.pdf"
+ },
  "minutes_governing-body_2026-01-05_6d8c3363ec": {
   "board": "Governing Body",
   "chars": 16424,

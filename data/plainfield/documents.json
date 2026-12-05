@@ -377,6 +377,24 @@
   "text": "November 25, 2026 (Special)",
   "url": "https://plainfieldtownship.org/agendas/25nov26-bos-agenda2.pdf"
  },
+ "agenda_governing-body_2026-12-09_6440c5ba8f": {
+  "board": "Governing Body",
+  "chars": 2728,
+  "collected_at": "2026-12-05T00:14:05+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Plainfield Township",
+  "ocr": true,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "6440c5ba8feb8fbc1e1036f7dc927b32aaa775844d2edb2bd5b253cd46ed1d1b",
+  "source_page": "https://plainfieldtownship.org/bos-minutes.html",
+  "text": "December 9, 2026",
+  "url": "https://plainfieldtownship.org/agendas/9dec26-bos-agenda.pdf"
+ },
  "minutes_governing-body_2026-01-05_366ce42c2e": {
   "board": "Governing Body",
   "chars": 40204,
