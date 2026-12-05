@@ -26,5 +26,12 @@
 "found": 644,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-05T09:36:09+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://eaststroudsburgboro.org/borough-council-agendas/: HTTPSConnectionPool(host='eaststroudsburgboro.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eaststroudsburgboro.org', port=443) at 0x7358a1006810>, 'Connection to eaststrouds"
 }
 ]

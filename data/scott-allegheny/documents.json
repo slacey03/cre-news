@@ -749,6 +749,21 @@
   "title": "View Agenda",
   "url": "https://scott-twp.com/wp-content/uploads/2025/02/03-05-25-Scott-Twp-Planning-Commission-Meeting-Agenda.pdf"
  },
+ "agendaf556424bb324": {
+  "board": "Township Meetings",
+  "chars": 4010,
+  "collected_at": "2026-12-05T09:48:19+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Scott Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://scott-twp.com/government/agendas-and-minutes/",
+  "title": "View Agenda",
+  "url": "https://scott-twp.com/wp-content/uploads/2026/12/Workshop-agenda-12-8-26.pdf"
+ },
  "agendaf826a322bec0": {
   "board": "Township Meetings",
   "chars": 4875,
