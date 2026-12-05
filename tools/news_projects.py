@@ -51,7 +51,8 @@ SCHEMA = {
 PROMPT = ("Below is a Pennsylvania news story. List each specific real-estate development, land use or zoning project it describes "
           "in Pennsylvania (a proposed or approved building, subdivision, store, warehouse, rezoning of a named site, etc.). "
           "Skip general trends, statewide policy, projects outside Pennsylvania and stories with no specific site. "
-          "Only fill in facts the story states; leave a field empty rather than guess. Return an empty list if there are none.\n\n"
+          "Only fill in facts the story states; leave a field out (never write 'unknown') rather than guess. "
+          "Use the full street address when the story gives one. Return an empty list if there are none.\n\n"
           "Outlet: {outlet}\nDate: {date}\nHeadline: {title}\n\n{text}")
 
 
@@ -65,6 +66,11 @@ def setup(conn):
         acres numeric, square_feet numeric, units numeric, summary text, created_at timestamptz default now());
       alter table news_reads enable row level security;
       alter table news_mentions enable row level security;""")
+    # stories we couldn't open (link not resolved) get another try
+    conn.execute("delete from news_mentions where article_id in (select article_id from news_reads where how = 'headline (no-url)')")
+    conn.execute("delete from news_reads where how = 'headline (no-url)'")
+    for col in ("address", "municipality", "county", "developer", "use"):
+        conn.execute(f"update news_mentions set {col} = null where {col} ~* '^\\s*<?\\s*(unknown|n/?a|none|not (stated|specified|given|provided))\\s*>?\\s*$'")
     conn.commit()
 
 
@@ -99,7 +105,7 @@ def real_url(link):
     try:
         from googlenewsdecoder import gnewsdecoder
         d = gnewsdecoder(link, interval=1)
-        return d.get("decoded_url") if d.get("status") else None
+        return d.get("decoded_url") if (d.get("status") or d.get("success")) else None
     except Exception:
         return None
 
@@ -121,6 +127,17 @@ def article_text(url):
     return (text[:12000], "page") if len(text) > 400 else (None, "short")
 
 
+BLANK = re.compile(r"^\s*(<?\s*(unknown|n/?a|none|not (stated|specified|given|provided)|unspecified)\s*>?|-)?\s*$", re.I)
+
+
+def clean(v):
+    """Empty for blanks and placeholders the model sometimes writes ('<UNKNOWN>', 'N/A', 'not stated')."""
+    if isinstance(v, str):
+        v = v.strip()
+        return None if BLANK.match(v) else v
+    return v if v not in (0, None) else None
+
+
 def extract(client, a, text):
     msg = client.messages.create(
         model=MODEL, max_tokens=1500,
@@ -129,7 +146,8 @@ def extract(client, a, text):
         messages=[{"role": "user", "content": PROMPT.format(outlet=a.get("outlet") or a.get("source"), date=(a.get("published") or "")[:10],
                                                             title=a["title"], text=text)}])
     out = next((b.input for b in msg.content if b.type == "tool_use"), {}) or {}
-    return out.get("projects") or [], msg.usage
+    projects = [{k: clean(v) for k, v in p.items()} for p in (out.get("projects") or []) if isinstance(p, dict)]
+    return [p for p in projects if p.get("name") and (p.get("municipality") or p.get("county"))], msg.usage
 
 
 def main():
