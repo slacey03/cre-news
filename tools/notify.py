@@ -171,7 +171,16 @@ def footer(token, what):
             f'<a href="{unsub}" style="color:{SOFT}">Unsubscribe from these emails</a>.')
 
 
+# Until Seth says to go live, every email goes only to the owner (members note "(owner)").
+# To open emails to all members later: set EMAILS_LIVE=yes in .github/workflows/notify.yml.
+LIVE = os.environ.get("EMAILS_LIVE", "").strip().lower() == "yes"
+OWNER = set()
+
+
 def send(to, subject, body_html, token=None, what="all"):
+    import hashlib
+    if not LIVE and hashlib.sha256(to.strip().lower().encode()).hexdigest() not in OWNER:
+        print("  held (owner-only mode)"); return False
     if not KEY:
         return False
     headers = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json", "User-Agent": "zoningtrack-notify"}
@@ -280,6 +289,7 @@ def digest(conn, preview=False, owner_only=False):
 
 if __name__ == "__main__":
     conn = connect()
+    OWNER.update(h for (h,) in conn.execute("select email_hash from members where note ilike '%(owner)%'"))
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
     {"alerts": alerts, "digest": digest, "preview": lambda c: digest(c, preview=True),
      "test-digest": lambda c: digest(c, owner_only=True)}[mode](conn)
