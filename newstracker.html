@@ -83459,36 +83459,70 @@ function scoreBadgeClass(score) {
   return '';
 }
 
-// Map: one circle per town/county, sized by how many of the listed stories are about it
-let newsMap = null, newsLayer = null;
+// Map: one circle per town/county (sized by story count); zoomed in, a town's circle fans out into one pin per story.
+// Points are town/county centers, never street addresses (exact pins stay on the members-only dashboard).
+let newsMap = null, newsLayer = null, newsList = [];
+const FAN_ZOOM = 11;
 function renderNewsMap(list) {
   if (!window.L) return;
+  newsList = list;
   if (!newsMap) {
     newsMap = L.map('news-map', { scrollWheelZoom: false }).setView([40.9, -77.7], 7);
     const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
-    L.tileLayer(ESRI + 'Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { attribution: 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors', maxZoom: 16 }).addTo(newsMap);
+    const tile = (path, o) => L.tileLayer(ESRI + path + '/MapServer/tile/{z}/{y}/{x}', o);
     newsMap.createPane('labels'); newsMap.getPane('labels').style.zIndex = 450; newsMap.getPane('labels').style.pointerEvents = 'none';
-    L.tileLayer(ESRI + 'Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { pane: 'labels', maxZoom: 16 }).addTo(newsMap);
+    const satellite = L.layerGroup([
+      tile('World_Imagery', { attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 19 }),
+      tile('Reference/World_Transportation', { pane: 'labels', maxZoom: 19, opacity: .8 }),
+      tile('Reference/World_Boundaries_and_Places', { pane: 'labels', maxZoom: 19 })]);
+    const streets = L.layerGroup([
+      tile('Canvas/World_Light_Gray_Base', { attribution: 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors', maxZoom: 16 }),
+      tile('Canvas/World_Light_Gray_Reference', { pane: 'labels', maxZoom: 16 })]);
+    satellite.addTo(newsMap);
+    L.control.layers({ 'Satellite': satellite, 'Map': streets }, null, { position: 'topright', collapsed: window.innerWidth < 700 }).addTo(newsMap);
     newsLayer = L.layerGroup().addTo(newsMap);
+    newsMap.on('zoomend', () => drawNewsMap());
   }
+  drawNewsMap();
+}
+function drawNewsMap() {
+  const list = newsList;
   newsLayer.clearLayers();
   const groups = {};
   list.forEach(a => { if (a.pt) { const k = a.pt.join(','); (groups[k] = groups[k] || { pt: a.pt, place: a.place, items: [] }).items.push(a); } });
   const esc = t => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const clean = t => esc((t || '').replace(/ - [^-]+$/, ''));
+  const fan = newsMap.getZoom() >= FAN_ZOOM;
   let pinned = 0;
   Object.values(groups).forEach(g => {
-    pinned += g.items.length;
-    const n = g.items.length, r = Math.min(26, 7 + Math.sqrt(n) * 3.2);
-    const m = L.circleMarker(g.pt, { radius: r, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .78 });
+    const n = g.items.length;
+    pinned += n;
     const items = g.items.slice().sort((a, b) => (b.published_ts || 0) - (a.published_ts || 0));
+    if (fan && n > 1) {
+      // spread the stories on rings around the town center, one pin each
+      const c = newsMap.latLngToLayerPoint(g.pt);
+      L.circleMarker(g.pt, { radius: 4, color: '#ffffff', weight: 1, fillColor: '#ffffff', fillOpacity: .9 }).addTo(newsLayer);
+      items.forEach((a, i) => {
+        const r = 16 + 13 * Math.sqrt(i), ang = i * 2.39996;   // sunflower spiral: evenly spaced, no overlaps
+        const p = newsMap.layerPointToLatLng(L.point(c.x + r * Math.cos(ang), c.y + r * Math.sin(ang)));
+        L.polyline([g.pt, p], { color: '#ffffff', weight: 1, opacity: .6, interactive: false }).addTo(newsLayer);
+        L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .95 })
+          .bindPopup(`<h4>${esc(g.place)}</h4><a href="${esc(a.link)}" target="_blank" rel="noopener">${clean(a.title)}</a><small>${esc(a.outlet || a.source || '')}</small>`)
+          .bindTooltip(clean(a.title), { direction: 'top' })
+          .addTo(newsLayer);
+      });
+      return;
+    }
+    const r = Math.min(26, 7 + Math.sqrt(n) * 3.2);
+    const m = L.circleMarker(g.pt, { radius: r, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .85 });
     m.bindPopup(`<h4>${esc(g.place)} · ${n} stor${n === 1 ? 'y' : 'ies'}</h4>` + items.slice(0, 12).map(a =>
-      `<a href="${esc(a.link)}" target="_blank" rel="noopener">${esc((a.title || '').replace(/ - [^-]+$/, ''))}</a>`).join('') +
-      (n > 12 ? `<small>and ${n - 12} more in the list below</small>` : ''));
+      `<a href="${esc(a.link)}" target="_blank" rel="noopener">${clean(a.title)}</a>`).join('') +
+      (n > 12 ? `<small>zoom in to see each story as its own pin</small>` : ''));
     if (n > 1) m.bindTooltip(String(n), { permanent: true, direction: 'center', className: 'nt-count' });
     m.addTo(newsLayer);
   });
   const el = document.getElementById('news-map-count');
-  if (el) el.textContent = `${pinned.toLocaleString('en-US')} of ${list.length.toLocaleString('en-US')} stories on the map`;
+  if (el) el.textContent = `${pinned.toLocaleString('en-US')} of ${list.length.toLocaleString('en-US')} stories on the map` + (fan ? '' : ' · zoom in to split a town into stories');
 }
 
 function render() {
