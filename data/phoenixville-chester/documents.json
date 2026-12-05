@@ -283,5 +283,20 @@
   "pages": 4,
   "title": "Phoenixville Regional Planning Committee Minutes",
   "url": "https://www.phoenixville.org/AgendaCenter/ViewFile/Minutes/_09302026-467"
+ },
+ "minutes_10282026-468": {
+  "board": "Phoenixville Regional Planning Committee",
+  "chars": 9720,
+  "collected_at": "2026-12-05T00:12:14+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10282026-468",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Phoenixville Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Phoenixville Regional Planning Committee Minutes",
+  "url": "https://www.phoenixville.org/AgendaCenter/ViewFile/Minutes/_10282026-468"
  }
 }

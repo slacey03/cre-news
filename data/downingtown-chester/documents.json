@@ -509,6 +509,21 @@
   "title": "Borough Council Meeting",
   "url": "https://www.downingtown.org/AgendaCenter/ViewFile/Agenda/_12022026-314"
  },
+ "agenda_12072026-316": {
+  "board": "Planning Commission",
+  "chars": 686,
+  "collected_at": "2026-12-05T00:12:27+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12072026-316",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Downingtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting",
+  "url": "https://www.downingtown.org/AgendaCenter/ViewFile/Agenda/_12072026-316"
+ },
  "minutes_01052026-257": {
   "board": "Borough Council",
   "chars": 7237,
