@@ -5,7 +5,7 @@ on:
     - cron: "43 11 * * 1"      # weekly digest, Mondays ~6:43am Eastern
   workflow_dispatch:
     inputs:
-      mode: { description: "alerts, digest or preview", default: "preview" }
+      mode: { description: "alerts, digest, preview or test-digest (owner only)", default: "preview" }
 concurrency: { group: notify, cancel-in-progress: false }
 jobs:
   send:

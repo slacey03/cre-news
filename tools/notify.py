@@ -255,7 +255,7 @@ def digest_html(rows, token=None):
     return title, wrap(title, intro, body, footer(token, "digest")), len(new)
 
 
-def digest(conn, preview=False):
+def digest(conn, preview=False, owner_only=False):
     rows = load(conn)
     if preview:
         title, doc, n = digest_html(rows)
@@ -264,7 +264,12 @@ def digest(conn, preview=False):
         print(f"preview written: {title} ({n} new projects)")
         return
     sent = skipped = 0
-    for uid, email, on, tok in recipients(conn, "digest"):
+    people = recipients(conn, "digest")
+    if owner_only:   # test send: only the owner's account (members note contains "owner")
+        owner = {h for (h,) in conn.execute("select email_hash from members where note ilike '%owner%'")}
+        import hashlib
+        people = [p for p in people if hashlib.sha256(p[1].strip().lower().encode()).hexdigest() in owner]
+    for uid, email, on, tok in people:
         if not on:
             skipped += 1; continue
         tok = token_for(conn, uid, tok); conn.commit()
@@ -276,4 +281,5 @@ def digest(conn, preview=False):
 if __name__ == "__main__":
     conn = connect()
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
-    {"alerts": alerts, "digest": digest, "preview": lambda c: digest(c, preview=True)}[mode](conn)
+    {"alerts": alerts, "digest": digest, "preview": lambda c: digest(c, preview=True),
+     "test-digest": lambda c: digest(c, owner_only=True)}[mode](conn)
