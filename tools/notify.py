@@ -266,7 +266,7 @@ def digest(conn, preview=False, owner_only=False):
     sent = skipped = 0
     people = recipients(conn, "digest")
     if owner_only:   # test send: only the owner's account (members note contains "owner")
-        owner = {h for (h,) in conn.execute("select email_hash from members where note ilike '%owner%'")}
+        owner = {h for (h,) in conn.execute("select email_hash from members where note ilike '%(owner)%'")}
         import hashlib
         people = [p for p in people if hashlib.sha256(p[1].strip().lower().encode()).hexdigest() in owner]
     for uid, email, on, tok in people:
