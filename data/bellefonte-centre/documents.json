@@ -269,6 +269,21 @@
   "title": "COUNCIL MEETING \u2013AGENDA 11022026",
   "url": "https://bellefonte.net/wp-content/uploads/2026/10/COUNCIL-MEETING-AGENDA-11022026.pdf"
  },
+ "agenda36591139aeb6": {
+  "board": "Borough Council",
+  "chars": 1031,
+  "collected_at": "2026-12-04T18:42:52+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "WORK SESSION \u2013AGENDA 12072026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Worksession-Agenda-12.7.26.pdf"
+ },
  "agenda3691d2764e94": {
   "board": "Borough Council",
   "chars": 3042,
@@ -1169,6 +1184,21 @@
   "title": "WORK SESSION \u2013AGENDA 12012025",
   "url": "https://bellefonte.net/wp-content/uploads/2025/11/WORK-SESSION-AGENDA-12012025.pdf"
  },
+ "agendafa54141fccac": {
+  "board": "Borough Council",
+  "chars": 12592,
+  "collected_at": "2026-12-04T18:42:53+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "COUNCIL MEETING \u2013AGENDA 12072026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/COUNCIL-MEETING-AGENDA-12072026.pdf"
+ },
  "agendafb471b7365a1": {
   "board": "Borough Council",
   "chars": 1025,
@@ -1288,6 +1318,21 @@
   "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
   "title": "Council Meeting Minutes 10192026",
   "url": "https://bellefonte.net/wp-content/uploads/2026/11/Council-Meeting-Minutes-10192026.pdf"
+ },
+ "minutes09b0c3465a3a": {
+  "board": "Borough Council",
+  "chars": 271667,
+  "collected_at": "2026-12-04T18:42:58+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 261,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "Bellefonte Borough Council Packet December 7, 2026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Packet.12072026.pdf"
  },
  "minutes0c2c177ac13e": {
   "board": "Borough Council",

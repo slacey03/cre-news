@@ -734,6 +734,21 @@
   "title": "August 11, 2026",
   "url": "https://www.strasburgtownship.com/wp-content/uploads/2026/08/2026-08-11-ZHB-Agenda.pdf"
  },
+ "agendad876f521bc8d": {
+  "board": "Board of Supervisors",
+  "chars": 2518,
+  "collected_at": "2026-12-04T18:54:23+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Strasburg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.strasburgtownship.com/board-of-supervisors/",
+  "title": "December 7, 2026",
+  "url": "https://www.strasburgtownship.com/wp-content/uploads/2026/12/2026-12-07-BOS-Agenda.pdf"
+ },
  "agendad9605d467be7": {
   "board": "Zoning Hearing Board",
   "chars": 1740,
