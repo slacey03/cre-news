@@ -419,6 +419,36 @@
   "title": "Planning Commission Regular Business Meeting (PDF) - CANCELLED",
   "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Agenda/_11102026-250"
  },
+ "agenda_12072026-252": {
+  "board": "Board of Supervisors",
+  "chars": 1555,
+  "collected_at": "2026-12-05T00:12:24+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12072026-252",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Regular Meeting Agenda (PDF)",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Agenda/_12072026-252"
+ },
+ "agenda_12082026-253": {
+  "board": "Planning Commission",
+  "chars": 942,
+  "collected_at": "2026-12-05T00:12:34+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12082026-253",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Regular Business Meeting (PDF)",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Agenda/_12082026-253"
+ },
  "minutes_01052026-199": {
   "board": "Board of Supervisors",
   "chars": 11225,

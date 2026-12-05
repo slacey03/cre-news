@@ -689,6 +689,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Minutes/_05262026-498"
  },
+ "minutes_06042026-503": {
+  "board": "Municipal Authority",
+  "chars": 3891,
+  "collected_at": "2026-12-05T00:12:32+00:00",
+  "county": "Berks",
+  "doc_id": "minutes_06042026-503",
+  "kind": "minutes",
+  "meeting_date": "2026-06-04",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "Municipal Authority Minutes",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Minutes/_06042026-503"
+ },
  "minutes_06232026-504": {
   "board": "Board of Supervisors",
   "chars": 10209,
@@ -778,5 +793,20 @@
   "pages": 3,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Minutes/_08252026-512"
+ },
+ "minutes_12032026-525": {
+  "board": "Municipal Authority",
+  "chars": 3516,
+  "collected_at": "2026-12-05T00:12:19+00:00",
+  "county": "Berks",
+  "doc_id": "minutes_12032026-525",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "Municipal Authority Minutes",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Minutes/_12032026-525"
  }
 }

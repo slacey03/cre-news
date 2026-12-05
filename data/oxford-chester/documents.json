@@ -644,6 +644,21 @@
   "title": "Planning Commission Meeting - CANCELLED",
   "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Agenda/_11242026-419"
  },
+ "agenda_12072026-420": {
+  "board": "Borough Council",
+  "chars": 4852,
+  "collected_at": "2026-12-05T00:12:46+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12072026-420",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Meeting",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Agenda/_12072026-420"
+ },
  "minutes_01052026-343": {
   "board": "Borough Council",
   "chars": 6389,
