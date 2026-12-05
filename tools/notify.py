@@ -175,11 +175,16 @@ def footer(token, what):
 # To open emails to all members later: set EMAILS_LIVE=yes in .github/workflows/notify.yml.
 LIVE = os.environ.get("EMAILS_LIVE", "").strip().lower() == "yes"
 OWNER = set()
+# Before launch, the weekly digest also goes to these members (sha256 of their emails; Seth approved Dec 4, 2026).
+# Tests and alerts still go to the owner only.
+DIGEST_ALSO = {"8cee59bb01179abc8441dffb72d7dcd8e17730bb0ee83129343cab693eab0cc3",   # Summit Realty Advisors member
+               "75a70b0ffc526998adbe6e8f36e242f01b3bfa354d5708431383ea2067dddfc9"}   # member added Nov 12 (gets it once he has signed in)
 
 
-def send(to, subject, body_html, token=None, what="all"):
+def send(to, subject, body_html, token=None, what="all", also=()):
     import hashlib
-    if not LIVE and hashlib.sha256(to.strip().lower().encode()).hexdigest() not in OWNER:
+    h = hashlib.sha256(to.strip().lower().encode()).hexdigest()
+    if not LIVE and h not in OWNER and h not in also:
         print("  held (owner-only mode)"); return False
     if not KEY:
         return False
@@ -283,7 +288,7 @@ def digest(conn, preview=False, owner_only=False):
             skipped += 1; continue
         tok = token_for(conn, uid, tok); conn.commit()
         title, doc, n = digest_html(rows, tok)
-        sent += send(email, f"ZoningTrack weekly: {n:,} new PA projects", doc, tok, "digest")
+        sent += send(email, f"ZoningTrack weekly: {n:,} new PA projects", doc, tok, "digest", also=DIGEST_ALSO)
     print(f"digest: sent={sent} opted_out={skipped} {'(dry run: no RESEND_API_KEY)' if not KEY else ''}")
 
 
