@@ -584,6 +584,21 @@
   "title": "BOS Meeting for November 17, 2026",
   "url": "https://www.whitemarshtwp.org/AgendaCenter/ViewFile/Agenda/_11172026-1476"
  },
+ "agenda_12082026-1480": {
+  "board": "Planning Commission",
+  "chars": 169351,
+  "collected_at": "2026-12-05T00:13:38+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12082026-1480",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Whitemarsh Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 115,
+  "title": "December 8, 2026, Planning Commission Meeting Agenda & Corresponding Documentation",
+  "url": "https://www.whitemarshtwp.org/AgendaCenter/ViewFile/Agenda/_12082026-1480"
+ },
  "minutes_01052026-1369": {
   "board": "Board of Supervisors",
   "chars": 7708,
@@ -898,5 +913,20 @@
   "pages": 9,
   "title": "Planning Commission Minutes",
   "url": "https://www.whitemarshtwp.org/AgendaCenter/ViewFile/Minutes/_10132026-1469"
+ },
+ "minutes_11172026-1476": {
+  "board": "Board of Supervisors",
+  "chars": 12718,
+  "collected_at": "2026-12-05T00:12:54+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_11172026-1476",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Whitemarsh Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.whitemarshtwp.org/AgendaCenter/ViewFile/Minutes/_11172026-1476"
  }
 }

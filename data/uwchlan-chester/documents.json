@@ -719,6 +719,21 @@
   "title": "Board of Supervisors - Special Meeting - Lionville Station Road",
   "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_11042026-802"
  },
+ "agenda_11042026-809": {
+  "board": "Planning Commission",
+  "chars": 0,
+  "collected_at": "2026-12-05T00:12:55+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_11042026-809",
+  "kind": "agenda",
+  "meeting_date": "2026-11-04",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Planning Commission - Regular Meeting - Cancelled",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_11042026-809"
+ },
  "agenda_11052026-803": {
   "board": "Board of Supervisors",
   "chars": 299,
@@ -778,6 +793,36 @@
   "pages": 1,
   "title": "Zoning Hearing Board Meeting",
   "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_11182026-800"
+ },
+ "agenda_12022026-810": {
+  "board": "Planning Commission",
+  "chars": 0,
+  "collected_at": "2026-12-05T00:12:43+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12022026-810",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Planning Commission - Regular Meeting - Cancelled",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_12022026-810"
+ },
+ "agenda_12102026-811": {
+  "board": "Board of Supervisors",
+  "chars": 63,
+  "collected_at": "2026-12-05T00:12:32+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12102026-811",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors - Workshop Meeting - Cancelled",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_12102026-811"
  },
  "minutes_01052026-732": {
   "board": "Board of Supervisors",

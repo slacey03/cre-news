@@ -674,6 +674,21 @@
   "title": "Planning Commission - Comprehensive Plan Meeting (PDF)",
   "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Agenda/_12082026-190"
  },
+ "agenda_12092026-193": {
+  "board": "Board of Supervisors",
+  "chars": 8051,
+  "collected_at": "2026-12-05T00:12:10+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_12092026-193",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Buckingham Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "Board of Supervisors Regular Business Meeting (PDF)",
+  "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Agenda/_12092026-193"
+ },
  "agenda_12212026-192": {
   "board": "Zoning Hearing Board",
   "chars": 1060,
