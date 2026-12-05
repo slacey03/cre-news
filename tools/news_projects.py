@@ -156,7 +156,7 @@ def main():
     conn = connect()
     setup(conn)
     done = {r[0] for r in conn.execute("select article_id from news_reads")}
-    arts = json.load(open(os.path.join(ROOT, "articles.json")))["articles"]
+    arts = [r[0] for r in conn.execute("select data from news_articles")]
     todo = [a for a in arts if a.get("id") not in done and DEV.search(a["title"] + " " + (a.get("summary") or ""))]
     todo.sort(key=lambda a: a.get("published") or "", reverse=True)
     print(f"{len(todo)} development stories not read yet; reading up to {MAX_READS}")

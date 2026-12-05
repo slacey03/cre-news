@@ -25,12 +25,34 @@ $$;
 revoke all on function public.is_member() from public;
 grant execute on function public.is_member() to anon, authenticated;
 
+-- Plans (Dec 2026): 'news' = NewsTracker, 'zoning' = ZoningTrack dashboard, 'bundle' = both.
+-- Founder, complimentary members and 3-day trials get the bundle.
+alter table members add column if not exists plan text not null default 'bundle';
+alter table members drop constraint if exists members_plan_check;
+alter table members add constraint members_plan_check check (plan in ('news', 'zoning', 'bundle'));
+create or replace function public.member_plan() returns text
+  language sql stable security definer set search_path = public as $$
+  select plan from members
+   where email_hash = encode(sha256(convert_to(lower(coalesce(auth.jwt() ->> 'email', '')), 'UTF8')), 'hex')
+     and (expires_at is null or expires_at > now())
+$$;
+create or replace function public.has_zoning() returns boolean
+  language sql stable security definer set search_path = public as $$ select coalesce(public.member_plan() in ('zoning', 'bundle'), false) $$;
+create or replace function public.has_news() returns boolean
+  language sql stable security definer set search_path = public as $$ select coalesce(public.member_plan() in ('news', 'bundle'), false) $$;
+revoke all on function public.member_plan() from public;
+revoke all on function public.has_zoning() from public;
+revoke all on function public.has_news() from public;
+grant execute on function public.member_plan() to authenticated;
+grant execute on function public.has_zoning() to anon, authenticated;
+grant execute on function public.has_news() to anon, authenticated;
+
 drop policy if exists members_read_pipeline on pipeline;
-create policy members_read_pipeline on pipeline for select to authenticated using (public.is_member());
+create policy members_read_pipeline on pipeline for select to authenticated using (public.has_zoning());
 drop policy if exists members_read_projects on projects;
-create policy members_read_projects on projects for select to authenticated using (public.is_member());
+create policy members_read_projects on projects for select to authenticated using (public.has_zoning());
 drop policy if exists members_read_munis on municipalities;
-create policy members_read_munis on municipalities for select to authenticated using (public.is_member());
+create policy members_read_munis on municipalities for select to authenticated using (public.has_zoning());
 
 -- Public teaser: latest notable projects, no address / parcel / owner / applicant / documents.
 create or replace view public.pipeline_teaser as
@@ -67,7 +89,7 @@ create or replace function public.document_text(doc_id text)
                  pages int, ocr boolean, body text, collected_at timestamptz)
   language sql stable security definer set search_path = public as $$
   select d.id, d.title, d.municipality, d.board, d.kind, d.meeting_date, d.url, d.source_page, d.pages, d.ocr, d.body, d.collected_at
-  from documents d where d.id = doc_id and public.is_member()
+  from documents d where d.id = doc_id and public.has_zoning()
 $$;
 revoke all on function public.document_text(text) from public;
 grant execute on function public.document_text(text) to authenticated;
@@ -84,7 +106,7 @@ create table if not exists saved_searches (
 alter table saved_searches enable row level security;
 drop policy if exists own_searches on saved_searches;
 create policy own_searches on saved_searches for all to authenticated
-  using (user_id = auth.uid() and public.is_member()) with check (user_id = auth.uid() and public.is_member());
+  using (user_id = auth.uid() and public.has_zoning()) with check (user_id = auth.uid() and public.has_zoning());
 grant select, insert, update, delete on saved_searches to authenticated;
 grant usage on sequence saved_searches_id_seq to authenticated;
 
@@ -142,7 +164,7 @@ begin
   if h is null then return json_build_object('status', 'signed_out'); end if;
   select * into m from members where email_hash = h;
   if found and (m.expires_at is null or m.expires_at > now()) then
-    return json_build_object('status', case when m.note = 'trial' then 'trial' else 'member' end, 'ends', m.expires_at);
+    return json_build_object('status', case when m.note = 'trial' then 'trial' else 'member' end, 'ends', m.expires_at, 'plan', m.plan);
   end if;
   if found or exists (select 1 from trials where email_hash = h) then
     return json_build_object('status', 'ended', 'ends', m.expires_at);
@@ -153,3 +175,37 @@ begin
 end $$;
 revoke all on function public.start_trial() from public;
 grant execute on function public.start_trial() to authenticated;
+
+
+-- NewsTracker (paid since Dec 2026): stories live here, readable only with the news plan.
+create table if not exists news_articles (
+  id text primary key, published_ts double precision, data jsonb not null, updated_at timestamptz default now());
+create index if not exists news_articles_published_idx on news_articles (published_ts desc nulls last);
+create table if not exists news_meta (key text primary key, value jsonb, updated_at timestamptz default now());
+alter table news_articles enable row level security;
+alter table news_meta enable row level security;
+drop policy if exists news_read on news_articles;
+create policy news_read on news_articles for select to authenticated using (public.has_news());
+drop policy if exists news_meta_read on news_meta;
+create policy news_meta_read on news_meta for select to authenticated using (public.has_news());
+grant select on news_articles, news_meta to authenticated;
+
+-- What the public sees: the 10 newest headlines (title, outlet, date, link), nothing else.
+create or replace view public.news_teaser as
+  select data ->> 'title' as title, data ->> 'link' as link, coalesce(data ->> 'outlet', data ->> 'source') as outlet,
+         published_ts
+    from news_articles where published_ts is not null order by published_ts desc limit 10;
+revoke all on public.news_teaser from anon, authenticated;
+grant select on public.news_teaser to anon, authenticated;
+
+-- Exact pins for stories tied to a tracked project with a matched address (news plan only).
+create or replace function public.news_pins() returns table (article_id text, lat double precision, lon double precision,
+                                                           project_id text, project_name text)
+  language sql stable security definer set search_path = public as $$
+  select distinct on (substr(t ->> 'document_id', 6)) substr(t ->> 'document_id', 6), p.lat::double precision, p.lon::double precision, p.id::text, p.name
+    from pipeline p, jsonb_array_elements(p.timeline) t
+   where public.has_news() and p.lat is not null and t ->> 'document_id' like 'news:%'
+   order by substr(t ->> 'document_id', 6), p.mentions desc
+$$;
+revoke all on function public.news_pins() from public;
+grant execute on function public.news_pins() to authenticated;

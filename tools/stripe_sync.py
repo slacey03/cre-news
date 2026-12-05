@@ -45,12 +45,16 @@ for s in subscriptions():
     until = datetime.fromtimestamp(end, timezone.utc) + timedelta(days=3)
     plan = (item.get("price") or {}).get("nickname") or (item.get("price") or {}).get("lookup_key") or "subscription"
     h = hashlib.sha256(email.encode()).hexdigest()
-    conn.execute("""insert into members (email_hash, note, expires_at) values (%s, %s, %s)
+    # Which plan: name the Stripe price (lookup key or nickname) with "news", "zoning" or "bundle"/"firm"
+    tag = f"{plan}".lower()
+    plan_kind = "news" if "news" in tag and "bundle" not in tag else "zoning" if "zoning" in tag and "bundle" not in tag else "bundle"
+    conn.execute("""insert into members (email_hash, note, expires_at, plan) values (%s, %s, %s, %s)
                     on conflict (email_hash) do update set
                       expires_at = case when members.expires_at is null then null              -- permanent access stays permanent
                                         else greatest(members.expires_at, excluded.expires_at) end,
-                      note = case when members.note like 'stripe%%' or members.expires_at is not null then excluded.note else members.note end""",
-                 (h, f"stripe {plan} {s['id']}", until))
+                      note = case when members.note like 'stripe%%' or members.expires_at is not null then excluded.note else members.note end,
+                      plan = case when members.expires_at is null then members.plan else excluded.plan end""",
+                 (h, f"stripe {plan} {s['id']}", until, plan_kind))
     n += 1
 conn.commit()
 print(f"Stripe: {n} paying subscriptions synced to members")

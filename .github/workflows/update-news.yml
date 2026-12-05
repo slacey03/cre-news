@@ -25,7 +25,12 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install feedparser requests python-dateutil beautifulsoup4
+          pip install feedparser requests python-dateutil beautifulsoup4 "psycopg[binary]"
+
+      - name: Load stories from the database (members-only; not kept in the public repo)
+        run: python tools/news_db.py pull
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
 
       - name: Run scraper
         run: |
@@ -35,14 +40,18 @@ jobs:
       - name: One-time news recovery (month by month since Dec 2024)
         if: ${{ inputs.recover == 'yes' }}
         run: python tools/news_backfill.py
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
 
-      - name: Embed data into dashboard
-        run: python embed_data.py
+      - name: Save stories to the database
+        run: python tools/news_db.py push
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
 
-      - name: Commit updated dashboard
+      - name: Commit date cache and place points (stories themselves stay out of the repo)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add articles.json newstracker.html data/news_dates.json registry/pa_places.json
+          git add data/news_dates.json registry/pa_places.json
           git diff --staged --quiet || git commit -m "Update news $(date -u +%Y-%m-%d)"
           git pull --rebase -X theirs origin main && git push

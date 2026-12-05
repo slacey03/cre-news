@@ -488,6 +488,9 @@ function renderAuth(session) {
   if (!session) {
     bar.innerHTML = `<span><strong>Preview:</strong> the latest notable projects. Members see every project with address, parcel, applicant, timeline and source documents.</span>
       <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/signup">Start free trial</a><a class="btn" href="/login">Log in</a></span>`;
+  } else if (!member && trial && trial.status === 'member' && trial.plan === 'news') {
+    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Your plan includes <a href="/newstracker">NewsTracker</a>. Add ZoningTrack to see every tracked project, the map and alerts.</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">Add ZoningTrack</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
   } else if (!member) {
     bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Your free trial has ended. Subscribe to keep full access to every project in Pennsylvania.</span>
       <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">See plans</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
