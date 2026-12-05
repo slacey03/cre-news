@@ -104,6 +104,21 @@
   "title": "June 2026",
   "url": "https://penntwp.com/wp-content/uploads/2026/05/June-2026-Public-Safety-Agenda.pdf"
  },
+ "agenda0ef8d3d9dae3": {
+  "board": "Board of Commissioners",
+  "chars": 692,
+  "collected_at": "2026-12-05T00:13:15+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwp.com/directory/meeting-agendas/",
+  "title": "December 2026",
+  "url": "https://penntwp.com/wp-content/uploads/2026/12/December-2026-Public-Safety-Agenda-NEW.pdf"
+ },
  "agenda1212d665b68f": {
   "board": "Board of Commissioners",
   "chars": 1956,
@@ -1379,6 +1394,21 @@
   "title": "September 2026",
   "url": "https://penntwp.com/wp-content/uploads/2026/08/September-2026-Public-Safety-Agenda.pdf"
  },
+ "agendaf48b9fd16885": {
+  "board": "Board of Commissioners",
+  "chars": 602,
+  "collected_at": "2026-12-05T00:13:20+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwp.com/directory/meeting-agendas/",
+  "title": "December 2026",
+  "url": "https://penntwp.com/wp-content/uploads/2026/12/Public_Works_Agenda_1226.pdf"
+ },
  "agendaf9cc69a268de": {
   "board": "Board of Commissioners",
   "chars": 608,
@@ -1513,6 +1543,21 @@
   "source_page": "https://penntwp.com/commissions/planning-commission/",
   "title": "February 2026",
   "url": "https://penntwp.com/wp-content/uploads/2026/04/Planning-Minutes-02-2026.pdf"
+ },
+ "minutes41c37a529f25": {
+  "board": "Planning Commission",
+  "chars": 5343,
+  "collected_at": "2026-12-05T00:13:10+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://penntwp.com/commissions/planning-commission/",
+  "title": "November 2026",
+  "url": "https://penntwp.com/wp-content/uploads/2026/12/Planning-Minutes-11-2026.pdf"
  },
  "minutes4ea96f1849b5": {
   "board": "Planning Commission",

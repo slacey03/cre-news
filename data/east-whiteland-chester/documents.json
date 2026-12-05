@@ -869,6 +869,21 @@
   "title": "Agenda",
   "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Board of Supervisors/2026/September 24 2026 Agenda crbk.pdf?t=202609231013220"
  },
+ "agendaabf0e5524056": {
+  "board": "Planning Commission",
+  "chars": 916,
+  "collected_at": "2026-12-05T00:23:01+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.eastwhiteland.org/PC Agenda 12.09.26.pdf?t=202612041629390"
+ },
  "agendaacc7d3c6e231": {
   "board": "Planning Commission",
   "chars": 4813,
@@ -1198,6 +1213,21 @@
   "source_page": "https://www.eastwhiteland.org/government/departments/planning_development/sentinel,_green_fig_data_center_on_swedesford_road.php",
   "title": "9 - Monitoring 9-14 to 9-18-2026",
   "url": "https://www.eastwhiteland.org/Planning & Development/Sentinel, Green Fig Data Center on Swedesford Road/!2026/9 - Monitoring 9-14-26 to 9-18-26.pdf?t=202611121341120"
+ },
+ "agendaec8c2dc73857": {
+  "board": "Board of Supervisors",
+  "chars": 4480,
+  "collected_at": "2026-12-05T00:22:56+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/board_of_supervisors.php",
+  "title": "Agenda",
+  "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Board of Supervisors/2026/December BOS 12.7.26 Agenda final.pdf?t=202612041821250"
  },
  "agendaf1eafb7b2b21": {
   "board": "Planning Commission",
@@ -1603,6 +1633,21 @@
   "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/planning_commission.php",
   "title": "Minutes",
   "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Planning Commission/2025/PC Minutes 09.24.25.pdf?t=202601281158550"
+ },
+ "minutesa0ae7acb85ce": {
+  "board": "Planning Commission",
+  "chars": 5945,
+  "collected_at": "2026-12-05T00:22:56+00:00",
+  "county": "Chester",
+  "kind": "minutes",
+  "meeting_date": "2026-09-23",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/planning_commission.php",
+  "title": "Minutes",
+  "url": "https://www.eastwhiteland.org/PC Minutes 09.23.26.pdf?t=202612041631370"
  },
  "minutesa75905f5dd97": {
   "board": "Planning Commission",

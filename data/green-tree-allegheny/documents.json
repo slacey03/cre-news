@@ -164,6 +164,21 @@
   "title": "Agenda",
   "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/Council/Agenda/010526.pdf?t=202601021526440"
  },
+ "agenda2fdabe3e11e2": {
+  "board": "Borough Council",
+  "chars": 102295,
+  "collected_at": "2026-12-05T00:23:23+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Green Tree Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 65,
+  "source_page": "https://www.greentreeboro.com/government/borough_council_mayor/agendas_minutes.php",
+  "title": "Agenda",
+  "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/Council/Agenda/120726.pdf?t=202612041546010"
+ },
  "agenda3907e64f19bd": {
   "board": "Borough Council",
   "chars": 96965,
@@ -223,6 +238,21 @@
   "source_page": "https://www.greentreeboro.com/government/borough_council_mayor/agendas_minutes.php",
   "title": "Agenda",
   "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/Council/Agenda/022526 Interviews.pdf?t=202602231156560"
+ },
+ "agenda4d98afce8aa5": {
+  "board": "Planning Commission",
+  "chars": 641,
+  "collected_at": "2026-12-05T00:23:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Green Tree Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.greentreeboro.com/government/boards___commissions/planning_commission/agendas_minutes.php",
+  "title": "Agenda",
+  "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/planning Commission/Agenda/120926pc.pdf?t=202612041548590"
  },
  "agenda50c0ceee7920": {
   "board": "Planning Commission",
@@ -1633,6 +1663,21 @@
   "source_page": "https://www.greentreeboro.com/government/boards___commissions/planning_commission/agendas_minutes.php",
   "title": "Minutes",
   "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/planning Commission/Minutes/031126pc.pdf?t=202609020814170"
+ },
+ "minutese2390eb717cf": {
+  "board": "Borough Council",
+  "chars": 14503,
+  "collected_at": "2026-12-05T00:23:17+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "Green Tree Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.greentreeboro.com/government/borough_council_mayor/agendas_minutes.php",
+  "title": "Minutes",
+  "url": "https://www.greentreeboro.com/Document Center/Agendas & Minutes/Council/Minutes/100526M.pdf?t=202612041615420"
  },
  "minutese44726063b75": {
   "board": "Planning Commission",

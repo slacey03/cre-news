@@ -1469,6 +1469,21 @@
   "title": "View",
   "url": "https://summittownship.com/wp-content/uploads/2025/11/12-1-25.pdf"
  },
+ "agendab9edd2a5f579": {
+  "board": "Board of Supervisors",
+  "chars": 1762,
+  "collected_at": "2026-12-05T00:37:48+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Summit Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://summittownship.com/boardofsupervisors/",
+  "title": "View",
+  "url": "https://summittownship.com/wp-content/uploads/2026/12/12-7-26.pdf"
+ },
  "agendabc8d0c4571f3": {
   "board": "Board of Supervisors",
   "chars": 1330,

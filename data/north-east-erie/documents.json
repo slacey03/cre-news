@@ -494,6 +494,21 @@
   "title": "Sept. 2, '25 Agenda",
   "url": "http://www.northeasttwp.org/Portals/0/Meeting Agenda 9-2-25.pdf"
  },
+ "agenda8246f0eb7fdf": {
+  "board": "Planning Commission",
+  "chars": 676,
+  "collected_at": "2026-12-05T00:25:54+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "North East Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "http://www.northeasttwp.org/Planning-Zoning",
+  "title": "Dec. 7, '26 Agenda",
+  "url": "http://www.northeasttwp.org/Portals/0/Meeting Agenda 12-7-26.pdf"
+ },
  "agenda82a90b1442fc": {
   "board": "Planning Commission",
   "chars": 46,
@@ -763,6 +778,21 @@
   "source_page": "http://www.northeasttwp.org/Planning-Zoning",
   "title": "Dec. 1, '25 Agenda",
   "url": "http://www.northeasttwp.org/Portals/0/Meeting Agenda 12-1-25.pdf"
+ },
+ "agendacc747e18f6e2": {
+  "board": "Planning Commission",
+  "chars": 816,
+  "collected_at": "2026-12-05T00:25:49+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "North East Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.northeasttwp.org/Home/ModuleID/382/ItemID/292/mctl/EventDetails",
+  "title": "Dec. 7, '26 Agenda",
+  "url": "http://www.northeasttwp.org/Portals/0/DECEMBER 7 2026 AGENDA.pdf"
  },
  "agendacfc096f4f3db": {
   "board": "Planning Commission",
