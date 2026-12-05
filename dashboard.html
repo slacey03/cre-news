@@ -243,6 +243,7 @@
   .news-sum { font-size: 13.5px; color: var(--ink-soft); line-height: 1.55; margin-bottom: 8px; }
   .news-match { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--primary); }
   .from-news { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--warn); margin-left: 6px; }
+  .tag.news { background: #FDF3E7; color: #8A4B0F; border-color: #F2D3AE; }
   .tl-item.newsy::before { border-color: var(--warn); background: #F3F5F8; }
   .tl-item.newsy .tl-date { color: var(--warn); }
   /* ZoningTrack navy design (Nov 2026): white base, black text, green = brand, navy = action/navigation, cool gray panels */
@@ -634,8 +635,13 @@ function statusTag(r) {
   const label = s === 'stalled' ? 'Stalled 12+ mo' : s.charAt(0).toUpperCase() + s.slice(1);
   return `<span class="tag ${cls}">${esc(label)}</span>`;
 }
+// Projects we only know from local news (towns that block us, or before the agenda is posted)
+function newsTag(r) {
+  const b = r.boards || [];
+  return b.length && b.every(x => String(x).startsWith('News: ')) ? '<span class="tag news">Source: news</span>' : '';
+}
 function depTags(r) {
-  if (!isDep(r)) return '';
+  if (!isDep(r)) return newsTag(r);
   const m = /public comment until (\d{4}-\d{2}-\d{2})/.exec(r.request || '');
   const open = m && m[1] >= new Date().toISOString().slice(0, 10);
   return '<span class="tag dep">DEP permit</span>' + (open ? '<span class="tag open">Comment period open</span>' : '');
@@ -749,7 +755,7 @@ function renderDetail() {
     const u = (t.url || '').includes('webapi.legistar.com') ? t.source_page : (t.url || t.source_page);
     const src = u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Source document ↗</a>` : '';
     // our stored full text: still readable if the town takes the file down
-    const saved = paid && !t.newsy && t.document_id && !String(t.document_id).startsWith('dep:')
+    const saved = paid && !t.newsy && t.document_id && !/^(dep|news):/.test(String(t.document_id))
       ? `${src ? ' · ' : ''}<a href="/doc?id=${encodeURIComponent(t.document_id)}" target="_blank" rel="noopener">Read saved copy</a>` : '';
     return src + saved;
   };

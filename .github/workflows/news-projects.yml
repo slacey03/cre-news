@@ -1,0 +1,24 @@
+name: News projects
+# Reads development news stories and pulls out the projects they describe (they join the dashboard as "Source: news").
+on:
+  schedule:
+    - cron: "23 14 * * *"      # daily, ~9:23am Eastern
+  workflow_dispatch:
+    inputs:
+      max_reads: { description: "How many unread stories to read (900 for the one-time backlog)", default: "80" }
+concurrency: { group: news-projects, cancel-in-progress: false }
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "psycopg[binary]" anthropic requests trafilatura googlenewsdecoder
+      - name: Read stories
+        run: python tools/news_projects.py
+        env:
+          MAX_READS: ${{ github.event.inputs.max_reads || '80' }}
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

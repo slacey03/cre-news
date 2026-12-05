@@ -425,6 +425,42 @@ def statewide_key(text, county):
     return f"{slug(base)}-{slug(county)}", name
 
 
+NEWS_STAGE = {"under construction": "plan approved", "opened": "recorded"}
+
+
+def add_news_mentions(conn, rows, resolve):
+    """Projects found by reading development news stories (tools/news_projects.py). Each joins a project already tracked
+    when its address or name matches in the same town, otherwise it starts one marked as coming from the news."""
+    try:
+        news = conn.execute("""select id, article_id, outlet, title, url, published::text, name, address, municipality, county,
+                                      developer, use, category, stage, acres, square_feet, units, summary from news_mentions""").fetchall()
+    except Exception:
+        conn.rollback(); return {}
+    extra, n = {}, 0
+    for (nid, aid, outlet, title, url, pub, name, addr, muni, county, dev, use, cat, stage, acres, sqft, units, summary) in news:
+        cty = re.sub(r"\s*county$", "", county or "", flags=re.I).strip()
+        if not muni or not name:
+            continue
+        m = resolve(muni, (cty.lower(),)) if cty else resolve(muni)
+        if m:
+            key, mname = m["key"], m["name"]
+        else:
+            key, mname = statewide_key(muni, cty)
+            if not key:
+                continue
+            extra[key] = {"name": mname, "county": cty}
+        size = ", ".join(x for x in [f"{int(units)} units" if units else "", f"{acres:g} acres" if acres else "",
+                                     f"{int(sqft):,} sq ft" if sqft else ""] if x) or None
+        rows.append(dict(id=f"news:{nid}", document_id=f"news:{aid}", municipality_key=key, municipality=mname, board=f"News: {outlet}",
+                         meeting_date=pub, plan_number=None, name=name, address=addr, parcel=None, owner=None, applicant=dev,
+                         request=summary or title, zoning=None, size=size, acres=acres, square_feet=sqft, use=use,
+                         category=cat, stage=NEWS_STAGE.get(stage, stage), outcome=None, kind="news", url=url, source_page=url,
+                         project_municipality=muni))
+        n += 1
+    print(f"news stories added as mentions: {n} ({len(extra)} towns outside the tracked regions)")
+    return extra
+
+
 def add_dep_filings(conn, rows, resolve):
     """Statewide DEP construction stormwater filings (tools/dep_permits.py) as project mentions: each joins a project already
     found in reviews/agendas when its permit number, name or address matches, otherwise it starts one. Towns outside the
@@ -492,6 +528,7 @@ def main():
                     r["municipality_key"], r["municipality"] = key, name
                     extra_munis[key] = {"name": name, "county": cties[0].title()}
     extra_munis.update(add_dep_filings(conn, rows, resolve))
+    extra_munis.update(add_news_mentions(conn, rows, resolve))
     pipeline, mapping = build(rows)
     if os.environ.get("LINK_DRY"):   # test mode: compare with what is saved now, change nothing
         before = conn.execute("select count(*) from pipeline").fetchone()[0]

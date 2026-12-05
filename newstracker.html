@@ -638,6 +638,21 @@
     .filter-btn { flex: 0 0 auto; }
   }
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  .news-map-wrap { margin: 0 0 28px; border: 1px solid var(--rule, #E1E5EB); border-radius: 4px; overflow: hidden; }
+  .news-map-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px;
+    font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #646B74; border-bottom: 1px solid #E1E5EB; }
+  #news-map { height: 380px; }
+  .leaflet-popup-content { margin: 12px 14px; font-family: 'DM Sans', sans-serif; font-size: 13px; line-height: 1.45; max-height: 260px; overflow: auto; }
+  .leaflet-popup-content h4 { margin: 0 0 6px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #646B74; font-weight: 500; }
+  .leaflet-popup-content a { color: #2d5a3d; text-decoration: none; display: block; margin: 0 0 6px; }
+  .leaflet-popup-content a:hover { text-decoration: underline; }
+  .leaflet-popup-content small { color: #646B74; }
+  .nt-count { background: transparent; border: 0; box-shadow: none; color: #fff; font: 500 11px "DM Sans", sans-serif; padding: 0; }
+  .nt-count::before { display: none; }
+  @media (max-width: 700px) { #news-map { height: 300px; } }
+</style>
 </head>
 <body>
 
@@ -724,6 +739,10 @@
     </select>
   </div>
 
+  <div class="news-map-wrap">
+    <div class="news-map-head"><span id="news-map-count">Stories by town</span><span>Pinned to the town or county each story names</span></div>
+    <div id="news-map"></div>
+  </div>
   <div class="articles" id="articles"></div>
 
   <div class="pagination-info" id="pagination-info"></div>
@@ -69546,6 +69565,7 @@
   ]
 }
 </script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 let DATA = null;
 let activeFilter = 'all';
@@ -69682,6 +69702,38 @@ function scoreBadgeClass(score) {
   return '';
 }
 
+// Map: one circle per town/county, sized by how many of the listed stories are about it
+let newsMap = null, newsLayer = null;
+function renderNewsMap(list) {
+  if (!window.L) return;
+  if (!newsMap) {
+    newsMap = L.map('news-map', { scrollWheelZoom: false }).setView([40.9, -77.7], 7);
+    const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/';
+    L.tileLayer(ESRI + 'Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { attribution: 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors', maxZoom: 16 }).addTo(newsMap);
+    newsMap.createPane('labels'); newsMap.getPane('labels').style.zIndex = 450; newsMap.getPane('labels').style.pointerEvents = 'none';
+    L.tileLayer(ESRI + 'Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { pane: 'labels', maxZoom: 16 }).addTo(newsMap);
+    newsLayer = L.layerGroup().addTo(newsMap);
+  }
+  newsLayer.clearLayers();
+  const groups = {};
+  list.forEach(a => { if (a.pt) { const k = a.pt.join(','); (groups[k] = groups[k] || { pt: a.pt, place: a.place, items: [] }).items.push(a); } });
+  const esc = t => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let pinned = 0;
+  Object.values(groups).forEach(g => {
+    pinned += g.items.length;
+    const n = g.items.length, r = Math.min(26, 7 + Math.sqrt(n) * 3.2);
+    const m = L.circleMarker(g.pt, { radius: r, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .78 });
+    const items = g.items.slice().sort((a, b) => (b.published_ts || 0) - (a.published_ts || 0));
+    m.bindPopup(`<h4>${esc(g.place)} · ${n} stor${n === 1 ? 'y' : 'ies'}</h4>` + items.slice(0, 12).map(a =>
+      `<a href="${esc(a.link)}" target="_blank" rel="noopener">${esc((a.title || '').replace(/ - [^-]+$/, ''))}</a>`).join('') +
+      (n > 12 ? `<small>and ${n - 12} more in the list below</small>` : ''));
+    if (n > 1) m.bindTooltip(String(n), { permanent: true, direction: 'center', className: 'nt-count' });
+    m.addTo(newsLayer);
+  });
+  const el = document.getElementById('news-map-count');
+  if (el) el.textContent = `${pinned.toLocaleString('en-US')} of ${list.length.toLocaleString('en-US')} stories on the map`;
+}
+
 function render() {
   DATA.articles.forEach(cleanArticle);
   const list = DATA.articles
@@ -69697,6 +69749,7 @@ function render() {
     list.sort((a, b) => b.rank_score - a.rank_score);
   }
 
+  renderNewsMap(list);
   const container = document.getElementById('articles');
   const pagination = document.getElementById('pagination');
   const paginationInfo = document.getElementById('pagination-info');

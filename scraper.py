@@ -636,11 +636,24 @@ def _town_index():
 TOWNS = {}
 
 
+PLACES = {}
+
+
+def _places():
+    if not PLACES:
+        try:
+            PLACES.update(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "registry", "pa_places.json"))))
+        except Exception:
+            PLACES.update({"counties": {}, "towns": {}})
+    return PLACES
+
+
 def tag_place(article):
-    """Counties and region a story is about (for the NewsTracker filters). 'Statewide' when no county is named."""
+    """Counties, region and a map point for a story (NewsTracker filters and map). 'Statewide' when no county is named.
+    The point is the center of the town the story names, else of its county; never a street address."""
     text = normalize_text((article.get("title") or "") + " " + (article.get("summary") or ""))
-    found = []
     other_state = any(m in text for m in OTHER_STATE_MARKERS) or any(m in text for m in (" n.j.", " nj ", "new jersey", " ohio", "n.y.", " md."))
+    found, towns = [], []
     for c in ALL_COUNTIES:
         if _word_match(f"{c.lower()} county", text) and c not in found:
             if c in AMBIGUOUS_COUNTIES and other_state:
@@ -649,27 +662,46 @@ def tag_place(article):
                 continue   # Warren County, N.J., across the river from Easton
             found.append(c)
     for city, c in CITY_COUNTY.items():
-        if c not in found and _word_match(city, text):
+        if _word_match(city, text):
             if city == "new castle" and "new castle county" in text:
                 continue   # Delaware
-            found.append(c)
-    if not found:
-        if not TOWNS:
-            TOWNS.update(_town_index())
-        for town, c in TOWNS.items():
-            if town not in text or c in found:
-                continue
-            if (" " in town and _word_match(town, text)) or _word_match(town + " township", text) or _word_match(town + " borough", text) \
-                    or _word_match(town + " twp", text):
+            if c not in found:
                 found.append(c)
-                if len(found) >= 3:
-                    break
+            towns.append((re.sub(r" (pa|township)$", "", city), c))
+    if not TOWNS:
+        TOWNS.update(_town_index())
+    for town, c in TOWNS.items():
+        if town not in text:
+            continue
+        if (" " in town and _word_match(town, text)) or _word_match(town + " township", text) or _word_match(town + " borough", text) \
+                or _word_match(town + " twp", text):
+            if found and c not in found:
+                continue          # a same-named town in another county than the one the story names
+            if c not in found:
+                found.append(c)
+            towns.append((town, c))
+            if len(towns) >= 3:
+                break
     article["counties"] = found[:4]
     regions = []
     for c in found:
         if COUNTY_REGION[c] not in regions:
             regions.append(COUNTY_REGION[c])
     article["regions"] = regions or ["Statewide"]
+    pl = _places()
+    pt = None
+    for t, c in towns:
+        pt = pl["towns"].get(f"{t}|{c}")
+        if pt:
+            article["place"] = t.title(); break
+    if not pt and found:
+        pt = pl["counties"].get(found[0])
+        if pt:
+            article["place"] = f"{found[0]} County"
+    if pt:
+        article["pt"] = pt
+    else:
+        article.pop("pt", None); article.pop("place", None)
     return article
 
 
