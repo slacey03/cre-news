@@ -914,6 +914,21 @@
   "title": "2026-11-02 Council Meeting Agenda",
   "url": "https://greencastlepa.gov/documents/1741/2026-11-02_Council_Meeting_Agenda.pdf"
  },
+ "agendac3f92f4f455c": {
+  "board": "Planning Commission",
+  "chars": 4817,
+  "collected_at": "2026-12-05T09:10:43+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Other Committee/Commission Agendas and Minutes",
+  "title": "2026-12-07 Council Meeting DRAFT Agenda",
+  "url": "https://greencastlepa.gov/documents/1750/2026-12-07_Council_Meeting_DRAFT_Agenda.pdf"
+ },
  "agendac603d2d0074d": {
   "board": "Borough Council",
   "chars": 3606,
@@ -1243,6 +1258,21 @@
   "source_page": "https://greencastlepa.gov/documents/?collection_list=Borough Council Minutes",
   "title": "2026-05-04 Council Meeting Minutes",
   "url": "https://greencastlepa.gov/documents/1676/2026-05-04_Council_Meeting_Minutes.pdf"
+ },
+ "minutes304892f5e73d": {
+  "board": "Borough Council",
+  "chars": 18131,
+  "collected_at": "2026-12-05T09:10:37+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-03-02",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://greencastlepa.gov/documents/?page=2&collection_list=Borough Council Agendas|Borough Council Minutes|Borough Manager Reports&sort_order=-title",
+  "title": "2026-03-02 Borough Manager Report",
+  "url": "https://greencastlepa.gov/documents/1649/2026-03-02_Borough_Manager_Report.pdf"
  },
  "minutes30c36830dda9": {
   "board": "Borough Council",
