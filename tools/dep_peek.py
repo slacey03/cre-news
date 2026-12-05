@@ -1,6 +1,6 @@
-import os, psycopg
+import requests, os, time, psycopg
+URL="https://jrlircehkzivwkcauzdt.supabase.co/rest/v1/"; K="sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX"
+for q in ["pipeline_stats?select=*", "news_teaser?select=title&limit=3", "news_articles?select=id&limit=1"]:
+    t=time.time(); r=requests.get(URL+q, headers={"apikey":K}); print("Q", q, r.status_code, round(time.time()-t,2), r.text[:300])
 c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-print("NEWSONLY", c.execute("""select count(*), count(*) filter (where address ~ '\\d'), count(*) filter (where lat is not null)
-  from pipeline where boards <@ (select array_agg(distinct 'News: '||coalesce(outlet,'')) from news_mentions)""").fetchone())
-print("WITHNEWS", c.execute("select count(*) from pipeline where exists (select 1 from unnest(boards) b where b like 'News: %%') and not boards <@ (select array_agg(distinct 'News: '||coalesce(outlet,'')) from news_mentions)").fetchone())
-for r in c.execute("select municipality, name, address, status from pipeline where name ilike '%%convenience%%' and municipality ilike '%%macungie%%' limit 3"): print("EX", r)
+print("DEF", c.execute("select pg_get_viewdef('public.pipeline_stats'::regclass)").fetchone()[0][:600])
