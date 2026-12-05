@@ -292,7 +292,7 @@ def build(rows):
         for r in g:   # a date far in the future is a misread file name, never a real meeting
             if r.get("meeting_date") and str(r["meeting_date"]) > FUTURE_CAP:
                 r["meeting_date"] = None
-        g.sort(key=lambda r: (r.get("meeting_date") or "", r["id"]))
+        g.sort(key=lambda r: (str(r.get("meeting_date") or ""), str(r["id"])))
         m = g[0]["municipality_key"]
         anchor = sorted(f"{k[0]}:{k[1]}" for r in g for k in r["_keys"]) or [f"row:{g[0]['document_id']}:{g[0]['name']}"]
         # two groups can share their first key (same brand in one town, different addresses): use the next key that's free
