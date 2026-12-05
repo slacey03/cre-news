@@ -11,9 +11,9 @@ insert into members (email_hash, note) values
   ('05eb1d5eeff45c863f1b9a25799520d8c0a3c630167b4c47bc710e9c0e496b52', 'owner'),
   ('75a70b0ffc526998adbe6e8f36e242f01b3bfa354d5708431383ea2067dddfc9', 'member (added by owner 2026-11-12)')
   on conflict (email_hash) do nothing;
--- complimentary access through Dec 31, 2026 (Eastern); ends on its own
+-- complimentary access (Summit Realty Advisors) through June 30, 2027 (Eastern); extended by owner Dec 4, 2026; ends on its own
 insert into members (email_hash, note, expires_at) values
-  ('8cee59bb01179abc8441dffb72d7dcd8e17730bb0ee83129343cab693eab0cc3', 'complimentary through 2026-12-31 (added by owner 2026-11-19)', '2027-01-01 00:00 America/New_York')
+  ('8cee59bb01179abc8441dffb72d7dcd8e17730bb0ee83129343cab693eab0cc3', 'complimentary through 2027-06-30 (added by owner 2026-11-19, extended 2026-12-04)', '2027-07-01 00:00 America/New_York')
   on conflict (email_hash) do update set note = excluded.note, expires_at = excluded.expires_at;
 
 create or replace function public.is_member() returns boolean
