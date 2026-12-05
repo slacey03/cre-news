@@ -64,12 +64,20 @@ create or replace view public.pipeline_teaser as
   limit 15;
 create index if not exists pipeline_last_seen_idx on pipeline (last_seen desc nulls last);   -- keeps the teaser and dashboard fast
 create index if not exists documents_loaded_at_idx on documents (loaded_at desc);   -- "last updated" without scanning every document
-create or replace view public.pipeline_stats as
-  select (select count(*) from pipeline) as projects,
-         (select count(distinct municipality_key) from pipeline) as municipalities,
-         (select greatest(reltuples, 0)::bigint from pg_class where oid = 'public.documents'::regclass) as documents,   -- fast estimate; exact count is too slow for public pages
-         (select count(*) from pipeline where last_seen >= current_date - 30) as active_30d,
-         (select max(loaded_at) from documents) as updated_at;
+-- Public counts are refreshed here (every rebuild re-runs this file) and read from one small row,
+-- so public pages never count through the large tables themselves.
+create table if not exists site_stats (id int primary key default 1, projects bigint, municipalities bigint, documents bigint,
+                                       active_30d bigint, updated_at timestamptz, refreshed_at timestamptz default now());
+alter table site_stats enable row level security;
+insert into site_stats (id, projects, municipalities, documents, active_30d, updated_at)
+  select 1, (select count(*) from pipeline), (select count(distinct municipality_key) from pipeline),
+         (select greatest(reltuples, 0)::bigint from pg_class where oid = 'public.documents'::regclass),
+         (select count(*) from pipeline where last_seen >= current_date - 30), (select max(loaded_at) from documents)
+  on conflict (id) do update set projects = excluded.projects, municipalities = excluded.municipalities, documents = excluded.documents,
+         active_30d = excluded.active_30d, updated_at = excluded.updated_at, refreshed_at = now();
+drop view if exists public.pipeline_stats;
+create view public.pipeline_stats as
+  select projects, municipalities, documents, active_30d, updated_at from site_stats where id = 1;
 revoke all on public.pipeline_teaser, public.pipeline_stats from anon, authenticated;
 grant select on public.pipeline_teaser, public.pipeline_stats to anon, authenticated;
 
@@ -191,10 +199,13 @@ create policy news_meta_read on news_meta for select to authenticated using (pub
 grant select on news_articles, news_meta to authenticated;
 
 -- What the public sees: the 10 newest headlines (title, outlet, date, link), nothing else.
+-- (only stories the AI found a specific project in, so the teaser is real development news)
 create or replace view public.news_teaser as
-  select data ->> 'title' as title, data ->> 'link' as link, coalesce(data ->> 'outlet', data ->> 'source') as outlet,
-         published_ts
-    from news_articles where published_ts is not null order by published_ts desc limit 10;
+  select a.data ->> 'title' as title, a.data ->> 'link' as link, coalesce(a.data ->> 'outlet', a.data ->> 'source') as outlet,
+         a.published_ts
+    from news_articles a join news_reads r on r.article_id = a.id
+   where a.published_ts is not null and r.n > 0
+   order by a.published_ts desc limit 10;
 revoke all on public.news_teaser from anon, authenticated;
 grant select on public.news_teaser to anon, authenticated;
 
