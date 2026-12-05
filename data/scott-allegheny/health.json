@@ -12,5 +12,12 @@
 "found": 100,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-05T02:44:23+00:00",
+"status": "ok",
+"found": 100,
+"new": 0,
+"error": null
 }
 ]
