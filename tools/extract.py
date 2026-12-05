@@ -208,6 +208,7 @@ def run_batch(conn, client, limit):
 def main(mode="trial", limit="20"):
     client = anthropic.Anthropic()
     conn = connect()
+    conn.execute("set statement_timeout = '15min'"); conn.commit()   # big reads of saved documents under load
     # schema changes need a table lock; only run them when something is actually missing
     have = conn.execute("""select count(*) from information_schema.columns where table_schema = 'public' and
                            ((table_name = 'projects' and column_name in ('category', 'project_municipality', 'acres', 'square_feet'))

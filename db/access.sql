@@ -41,10 +41,11 @@ create or replace view public.pipeline_teaser as
   order by last_seen desc nulls last
   limit 15;
 create index if not exists pipeline_last_seen_idx on pipeline (last_seen desc nulls last);   -- keeps the teaser and dashboard fast
+create index if not exists documents_loaded_at_idx on documents (loaded_at desc);   -- "last updated" without scanning every document
 create or replace view public.pipeline_stats as
   select (select count(*) from pipeline) as projects,
          (select count(distinct municipality_key) from pipeline) as municipalities,
-         (select count(*) from documents) as documents,
+         (select greatest(reltuples, 0)::bigint from pg_class where oid = 'public.documents'::regclass) as documents,   -- fast estimate; exact count is too slow for public pages
          (select count(*) from pipeline where last_seen >= current_date - 30) as active_30d,
          (select max(loaded_at) from documents) as updated_at;
 revoke all on public.pipeline_teaser, public.pipeline_stats from anon, authenticated;
