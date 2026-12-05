@@ -1,0 +1,4425 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+POST-CONSTRUCTION STORMWATER 
+MANAGEMENT REPORT                                 
+For the proposed: 
+SPOTLESS CAR WASH – WESTTOWN 
+1535 WEST CHESTER PIKE 
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PENNSYLVANIA 
+PREPARED  BY 
+BL Companies  
+555 Croton Road 
+Suite 310 
+King of Prussia, PA 19406 
+Prepared for: 
+FLAGSHIP PENNSYLVANIA PROPCO, LLC 
+2 MID AMERICA PLAZA, SUITE 450 
+OAKBROOK TERRACE, IL 60181     
+ 
+Issued:  03/11/2026  
+   
+ 
+
+
+
+
+ 
+ 
+TABLE OF CONTENTS 
+EXECUTIVE SUMMARY ................................................................................................................................. 4 
+1.0  SITE INFORMATION .......................................................................................................................... 4 
+SITE LOCATION ......................................................................................................................................... 5 
+SITE SOILS .................................................................................................................................................. 6 
+EXISTING GEOTECHNICAL FINDINGS ..................................................................................................... 6 
+receiving surface waters ........................................................................................................................ 6 
+2.0  STORMWATER MANGEMENT DESIGN APPROACH AND SYSTEM ELELEMENTS ............................. 7 
+2.1  DESIGN CRITERIA ............................................................................................................................. 7 
+3.0  HYDROLOGIC DESIGN METHODOLOGY ........................................................................................ 9 
+TABLE 3: RAINFALL DEPTHS ...................................................................................................................... 9 
+4.0  HYDROLOGIC ANALYSIS ................................................................................................................. 9 
+4.1  PRE-DEVELOPMENT CONDITIONS ................................................................................................... 9 
+4.1.1  ANALYSIS POINTS ................................................................................................................... 10  
+4.2  POST-DEVELOPMENT CONDITIONS .............................................................................................. 10  
+4.2.1  ANALYSIS POINTS ................................................................................................................... 11  
+4.3  POST-DEVELOPMENT HYDROLOGIC CONCLUSIONS .................................................................. 12  
+TABLE 4: PEAK FLOW COMPARISON CHART (Pre- to Post-Development) 1 ..................................... 12  
+TABLE 5: VOLUME COMPARISON CHART (Pre- to Post-, 2-yr/24-hour Storm Event) 1 ..................... 12  
+TABLE 6: WATER QUALITY & POLLUTANT LOADING CHART (Pre- to Post-Development) 1 ............. 12  
+5.0  HYDRAULIC ANALYSIS ................................................................................................................... 12  
+5.1  CONVEYANCE HYDRAULICS......................................................................................................... 12  
+6.0  THERMAL DYNAMICS ..................................................................................................................... 13  
+
+
+
+ 
+7.0  DOWNSTREAM IMPACT ANALYSIS ................................................................................................ 13  
+8.0  PAST, PRESENT AND PROPOSED LAND USES ................................................................................ 14  
+9.0  MIMIMIZE IMPERVIOUS AREAS, SOIL COMPACTION, LAND CLEARING AND LAND GRADING
+ 14  
+10.0  MAXIMIZE PROTECTION OF EXISTING DRAINAGE FEATURES AND EXISTING VEGETATION ..... 14  
+11.0  ANTIDEGRADATION ANALYSIS ..................................................................................................... 15  
+12.0  OPERATION & MAINTENANCE OF SCMS...................................................................................... 15  
+13.0  PROJECT TIME SCHEDULE .............................................................................................................. 17  
+14.0  CONCLUSIONS & RECOMMENDATION ........................................................................................ 17  
+ 
+LIST OF FIGURES 
+Figure 1 – USGS LOCATION MAP 
+Figure 2 – CUSTOM SOIL RESOURCE REPORT & MAP 
+APPENDICES  
+APPENDIX A - DRAINAGE AREA MAPS 
+APPENDIX B - PRE-DEVELOPMENT HYDROLOGY CALCULATIONS 
+APPENDIX C - POST-DEVELOPMENT HYDROLOGY CALCULATIONS AND ROUTINGS 
+APPENDIX D – VOLUME AND WATER QUALITY CALCULATIONS 
+APPENDIX E - MISCELLANEOUS CALCULATIONS 
+APPENDIX F - CONVEYANCE CALCULATIONS 
+APPENDIX G - REFERENCE MATERIAL 
+APPENDIX H – PLAN PREPARER EXPERIENCE 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+EXECUTIVE SUMMARY 
+Spotless Brands is seeking to redevelop the existing parcel located at 1535 West Chester Pike, West 
+Chester, PA 19382.  The property is located within the Township of Westtown, County of Chester.  
+The project proposes the conversion of the existing Rite Aid Pharmacy into a proposed car wash. 
+The existing ±11,200 sf building with be modified to include wet and dry tunnels for vehicle access 
+to the building for vehicle cleaning.  The site improvements include the reconfiguration of access 
+drives, parking areas and walkways to better serve the car wash.  The proposed car wash will 
+utilize the existing onsite stormwater management facilities, new stormwater facilities and other 
+utility connections.  The site will be serviced by public sewer and water.   
+The subject parcel of land is currently idle but was formally used by Rite Aid Pharmacy.  There 
+are no known areas of contaminated soils onsite, and there are no wetlands onsite.  The 
+parcel/lot area is approximately 1.56 acres and the site area or limit of disturbance (LOD) within 
+this project area is approximately 0.95 acres.   
+ 
+1.0  SITE INFORMATION 
+Project Description: 
+The proposed site improvements will include the proposed car wash, access drives, pay stations, 
+parking areas, landscaped areas, pedestrian sidewalks, site utilities, and stormwater 
+management facilities. The proposed improvements will require the demolition of existing utilities, 
+parking areas, landscaping, hardscape surfaces, and clearing of vegetated areas.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+SITE LOCATION 
+ 
+
+
+ 
+SITE SOILS 
+The soils around the Property were classified by United States Department of Agriculture Natural 
+Resources Conservation Service.  Please refer to Figure 2: NRCS Soil Survey Map with Hydrologic 
+Soil Group Data, for soils and their classifications in the project area. 
+Soils located within the project area from the soil report are as follows: 
+Map Unit 
+Symbol Map Unit Name Hydrologic Soil Group Rating 
+UrB Urban Land – 0 to 8 percent slopes D1 
+1.  Site soils were modeled as Hydrologic Soil Group (HSG) ‘D’ due to the site being located in undefined urban soils.  
+This HSG was derived from the adjacent soil group Califon loam (CaA).  
+ 
+A description of the characteristics and engineering properties of the soil is as follows: 
+TABLE 1: PROPERTIES OF SOILS 
+Map Unit 
+Symbol 
+Drainage 
+Class 
+Land 
+Capability 
+Class 
+Depth to 
+Water Table 
+Bedrock 
+Depth 
+Urb / CgA 
+N/A / 
+Moderately 
+Well Drained                 
+(Runoff Class 
+Very High) 
+8s / 2w N/A /             6 to 36 80 in 
+                       
+N/A /           
+72 to 99 in 
+EXISTING GEOTECHNICAL FINDINGS 
+According to the Geologic Map of Pennsylvania (1980), the site is underlain by the Felsic Gneiss 
+(Precambrian) Formation (Geologic Symbol: fgp), which is described as light, medium grained, 
+and includes rock of probable sedimentary origin.  
+RECEIVING SURFACE WATERS  
+The stormwater runoff from the site discharges to two (2) Discharge Points (DPs) along the 
+property’s boundary.  These two (2) Discharge Points are tributary to one (1) watershed. The 
+discharge points were analyzed individually and at their tributary watershed or Point of Analysis 
+(POA).  The receiving water at the Point of Analysis (POAs) and corresponding DPs are identified 
+below per Chapter 93 designation and characteristics: 
+• POA #1 – Hunters Runt – Discharge Point (DP-001) 
+o Designated Use: High Quality Trout Stocking Fishery, Migratory Fishery (HQ-TSF, MF) 
+o Existing Use: Unknown 
+o Assessed Use: Aquatic Life & Recreation 
+o Impaired: Due to siltation and flow regime modification from urban runoff/storm 
+sewers. 
+
+ 
+2.0  STORMWATER MANGEMENT DESIGN APPROACH AND SYSTEM ELELEMENTS 
+2.1  DESIGN CRITERIA 
+The site layout and approach to stormwater management was completed in an integrated 
+manner by attempting to limit the impacts of vegetation loss and soil changes; by incorporating 
+existing Best Management Practices (BMPs), which include both structural and non-structural 
+practices; and by considering the overall impacts to the watershed. 
+This PCSM narrative and calculations, and the stormwater management design plans found with 
+the Land Development Plan set address the requirements set forth in the Westtown Township 
+Stormwater Management Ordinance (SWMO), the Integrated Water Resource Plan for Chester 
+County, and Pennsylvania State Code Title 25, Chapter 102.8 (2010).  The intent of the PCSM Plan 
+is to preserve the integrity of stream channels and maintain and protect the physical, biological, 
+and chemical qualities of the streams receiving stormwater runoff from the proposed project. The 
+plan was developed to minimize extended duration of disturbance to the maximum extent 
+practicable.  
+There are two (2) existing stormwater facilities within the site area.  Bioretention/Infiltration Areas 1 
+& 2, which are vegetated above ground facilities comprised of a bioretention planting soil mix 
+and aggregate stone base.  These facilities were designed and are shown on the plans titled, 
+Preliminary/Final Land Development and Lot Line Relocation/Reverse Subdivision Plans Proposed 
+PNC & Rite Aid,” dated 12/17/22, last revised 10/11/13, and recorded in the Chester County 
+Courthouse under plan book 19487.  With the site improvements proposed, Bioretention Area 1 will 
+receive approximately 550 sf of additional bio-retention/infiltration area, and Bioretention Area 2 
+will lose approximately 315 sf of bioretention/infiltration area.  Drainage areas to the existing BMPs 
+were maintained to the extent practical.  Therefore, the site improvements will net an approximate 
+235 sf of additional bioretention/infiltration area within the site area, thus producing a surplus of 
+volume and pollution removal. 
+Per Section 144-309.D(2) of the SWMO and due the site being a redevelopment project, pre-
+development pervious areas shall be assumed meadow, and 40% of the existing impervious areas 
+shall be considered meadow for all peak rate, volume and water quality calculations.  This code 
+does not include consideration for sites with existing stormwater management facilities that were 
+designed and constructed to meet more recent permit requirements.  The existing bioretention 
+facilities provide stormwater runoff rate management, runoff volume management, and runoff 
+water quality benefits that older redevelopment sites would not typically provide.  Additionally, 
+based on the 2013 development dates, it appears the PADEP NPDES requirements for pre-
+development ground cover (20% of existing impervious considered meadow) would have 
+already been applied in designing the existing stormwater features.  The proposed design for the 
+car wash redevelopment proposes a further reduction in impervious area of 4.4% and proposes 
+an expansion of the total bioretention area footprints.  Lastly, a significant portion of the 
+impervious area within the site area or disturbed area are repair or replacement of existing 
+pavement to allow for the installation of new site utilities and minor grade adjustments.  When 
+considered together these factors are expected to provide suitable stormwater management for 
+the proposed site. 
+
+ 
+A waiver has been requested of the requirement to consider 40% of existing impervious area as 
+meadow ground cover. 
+The Existing Conditions Plan was generated from field survey completed in August of 2025. 
+Rate Control 
+Per the Township’s SWMO, the site is not located within an area of required rate reduction below 
+that of the pre-development condition.  All post-development storm events shall be no more than 
+100% of the pre-development rate.  Analysis of peak rates were determined for the 2-, 5-, 10-, 25-
+, 50- and 100-year storm events using the SCS (TR-55) Method and in accordance with the SWMO.   
+The site was modeled in the pre-development condition with all non-forested pervious areas being 
+modeled as meadow.  In the post-development condition, all pervious areas were modeled as 
+open space (lawn).  This analysis shows that the expected release rates will be reduced to the 
+required levels for the site in the developed condition due to a decrease in impervious area.  
+Precipitation Depths for SCS modeling were derived from NOAA Atlas 14 precipitation data for 
+West Chester, PA.  The SCS (TR-55) Method is an accredited hydraulic design method as specified 
+per PA DEP Stormwater BMP Manual.  Flow rates will be decreased in the post-development 
+condition to both  Bio Area 1 & 2 and to bypass areas that are not detained by a BMP.  
+The pre- to post-development flowrates are summarized in the table below and within Appendix 
+B & C of this narrative.  This summary was generated using HydroCAD software and standard 
+engineering practices. 
+Volume Control 
+The Required Control Volume for the difference between the pre-development and post-
+development 2-year/24-hour runoff is summarized in the table below and within Appendix D.  This 
+summary was generated from Worksheet 4 – Change in Runoff for 2-yr Storm Event per Chapter 8 
+of the Pennsylvania Stormwater BMP Manual.  The pre- to post-development volume differences 
+were analyzed for the Discharge Point and the Point of Analysis (POA #1).  This analysis was 
+performed to ensure all requirements were in conformance with Chapter 102.8, IWR Plan and the 
+Township’s SWMO.  
+Per the Township’s SWMO, 3.26 inches of rainfall was used to calculate runoff volume as 
+determined from NOAA Atlas 14 Precipitation Estimates.  Within the site (disturbed) area, pre-
+development non-forested pervious areas were modeled as meadow.  In the post-development 
+condition, all site (disturbed) pervious areas were modeled as open space (lawn).   
+Water Quality 
+Water Quality requirements for areas contributing to the POA #1 have been met by 
+utilizing/improving upon the existing water quality BMPs (SCMs).  The vegetated Bio-
+Retention/Infiltration Areas are listed as medium/high functioning water quality BMPs in Chapter 6 
+of the PA Stormwater BMP Manual for Water Quality. 
+Water quality requirements have been met by demonstrating a decrease in pollutant levels in the 
+post-development condition due to installation of the above-mentioned SCMs. The pollutant 
+
+ 
+loading is summarized within Appendix D utilizing Worksheet 12 – Water Quality Analysis of Pollutant 
+Loading from all Disturbed Areas in both the pre- and post-development condition.  The site 
+pervious areas were modeled as ‘Lawn, Low Input’ and ‘Hight Traffic Parking.’ 
+Therefore, it is the applicant’s position that the project has met all the requirements of the 25 
+Pennsylvania Code Chapter 102.8(g)(2) and (3). These Water Quality SCMs shall also exceed the 
+requirements specified in the Westtown Township’s Stormwater Ordinance. 
+ 
+3.0  HYDROLOGIC DESIGN METHODOLOGY 
+The hydrologic analysis to determine peak stormwater discharge rates was performed using the 
+HydroCAD stormwater modeling system computer program, version 10.00 developed by 
+HydroCAD Software Solutions, LLC. Hydrographs for each watershed were developed using the 
+SCS Synthetic Unit Hydrograph Method. Rainfall depths and distribution per the NOAA Atlas 14 
+for West Chester, PA were used for the calculation of peak flow rates and are listed below. 
+TABLE 3: RAINFALL DEPTHS 
+Return Period (Year) 24-hour Rainfall Depth 
+2 3.26 
+5 4.09 
+10 4.79 
+25 5.79 
+50 6.64 
+100 7.55 
+ 
+4.0  HYDROLOGIC ANALYSIS 
+The site layout and approach to stormwater management was completed in an integrated 
+manner by attempting to limit the impacts of vegetation loss and soil changes; by incorporating 
+Best Management Practices (BMPs), which include both structural and non-structural practices; 
+and by considering the overall impacts to the receiving waters.   
+4.1  PRE-DEVELOPMENT CONDITIONS 
+Runoff Coefficients were taken from the SWMO.  Refer to the drainage area tabulations sheets for 
+ground cover areas, slopes and runoff coefficients.  Time of concentrations were calculated using 
+the TR-55 Segmental Method.   
+ 
+ 
+ 
+
+ 
+4.1.1  ANALYSIS POINTS 
+Point of Analysis #1 (POA 1) 
+In pre-development, runoff from the 0.52-acre  drainage area known as ED-1.1  flows overland via 
+sheet flow, shallow concentrated flow and pipe flow to the north where the runoff is captured 
+and attenuated by Bioretention/Infiltration Area 1. Bio Area 1 will attenuate runoff rates by 
+infiltrating the smaller storm events thus recharging the groundwater system, while larger storm 
+events are attenuated by gradually releasing runoff through the outlet structures.  This facility was 
+also designed with a vegetative, bio-retention component.  This bio-retention component will 
+capture runoff within the soil media and filter pollutants while allowing the plantings to utilize the 
+water, thus removing volume through evapotranspiration.  The flows that discharge from these 
+facilities via piping will enter the Township’s MS4 system along North Chester Road – PA 352. 
+In pre-development, runoff from the 0.29-acre  drainage area known as ED-1.2 flows overland via 
+sheet flow and shallow concentrated flow to the northeast where the runoff is captured and 
+attenuated by Bioretention/Infiltration Area 2. Bio Area 2 will attenuate runoff rates by infiltrating 
+the smaller storm events thus recharging the groundwater system, while larger storm events are 
+attenuated by gradually releasing runoff through the outlet structures.  This facility was also 
+designed with a vegetative, bio-retention component.  This bio-retention component will capture 
+runoff within the soil media and filter pollutants while allowing the plantings to utilize the water, 
+thus removing volume through evapotranspiration.  The flows that discharge from these facilities 
+via piping will enter the Township’s MS4 system along North Chester Road – PA 352. 
+In pre-development, runoff from the 0.14-acre  drainage area known as ED-1 Bypass  flows 
+overland via sheet flow and shallow concentrated flow to the north and west where the runoff will 
+enter the Township’s MS4 along the same roadway.   
+All runoff from the site will combine within the MS4 System at an existing catch basin known as  
+Discharge Point #1 (DP-001 ).  From this point, the stormwater flows will travel approximately 3,700 
+feet northeast through storm sewer systems to Point of Analysis #1 (POA-1) , where the flows enter 
+Hunters Run.   
+Appendix A contains the Pre-Development Drainage Area Maps.  Calculations are provided 
+within Appendix B of this narrative. 
+ 
+4.2  POST-DEVELOPMENT CONDITIONS 
+Runoff rates and Volume from the site in the post-development condition were determined 
+using actual land covers per the field survey and land covers proposed per plan.  Curve 
+Numbers were taken from the SWMO.  The analysis was performed at the Discharge Point and at 
+the Point of Analysis.  The site was designed to mimic pre-development drainage patterns as 
+much as practicable. 
+ 
+ 
+
+ 
+4.2.1  ANALYSIS POINTS 
+Point of Analysis #1 (POA 1) 
+In post-development, runoff from the 0.55-acre  drainage area known as PD-1.1  flows overland via 
+sheet flow, shallow concentrated flow and pipe flow to the north where the runoff is captured 
+and attenuated by Bioretention/Infiltration Area 1. Bio Area 1 will attenuate runoff rates by 
+infiltrating the smaller storm events thus recharging the groundwater system, while larger storm 
+events are attenuated by gradually releasing runoff through the outlet structures.  This facility was 
+also designed with a vegetative, bio-retention component.  This bio-retention component will 
+capture runoff within the soil media and filter pollutants while allowing the plantings to utilize the 
+water, thus removing volume through evapotranspiration.  The flows that discharge from these 
+facilities via piping will enter the Township’s MS4 system along North Chester Road – PA 352. 
+In post-development, runoff from the 0.28-acre  drainage area known as PD-1.2 flows overland via 
+sheet flow and shallow concentrated flow to the northeast where the runoff is captured and 
+attenuated by Bioretention/Infiltration Area 2. Bio Area 2 will attenuate runoff rates by infiltrating 
+the smaller storm events thus recharging the groundwater system, while larger storm events are 
+attenuated by gradually releasing runoff through the outlet structures.  This facility was also 
+designed with a vegetative, bio-retention component.  This bio-retention component will capture 
+runoff within the soil media and filter pollutants while allowing the plantings to utilize the water, 
+thus removing volume through evapotranspiration.  The flows that discharge from these facilities 
+via piping will enter the Township’s MS4 system along North Chester Road – PA 352. 
+In post-development, runoff from the 0.12-acre  drainage area known as PD-2 Bypass  flows 
+overland via sheet flow and shallow concentrated flow to the north and west where the runoff will 
+enter the Township’s MS4 along the same roadway.   
+All runoff from the site will combine within the MS4 System at an existing catch basin known as  
+Discharge Point #1 ( DP-001 ).  From this point, the stormwater flows will travel approximately 3,700 
+feet northeast through storm sewer systems to Point of Analysis #1 (POA-1) , where the flows enter 
+Hunters Run.   
+Appendix A contains the Post-Development Drainage Area Maps.  Calculations are provided 
+within Appendix C of this narrative. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+4.3  POST-DEVELOPMENT HYDROLOGIC CONCLUSIONS 
+TABLE 4: PEAK FLOW COMPARISON CHART (Pre- to Post-Development) 1 
+POA #1 
+2-Year 
+Flow  
+(CFS) 
+5-Year 
+Flow  
+(CFS) 
+10-Year 
+Flow  
+(CFS) 
+25-Year 
+Flow  
+(CFS) 
+50-Year 
+Flow  
+(CFS) 
+100-Year 
+Flow  
+(CFS) 
+ED-1.1 (Ex. Bio 1)  2.11  2.73  3.26  4.01  4.64  5.31  
+ED-1.2 (Ex. Bio 2)  1.18  1.52  1.81  2.21  2.56  2.92  
+ED-1 Bypass 0.57 0.74 0.87 1.07 1.23 1.41 
+Total Pre - POA #1  3.78  4.90  5.85  7.19  8.32  9.52  
+PD-1.1 (Bio 1) 2.24 2.91 3.47 4.26 4.93 5.65 
+PD-1.2 (Bio 2) 1.13 1.46 1.73 2.12 2.45 2.80 
+PD-1 Bypass 0.46 0.60 0.72 0.89 1.03 1.18 
+Total Post - POA #1  3.80  4.92  5.86  7.20  8.33  9.54  
+Actual Reduction  -0.02  -0.02  -0.02  -0.02  -0.02  -0.01  
+1.  Refer to Appendix B & C for calculations. 
+ 
+TABLE 5: VOLUME COMPARISON CHART (Pre- to Post-, 2-yr/24-hour Storm Event) 1 
+Drainage Area 
+Pre-
+Development 
+Runoff 
+Volume  
+(CF) 
+Post-
+Development 
+Runoff 
+Volume  
+(CF) 
+Required 
+Control 
+Volume  
+(CF) 
+Proposed 
+Structural 
+Control 
+Volume  
+(CF) 
+Additional 
+Volume 
+Removal 
+Provided      
+(CF) 
+POA #1  9,031 8,903 -128 N/A 128 
+1.  Refer to Appendix D for calculations. 
+TABLE 6: WATER QUALITY & POLLUTANT LOADING CHART (Pre- to Post-Development) 1 
+Drainage 
+Area 
+Pre- 
+TSS  
+(LBS) 
+Pre- 
+TP  
+(LBS) 
+Pre- 
+TN  
+(LBS) 
+Post- 
+TSS  
+(LBS) 
+Post- 
+TP  
+(LBS) 
+Post- 
+TN  
+(LBS) 
+Reduction 
+in TSS     
+(LBS) 
+Reduction 
+in TP      
+(LBS) 
+Reduction 
+in TN     
+(LBS) 
+POA #1  72.34 0.221 0.33 71.42 0.216  0.32 -0.92 -0.005 -0.01 
+1.  Refer to Appendix D for calculations.  
+ 
+5.0  HYDRAULIC ANALYSIS 
+5.1  CONVEYANCE HYDRAULICS 
+The hydraulic study of the on-site drainage system has been designed to comply with the 
+requirements set forth in the Royersford SWMO. 
+The proposed drainage systems have been sized to convey the 25-year storm event to their 
+respective discharge points without ponding or surcharging above the inlets / catch basin / 
+
+ 
+manhole grates.  West Chester, PA NOAA Rainfall Intensity of 7.19 inches/hr  was utilized for the 
+sizing of the conveyance systems.  Drainage areas contributing to each catch basin have been 
+determined and are found in Appendix A.  
+The minimum pipe size maintained onsite is 15 inches for all non-roof conveyance piping.   
+The runoff coefficients for each inlet drainage area have been calculated as the weighted 
+average of impervious and pervious surfaces contributing to the runoff. Impervious surfaces 
+including asphalt pavement, concrete pavement, and building roof area were computed using 
+a rational runoff coefficient of 0.99. Pervious surfaces including lawn and landscaped area were 
+computing using a rational runoff coefficient of 0.65. Runoff coefficients were derived from Table 
+F-2 of the SWMO. 
+Conveyance calculations were performed using Hydraflow Storm Sewers Extension, version 2022, 
+which utilizes the Rational Method.  Calculations can be found in Appendix F. 
+ 
+6.0  THERMAL DYNAMICS 
+Thermal impacts associated with the proposed site improvements have been minimized to the 
+maximum extent practicable. 
+In the post-construction condition, the bio-retention basins will capture runoff from the site.  These 
+SCMs will collect the heated first flush from the site’s impervious and lawn areas and store the 
+runoff within the media voids before  allowing the runoff to infiltrate, evapotranspirate, or be 
+gradually released to the watershed.  Permanent seed stabilization shall be applied immediately 
+after final grading of each disturbed area.  
+In addition to the existing SCMs that reduce runoff temperatures, this project proposed a 
+reduction in impervious areas from that of the pre-development condition.  These additional 
+vegetated areas will further reduce runoff temperatures onsite.  Due to the considerations 
+above, thermal impacts are not anticipated in association with this project. 
+ 
+7.0  DOWNSTREAM IMPACT ANALYSIS 
+The downstream impact to physical, biological and chemical qualities of the receiving stream 
+will be minimized using a combination of temporary and permanent control measures. These 
+include, but are not limited to: 
+• The reestablishment of vegetation 
+• Preservation of existing drainage patterns to the existing stormwater sewer systems to the 
+maximum extent practicable by conveying post-development runoff to the pre-
+development discharge point (DP).   
+• Reduction of peak flows from the site. 
+• Management of stormwater volume from the site. 
+ 
+
+ 
+8.0  PAST, PRESENT AND PROPOSED LAND USES 
+The site is located at 1535 West Chester Pike, and is bounded to the north by North Chester Road 
+in Westtown Township, Chester County, Pennsylvania.  Historical aerial photography was obtained 
+from Google Earth to determine the approximate past uses of the site including the following: 
+• 1992: Commercial building and parking lot occupied the site.  Commercial properties are 
+located to the east and west, and the current roadways to the north and south. 
+• 2002: Commercial building and parking lot occupied the site.  Commercial properties are 
+located to the east and west, and the current roadways to the north and south. 
+• 2011: Commercial building and parking lot occupied the site.  Commercial properties are 
+located to the east and west, and the current roadways to the north and south. 
+• 2013-16: Rite Aid Pharmacy was permitted and built. 
+• 2025-Present: Rite Aid Pharmacy closed and is believed to be vacant.  Commercial 
+properties are located to the east and west, and the current roadways to the north and 
+south. 
+The proposed land use is commercial, with the proposed construction of a car wash. The site 
+improvements include access drives, a parking lot, walkways, vacuum areas, utility connections 
+and other associated items. 
+ 
+9.0  MIMIMIZE IMPERVIOUS AREAS, SOIL COMPACTION, LAND CLEARING AND 
+LAND GRADING 
+Portions of the site will need to be excavated and graded for the proposed commercial 
+development.  Attention should be placed to preserve native, mature tree lines where practical.  
+Site clearing will be limited to these areas of demolition/disturbance.  Site disturbance will be 
+limited to only the onsite areas necessary to complete the improvements.  
+ 
+10.0  MAXIMIZE PROTECTION OF EXISTING DRAINAGE FEATURES AND EXISTING 
+VEGETATION 
+Existing vegetation will only be disturbed in the areas necessary to complete the site 
+improvements.  The disturbed vegetated areas will be replanted with additional topsoil and lawn 
+(grass) will be reestablished.  The proposed condition will provide additional year-round 
+vegetative areas from that of the pre-development condition.   
+All site improvements shall maintain/protect existing drainage features along the perimeter of the 
+site.  The project will maintain the same discharge point in the pre-development and post-
+development conditions, and it will reduce runoff rate, pollutants and stormwater volume for the 
+site in the post-development condition.  The stormwater management plan was designed to 
+preserve the integrity of stream channels, and maintain the physical, biological & chemical 
+qualities of the receiving stream.   
+ 
+
+ 
+11.0  ANTIDEGRADATION ANALYSIS 
+Runoff from the project area discharges to impaired watersheds.  Therefore, Antidegradation Best 
+Available Combination of Technologies (ABACT) SCMs will be utilized for the project that will either 
+individually or collectively manage the net change in stormwater volume, rate, and quality for 
+storm events up to and including the 2-year/24-hour storm during earth disturbance activities.  In 
+addition, the site in the post-development condition will have certified ABACT PCSM SCMs 
+including Bio-Retention/Infiltration Areas.  Therefore, the degradation of receiving waters, 
+increases in stormwater runoff rate, and increases in stormwater runoff volume are not anticipated 
+for the site.  
+ 
+12.0  OPERATION & MAINTENANCE OF SCMS 
+The purpose of these instructions is to identify the ownership and maintenance activities 
+associated with the proposed infiltration basin and stormwater collection/conveyance system. 
+The aforementioned facilities shall be the responsibility of the permit applicant (the Permittee). 
+All PCSM SCMs will be inspected according to the schedules listed below. A written report must 
+be completed documenting each inspection and any repair, replacement or maintenance 
+activity. 
+Soil, trash, debris or other materials removed from PCSM SCMs shall be removed from the site and 
+recycled or disposed of in accordance with the Department's Solid Waste Management 
+Regulations at 25 PA. Code 260.1 et seq., 271.1, and 287.1 et seq. No wastes, unused building 
+materials or other materials shall be burned, buried, dumped, or discharged at the site. 
+All damaged or nonfunctional SCMs shall be repaired immediately. Any PCSM SCMs that cannot 
+be repaired must be replaced as soon as practicable. 
+THE PERMIT APPLICANT SHALL BE RESPONSIBLE FOR THE MAINTENANCE OF PERMANENT 
+STORMWATER FACILITIES LOCATED ON THE SUBJECT PROPERTIES. PERMANENT MAINTENANCE OF 
+THE STORM SYSTEM AFTER ACCEPTANCE WILL PRIMARILY CONSIST OF ROUTINE CLEANING OF 
+ACCUMULATED SEDIMENT AND DEBRIS BY FACILITY STAFF OR PRIVATE CONTRACTORS. 
+THE SPECIFIC MAINTENANCE STEPS AND SCHEDULE  ARE LISTED BELOW PER PLANS TITLED, 
+PRELIMINARY/FINAL LAND DEVELOPMENT AND LOT LINE RELOCATION/REVERSE SUBDIVISION PLANS 
+PROPOSED PNC & RITE AID,” DATED 12/17/22, LAST REVISED 10/11/13, AND RECORDED IN THE 
+CHESTER COUNTY COURTHOUSE UNDER PLAN BOOK 19487: 
+
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+13.0  PROJECT TIME SCHEDULE 
+The proposed project is estimated to begin in the Fall of 2026 and conclude in the Summer of 2027.   
+ 
+14.0  CONCLUSIONS & RECOMMENDATION 
+With the utilization of the stormwater management system designed for this project, there will be 
+no negative impacts on-site or on downstream properties or off-site storm drainage systems from 
+the proposed development.  The rate of stormwater runoff and the volume of storm water runoff 
+for the Property is decreased through all storm events. Existing runoff discharge points will be 
+maintained in the proposed design and appropriate measures are included to ensure that 
+drainage will continue to flow to existing locations using the previously approved rainfall runoff 
+amounts as well as the new NOAA Atlas 14 rainfall runoff rates.   
+The stormwater management systems have been designed to reduce peak flow rates. The on-
+site drainage collection system is sized for the 25-year storm to operate without ponding or 
+surcharging and numerous measures have been implemented to improve stormwater quality. 
+This report, as noted above, has been prepared to complement the submitted project plans as 
+well as to represent the technical basis for the designs presented herein. In consideration of the 
+overall project, we conclude that the stormwater management systems have been designed to 
+be in general conformance with the design parameters set forth by the Municipality and State. 
+The proposed stormwater management facilities are designed to perform in a manner that 
+meets or exceeds the requirements of Westtown Township’s Stormwater Management 
+Ordinance (SWMO) and Chester County. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 1 
+ 
+USGS Location Map 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+PROJECT NO:DRAWN BY:
+CHECKED BY:
+SCALE:
+2601 Market Place
+Suite 350
+Harrisburg, PA 17110
+(717) 651 - 9850
+GRAPHIC SCALE
+PROPOSED SPOTLESS BRANDS - USGS PROJECT LOCATION MAP
+1535 West Chester Pike, Westtown Township, Chester County, Pennsylvania
+NES
+JPK
+2501608
+Document Path: G:\JOBS25\16\2501608\GIS\GDB\2501608 - Spotless Brands West Chester PA\2501608 - Spotless Brands West Chester PA.aprx
+FIGURE 2
+Sources:  Esri, TomTom, Garmin, FAO, NOAA, USGS, (c) OpenStreetMap
+contributors, and the GIS User Community, Copyright:© 2013 National
+Geographic Society, i-cubed
+Project Location
+¯
+2,000 0 2,000 4,000 6,000
+US Feet
+Legend
+Study Area
+1:24,000
+FIGURE 1
+
+
+
+ 
+ 
+FIGURE 2 
+ 
+Custom Soil Resource Report Soil Map 
+  
+
+ 
+ 
+ 
+  
+
+United States
+Department of
+Agriculture
+A product of the National
+Cooperative Soil Survey,
+a joint effort of the United
+States Department of
+Agriculture and other
+Federal agencies, State
+agencies including the
+Agricultural Experiment
+Stations, and local
+participants
+Custom Soil Resource 
+Report for
+Chester County, 
+Pennsylvania
+Natural
+Resources
+Conservation
+Service
+February 3, 2026
+
+Preface
+Soil surveys contain information that affects land use planning in survey areas. 
+They highlight soil limitations that affect various land uses and provide information 
+about the properties of the soils in the survey areas. Soil surveys are designed for 
+many different users, including farmers, ranchers, foresters, agronomists, urban 
+planners, community officials, engineers, developers, builders, and home buyers. 
+Also, conservationists, teachers, students, and specialists in recreation, waste 
+disposal, and pollution control can use the surveys to help them understand, 
+protect, or enhance the environment.
+Various land use regulations of Federal, State, and local governments may impose 
+special restrictions on land use or land treatment. Soil surveys identify soil 
+properties that are used in making various land use or land treatment decisions. 
+The information is intended to help the land users identify and reduce the effects of 
+soil limitations on various land uses. The landowner or user is responsible for 
+identifying and complying with existing laws and regulations.
+Although soil survey information can be used for general farm, local, and wider area 
+planning, onsite investigation is needed to supplement this information in some 
+cases. Examples include soil quality assessments (http://www.nrcs.usda.gov/wps/
+portal/nrcs/main/soils/health/) and certain conservation and engineering 
+applications. For more detailed information, contact your local USDA Service Center 
+(https://offices.sc.egov.usda.gov/locator/app?agency=nrcs) or your NRCS State Soil 
+Scientist (http://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/contactus/?
+cid=nrcs142p2_053951).
+Great differences in soil properties can occur within short distances. Some soils are 
+seasonally wet or subject to flooding. Some are too unstable to be used as a 
+foundation for buildings or roads. Clayey or wet soils are poorly suited to use as 
+septic tank absorption fields. A high water table makes a soil poorly suited to 
+basements or underground installations.
+The National Cooperative Soil Survey is a joint effort of the United States 
+Department of Agriculture and other Federal agencies, State agencies including the 
+Agricultural Experiment Stations, and local agencies. The Natural Resources 
+Conservation Service (NRCS) has leadership for the Federal part of the National 
+Cooperative Soil Survey.
+Information about soils is updated periodically. Updated information is available 
+through the NRCS Web Soil Survey, the site for official soil survey information.
+The U.S. Department of Agriculture (USDA) prohibits discrimination in all its 
+programs and activities on the basis of race, color, national origin, age, disability, 
+and where applicable, sex, marital status, familial status, parental status, religion, 
+sexual orientation, genetic information, political beliefs, reprisal, or because all or a 
+part of an individual's income is derived from any public assistance program. (Not 
+all prohibited bases apply to all programs.) Persons with disabilities who require 
+2
+
+alternative means for communication of program information (Braille, large print, 
+audiotape, etc.) should contact USDA's TARGET Center at (202) 720-2600 (voice 
+and TDD). To file a complaint of discrimination, write to USDA, Director, Office of 
+Civil Rights, 1400 Independence Avenue, S.W., Washington, D.C. 20250-9410 or 
+call (800) 795-3272 (voice) or (202) 720-6382 (TDD). USDA is an equal opportunity 
+provider and employer.
+3
+
+Contents
+Preface.................................................................................................................... 2
+How Soil Surveys Are Made..................................................................................5
+Soil Map.................................................................................................................. 8
+Soil Map................................................................................................................9
+Legend................................................................................................................10
+Map Unit Legend................................................................................................ 11
+Map Unit Descriptions.........................................................................................11
+Chester County, Pennsylvania........................................................................13
+CaA—Califon loam, 0 to 3 percent slopes.................................................. 13
+NvB—Neshaminy silt loam, very deep over mafic gneiss, 3 to 8 
+percent slopes.......................................................................................14
+UrB—Urban land, 0 to 8 percent slopes......................................................15
+References............................................................................................................17
+4
+
+How Soil Surveys Are Made
+Soil surveys are made to provide information about the soils and miscellaneous 
+areas in a specific area. They include a description of the soils and miscellaneous 
+areas and their location on the landscape and tables that show soil properties and 
+limitations affecting various uses. Soil scientists observed the steepness, length, 
+and shape of the slopes; the general pattern of drainage; the kinds of crops and 
+native plants; and the kinds of bedrock. They observed and described many soil 
+profiles. A soil profile is the sequence of natural layers, or horizons, in a soil. The 
+profile extends from the surface down into the unconsolidated material in which the 
+soil formed or from the surface down to bedrock. The unconsolidated material is 
+devoid of roots and other living organisms and has not been changed by other 
+biological activity.
+Currently, soils are mapped according to the boundaries of major land resource 
+areas (MLRAs). MLRAs are geographically associated land resource units that 
+share common characteristics related to physiography, geology, climate, water 
+resources, soils, biological resources, and land uses (USDA, 2006). Soil survey 
+areas typically consist of parts of one or more MLRA.
+The soils and miscellaneous areas in a survey area occur in an orderly pattern that 
+is related to the geology, landforms, relief, climate, and natural vegetation of the 
+area. Each kind of soil and miscellaneous area is associated with a particular kind 
+of landform or with a segment of the landform. By observing the soils and 
+miscellaneous areas in the survey area and relating their position to specific 
+segments of the landform, a soil scientist develops a concept, or model, of how they 
+were formed. Thus, during mapping, this model enables the soil scientist to predict 
+with a considerable degree of accuracy the kind of soil or miscellaneous area at a 
+specific location on the landscape.
+Commonly, individual soils on the landscape merge into one another as their 
+characteristics gradually change. To construct an accurate soil map, however, soil 
+scientists must determine the boundaries between the soils. They can observe only 
+a limited number of soil profiles. Nevertheless, these observations, supplemented 
+by an understanding of the soil-vegetation-landscape relationship, are sufficient to 
+verify predictions of the kinds of soil in an area and to determine the boundaries.
+Soil scientists recorded the characteristics of the soil profiles that they studied. They 
+noted soil color, texture, size and shape of soil aggregates, kind and amount of rock 
+fragments, distribution of plant roots, reaction, and other features that enable them 
+to identify soils. After describing the soils in the survey area and determining their 
+properties, the soil scientists assigned the soils to taxonomic classes (units). 
+Taxonomic classes are concepts. Each taxonomic class has a set of soil 
+characteristics with precisely defined limits. The classes are used as a basis for 
+comparison to classify soils systematically. Soil taxonomy, the system of taxonomic 
+classification used in the United States, is based mainly on the kind and character 
+of soil properties and the arrangement of horizons within the profile. After the soil 
+5
+
+scientists classified and named the soils in the survey area, they compared the 
+individual soils with similar soils in the same taxonomic class in other areas so that 
+they could confirm data and assemble additional data based on experience and 
+research.
+The objective of soil mapping is not to delineate pure map unit components; the 
+objective is to separate the landscape into landforms or landform segments that 
+have similar use and management requirements. Each map unit is defined by a 
+unique combination of soil components and/or miscellaneous areas in predictable 
+proportions. Some components may be highly contrasting to the other components 
+of the map unit. The presence of minor components in a map unit in no way 
+diminishes the usefulness or accuracy of the data. The delineation of such 
+landforms and landform segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, onsite 
+investigation is needed to define and locate the soils and miscellaneous areas.
+Soil scientists make many field observations in the process of producing a soil map. 
+The frequency of observation is dependent upon several factors, including scale of 
+mapping, intensity of mapping, design of map units, complexity of the landscape, 
+and experience of the soil scientist. Observations are made to test and refine the 
+soil-landscape model and predictions and to verify the classification of the soils at 
+specific locations. Once the soil-landscape model is refined, a significantly smaller 
+number of measurements of individual soil properties are made and recorded. 
+These measurements may include field measurements, such as those for color, 
+depth to bedrock, and texture, and laboratory measurements, such as those for 
+content of sand, silt, clay, salt, and other components. Properties of each soil 
+typically vary from one point to another across the landscape.
+Observations for map unit components are aggregated to develop ranges of 
+characteristics for the components. The aggregated values are presented. Direct 
+measurements do not exist for every property presented for every map unit 
+component. Values for some properties are estimated from combinations of other 
+properties.
+While a soil survey is in progress, samples of some of the soils in the area generally 
+are collected for laboratory analyses and for engineering tests. Soil scientists 
+interpret the data from these analyses and tests as well as the field-observed 
+characteristics and the soil properties to determine the expected behavior of the 
+soils under different uses. Interpretations for all of the soils are field tested through 
+observation of the soils in different uses and under different levels of management. 
+Some interpretations are modified to fit local conditions, and some new 
+interpretations are developed to meet local needs. Data are assembled from other 
+sources, such as research information, production records, and field experience of 
+specialists. For example, data on crop yields under defined levels of management 
+are assembled from farm records and from field or plot experiments on the same 
+kinds of soil.
+Predictions about soil behavior are based not only on soil properties but also on 
+such variables as climate and biological activity. Soil conditions are predictable over 
+long periods of time, but they are not predictable from year to year. For example, 
+soil scientists can predict with a fairly high degree of accuracy that a given soil will 
+have a high water table within certain depths in most years, but they cannot predict 
+that a high water table will always be at a specific level in the soil on a specific date.
+After soil scientists located and identified the significant natural bodies of soil in the 
+survey area, they drew the boundaries of these bodies on aerial photographs and 
+Custom Soil Resource Report
+6
+
+identified each as a specific map unit. Aerial photographs show trees, buildings, 
+fields, roads, and rivers, all of which help in locating boundaries accurately.
+Custom Soil Resource Report
+7
+
+Soil Map
+The soil map section includes the soil map for the defined area of interest, a list of 
+soil map units on the map and extent of each map unit, and cartographic symbols 
+displayed on the map. Also presented are various metadata about data used to 
+produce the map, and a description of each soil map unit.
+8
+
+9
+Custom Soil Resource Report
+Soil Map
+4424120 4424160 4424200 4424240 4424280 4424320 4424360
+4424120 4424160 4424200 4424240 4424280 4424320 4424360
+455030 455070 455110 455150 455190 455230 455270 455310 455350 455390
+455030 455070 455110 455150 455190 455230 455270 455310 455350 455390
+39°  58' 5'' N
+75°  31' 36'' W
+39°  58' 5'' N
+75°  31' 19'' W
+39°  57' 57'' N
+75°  31' 36'' W
+39°  57' 57'' N
+75°  31' 19'' WN
+Map projection: Web Mercator   Corner coordinates: WGS84   Edge tics: UTM Zone 18N WGS84
+0 50 100 200 300
+Feet
+0 25 50 100 150
+Meters
+Map Scale: 1:1,790 if printed on A landscape (11" x 8.5") sheet.
+Soil Map may not be valid at this scale.
+
+MAP LEGEND MAP INFORMATION
+Area of Interest (AOI)
+Area of Interest (AOI)
+Soils
+Soil Map Unit Polygons
+Soil Map Unit Lines
+Soil Map Unit Points
+Special Point Features
+Blowout
+Borrow Pit
+Clay Spot
+Closed Depression
+Gravel Pit
+Gravelly Spot
+Landfill
+Lava Flow
+Marsh or swamp
+Mine or Quarry
+Miscellaneous Water
+Perennial Water
+Rock Outcrop
+Saline Spot
+Sandy Spot
+Severely Eroded Spot
+Sinkhole
+Slide or Slip
+Sodic Spot
+Spoil Area
+Stony Spot
+Very Stony Spot
+Wet Spot
+Other
+Special Line Features
+Water Features
+Streams and Canals
+Transportation
+Rails
+Interstate Highways
+US Routes
+Major Roads
+Local Roads
+Background
+Aerial Photography
+The soil surveys that comprise your AOI were mapped at 
+1:24,000.
+Warning: Soil Map may not be valid at this scale.
+Enlargement of maps beyond the scale of mapping can cause 
+misunderstanding of the detail of mapping and accuracy of soil 
+line placement. The maps do not show the small areas of 
+contrasting soils that could have been shown at a more detailed 
+scale.
+Please rely on the bar scale on each map sheet for map 
+measurements.
+Source of Map: Natural Resources Conservation Service
+Web Soil Survey URL: 
+Coordinate System: Web Mercator (EPSG:3857)
+Maps from the Web Soil Survey are based on the Web Mercator 
+projection, which preserves direction and shape but distorts 
+distance and area. A projection that preserves area, such as the 
+Albers equal-area conic projection, should be used if more 
+accurate calculations of distance or area are required.
+This product is generated from the USDA-NRCS certified data as 
+of the version date(s) listed below.
+Soil Survey Area: Chester County, Pennsylvania
+Survey Area Data: Version 18, Sep 5, 2025
+Soil map units are labeled (as space allows) for map scales 
+1:50,000 or larger.
+Date(s) aerial images were photographed: Jun 5, 2022—Jul 4, 
+2022
+The orthophoto or other base map on which the soil lines were 
+compiled and digitized probably differs from the background 
+imagery displayed on these maps. As a result, some minor 
+shifting of map unit boundaries may be evident.
+Custom Soil Resource Report
+10
+
+Map Unit Legend
+Map Unit Symbol Map Unit Name Acres in AOI Percent of AOI
+CaA Califon loam, 0 to 3 percent 
+slopes
+0.7 5.1%
+NvB Neshaminy silt loam, very deep 
+over mafic gneiss, 3 to 8 
+percent slopes
+0.0 0.1%
+UrB Urban land, 0 to 8 percent 
+slopes
+12.5 94.9%
+Totals for Area of Interest 13.2 100.0%
+Map Unit Descriptions
+The map units delineated on the detailed soil maps in a soil survey represent the 
+soils or miscellaneous areas in the survey area. The map unit descriptions, along 
+with the maps, can be used to determine the composition and properties of a unit.
+A map unit delineation on a soil map represents an area dominated by one or more 
+major kinds of soil or miscellaneous areas. A map unit is identified and named 
+according to the taxonomic classification of the dominant soils. Within a taxonomic 
+class there are precisely defined limits for the properties of the soils. On the 
+landscape, however, the soils are natural phenomena, and they have the 
+characteristic variability of all natural phenomena. Thus, the range of some 
+observed properties may extend beyond the limits defined for a taxonomic class. 
+Areas of soils of a single taxonomic class rarely, if ever, can be mapped without 
+including areas of other taxonomic classes. Consequently, every map unit is made 
+up of the soils or miscellaneous areas for which it is named and some minor 
+components that belong to taxonomic classes other than those of the major soils.
+Most minor soils have properties similar to those of the dominant soil or soils in the 
+map unit, and thus they do not affect use and management. These are called 
+noncontrasting, or similar, components. They may or may not be mentioned in a 
+particular map unit description. Other minor components, however, have properties 
+and behavioral characteristics divergent enough to affect use or to require different 
+management. These are called contrasting, or dissimilar, components. They 
+generally are in small areas and could not be mapped separately because of the 
+scale used. Some small areas of strongly contrasting soils or miscellaneous areas 
+are identified by a special symbol on the maps. If included in the database for a 
+given area, the contrasting minor components are identified in the map unit 
+descriptions along with some characteristics of each. A few areas of minor 
+components may not have been observed, and consequently they are not 
+mentioned in the descriptions, especially where the pattern was so complex that it 
+was impractical to make enough observations to identify all the soils and 
+miscellaneous areas on the landscape.
+The presence of minor components in a map unit in no way diminishes the 
+usefulness or accuracy of the data. The objective of mapping is not to delineate 
+pure taxonomic classes but rather to separate the landscape into landforms or 
+Custom Soil Resource Report
+11
+
+landform segments that have similar use and management requirements. The 
+delineation of such segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, however, 
+onsite investigation is needed to define and locate the soils and miscellaneous 
+areas.
+An identifying symbol precedes the map unit name in the map unit descriptions. 
+Each description includes general facts about the unit and gives important soil 
+properties and qualities.
+Soils that have profiles that are almost alike make up a soil series. Except for 
+differences in texture of the surface layer, all the soils of a series have major 
+horizons that are similar in composition, thickness, and arrangement.
+Soils of one series can differ in texture of the surface layer, slope, stoniness, 
+salinity, degree of erosion, and other characteristics that affect their use. On the 
+basis of such differences, a soil series is divided into soil phases. Most of the areas 
+shown on the detailed soil maps are phases of soil series. The name of a soil phase 
+commonly indicates a feature that affects use or management. For example, Alpha 
+silt loam, 0 to 2 percent slopes, is a phase of the Alpha series.
+Some map units are made up of two or more major soils or miscellaneous areas. 
+These map units are complexes, associations, or undifferentiated groups.
+A complex consists of two or more soils or miscellaneous areas in such an intricate 
+pattern or in such small areas that they cannot be shown separately on the maps. 
+The pattern and proportion of the soils or miscellaneous areas are somewhat similar 
+in all areas. Alpha-Beta complex, 0 to 6 percent slopes, is an example.
+An association is made up of two or more geographically associated soils or 
+miscellaneous areas that are shown as one unit on the maps. Because of present 
+or anticipated uses of the map units in the survey area, it was not considered 
+practical or necessary to map the soils or miscellaneous areas separately. The 
+pattern and relative proportion of the soils or miscellaneous areas are somewhat 
+similar. Alpha-Beta association, 0 to 2 percent slopes, is an example.
+An undifferentiated group is made up of two or more soils or miscellaneous areas 
+that could be mapped individually but are mapped as one unit because similar 
+interpretations can be made for use and management. The pattern and proportion 
+of the soils or miscellaneous areas in a mapped area are not uniform. An area can 
+be made up of only one of the major soils or miscellaneous areas, or it can be made 
+up of all of them. Alpha and Beta soils, 0 to 2 percent slopes, is an example.
+Some surveys include miscellaneous areas. Such areas have little or no soil 
+material and support little or no vegetation. Rock outcrop is an example.
+Custom Soil Resource Report
+12
+
+Chester County, Pennsylvania
+CaA—Califon loam, 0 to 3 percent slopes
+Map Unit Setting
+National map unit symbol: yrhm
+Landscape: Uplands
+Elevation: 10 to 2,000 feet
+Mean annual precipitation: 30 to 50 inches
+Mean annual air temperature: 45 to 55 degrees F
+Frost-free period: 120 to 220 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Califon and similar soils: 90 percent
+Minor components: 10 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Califon
+Setting
+Landscape: Uplands
+Landform: Hills
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Colluvium derived from granite and gneiss
+Typical profile
+Ap - 0 to 9 inches: loam
+Bt - 9 to 23 inches: clay loam
+Bx - 23 to 38 inches: sandy loam
+Cx - 38 to 57 inches: sandy loam
+2C - 57 to 60 inches: sandy loam
+Properties and qualities
+Slope: 0 to 3 percent
+Depth to restrictive feature: 20 to 30 inches to fragipan; 72 to 99 inches to lithic 
+bedrock
+Drainage class: Moderately well drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately low to 
+moderately high (0.06 to 0.20 in/hr)
+Depth to water table: About 6 to 36 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Low (about 4.4 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2w
+Hydrologic Soil Group: D
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Custom Soil Resource Report
+13
+
+Hydric soil rating: No
+Minor Components
+Holly
+Percent of map unit: 4 percent
+Landscape: Sandstone & shale hills
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Concave
+Hydric soil rating: Yes
+Fluvaquents
+Percent of map unit: 3 percent
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Concave
+Hydric soil rating: Yes
+Baile
+Percent of map unit: 3 percent
+Landscape: Uplands
+Landform: Depressions
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+NvB—Neshaminy silt loam, very deep over mafic gneiss, 3 to 8 percent 
+slopes
+Map Unit Setting
+National map unit symbol: 1qpwm
+Landscape: Uplands
+Elevation: 400 to 1,600 feet
+Mean annual precipitation: 36 to 50 inches
+Mean annual air temperature: 46 to 57 degrees F
+Frost-free period: 155 to 210 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Neshaminy, very deep over gabbro, and similar soils: 90 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Custom Soil Resource Report
+14
+
+Description of Neshaminy, Very Deep Over Gabbro
+Setting
+Landscape: Uplands
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder, backslope
+Landform position (three-dimensional): Interfluve, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Parent material: Residuum weathered from diabase
+Typical profile
+Ap - 0 to 8 inches: silt loam
+Bt1 - 8 to 23 inches: gravelly clay loam
+Bt2 - 23 to 47 inches: silty clay loam
+C - 47 to 74 inches: gravelly loam
+Properties and qualities
+Slope: 3 to 8 percent
+Depth to restrictive feature: 60 to 99 inches to lithic bedrock
+Drainage class: Well drained
+Runoff class: Low
+Capacity of the most limiting layer to transmit water (Ksat): Moderately high (0.20 
+to 0.60 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 7.7 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: C
+Ecological site: F148XY026PA - Moist, High Base-Saturation, Upland, Mixed Oak 
+- Hickory - Conifer Forest
+Hydric soil rating: No
+UrB—Urban land, 0 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: 1r3nt
+Elevation: 800 to 1,500 feet
+Mean annual precipitation: 36 to 46 inches
+Mean annual air temperature: 41 to 62 degrees F
+Frost-free period: 130 to 170 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Urban land: 90 percent
+Minor components: 10 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Custom Soil Resource Report
+15
+
+Description of Urban Land
+Setting
+Parent material: Pavement, buildings and other artifically covered areas human 
+transported material
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 8s
+Hydric soil rating: No
+Minor Components
+Udorthents, unstable fill
+Percent of map unit: 10 percent
+Anthropogenic features: Fills
+Down-slope shape: Linear
+Across-slope shape: Linear
+Hydric soil rating: No
+Custom Soil Resource Report
+16
+
+References
+American Association of State Highway and Transportation Officials (AASHTO). 
+2004. Standard specifications for transportation materials and methods of sampling 
+and testing. 24th edition.
+American Society for Testing and Materials (ASTM). 2005. Standard classification of 
+soils for engineering purposes. ASTM Standard D2487-00.
+Cowardin, L.M., V. Carter, F.C. Golet, and E.T. LaRoe. 1979. Classification of 
+wetlands and deep-water habitats of the United States. U.S. Fish and Wildlife 
+Service FWS/OBS-79/31.
+Federal Register. July 13, 1994. Changes in hydric soils of the United States.
+Federal Register. September 18, 2002. Hydric soils of the United States.
+Hurt, G.W., and L.M. Vasilas, editors. Version 6.0, 2006. Field indicators of hydric 
+soils in the United States.
+National Research Council. 1995. Wetlands: Characteristics and boundaries.
+Soil Survey Division Staff. 1993. Soil survey manual. Soil Conservation Service. 
+U.S. Department of Agriculture Handbook 18. http://www.nrcs.usda.gov/wps/portal/
+nrcs/detail/national/soils/?cid=nrcs142p2_054262 
+Soil Survey Staff. 1999. Soil taxonomy: A basic system of soil classification for 
+making and interpreting soil surveys. 2nd edition. Natural Resources Conservation 
+Service, U.S. Department of Agriculture Handbook 436. http://
+www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?cid=nrcs142p2_053577 
+Soil Survey Staff. 2010. Keys to soil taxonomy. 11th edition. U.S. Department of 
+Agriculture, Natural Resources Conservation Service. http://
+www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?cid=nrcs142p2_053580 
+Tiner, R.W., Jr. 1985. Wetlands of Delaware. U.S. Fish and Wildlife Service and 
+Delaware Department of Natural Resources and Environmental Control, Wetlands 
+Section.
+United States Army Corps of Engineers, Environmental Laboratory. 1987. Corps of 
+Engineers wetlands delineation manual. Waterways Experiment Station Technical 
+Report Y-87-1.
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National forestry manual. http://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/
+home/?cid=nrcs142p2_053374 
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National range and pasture handbook. http://www.nrcs.usda.gov/wps/portal/nrcs/
+detail/national/landuse/rangepasture/?cid=stelprdb1043084 
+17
+
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National soil survey handbook, title 430-VI. http://www.nrcs.usda.gov/wps/portal/
+nrcs/detail/soils/scientists/?cid=nrcs142p2_054242 
+United States Department of Agriculture, Natural Resources Conservation Service. 
+2006. Land resource regions and major land resource areas of the United States, 
+the Caribbean, and the Pacific Basin. U.S. Department of Agriculture Handbook 
+296. http://www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?
+cid=nrcs142p2_053624 
+United States Department of Agriculture, Soil Conservation Service. 1961. Land 
+capability classification. U.S. Department of Agriculture Handbook 210. http://
+www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_052290.pdf 
+Custom Soil Resource Report
+18
+
+ 
+ 
+APPENDIX A 
+Drainage Area Maps 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+  
+
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD 
+DP-001
+±3,700' TO POA #1
+HUNTERS RUN (HQ-TSF, MF)
+ASSESSED USE: AQUATIC LIFE & RECREATION
+IMPAIRED: YES, SILTATION & FLOW REGIME
+MODIFICATION FROM URBAN RUNOFF/STORM SEWERS
+UrB
+UrB
+UrB
+CaA
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD 
+ LOD  LOD  LOD 
+ED-1.1
+0.52 AC.
+Part of ED-1
+BYPASS
+ED-1.2
+0.29 AC.
+ED-1 BYPASS
+0.14 AC.
+Tc = 7.5 MIN
+Tc = 3.7 MIN (6 MIN USED)
+Tc = 4.7 MIN (6 MIN USED)
+LEGEND
+PoC
+400
+ LOD 
+DA-1
+RText (RText)
+3/10/2026, AWILLIAMS, G:\JOBS25\16\2501608\DWG\XC2501608-20-DA.DWG.DA-1 PRE.
+2026 BL COMPANIES, INC.  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF BL COMPANIES.C
+Land Surveying
+Environmental
+Engineering
+Architecture
+REVISIONS
+DateNo. Desc.
+Designed
+Drawn
+Reviewed
+Scale
+Project No.
+Date
+CAD File:
+Title
+Sheet No.
+555 Croton Road
+(610) 337-3630
+King of Prussia, PA  19406
+Suite 310
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PENNSYLVANIA
+1535 WEST CHESTER PIKE, PA 19382
+SPOTLESS CAR WASH - WESTTOWN
+PRELIMINARY / FINAL LAND DEVELOPMENT PLAN
+1" = 20'
+A.J.B.
+J.R.J.
+H.A.W.
+2501608
+03/11/2026
+SCALE IN FEET
+GRAPHIC SCALE
+020 2010
+1" = 30'
+PRE-DEVELOPMENT
+DRAINAGE AREA MAP
+
+
+
+WAITING
+101 R.R.102 R.R.
+103
+DETAIL107
+EQUIPMENT
+109
+ELECTRICAL
+110
+VAC111
+OFFICE/DATA
+115
+STORAGE
+117BREAKROOM 118
+BREAK ROOM
+127
+UNISEX
+128
+WASH108
+DO NOT ENTER
+DO NOT ENTER
+DO NOT ENTERDO NOT ENTER
+80' DRY TUNNEL
+80' DRY TUNNEL
+21' LOADING
+21' LOADING
+128' WET TUNNEL
+PROPOSED CAR WASH
+±11,200 S.F.
+DETAIL QUEUE LANE
+4" SWL
+4" SWL
+424
+423
+421 420
+419
+421
+424
+423
+422
+421
+421
+422
+421
+421
+415414
+ADDITIONAL BIORETENTION
+AREA ADDED (550 SF)
+TW 420.35BW 414.35
+TW 421.56BW 415.62
+TW 420.30BW 414.30
+TW 418.93
+TW 421.59
+TW 421.58
+EX. BIORETENTION
+AREA REMOVED
+315 SF
+BIORETENTION / INFILTRATION AREA #1
+418.27
+BIORETENTION /
+INFILTRATION
+AREA #2
+421.20 (RAISE TOP)
+420.50 (RAISE TOP)
+420.33 (RAISE TOP)
+420.55 (LOWER TOP)
+(REPLACE W/ M-TOP)
+EX. MH-4
+EX. OUTFALL-1
+EX. CB-2
+EX. CO-4A
+I-8
+I-7
+EX. MH-6
+EX. MH-5
+EX. MH-3
+EX. MH-21
+EX. MH-20
+EX. I-10
+CO-8A
+I-9
+TD-4C
+TD-4B
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD 
+UrB
+UrB
+UrB
+CaA
+PD-1
+0.95 AC.
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD  LOD  LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD  LOD  LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD 
+ LOD  LOD 
+ LOD  LOD  LOD 
+PD-1.1
+0.55 AC.
+PD-1.2
+0.28 AC.
+Part of
+PD-1
+BYPASS
+PD-1 BYPASS
+0.12 AC.
+Tc = 7.5 MIN
+Tc = 3.7 MIN (6 MIN USED)
+Tc = 4.5 MIN (6 MIN USED)
+LEGEND
+PoC
+400
+ LOD 
+RText (RText)
+3/10/2026, AWILLIAMS, G:\JOBS25\16\2501608\DWG\XC2501608-20-DA.DWG.DA-2 POST.
+2026 BL COMPANIES, INC.  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF BL COMPANIES.C
+Land Surveying
+Environmental
+Engineering
+Architecture
+REVISIONS
+DateNo. Desc.
+Designed
+Drawn
+Reviewed
+Scale
+Project No.
+Date
+CAD File:
+Title
+Sheet No.
+555 Croton Road
+(610) 337-3630
+King of Prussia, PA  19406
+Suite 310
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PENNSYLVANIA
+1535 WEST CHESTER PIKE, PA 19382
+SPOTLESS CAR WASH - WESTTOWN
+PRELIMINARY / FINAL LAND DEVELOPMENT PLAN
+1" = 20'
+A.J.B.
+J.R.J.
+H.A.W.
+2501608
+03/11/2026
+SCALE IN FEET
+GRAPHIC SCALE
+020 2010
+1" = 30
+DA-2
+POST-DEVELOPMENT
+DRAINAGE AREA MAP
+
+
+
+WAITING
+101 R.R.
+102 R.R.
+103
+DETAIL107
+EQUIPMENT
+109
+ELECTRICAL
+110
+VAC111
+OFFICE/DATA
+115
+STORAGE
+117BREAKROOM 118
+BREAK ROOM
+127
+UNISEX
+128
+WASH108
+DO NOT ENTER
+DO NOT ENTER
+DO NOT ENTERDO NOT ENTER
+80' DRY TUNNEL
+80' DRY TUNNEL
+21' LOADING
+21' LOADING
+128' WET TUNNEL
+PROPOSED CAR WASH
+±11,200 S.F.
+DETAIL QUEUE LANE
+4" SWL
+4" SWL
+421.68
+421.96
+421.68421.85
+TC 421.76
+BC 421.26TC 421.85 BC 421.66
+TC 421.24
+BC 420.74
+TC 421.68
+BC 421.68
+TC 421.68
+BC 421.68
+TC 421.85
+BC 421.85
+TC 421.85
+BC 421.85
+TC 421.36
+BC 420.86
+TC 420.95
+BC 420.45
+TC 421.40
+BC 420.90
+TC 421.75
+BC 421.25
+TC 421.31
+BC 420.81
+TC 421.75
+BC 421.25
+421.85
+TC 421.68
+BC 421.68
+TC 421.68
+BC 421.68
+TC 421.75
+BC 421.25
+TC 422.18
+BC 421.68
+TC 423.32
+BC 422.82
+421.20TC 421.80 BC 421.80
+TC 423.32
+BC 422.82
+TC 423.32
+BC 422.82
+422.55
+421.85
+TC 421.75
+BC 421.25
+TC 421.02
+BC 420.52
+TC 421.90
+BC 421.40
+TC 420.50
+BC 420.00
+TC 419.80
+BC 419.30
+TC 422.78
+BC 422.28
+TC 421.64
+BC 421.64
+TC 421.50
+BC 421.00
+TC 420.00
+BC 419.50
+TC 421.85
+BC 421.70
+TC 420.70
+BC 420.20
+TC 421.90
+BC 421.40
+TC 421.58
+BC 421.08
+TC 421.19
+BC 420.69
+420.97
+420.41
+TC 420.46
+BC 419.96
+TC 421.30
+BC 420.80
+TC 421.75
+BC 421.25
+TC 420.83
+BC 420.33
+TC 421.50
+BC 421.00
+TC 421.74
+BC 421.24
+TC 419.08
+BC 419.08
+424
+423
+421 420
+419
+421
+424
+423
+422.55
+422.55
+422
+421
+421
+TC 421.50
+BC 421.00
+TC 421.61
+BC 421.11
+TC 421.75
+BC 421.25
+TC 420.78
+BC 420.28
+422
+421
+421
+TW 421.50
+BW 415.00
+415
+414
+ADDITIONAL BIORETENTION
+AREA ADDED (550 SF)
+TW 420.35BW 414.35
+TW 421.56BW 415.62
+TW 420.30BW 414.30
+TW 418.93
+TW 421.59
+TW 421.58
+TC 421.85
+BC 421.85
+TC 421.85
+BC 421.85
+EX. BIORETENTION
+AREA REMOVED
+315 SF FFE = 421.85
+BIORETENTION / INFILTRATION AREA #1
+TC 421.86
+BC 421.86
+TC 422.36
+BC 421.86
+TC 421.80
+BC 421.80
+418.27
+TC 420.80
+BC 420.30
+BIORETENTION /
+INFILTRATION
+AREA #2
+TC 420.14
+BC 420.14
+420.50
+420.50
+421.20 (RAISE TOP)
+420.50 (RAISE TOP)
+420.33 (RAISE TOP)
+420.55 (LOWER TOP)
+(REPLACE W/ M-TOP)
+EX. MH-4
+EX. OUTFALL-1
+EX. CB-2
+EX. CO-4A
+I-8
+I-7
+EX. MH-6
+EX. MH-5
+EX. MH-3
+EX. MH-21
+EX. MH-20
+EX. I-10
+CO-8A
+I-9
+TD-4C
+TD-4B
+UrB
+UrB
+UrB
+CaA
+Ex. CB-2
+0.05 AC.
+I-9
+0.06 AC.
+Ex. I-10
+0.10 AC.
+I-7
+0.20 AC.
+I-8
+0.09 AC.
+Ex. RD-1
+0.20 AC.
+Ex. RD-2
+0.06 AC.
+TD-1
+0.07 AC.
+LEGEND
+PoC
+ LOD 
+RText (RText)
+3/10/2026, AWILLIAMS, G:\JOBS25\16\2501608\DWG\XC2501608-20-DA.DWG.DA-3 INLET.
+2026 BL COMPANIES, INC.  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF BL COMPANIES.C
+Land Surveying
+Environmental
+Engineering
+Architecture
+REVISIONS
+DateNo. Desc.
+Designed
+Drawn
+Reviewed
+Scale
+Project No.
+Date
+CAD File:
+Title
+Sheet No.
+555 Croton Road
+(610) 337-3630
+King of Prussia, PA  19406
+Suite 310
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PENNSYLVANIA
+1535 WEST CHESTER PIKE, PA 19382
+SPOTLESS CAR WASH - WESTTOWN
+PRELIMINARY / FINAL LAND DEVELOPMENT PLAN
+1" = 20'
+A.J.B.
+J.R.J.
+H.A.W.
+2501608
+03/11/2026
+SCALE IN FEET
+GRAPHIC SCALE
+020 2010
+1" = 30
+DA-3
+INLET DRAINAGE
+AREA MAP
+
+
+
+ 
+APPENDIX B 
+Pre-Development Hydrology Calculations 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+  
+
+Assumptions:
+· Curve Numbers were taken from Township SWMO - Appendix C
+· Existing predevelopment non-forested pervious areas within the LOD are assumed to be meadow good condition [102.8.(g).(2.).(i)]
+· Proposed lawn areas shall be considered as open space
+· All soils within the Project Site are Hydrologic Soil Group 'D'
+Total Area Total Area RCN Value
+HSG D HSG D HSG D HSG D HSG D HSG D HSG D
+CN = 78 CN = 80 CN = 98 CN = 78 CN = 80 CN = 98 CN = 78
+[sf] [acres]
+PRE-DEVELOPMENT
+ED-1.1 22,637 0.52 93
+ED-1.2 12,798 0.29 94
+ED-1 Bypass 5,973 0.14 94
+TOTAL 41,408 0.95 93
+TOTAL AREA (Undisturbed): 0 0.00
+TOTAL AREA (Disturbed): 41,408 0.95
+POST-DEVELOPMENT
+PD-1.1 24,074 0.55 92.76
+PD-1.2 12,253 0.28 93.68
+PD-1 Bypass 5,081 0.12 91.68
+TOTAL 41,408 0.95 93
+TOTAL AREA (Undisturbed): 0 0.00
+TOTAL AREA (Disturbed): 41,408 0.95
+SCS - CURVE NUMBER CALCULATION - VOLUME & WATER QUALITY
+Drainage Area
+Area Area
+UNDISTURBED DISTURBED
+MEADOW OPEN SPACE IMPERVIOUS AS MEADOW
+[sf] [sf] [sf] [sf] [sf]
+IMPERVIOUS MEADOW OPEN SPACE IMPERVIOUS 
+[sf] [sf]
+6,177 16,460
+10,119
+1,073 4,900
+2,679
+9,929 00 31,479 00 0
+1,783 3,298
+2,940 9,313
+7,002 17,072
+0 0 0 0 11,725 29,683 0
+
+
+
+1S
+ED-1.1 (Ex. Bio 1)
+2S
+ED-1.2 (Ex. Bio 2)
+3S
+ED-1 Bypass
+1L
+Total Pre-POA #1
+Routing Diagram for 2501608-Pre to Post
+Prepared by BL Companies,  Printed 3/10/2026
+HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Subcat Reach Pond Link
+
+Pre-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 2HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 2.11 cfs @ 11.96 hrs,  Volume= 4,723 cf,  Depth= 2.50"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=22,637 sf
+Runoff Volume=4,723 cf
+Runoff Depth=2.50"
+Tc=6.0 min
+CN=93
+  2.11 cfs  
+
+Pre-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 3HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 1.18 cfs @ 11.98 hrs,  Volume= 2,775 cf,  Depth= 2.60"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=12,798 sf
+Runoff Volume=2,775 cf
+Runoff Depth=2.60"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  1.18 cfs  
+
+Pre-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 4HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 0.57 cfs @ 11.96 hrs,  Volume= 1,295 cf,  Depth= 2.60"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=5,973 sf
+Runoff Volume=1,295 cf
+Runoff Depth=2.60"
+Tc=6.0 min
+CN=94
+  0.57 cfs  
+
+Pre-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 5HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 2.55"    for  2-yr event
+Inflow = 3.82 cfs @ 11.97 hrs,  Volume= 8,793 cf
+Primary = 3.82 cfs @ 11.97 hrs,  Volume= 8,793 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  3.82 cfs  
+  3.82 cfs  
+
+Pre-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 6HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 2.73 cfs @ 11.96 hrs,  Volume= 6,239 cf,  Depth= 3.31"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=22,637 sf
+Runoff Volume=6,239 cf
+Runoff Depth=3.31"
+Tc=6.0 min
+CN=93
+  2.73 cfs  
+
+Pre-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 7HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 1.52 cfs @ 11.98 hrs,  Volume= 3,640 cf,  Depth= 3.41"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=12,798 sf
+Runoff Volume=3,640 cf
+Runoff Depth=3.41"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  1.52 cfs  
+
+Pre-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 8HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 0.74 cfs @ 11.96 hrs,  Volume= 1,699 cf,  Depth= 3.41"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.8
+0.75
+0.7
+0.65
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=5,973 sf
+Runoff Volume=1,699 cf
+Runoff Depth=3.41"
+Tc=6.0 min
+CN=94
+  0.74 cfs  
+
+Pre-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 9HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 3.36"    for  5-yr event
+Inflow = 4.94 cfs @ 11.97 hrs,  Volume= 11,578 cf
+Primary = 4.94 cfs @ 11.97 hrs,  Volume= 11,578 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  4.94 cfs  
+  4.94 cfs  
+
+Pre-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 10HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 3.26 cfs @ 11.96 hrs,  Volume= 7,530 cf,  Depth= 3.99"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=22,637 sf
+Runoff Volume=7,530 cf
+Runoff Depth=3.99"
+Tc=6.0 min
+CN=93
+  3.26 cfs  
+
+Pre-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 11HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 1.81 cfs @ 11.98 hrs,  Volume= 4,374 cf,  Depth= 4.10"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=12,798 sf
+Runoff Volume=4,374 cf
+Runoff Depth=4.10"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  1.81 cfs  
+
+Pre-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 12HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 0.87 cfs @ 11.96 hrs,  Volume= 2,041 cf,  Depth= 4.10"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.95
+0.9
+0.85
+0.8
+0.75
+0.7
+0.65
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=5,973 sf
+Runoff Volume=2,041 cf
+Runoff Depth=4.10"
+Tc=6.0 min
+CN=94
+  0.87 cfs  
+
+Pre-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 13HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 4.04"    for  10-yr event
+Inflow = 5.88 cfs @ 11.97 hrs,  Volume= 13,945 cf
+Primary = 5.88 cfs @ 11.97 hrs,  Volume= 13,945 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  5.88 cfs  
+  5.88 cfs  
+
+Pre-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 14HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 4.01 cfs @ 11.96 hrs,  Volume= 9,386 cf,  Depth= 4.98"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+4
+3
+2
+1
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=22,637 sf
+Runoff Volume=9,386 cf
+Runoff Depth=4.98"
+Tc=6.0 min
+CN=93
+  4.01 cfs  
+
+Pre-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 15HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 2.21 cfs @ 11.98 hrs,  Volume= 5,427 cf,  Depth= 5.09"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=12,798 sf
+Runoff Volume=5,427 cf
+Runoff Depth=5.09"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  2.21 cfs  
+
+Pre-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 16HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 1.07 cfs @ 11.96 hrs,  Volume= 2,533 cf,  Depth= 5.09"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=5,973 sf
+Runoff Volume=2,533 cf
+Runoff Depth=5.09"
+Tc=6.0 min
+CN=94
+  1.07 cfs  
+
+Pre-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 17HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 5.03"    for  25-yr event
+Inflow = 7.22 cfs @ 11.97 hrs,  Volume= 17,346 cf
+Primary = 7.22 cfs @ 11.97 hrs,  Volume= 17,346 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  7.22 cfs  
+  7.22 cfs  
+
+Pre-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 18HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 4.64 cfs @ 11.96 hrs,  Volume= 10,970 cf,  Depth= 5.82"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+5
+4
+3
+2
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=22,637 sf
+Runoff Volume=10,970 cf
+Runoff Depth=5.82"
+Tc=6.0 min
+CN=93
+  4.64 cfs  
+
+Pre-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 19HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 2.56 cfs @ 11.98 hrs,  Volume= 6,325 cf,  Depth= 5.93"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=12,798 sf
+Runoff Volume=6,325 cf
+Runoff Depth=5.93"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  2.56 cfs  
+
+Pre-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 20HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 1.23 cfs @ 11.96 hrs,  Volume= 2,952 cf,  Depth= 5.93"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=5,973 sf
+Runoff Volume=2,952 cf
+Runoff Depth=5.93"
+Tc=6.0 min
+CN=94
+  1.23 cfs  
+
+Pre-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 21HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 5.87"    for  50-yr event
+Inflow = 8.35 cfs @ 11.97 hrs,  Volume= 20,247 cf
+Primary = 8.35 cfs @ 11.97 hrs,  Volume= 20,247 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  8.35 cfs  
+  8.35 cfs  
+
+Pre-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 22HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff = 5.31 cfs @ 11.96 hrs,  Volume= 12,670 cf,  Depth= 6.72"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+6,177 78 Meadow, non-grazed, HSG D
+16,460 98 Paved parking, HSG D
+22,637 93 Weighted Average
+6,177 27.29% Pervious Area
+16,460 72.71% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 1S: ED-1.1 (Ex. Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+5
+4
+3
+2
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=22,637 sf
+Runoff Volume=12,670 cf
+Runoff Depth=6.72"
+Tc=6.0 min
+CN=93
+  5.31 cfs  
+
+Pre-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 23HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff = 2.92 cfs @ 11.98 hrs,  Volume= 7,289 cf,  Depth= 6.83"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+2,679 78 Meadow, non-grazed, HSG D
+10,119 98 Paved parking, HSG D
+12,798 94 Weighted Average
+2,679 20.93% Pervious Area
+10,119 79.07% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.1 100 0.0470 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.4 40 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 140 Total
+Subcatchment 2S: ED-1.2 (Ex. Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=12,798 sf
+Runoff Volume=7,289 cf
+Runoff Depth=6.83"
+Flow Length=140'
+Tc=7.5 min
+CN=94
+  2.92 cfs  
+
+Pre-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 24HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 3S: ED-1 Bypass
+Runoff = 1.41 cfs @ 11.96 hrs,  Volume= 3,402 cf,  Depth= 6.83"
+     Routed to Link 1L : Total Pre-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+1,073 78 Meadow, non-grazed, HSG D
+4,900 98 Paved parking, HSG D
+5,973 94 Weighted Average
+1,073 17.96% Pervious Area
+4,900 82.04% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 3S: ED-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=5,973 sf
+Runoff Volume=3,402 cf
+Runoff Depth=6.83"
+Tc=6.0 min
+CN=94
+  1.41 cfs  
+
+Pre-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 25HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 1L: Total Pre-POA #1
+Inflow Area = 41,408 sf, 76.02% Impervious,  Inflow Depth = 6.77"    for  100-yr event
+Inflow = 9.55 cfs @ 11.97 hrs,  Volume= 23,361 cf
+Primary = 9.55 cfs @ 11.97 hrs,  Volume= 23,361 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 1L: Total Pre-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  9.55 cfs  
+  9.55 cfs  
+
+
+
+ 
+APPENDIX C 
+Post-Development Hydrology Calculations and 
+Routings 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+  
+
+Assumptions:
+· Curve Numbers were taken from Township SWMO - Appendix C
+· Existing predevelopment non-forested pervious areas within the LOD are assumed to be meadow good condition [102.8.(g).(2.).(i)]
+· Proposed lawn areas shall be considered as open space
+· All soils within the Project Site are Hydrologic Soil Group 'D'
+Total Area Total Area RCN Value
+HSG D HSG D HSG D HSG D HSG D HSG D HSG D
+CN = 78 CN = 80 CN = 98 CN = 78 CN = 80 CN = 98 CN = 78
+[sf] [acres]
+PRE-DEVELOPMENT
+ED-1.1 22,637 0.52 93
+ED-1.2 12,798 0.29 94
+ED-1 Bypass 5,973 0.14 94
+TOTAL 41,408 0.95 93
+TOTAL AREA (Undisturbed): 0 0.00
+TOTAL AREA (Disturbed): 41,408 0.95
+POST-DEVELOPMENT
+PD-1.1 24,074 0.55 92.76
+PD-1.2 12,253 0.28 93.68
+PD-1 Bypass 5,081 0.12 91.68
+TOTAL 41,408 0.95 93
+TOTAL AREA (Undisturbed): 0 0.00
+TOTAL AREA (Disturbed): 41,408 0.95
+SCS - CURVE NUMBER CALCULATION - VOLUME & WATER QUALITY
+Drainage Area
+Area Area
+UNDISTURBED DISTURBED
+MEADOW OPEN SPACE IMPERVIOUS AS MEADOW
+[sf] [sf] [sf] [sf] [sf]
+IMPERVIOUS MEADOW OPEN SPACE IMPERVIOUS 
+[sf] [sf]
+6,177 16,460
+10,119
+1,073 4,900
+2,679
+9,929 00 31,479 00 0
+1,783 3,298
+2,940 9,313
+7,002 17,072
+0 0 0 0 11,725 29,683 0
+
+
+
+4S
+PD-1.1 (Bio 1)
+5S
+PD-1.2 (Bio 2)
+8S
+PD-1 Bypass
+3L
+Tota Post-POA #1
+Routing Diagram for 2501608-Pre to Post
+Prepared by BL Companies,  Printed 3/10/2026
+HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Subcat Reach Pond Link
+
+Post-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 2HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 2.24 cfs @ 11.96 hrs,  Volume= 5,022 cf,  Depth= 2.50"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=24,074 sf
+Runoff Volume=5,022 cf
+Runoff Depth=2.50"
+Tc=6.0 min
+CN=93
+  2.24 cfs  
+
+Post-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 3HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 1.13 cfs @ 11.98 hrs,  Volume= 2,657 cf,  Depth= 2.60"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=12,253 sf
+Runoff Volume=2,657 cf
+Runoff Depth=2.60"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  1.13 cfs  
+
+Post-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 4HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 0.46 cfs @ 11.97 hrs,  Volume= 1,019 cf,  Depth= 2.41"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  2-yr Rainfall=3.26"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.5
+0.48
+0.46
+0.44
+0.42
+0.4
+0.38
+0.36
+0.34
+0.32
+0.3
+0.28
+0.26
+0.24
+0.22
+0.2
+0.18
+0.16
+0.14
+0.12
+0.1
+0.08
+0.06
+0.04
+0.02
+0
+Type II 24-hr
+2-yr Rainfall=3.26"
+Runoff Area=5,081 sf
+Runoff Volume=1,019 cf
+Runoff Depth=2.41"
+Tc=6.0 min
+CN=92
+  0.46 cfs  
+
+Post-Development
+Type II 24-hr  2-yr Rainfall=3.26"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 5HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 2.52"    for  2-yr event
+Inflow = 3.80 cfs @ 11.97 hrs,  Volume= 8,699 cf
+Primary = 3.80 cfs @ 11.97 hrs,  Volume= 8,699 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  3.80 cfs  
+  3.80 cfs  
+
+Post-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 6HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 2.91 cfs @ 11.96 hrs,  Volume= 6,635 cf,  Depth= 3.31"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=24,074 sf
+Runoff Volume=6,635 cf
+Runoff Depth=3.31"
+Tc=6.0 min
+CN=93
+  2.91 cfs  
+
+Post-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 7HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 1.46 cfs @ 11.98 hrs,  Volume= 3,485 cf,  Depth= 3.41"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=12,253 sf
+Runoff Volume=3,485 cf
+Runoff Depth=3.41"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  1.46 cfs  
+
+Post-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 8HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 0.60 cfs @ 11.96 hrs,  Volume= 1,357 cf,  Depth= 3.20"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  5-yr Rainfall=4.09"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.65
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+5-yr Rainfall=4.09"
+Runoff Area=5,081 sf
+Runoff Volume=1,357 cf
+Runoff Depth=3.20"
+Tc=6.0 min
+CN=92
+  0.60 cfs  
+
+Post-Development
+Type II 24-hr  5-yr Rainfall=4.09"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 9HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 3.33"    for  5-yr event
+Inflow = 4.92 cfs @ 11.97 hrs,  Volume= 11,477 cf
+Primary = 4.92 cfs @ 11.97 hrs,  Volume= 11,477 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  4.92 cfs  
+  4.92 cfs  
+
+Post-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 10HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 3.47 cfs @ 11.96 hrs,  Volume= 8,008 cf,  Depth= 3.99"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=24,074 sf
+Runoff Volume=8,008 cf
+Runoff Depth=3.99"
+Tc=6.0 min
+CN=93
+  3.47 cfs  
+
+Post-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 11HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 1.73 cfs @ 11.98 hrs,  Volume= 4,187 cf,  Depth= 4.10"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=12,253 sf
+Runoff Volume=4,187 cf
+Runoff Depth=4.10"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  1.73 cfs  
+
+Post-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 12HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 0.72 cfs @ 11.96 hrs,  Volume= 1,645 cf,  Depth= 3.88"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  10-yr Rainfall=4.79"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.8
+0.75
+0.7
+0.65
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+10-yr Rainfall=4.79"
+Runoff Area=5,081 sf
+Runoff Volume=1,645 cf
+Runoff Depth=3.88"
+Tc=6.0 min
+CN=92
+  0.72 cfs  
+
+Post-Development
+Type II 24-hr  10-yr Rainfall=4.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 13HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 4.01"    for  10-yr event
+Inflow = 5.86 cfs @ 11.97 hrs,  Volume= 13,840 cf
+Primary = 5.86 cfs @ 11.97 hrs,  Volume= 13,840 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  5.86 cfs  
+  5.86 cfs  
+
+Post-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 14HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 4.26 cfs @ 11.96 hrs,  Volume= 9,981 cf,  Depth= 4.98"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+4
+3
+2
+1
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=24,074 sf
+Runoff Volume=9,981 cf
+Runoff Depth=4.98"
+Tc=6.0 min
+CN=93
+  4.26 cfs  
+
+Post-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 15HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 2.12 cfs @ 11.98 hrs,  Volume= 5,196 cf,  Depth= 5.09"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=12,253 sf
+Runoff Volume=5,196 cf
+Runoff Depth=5.09"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  2.12 cfs  
+
+Post-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 16HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 0.89 cfs @ 11.96 hrs,  Volume= 2,059 cf,  Depth= 4.86"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  25-yr Rainfall=5.79"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+0.95
+0.9
+0.85
+0.8
+0.75
+0.7
+0.65
+0.6
+0.55
+0.5
+0.45
+0.4
+0.35
+0.3
+0.25
+0.2
+0.15
+0.1
+0.05
+0
+Type II 24-hr
+25-yr Rainfall=5.79"
+Runoff Area=5,081 sf
+Runoff Volume=2,059 cf
+Runoff Depth=4.86"
+Tc=6.0 min
+CN=92
+  0.89 cfs  
+
+Post-Development
+Type II 24-hr  25-yr Rainfall=5.79"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 17HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 5.00"    for  25-yr event
+Inflow = 7.20 cfs @ 11.97 hrs,  Volume= 17,237 cf
+Primary = 7.20 cfs @ 11.97 hrs,  Volume= 17,237 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  7.20 cfs  
+  7.20 cfs  
+
+Post-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 18HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 4.93 cfs @ 11.96 hrs,  Volume= 11,666 cf,  Depth= 5.82"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+5
+4
+3
+2
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=24,074 sf
+Runoff Volume=11,666 cf
+Runoff Depth=5.82"
+Tc=6.0 min
+CN=93
+  4.93 cfs  
+
+Post-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 19HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 2.45 cfs @ 11.98 hrs,  Volume= 6,056 cf,  Depth= 5.93"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+2
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=12,253 sf
+Runoff Volume=6,056 cf
+Runoff Depth=5.93"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  2.45 cfs  
+
+Post-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 20HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 1.03 cfs @ 11.96 hrs,  Volume= 2,413 cf,  Depth= 5.70"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  50-yr Rainfall=6.64"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+50-yr Rainfall=6.64"
+Runoff Area=5,081 sf
+Runoff Volume=2,413 cf
+Runoff Depth=5.70"
+Tc=6.0 min
+CN=92
+  1.03 cfs  
+
+Post-Development
+Type II 24-hr  50-yr Rainfall=6.64"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 21HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 5.84"    for  50-yr event
+Inflow = 8.33 cfs @ 11.97 hrs,  Volume= 20,135 cf
+Primary = 8.33 cfs @ 11.97 hrs,  Volume= 20,135 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  8.33 cfs  
+  8.33 cfs  
+
+Post-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 22HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff = 5.65 cfs @ 11.96 hrs,  Volume= 13,474 cf,  Depth= 6.72"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+7,002 80 >75% Grass cover, Good, HSG D
+17,072 98 Paved parking, HSG D
+24,074 93 Weighted Average
+7,002 29.09% Pervious Area
+17,072 70.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 4S: PD-1.1 (Bio 1)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+6
+5
+4
+3
+2
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=24,074 sf
+Runoff Volume=13,474 cf
+Runoff Depth=6.72"
+Tc=6.0 min
+CN=93
+  5.65 cfs  
+
+Post-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 23HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff = 2.80 cfs @ 11.98 hrs,  Volume= 6,979 cf,  Depth= 6.83"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+2,940 80 >75% Grass cover, Good, HSG D
+9,313 98 Paved roads w/curbs & sewers, HSG D
+12,253 94 Weighted Average
+2,940 23.99% Pervious Area
+9,313 76.01% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+7.0 100 0.0480 0.24 Sheet Flow, Sheet Flow 1
+Grass: Short   n= 0.150   P2= 3.10"
+0.5 45 0.0100 1.61 Shallow Concentrated Flow, Shallow Flow 1
+Unpaved   Kv= 16.1 fps
+7.5 145 Total
+Subcatchment 5S: PD-1.2 (Bio 2)
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+3
+2
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=12,253 sf
+Runoff Volume=6,979 cf
+Runoff Depth=6.83"
+Flow Length=145'
+Tc=7.5 min
+CN=94
+  2.80 cfs  
+
+Post-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 24HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 8S: PD-1 Bypass
+Runoff = 1.18 cfs @ 11.96 hrs,  Volume= 2,794 cf,  Depth= 6.60"
+     Routed to Link 3L : Tota Post-POA #1
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Type II 24-hr  100-yr Rainfall=7.55"
+Area (sf) CN Description
+* 1,783 80 >75% Grass cover, Good, HSG D
+* 3,298 98 Paved parking, HSG D
+5,081 92 Weighted Average
+1,783 35.09% Pervious Area
+3,298 64.91% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, Assumed
+Subcatchment 8S: PD-1 Bypass
+Runoff
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+1
+0
+Type II 24-hr
+100-yr Rainfall=7.55"
+Runoff Area=5,081 sf
+Runoff Volume=2,794 cf
+Runoff Depth=6.60"
+Tc=6.0 min
+CN=92
+  1.18 cfs  
+
+Post-Development
+Type II 24-hr  100-yr Rainfall=7.55"2501608-Pre to Post
+  Printed  3/10/2026Prepared by BL Companies
+Page 25HydroCAD® 10.20-8a  s/n 01334  © 2025 HydroCAD Software Solutions LLC
+Summary for Link 3L: Tota Post-POA #1
+Inflow Area = 41,408 sf, 71.68% Impervious,  Inflow Depth = 6.74"    for  100-yr event
+Inflow = 9.54 cfs @ 11.97 hrs,  Volume= 23,246 cf
+Primary = 9.54 cfs @ 11.97 hrs,  Volume= 23,246 cf,  Atten= 0%,  Lag= 0.0 min
+Primary outflow = Inflow, Time Span= 0.10-80.00 hrs, dt= 0.05 hrs
+Link 3L: Tota Post-POA #1
+Inflow
+Primary
+Hydrograph
+Time  (hours)
+8075706560555045403530252015105
+Flow  (cfs)
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+Inflow Area=41,408 sf
+  9.54 cfs  
+  9.54 cfs  
+
+
+
+ 
+ 
+APPENDIX D 
+Volume & Water Quality Calculations 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+  
+
+PROJECT: 
+POA:
+2-Year Rainfall: 3.26  in
+Total Site Area: 0.95                                acres
+Protected Site Area: -                                 acres
+Managed Area 0.95                                acres
+Existing Conditions: 
+Cover Type Soil Area Area CN S Ia Q Runoff1 Runoff Volume2
+Type (sf) (ac) (0.2*S) (in) (ft3)
+MEADOW C 0 0.0000 71 4.08 0.82 0.91 0
+MEADOW D 9,929 0.2279 78 2.82 0.56 1.32 1,090
+OPEN SPACE C 0 0.0000 74 3.51 0.70 1.08 0
+OPEN SPACE D 0 0.0000 80 2.50 0.50 1.45 0
+IMPERVIOUS D 31,479 0.7227 98 0.20 0.04 3.03 7,941
+IMPERVIOUS AS MEADOW D 0 0.0000 78 2.82 0.56 1.32 0
+TOTAL:
+Developed Conditions: 
+Cover Type Soil Area Area CN S Ia Q Runoff1
+Type (sf) (ac) (0.2*S) (in)
+MEADOW C 0 0.000 71 4.08 0.82 0.91 0
+MEADOW D 0 0.000 78 2.82 0.56 1.32 0
+OPEN SPACE C 0 0.000 74 3.51 0.70 1.08 0
+OPEN SPACE D 11,725 0.269 80 2.50 0.50 1.45 1,415
+IMPERVIOUS D 29,683 0.681 98 0.20 0.04 3.03 7,488
+IMPERVIOUS AS MEADOW D 0 0.000 78 2.82 0.56 1.32 0
+ 
+TOTAL:
+2-Year Volume Increase (ft3) (128)              
+1.  Runoff (in) = Q = (P - 0.2S)2 / (P+ 0.8S)  where
+P = 2-Year Rainfall (in)
+S = (1000/ CN)-10
+2.  Runoff Volume (CF) = Q x Area x 1/12
+Q = Runoff (in)
+Area = Land use area (sq. ft.)
+Note:  Runoff Volume must be calculated for EACH land use type/condition and HSGI.
+The use of a weighted CN value for volume calculations is not acceptable.
+Runoff Volume2
+WORKSHEET 4 . CHANGE IN RUNOFF VOLUME FOR 2-YR STORM EVENT
+001
+41,408 0.95 93 8.19 9,031
+Spotless Car Wash - West Chester
+8,90341,408 0.95 93 8.19
+
+
+
+TSS EMC TP EMC NITRATE NITRITE EMC COVER (AC.) Runoff   (in) RUNOFF VOLUME (AF) TSS** (LBS) TP** (LBS) NO3 (LBS)
+39 0.15 0.17 0.00 0.00 0.000 0.00 0.00 0.00
+47 0.19 0.30 0.00 0.00 0.000 0.00 0.00 0.00
+55 1.34 0.73 0.00 0.00 0.000 0.00 0.00 0.00
+55 0.40 0.33 0.00 0.00 0.000 0.00 0.00 0.00
+180 0.40 0.44 0.23 1.45 0.028 13.49 0.03 0.03
+180 2.22 1.46 0.00 0.00 0.000 0.00 0.00 0.00
+305 1.07 1.84 0.00 0.00 0.000 0.00 0.00 0.00
+200 1.07 1.01 0.00 0.00 0.000 0.00 0.00 0.00
+21 0.13 0.32 0.00 0.00 0.000 0.00 0.00 0.00
+261 0.40 0.83 0.00 0.00 0.000 0.00 0.00 0.00
+113 0.33 0.58 0.00 0.00 0.000 0.00 0.00 0.00
+86 0.36 0.47 0.00 0.00 0.000 0.00 0.00 0.00
+60 0.46 0.47 0.00 0.00 0.000 0.00 0.00 0.00
+120 0.39 0.60 0.72 3.03 0.182 58.85 0.19 0.29
+58 0.15 0.39 0.00 0.00 0.000 0.00 0.00 0.00
+72.34 0.22 0.33
+85% 85% 50%
+61.49 0.19 0.16
+* Pollutant Load = [EMC, mg/l] X [Volume, Acre-Feet] X [2.7, Unit Conversion]
+** TSS and TP calculations only required for projects not meeting CG1/CG2 or not controlling less than 90% of the disturbed area 
+TOTAL LOAD (PROPOSED)
+REQUIRED REDUCTION
+REQUIRED REDUCTION (LBS)
+IMPERVIOUS 
+SURFACES
+ROOFTOP
+HIGH TRAFFIC STREET/HIGHWAY
+MEDIUM TRAFFIC STREET
+LOW TRAFFIC STREET
+DRIVEWAY
+HIGH TRAFFIC PARKING
+LOW TRAFFIC PARKING
+PERVIOUS
+SURFACES
+FOREST
+MEADOW
+FERTILIZED PLANTING AREA
+NATIVE PLANTING AREA
+LAWN, LOW INPUT
+LAWN, HIGH INPUT
+GOLF COURSE FAIRWAY/GREEN
+GRASSED ATHLETIC FIELD
+POLLUTANT LOAD*
+LAND COVER CLASSIFICATION
+Disturbed Area controlled by BMP's (AC) N/A
+Total Disturbed Areas:
+POLLUTANT
+WORKSHEET 12. WATER QUALITY ANALYSIS OF POLLUTANT LOADING FROM ALL DISTURBED AREAS
+Total Site Area (AC) 0.95
+Total Disturbed Area (AC) 0.95
+Project Name: Spotless Car Wash - West Chester
+ Project No.: 2501608
+POA No. & Condition: 001 - Pre-Development
+Date: 3/10/2026
+
+0%
+TSS EMC TP EMC NITRATE NITRITE EMC COVER (AC.) Runoff   (in) RUNOFF VOLUME (AF) TSS** (LBS) TP** (LBS) NO3 (LBS)
+39 0.15 0.17 0.00 0.00 0.000 0.00 0.00 0.00
+47 0.19 0.30 0.00 0.00 0.000 0.00 0.00 0.00
+55 1.34 0.73 0.00 0.00 0.000 0.00 0.00 0.00
+55 0.40 0.33 0.00 0.00 0.000 0.00 0.00 0.00
+180 0.40 0.44 0.27 1.45 0.033 15.84 0.04 0.04
+180 2.22 1.46 0.00 0.00 0.000 0.00 0.00 0.00
+305 1.07 1.84 0.00 0.00 0.000 0.00 0.00 0.00
+200 1.07 1.01 0.00 0.00 0.000 0.00 0.00 0.00
+21 0.13 0.32 0.00 0.00 0.000 0.00 0.00 0.00
+261 0.40 0.83 0.00 0.00 0.000 0.00 0.00 0.00
+113 0.33 0.58 0.00 0.00 0.000 0.00 0.00 0.00
+86 0.36 0.47 0.00 0.00 0.000 0.00 0.00 0.00
+60 0.46 0.47 0.00 0.00 0.000 0.00 0.00 0.00
+120 0.39 0.60 0.68 3.03 0.172 55.58 0.18 0.28
+58 0.15 0.39 0.00 0.00 0.000 0.00 0.00 0.00
+71.42 0.22 0.32
+85% 85% 50%
+60.70 0.18 0.16
+* Pollutant Load = [EMC, mg/l] X [Volume, Acre-Feet] X [2.7, Unit Conversion]
+** TSS and TP calculations only required for projects not meeting CG1/CG2 or not controlling less than 90% of the disturbed area 
+72.34 0.221 0.33
+71.42 0.216 0.32
+-0.92 -0.005 -0.01
+ROOFTOP
+HIGH TRAFFIC STREET/HIGHWAY
+MEDIUM TRAFFIC STREET
+LOW TRAFFIC STREET
+DRIVEWAY
+PERVIOUS
+SURFACES
+FOREST
+MEADOW
+FERTILIZED PLANTING AREA
+NATIVE PLANTING AREA
+LAWN, LOW INPUT
+LAWN, HIGH INPUT
+GOLF COURSE FAIRWAY/GREEN
+GRASSED ATHLETIC FIELD
+POLLUTANT POLLUTANT LOAD*
+Total Site Area (AC) 0.05
+Total Disturbed Area (AC) 0.05
+Project Name: Spotless Car Wash - West Chester
+ Project No.: 2501608
+POA No. & Condition: 001 - Post-Development
+Date: 3/10/2026
+PRE-DEVELOPMENT POLLUTANT LOADING (LBS)
+POST-DEVELOPMENT POLLUTANT LOADING (LBS)
+ACTUAL REDUCTION (LBS)
+WORKSHEET 12. WATER QUALITY ANALYSIS OF POLLUTANT LOADING FROM ALL DISTURBED AREAS
+LAND COVER CLASSIFICATION
+Disturbed Area controlled by BMP's (AC) 0.00
+Total Disturbed Areas:
+TOTAL LOAD (PROPOSED)
+REQUIRED REDUCTION
+REQUIRED REDUCTION (LBS)
+IMPERVIOUS 
+SURFACESHIGH TRAFFIC PARKING
+LOW TRAFFIC PARKING
+
+ 
+APPENDIX E 
+Miscellaneous Calculations 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+APPENDIX F 
+Conveyance Calculations 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+INLET DRAINAGE AREAS
+Project: Spotless Car Wash - West Chester
+Project No.:
+Date:
+Frequency: 25-year
+Total Total Runoff Time of
+Area Area Coeff Concen. Intensity Flow
+c = 0.99 CN = 0.65 A c Tc i Q
+[sf] [acres] [min] [in/hr] [cfs]
+Ex. CB-2 2,034 0.05 0.97 5.0 7.19 0.32
+I-7 8,672 0.20 0.95 5.0 7.19 1.36
+I-8 3,925 0.09 0.86 5.0 7.19 0.56
+I-9 2,810 0.06 0.91 5.0 7.19 0.42
+Ex. I-10 4,415 0.10 0.96 5.0 7.19 0.70
+Ex. RD-1 8,591 0.20 0.99 5.0 6.94 1.36
+Ex. RD-2 2,611 0.06 0.99 5.0 6.94 0.41
+TD-1 378 0.01 0.99 5.0 6.94 0.06
+- Runoff Coefficients taken from Stormwater Management Ordinance - Table D-3
+- Rainfall Intensity taken from NOAA Atlas 14
+- Manning's n Roughness Coefficient taken from Stormwater Management Ordinance
+-8,591
+378
+2501608
+7,736
+Structure  ID
+parking open space
+HSG B HSG B
+[sf]
+Area
+1,885 149
+[sf]
+03/10/26
+DRAINAGE AREA CHARACTERISTICS
+403
+2,152 658
+2,403 1,522
+STORMWATER INLET DRAINAGE CHARACTERISTICS
+-
+-2,611
+936
+4,012
+
+
+
+
+
+
+
+
+
+
+
+ 
+APPENDIX G 
+Reference Material 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+  
+
+STORMWATER MANAGEMENT
+144 Attachment 3
+Township of Westtown
+Appendix C
+Runoff Coefficients and Curve Numbers
+144 Attachment 3:1 01 - 01 - 2019
+
+WESTTOWN CODE
+144 Attachment 3:2 01 - 01 - 2019
+
+STORMWATER MANAGEMENT
+144 Attachment 3:3 01 - 01 - 2019
+
+WESTTOWN CODE
+144 Attachment 3:4 01 - 01 - 2019
+
+STORMWATER MANAGEMENT
+144 Attachment 3:5 01 - 01 - 2019
+
+WESTTOWN CODE
+144 Attachment 3:6 01 - 01 - 2019
+
+STORMWATER MANAGEMENT
+144 Attachment 3:7 01 - 01 - 2019
+
+WESTTOWN CODE
+144 Attachment 3:8 01 - 01 - 2019
+
+STORMWATER MANAGEMENT
+144 Attachment 3:9 01 - 01 - 2019
+
+WESTTOWN CODE
+144 Attachment 3:10 01 - 01 - 2019
+
+STORMWATER MANAGEMENT
+144 Attachment 3:11 01 - 01 - 2019
+
+/0/1/2/2□/2/4/5/6/7□/8/9/10□/11/12/5/13/14/15□/16/10□/11/15/17/7/18/12/19□/20
+/21/12/22/6/4/18/12/19□/19/6/14/15/23□/24/15/7/4□/25/26/15/7/4/15/17/10□/27/15/19/19/7/28/5/29/6/19/18/6/10□/30/31/2/32
+/21/6/4/18/4/13/33/15/23□/20/34/35/34/36/37/20/38/10□/21/12/19/39/18/4/13/33/15/23□/40/37/41/35/41/16/41/8/38
+/42/5/15/29/6/4/18/12/19/23□/9/8/34□/43/4/32/32
+/44□/46/47/48/49/50/51/52□/53/54/55/56□/57/58/59/46
+/44/44□/46/47/48/49/50/51/52□/60/54/61/54
+/27/1/62/0/63□/27/64/42/25/62/27/62/63/2/63/62/1/0□/65/64/42/66/30/42/0/25/67□/42/31/63/62/68/2/63/42/31
+/61/69/57/69□/70/47/71/71/72/71/73□/74/69□/57/58/49/75/72/71/73□/70/69□/76/72/71/73□/77/69□/78/58/49/79/80/81/47/82/73□/57/69/83/51/82/75 /58/73□/58/71/84□/74/69□/55/72/85/51/80
+/86/87/88/88/73□/86/58/75/72/47/71/58/85□/89/51/58/75/90/51/49□/54/51/49/91/72/50/51/73□/54/72/85/91/51/49□/54/59/49/72/71/92/73□/57/58/49/80 /85/58/71/84
+/93/94/95/96/97/98/99/100/97/101 □/102□ /93/94/95/103/101/97/104/105/106/107/97/100 □/102□ /108/97/104/109/95/110/95/97/111/101/106/97/100/109
+/27/65□/4/6/112/13/5/6/17
+/27/113/31 /40/112/6/7/15/33□/114/12/18/19/4□/114/17/15/22/18/114/18/4/6/4/18/12/19□/43/17/15/115/13/15/19/22/28□/15/7/4/18/14/6/4/15/7□/116/18/4/26 □/34/117/118□/22/12/19/43/18/33/15/19/22/15□/18/19/4/15/17/29/6/5/7□/119/18/19□ /18/19/22/26/15/7 /120/8
+/113/13/17/6/4/18/12/19
+/2/29/15/17/6/39/15□/17/15/22/13/17/17/15/19/22/15□/18/19/4/15/17/29/6/5□/119/28/15/6/17/7/120
+/8 /16 /41 /8/117 /16/41 /41/117 /8/117/117 /16/117/117 /41/117/117 /8/117/117/117
+/41/40/14/18/19 /117/35/20/41/16 /121/122/69/123/124/123/125/122/69/123/126/127/128 /117/35/9/16/117 /121/122/69/123/126/129/125/122/69/127/129/126/128 /117/35/9/34/8 /121/122/69/127/129/122/125/122/69/129/123/129/128 /117/35/41/9/8 /121/122/69/127/130/127/125/122/69/129/130/122/128 /117/35/41/34/34 /121/122/69/129/127/129/125/122/69/131/129/123/128 /117/35/36/20/132 /121/122/69/129/133/133/125/122/69/131/130/131/128 /117/35/36/37/37 /121/122/69/131/134/122/125/122/69/133/123/130/128 /117/35/37/8/117 /121/122/69/131/123/131/125/122/69/133/133/133/128 /117/35/37/9/37 /121/122/69/131/131/123/125/122/69/126/124/134/128 /117/35/37/37/41 /121/122/69/131/126/124/125/122/69/126/129/129/128
+/8/117/40/14/18/19 /117/35/41/36/20 /121/122/69/129/134/133/125/122/69/131/134/127/128 /117/35/36/37/16 /121/122/69/131/134/131/125/122/69/133/123/123/128 /117/35/37/132/36 /121/122/69/133/124/122/125/122/69/126/129/126/128 /117/35/132/36/41 /121/122/69/133/130/134/125/122/69/130/127/123/128 /117/35/34/41/41 /121/122/69/126/131/126/125/134/69/122/127/128 /8/35/117/16 /121/122/69/130/124/122/125/134/69/134/134/128 /8/35/117/132 /121/122/69/130/131/130/125/134/69/134/126/128 /8/35/8/20 /121/134/69/122/134/125/134/69/124/123/128 /8/35/8/132 /121/134/69/122/129/125/134/69/123/122/128 /8/35/16/16 /121/134/69/122/133/125/134/69/123/129/128
+/8/41/40/14/18/19 /117/35/37/117/9 /121/122/69/131/127/131/125/122/69/133/131/126/128 /117/35/132/9/9 /121/122/69/133/133/129/125/122/69/130/124/134/128 /117/35/34/34/41 /121/122/69/130/134/134/125/134/69/122/126/128 /8/35/117/34 /121/134/69/122/122/125/134/69/134/130/128 /8/35/16/8 /121/134/69/134/122/125/134/69/123/124/128 /8/35/16/34 /121/134/69/134/131/125/134/69/127/122/128 /8/35/20/36 /121/134/69/124/124/125/134/69/127/126/128 /8/35/9/16 /121/134/69/124/133/125/134/69/129/131/128 /8/35/9/34 /121/134/69/123/124/125/134/69/131/127/128 /8/35/41/20 /121/134/69/123/129/125/134/69/131/130/128
+/20/117/40/14/18/19 /117/35/34/36/41 /121/122/69/126/126/129/125/134/69/122/129/128 /8/35/8/37 /121/134/69/122/133/125/134/69/124/133/128 /8/35/9/8 /121/134/69/124/130/125/134/69/129/127/128 /8/35/41/132 /121/134/69/127/129/125/134/69/133/123/128 /8/35/37/34 /121/134/69/131/123/125/134/69/130/129/128 /8/35/34/9 /121/134/69/133/129/125/124/69/134/134/128 /16/35/117/132 /121/134/69/126/126/125/124/69/124/126/128 /16/35/16/8 /121/134/69/130/126/125/124/69/127/124/128 /16/35/20/37 /121/124/69/134/122/125/124/69/131/122/128 /16/35/9/132 /121/124/69/134/126/125/124/69/133/127/128
+/36/117/40/14/18/19 /8/35/16/117 /121/134/69/134/122/125/134/69/123/134/128 /8/35/9/36 /121/134/69/123/127/125/134/69/131/122/128 /8/35/132/8 /121/134/69/131/131/125/134/69/130/126/128 /16/35/117/36 /121/134/69/126/130/125/124/69/124/129/128 /16/35/20/34 /121/124/69/134/133/125/124/69/131/122/128 /16/35/36/20 /121/124/69/123/126/125/124/69/126/131/128 /16/35/132/37 /121/124/69/129/126/125/123/69/134/123/128 /20/35/8/117 /121/124/69/133/126/125/123/69/127/122/128 /20/35/9/117 /121/123/69/122/134/125/123/69/133/123/128 /20/35/36/16 /121/123/69/134/130/125/127/69/122/122/128
+/16/40/26/17 /8/35/9/9 /121/134/69/123/122/125/134/69/129/126/128 /8/35/37/9 /121/134/69/129/130/125/134/69/130/124/128 /16/35/8/37 /121/134/69/130/133/125/124/69/123/130/128 /16/35/41/117 /121/124/69/124/131/125/124/69/133/129/128 /16/35/34/16 /121/124/69/131/123/125/123/69/124/134/128 /20/35/16/36 /121/124/69/130/124/125/123/69/129/126/128 /20/35/41/34 /121/123/69/124/122/125/123/69/130/131/128 /20/35/34/20 /121/123/69/127/133/125/127/69/123/123/128 /9/35/20/132 /121/123/69/126/124/125/127/69/126/127/128 /9/35/37/16 /121/127/69/122/126/125/129/69/124/127/128
+/20/40/26/17 /8/35/41/36 /121/134/69/127/124/125/134/69/133/124/128 /8/35/132/34 /121/134/69/133/124/125/124/69/122/130/128 /16/35/20/36 /121/124/69/134/129/125/124/69/131/122/128 /16/35/37/16 /121/124/69/127/131/125/123/69/122/122/128 /20/35/16/117 /121/124/69/126/126/125/123/69/129/124/128 /20/35/41/37 /121/123/69/134/130/125/123/69/130/124/128 /20/35/34/41 /121/123/69/129/134/125/127/69/123/127/128 /9/35/20/20 /121/123/69/126/134/125/127/69/133/133/128 /9/35/132/20 /121/127/69/124/122/125/129/69/123/129/128 /41/35/16/16 /121/127/69/129/122/125/129/69/126/122/128
+/36/40/26/17 /8/35/34/20 /121/134/69/133/129/125/124/69/134/123/128 /16/35/20/20 /121/124/69/134/124/125/124/69/129/126/128 /16/35/34/117 /121/124/69/131/123/125/123/69/124/122/128 /20/35/20/41 /121/123/69/122/123/125/123/69/133/122/128 /20/35/34/34 /121/123/69/129/126/125/127/69/127/122/128 /9/35/41/117 /121/127/69/122/122/125/127/69/130/129/128 /41/35/117/20 /121/127/69/127/127/125/129/69/129/129/128 /41/35/41/34 /121/127/69/126/126/125/131/69/134/133/128 /36/35/20/37 /121/129/69/127/133/125/133/69/122/131/128 /36/35/34/34 /121/129/69/130/124/125/133/69/133/133/128
+/8/16/40/26/17 /16/35/20/9 /121/124/69/134/123/125/124/69/131/124/128 /16/35/132/20 /121/124/69/129/133/125/123/69/134/131/128 /20/35/41/9 /121/123/69/124/134/125/123/69/130/127/128 /9/35/8/20 /121/123/69/133/124/125/127/69/129/130/128 /9/35/34/132 /121/127/69/127/127/125/129/69/129/124/128 /41/35/36/34 /121/129/69/122/127/125/131/69/123/122/128 /36/35/9/36 /121/129/69/131/129/125/133/69/134/131/128 /37/35/16/34 /121/131/69/124/130/125/126/69/134/122/128 /132/35/9/34 /121/133/69/134/131/125/130/69/127/129/128 /34/35/9/34 /121/133/69/126/133/125/134/122/69/131/128
+/16/9/40/26/17 /16/35/37/117 /121/124/69/127/126/125/124/69/130/129/128 /20/35/16/36 /121/124/69/130/130/125/123/69/129/131/128 /9/35/117/34 /121/123/69/133/129/125/127/69/127/133/128 /9/35/37/34 /121/127/69/123/133/125/129/69/124/124/128 /41/35/37/34 /121/129/69/124/133/125/131/69/123/134/128 /36/35/36/9 /121/131/69/122/134/125/133/69/124/123/128 /37/35/41/41 /121/131/69/126/122/125/126/69/124/134/128 /132/35/41/9 /121/133/69/131/127/125/130/69/124/126/128 /34/35/34/34 /121/126/69/126/123/125/134/122/69/126/128 /8/8/35/16 /121/130/69/126/122/125/134/124/69/134/128
+/16/40/33/6/28 /20/35/8/20 /121/124/69/126/131/125/123/69/127/124/128 /20/35/37/37 /121/123/69/127/131/125/127/69/134/123/128 /9/35/37/9 /121/127/69/123/129/125/129/69/134/130/128 /41/35/41/9 /121/129/69/122/131/125/131/69/122/131/128 /36/35/36/37 /121/131/69/122/133/125/133/69/124/130/128 /37/35/36/8 /121/131/69/130/122/125/126/69/123/122/128 /132/35/36/8 /121/133/69/133/129/125/130/69/123/130/128 /34/35/36/37 /121/126/69/131/131/125/134/122/69/131/128 /8/8/35/16 /121/130/69/130/127/125/134/124/69/124/128 /8/16/35/41 /121/134/134/69/122/125/134/123/69/131/128
+/20/40/33/6/28 /20/35/20/117 /121/123/69/122/124/125/123/69/131/134/128 /20/35/34/132 /121/123/69/131/129/125/127/69/123/131/128 /9/35/34/34 /121/127/69/129/133/125/129/69/127/131/128 /41/35/132/8 /121/129/69/123/124/125/131/69/123/131/128 /36/35/34/132 /121/131/69/123/131/125/133/69/131/123/128 /37/35/34/41 /121/133/69/124/134/125/126/69/131/126/128 /132/35/34/34 /121/126/69/134/122/125/130/69/126/122/128 /8/117/35/8 /121/130/69/122/127/125/134/134/69/122/128 /8/8/35/37 /121/134/122/69/127/125/134/124/69/133/128 /8/16/35/34 /121/134/134/69/127/125/134/127/69/134/128
+/9/40/33/6/28 /20/35/9/37 /121/123/69/134/126/125/123/69/126/122/128 /9/35/8/132 /121/123/69/126/127/125/127/69/129/126/128 /41/35/16/20 /121/127/69/126/122/125/129/69/133/124/128 /36/35/117/132 /121/129/69/129/133/125/131/69/131/129/128 /37/35/20/117 /121/131/69/131/129/125/133/69/130/126/128 /132/35/20/117 /121/133/69/129/123/125/130/69/122/131/128 /34/35/20/37 /121/126/69/127/129/125/134/122/69/124/128 /8/117/35/41 /121/130/69/127/124/125/134/134/69/127/128 /8/16/35/8 /121/134/122/69/126/125/134/123/69/124/128 /8/20/35/9 /121/134/134/69/126/125/134/127/69/133/128
+/37/40/33/6/28 /9/35/117/41 /121/123/69/133/129/125/127/69/127/122/128 /9/35/132/36 /121/127/69/129/122/125/129/69/124/126/128 /36/35/117/8 /121/129/69/129/131/125/131/69/129/127/128 /36/35/34/36 /121/131/69/127/123/125/133/69/129/131/128 /132/35/20/16 /121/133/69/131/129/125/130/69/122/124/128 /34/35/9/9 /121/126/69/131/127/125/134/122/69/124/128 /8/117/35/36 /121/130/69/131/126/125/134/134/69/129/128 /8/8/35/34 /121/134/122/69/126/125/134/124/69/130/128 /8/20/35/37 /121/134/124/69/123/125/134/127/69/130/128 /8/41/35/16 /121/134/123/69/129/125/134/131/69/129/128
+/8/117/40/33/6/28 /9/35/36/8 /121/127/69/124/130/125/127/69/130/133/128 /41/35/41/117 /121/129/69/134/124/125/129/69/130/127/128 /36/35/37/16 /121/131/69/124/127/125/133/69/124/129/128 /37/35/36/34 /121/133/69/134/127/125/126/69/123/122/128 /34/35/117/36 /121/126/69/123/133/125/130/69/133/129/128 /8/117/35/16 /121/130/69/123/129/125/134/122/69/130/128 /8/8/35/20 /121/134/122/69/127/125/134/124/69/124/128 /8/16/35/41 /121/134/134/69/127/125/134/123/69/127/128 /8/9/35/16 /121/134/124/69/126/125/134/129/69/123/128 /8/41/35/41 /121/134/123/69/130/125/134/131/69/126/128
+/16/117/40/33/6/28 /36/35/16/20 /121/129/69/126/123/125/131/69/131/126/128 /37/35/20/34 /121/131/69/130/134/125/133/69/130/124/128 /132/35/132/16 /121/126/69/124/127/125/130/69/127/129/128 /34/35/34/9 /121/130/69/124/126/125/134/122/69/131/128 /8/8/35/41 /121/134/122/69/133/125/134/124/69/123/128 /8/16/35/37 /121/134/134/69/126/125/134/123/69/129/128 /8/20/35/34 /121/134/124/69/126/125/134/127/69/126/128 /8/41/35/8 /121/134/123/69/130/125/134/131/69/134/128 /8/36/35/37 /121/134/129/69/123/125/134/133/69/130/128 /8/132/35/117 /121/134/131/69/127/125/134/130/69/123/128
+/20/117/40/33/6/28 /37/35/37/41 /121/133/69/123/122/125/126/69/124/124/128 /34/35/8/9 /121/126/69/131/134/125/130/69/131/130/128 /8/117/35/37 /121/134/122/69/122/125/134/134/69/123/128 /8/8/35/132 /121/134/134/69/134/125/134/124/69/131/128 /8/20/35/9 /121/134/124/69/131/125/134/127/69/124/128 /8/9/35/36 /121/134/123/69/133/125/134/129/69/129/128 /8/41/35/37 /121/134/127/69/133/125/134/131/69/133/128 /8/36/35/34 /121/134/129/69/133/125/134/133/69/130/128 /8/132/35/9 /121/134/133/69/122/125/134/130/69/131/128 /8/34/35/41 /121/134/126/69/122/125/124/122/69/126/128
+/9/41/40/33/6/28 /34/35/132/9 /121/130/69/123/123/125/134/122/69/127/128 /8/8/35/36 /121/134/134/69/122/125/134/124/69/124/128 /8/20/35/20 /121/134/124/69/131/125/134/127/69/122/128 /8/9/35/36 /121/134/123/69/126/125/134/129/69/127/128 /8/36/35/20 /121/134/129/69/127/125/134/133/69/124/128 /8/37/35/41 /121/134/131/69/129/125/134/126/69/129/128 /8/132/35/37 /121/134/133/69/131/125/134/130/69/133/128 /8/34/35/132 /121/134/126/69/131/125/124/122/69/130/128 /16/8/35/8 /121/134/130/69/126/125/124/124/69/127/128 /16/16/35/8 /121/124/122/69/133/125/124/123/69/127/128
+/36/117/40/33/6/28 /8/8/35/132 /121/134/134/69/124/125/134/124/69/127/128 /8/20/35/132 /121/134/123/69/134/125/134/127/69/129/128 /8/41/35/132 /121/134/129/69/122/125/134/131/69/131/128 /8/37/35/16 /121/134/131/69/123/125/134/126/69/134/128 /8/34/35/117 /121/134/126/69/134/125/124/122/69/122/128 /16/117/35/9 /121/134/130/69/123/125/124/134/69/127/128 /16/8/35/36 /121/124/122/69/127/125/124/124/69/133/128 /16/16/35/37 /121/124/134/69/129/125/124/127/69/122/128 /16/9/35/8 /121/124/124/69/126/125/124/129/69/129/128 /16/41/35/8 /121/124/123/69/133/125/124/131/69/129/128
+/134□/78/49/51/50/72/59/72/75/58/75/72/47/71□/135/49/51/136/48/51/71/50/80□/121/78/137/128□/51/46/75/72/138/58/75/51/46□/72/71□/75/90/72/46□/75/58/81 /85/51□/58/49/51□/81/58/46/51/84□/47/71□/135/49/51/136/48/51/71/50/80□/58/71/58/85/80/46/72/46□/47/135□ /59/58/49/75/72/58/85□/84/48/49/58/75/72/47/71□/46/51/49/72/51/46□/121/78/74/54/128 /69
+/86/48/138/81/51/49/46□/72/71□/59/58/49/51/71/75/90/51/46/72/46□/58/49/51□/78/137□/51/46/75/72/138/58/75/51/46□/58/75□/85/47/139/51/49□/58/71 /84□/48/59/59/51/49□/81/47/48/71/84/46□/47/135□/75/90/51□/130/122/140□/50/47/71/135/72/84/51/71/50/51□/72/71/75/51/49/91/58/85/69□/77/90/51□ /59/49/47/81/58/81/72/85/72/75/80□/75/90/58/75□/59/49/51/50/72/59/72/75/58/75/72/47/71□/135/49/51/136/48/51/71/50/80□/51/46/75/72/138/58/75/51/46□ /121/135/47/49
+/58□/92/72/91/51/71□/84/48/49/58/75/72/47/71□/58/71/84□/58/91/51/49/58/92/51□/49/51/50/48/49/49/51/71/50/51□/72/71/75/51/49/91/58/85/128□/139 /72/85/85□/81/51□/92/49/51/58/75/51/49□/75/90/58/71□/75/90/51□/48/59/59/51/49□/81/47/48/71/84□/121/47/49□/85/51/46/46□/75/90/58/71□/75 /90/51□/85/47/139/51/49□/81/47/48/71/84/128□/72/46□/129/140/69□/53/46/75/72/138/58/75/51/46□/58/75□/48/59/59/51/49□/81/47/48/71/84/46□/58/49 /51□/71/47/75
+/50/90/51/50/82/51/84□/58/92/58/72/71/46/75□/59/49/47/81/58/81/85/51□/138/58/141/72/138/48/138□/59/49/51/50/72/59/72/75/58/75/72/47/71□/121/78/57/78 /128□/51/46/75/72/138/58/75/51/46□/58/71/84□/138/58/80□/81/51□/90/72/92/90/51/49□/75/90/58/71□/50/48/49/49/51/71/75/85/80□/91/58/85/72/84□ /78/57/78□/91/58/85/48/51/46/69
+/78/85/51/58/46/51□/49/51/135/51/49□/75/47□/86/87/88/88□/88/75/85/58/46□/134/127□/84/47/50/48/138/51/71/75□/135/47/49□/138/47/49/51□/72/71/135 /47/49/138/58/75/72/47/71/69
+/142/97/107/143□/96/145□/146/145/104
+/27/65□/39/17/6/114/26/18/22/6/5
+
+/0/1/2/3□/5/6□/7/6/8
+/9/10/11/12□/14□/10/15/16/17/10/18/12
+/19/20/10/18/18□/12/21/10/18/15□/22/15/16/16/10/17/23
+
+/0/1/2/3/4□/6/7/1/8/4□/9/4/2/2/1/10/11
+/0/1/2/3/4□/6/7/1/8/4□/12/1/13
+/0/1/2/3/4□/6/7/1/8/4□/1/4/2/10/1/8
+/14
+/15
+/16/17/18
+/19/18/20
+/14
+/15
+/21/22/22/17/18
+/23/22/18/20
+/14
+/15
+/21/22/22/17/18
+/23/22/18/20
+
+/0/1/2/3□/5/6□/7/6/8
+/9/10□/11/12/8/1/13/5/14/12/15/5□/6/16□/17/6/14/14/12/13/2/12
+/18/1/5/19/6/15/1/20□/21/2/12/1/15/19/2□/1/15/22□/23/5/14/6/24/8/25/12/13/19/2□/23/22/14/19/15/19/24/5/13/1/5/19/6/15
+/18/1/5/19/6/15/1/20□/26/12/1/5/25/12/13□/10/12/13/27/19/2/12
+/18/1/5/19/6/15/1/20□/26/1/5/12/13□/17/12/15/5/12/13
+/28/29/30/31□/33/34/35/36□/37/38/35/36□/39/40/41/42/43/34/44
+/45/40/46/47/38/48□/45/49/48/40/50/41/51□/52/53□/30/54/55/28/54
+/56/57/38/35/36/40/58/50/35/59/60□ /61/11/10/17/62/63/64/12/24/5/19/6/15/24/65/15/6/1/1/62/66/6/27
+/11/19/24/2/20/1/19/14/12/13
+/67
+/68
+/69/70/70/71/72
+/73/70/72/74
+
+/0/1/2/2□/2/4/5/6/7□/8/9/10□/11/12/5/13/14/15□/16/10□/11/15/17/7/18/12/19□/20
+/21/12/22/6/4/18/12/19□/19/6/14/15/23□/24/15/7/4□/25/26/15/7/4/15/17/10□/27/15/19/19/7/28/5/29/6/19/18/6/10□/30/31/2/32
+/21/6/4/18/4/13/33/15/23□/20/34/35/34/36/37/20/38/10□/21/12/19/39/18/4/13/33/15/23□/40/37/41/35/41/16/41/8/38
+/42/5/15/29/6/4/18/12/19/23□/14/43/44/4/32/32
+/45□/47/48/49/50/51/52/53□/54/55/56/57□/58/59/60/47
+/45/45□/47/48/49/50/51/52/53□/61/55/62/55
+/27/1/63/0/64□/27/65/42/25/63/27/63/64/2/64/63/1/0□/66/65/42/67/30/42/0/25/68□/42/31/64/63/69/2/64/42/31
+/62/70/58/70□/71/48/72/72/73/72/74□/75/70□/58/59/50/76/73/72/74□/71/70□/77/73/72/74□/78/70□/79/59/50/80/81/82/48/83/74□/58/70/84/52/83/76 /59/74□/59/72/85□/75/70□/56/73/86/52/81
+/87/88/89/89/74□/87/59/76/73/48/72/59/86□/90/52/59/76/91/52/50□/55/52/50/92/73/51/52/74□/55/73/86/92/52/50□/55/60/50/73/72/93/74□/58/59/50/81 /86/59/72/85
+/94/95/96/97/98/99/100/101/98/102 □/103□ /94/95/96/104/102/98/105/106/107/108/98/101 □/103□ /109/98/105/110/96/111/96/98/112/102/107/98/101/110
+/27/66□/4/6/113/13/5/6/17
+/27/114/31 /40/113/6/7/15/33□/115/12/18/19/4□/115/17/15/22/18/115/18/4/6/4/18/12/19□/44/17/15/116/13/15/19/22/28□/15/7/4/18/14/6/4/15/7□/117/18/4/26 □/34/118/119□/22/12/19/44/18/33/15/19/22/15□/18/19/4/15/17/29/6/5/7□/120/18/19□ /18/19/22/26/15/7/43/26/12/13/17 /121/8
+/114/13/17/6/4/18/12/19
+/2/29/15/17/6/39/15□/17/15/22/13/17/17/15/19/22/15□/18/19/4/15/17/29/6/5□/120/28/15/6/17/7/121
+/8 /16 /41 /8/118 /16/41 /41/118 /8/118/118 /16/118/118 /41/118/118 /8/118/118/118
+/41/40/14/18/19 /9/35/16/16 /122/123/70/124/124/125/126/70/127/128/129 /41/35/118/9 /122/126/70/127/130/125/131/70/131/132/129 /41/35/133/34 /122/131/70/126/132/125/127/70/126/130/129 /36/35/9/34 /122/131/70/134/123/125/135/70/132/124/129 /37/35/8/34 /122/127/70/131/126/125/135/70/124/126/129 /37/35/36/36 /122/127/70/134/130/125/124/70/123/131/129 /133/35/8/16 /122/135/70/123/130/125/124/70/124/135/129 /133/35/41/16 /122/135/70/127/123/125/134/70/123/130/129 /133/35/34/36 /122/135/70/134/127/125/134/70/124/131/129 /34/35/20/118 /122/124/70/128/124/125/128/132/70/123/129
+/8/118/40/14/18/19 /20/35/20/133 /122/123/70/128/132/125/123/70/127/124/129 /9/35/118/20 /122/123/70/135/132/125/126/70/126/132/129 /9/35/37/16 /122/126/70/123/130/125/131/70/128/131/129 /41/35/8/34 /122/126/70/135/131/125/131/70/127/127/129 /41/35/37/20 /122/131/70/130/128/125/127/70/130/131/129 /36/35/8/118 /122/131/70/131/130/125/127/70/127/131/129 /36/35/9/36 /122/131/70/124/128/125/135/70/132/131/129 /36/35/37/36 /122/127/70/132/131/125/135/70/123/134/129 /37/35/118/34 /122/127/70/130/134/125/135/70/135/134/129 /37/35/20/16 /122/127/70/126/126/125/124/70/132/124/129
+/8/41/40/14/18/19 /16/35/133/16 /122/130/70/131/124/125/123/70/132/135/129 /20/35/20/133 /122/123/70/128/132/125/123/70/127/124/129 /20/35/34/133 /122/123/70/127/126/125/126/70/123/126/129 /9/35/20/133 /122/126/70/132/132/125/126/70/135/135/129 /9/35/133/9 /122/126/70/126/132/125/131/70/130/124/129 /41/35/8/41 /122/126/70/127/127/125/131/70/127/130/129 /41/35/9/9 /122/126/70/134/132/125/131/70/134/126/129 /41/35/36/133 /122/131/70/132/134/125/127/70/130/130/129 /41/35/34/41 /122/131/70/130/124/125/127/70/131/126/129 /36/35/8/20 /122/131/70/126/132/125/127/70/135/127/129
+/20/118/40/14/18/19 /8/35/34/20 /122/128/70/135/135/125/130/70/128/132/129 /16/35/20/20 /122/130/70/128/126/125/130/70/131/126/129 /16/35/133/20 /122/130/70/131/134/125/123/70/132/124/129 /20/35/8/37 /122/130/70/134/132/125/123/70/126/127/129 /20/35/41/34 /122/123/70/130/127/125/123/70/134/128/129 /20/35/133/133 /122/123/70/131/128/125/126/70/130/123/129 /9/35/8/37 /122/123/70/135/131/125/126/70/131/131/129 /9/35/9/16 /122/123/70/134/127/125/126/70/124/126/129 /9/35/37/9 /122/126/70/130/132/125/131/70/130/132/129 /9/35/34/36 /122/126/70/123/135/125/131/70/126/135/129
+/36/118/40/14/18/19 /8/35/16/118 /122/128/70/128/132/125/128/70/123/128/129 /8/35/9/36 /122/128/70/123/126/125/128/70/127/132/129 /8/35/133/8 /122/128/70/127/127/125/128/70/134/124/129 /16/35/118/36 /122/128/70/124/134/125/130/70/130/131/129 /16/35/20/34 /122/130/70/128/135/125/130/70/127/132/129 /16/35/36/20 /122/130/70/123/124/125/130/70/124/127/129 /16/35/133/37 /122/130/70/131/124/125/123/70/128/123/129 /20/35/8/118 /122/130/70/135/124/125/123/70/126/132/129 /20/35/9/118 /122/123/70/132/128/125/123/70/135/123/129 /20/35/36/16 /122/123/70/128/134/125/126/70/132/132/129
+/16/40/26/17 /118/35/37/8/133 /122/132/70/127/131/130/125/132/70/135/134/132/129 /118/35/133/37/16 /122/132/70/135/134/123/125/132/70/134/127/128/129 /8/35/118/133 /122/132/70/134/124/127/125/128/70/130/132/129 /8/35/16/41 /122/128/70/128/123/125/128/70/123/135/129 /8/35/9/36 /122/128/70/123/130/125/128/70/127/128/129 /8/35/36/20 /122/128/70/126/127/125/128/70/135/134/129 /8/35/133/118 /122/128/70/127/132/125/128/70/134/124/129 /8/35/34/36 /122/128/70/135/123/125/130/70/128/135/129 /16/35/8/34 /122/128/70/134/128/125/130/70/126/130/129 /16/35/20/36 /122/130/70/132/126/125/130/70/127/130/129
+/20/40/26/17 /118/35/41/8/34 /122/132/70/126/135/123/125/132/70/131/135/123/129 /118/35/36/20/118 /122/132/70/131/135/126/125/132/70/127/134/131/129 /118/35/37/133/36 /122/132/70/135/128/126/125/132/70/124/127/135/129 /118/35/34/118/36 /122/132/70/124/130/132/125/132/70/134/134/135/129 /8/35/118/36 /122/132/70/134/131/135/125/128/70/128/135/129 /8/35/8/34 /122/128/70/132/127/125/128/70/123/128/129 /8/35/20/8 /122/128/70/128/135/125/128/70/126/126/129 /8/35/9/9 /122/128/70/130/135/125/128/70/131/134/129 /8/35/36/8 /122/128/70/126/132/125/128/70/135/124/129 /8/35/37/9 /122/128/70/131/132/125/128/70/134/123/129
+/36/40/26/17 /118/35/20/16/8 /122/132/70/130/134/130/125/132/70/123/131/127/129 /118/35/20/133/133 /122/132/70/123/131/123/125/132/70/126/123/132/129 /118/35/9/133/20 /122/132/70/126/123/124/125/132/70/131/123/126/129 /118/35/41/41/34 /122/132/70/131/132/127/125/132/70/127/128/124/129 /118/35/36/36/41 /122/132/70/131/134/135/125/132/70/135/123/123/129 /118/35/37/41/118 /122/132/70/127/127/124/125/132/70/124/130/135/129 /118/35/133/9/118 /122/132/70/135/126/128/125/132/70/134/130/127/129 /118/35/34/20/9 /122/132/70/124/128/131/125/128/70/132/123/129 /8/35/118/36 /122/132/70/134/128/123/125/128/70/128/124/129 /8/35/8/37 /122/132/70/134/124/135/125/128/70/123/132/129
+/8/16/40/26/17 /118/35/8/34/9 /122/132/70/128/135/127/125/132/70/130/128/135/129 /118/35/16/20/9 /122/132/70/130/128/123/125/132/70/130/127/128/129 /118/35/16/34/20 /122/132/70/130/127/127/125/132/70/123/130/135/129 /118/35/20/9/16 /122/132/70/123/132/134/125/132/70/123/124/132/129 /118/35/9/8/20 /122/132/70/123/127/124/125/132/70/126/131/135/129 /118/35/9/37/16 /122/132/70/126/128/135/125/132/70/131/130/130/129 /118/35/41/20/36 /122/132/70/126/127/124/125/132/70/131/134/126/129 /118/35/36/118/41 /122/132/70/131/130/128/125/132/70/127/135/128/129 /118/35/37/118/9 /122/132/70/131/134/126/125/132/70/135/124/126/129 /118/35/37/133/37 /122/132/70/127/131/130/125/132/70/124/135/124/129
+/16/9/40/26/17 /118/35/8/8/16 /122/132/70/128/132/123/125/132/70/128/130/123/129 /118/35/8/20/41 /122/132/70/128/130/126/125/132/70/128/126/124/129 /118/35/8/37/118 /122/132/70/128/131/127/125/132/70/128/124/127/129 /118/35/8/34/34 /122/132/70/128/124/130/125/132/70/130/128/135/129 /118/35/16/9/8 /122/132/70/130/128/134/125/132/70/130/127/123/129 /118/35/16/37/36 /122/132/70/130/131/132/125/132/70/123/132/128/129 /118/35/20/8/9 /122/132/70/130/124/123/125/132/70/123/126/128/129 /118/35/20/41/36 /122/132/70/123/128/124/125/132/70/123/124/127/129 /118/35/9/8/36 /122/132/70/123/127/135/125/132/70/126/131/128/129 /118/35/9/36/36 /122/132/70/126/132/124/125/132/70/131/132/131/129
+/16/40/33/6/28 /118/35/118/36/41 /122/132/70/132/131/134/125/132/70/132/135/128/129 /118/35/118/37/133 /122/132/70/132/135/130/125/132/70/132/124/127/129 /118/35/118/34/133 /122/132/70/132/134/132/125/132/70/128/132/124/129 /118/35/8/8/41 /122/132/70/128/132/131/125/132/70/128/130/127/129 /118/35/8/20/133 /122/132/70/128/130/127/125/132/70/128/131/128/129 /118/35/8/41/133 /122/132/70/128/126/123/125/132/70/128/135/130/129 /118/35/8/37/34 /122/132/70/128/127/128/125/132/70/128/134/131/129 /118/35/16/118/8 /122/132/70/128/124/132/125/132/70/130/128/134/129 /118/35/16/20/20 /122/132/70/130/132/135/125/132/70/130/131/126/129 /118/35/16/41/34 /122/132/70/130/130/124/125/132/70/130/124/123/129
+/20/40/33/6/28 /118/35/118/9/41 /122/132/70/132/126/130/125/132/70/132/131/132/129 /118/35/118/41/41 /122/132/70/132/131/132/125/132/70/132/127/132/129 /118/35/118/36/34 /122/132/70/132/127/123/125/132/70/132/135/131/129 /118/35/118/133/118 /122/132/70/132/135/123/125/132/70/132/124/124/129 /118/35/118/34/37 /122/132/70/132/124/124/125/132/70/128/132/131/129 /118/35/8/8/118 /122/132/70/128/132/132/125/132/70/128/130/132/129 /118/35/8/16/9 /122/132/70/128/128/130/125/132/70/128/123/127/129 /118/35/8/9/118 /122/132/70/128/130/131/125/132/70/128/131/130/129 /118/35/8/36/8 /122/132/70/128/126/123/125/132/70/128/135/127/129 /118/35/8/37/34 /122/132/70/128/131/124/125/132/70/128/134/127/129
+/9/40/33/6/28 /118/35/118/20/36 /122/132/70/132/123/123/125/132/70/132/123/134/129 /118/35/118/9/20 /122/132/70/132/123/134/125/132/70/132/126/135/129 /118/35/118/41/9 /122/132/70/132/126/134/125/132/70/132/131/134/129 /118/35/118/36/20 /122/132/70/132/131/124/125/132/70/132/127/134/129 /118/35/118/37/36 /122/132/70/132/127/134/125/132/70/132/124/123/129 /118/35/118/133/36 /122/132/70/132/135/124/125/132/70/132/134/126/129 /118/35/118/34/37 /122/132/70/132/124/124/125/132/70/128/132/127/129 /118/35/8/118/34 /122/132/70/132/134/124/125/132/70/128/128/134/129 /118/35/8/16/36 /122/132/70/128/128/130/125/132/70/128/123/135/129 /118/35/8/20/34 /122/132/70/128/130/123/125/132/70/128/131/130/129
+/37/40/33/6/28 /118/35/118/16/9 /122/132/70/132/130/130/125/132/70/132/130/127/129 /118/35/118/16/133 /122/132/70/132/130/127/125/132/70/132/123/128/129 /118/35/118/20/41 /122/132/70/132/123/123/125/132/70/132/123/124/129 /118/35/118/9/8 /122/132/70/132/123/124/125/132/70/132/126/126/129 /118/35/118/9/34 /122/132/70/132/126/131/125/132/70/132/131/123/129 /118/35/118/41/36 /122/132/70/132/131/128/125/132/70/132/127/132/129 /118/35/118/36/20 /122/132/70/132/131/135/125/132/70/132/127/124/129 /118/35/118/37/118 /122/132/70/132/127/126/125/132/70/132/135/127/129 /118/35/118/133/8 /122/132/70/132/135/123/125/132/70/132/124/124/129 /118/35/118/34/118 /122/132/70/132/124/132/125/132/70/132/134/124/129
+/8/118/40/33/6/28 /118/35/118/8/34 /122/132/70/132/128/135/125/132/70/132/130/132/129 /118/35/118/16/16 /122/132/70/132/130/128/125/132/70/132/130/126/129 /118/35/118/16/37 /122/132/70/132/130/127/125/132/70/132/123/132/129 /118/35/118/20/16 /122/132/70/132/130/134/125/132/70/132/123/126/129 /118/35/118/20/37 /122/132/70/132/123/126/125/132/70/132/126/132/129 /118/35/118/9/16 /122/132/70/132/123/124/125/132/70/132/126/131/129 /118/35/118/9/37 /122/132/70/132/126/123/125/132/70/132/131/132/129 /118/35/118/41/16 /122/132/70/132/126/135/125/132/70/132/131/127/129 /118/35/118/41/34 /122/132/70/132/131/123/125/132/70/132/127/123/129 /118/35/118/36/9 /122/132/70/132/131/124/125/132/70/132/127/134/129
+/16/118/40/33/6/28 /118/35/118/8/16 /122/132/70/132/128/130/125/132/70/132/128/123/129 /118/35/118/8/41 /122/132/70/132/128/126/125/132/70/132/128/127/129 /118/35/118/8/133 /122/132/70/132/128/135/125/132/70/132/128/134/129 /118/35/118/16/118 /122/132/70/132/128/134/125/132/70/132/130/130/129 /118/35/118/16/20 /122/132/70/132/130/130/125/132/70/132/130/131/129 /118/35/118/16/36 /122/132/70/132/130/126/125/132/70/132/130/124/129 /118/35/118/16/133 /122/132/70/132/130/127/125/132/70/132/123/132/129 /118/35/118/20/8 /122/132/70/132/130/124/125/132/70/132/123/123/129 /118/35/118/20/9 /122/132/70/132/123/128/125/132/70/132/123/135/129 /118/35/118/20/37 /122/132/70/132/123/126/125/132/70/132/126/132/129
+/20/118/40/33/6/28 /118/35/118/8/118 /122/132/70/132/128/132/125/132/70/132/128/128/129 /118/35/118/8/16 /122/132/70/132/128/128/125/132/70/132/128/123/129 /118/35/118/8/9 /122/132/70/132/128/123/125/132/70/132/128/131/129 /118/35/118/8/36 /122/132/70/132/128/131/125/132/70/132/128/135/129 /118/35/118/8/133 /122/132/70/132/128/135/125/132/70/132/128/134/129 /118/35/118/16/118 /122/132/70/132/128/124/125/132/70/132/130/128/129 /118/35/118/16/8 /122/132/70/132/130/132/125/132/70/132/130/123/129 /118/35/118/16/20 /122/132/70/132/130/128/125/132/70/132/130/126/129 /118/35/118/16/41 /122/132/70/132/130/123/125/132/70/132/130/135/129 /118/35/118/16/37 /122/132/70/132/130/126/125/132/70/132/130/124/129
+/9/41/40/33/6/28 /118/35/118/118/34 /122/132/70/132/132/124/125/132/70/132/132/134/129 /118/35/118/8/118 /122/132/70/132/128/132/125/132/70/132/128/128/129 /118/35/118/8/16 /122/132/70/132/128/128/125/132/70/132/128/130/129 /118/35/118/8/20 /122/132/70/132/128/130/125/132/70/132/128/126/129 /118/35/118/8/41 /122/132/70/132/128/126/125/132/70/132/128/131/129 /118/35/118/8/36 /122/132/70/132/128/131/125/132/70/132/128/135/129 /118/35/118/8/37 /122/132/70/132/128/127/125/132/70/132/128/124/129 /118/35/118/8/133 /122/132/70/132/128/135/125/132/70/132/128/134/129 /118/35/118/8/34 /122/132/70/132/128/124/125/132/70/132/130/132/129 /118/35/118/16/118 /122/132/70/132/128/134/125/132/70/132/130/128/129
+/36/118/40/33/6/28 /118/35/118/118/133 /122/132/70/132/132/135/125/132/70/132/132/124/129 /118/35/118/118/34 /122/132/70/132/132/134/125/132/70/132/128/132/129 /118/35/118/8/118 /122/132/70/132/128/132/125/132/70/132/128/128/129 /118/35/118/8/8 /122/132/70/132/128/128/125/132/70/132/128/130/129 /118/35/118/8/20 /122/132/70/132/128/130/125/132/70/132/128/123/129 /118/35/118/8/9 /122/132/70/132/128/123/125/132/70/132/128/126/129 /118/35/118/8/9 /122/132/70/132/128/126/125/132/70/132/128/131/129 /118/35/118/8/41 /122/132/70/132/128/126/125/132/70/132/128/127/129 /118/35/118/8/36 /122/132/70/132/128/131/125/132/70/132/128/135/129 /118/35/118/8/37 /122/132/70/132/128/127/125/132/70/132/128/124/129
+/128□/79/50/52/51/73/60/73/76/59/76/73/48/72□/136/50/52/137/49/52/72/51/81□/122/79/138/129□/52/47/76/73/139/59/76/52/47□/73/72□/76/91/73/47□/76/59/82 /86/52□/59/50/52□/82/59/47/52/85□/48/72□/136/50/52/137/49/52/72/51/81□/59/72/59/86/81/47/73/47□/48/136□ /60/59/50/76/73/59/86□/85/49/50/59/76/73/48/72□/47/52/50/73/52/47□/122/79/75/55/129 /70
+/87/49/139/82/52/50/47□/73/72□/60/59/50/52/72/76/91/52/47/73/47□/59/50/52□/79/138□/52/47/76/73/139/59/76/52/47□/59/76□/86/48/140/52/50□/59/72 /85□/49/60/60/52/50□/82/48/49/72/85/47□/48/136□/76/91/52□/134/132/141□/51/48/72/136/73/85/52/72/51/52□/73/72/76/52/50/92/59/86/70□/78/91/52□ /60/50/48/82/59/82/73/86/73/76/81□/76/91/59/76□/60/50/52/51/73/60/73/76/59/76/73/48/72□/136/50/52/137/49/52/72/51/81□/52/47/76/73/139/59/76/52/47□ /122/136/48/50
+/59□/93/73/92/52/72□/85/49/50/59/76/73/48/72□/59/72/85□/59/92/52/50/59/93/52□/50/52/51/49/50/50/52/72/51/52□/73/72/76/52/50/92/59/86/129□/140 /73/86/86□/82/52□/93/50/52/59/76/52/50□/76/91/59/72□/76/91/52□/49/60/60/52/50□/82/48/49/72/85□/122/48/50□/86/52/47/47□/76/91/59/72□/76 /91/52□/86/48/140/52/50□/82/48/49/72/85/129□/73/47□/131/141/70□/54/47/76/73/139/59/76/52/47□/59/76□/49/60/60/52/50□/82/48/49/72/85/47□/59/50 /52□/72/48/76
+/51/91/52/51/83/52/85□/59/93/59/73/72/47/76□/60/50/48/82/59/82/86/52□/139/59/142/73/139/49/139□/60/50/52/51/73/60/73/76/59/76/73/48/72□/122/79/58/79 /129□/52/47/76/73/139/59/76/52/47□/59/72/85□/139/59/81□/82/52□/91/73/93/91/52/50□/76/91/59/72□/51/49/50/50/52/72/76/86/81□/92/59/86/73/85□ /79/58/79□/92/59/86/49/52/47/70
+/79/86/52/59/47/52□/50/52/136/52/50□/76/48□/87/88/89/89□/89/76/86/59/47□/128/126□/85/48/51/49/139/52/72/76□/136/48/50□/139/48/50/52□/73/72/136 /48/50/139/59/76/73/48/72/70
+/143/98/108/144□/97/146□/147/146/105
+/27/66□/39/17/6/115/26/18/22/6/5
+
+ 
+APPENDIX H 
+Plan Preparer Experience 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+  
+
+
+
+SUMMARY OF TRAINING AND EXPERIENCE IN EROSION AND SEDIMENTATION 
+CONTROL AND PCSM DESIGN METHODS AND TECHNIQUES 
+ 
+ 
+NAME OF PLAN PREPARER:  JOSHUA B. WEIDLER P.E.                      
+FORMAL EDUCATION: 
+Name of College or Technical Institute: MESSIAH UNIVERSITY           Curriculum or 
+program: ENGINEERING                              Dates of Attendance:
+ From  1998 to  2002  
+Degree received:  BACHELOR OF SCIENCE IN ENGINEERING  
+OTHER TRAINING: 
+Name of training: CHAPTER 102 BMP WORKSHOP  
+Presented by:  YORK COUNTY CONSERVATION DISTRICT   
+ 
+ 
+EMPLOYMENT HISTORY: 
+ 
+Current Employer: BL Companies  
+Telephone:  (717) 943-1683  
+ 
+ 
+RECENT EROSION AND SEDIMENTATION CONTROL AND PCSM PLANS PREPARED: 
+ 
+Name of Project: 
+Type: 
+County: 
+Municipality: 
+NPDES Permit #: 
+Approving Agcy: 
+ 
+ 
+ 
+Name of Project: 
+Type: 
+County: 
+Municipality: 
+NPDES Permit #: 
+Approving Agcy: 
+PHILAPORT-AUTOPORT 
+INDUSTRIAL  
+PHILADELPHIA 
+CITY OF PHILADELPHIA 
+PAG-02-0021-07-005 
+PENNSYLVANIA 
+DEPT. OF ENV. 
+PROTECTION  
+ 
+PA TURNPIKE BR. REPL. 
+TRANSPORTATION  
+CUMBERLAND 
+MIDDLESEX 
+PAG-02-0022-12-037 
+PA DEP / CUMBERLAND 
+CTY.CONS. DISTRICT. 
+LIBERTY AT MIDDLESEX 
+COMMERCIAL INDUSTRIAL 
+CUMBERLAND 
+MIDDLESEX TOWNSHIP 
+PAC210009 
+PA DEP / CUMBERLAND 
+COUNTY CONSERVATION 
+DISTRICT 
+ 
+CARROLL VALLEY BOR. BLDG 
+MUNICIPAL 
+ADAMS 
+CARROLL VALLEY BOR. 
+PAC220033 
+ADAMS COUNTY 
+CONSERVATION DISTRICT 

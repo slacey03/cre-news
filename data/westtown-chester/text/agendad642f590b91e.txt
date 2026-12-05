@@ -1,0 +1,5105 @@
+ 
+ 
+ 
+July 23, 2026 
+TPD# SPOT.00019 
+ 
+Info@TPDinc.com 
+Spotless Car Wash 
+Transportation Impact Assessment 
+Westtown Township, Chester County, PA 
+ 
+For Submission To: 
+Westtown Township 
+ 
+ 
+ 
+Moving  Forward  Together ® 
+
+ 
+ 
+    
+ 
+ 
+SPOTLESS CAR WASH – 1535 WEST CHESTER PIKE 
+TRANSPORTATION IMPACT ASSESSMENT 
+FOR SUBMISSION TO : 
+Westtown Township, Chester County, PA 
+ 
+ 
+Prepared For: 
+Spotless Brands 
+ 
+July 23, 2026 
+TPD #SPOT.00019 
+ 
+ 
+ 
+ 
+ 
+ 
+Prepared By: 
+TPD 
+1025 Andrew Drive, Suite 110 
+West Chester, Pennsylvania 19380 
+ 
+Phone:  (610) 326-3100 
+Fax:  (610) 326-9410 
+E-mail:  TPD@TPDinc.com 
+Website:  www.TPDinc.com  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Guido W. DiMartino, P.E. 
+Regional Leader – Transportation Planning 
+   Pennsylvania License Number PE073863  
+ 
+ 
+Guido W. DiMartino, P.E. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Guido W. DiMartino, P.E. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Guido W. DiMartino, P.E.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+TABLE OF CONTENTS 
+EXECUTIVE SUMMARY ................................................................................................................................................................ I 
+INTRODUCTION ............................................................................................................................................................................ 1 
+EXISTING TRAFFIC CONDITIONS ........................................................................................................................................... 2 
+BASE (NO-BUILD) CONDITIONS ............................................................................................................................................ 2 
+SCHEDULED ROADWAY IMPROVEMENTS ....................................................................................................................... 3 
+PROPOSED SITE ACCESS ........................................................................................................................................................... 3 
+TRIP GENERATION ....................................................................................................................................................................... 3 
+TRIP DISTRIBUTION ..................................................................................................................................................................... 5 
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES ................................................................................................ 6 
+DRIVEWAY CLASSIFICATION ................................................................................................................................................... 6 
+LEVELS OF SERVICE FOR AN INTERSECTION................................................................................................................... 7 
+CAPACITY ANALYSIS METHODOLOGY .............................................................................................................................. 7 
+LEVELS OF SERVICE AND QUEUES IN THE STUDY AREA ........................................................................................... 8 
+95 TH  PERCENTILE QUEUE ANALYSIS .................................................................................................................................... 9 
+AUXILIARY TURN LANE ANALYSIS .................................................................................................................................... 11 
+RECOMMENDATIONS & CONCLUSIONS ...................................................................................................................... 12 
+ 
+FIGURES 1 – 8  
+  
+TECHNICAL APPENDICES   
+Appendix A: Study Area Photographs 
+Appendix B: Manual Traffic Counts 
+Appendix C: Volume Development Worksheets 
+Appendix D: Capacity Analyses 
+Appendix E: HCM Queue Analysis 
+Appendix F: Auxiliary Turn Lane Warrant Analyses 
+  
+  
+
+   
+ 
+ 
+ 
+Page I 
+ 
+www.TPDinc.com 
+EXECUTIVE SUMMARY 
+The purpose of this traffic impact assessment (TIA) is to examine the potential traffic impact associated with 
+the proposed Spotless Car Wash development on the roadway network in Westtown Township, Chester 
+County, PA.  Based on this evaluation, the following conclusions were reached: 
+1.  The study area intersections included in this TIA are as follows: 
+» West Chester Pike (SR 0003) and Western Right-In/Right-Out Site Driveway; 
+» West Chester Pike (SR 0003) and Eastern Right-In/Right-Out Site Driveway; 
+» N. Chester Road (SR 0352) and Site Driveway. 
+2.  The project site is located at 1535 West Chester Pike (SR 0003), on the northwest corner of the 
+intersection of West Chester Pike (SR 0003) and N. Chester Road (SR 0352).  
+3.  The subject site consisted of a former ±11,200 square-foot (s.f.) Rite Aid with a drive-through.   
+4.  The development proposal consists of using the existing building to provide an automated car wash.  
+The car wash will have a wet tunnel and 2 drying/detailing tunnels.  Vacuum stalls (9 stalls) are proposed 
+and 11 parking spaces are proposed.   
+5.  Access to the proposed site is provided via three (3) existing driveways: two (2) right-in/right-out 
+driveways to West Chester Pike (SR 0003) and one full access driveway to N. Chester Road (SR 0352). 
+» An HOP (Permit #06083298) was obtained for the site and three (3) related existing driveways in 
+2013.  With the proposed redevelopment of the site, the western right-in/right-out driveway to 
+West Chester Pike (SR 0003) will be closed. 
+6.  The proposed development is expected to generate 42 new vehicle trips during the weekday P.M. 
+peak hour and 76 new vehicle-trips during the Saturday midday peak hour.  
+7.  The proposed car wash is anticipated to generate less traffic than the former Rite Aid use during a 
+typical weekday and during the weekday P.M. peak hour.  During the Saturday midday peak hours, 
+the proposed car wash is anticipated to generate approximately 15 more new trips than the Rite Aid 
+use, or approximately 1 additional new trip every 4 minutes during the Saturday peak hour. 
+8.  Based on queue data from other similar car wash facilities and the proposed site layout, the car wash 
+stacking area can accommodate the peak queue on-site.    
+9.  Under the future projected conditions with the development of the proposed site, the study area 
+intersections will comply with the requirements outlined in PennDOT’s TIS Guidelines during the 
+weekday P.M. and Saturday midday peak hours. 
+10.  Levels of Service (LOS) for the study area intersections have been summarized in matrix form.  Table 
+I details the overall intersection LOS for each study area intersection.   
+
+   
+ 
+ 
+ 
+Page II  
+ 
+www.TPDinc.com 
+TABLE I 
+OVERALL INTERSECTION LEVEL OF SERVICE SUMMARY 
+Intersection 
+Weekday P.M. Peak Hour Saturday Midday Peak Hour Meets LOS 
+Requirements?  Existing Base Projected  Existing Base Projected  
+West Chester Pike (SR 0003) 
+& Western Right-In/Right-
+Out Site Driveway 
+A (0.0) A (0.0) -- A (0.0) A (0.0) -- Yes 
+West Chester Pike (SR 0003) 
+& Eastern Right-In/Right-Out 
+Site Driveway 
+A (0.1) A (0.1) A (0.3) A (0.1) A (0.1) A (0.4) Yes 
+N. Chester Road (SR 0352)  
+& Site Driveway A (1.7) A (1.7) A (2.1) A (0.9) A (0.9) A (1.7) Yes 
+ 
+11.  TPD recommends the following in conjunction with the proposed development: 
+West Chester Pike (SR 0003) & Western Right-In/Right-Out Driveway 
+» Close/remove the existing western driveway to West Chester Pike. 
+West Chester Pike (SR 0003) & Eastern Right-In/Right-Out Driveway 
+» The existing eastern driveway to West Chester Pike will remain classified as low-volume. 
+» Maintain the existing driveway layout. 
+N. Chester Road (SR 0352) & Full Access Driveway 
+» The existing driveway to N. Chester Road will remain classified as low-volume. 
+» Maintain the existing driveway layout. 
+
+ 
+ 
+Page 1 www.TPDinc.com 
+INTRODUCTION  
+Traffic Planning and Design, Inc. (TPD) has completed a Transportation Impact Assessment (TIA) for the 
+proposed Spotless Car Wash Development in Westtown Township, Chester County, Pennsylvania.  The 
+project site is located at 1535 West Chester Pike (SR 0003), which is on the northwest corner of the 
+intersection of West Chester Pike (SR 0003) and N. Chester Road (SR 0352). as shown in Figure 1 .  The 
+development proposal consists of a former 11,200 square foot (s.f.) Rite Aid being converted to a Car Wash 
+and will have one wash tunnel and two tunnels for drying/detailing, as shown in Figure 2 . 
+ 
+This report has been prepared in accordance with PennDOT’s Policies and Procedures for Transportation 
+Impact Studies , found in PennDOT’s Publication 282, Appendix A, dated June 2025.  The scope of this project 
+was coordinated with Albert Federico Consulting, Inc., the Township Traffic Engineer.   
+ 
+Site Access Location 
+The site is currently served by three (3) existing driveways: two (2) right-in/right-out driveways to West 
+Chester Pike (SR 0003) and a full access driveway to N. Chester Road (SR 0352). With the proposed 
+redevelopment of the site, the western right-in/right-out driveway to West Chester Pike (SR 0003) will be 
+closed.  
+ 
+An HOP (Permit #06083298) was obtained for the site and three (3) related driveways in 2013.  All three (3) 
+driveways were permitted as low volume driveways, and the two (2) remaining driveways will remain 
+classified as low volume with the proposed application.  
+ 
+Existing Roadway Network 
+A field review of the existing roadway system in the study area was conducted.  The existing roadway 
+characteristics within the study area are summarized in Table 1.  Photographs of the study area intersections 
+are included in Appendix A.  The existing lane configuration is shown in Figure 3. 
+TABLE 1 
+ROADWAY CHARACTERISTICS WITHIN STUDY AREA 
+Roadway Ownership 
+Functional 
+Classification/ 
+Roadway Type 
+Predominant 
+Directional 
+Orientation 
+Average 
+Daily 
+Traffic 1 
+Posted 
+Speed 
+Limit 
+West Chester Pike State (SR 0003) Principal Arterial East-West 26,995 45 mph 
+N. Chester Road State (SR 0352) Minor Arterial North-South 12,878 45 mph 
+1Obtained from the PennDOT TIRe database (accessed June 2026) 
+ 
+Bicycle and Pedestrian Facilities  
+Based on observations during field visits at the study area intersections, paved shoulders and travel lanes 
+currently accommodate pedestrian and bicycle traffic in the vicinity of the proposed development. 
+Sidewalks are not present in the study area. 
+Crash Data Investigation 
+Crash data were obtained from PennDOT for the study area intersections.  PennDOT defines a reportable 
+
+ 
+ 
+Page 2 www.TPDinc.com 
+crash as follows, “A reportable (crash) is one in which an injury or fatality occurs or if at least one of the 
+vehicles involved requires towing from the scene.”  Reportable crashes were tabulated for the five-year time 
+period beginning 01/01/2021 and ending 12/31/2025.  For a given intersection, PennDOT considers a crash 
+occurrence of 5 reportable, correctable crashes over a continuous twelve-month period during the past five 
+years to be a threshold value, above which the intersection design should be reviewed to examine if 
+corrective measures can be taken to enhance safety.  The number of reportable crashes at the study area 
+intersections is shown in Table 2. 
+TABLE 2 
+PENNDOT REPORTABLE CRASH DATA 
+Study Area Intersection 
+Number of Reportable Crashes 
+2021 2022 2023 2024 2025 
+West Chester Pike (SR 0003) & Western 
+Right-In/Right-Out Driveway 0 0 0 0 1 
+West Chester Pike (SR 0003) & Eastern 
+Right-In/Right-Out Driveway 0 0 0 0 2 
+N. Chester Road (SR 0352) 
+& Site Driveway 2 0 1 0 1 
+ 
+Based on a review of the crash data, there were no continuous twelve-month periods during the past five 
+years where 5 or more crashes occurred that were deemed correctable.  
+EXISTING TRAFFIC CONDITIONS 
+Traffic counts were conducted on 15-minute intervals during the weekday evening (4:00 to 6:00 P.M.) and 
+Saturday midday (11:00 A.M. to 1:00 P.M.) peak periods. Peak hours and count dates for the study area 
+intersections are identified in Table 3. 
+TABLE 3 
+TRAFFIC COUNT INFORMATION 
+Intersection Date of Traffic Counts Time  Period Intersection  Peak Hour 1 
+West Chester Pike (SR 0003) & 
+Western RI/RO Driveway 
+Tuesday, June 2, 2026 Weekday P.M. 4:45 to 5:45 P.M. 
+Saturday, May 30, 2026 Saturday Midday 11:15 A.M. to 12:15 P.M. 
+West Chester Pike (SR 0003) & 
+Eastern RI/RO Driveway 
+Tuesday, June 2, 2026 Weekday P.M. 4:45 to 5:45 P.M. 
+Saturday, May 30, 2026 Saturday Midday 11:00 A.M. to 12:00 P.M. 
+N. Chester Road (SR 0352) & 
+Site Driveway 
+Tuesday, June 2, 2026 Weekday P.M. 4:30 to 5:30 P.M. 
+Saturday, May 30, 2026 Saturday Midday 11:15 A.M. to 12:15 P.M. 
+1Peak Hour consists of the four consecutive 15-minute intervals where the highest traffic volumes occur. 
+ 
+Existing condition traffic volumes for the weekday P.M. and Saturday midday peak hours are illustrated in 
+Figure 4.  Traffic count data sheets are provided in Appendix B.  
+BASE (NO-BUILD) CONDITIONS 
+A background growth factor for the roadways in the study area was developed based on growth factors for 
+August 2025 to July 2026 obtained from the PennDOT Bureau of Planning and Research (BPR).  The PennDOT 
+
+ 
+ 
+Page 3 www.TPDinc.com 
+BPR suggests using a background growth trend factor of 0.40% per year in Chester County for urban non-
+interstate roadways. As such, the 0.40% background growth was applied to the existing conditions for the 2028 
+build-out year.  Base condition volumes for the weekday P.M. and Saturday midday peak hours are illustrated 
+in Figure 5 for the 2028 design year conditions.   
+ 
+SCHEDULED ROADWAY IMPROVEMENTS 
+Based on a review of the Pennsylvania Transportation Improvement Program (TIP), there are no 
+programmed roadway improvements in the vicinity of the proposed site. 
+PROPOSED SITE ACCESS 
+The site is currently served by three (3) existing driveways: two (2) right-in/right-out (RIRO) driveways to 
+West Chester Pike (SR 0003) and a full access driveway to N. Chester Road (SR 0352).  With the proposed 
+redevelopment of the site, the western right-in/right-out driveway to West Chester Pike (SR 0003) will be 
+closed.  
+TRIP GENERATION  
+ITE Trip Generation Data 
+The trip generation rates for the proposed car wash were obtained from the Trip Generation Manual , Twelfth 
+Edition, 2025, an Institute of Transportation Engineers (ITE) Informational Report. For the proposed 
+development, Land Use Code (LUC) 948 (Automated Car Wash) from Trip Generation  was used to calculate 
+the number of vehicular trips the development will generate during the following time periods: (1) average 
+weekday; (2) weekday P.M. peak hour; and (3) Saturday midday peak hour.  Table 4 shows the ITE trip 
+generation data for the analyzed time periods. 
+ 
+TABLE 4 
+ITE TRIP GENERATION DATA  
+Time Period Trip Rate X 
+Total Trips 
+Total Enter% Enter Exit 
+ITE Data (ITE LUC 948 – Automated Car Wash) 
+Average Weekday T = 253.51*( X) 
+11.2  
+2839 50% 1420 1419 
+Weekday PM Peak Hour T = 24.40*( X) 273 49% 134 139 
+Saturday Peak Hour T = 32.10*( X) 360 50% 180 180 
+T = number of site-generated vehicular trips 
+X = Independent Variable (1,000 square feet) 
+ 
+User Specific Trip Generation Data 
+As noted above, ITE provides trip generation data related to a Car Wash (Land Use #948).  The  square 
+footage can be used to determine the trip generation per the ITE data.  The sizes range from approximately 
+1,800 to 6,200 s.f., with the average size being 2,000 s.f. during the weekday P.M. peak hour and 4,000 
+s.f. during the Saturday midday peak hour.  ITE recommends using caution if extrapolating the ITE data 
+beyond the size ranges, and recommends collecting local data to establish a local trip generation rate.   In 
+addition, Appendix A - Policies and Procedures for Transportation Impact Studies Related to Highway 
+Occupancy Permits of PennDOT Publication 282, dated June 2025, also provides the same 
+
+ 
+ 
+Page 4 www.TPDinc.com 
+recommendation to collect local data when the building size does not fall within the range of data.  As 
+such, since the proposed 11,200 s.f. Car Wash is larger than those collected by ITE, user specific data was 
+compiled.  TPD collected trip generation data at four (4) existing Flagship Car Wash sites in Maryland and 
+Virginia.  Table 5 summarizes the trip generation data of each site and calculates an average trip 
+generation rate per building size.  This data below and methodology has previously been reviewed and 
+accepted by PennDOT and other municipalities to be used for Spotless car wash applications. 
+ 
+TABLE 5 
+FLAGSHIP CAR WASH TRIP GENERATION 
+Site ID Location Size (ksf) 
+Weekday Commuter Peak Hour  
+(between 4-6 PM) 
+Saturday Midday Peak Hour  
+(between 11 AM-  2 PM) 
+Total Trips Rate per ksf Total Trips Rate per ksf 
+A Bowie, MD 12.871 88 6.84 143 11.11 
+B Waldorf, MD 15.842 128 8.08 238 15.02 
+C Gainesville, VA 11.255 88 7.82 158 14.04 
+D Herndon, VA 10.992 73 6.64 146 13.28 
+Total 50.96 377 7.40 685 13.44 
+ 
+Pass-By Trips 
+According to the Trip Generation Manual , typically for retail or service establishments, not all of the trips 
+generated by the proposed development will be new to the surrounding area.  A distinction was made 
+between “new” trips, which are trips made to/from the study area for the express purpose of visiting the 
+site, and “pass-by” trips, which are trips made to the site by traffic passing the car wash on the adjacent 
+roadways en route to another destination.  The pass-by trips do not add any additional traffic to the 
+surrounding intersections but will result in shifts in turning movement at the site driveway intersections.     
+ 
+Car Wash facilities are membership-heavy uses and attract customers in relatively close proximity to the 
+facility.  With members’ knowledge of not only the traffic patterns in the area but also of the specific traffic 
+surges during particular times of day, it is anticipated that pass-by traffic would constitute a majority of 
+trips during those time periods.  Typically, members using the facility during the roadway peak hours would 
+do so while commuting or while traveling to/from commercial facilities along the corridor and in the region.   
+ 
+It is anticipated that new trips to the car wash will be more prevalent during off-peak hours.  TPD has 
+reviewed and prepared various studies for car wash facilities during which the consensus is to utilize a pass-
+by rate of 50%.  The justification is that this land use operates similarly to other car-related service land uses 
+such as ITE LUC 944 (Gasoline/Service Station) and ITE LUC 945 (Convenience Store/Gas Station), which 
+have higher pass-by rates.  
+ 
+The user specific trip generation rates were used to generate the trips for the proposed site, as shown below 
+in Table 6.   
+
+ 
+ 
+Page 5 www.TPDinc.com 
+TABLE 6 
+TRIP GENERATION SUMMARY 
+Time Period 
+Total Trips Pass-By Trips New Trips 
+Total Enter Exit Total Enter Exit Total Enter Exit 
+Weekday (24-hour period) 829 414 415 -- -- -- 829 414 415 
+Weekday PM Peak Hour 83 42 41 41 21 20 42 21 21 
+Saturday Peak Hour 151 76 75 75 38 37 76 38 38 
+ 
+As shown in Table 6, the proposed site is anticipated to generate 42 new vehicular trips during the weekday 
+P.M. peak hour, and 76  new vehicular trips during the Saturday midday peak hour.   
+Trip Generation Comparison to Former Use & Permitted Uses 
+As previously indicated, the subject site was formerly occupied by a Rite Aid (11,200 s.f.) that generated 
+traffic to the surrounding roadway network.  For purposes of the comparison, ITE data for Land Use Code 
+881 (Pharmacy/Drugstore with Drive-Through) were utilized for the former use and the above summarized 
+ITE car wash data were utilized for the proposed use.  A trip generation comparison between the former 
+Rite Aid use and proposed car wash use is shown in Table 7. 
+ 
+TABLE 7 – TRIP GENERATION COMPARISON 
+Time Period Scenario 
+Trips 
+New Pass-By Total 
+Weekday  
+(24-hour period) 
+Proposed Car Wash 1 -- -- 829 
+Former Rite Aid 2 -- -- 1196 
+Difference  -- -- -367 
+Weekday PM Peak 
+Hour 
+Proposed Car Wash 1 42 41 83 
+Former Rite Aid 2 59 56 115 
+Difference -17 -15 -32 
+Saturday Peak Hour 
+Proposed Car Wash 1 76 75 151 
+Former Rite Aid 2 61 39 100 
+Difference +15 +36 +51 
+1 Based on Table 6 data 
+2 ITE LUC 881 (Pharmacy/Drugstore with Drive-Through) based on ITE 12 th  Edition.  49% PM pass-by and 39% Saturday pass-by. 
+ 
+As shown in Table 7 , the proposed car wash is anticipated to generate less traffic than the former Rite Aid 
+use during a typical weekday and during the weekday P.M. peak hour.  During the Saturday midday peak 
+hours, the proposed car wash is anticipated to generate approximately 15 more new trips than the Rite Aid 
+use, or approximately 1 additional new trip every 4 minutes during the Saturday peak hour. 
+ 
+TRIP DISTRIBUTION 
+The distribution of trips generated by the proposed development was based on the local road network, the 
+existing traffic patterns, the proposed use of the site, and the site driveway locations. The new trips for the 
+proposed development were distributed to the local roadway network based on the percentages shown in 
+
+ 
+ 
+Page 6 www.TPDinc.com 
+Table 8.  The pass-by trips for the proposed development were distributed to the local road network based 
+on the existing traffic volumes passing the proposed site driveway. 
+TABLE 8 
+TRIP DISTRIBUTION PERCENTAGES – NEW TRIPS 
+Direction - To/From Assignment Distribution Percentage 
+East 
+via West Chester Pike (SR 0003) 
+40% 
+West 40% 
+North via N. Chester Road (SR 0352) 20% 
+ 
+Pass-by trips were established based on the existing traffic patterns in the vicinity of the site and the location 
+and configuration of the site driveway.  The percentages used for the distribution of pass-by trips to the 
+project site are shown below in Table 9. 
+TABLE 9 
+TRIP DISTRIBUTION PERCENTAGES – PASS-BY TRIPS 
+Direction 
+Pass-by Trip Distribution Percentages 
+Weekday P.M.  Saturday Midday  
+Westbound via West Chester Pike 48% 53% 
+Northbound via N. Chester Road 23% 26% 
+Southbound via N. Chester Road 29% 21% 
+ 
+The assignment of site-generated trips for the proposed development during the weekday P.M. and 
+Saturday midday peak hours are shown in Figure 6.  The redistribution of existing trips associated with the 
+closure of the western right-in/right-out driveway to West Chester Pike (SR 0003) are shown in Figure 7 . 
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES 
+The site-generated trips for the proposed development and redistribution for the driveway closure were added 
+to the base condition traffic volumes to develop the future projected (build) condition traffic volumes.  The 
+future projected condition traffic volumes for the weekday P.M. and Saturday midday peak hours are shown in 
+Figure 8.  Traffic volume development worksheets are contained in Appendix C. 
+DRIVEWAY CLASSIFICATION 
+Driveways intersecting state roads are classified in the Pennsylvania Code, Title 67, Chapter 441.  Low volume 
+driveways are used by 25 to 750 vehicles per day.  A medium volume driveway is used by 750 to 1500 
+vehicles per day.  High volume driveways are used by more than 1500 vehicles per day.  Based on the 
+anticipated site trip generation and the assignment of site traffic, the classification of the site driveway 
+intersecting state roads is listed in Table 10. 
+
+ 
+ 
+Page 7 www.TPDinc.com 
+TABLE 10 
+DRIVEWAY CLASSIFICATION 
+State Road Driveway Weekday Trips Weekday Vehicles Existing Driveway Classification Proposed Driveway Classification 
+SR 0003 West Chester Pike Western Dwy -- -- Low Volume -- 
+SR 0003 West Chester Pike Eastern Dwy 378 189 Low Volume Low Volume 
+SR 0352 N. Chester Road Dwy 451 226 Low Volume Low Volume 
+Note: A “trip” equals an entering or an exiting vehicle.  Therefore, weekday vehicles = weekday trips/2. 
+LEVELS OF SERVICE FOR AN INTERSECTION 
+For analysis of intersections, level of service is defined in terms of delay, which is a measure of driver discomfort 
+and frustration, fuel consumption, and lost travel time.  LOS criteria are stated in terms of control delay per 
+vehicle for a one-hour analysis period.  Control delay includes initial deceleration delay, queue move-up time, 
+stopped delay, and final acceleration delay.  The criteria are shown in Table 11.  Delay, as it relates to level of 
+service, is a complex measure and is dependent upon a number of variables.  For signalized intersections, these 
+variables include the quality of vehicle progression, the cycle length, the green time ratio, and the 
+volume/capacity ratio for the lane group in question.  For unsignalized intersections, delay is related to the 
+availability of gaps in the flow of traffic on the major street and the driver’s discretion in selecting an appropriate 
+gap for a particular movement from the minor street (straight across, left or right turn). 
+TABLE 11 
+LEVEL OF SERVICE CRITERIA 
+UNSIGNALIZED AND SIGNALIZED INTERSECTIONS 1 
+Level of Service 
+Control Delay Per Vehicle (Seconds) 
+Signalized Unsignalized 
+A < 10 < 10 
+B > 10 and < 20 > 10 and < 15 
+C > 20 and < 35 > 15 and < 25 
+D > 35 and < 55 > 25 and < 35 
+E > 55 and < 80 > 35 and < 50 
+F > 80 or v/c > 1.0 > 50 or v/c > 1.0 
+1 Obtained from the Transportation Research Board’s Highway Capacity Manual 7th  Edition 
+ 
+CAPACITY ANALYSIS METHODOLOGY 
+Capacity analyses were conducted for the weekday P.M. and Saturday midday peak hours at the study area 
+intersections.  These analyses were conducted according to the methodologies contained in the  Highway 
+Capacity Manual 7th  Edition (HCM) using  Synchro 12 software, a Trafficware product.   
+The following conditions were analyzed, as applicable: 
+» Existing conditions 
+» 2028 Base Conditions (Build-out year without development) 
+» 2028 Projected conditions (Build-out year with development) 
+It should be noted that based on methodologies contained in Chapter 10 of PennDOT’s Publication 46, TPD 
+adjusted the following HCM default values in the Synchro 12 capacity analysis.  These adjustments were 
+
+ 
+ 
+Page 8 www.TPDinc.com 
+made at the signalized intersections within the study area for all time periods based on the study area 
+location being classified as Suburban:  
+» Base saturation flow rates for signalized intersections.  The saturation flow rate was changed from 
+the default value of 1900 to 1800 based on Exhibit 10-9. 
+» Start-up lost time and extension of effective green time for signalized intersections.  The startup 
+lost time was changed from the default value of 2.0 seconds to 2.5 seconds.  Based on the total 
+clearance time (yellow plus all-red time) being greater than 5 seconds, the extension of green time 
+was changed from the default value of 2 seconds to 3.5 seconds.  These adjusted values were based 
+on Exhibit 10-10.    
+The capacity analysis worksheets are included in Appendix D.   
+PennDOT’s Transportation Impact Study Guidelines outlined in PennDOT’s Policies and Procedures for 
+Transportation Impact Studies , found in PennDOT’s Publication 282, Appendix A, dated June 2025, contain 
+the following criteria regarding levels of service:  
+» If evaluation of the With Development Horizon Year Scenario to the Without Development Horizon 
+Year Scenario indicates that the overall intersection level of service has dropped, the applicant will 
+be required to mitigate the level of service if the increase in overall intersection delay is greater 
+than 10-seconds.  If the overall intersection delay increase is less than or equal to 10-seconds, 
+mitigation of the intersection will not be required. 
+» For mitigation scenarios, applicants are expected to mitigate the overall intersection LOS to the 
+original Without Development LOS; the 10-second delay variance is not applied to mitigation 
+scenarios.  Applicants may be required to address available storage and queue lengths at critical 
+movements or approaches even if the overall LOS requirements are met. 
+» If signalization is the preferred alternative for mitigation, overall intersection LOS C in rural areas 
+and LOS D in urban areas is acceptable. 
+» New signalized or unsignalized intersection established to serve as access to the development shall 
+be designed to operate at minimum LOS C for rural areas, and minimum LOS D for urban areas.  
+LEVELS OF SERVICE AND QUEUES IN THE STUDY AREA 
+Level of service (LOS) and 95 th  percentile queue matrices for the study area intersections are shown in Table 
+12 for the weekday P.M. and Saturday midday peak hours.  Per PennDOT standards, the signal timings at 
+the signalized study area intersection have been optimized under base conditions and projected conditions. 
+ 
+
+ 
+ 
+Page 9 www.TPDinc.com 
+TABLE 12 
+LEVEL OF SERVICE DELAY (SECONDS) SUMMARY 
+Intersection Movement 
+Weekday P.M. Peak Hour Saturday Peak Hour 
+Existing 
+2028 Conditions 
+Existing 
+2028 Conditions 
+Base Projected Base Projected 
+West Chester Pike (SR 
+0003) & Western Right-
+In/Right-Out Driveway 
+SB R B B -- B B -- 
+ILOS  A (0.0)  A (0.0)  --  A (0.0)  A (0.0)  --  
+West Chester Pike (SR 
+0003) & Eastern Right-
+In/Right-Out Driveway 
+SB R B B B B B B 
+ILOS A (0.1) A (0.1) A (0.3) A (0.1) A (0.1) A (0.4) 
+N. Chester Road  
+(SR 0352) & Site 
+Driveway 
+EB LT D (33.3) D (33.8) E (38.1) C C C 
+EB R B B B B B B 
+WB LTR D D D C C C 
+NB L B B B A A A 
+SB L B B B A A A 
+ILOS A (1.7) A (1.7) A (2.1) A (0.9) A (0.9) A (1.7) 
+As shown in Table 12, under the 2028 projected conditions with the development of the proposed site, the 
+study area intersections will operate at the same overall intersection levels of service (ILOS) as under 2028 
+base conditions during the weekday P.M. and Saturday midday peak hours. 
+All approaches and turning movements at the site driveway intersections will operate at LOS C or better 
+under 2028 projected conditions during the weekday P.M. and Saturday midday peak hours, with the 
+exception of the eastbound left-thru movement during the weekday P.M. peak hour. However, that 
+movement falls within PennDOT’s allowable 10-second variance between base (no-build) and projected (build) 
+condition scenarios.  Please note, the prior PennDOT approval for this site access indicated the driveway 
+approach would operate at LOS F.  
+All levels of service at the study area intersection comply with the requirement outlined in PennDOT’s TIS 
+Guidelines. 
+95 TH  PERCENTILE QUEUE ANALYSIS 
+Queue analyses were conducted at the study area intersections using Synchro software.  For this analysis, 
+the 95th percentile queue is defined as the queue length that is exceeded in 5% of the signal cycles.  As an 
+example, for a signal with a 90-second cycle, this means that the 95th percentile queue length will be 
+exceeded during 2 of the 40 signal cycles that occur during the peak hour.  The results of the queue analysis 
+are shown below in Table 13. 
+
+ 
+ 
+Page 10 www.TPDinc.com 
+TABLE 13 
+95 TH  PERCENTILE QUEUE (FEET) SUMMARY 
+Intersection Movement  Available Storage 
+2028 Conditions 
+Weekday P.M.  
+Peak Hour 
+Saturday Midday  
+Peak Hour 
+Base  Projected Base  Projected  
+West Chester Pike (SR 0003) & Western 
+Right-In/Right-Out Driveway  SB R -- <25 -- <25 -- 
+West Chester Pike (SR 0003) & Eastern 
+Right-In/Right-Out Driveway SB R -- <25 <25 <25 <25 
+N. Chester Road  
+(SR 0352) & Site Driveway 
+EB LT -- <25 <25 <25 <25 
+EB R -- <25 <25 <25 <25 
+WB LTR -- 28’ 30’ <25 <25 
+NB L 100’ <25 <25 <25 <25 
+SB L 115’ <25 <25 <25 <25 
+As shown in Table 13, the projected condition queues are anticipated to be within one vehicle (approximately 
+25 feet) of the queues under the base conditions.  Queue analysis worksheets are included with the capacity 
+analysis worksheets provided in Appendix D. 
+On-Site Queue Analysis 
+Peak period queuing data was collected at four (4) existing Flagship Car Wash sites in Maryland and Virginia 
+that have similar characteristics to the proposed site.  The vehicle queuing approaching the pay station and 
+queuing between the wash tunnel and the pay station were observed on 5-minute intervals during the 
+weekday evening (3:00-7:00 P.M.) and Saturday midday (10:00 A.M.-3:00 P.M.) time periods.   Table 14 
+summarizes the peak queue of each site and calculates an average queue.   
+TABLE 14 
+CAR WASH QUEUEING 
+Location Size (ksf) 
+Weekday PM Peak  
+(between 3-7 PM) 
+Saturday Midday Peak  
+(between 10 AM-3 PM) 
+Pay 
+Station 
+Queue 
+Pay to 
+Tunnel 
+Queue 
+Total 
+Queue 
+Pay 
+Station 
+Queue 
+Pay to 
+Tunnel 
+Queue 
+Total 
+Queue 
+Bowie, MD 12.871 4 2 6 16 3 19 
+Waldorf, MD 15.842 16 4 20 15 4 19 
+Gainesville, VA 11.255 7 3 10 10 3 13 
+Herndon, VA 10.992 2 2 4 5 5 10 
+Average --- 7 3 10 12 4 16 
+ 
+As shown in Table 14, the maximum total queue observed during the peak periods was 20 vehicles, with an 
+average peak queue of 16 vehicles occurring during the Saturday midday peak.   
+ 
+Based on the site plan prepared by BL Companies, there are 3 pay stations and three 100-foot stacking lanes. 
+Furthermore, there are two additional stacking areas, one between the pay station and entrance to the car wash 
+tunnel and one before the pay station to the internal site driveway, which are approximately 115 feet and 200 
+
+ 
+ 
+Page 11 www.TPDinc.com 
+feet long, respectively. Therefore, based on the site plan the stacking approaching the pay station can 
+accommodate approximately 20 vehicles without impacting the internal site circulation.  Between the pay 
+stations and the car wash tunnel entrance, storage for an additional 4 vehicles is provided.  As such, the total on-
+site storage (i.e. ±24 vehicles) provided is sufficient to accommodate the anticipated queues.   
+ 
+In addition to the above observations, a queuing analysis was also conducted based on the methodology 
+outlined in Chapter 19 of the 2010 Highway Capacity Manual  during the peak hours for the site.   A summary 
+of those calculations is provided in Table 15 utilizing the equation 19-68, as shown below: 
+ 
+Q95  = 95 th  Percentile Queue (vehicles) 
+Vx = Flow Rate for Movement (veh/hr) 
+Cm,x  = Capacity of Movement (130 veh/hr) 
+T = Analysis Time Period (hr) 
+TABLE 15 
+EXPECTED VEHICLE QUEUES 
+Time Period  Arrival Rate (veh/hour)  Expected Total Queue (vehicles)  Expected Total Queue  (feet) 1 
+Weekday PM Peak Hour 42 1-2 <50 
+Saturday Peak Hour 76 3-4 <100 
+ 
+Per the BL Companies site plan, approximately 20 vehicles are accommodated approaching the pay station 
+without impacting the internal site circulation.  In addition, there is stacking area between the pay station and 
+the entrance for the car wash tunnel to accommodate approximately 4 vehicles. Based on the estimated 
+queue calculations in Table 15, the provided car wash stacking area can sufficiently accommodate the 
+anticipated queuing without impacting the local roadway system or interfering with site circulation.  The 
+HCM queue calculations are included in Appendix E. 
+AUXILIARY TURN LANE ANALYSIS  
+TPD evaluated auxiliary turn lane warrants at the proposed site driveways.  The warrant analysis was 
+conducted according to the methodologies contained in Chapter 11 of PennDOT’s Publication 46 and 
+Strike-Off Letter 470-08-07.  Table 16 summarizes the results of the auxiliary turn lane analysis at the site 
+access intersections.  The calculations for the auxiliary turn lane warrants are included in Appendix F.  Please 
+note, given proximity to the nearby signal at West Chester Pike (SR 0003) & N. Chester Road (SR 0352), a 
+40-mph speed was assumed along N. Chester Road (SR 0352).  This is consistent with the coordination with 
+PennDOT for the existing driveway HOP. 
+ 
+
+
+ 
+ 
+Page 12 www.TPDinc.com 
+TABLE 16 
+AUXILIARY TURN LANE ANALYSIS SUMMARY 
+Intersection Auxiliary Lane Warrant Satisfied? Existing Lane Length Required Lane Length Maximum Queue Length Proposed Lane Length 
+West Chester Pike (SR 0003) 
+& Eastern Right-In/ 
+Right-Out Driveway 
+Westbound Right Yes -- 125’ <25’ -- 
+N. Chester Road (SR 0352)  
+& Site Driveway 1 
+Northbound Left No 100’ -- <25’ Remain the same 
+Southbound Right  No -- -- <25’ -- 
+ 
+As shown in Table 16, warrants for a  125-foot westbound West Chester Pike right turn lane is satisfied at 
+the site driveway.  However, per coordination with PennDOT for the existing driveway HOP, it was agreed 
+that the existing 8-foot shoulder along the site frontage serves as a de facto deceleration lane.   
+RECOMMENDATIONS & CONCLUSIONS 
+The recommendations and conclusions are noted in the Executive Summary of this report. 
+
+N
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+7/15/2026 3:28:18 PM dmatour 01
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+SITE LOCATION
+ 
+ 
+ 
+ 
+FIGURE 1
+  
+ 
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+KEY:
+
+N
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+7/10/2026 2:01:44 PM dmatour 03
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+EXISTING LANE CONFIGURATION
+ 
+ 
+ 
+ 
+FIGURE 3
+  
+ 
+SCHEMATIC DRAWING:NOT TO SCALE
+KEY:
+ 
+PRELIMINARY SITE PLAN
+ 
+ 
+ 
+ 
+FIGURE 2
+  
+ 
+4.8'
+6.2'
+24" SWL
+EXIT
+DOOR
+EXIT
+DOOR
+ENTRANCE
+DOOR
+ENTRANCE
+DOOR
+8
+80' DRY TUNNEL
+80' DRY TUNNEL
+21' LOADING
+21' LOADING
+128' WET TUNNEL
+PROPOSED CAR WASH
+±11,200 S.F.
+DETAIL QUEUE LANE
+4" SWL
+4" SWL
+24" SWL
+24" SWL
+DO NOT ENTER
+DO NOT ENTER
+60°'
+11
+2.83'
+5'R
+45'R
+9.38'R
+2'R
+EXISTING LOCATIONOF STORMWATERMANAGEMENT AREA
+PROVIDE 6" CONCRETE
+CURB TO TIE INTO EXISTING
+CONCRETE CURB (TYP)
+PROVIDE
+TRASH
+ENCLOSURE
+PROVIDE DEPRESSED
+CURB RAMP WITH DWS
+VAN ACCESSIBLE STALL
+& SIGNS (3,4,5)
+PROVIDE 3' WIDE
+CURB CUT
+PROVIDE CONCRETE CURB
+TO TIE INTO EXISTING
+CONCRETE CURB
+PROVIDE 4' WIDE
+CURB CUT CONC.PROVIDE 4' WIDECURB CUT CONC. VACCUM BOOM
+(TYP)
+PROVIDE TYPE "C"
+CROSSWALK STRIPING
+SEE DETAIL
+PROVIDE CONCRETE PAVING
+AT BUILDING ENTRANCE (TYP)
+ ROPOSED PAY STATION
+(TYP OF 3)
+PROVIDE CONCRETE PAVING
+RELOCATED
+LIGHT POLE
+RELOCATED
+LIGHT POLE
+RELOCATED
+LIGHT POLE
+PROVIDE
+SIGNS (1,2)
+VACUUM BOOM(TYP)
+ALL EXISTING PAVEMENT AREAS
+WITHIN PROPERTY TO BE SEALCOATED
+PROVIDE 6" REVEAL
+CONCRETE CURBPROVIDE 3' WIDE
+CURB CUT
+PROVIDE SIGN (1)
+AND STOP BAR
+PROVIDE
+CONCRETE PAD
+MAT WASHER PAD
+(6' x 12')
+ENTRANCE
+DOOR
+5'R
+50'R
+18'35' 3.8'
+21.2'
+9'9' 9'3'3'
+34'
+4.7'
+18' 18.8'21.9'
+5'
+4' 13'
+18'8' 8' 9.5'
+26'
+13'
+130.2'
+8'
+21'
+8'
+5'
+21'
+18'
+13'
+13'
+87.3'
+12'
+12'
+12'
+2'
+R3'
+R20'
+R15'
+R2.35'
+R10.93'
+R1.5'
+5'
+R3'
+PROVIDE
+SIGNS (1,2) PROVIDE
+SIGNS (1,2)
+PROVIDE 3' WIDE
+CURB CUT
+13.6'
+CORRUGATED
+CONCRETE AREA
+11.8' 8' 12' 3' 22.3' 10.7'3' 12'
+10.97'R
+R20'
+R25'
+13.76'R
+
+N
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+7/10/2026 2:01:44 PM dmatour 03
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+EXISTING LANE CONFIGURATION
+ 
+ 
+ 
+ 
+FIGURE 3
+  
+ 
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+STOP CONTROLLED
+KEY:
+
+N
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+6/18/2026 2:35:58 PM dmatour 04
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 4
+ EXISTING CONDITIONS
+TRAFFIC VOLUMES
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+WEEKDAY P.M. PEAK HOUR
+SATURDAY MIDDAY PEAK HOUR
+2
+1210
+1201
+0
+24
+1206
+1167
+2
+4
+939
+889
+2
+24
+948
+903
+4
+43
+700
+15
+6 1
+2
+1
+546
+14
+5949
+19
+369
+21
+5 0 6
+3
+441
+6
+7419
+SITE
+PROPOSED
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+KEY:
+
+N
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+6/18/2026 2:35:58 PM dmatour 05
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 5
+ 2028 BASE (NO-BUILD) CONDITIONS
+TRAFFIC VOLUMES
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+WEEKDAY P.M. PEAK HOUR
+SATURDAY MIDDAY PEAK HOUR
+2
+1220
+1211
+0
+24
+1216
+1176
+2
+4
+947
+896
+2
+24
+956
+910
+4
+43
+706
+15
+6 1
+2
+1
+550
+14
+5949
+19
+372
+21
+5 0 6
+3
+445
+6
+7419
+SITE
+PROPOSED
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+KEY:
+
+N
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+6/18/2026 2:35:58 PM dmatour 06
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 6
+ SPOTLESS CAR WASH
+SITE TRIPS
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+WEEKDAY P.M. PEAK HOUR
+SATURDAY MIDDAY PEAK HOUR
+9 (10)
+4
+ (-10)
+8 (10)
+15 (20)
+8
+ (-20)
+15 (20)
+  (-6)9 (6)
+4 (4)  
+8 (6)
+4 (5)
+ (-5)
+ 
+   
+  (-8)15 (8)
+8 (9)  
+15 (8)
+8 (10)
+ (-10)
+ 
+   
+EXIT = 21 (20)
+ENTER = 21 (21)
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+KEY:
+EXIT = 38 (37)
+ENTER = 38 (38)
+SITE
+PROPOSED
+
+N
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+7/10/2026 2:01:55 PM dmatour 07
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 7
+ REDISTRIBUTED TRIPS
+TRAFFIC VOLUMES
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+WEEKDAY P.M. PEAK HOUR
+SATURDAY MIDDAY PEAK HOUR
+-2
+ 
+2
+ 
+2
+ 
+ 
+ 
+-4
+ 
+4
+-2
+4
+ 
+-2
+2
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+ 
+ 
+ 
+   
+SITE
+PROPOSED
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+KEY:
+
+N
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+C:\Box\Active\SPOT\00019 - Spotless Westtown\Planning\TIA\Figs\8.5x11 Figures Seed.dgn
+6/18/2026 2:35:58 PM dmatour 08
+info@TPDinc.com
+www.TPDinc.com
+1.877.873.9739
+ 
+ 
+ 
+ 
+ 
+ 
+FIGURE 8
+ 2028 PROJECTED (BUILD) CONDITIONS
+TRAFFIC VOLUMES
+(SR 0003)
+WEST CHESTER PIKE
+(SR 0352)
+N CHESTER ROAD
+WEEKDAY P.M. PEAK HOUR
+SATURDAY MIDDAY PEAK HOUR
+45
+1220
+1166
+20
+63
+964
+888
+41
+43
+700
+30
+14 1
+16
+10
+545
+14
+5949
+19
+364
+44
+22 0
+29
+21
+435
+6
+7419
+SITE
+PROPOSED
+SITE
+PROPOSED
+SCHEMATIC DRAWING:NOT TO SCALE
+PROPOSED DRIVEWAY
+KEY:
+
+ 
+ 
+APPENDIX A: 
+Study Area Photographs 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  6/1/2026  Intersection Of:   West Chester Pk – Western RIRO DW  
+ 
+Direction / Road:  Southbound  
+Approach / Departure:  Approach  
+Distance:  50 feet  
+ 
+Direction / Road:  Southbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  02/11/2026  Intersection Of:   Cupola Road & Horseshoe Pike  
+ 
+Date Taken:  6/1/2026 Intersection Of:   West Chester Pk – Western RIRO DW  
+ 
+Direction / Road:  Eastbound 
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Eastbound   
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 0019  Date Taken:  02/11/2026  Intersection Of:   Cupola Road & Horseshoe Pike  
+ 
+Date Taken:  02/10/2026 Intersection Of:   Cupola Road & Horseshoe Pike 
+ 
+Date Taken:  6/1/2026 Intersection Of:   West Chester Pk – Western RIRO DW  
+ 
+Direction / Road:  Westbound 
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Westbound   
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  6/1/2026  Intersection Of:   Eastern RIRO DW – West  Chester Pk  
+ 
+Direction / Road:  Southbound  
+Approach / Departure:  Approach  
+Distance:  50 feet  
+ 
+Direction / Road:  Southbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  02/11/2026  Intersection Of:   Cupola Road & Horseshoe Pike  
+ 
+Date Taken:  6/1/2026 Intersection Of:   Eastern RIRO DW – West Chester Pk  
+ 
+Direction / Road:  Eastbound 
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Eastbound   
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  02/11/2026  Intersection Of:   Cupola Road & Horseshoe Pike  
+ 
+Date Taken:  02/10/2026 Intersection Of:   Cupola Road & Horseshoe Pike 
+ 
+Date Taken:  6/1/2026 Intersection Of:   Eastern RIRO DW – West Chester Pk  
+ 
+Direction / Road:  Westbound 
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Westbound   
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  6/1/2026  Intersection Of:   N Chester Rd – Site DW – Westtown Bus Ctr DW  
+ 
+Direction / Road:  Northbound  
+Approach / Departure:  Approach  
+Distance:  50 feet  
+ 
+Direction / Road:  Northbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 0019  Date Taken:  6/ 1/2026  Intersection Of:   N Chester Rd – Site DW – Westtown Bus Ctr DW  
+ 
+Direction / Road:  Southbound   
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Southbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:  SPOT 00019  Date Taken:  6/1/2026  Intersection Of:   N Chester Rd – Site DW – Westtown Bus Ctr DW  
+ 
+Direction / Road:  Eastbound   
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Eastbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+Job #:   Date Taken:   Intersection Of:   N Chester Rd – Site DW – Westtown Bus Ctr DW  
+ 
+Direction / Road:  Weastbound 
+Approach / Departure:  Approach 
+Distance:  50 feet 
+ 
+Direction / Road:  Westbound  
+Approach / Departure:  Approach 
+Distance:  200 Feet 
+ 
+
+
+ 
+ 
+APPENDIX B: 
+Manual Traffic Counts 
+
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/33
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/13/3/22/3
+/25/22/3/2/22□/1/5/41/14
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/21/3/15/22/38/28/26/10/12 /45/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/52/14/4/22 /1/24/2/26 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /1/24/2/26 /46/5/11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /52/14/4/22 /46/5 /11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/33/33/44/20/20□/53/51 /20 /18/33/18 /20 /18/33/18 /18/18/20 /33 /20 /18/18/33 /20 /20 /20 /20 /35/37/37
+/33/33/44/33/19□/53/51 /20 /18/35/20 /20 /18/35/20 /18/33/19 /20 /20 /18/33/19 /20 /20 /20 /20 /35/19/19
+/33/33/44/37/20□/53/51 /20 /18/37/37 /20 /18/37/37 /18/37/54 /20 /20 /18/37/54 /20 /20 /20 /20 /35/55/33
+/33/33/44/35/19□/53/51 /20 /18/35/20 /20 /18/35/20 /18/37/20 /33 /20 /18/37/33 /20 /33 /20 /33 /35/55/18
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /34/18/19 /20 /34/18/19 /34/20/37 /18 /20 /34/20/19 /20 /33 /20 /33 /33/54/37/33
+/33/18/44/20/20□/8/51 /20 /18/18/27 /20 /18/18/27 /18/20/27 /33 /20 /18/20/55 /20 /37 /20 /37 /35/37/27
+/33/18/44/33/19□/8/51 /20 /18/20/19 /20 /18/20/19 /18/20/55 /20 /20 /18/20/55 /20 /20 /20 /20 /35/33/18
+/33/18/44/37/20□/8/51 /20 /18/33/27 /20 /18/33/27 /18/27/34 /20 /20 /18/27/34 /20 /33 /20 /33 /35/54/27
+/33/18/44/35/19□/8/51 /20 /33/34/33 /20 /33/34/33 /18/35/27 /20 /20 /18/35/27 /20 /20 /20 /20 /35/37/55
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /54/37/54 /20 /54/37/54 /34/18/54 /33 /20 /34/18/34 /20 /35 /20 /35 /33/55/55/33
+/56/56/56□/57/46/21/53/58□/56/56/56 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48
+/35/44/20/20□/8/51 /20 /37/20/35 /20 /37/20/35 /18/27/18 /20 /20 /18/27/18 /20 /20 /33 /20 /19/27/27
+/35/44/33/19□/8/51 /20 /18/34/37 /20 /18/34/37 /18/54/54 /20 /20 /18/54/54 /20 /20 /20 /20 /19/54/33
+/35/44/37/20□/8/51 /20 /18/34/34 /20 /18/34/34 /18/27/18 /20 /20 /18/27/18 /20 /33 /20 /33 /19/27/18
+/35/44/35/19□/8/51 /20 /18/34/20 /20 /18/34/20 /37/33/37 /20 /20 /37/33/37 /20 /33 /20 /33 /27/20/35
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /33/33/54/27 /20 /33/33/54/27 /33/33/18/19 /20 /20 /33/33/18/19 /20 /18 /33 /18 /18/37/33/37
+/19/44/20/20□/8/51 /20 /37/20/55 /20 /37/20/55 /18/27/55 /20 /20 /18/27/55 /20 /33 /20 /33 /19/55/19
+/19/44/33/19□/8/51 /20 /37/33/37 /20 /37/33/37 /18/54/18 /20 /20 /18/54/18 /20 /20 /20 /20 /19/34/19
+/19/44/37/20□/8/51 /20 /37/20/20 /20 /37/20/20 /37/37/34 /20 /20 /37/37/34 /20 /20 /20 /20 /27/37/34
+/19/44/35/19□/8/51 /20 /18/37/33 /20 /18/37/33 /18/19/54 /20 /20 /18/19/54 /20 /20 /33 /20 /35/54/34
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /33/33/19/33 /20 /33/33/19/33 /33/33/35/27 /20 /20 /33/33/35/27 /20 /33 /33 /33 /18/18/34/54
+/59/2/3/10/12□/1/28/22/3/9 /20 /35/33/20/20 /20 /35/33/20/20 /35/33/20/18 /37 /20 /35/33/20/19 /20 /54 /18 /54 /54/18/33/37
+/53/40/40/2/28/3/6/24□/60 /20/36/20 /33/20/20/36/20 /48 /48 /34/34/36/34 /20/36/33 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/60 /20/36/20 /35/34/36/34 /48 /35/34/36/34 /35/34/36/34 /20/36/20 /48 /19/20/36/20 /20/36/20 /20/36/33 /48 /20/36/33 /48
+/52/5/11/24/22/15 /20 /35/20/37/20 /48 /35/20/37/20 /35/20/33/33 /37 /48 /35/20/33/35 /20 /54 /48 /54 /54/20/19/18
+/60□/52/5/11/24/22/15 /48 /34/54/36/37 /48 /34/54/36/37 /34/55/36/54 /33/20/20/36/20 /48 /34/55/36/54 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/54/36/20
+/47/22/24/14/2□/61/14/24/5/6/9/14/15 /20 /55/20 /48 /55/20 /34/33 /20 /48 /34/33 /20 /20 /48 /20 /33/27/33
+/60□/47/22/24/14/2□/61/14/24/5/6/9/14/15 /48 /33/36/55 /48 /33/36/55 /18/36/18 /20/36/20 /48 /18/36/18 /48 /20/36/20 /48 /20/36/20 /18/36/20
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /20 /48 /48 /48 /20 /48 /48 /48 /18 /48 /48
+/60□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /33/20/20/36/20 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/18
+/20/19/50/37/20/50/18/20/18/27□/33/33/44/20/20□/51/52
+/21/10/12/5/10/11□/51/22
+/20/27/50/20/18/50/18/20/18/27□/27/44/20/20□/8/52
+/53/5/11/24/22/15
+/47/22/24/14/2□/54/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/47/26/22 /17/10 /1/28/22/3/9
+/37 /55 /33/33
+/20 /20 /20
+/20 /20 /20
+/56 /57 /58/58
+/55 /20 /20
+/20 /20 /20
+/20 /20 /18
+/57 /59 /60
+/46 /53 /8
+/61/58/59/59
+/20
+/62/20
+/35/20/37/20
+/47/26/22
+/61/58/59/63
+/20
+/34/33
+/35/20/33/35
+/17/10
+/57/60/59/63
+/20
+/33/27/33
+/55/20/35/35
+/1/28/22/3/9
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/64/21/65
+/46
+/56
+/20
+/20
+/37
+/1
+/61/58/59/60
+/20
+/34/33
+/35/20/33/33
+/8
+/59
+/20
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/59 /59 /59
+/47/26/22 /17/10 /1/28/22/3/9
+/66/3/49/14□/51/40/40/2/28/3/6/24□/64/25/65
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/64/45/65
+/1/28/22/3/9
+/55/20/35/34
+/33/27/33
+/20
+/57/60/58/59
+/17/10
+/35/20/37/20
+/62/20
+/20
+/61/58/59/59
+/47/26/22
+/35/20/33/34
+/34/33
+/20
+/61/58/58/59
+/20
+/20
+/20
+/59
+/53
+/35/20/37/20
+/62/20
+/20
+/61/58/59/59
+/1
+/20
+/20
+/20
+/59
+/8
+/1/26/2/10/5/10/11□/52/28/31/14/41/14/10/22□/13/3/22/3□/8/9/28/22
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/37
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/52/33/33/44/33/19□/53/51/54
+/25/22/3/2/22□/1/5/41/14
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/21/3/15/22/38/28/26/10/12 /45/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/55/14/4/22 /1/24/2/26 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /1/24/2/26 /46/5/11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /55/14/4/22 /46/5 /11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/33/33/44/33/19□/53/51 /20 /18/35/20 /20 /18/35/20 /18/33/19 /20 /20 /18/33/19 /20 /20 /20 /20 /35/19/19
+/33/33/44/37/20□/53/51 /20 /18/37/37 /20 /18/37/37 /18/37/56 /20 /20 /18/37/56 /20 /20 /20 /20 /35/57/33
+/33/33/44/35/19□/53/51 /20 /18/35/20 /20 /18/35/20 /18/37/20 /33 /20 /18/37/33 /20 /33 /20 /33 /35/57/18
+/33/18/44/20/20□/8/51 /20 /18/18/27 /20 /18/18/27 /18/20/27 /33 /20 /18/20/57 /20 /37 /20 /37 /35/37/27
+/1/28/22/3/9 /20 /34/37/34 /20 /34/37/34 /56/56/34 /18 /20 /56/34/33 /20 /35 /20 /35 /33/56/37/35
+/53/40/40/2/28/3/6/24□/58 /20/36/20 /33/20/20/36/20 /48 /48 /34/34/36/56 /20/36/18 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/58 /20/36/20 /19/33/36/18 /48 /19/33/36/18 /35/56/36/19 /20/36/33 /48 /35/56/36/27 /20/36/20 /20/36/18 /48 /20/36/18 /48
+/8/23/59 /20/36/20/20/20 /20/36/34/57/56 /48 /20/36/34/57/56 /20/36/34/37/35 /20/36/19/20/20 /48 /20/36/34/37/27 /20/36/20/20/20 /20/36/37/37/37 /48 /20/36/37/37/37 /20/36/34/57/33
+/55/5/11/24/22/15 /20 /34/18/57 /48 /34/18/57 /56/27/18 /18 /48 /56/27/35 /20 /35 /48 /35 /33/57/34/19
+/58□/55/5/11/24/22/15 /48 /34/56/36/57 /48 /34/56/36/57 /34/57/36/20 /33/20/20/36/20 /48 /34/57/36/20 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/57/36/34
+/47/22/24/14/2□/60/14/24/5/6/9/14/15 /20 /33/18 /48 /33/18 /18/57 /20 /48 /18/57 /20 /20 /48 /20 /37/34
+/58□/47/22/24/14/2□/60/14/24/5/6/9/14/15 /48 /33/36/37 /48 /33/36/37 /37/36/20 /20/36/20 /48 /37/36/20 /48 /20/36/20 /48 /20/36/20 /18/36/33
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /20 /48 /48 /48 /20 /48 /48 /48 /20 /48 /48
+/58□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/35
+/51/52/53/54□/56/57/58/59□/60/53/61/53
+/20/19/50/37/20/50/18/20/18/27□/33/33/44/33/19□/62/63
+/21/10/12/5/10/11□/62/22
+/20/19/50/37/20/50/18/20/18/27□/33/18/44/33/19□/8/63
+/64/5/11/24/22/15
+/47/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/47/26/22 /17/10 /1/28/22/3/9
+/18 /35 /27
+/20 /20 /20
+/20 /20 /20
+/66 /67 /68
+/35 /20 /20
+/20 /20 /20
+/20 /20 /20
+/67 /69 /69
+/46 /64 /8
+/70/71/70
+/20
+/33/18
+/34/18/72
+/47/26/22
+/73/70/74
+/20
+/18/72
+/75/27/35
+/17/10
+/74/73/71/69
+/20
+/37/34
+/33/72/34/33
+/1/28/22/3/9
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/76/21/77
+/46
+/66
+/20
+/20
+/18
+/1
+/73/73/70
+/20
+/18/72
+/75/27/18
+/8
+/69
+/20
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/69 /69 /69
+/47/26/22 /17/10 /1/28/22/3/9
+/78/3/49/14□/62/40/40/2/28/3/6/24□/76/25/77
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/76/45/77
+/1/28/22/3/9
+/33/72/34/37
+/37/34
+/20
+/74/73/71/66
+/17/10
+/34/18/72
+/33/18
+/20
+/70/71/70
+/47/26/22
+/75/27/27
+/18/72
+/20
+/73/70/71
+/20
+/20
+/20
+/69
+/64
+/34/18/72
+/33/18
+/20
+/70/71/70
+/1
+/20
+/20
+/20
+/69
+/8
+/1/26/2/10/5/10/11□/63/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/8/9/28/22□/79/33/33/44/33/19□/62/63/80
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/19
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/52/35/44/35/19□/8/51/53
+/25/22/3/2/22□/1/5/41/14
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22□/42/24/14/15/22/14/2□/8/49 /45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/21/3/15/22/38/28/26/10/12 /45/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/54/14/4/22 /1/24/2/26 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /1/24/2/26 /46/5/11/24/22 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /54/14/4/22 /46/5 /11/24/22 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/35/44/35/19□/8/51 /20 /18/34/20 /20 /18/34/20 /37/33/37 /20 /20 /37/33/37 /20 /33 /20 /33 /27/20/35
+/19/44/20/20□/8/51 /20 /37/20/56 /20 /37/20/56 /18/27/56 /20 /20 /18/27/56 /20 /33 /20 /33 /19/56/19
+/19/44/33/19□/8/51 /20 /37/33/37 /20 /37/33/37 /18/57/18 /20 /20 /18/57/18 /20 /20 /20 /20 /19/34/19
+/19/44/37/20□/8/51 /20 /37/20/20 /20 /37/20/20 /37/37/34 /20 /20 /37/37/34 /20 /20 /20 /20 /27/37/34
+/1/28/22/3/9 /20 /33/18/33/20 /20 /33/18/33/20 /33/18/20/33 /20 /20 /33/18/20/33 /20 /18 /20 /18 /18/35/33/37
+/55/40/40/2/28/3/6/24□/58 /20/36/20 /33/20/20/36/20 /48 /48 /33/20/20/36/20 /20/36/20 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/58 /20/36/20 /19/20/36/33 /48 /19/20/36/33 /35/34/36/57 /20/36/20 /48 /35/34/36/57 /20/36/20 /20/36/33 /48 /20/36/33 /48
+/8/23/59 /20/36/20/20/20 /20/36/34/27/27 /48 /20/36/34/27/27 /20/36/57/57/27 /20/36/20/20/20 /48 /20/36/57/57/27 /20/36/20/20/20 /20/36/19/20/20 /48 /20/36/19/20/20 /20/36/34/35/35
+/54/5/11/24/22/15 /20 /33/33/57/18 /48 /33/33/57/18 /33/33/57/33 /20 /48 /33/33/57/33 /20 /18 /48 /18 /18/37/27/19
+/58□/54/5/11/24/22/15 /48 /34/56/36/56 /48 /34/56/36/56 /34/57/36/37 /48 /48 /34/57/36/37 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/57/36/20
+/47/22/24/14/2□/60/14/24/5/6/9/14/15 /20 /18/57 /48 /18/57 /18/20 /20 /48 /18/20 /20 /20 /48 /20 /35/57
+/58□/47/22/24/14/2□/60/14/24/5/6/9/14/15 /48 /18/36/37 /48 /18/36/37 /33/36/56 /48 /48 /33/36/56 /48 /20/36/20 /48 /20/36/20 /18/36/20
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /20 /48 /48 /48 /20 /48 /48 /48 /20 /48 /48
+/58□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/33□/45/14/15/22/14/2/10□/46/17/46/47
+/25/5/22/14□/13/45□/48□/45/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/27
+/51/52/53/54□/56/57/58/59□/60/53/61/53
+/20/27/50/20/18/50/18/20/18/27□/35/44/35/19□/8/62
+/21/10/12/5/10/11□/63/22
+/20/27/50/20/18/50/18/20/18/27□/19/44/35/19□/8/62
+/64/5/11/24/22/15
+/47/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/45/14/15/22/14/2/10□/25/5/22/14□/46/17/46/47□/13/45
+/47/26/22 /17/10 /1/28/22/3/9
+/20 /18 /18
+/20 /20 /20
+/20 /20 /20
+/66 /67 /67
+/18 /20 /20
+/20 /20 /20
+/20 /20 /20
+/67 /66 /66
+/46 /64 /8
+/68/67/68/66
+/20
+/18/69
+/33/33/69/18
+/47/26/22
+/68/67/66/68
+/20
+/18/20
+/33/33/69/33
+/17/10
+/67/70/68/68
+/20
+/35/69
+/18/37/27/37
+/1/28/22/3/9
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/71/21/72
+/46
+/66
+/20
+/20
+/20
+/1
+/68/67/66/68
+/20
+/18/20
+/33/33/69/33
+/8
+/66
+/20
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/66 /66 /66
+/47/26/22 /17/10 /1/28/22/3/9
+/73/3/49/14□/63/40/40/2/28/3/6/24□/71/25/72
+/45/14/15/22□/42/24/14/15/22/14/2□/8/49□/71/45/72
+/1/28/22/3/9
+/18/37/27/19
+/35/69
+/20
+/67/70/68/74
+/17/10
+/33/33/69/18
+/18/69
+/20
+/68/67/68/66
+/47/26/22
+/33/33/69/37
+/18/20
+/20
+/68/67/66/74
+/20
+/20
+/20
+/66
+/64
+/33/33/69/18
+/18/69
+/20
+/68/67/68/66
+/1
+/20
+/20
+/20
+/66
+/8
+/1/26/2/10/5/10/11□/62/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/8/9/28/22□/75/35/44/35/19□/8/62/76
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/33
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/13/3/22/3
+/25/22/3/2/22□/1/5/41/14
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49 /47/14/15/22□/42/24/14/15/22/14/2□/8/49 /21/3/15/22/14/2/10□/45/17/45/46□/13/47
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/52/14/4/22 /1/24/2/26 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /52/14/4/22 /45/5 /11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/33/33/44/20/20□/53/51 /20 /18/18/27 /18 /18/18/27 /18/33/54 /20 /20 /18/33/54 /20 /55 /20 /55 /35/19/33
+/33/33/44/33/19□/53/51 /20 /18/19/55 /20 /18/19/55 /18/37/37 /33 /20 /18/37/35 /20 /54 /20 /54 /35/34/34
+/33/33/44/37/20□/53/51 /20 /18/37/18 /37 /18/37/18 /18/37/18 /18 /33 /18/37/35 /20 /19 /33 /19 /35/55/33
+/33/33/44/35/19□/53/51 /20 /18/37/37 /18 /18/37/37 /18/18/20 /33 /20 /18/18/33 /20 /35 /20 /35 /35/19/54
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /34/35/54 /55 /34/35/54 /34/20/37 /35 /33 /34/20/55 /20 /18/35 /33 /18/35 /33/54/55/34
+/33/18/44/20/20□/8/51 /20 /18/18/18 /33 /18/18/18 /33/34/34 /20 /20 /33/34/34 /20 /27 /20 /27 /35/18/55
+/33/18/44/33/19□/8/51 /20 /18/18/18 /20 /18/18/18 /33/34/19 /33 /20 /33/34/27 /20 /19 /20 /19 /35/18/37
+/33/18/44/37/20□/8/51 /20 /18/37/55 /20 /18/37/55 /18/35/33 /20 /20 /18/35/33 /20 /35 /20 /35 /35/54/18
+/33/18/44/35/19□/8/51 /20 /18/20/18 /20 /18/20/18 /18/19/37 /20 /20 /18/19/37 /20 /35 /20 /35 /35/19/34
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /54/54/37 /33 /54/54/37 /54/54/54 /33 /20 /54/54/34 /20 /33/34 /20 /33/34 /33/55/34/33
+/56/56/56□/57/45/21/53/58□/56/56/56 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48
+/35/44/20/20□/8/51 /20 /37/20/35 /20 /37/20/35 /18/19/18 /20 /20 /18/19/18 /20 /19 /20 /19 /19/27/33
+/35/44/33/19□/8/51 /20 /18/27/54 /20 /18/27/54 /18/54/19 /18 /20 /18/54/55 /20 /54 /20 /54 /19/27/37
+/35/44/37/20□/8/51 /20 /18/34/35 /20 /18/34/35 /18/55/33 /33 /20 /18/55/18 /20 /19 /20 /19 /19/55/33
+/35/44/35/19□/8/51 /20 /18/55/20 /20 /18/55/20 /37/20/35 /33 /20 /37/20/19 /20 /54 /20 /54 /19/54/37
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /33/33/37/27 /20 /33/33/37/27 /33/33/33/18 /35 /20 /33/33/33/27 /20 /18/27 /20 /18/27 /18/18/55/54
+/19/44/20/20□/8/51 /20 /37/18/35 /20 /37/18/35 /18/19/54 /33 /20 /18/19/34 /20 /19 /20 /19 /19/54/54
+/19/44/33/19□/8/51 /20 /37/18/37 /20 /37/18/37 /18/55/54 /20 /20 /18/55/54 /20 /19 /20 /19 /27/20/27
+/19/44/37/20□/8/51 /20 /18/54/34 /20 /18/54/34 /37/18/55 /20 /20 /37/18/55 /20 /27 /20 /27 /27/18/18
+/19/44/35/19□/8/51 /20 /18/35/18 /20 /18/35/18 /18/35/55 /33 /20 /18/35/54 /20 /54 /33 /54 /35/34/54
+/23/28/26/2/9/30□/1/28/22/3/9 /20 /33/33/55/54 /20 /33/33/55/54 /33/33/33/20 /18 /20 /33/33/33/18 /20 /18/35 /33 /18/35 /18/37/33/35
+/59/2/3/10/12□/1/28/22/3/9 /20 /35/33/35/19 /54 /35/33/35/19 /35/20/33/37 /33/33 /33 /35/20/18/35 /20 /34/37 /18 /34/37 /54/18/27/18
+/53/40/40/2/28/3/6/24□/60 /20/36/20 /33/20/20/36/20 /48 /48 /34/34/36/55 /20/36/37 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/60 /20/36/20 /19/20/36/18 /48 /19/20/36/18 /35/54/36/27 /20/36/33 /48 /35/54/36/55 /20/36/20 /33/36/33 /48 /33/36/33 /48
+/52/5/11/24/22/15 /20 /35/20/19/27 /48 /35/20/19/27 /37/34/35/35 /33/33 /48 /37/34/19/19 /20 /34/37 /48 /34/37 /54/33/20/35
+/60□/52/5/11/24/22/15 /48 /34/55/36/34 /48 /34/55/36/34 /34/54/36/37 /33/20/20/36/20 /48 /34/54/36/37 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/54/36/33
+/46/22/24/14/2□/61/14/24/5/6/9/14/15 /20 /54/34 /48 /54/34 /27/34 /20 /48 /27/34 /20 /20 /48 /20 /33/19/54
+/60□/46/22/24/14/2□/61/14/24/5/6/9/14/15 /48 /18/36/33 /48 /18/36/33 /33/36/55 /20/36/20 /48 /33/36/55 /48 /20/36/20 /48 /20/36/20 /33/36/34
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /54 /48 /48 /48 /33 /48 /48 /48 /18 /48 /48
+/60□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /33/20/20/36/20 /48 /48 /48 /33/20/20/36/20 /48 /48 /48 /33/20/20/36/20 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/18
+/20/19/50/37/20/50/18/20/18/27□/33/33/44/20/20□/51/52
+/21/10/12/5/10/11□/51/22
+/20/27/50/20/18/50/18/20/18/27□/27/44/20/20□/8/52
+/53/5/11/24/22/15
+/46/22/24/14/2□/54/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/21/3/15/22/14/2/10□/45/17/45/46□/13/47□/55/43/56
+/46/26/22 /17/10 /1/28/22/3/9
+/33/33 /34/37 /33/20/35
+/20 /20 /20
+/20 /20 /20
+/57/57 /58/59 /57/60/61
+/34/37 /20 /20
+/20 /20 /20
+/20 /20 /18
+/58/59 /60 /62
+/45 /53 /8
+/61/57/61/63
+/20
+/64/34
+/35/20/19/27
+/46/26/22
+/61/60/62/61
+/20
+/27/34
+/37/34/19/19
+/17/10
+/65/57/66/58
+/20
+/33/19/64
+/64/20/33/33
+/1/28/22/3/9
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/55/21/56
+/45
+/57/57
+/20
+/20
+/33/33
+/1
+/61/60/57/59
+/20
+/27/34
+/37/34/35/35
+/8
+/57
+/33
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/60 /60 /60
+/46/26/22 /17/10 /1/28/22/3/9
+/67/3/49/14□/51/40/40/2/28/3/6/24□/55/25/56
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/55/47/56
+/1/28/22/3/9
+/64/20/34/37
+/33/19/64
+/20
+/65/62/63/57
+/17/10
+/35/20/19/27
+/64/34
+/20
+/61/57/61/63
+/46/26/22
+/35/20/37/68
+/27/34
+/20
+/61/57/60/66
+/20
+/20
+/20
+/60
+/53
+/35/20/19/27
+/64/34
+/20
+/61/57/61/63
+/1
+/20
+/20
+/64
+/65
+/8
+/1/26/2/10/5/10/11□/52/28/31/14/41/14/10/22□/13/3/22/3□/8/9/28/22
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/37
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/52/33/33/44/20/20□/53/51/54
+/25/22/3/2/22□/1/5/41/14
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49 /47/14/15/22□/42/24/14/15/22/14/2□/8/49 /21/3/15/22/14/2/10□/45/17/45/46□/13/47
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/55/14/4/22 /1/24/2/26 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /55/14/4/22 /45/5 /11/24/22 /8/14/12/15 /53/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/33/33/44/20/20□/53/51 /20 /18/18/27 /18 /18/18/27 /18/33/56 /20 /20 /18/33/56 /20 /57 /20 /57 /35/19/33
+/33/33/44/33/19□/53/51 /20 /18/19/57 /20 /18/19/57 /18/37/37 /33 /20 /18/37/35 /20 /56 /20 /56 /35/34/34
+/33/33/44/37/20□/53/51 /20 /18/37/18 /37 /18/37/18 /18/37/18 /18 /33 /18/37/35 /20 /19 /33 /19 /35/57/33
+/33/33/44/35/19□/53/51 /20 /18/37/37 /18 /18/37/37 /18/18/20 /33 /20 /18/18/33 /20 /35 /20 /35 /35/19/56
+/1/28/22/3/9 /20 /34/35/56 /57 /34/35/56 /34/20/37 /35 /33 /34/20/57 /20 /18/35 /33 /18/35 /33/56/57/34
+/53/40/40/2/28/3/6/24□/58 /20/36/20 /33/20/20/36/20 /48 /48 /34/34/36/27 /20/36/35 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/58 /20/36/20 /19/20/36/19 /48 /19/20/36/19 /35/56/36/33 /20/36/18 /48 /35/56/36/37 /20/36/20 /33/36/37 /48 /33/36/37 /48
+/8/23/59 /20/36/20/20/20 /20/36/34/18/18 /48 /20/36/34/18/18 /20/36/34/27/34 /20/36/19/20/20 /48 /20/36/34/27/34 /20/36/20/20/20 /20/36/57/19/20 /48 /20/36/57/19/20 /20/36/34/35/33
+/55/5/11/24/22/15 /20 /34/37/35 /48 /34/37/35 /56/34/33 /35 /48 /56/34/19 /20 /18/35 /48 /18/35 /33/56/19/37
+/58□/55/5/11/24/22/15 /48 /34/56/36/19 /48 /34/56/36/19 /34/56/36/57 /33/20/20/36/20 /48 /34/56/36/57 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/56/36/27
+/46/22/24/14/2□/60/14/24/5/6/9/14/15 /20 /33/35 /48 /33/35 /33/18 /20 /48 /33/18 /20 /20 /48 /20 /18/27
+/58□/46/22/24/14/2□/60/14/24/5/6/9/14/15 /48 /33/36/19 /48 /33/36/19 /33/36/37 /20/36/20 /48 /33/36/37 /48 /20/36/20 /48 /20/36/20 /33/36/35
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /57 /48 /48 /48 /33 /48 /48 /48 /33 /48 /48
+/58□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /33/20/20/36/20 /48 /48 /48 /33/20/20/36/20 /48 /48 /48 /33/20/20/36/20 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/35
+/51/52/53/54□/56/57/58/59□/60/53/61/53
+/20/19/50/37/20/50/18/20/18/27□/33/33/44/20/20□/62/63
+/21/10/12/5/10/11□/62/22
+/20/19/50/37/20/50/18/20/18/27□/33/18/44/20/20□/8/63
+/64/5/11/24/22/15
+/46/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/21/3/15/22/14/2/10□/45/17/45/46□/13/47□/66/43/67
+/46/26/22 /17/10 /1/28/22/3/9
+/35 /18/35 /18/68
+/20 /20 /20
+/20 /20 /20
+/69 /70/69 /70/71
+/18/35 /20 /20
+/20 /20 /20
+/20 /20 /33
+/70/69 /72 /73
+/45 /64 /8
+/74/69/71
+/20
+/33/35
+/34/37/35
+/46/26/22
+/74/72/75
+/20
+/33/18
+/68/34/19
+/17/10
+/73/71/76/76
+/20
+/18/27
+/33/68/18/34
+/1/28/22/3/9
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/66/21/67
+/45
+/69
+/20
+/20
+/35
+/1
+/74/72/77
+/20
+/33/18
+/68/34/33
+/8
+/73
+/33
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/72 /72 /72
+/46/26/22 /17/10 /1/28/22/3/9
+/78/3/49/14□/62/40/40/2/28/3/6/24□/66/25/67
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/66/47/67
+/1/28/22/3/9
+/33/68/35/34
+/18/27
+/20
+/73/71/75/76
+/17/10
+/34/37/35
+/33/35
+/20
+/74/69/71
+/46/26/22
+/34/33/19
+/33/18
+/20
+/74/70/75
+/20
+/20
+/20
+/72
+/64
+/34/37/35
+/33/35
+/20
+/74/69/71
+/1
+/20
+/20
+/79
+/75
+/8
+/1/26/2/10/5/10/11□/63/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/8/9/28/22□/80/33/33/44/20/20□/62/63/81
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/19
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/52/35/44/35/19□/8/51/53
+/25/22/3/2/22□/1/5/41/14
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49 /47/14/15/22□/42/24/14/15/22/14/2□/8/49 /21/3/15/22/14/2/10□/45/17/45/46□/13/47
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/54/14/4/22 /1/24/2/26 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /54/14/4/22 /45/5 /11/24/22 /8/14/12/15 /55/40/40/36□/1/28/22/3/9 /17/10/22/36□/1/28/22/3/9
+/35/44/35/19□/8/51 /20 /18/56/20 /20 /18/56/20 /37/20/35 /33 /20 /37/20/19 /20 /57 /20 /57 /19/57/37
+/19/44/20/20□/8/51 /20 /37/18/35 /20 /37/18/35 /18/19/57 /33 /20 /18/19/34 /20 /19 /20 /19 /19/57/57
+/19/44/33/19□/8/51 /20 /37/18/37 /20 /37/18/37 /18/56/57 /20 /20 /18/56/57 /20 /19 /20 /19 /27/20/27
+/19/44/37/20□/8/51 /20 /18/57/34 /20 /18/57/34 /37/18/56 /20 /20 /37/18/56 /20 /27 /20 /27 /27/18/18
+/1/28/22/3/9 /20 /33/18/20/27 /20 /33/18/20/27 /33/33/27/56 /18 /20 /33/33/27/34 /20 /18/35 /20 /18/35 /18/37/34/34
+/55/40/40/2/28/3/6/24□/58 /20/36/20 /33/20/20/36/20 /48 /48 /34/34/36/57 /20/36/18 /48 /48 /20/36/20 /33/20/20/36/20 /48 /48 /48
+/1/28/22/3/9□/58 /20/36/20 /19/20/36/37 /48 /19/20/36/37 /35/57/36/27 /20/36/33 /48 /35/57/36/56 /20/36/20 /33/36/20 /48 /33/36/20 /48
+/8/23/59 /20/36/20/20/20 /20/36/34/37/33 /48 /20/36/34/37/33 /20/36/57/34/18 /20/36/19/20/20 /48 /20/36/57/34/35 /20/36/20/20/20 /20/36/56/19/20 /48 /20/36/56/19/20 /20/36/34/27/35
+/54/5/11/24/22/15 /20 /33/33/56/57 /48 /33/33/56/57 /33/33/35/34 /18 /48 /33/33/19/33 /20 /18/35 /48 /18/35 /18/37/19/37
+/58□/54/5/11/24/22/15 /48 /34/56/36/56 /48 /34/56/36/56 /34/57/36/19 /33/20/20/36/20 /48 /34/57/36/19 /48 /33/20/20/36/20 /48 /33/20/20/36/20 /34/57/36/33
+/46/22/24/14/2□/60/14/24/5/6/9/14/15 /20 /18/57 /48 /18/57 /33/57 /20 /48 /33/57 /20 /20 /48 /20 /35/27
+/58□/46/22/24/14/2□/60/14/24/5/6/9/14/15 /48 /18/36/37 /48 /18/36/37 /33/36/19 /20/36/20 /48 /33/36/19 /48 /20/36/20 /48 /20/36/20 /33/36/34
+/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /20 /48 /48 /48 /20 /48 /48 /48 /20 /48 /48
+/58□/8/14/12/14/15/22/2/5/3/10/15 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48 /48
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/18□/21/3/15/22/14/2/10□/45/17/45/46
+/13/47□/48□/47/14/15/22□/42/24/14/15/22/14/2□/8/49
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/50/37/20/50/18/20/18/27
+/8/3/11/14□/43/28/44□/27
+/51/52/53/54□/56/57/58/59□/60/53/61/53
+/20/27/50/20/18/50/18/20/18/27□/35/44/35/19□/8/62
+/21/10/12/5/10/11□/63/22
+/20/27/50/20/18/50/18/20/18/27□/19/44/35/19□/8/62
+/64/5/11/24/22/15
+/46/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/21/3/15/22/14/2/10□/45/17/45/46□/13/47□/66/43/67
+/46/26/22 /17/10 /1/28/22/3/9
+/18 /18/35 /18/27
+/20 /20 /20
+/20 /20 /20
+/68 /68/69 /68/70
+/18/35 /20 /20
+/20 /20 /20
+/20 /20 /20
+/68/69 /71 /71
+/45 /64 /8
+/72/68/71/70
+/20
+/18/73
+/33/33/74/73
+/46/26/22
+/72/72/70/75
+/20
+/33/73
+/33/33/19/33
+/17/10
+/68/76/77/78
+/20
+/35/27
+/18/37/18/34
+/1/28/22/3/9
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/66/21/67
+/45
+/68
+/20
+/20
+/18
+/1
+/72/72/70/77
+/20
+/33/73
+/33/33/35/34
+/8
+/71
+/20
+/20
+/20
+/20 /20 /20
+/20 /20 /20
+/20 /20 /20
+/71 /71 /71
+/46/26/22 /17/10 /1/28/22/3/9
+/79/3/49/14□/63/40/40/2/28/3/6/24□/66/25/67
+/47/14/15/22□/42/24/14/15/22/14/2□/8/49□/66/47/67
+/1/28/22/3/9
+/18/37/19/33
+/35/27
+/20
+/68/76/75/77
+/17/10
+/33/33/74/73
+/18/73
+/20
+/72/68/71/70
+/46/26/22
+/33/33/74/37
+/33/73
+/20
+/72/72/75/72
+/20
+/20
+/20
+/71
+/64
+/33/33/74/73
+/18/73
+/20
+/72/68/71/70
+/1
+/20
+/20
+/20
+/71
+/8
+/1/26/2/10/5/10/11□/62/28/31/14/41/14/10/22□/8/14/3/49□/23/28/26/2□/13/3/22/3□/8/9/28/22□/80/35/44/35/19□/8/62/81
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/33
+/1/26/2/10/5/10/11□/50/28/31/14/41/14/10/22□/13/3/22/3
+/25/22/3/2/22□/1/5/41/14
+/25/5/22/14□/13/47 /47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47 /43□/42/24/14/15/22/14/2□/45/12 /43□/42/24/14/15/22/14/2□/45/12
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /43/28/2/22/24/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/51/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /52/40/40/36 /1/28/22/3/9 /51/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /52/40/40/36 /1/28/22/3/9 /51/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /52/40/40/36 /1/28/22/3/9 /51/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /52/40/40/36 /1/28/22/3/9 /17/10/22/36 /1/28/22/3/9
+/33/33/44/20/20□/52/50 /20 /20 /33 /20 /33 /33 /18 /37 /20 /27 /33 /53/27 /20 /20 /53/54 /37 /53/35 /35 /20 /34/33 /33/53/19
+/33/33/44/33/19□/52/50 /18 /20 /20 /20 /18 /18 /33 /18 /20 /19 /33 /53/54 /33 /20 /53/34 /19 /34/54 /53 /20 /33/33/20 /18/20/27
+/33/33/44/37/20□/52/50 /33 /20 /33 /20 /18 /33 /33 /35 /20 /27 /20 /33/18/19 /20 /20 /33/18/19 /19 /34/33 /27 /20 /33/20/18 /18/37/19
+/33/33/44/35/19□/52/50 /33 /20 /37 /20 /35 /33 /33 /35 /20 /27 /33 /33/18/35 /37 /20 /33/18/53 /27 /34/27 /19 /20 /33/20/54 /18/35/19
+/23/28/26/2/9/30□/1/28/22/3/9 /35 /20 /19 /20 /34 /19 /19 /33/37 /20 /18/37 /37 /35/18/18 /35 /20 /35/18/34 /33/34 /37/27/53 /18/37 /20 /35/33/20 /53/54/33
+/33/18/44/20/20□/8/50 /33 /20 /18 /20 /37 /37 /33 /34 /20 /33/37 /33 /33/20/19 /18 /20 /33/20/53 /37 /53/19 /18 /20 /34/20 /18/33/35
+/33/18/44/33/19□/8/50 /20 /20 /33 /20 /33 /20 /33 /27 /20 /54 /20 /34/27 /18 /20 /34/53 /35 /34/20 /35 /20 /34/53 /18/20/35
+/33/18/44/37/20□/8/50 /33 /20 /20 /20 /33 /33 /35 /37 /20 /53 /20 /53/35 /18 /20 /53/27 /37 /33/33/20 /35 /20 /33/33/54 /18/33/18
+/33/18/44/35/19□/8/50 /33 /33 /33 /20 /37 /33 /18 /18 /20 /19 /33 /34/18 /20 /20 /34/37 /19 /34/33 /20 /20 /34/27 /33/34/54
+/23/28/26/2/9/30□/1/28/22/3/9 /37 /33 /35 /20 /53 /19 /53 /18/20 /20 /37/37 /18 /37/54/54 /27 /20 /37/53/19 /33/19 /37/54/27 /33/20 /20 /35/20/33 /53/18/54
+/55/55/55□/48/45/21/52/56□/55/55/55 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46
+/35/44/20/20□/8/50 /33 /20 /33 /20 /18 /18 /33 /33/27 /20 /33/34 /18 /33/33/53 /20 /20 /33/18/20 /19 /33/37/27 /35 /20 /33/35/19 /18/53/27
+/35/44/33/19□/8/50 /33 /20 /20 /20 /33 /20 /18 /34 /20 /33/33 /33 /33/35/34 /33 /20 /33/19/33 /33/54 /33/27/53 /27 /20 /33/34/33 /37/19/35
+/35/44/37/20□/8/50 /37 /33 /20 /20 /35 /20 /37 /53 /20 /33/33 /20 /33/33/53 /54 /20 /33/18/19 /27 /33/54/37 /53 /20 /33/53/54 /37/18/54
+/35/44/35/19□/8/50 /20 /20 /33 /20 /33 /33 /37 /33/20 /20 /33/35 /33 /33/37/34 /35 /20 /33/35/35 /33/54 /33/54/37 /37 /20 /33/34/37 /37/19/18
+/23/28/26/2/9/30□/1/28/22/3/9 /19 /33 /18 /20 /53 /37 /34 /35/37 /20 /19/19 /35 /19/18/35 /33/18 /20 /19/35/20 /35/19 /27/19/20 /18/33 /20 /54/33/27 /33/37/33/34
+/19/44/20/20□/8/50 /18 /20 /20 /20 /18 /35 /37 /33/34 /20 /18/27 /20 /33/37/53 /33 /20 /33/37/34 /33/33 /33/27/54 /18 /20 /33/53/20 /37/35/54
+/19/44/33/19□/8/50 /33 /20 /33 /20 /18 /20 /20 /33/18 /20 /33/18 /20 /33/19/33 /18 /20 /33/19/37 /34 /33/53/54 /18 /20 /33/34/53 /37/27/19
+/19/44/37/20□/8/50 /33 /20 /20 /20 /33 /18 /37 /33/35 /20 /33/34 /33 /33/18/27 /18 /20 /33/18/34 /54 /33/19/18 /37 /20 /33/27/18 /37/33/33
+/19/44/35/19□/8/50 /20 /20 /20 /20 /20 /33 /19 /27 /20 /33/18 /20 /33/33/37 /33 /20 /33/33/35 /54 /33/37/19 /18 /20 /33/35/35 /18/54/20
+/23/28/26/2/9/30□/1/28/22/3/9 /35 /20 /33 /20 /19 /54 /33/33 /19/33 /20 /27/34 /33 /19/18/53 /27 /20 /19/37/19 /37/35 /27/35/33 /34 /20 /27/53/35 /33/18/34/37
+/57/2/3/10/12□/1/28/22/3/9 /33/27 /18 /33/18 /20 /37/20 /18/20 /37/37 /33/18/54 /20 /33/53/20 /33/20 /33/53/19/33 /18/53 /20 /33/53/53/34 /33/33/37 /18/20/37/19 /27/37 /20 /18/18/33/33 /35/37/33/20
+/52/40/40/2/28/3/6/24□/58 /19/37/36/37 /27/36/54 /35/20/36/20 /46 /46 /33/33/36/33 /33/53/36/37 /54/20/36/27 /46 /46 /20/36/19 /34/53/36/20 /33/36/19 /46 /46 /19/36/33 /34/18/36/20 /18/36/53 /46 /46 /46
+/1/28/22/3/9□/58 /20/36/35 /20/36/20 /20/36/37 /46 /20/36/54 /20/36/19 /20/36/53 /18/36/34 /46 /35/36/18 /20/36/18 /35/18/36/34 /20/36/27 /46 /35/37/36/53 /18/36/27 /35/54/36/18 /33/36/19 /46 /19/33/36/37 /46
+/51/5/11/24/22/15 /33/27 /18 /33/18 /46 /37/20 /18/20 /37/37 /33/18/19 /46 /33/54/53 /33/20 /33/53/37/33 /18/53 /46 /33/53/27/34 /33/33/18 /18/20/33/37 /27/37 /46 /18/33/53/53 /35/18/27/19
+/58□/51/5/11/24/22/15 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /46 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /34/53/36/35 /46 /34/53/36/34 /33/20/20/36/20 /34/53/36/34 /33/20/20/36/20 /46 /34/53/36/34 /34/34/36/33 /34/53/36/34 /33/20/20/36/20 /46 /34/34/36/20 /34/34/36/20
+/59/22/24/14/2□/60/14/24/5/6/9/14/15 /20 /20 /20 /46 /20 /20 /20 /18 /46 /18 /20 /18/20 /20 /46 /18/20 /33 /18/18 /20 /46 /18/37 /35/19
+/58□/59/22/24/14/2
+/60/14/24/5/6/9/14/15 /20/36/20 /20/36/20 /20/36/20 /46 /20/36/20 /20/36/20 /20/36/20 /33/36/27 /46 /33/36/33 /20/36/20 /33/36/33 /20/36/20 /46 /33/36/33 /20/36/34 /33/36/33 /20/36/20 /46 /33/36/20 /33/36/20
+/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46
+/58□/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/18
+/20/19/49/37/20/49/18/20/18/27□/33/33/44/20/20□/50/51
+/21/10/12/5/10/11□/50/22
+/20/27/49/20/18/49/18/20/18/27□/27/44/20/20□/8/51
+/52/5/11/24/22/15
+/53/22/24/14/2□/54/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/43□/42/24/14/15/22/14/2□/45/12□/55/43/56
+/53/26/22 /17/10 /1/28/22/3/9
+/33/34/57/18 /18/33/58/58 /35/33/27/20
+/18/18 /18/37 /35/19
+/20 /20 /20
+/59/60/60/61 /62/62/59/59 /61/62/63/64
+/27/37 /18/20/33/37 /33/33/18 /20
+/20 /18/18 /33 /20
+/20 /20 /20 /20
+/65/66 /62/63/66/64 /59/59/66 /63
+/45 /1 /52 /8
+/59/61/66
+/20
+/33
+/33/35/18
+/53/26/22
+/59/67/63
+/20
+/18
+/33/57/58
+/17/10
+/66/62/66
+/20
+/37
+/37/18/20
+/1/28/22/3/9
+/47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47□/55/21/56
+/45
+/59/62/68
+/20
+/18
+/33/18/19
+/1
+/66/66
+/20
+/20
+/37/37
+/52
+/62/63
+/20
+/20
+/18/20
+/8
+/63
+/20
+/20
+/20
+/18/20/35/19 /33/58/27/34 /37/34/33/35
+/18/18 /18/20 /35/18
+/20 /20 /20
+/62/63/65/68 /59/67/67/60 /66/60/64/65
+/53/26/22 /17/10 /1/28/22/3/9
+/43□/42/24/14/15/22/14/2□/45/12□/55/25/56
+/52 /1 /45 /8
+/33/20 /33/58/37/33 /18/58 /20
+/20 /18/20 /20 /20
+/20 /20 /20 /20
+/59/63 /59/67/64/59 /62/67 /63
+/25/5/22/14□/13/47□/55/47/56
+/1/28/22/3/9
+/33/37/27
+/20
+/20
+/59/66/65
+/17/10
+/37/20
+/20
+/20
+/66/63
+/53/26/22
+/33/20/27
+/20
+/20
+/59/63/65
+/33/27
+/20
+/20
+/59/65
+/52
+/18
+/20
+/20
+/62
+/1
+/33/18
+/20
+/20
+/59/62
+/45
+/20
+/20
+/20
+/63
+/8
+/1/26/2/10/5/10/11□/51/28/31/14/41/14/10/22□/13/3/22/3□/8/9/28/22
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/37
+/1/26/2/10/5/10/11□/50/28/31/14/41/14/10/22□/8/14/3/51□/23/28/26/2□/13/3/22/3□/52/33/33/44/33/19□/53/50/54
+/25/22/3/2/22□/1/5/41/14
+/25/5/22/14□/13/47 /47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47 /43□/42/24/14/15/22/14/2□/45/12 /43□/42/24/14/15/22/14/2□/45/12
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /43/28/2/22/24/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/55/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36 /1/28/22/3/9 /55/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36 /1/28/22/3/9 /55/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36 /1/28/22/3/9 /55/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /53/40/40/36 /1/28/22/3/9 /17/10/22/36 /1/28/22/3/9
+/33/33/44/33/19□/53/50 /18 /20 /20 /20 /18 /18 /33 /18 /20 /19 /33 /56/57 /33 /20 /56/34 /19 /34/57 /56 /20 /33/33/20 /18/20/27
+/33/33/44/37/20□/53/50 /33 /20 /33 /20 /18 /33 /33 /35 /20 /27 /20 /33/18/19 /20 /20 /33/18/19 /19 /34/33 /27 /20 /33/20/18 /18/37/19
+/33/33/44/35/19□/53/50 /33 /20 /37 /20 /35 /33 /33 /35 /20 /27 /33 /33/18/35 /37 /20 /33/18/56 /27 /34/27 /19 /20 /33/20/57 /18/35/19
+/33/18/44/20/20□/8/50 /33 /20 /18 /20 /37 /37 /33 /34 /20 /33/37 /33 /33/20/19 /18 /20 /33/20/56 /37 /56/19 /18 /20 /34/20 /18/33/35
+/1/28/22/3/9 /19 /20 /27 /20 /33/33 /57 /35 /33/34 /20 /37/20 /37 /35/35/33 /27 /20 /35/19/20 /33/34 /37/27/34 /18/33 /20 /35/20/34 /34/20/20
+/53/40/40/2/28/3/6/24□/58 /35/19/36/19 /20/36/20 /19/35/36/19 /46 /46 /18/37/36/37 /33/37/36/37 /27/37/36/37 /46 /46 /20/36/57 /34/56/36/20 /33/36/37 /46 /46 /35/36/27 /34/20/36/18 /19/36/33 /46 /46 /46
+/1/28/22/3/9□/58 /20/36/27 /20/36/20 /20/36/57 /46 /33/36/18 /20/36/56 /20/36/35 /18/36/33 /46 /37/36/37 /20/36/37 /35/34/36/20 /20/36/57 /46 /19/20/36/20 /18/36/33 /35/33/36/20 /18/36/37 /46 /35/19/36/35 /46
+/8/23/59 /20/36/27/18/19 /20/36/20/20/20 /20/36/19/20/20 /46 /20/36/27/56/56 /20/36/19/56/37 /33/36/20/20/20 /20/36/19/18/56 /46 /20/36/19/57/57 /20/36/57/19/20 /20/36/56/56/18 /20/36/19/20/20 /46 /20/36/56/57/34 /20/36/57/34/18 /20/36/34/19/33 /20/36/27/19/27 /46 /20/36/34/37/20 /20/36/34/33/56
+/55/5/11/24/22/15 /19 /20 /27 /46 /33/33 /57 /35 /33/34 /46 /37/20 /37 /35/37/34 /27 /46 /35/35/56 /33/34 /37/27/56 /18/33 /46 /35/20/56 /56/34/57
+/58□/55/5/11/24/22/15 /33/20/20/36/20 /46 /33/20/20/36/20 /46 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /46 /33/20/20/36/20 /33/20/20/36/20 /34/34/36/19 /33/20/20/36/20 /46 /34/34/36/27 /33/20/20/36/20 /34/34/36/57 /33/20/20/36/20 /46 /34/34/36/56 /34/34/36/57
+/60/22/24/14/2□/61/14/24/5/6/9/14/15 /20 /20 /20 /46 /20 /20 /20 /20 /46 /20 /20 /18 /20 /46 /18 /20 /33 /20 /46 /33 /37
+/58□/60/22/24/14/2
+/61/14/24/5/6/9/14/15 /20/36/20 /46 /20/36/20 /46 /20/36/20 /20/36/20 /20/36/20 /20/36/20 /46 /20/36/20 /20/36/20 /20/36/19 /20/36/20 /46 /20/36/35 /20/36/20 /20/36/37 /20/36/20 /46 /20/36/18 /20/36/37
+/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46
+/58□/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/35
+/50/51/52/53□/55/56/57/58□/59/52/60/52
+/20/19/49/37/20/49/18/20/18/27□/33/33/44/33/19□/61/62
+/21/10/12/5/10/11□/61/22
+/20/19/49/37/20/49/18/20/18/27□/33/18/44/33/19□/8/62
+/63/5/11/24/22/15
+/64/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/43□/42/24/14/15/22/14/2□/45/12□/66/43/67
+/64/26/22 /17/10 /1/28/22/3/9
+/35/27/37 /35/20/68 /68/69/33
+/18 /33 /37
+/20 /20 /20
+/70/71/72 /70/73/74 /75/76/70
+/18/33 /37/27/68 /33/34 /20
+/20 /33 /20 /20
+/20 /20 /20 /20
+/77/78 /79/71/74 /78/74 /73
+/45 /1 /63 /8
+/77/72
+/20
+/20
+/18/19
+/64/26/22
+/79/73
+/20
+/20
+/37/20
+/17/10
+/72/72
+/20
+/20
+/19/19
+/1/28/22/3/9
+/47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47□/66/21/67
+/45
+/78/74
+/20
+/20
+/33/34
+/1
+/70
+/20
+/20
+/35
+/63
+/76
+/20
+/20
+/69
+/8
+/73
+/20
+/20
+/20
+/37/68/33 /35/35/68 /68/18/34
+/33 /18 /37
+/20 /20 /20
+/79/75/77 /70/72/73 /75/79/77
+/64/26/22 /17/10 /1/28/22/3/9
+/43□/42/24/14/15/22/14/2□/45/12□/66/25/67
+/63 /1 /45 /8
+/37 /35/37/34 /27 /20
+/20 /18 /20 /20
+/20 /20 /20 /20
+/79 /70/70/78 /71 /73
+/25/5/22/14□/13/47□/66/47/67
+/1/28/22/3/9
+/37/34
+/20
+/20
+/79/74
+/17/10
+/33/33
+/20
+/20
+/78/78
+/64/26/22
+/18/68
+/20
+/20
+/77/75
+/19
+/20
+/20
+/72
+/63
+/20
+/20
+/20
+/73
+/1
+/27
+/20
+/20
+/71
+/45
+/20
+/20
+/20
+/73
+/8
+/1/26/2/10/5/10/11□/62/28/31/14/41/14/10/22□/8/14/3/80□/23/28/26/2□/13/3/22/3□/8/9/28/22□/81/33/33/44/33/19□/61/62/82
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/19
+/1/26/2/10/5/10/11□/50/28/31/14/41/14/10/22□/8/14/3/51□/23/28/26/2□/13/3/22/3□/52/35/44/37/20□/8/50/53
+/25/22/3/2/22□/1/5/41/14
+/25/5/22/14□/13/47 /47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47 /43□/42/24/14/15/22/14/2□/45/12 /43□/42/24/14/15/22/14/2□/45/12
+/21/3/15/22/38/28/26/10/12 /47/14/15/22/38/28/26/10/12 /43/28/2/22/24/38/28/26/10/12 /25/28/26/22/24/38/28/26/10/12
+/54/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /55/40/40/36 /1/28/22/3/9 /54/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /55/40/40/36 /1/28/22/3/9 /54/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /55/40/40/36 /1/28/22/3/9 /54/14/4/22 /1/24/2/26 /45/5/11/24/22 /8/14/12/15 /55/40/40/36 /1/28/22/3/9 /17/10/22/36 /1/28/22/3/9
+/35/44/37/20□/8/50 /37 /33 /20 /20 /35 /20 /37 /56 /20 /33/33 /20 /33/33/56 /57 /20 /33/18/19 /27 /33/57/37 /56 /20 /33/56/57 /37/18/57
+/35/44/35/19□/8/50 /20 /20 /33 /20 /33 /33 /37 /33/20 /20 /33/35 /33 /33/37/34 /35 /20 /33/35/35 /33/57 /33/57/37 /37 /20 /33/34/37 /37/19/18
+/19/44/20/20□/8/50 /18 /20 /20 /20 /18 /35 /37 /33/34 /20 /18/27 /20 /33/37/56 /33 /20 /33/37/34 /33/33 /33/27/57 /18 /20 /33/56/20 /37/35/57
+/19/44/33/19□/8/50 /33 /20 /33 /20 /18 /20 /20 /33/18 /20 /33/18 /20 /33/19/33 /18 /20 /33/19/37 /34 /33/56/57 /18 /20 /33/34/56 /37/27/19
+/1/28/22/3/9 /27 /33 /18 /20 /34 /19 /34 /35/34 /20 /27/37 /33 /19/35/27 /33/35 /20 /19/27/33 /35/37 /57/20/20 /33/19 /20 /57/19/56 /33/37/34/33
+/55/40/40/2/28/3/6/24□/58 /27/27/36/57 /33/33/36/33 /18/18/36/18 /46 /46 /57/36/34 /33/35/36/37 /57/57/36/56 /46 /46 /20/36/18 /34/57/36/37 /18/36/19 /46 /46 /19/36/57 /34/18/36/37 /18/36/20 /46 /46 /46
+/1/28/22/3/9□/58 /20/36/35 /20/36/33 /20/36/33 /46 /20/36/27 /20/36/35 /20/36/27 /37/36/19 /46 /35/36/19 /20/36/33 /37/34/36/37 /33/36/20 /46 /35/20/36/37 /37/36/33 /19/20/36/37 /33/36/33 /46 /19/35/36/19 /46
+/8/23/59 /20/36/19/20/20 /20/36/18/19/20 /20/36/19/20/20 /46 /20/36/19/27/37 /20/36/37/33/37 /20/36/57/19/20 /20/36/27/35/19 /46 /20/36/27/20/27 /20/36/18/19/20 /20/36/34/20/35 /20/36/19/20/20 /46 /20/36/34/33/57 /20/36/27/37/18 /20/36/34/37/27 /20/36/35/27/34 /46 /20/36/34/19/57 /20/36/34/19/37
+/54/5/11/24/22/15 /27 /33 /18 /46 /34 /19 /34 /35/56 /46 /27/18 /33 /19/37/57 /33/35 /46 /19/19/18 /35/37 /27/34/33 /33/19 /46 /57/35/34 /33/37/57/18
+/58□/54/5/11/24/22/15 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /46 /33/20/20/36/20 /33/20/20/36/20 /33/20/20/36/20 /34/56/36/20 /46 /34/56/36/35 /33/20/20/36/20 /34/56/36/35 /33/20/20/36/20 /46 /34/56/36/35 /33/20/20/36/20 /34/56/36/57 /33/20/20/36/20 /46 /34/56/36/56 /34/56/36/27
+/60/22/24/14/2□/61/14/24/5/6/9/14/15 /20 /20 /20 /46 /20 /20 /20 /33 /46 /33 /20 /34 /20 /46 /34 /20 /34 /20 /46 /34 /33/34
+/58□/60/22/24/14/2
+/61/14/24/5/6/9/14/15 /20/36/20 /20/36/20 /20/36/20 /46 /20/36/20 /20/36/20 /20/36/20 /18/36/20 /46 /33/36/27 /20/36/20 /33/36/27 /20/36/20 /46 /33/36/27 /20/36/20 /33/36/37 /20/36/20 /46 /33/36/18 /33/36/35
+/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46 /46 /46 /20 /46 /46
+/58□/8/14/12/14/15/22/2/5/3/10/15 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46 /46
+
+□
+/1/2/3/4/4/5/6□/8/9/3/10/10/5/10/11□/3/10/12□/13/14/15/5/11/10/16□/17/10/6
+/18/19/20/20□/21/3/15/22□/23/5/11/24□/25/22/2/14/14/22
+/25/26/5/22/14□/27/19/20
+/8/28/22/22/15/22/28/29/10/16□/8/14/10/10/15/30/9/31/3/10/5/3/16□/32/10/5/22/14/12□/25/22/3/22/14/15□□/33/34/35/27/35
+/27/33/20/36/37/18/27/36/37/33/20/20□/10/38/5/14/38/14/2/39/22/40/12/5/10/6/36/6/28/41
+/42/28/26/10/22□/43/3/41/14/44□/20/37□/43□/42/24/14/15/22/14/2□/45/12□/46
+/25/5/22/14□/13/47□/46□/47/14/15/22/22/28/29/10□/48/26/15□/42/22/2□/13/47
+/25/5/22/14□/42/28/12/14/44
+/25/22/3/2/22□/13/3/22/14/44□/20/19/49/37/20/49/18/20/18/27
+/8/3/11/14□/43/28/44□/27
+/50/51/52/53□/55/56/57/58□/59/52/60/52
+/20/27/49/20/18/49/18/20/18/27□/35/44/37/20□/8/61
+/21/10/12/5/10/11□/62/22
+/20/27/49/20/18/49/18/20/18/27□/19/44/37/20□/8/61
+/63/5/11/24/22/15
+/64/22/24/14/2□/65/14/24/5/6/9/14/15
+/8/14/12/14/15/22/2/5/3/10/15
+/43□/42/24/14/15/22/14/2□/45/12□/66/43/67
+/64/26/22 /17/10 /1/28/22/3/9
+/19/34/33 /68/35/34 /33/37/35/20
+/33/20 /34 /33/34
+/20 /20 /20
+/69/70/71 /72/73/74 /71/75/73/76
+/33/19 /27/34/33 /35/37 /20
+/20 /34 /20 /20
+/20 /20 /20 /20
+/71/73 /72/70/70 /77/75 /70
+/45 /1 /63 /8
+/73/74
+/20
+/20
+/19/78
+/64/26/22
+/69/75
+/20
+/33
+/27/18
+/17/10
+/71/79/71
+/20
+/33
+/33/18/20
+/1/28/22/3/9
+/47/14/15/22/22/28/29/10□/48/26/15/36□/42/22/2□/13/47□/66/21/67
+/45
+/77/76
+/20
+/33
+/35/78
+/1
+/76
+/20
+/20
+/34
+/63
+/73
+/20
+/20
+/19
+/8
+/70
+/20
+/20
+/20
+/27/34/78 /19/19/18 /33/18/19/20
+/34 /34 /33/78
+/20 /20 /20
+/72/70/72 /73/69/71 /71/79/69/74
+/64/26/22 /17/10 /1/28/22/3/9
+/43□/42/24/14/15/22/14/2□/45/12□/66/25/67
+/63 /1 /45 /8
+/33 /19/37/68 /33/35 /20
+/20 /34 /20 /20
+/20 /20 /20 /20
+/71 /73/77/69 /71/77 /70
+/25/5/22/14□/13/47□/66/47/67
+/1/28/22/3/9
+/37/35
+/20
+/20
+/75/77
+/17/10
+/34
+/20
+/20
+/76
+/64/26/22
+/18/19
+/20
+/20
+/79/73
+/27
+/20
+/20
+/69
+/63
+/33
+/20
+/20
+/71
+/1
+/18
+/20
+/20
+/79
+/45
+/20
+/20
+/20
+/70
+/8
+/1/26/2/10/5/10/11□/61/28/31/14/41/14/10/22□/8/14/3/80□/23/28/26/2□/13/3/22/3□/8/9/28/22□/81/35/44/37/20□/8/61/82
+
+ 
+ 
+APPENDIX C: 
+Volume Development Worksheets 
+ 
+  
+
+
+TPD# SPOT.00019
+7/15/2026
+Traffic Volumes Worksheet
+Intersection: 
+Synchro Node: 1 Adjacent intersections: West 0 East 0 North 0 South 0
+Time Period:  Weekday P.M. Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2026 Existing Counts 1210 1201 2 2413
+Balancing 0
+2026 Existing Volumes (Balanced) 0 1210 0 0 1201 0 0 0 0 0 0 2 2413
+Base growth (0.40% compounded for 2 yrs) 0 10 0 0 10 0 0 0 0 0 0 0 20
+0
+0
+0
+2028 Base Volumes 0 1220 0 0 1211 0 0 0 0 0 0 2 2433
+ENTER = 
+EXIT = 
+New Trip Assignment % - Enter
+New Trip Assignment % - Exit
+Pass-by Trip Assignment % - Enter
+Pass-by Trip Assignment % - Exit
+New Trips 0 0 0 0 0 0 0 0 0 0 0 0
+Pass-byTrips 0 0 0 0 0 0 0 0 0 0 0 0
+Total Site Trips 0 0 0 0 0 0 0 0 0 0 0 0
+Redistributed Trips 2 -2
+2028 Projected Volumes 0 1220 0 0 1213 0 0 0 0 0 0 0 2433
+Time Period:  Saturday Midday Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2026 Existing Counts 939 889 2 4 1834
+Balancing 0
+2026 Existing Volumes (Balanced) 0 939 0 0 889 2 0 0 0 0 0 4 1834
+Base growth (0.40% compounded for 2 yrs) 0 8 0 0 7 0 0 0 0 0 0 0 15
+0
+0
+0
+2028 Base Volumes 0 947 0 0 896 2 0 0 0 0 0 4 1849
+ENTER = 
+EXIT = 
+Detached Trip Assignment % - Enter
+Detached Trip Assignment % - Exit
+Attached Trip Assignment % - Enter
+Attached Trip Assignment % - Exit
+New Trips 0 0 0 0 0 0 0 0 0 0 0 0
+Pass-By Trips 0 0 0 0 0 0 0 0 0 0 0 0
+Total Site Trips 0 0 0 0 0 0 0 0 0 0 0 0
+Redistributed Trips 4 -2 -4
+2028 Projected Volumes 0 947 0 0 900 0 0 0 0 0 0 0 1847
+38 38
+21
+21
+21
+20
+New Pass-by
+SouthboundEastbound
+West Chester Pike (SR 003) & Western Right-In/Right-Out Driveway
+Eastbound Westbound Northbound Southbound
+Pass-byNew
+NorthboundWestbound
+38 37
+7/15/2026 3:02 PM
+
+7/15/2026
+Traffic Volumes Worksheet
+Intersection: 
+Synchro Node: 2 Adjacent intersections: West 0 East 0 North 0 South 0
+Time Period:  Weekday P.M. Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2026 Existing Counts 1206 1167 2 24 2399
+Balancing 0
+2026 Existing Volumes (Balanced) 0 1206 0 0 1167 2 0 0 0 0 0 24 2399
+Base growth (0.40% compounded for 2 yrs) 0 10 0 0 9 0 0 0 0 0 0 0 19
+0
+0
+0
+2028 Base Volumes 0 1216 0 0 1176 2 0 0 0 0 0 24 2418
+ENTER = 
+EXIT = 
+New Trip Assignment % - Enter 20% 40%
+New Trip Assignment % - Exit 40%
+Pass-by Trip Assignment % - Enter -48% 48%
+Pass-by Trip Assignment % - Exit 48%
+New Trips 0 4 0 0 0 8 0 0 0 0 0 9
+Pass-byTrips 0 0 0 0 -10 10 0 0 0 0 0 10
+Total Site Trips 0 4 0 0 -10 18 0 0 0 0 0 19
+Redistributed Trips 2
+2028 Projected Volumes 0 1220 0 0 1166 20 0 0 0 0 0 45 2451
+Time Period:  Saturday Midday Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2026 Existing Counts 948 903 4 24 1879
+Balancing 0
+2026 Existing Volumes (Balanced) 0 948 0 0 903 4 0 0 0 0 0 24 1879
+Base growth (0.40% compounded for 2 yrs) 0 8 0 0 7 0 0 0 0 0 0 0 15
+0
+0
+0
+2028 Base Volumes 0 956 0 0 910 4 0 0 0 0 0 24 1894
+ENTER = 
+EXIT = 
+Detached Trip Assignment % - Enter 20% 40%
+Detached Trip Assignment % - Exit 40%
+Attached Trip Assignment % - Enter -53% 53%
+Attached Trip Assignment % - Exit 53%
+New Trips 0 8 0 0 0 15 0 0 0 0 0 15
+Pass-By Trips 0 0 0 0 -20 20 0 0 0 0 0 20
+Total Site Trips 0 8 0 0 -20 35 0 0 0 0 0 35
+Redistributed Trips -2 2 4
+2028 Projected Volumes 0 964 0 0 888 41 0 0 0 0 0 63 1956
+38 37
+38 38
+21
+21
+21
+20
+New Pass-by
+New Pass-by
+Eastbound Westbound Northbound Southbound
+TPD# SPOT.00019
+Eastbound Westbound Northbound Southbound
+West Chester Pike (SR 003) & Eastern Right-In/Right-Out Driveway
+7/15/2026 3:02 PM
+
+7/15/2026
+Traffic Volumes Worksheet
+Intersection:  
+Synchro Node: 3 Adjacent intersections: West 0 East 0 North 0 South 0
+Time Period:  Weekday P.M. Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2025 Existing Counts 6 1 2 5 9 49 1 546 14 43 700 15 1391
+Balancing 0
+2025 Existing Volumes (Balanced) 6 1 2 5 9 49 1 546 14 43 700 15 1391
+Base growth (0.40% compounded for 2 yrs) 0 0 0 0 0 0 0 4 0 0 6 0 10
+0
+0
+0
+2028 Base Volumes 6 1 2 5 9 49 1 550 14 43 706 15 1401
+ENTER = 
+EXIT = 
+New Trip Assignment % - Enter 20% 40%
+New Trip Assignment % - Exit 20% 40%
+Pass-by Trip Assignment % - Enter 23% -23% -29% 29%
+Pass-by Trip Assignment % - Exit 23% 29%
+New Trips 4 0 8 0 0 0 4 0 0 0 0 9
+Pass-byTrips 4 0 6 0 0 0 5 -5 0 0 -6 6
+Total Site Trips 8 0 14 0 0 0 9 -5 0 0 -6 15
+Redistributed Trips
+2028 Projected Volumes 14 1 16 5 9 49 10 545 14 43 700 30 1436
+Time Period:  Saturday Midday Peak Hour
+Intersection
+left thru right left thru right left thru right left thru right Volume
+2025 Existing Counts 5 0 6 7 4 19 3 441 6 19 369 21 900
+Balancing 0
+2025 Existing Volumes (Balanced) 5 0 6 7 4 19 3 441 6 19 369 21 900
+Base growth (0.40% compounded for 2 yrs) 0 0 0 0 0 0 0 4 0 0 3 0 7
+0
+0
+0
+2028 Base Volumes 5 0 6 7 4 19 3 445 6 19 372 21 907
+ENTER = 
+EXIT = 
+Detached Trip Assignment % - Enter 20% 40%
+Detached Trip Assignment % - Exit 20% 40%
+Attached Trip Assignment % - Enter 26% -26% -21% 21%
+Attached Trip Assignment % - Exit 26% 21%
+New Trips 8 0 15 0 0 0 8 0 0 0 0 15
+Pass-By Trips 9 0 8 0 0 0 10 -10 0 0 -8 8
+Total Site Trips 17 0 23 0 0 0 18 -10 0 0 -8 23
+Redistributed Trips
+2028 Projected Volumes 22 0 29 7 4 19 21 435 6 19 364 44 970
+38 37
+38 38
+21
+21
+21
+20
+New Pass-by
+New Pass-by
+Eastbound Westbound Northbound Southbound
+TPD# SPOT.00019
+Eastbound Westbound Northbound Southbound
+N Chester Road (SR 0352) & Site Driveway
+7/15/2026 3:02 PM
+
+ 
+ 
+APPENDIX D: 
+Capacity Analyses 
+ 
+
+
+ 
+ 
+Existing Conditions  
+  
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 1210 1201 0 0 2
+Future Volume (vph) 0 1210 1201 0 0 2
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 353 201 214
+Travel Time (s) 5.3 3.0 5.8
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.94 0.94 0.94 0.94 0.94 0.94
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 2% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 1210 1201 0 0 2
+Future Vol, veh/h 0 1210 1201 0 0 2
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 94 94 94 94 94 94
+Heavy Vehicles, % 0 2 2 0 0 0
+Mvmt Flow 0 1287 1278 0 0 2
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 639
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 443
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 443
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 13.17
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 443
+HCM Lane V/C Ratio - - - 0.005
+HCM Ctrl Dly (s/v) - - - 13.2
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 1206 1167 2 0 24
+Future Volume (vph) 0 1206 1167 2 0 24
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.96 0.96 0.96 0.96 0.96 0.96
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 2% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 0.1
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 1206 1167 2 0 24
+Future Vol, veh/h 0 1206 1167 2 0 24
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 96 96 96 96 96 96
+Heavy Vehicles, % 0 2 2 0 0 0
+Mvmt Flow 0 1256 1216 2 0 25
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 609
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 465
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 465
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 13.19
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 465
+HCM Lane V/C Ratio - - - 0.054
+HCM Ctrl Dly (s/v) - - - 13.2
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.2
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 5
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 6 1 2 5 9 49 1 546 14 43 700 15
+Future Volume (vph) 6 1 2 5 9 49 1 546 14 43 700 15
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 2% 0% 2% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road Existing Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 6
+Intersection
+Int Delay, s/veh 1.7
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 6 1 2 5 9 49 1 546 14 43 700 15
+Future Vol, veh/h 6 1 2 5 9 49 1 546 14 43 700 15
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 95 95 95 95 95 95 95 95 95 95 95 95
+Heavy Vehicles, % 0 0 0 0 0 2 0 2 0 0 1 0
+Mvmt Flow 6 1 2 5 9 52 1 575 15 45 737 16
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 1417 1427 745 1405 1420 575 753 0 0 589 0 0
+          Stage 1 835 835 - 577 577 - - - - - - -
+          Stage 2 582 592 - 828 843 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.72 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 171 187 474 86 93 504 657 - - 751 - -
+          Stage 1 487 464 - 485 430 - - - - - - -
+          Stage 2 643 567 - 325 303 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 129 176 474 80 87 504 657 - - 751 - -
+Mov Cap-2 Maneuver 129 176 - 80 87 - - - - - - -
+          Stage 1 458 436 - 484 430 - - - - - - -
+          Stage 2 564 566 - 303 284 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 28.71 25.68 0.02 0.57
+HCM LOS D D
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 657 - - 135 474 240 751 - -
+HCM Lane V/C Ratio 0.002 - - 0.055 0.004 0.277 0.06 - -
+HCM Ctrl Dly (s/v) 10.5 - - 33.3 12.6 25.7 10.1 - -
+HCM Lane LOS B - - D B D B - -
+HCM 95th %tile Q(veh) 0 - - 0.2 0 1.1 0.2 - -
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 939 889 2 0 4
+Future Volume (vph) 0 939 889 2 0 4
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 353 201 214
+Travel Time (s) 5.3 3.0 5.8
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.97 0.97 0.97 0.97 0.97 0.97
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 1% 3% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 939 889 2 0 4
+Future Vol, veh/h 0 939 889 2 0 4
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 97 97 97 97 97 97
+Heavy Vehicles, % 0 1 3 0 0 0
+Mvmt Flow 0 968 916 2 0 4
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 459
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 593
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 593
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 11.12
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 593
+HCM Lane V/C Ratio - - - 0.007
+HCM Ctrl Dly (s/v) - - - 11.1
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 948 903 4 0 24
+Future Volume (vph) 0 948 903 4 0 24
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.94 0.94 0.94 0.94 0.94 0.94
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 1% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 0.1
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 948 903 4 0 24
+Future Vol, veh/h 0 948 903 4 0 24
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 94 94 94 94 94 94
+Heavy Vehicles, % 0 2 1 0 0 0
+Mvmt Flow 0 1009 961 4 0 26
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 482
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 571
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 571
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 11.6
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 571
+HCM Lane V/C Ratio - - - 0.045
+HCM Ctrl Dly (s/v) - - - 11.6
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.1
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 5
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 5 0 6 7 4 19 3 441 6 19 369 21
+Future Volume (vph) 5 0 6 7 4 19 3 441 6 19 369 21
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 0% 0% 1% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway Existing Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 6
+Intersection
+Int Delay, s/veh 0.9
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 5 0 6 7 4 19 3 441 6 19 369 21
+Future Vol, veh/h 5 0 6 7 4 19 3 441 6 19 369 21
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 92 92 92 92 92 92 92 92 92 92 92 92
+Heavy Vehicles, % 0 0 0 0 0 0 0 1 0 0 1 0
+Mvmt Flow 5 0 7 8 4 21 3 479 7 21 401 23
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 942 946 413 928 951 479 424 0 0 486 0 0
+          Stage 1 454 454 - 486 486 - - - - - - -
+          Stage 2 488 492 - 442 465 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.7 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 333 325 710 213 201 581 858 - - 817 - -
+          Stage 1 739 634 - 560 484 - - - - - - -
+          Stage 2 712 614 - 600 498 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 305 316 710 205 195 581 858 - - 817 - -
+Mov Cap-2 Maneuver 305 316 - 205 195 - - - - - - -
+          Stage 1 720 618 - 558 483 - - - - - - -
+          Stage 2 678 612 - 579 485 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 13.25 16.57 0.06 0.44
+HCM LOS B C
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 858 - - 305 710 344 817 - -
+HCM Lane V/C Ratio 0.004 - - 0.018 0.009 0.095 0.025 - -
+HCM Ctrl Dly (s/v) 9.2 - - 17 10.1 16.6 9.5 - -
+HCM Lane LOS A - - C B C A - -
+HCM 95th %tile Q(veh) 0 - - 0.1 0 0.3 0.1 - -
+
+ 
+ 
+2028 Base (No-Build) Conditions  
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 1220 1211 0 0 2
+Future Volume (vph) 0 1220 1211 0 0 2
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 353 201 214
+Travel Time (s) 5.3 3.0 5.8
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.94 0.94 0.94 0.94 0.94 0.94
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 2% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 1220 1211 0 0 2
+Future Vol, veh/h 0 1220 1211 0 0 2
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 94 94 94 94 94 94
+Heavy Vehicles, % 0 2 2 0 0 0
+Mvmt Flow 0 1298 1288 0 0 2
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 644
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 439
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 439
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 13.25
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 439
+HCM Lane V/C Ratio - - - 0.005
+HCM Ctrl Dly (s/v) - - - 13.2
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 1216 1176 2 0 24
+Future Volume (vph) 0 1216 1176 2 0 24
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.96 0.96 0.96 0.96 0.96 0.96
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 2% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 0.1
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 1216 1176 2 0 24
+Future Vol, veh/h 0 1216 1176 2 0 24
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 96 96 96 96 96 96
+Heavy Vehicles, % 0 2 2 0 0 0
+Mvmt Flow 0 1267 1225 2 0 25
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 614
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 461
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 461
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 13.25
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 461
+HCM Lane V/C Ratio - - - 0.054
+HCM Ctrl Dly (s/v) - - - 13.3
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.2
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 5
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 6 1 2 5 9 49 1 550 14 43 706 15
+Future Volume (vph) 6 1 2 5 9 49 1 550 14 43 706 15
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 2% 0% 2% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road 2028 Base (No-Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 6
+Intersection
+Int Delay, s/veh 1.7
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 6 1 2 5 9 49 1 550 14 43 706 15
+Future Vol, veh/h 6 1 2 5 9 49 1 550 14 43 706 15
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 95 95 95 95 95 95 95 95 95 95 95 95
+Heavy Vehicles, % 0 0 0 0 0 2 0 2 0 0 1 0
+Mvmt Flow 6 1 2 5 9 52 1 579 15 45 743 16
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 1427 1437 751 1415 1431 579 759 0 0 594 0 0
+          Stage 1 842 842 - 581 581 - - - - - - -
+          Stage 2 586 596 - 834 849 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.72 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 169 185 470 85 91 500 654 - - 749 - -
+          Stage 1 484 462 - 481 428 - - - - - - -
+          Stage 2 640 565 - 321 300 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 127 174 470 79 86 500 654 - - 749 - -
+Mov Cap-2 Maneuver 127 174 - 79 86 - - - - - - -
+          Stage 1 454 434 - 481 427 - - - - - - -
+          Stage 2 561 564 - 300 282 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 29.13 26.08 0.02 0.57
+HCM LOS D D
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 654 - - 132 470 236 749 - -
+HCM Lane V/C Ratio 0.002 - - 0.056 0.004 0.281 0.06 - -
+HCM Ctrl Dly (s/v) 10.5 - - 33.8 12.7 26.1 10.1 - -
+HCM Lane LOS B - - D B D B - -
+HCM 95th %tile Q(veh) 0 - - 0.2 0 1.1 0.2 - -
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 947 896 2 0 4
+Future Volume (vph) 0 947 896 2 0 4
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 353 201 214
+Travel Time (s) 5.3 3.0 5.8
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.97 0.97 0.97 0.97 0.97 0.97
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 1% 3% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+1: West Chester Pike (SR 0003) & Western Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 947 896 2 0 4
+Future Vol, veh/h 0 947 896 2 0 4
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 97 97 97 97 97 97
+Heavy Vehicles, % 0 1 3 0 0 0
+Mvmt Flow 0 976 924 2 0 4
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 463
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 589
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 589
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 11.15
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 589
+HCM Lane V/C Ratio - - - 0.007
+HCM Ctrl Dly (s/v) - - - 11.2
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 956 910 4 0 24
+Future Volume (vph) 0 956 910 4 0 24
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.94 0.94 0.94 0.94 0.94 0.94
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 1% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 0.1
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 956 910 4 0 24
+Future Vol, veh/h 0 956 910 4 0 24
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 94 94 94 94 94 94
+Heavy Vehicles, % 0 2 1 0 0 0
+Mvmt Flow 0 1017 968 4 0 26
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 486
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 567
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 567
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 11.64
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 567
+HCM Lane V/C Ratio - - - 0.045
+HCM Ctrl Dly (s/v) - - - 11.6
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.1
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 5
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 5 0 6 7 4 19 3 445 6 19 372 21
+Future Volume (vph) 5 0 6 7 4 19 3 445 6 19 372 21
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 0% 0% 1% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway2028 Base (No-Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 6
+Intersection
+Int Delay, s/veh 0.9
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 5 0 6 7 4 19 3 445 6 19 372 21
+Future Vol, veh/h 5 0 6 7 4 19 3 445 6 19 372 21
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 92 92 92 92 92 92 92 92 92 92 92 92
+Heavy Vehicles, % 0 0 0 0 0 0 0 1 0 0 1 0
+Mvmt Flow 5 0 7 8 4 21 3 484 7 21 404 23
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 949 954 416 936 959 484 427 0 0 490 0 0
+          Stage 1 457 457 - 490 490 - - - - - - -
+          Stage 2 492 497 - 446 468 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.7 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 330 322 707 210 199 577 856 - - 814 - -
+          Stage 1 736 632 - 556 482 - - - - - - -
+          Stage 2 709 612 - 597 495 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 302 313 707 202 193 577 856 - - 814 - -
+Mov Cap-2 Maneuver 302 313 - 202 193 - - - - - - -
+          Stage 1 718 616 - 554 480 - - - - - - -
+          Stage 2 674 610 - 576 483 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 13.32 16.71 0.06 0.44
+HCM LOS B C
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 856 - - 302 707 340 814 - -
+HCM Lane V/C Ratio 0.004 - - 0.018 0.009 0.096 0.025 - -
+HCM Ctrl Dly (s/v) 9.2 - - 17.1 10.1 16.7 9.5 - -
+HCM Lane LOS A - - C B C A - -
+HCM 95th %tile Q(veh) 0 - - 0.1 0 0.3 0.1 - -
+
+ 
+ 
+2028 Projected (Build) Conditions   
+ 
+ 
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Projected (Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 1220 1166 20 0 45
+Future Volume (vph) 0 1220 1166 20 0 45
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.96 0.96 0.96 0.96 0.96 0.96
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 2% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Projected (Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0.3
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 1220 1166 20 0 45
+Future Vol, veh/h 0 1220 1166 20 0 45
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 96 96 96 96 96 96
+Heavy Vehicles, % 0 2 2 0 0 0
+Mvmt Flow 0 1271 1215 21 0 47
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 618
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 458
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 458
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 13.75
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 458
+HCM Lane V/C Ratio - - - 0.102
+HCM Ctrl Dly (s/v) - - - 13.8
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.3
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road 2028 Projected (Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 14 1 16 5 9 49 10 545 14 43 700 30
+Future Volume (vph) 14 1 16 5 9 49 10 545 14 43 700 30
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95 0.95
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 2% 0% 2% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Windermere Road 2028 Projected (Build) Conditions
+Timing Plan: Weekday P.M. Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 2.1
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 14 1 16 5 9 49 10 545 14 43 700 30
+Future Vol, veh/h 14 1 16 5 9 49 10 545 14 43 700 30
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 95 95 95 95 95 95 95 95 95 95 95 95
+Heavy Vehicles, % 0 0 0 0 0 2 0 2 0 0 1 0
+Mvmt Flow 15 1 17 5 9 52 11 574 15 45 737 32
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 1443 1453 753 1423 1454 574 768 0 0 588 0 0
+          Stage 1 843 843 - 595 595 - - - - - - -
+          Stage 2 599 609 - 828 859 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.72 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 165 182 469 83 88 504 649 - - 752 - -
+          Stage 1 483 461 - 471 420 - - - - - - -
+          Stage 2 631 559 - 325 296 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 122 168 469 74 81 504 649 - - 752 - -
+Mov Cap-2 Maneuver 122 168 - 74 81 - - - - - - -
+          Stage 1 454 433 - 463 413 - - - - - - -
+          Stage 2 544 550 - 293 278 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 25.12 27.07 0.19 0.56
+HCM LOS D D
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 649 - - 124 469 229 752 - -
+HCM Lane V/C Ratio 0.016 - - 0.127 0.036 0.29 0.06 - -
+HCM Ctrl Dly (s/v) 10.6 - - 38.1 13 27.1 10.1 - -
+HCM Lane LOS B - - E B D B - -
+HCM 95th %tile Q(veh) 0 - - 0.4 0.1 1.2 0.2 - -
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Projected (Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 1
+Lane Group EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Volume (vph) 0 964 888 41 0 63
+Future Volume (vph) 0 964 888 41 0 63
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12
+Grade (%) 0% 0% 0%
+Storage Length (ft) 0 0 0 0
+Storage Lanes 0 0 0 1
+Taper Length (ft) 75 75 75 75
+Link Speed (mph) 45 45 25
+Link Distance (ft) 201 372 181
+Travel Time (s) 3.0 5.6 4.9
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.94 0.94 0.94 0.94 0.94 0.94
+Growth Factor 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 2% 1% 0% 0% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+2: West Chester Pike (SR 0003) & Eastern Site RIRO Driveway 2028 Projected (Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 2
+Intersection
+Int Delay, s/veh 0.4
+Movement EBL EBT WBT WBR SBL SBR
+Lane Configurations
+Traffic Vol, veh/h 0 964 888 41 0 63
+Future Vol, veh/h 0 964 888 41 0 63
+Conflicting Peds, #/hr 0 0 0 0 0 0
+Sign Control Free Free Free Free Stop Stop
+RT Channelized - None - None - None
+Storage Length - - - - - 0
+Veh in Median Storage, # - 0 0 - 0 -
+Grade, % - 0 0 - 0 -
+Peak Hour Factor 94 94 94 94 94 94
+Heavy Vehicles, % 0 2 1 0 0 0
+Mvmt Flow 0 1026 945 44 0 67
+Major/Minor Major1 Major2 Minor2
+Conflicting Flow All - 0 - 0 - 494
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Critical Hdwy - - - - - 7.2
+Critical Hdwy Stg 1 - - - - - -
+Critical Hdwy Stg 2 - - - - - -
+Follow-up Hdwy - - - - - 2.9
+Pot Cap-1 Maneuver 0 - - - 0 560
+          Stage 1 0 - - - 0 -
+          Stage 2 0 - - - 0 -
+Platoon blocked, % - - -
+Mov Cap-1 Maneuver - - - - - 560
+Mov Cap-2 Maneuver - - - - - -
+          Stage 1 - - - - - -
+          Stage 2 - - - - - -
+Approach EB WB SB
+HCM Ctrl Dly, s/v 0 0 12.3
+HCM LOS B
+Minor Lane/Major Mvmt EBT WBT WBR SBLn1
+Capacity (veh/h) - - - 560
+HCM Lane V/C Ratio - - - 0.12
+HCM Ctrl Dly (s/v) - - - 12.3
+HCM Lane LOS - - - B
+HCM 95th %tile Q(veh) - - - 0.4
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway2028 Projected (Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+Lanes, Volumes, Timings Synchro 12 Report
+Page 3
+Lane Group EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Volume (vph) 22 0 29 7 4 19 21 435 6 19 364 44
+Future Volume (vph) 22 0 29 7 4 19 21 435 6 19 364 44
+Ideal Flow (vphpl) 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800 1800
+Lane Width (ft) 12 12 12 12 12 12 10 11 11 11 11 11
+Grade (%) -4% 5% -1% -1%
+Storage Length (ft) 0 0 0 0 100 90 115 0
+Storage Lanes 0 1 0 0 1 1 1 0
+Taper Length (ft) 75 75 75 75 75 75 75 75
+Link Speed (mph) 25 25 40 40
+Link Distance (ft) 107 145 413 498
+Travel Time (s) 2.9 4.0 7.0 8.5
+Confl. Peds. (#/hr)
+Confl. Bikes (#/hr)
+Peak Hour Factor 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92 0.92
+Growth Factor 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100%
+Heavy Vehicles (%) 0% 0% 0% 0% 0% 0% 0% 1% 0% 0% 1% 0%
+Bus Blockages (#/hr) 0 0 0 0 0 0 0 0 0 0 0 0
+Parking  (#/hr)
+Mid-Block Traffic (%) 0% 0% 0% 0%
+Shared Lane Traffic (%)
+Intersection Summary
+Area Type: Other
+
+3: N Chester Road (SR 0352) & Site Driveway/Westtown Business Center Driveway2028 Projected (Build) Conditions
+Timing Plan: Saturday Midday Peak Hour
+HCM 7th TWSC Synchro 12 Report
+Page 4
+Intersection
+Int Delay, s/veh 1.7
+Movement EBL EBT EBR WBL WBT WBR NBL NBT NBR SBL SBT SBR
+Lane Configurations
+Traffic Vol, veh/h 22 0 29 7 4 19 21 435 6 19 364 44
+Future Vol, veh/h 22 0 29 7 4 19 21 435 6 19 364 44
+Conflicting Peds, #/hr 0 0 0 0 0 0 0 0 0 0 0 0
+Sign Control Stop Stop Stop Stop Stop Stop Free Free Free Free Free Free
+RT Channelized - - Stop - - None - - None - - None
+Storage Length - - 0 - - - 100 - 90 115 - -
+Veh in Median Storage, # - 0 - - 0 - - 0 - - 0 -
+Grade, % - -4 - - 5 - - -1 - - -1 -
+Peak Hour Factor 92 92 92 92 92 92 92 92 92 92 92 92
+Heavy Vehicles, % 0 0 0 0 0 0 0 1 0 0 1 0
+Mvmt Flow 24 0 32 8 4 21 23 473 7 21 396 48
+Major/Minor Minor2 Minor1 Major1 Major2
+Conflicting Flow All 982 986 420 955 1003 473 443 0 0 479 0 0
+          Stage 1 461 461 - 518 518 - - - - - - -
+          Stage 2 521 525 - 437 485 - - - - - - -
+Critical Hdwy 6.3 5.7 5.8 8.1 7.5 6.7 4.3 - - 4.3 - -
+Critical Hdwy Stg 1 5.3 4.7 - 7.1 6.5 - - - - - - -
+Critical Hdwy Stg 2 5.3 4.7 - 7.1 6.5 - - - - - - -
+Follow-up Hdwy 3 4 3.1 3 4 3.1 3 - - 3 - -
+Pot Cap-1 Maneuver 315 311 704 203 185 586 845 - - 821 - -
+          Stage 1 733 630 - 532 464 - - - - - - -
+          Stage 2 687 599 - 605 485 - - - - - - -
+Platoon blocked, % - - - -
+Mov Cap-1 Maneuver 282 295 704 184 175 586 845 - - 821 - -
+Mov Cap-2 Maneuver 282 295 - 184 175 - - - - - - -
+          Stage 1 715 614 - 517 452 - - - - - - -
+          Stage 2 639 582 - 563 473 - - - - - - -
+Approach EB WB NB SB
+HCM Ctrl Dly, s/v 14.07 17.46 0.43 0.42
+HCM LOS B C
+Minor Lane/Major Mvmt NBL NBT NBR EBLn1 EBLn2WBLn1 SBL SBT SBR
+Capacity (veh/h) 845 - - 282 704 321 821 - -
+HCM Lane V/C Ratio 0.027 - - 0.085 0.045 0.101 0.025 - -
+HCM Ctrl Dly (s/v) 9.4 - - 19 10.4 17.5 9.5 - -
+HCM Lane LOS A - - C B C A - -
+HCM 95th %tile Q(veh) 0.1 - - 0.3 0.1 0.3 0.1 - -
+
+ 
+ 
+APPENDIX 
+HCM Queue Analysis 
+  
+ E: 
+
+Weekday P.M. Peak Hour
+2010 HCM, Equation 19-68
+T Time (in hr); usually 0.25 or 1 1
+V Arrival rate (veh / hr); unadjusted entering vehicles 42
+C Service rate (veh / hr) 130
+Q95 95th percentile queue, in vehicles 1.4
+Note that this method is an approximation; it is normally used for unsiganlized queues.
+In this instance, we are assuming that the end of the drive-through lane acts as the
+stop, and the capacity is influenced by the service rate of the drive-through rather
+than the movement.
+Poisson Method
+There's also the Poisson method; this link has a calculator and a good write-up of
+the method.  You simply need to enter the top two lines (arrival rate and service 
+rate) and it will give you the average number of customers (vehicles) and 
+customers in the queue (vehicles in the queue).
+https://www.omnicalculator.com/math/queueing-theory
+
+Saturday Midday Peak Hour
+2010 HCM, Equation 19-68
+T Time (in hr); usually 0.25 or 1 1
+V Arrival rate (veh / hr); unadjusted entering vehicles 76
+C Service rate (veh / hr) 130
+Q95 95th percentile queue, in vehicles 3.7
+Note that this method is an approximation; it is normally used for unsiganlized queues.
+In this instance, we are assuming that the end of the drive-through lane acts as the
+stop, and the capacity is influenced by the service rate of the drive-through rather
+than the movement.
+Poisson Method
+There's also the Poisson method; this link has a calculator and a good write-up of
+the method.  You simply need to enter the top two lines (arrival rate and service 
+rate) and it will give you the average number of customers (vehicles) and 
+customers in the queue (vehicles in the queue).
+https://www.omnicalculator.com/math/queueing-theory
+
+ 
+ 
+APPENDIX F: 
+Auxiliary Turn Lane Warrant Analysis 
+ 
+G:
+ F: 
+
+ 
+ 
+West Chester Pike (SR 0003) &  
+Right-In/Right-Out Driveway 
+ 
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Right Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Right Turn Lane Storage Length: Feet
+N/A
+N/A
+N/A
+N/A
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+N/A
+Additional Findings:
+-
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 20 2.0% 21
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No
+50-60
+1166 2.0% 1178
+N/A
+N/A
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+Unsignalized
+60
+21
+N/A
+N/A
+No
+Include?
+2
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+45
+Level
+N/A
+N/A
+N/A
+N/A
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+West Chester Pike (SR 0003) & Eastern Right-In/Right-Out Driveway
+2028 Build
+No
+-
+No
+No
+-
+Right Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+N/A
+N/A
+N/A
+N/A
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+DividedPM Peak hour
+N/A
+Figure 12
+No
+1199
+21
+7/10/2026 2 West Chester Pike RIRO DW PM.xlsx
+
+1199, 21
+0
+20
+40
+60
+80
+100
+120
+140
+160
+0 250 500 750 1000 1250 1500 1750
+Right Turning Traffic (VPH)
+Advancing Volume including Right Turns (VPH)
+Figure 12. Warrant for right turn lanes on four-lane roadways 
+(45 mph or greater speeds, unsignalized and signalized intersections)
+Volume Data Point
+Right Turn 
+Lane Not 
+Warranted
+Right Turn Lane
+Warranted
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Right Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Right Turn Lane Storage Length: Feet
+N/A
+125
+N/A
+125
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+1.0
+Additional Findings:
+-
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 41 2.0% 42
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No
+50-60
+888 2.0% 897
+N/A
+N/A
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+Unsignalized
+60
+42
+N/A
+N/A
+No
+Include?
+2
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+45
+Level
+N/A
+N/A
+N/A
+N/A
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+West Chester Pike (SR 0003) & Eastern Right-In/Right-Out Driveway
+2028 Build
+No
+-
+No
+No
+-
+Right Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+N/A
+N/A
+N/A
+N/A
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+DividedSAT Peak hour
+N/A
+Figure 12
+Yes
+939
+42
+7/10/2026 2 West Chester Pike RIRO DW PM.xlsx
+
+939, 42
+0
+20
+40
+60
+80
+100
+120
+140
+160
+0 250 500 750 1000 1250 1500 1750
+Right Turning Traffic (VPH)
+Advancing Volume including Right Turns (VPH)
+Figure 12. Warrant for right turn lanes on four-lane roadways 
+(45 mph or greater speeds, unsignalized and signalized intersections)
+Volume Data Point
+Right Turn 
+Lane Not 
+Warranted
+Right Turn Lane
+Warranted
+
+ 
+ 
+N Chester Road (SR 0352) & 
+Site Driveway 
+ 
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Left Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Left Turn Lane Storage Length: Feet
+N/A
+N/A
+N/A
+N/A
+N/A
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+575
+777
+10
+1.74%
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+10
+545
+UndividedPM Peak hour
+2.0%
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+N Chester Road (SR 0352) & Site Driveway
+2028 Build
+Yes
+-
+Yes
+Yes 43
+700
+30
+-
+Left Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+0.0%
+Unsignalized
+40
+Level
+43
+1.0% 704
+0.0% 30
+14
+1
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+60
+10
+Figure 2
+No
+Yes
+14
+Include?
+700 1.0% N/A
+10
+551
+0.0%
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+0.0%
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 30 0.0% N/A
+0.0%
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No 43
+50-60
+N/A
+N/A
+N/A
+N/A
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+N/A
+Additional Findings:
+-
+7/10/2026 3 N Chester Road Driveway PM.xlsx
+
+575, 777
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+0 200 400 600 800 1000 1200 1400 1600
+Opposing Volume (VPH)
+Advancing Volume (VPH)
+Figure 2. Warrant for left turn lanes on two-lane highways
+(40 mph speed, unsignalized and signalized intersections)
+(L = % Left Turns in Advancing Volume)
+Volume Data Point
+1.7%
+Left Turn 
+Lane Not
+Warranted
+Left Turn Lane
+Warranted
+1%2%3%4%5%10%15%20%30%40%
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Right Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Right Turn Lane Storage Length: Feet
+N/A
+Figure 9
+No
+734
+30
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+N/A
+N/A
+N/A
+N/A
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+10
+545
+UndividedPM Peak hour
+2.0%
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+N Chester Road (SR 0352) & Site Driveway
+2028 Build
+Yes
+-
+Yes
+Yes 43
+700
+30
+-
+Right Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+0.0%
+Unsignalized
+40
+Level
+N/A
+1.0% N/A
+0.0% N/A
+N/A
+1
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+60
+30
+N/A
+N/A
+Yes
+14
+Include?
+700 1.0% 704
+N/A
+N/A
+0.0%
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+0.0%
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 30 0.0% 30
+0.0%
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No 43
+50-60
+N/A
+N/A
+N/A
+N/A
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+N/A
+Additional Findings:
+-
+7/10/2026 3 N Chester Road Driveway PM.xlsx
+
+734, 30
+0
+20
+40
+60
+80
+100
+120
+140
+160
+200 400 600 800 1000 1200
+Right Turning Traffic (VPH)
+Advancing Volume including Right Turns (VPH)
+Figure 9. Warrant for right turn lanes on two-lane roadways 
+(40 mph or lower speeds, unsignalized and signalized intersections)
+Volume Data Point
+Right Turn 
+Lane Not 
+Warranted
+Right Turn Lane
+Warranted
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Left Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Left Turn Lane Storage Length: Feet
+N/A
+N/A
+N/A
+N/A
+N/A
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+469
+433
+21
+4.48%
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+21
+435
+UndividedSAT Peak hour
+1.0%
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+N Chester Road (SR 0352) & Site Driveway
+2028 Build
+Yes
+-
+Yes
+Yes 19
+364
+44
+-
+Left Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+0.0%
+Unsignalized
+40
+Rolling
+19
+1.0% 370
+0.0% 44
+6
+1
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+60
+21
+Figure 2
+No
+Yes
+6
+Include?
+364 1.0% N/A
+21
+442
+0.0%
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+0.0%
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 44 0.0% N/A
+0.0%
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No 19
+50-60
+N/A
+N/A
+N/A
+N/A
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+N/A
+Additional Findings:
+-
+7/10/2026 3 N Chester Road Driveway SAT.xlsx
+
+469, 433
+0
+100
+200
+300
+400
+500
+600
+700
+800
+900
+0 200 400 600 800 1000 1200 1400 1600
+Opposing Volume (VPH)
+Advancing Volume (VPH)
+Figure 2. Warrant for left turn lanes on two-lane highways
+(40 mph speed, unsignalized and signalized intersections)
+(L = % Left Turns in Advancing Volume)
+Volume Data Point
+4.5%
+Left Turn 
+Lane Not
+Warranted
+Left Turn Lane
+Warranted
+1%2%3%4%5%10%15%20%30%40%
+
+Turn Lane Warrant and Length Analysis
+Workbook
+Municipality: Analysis Date:
+County: Conducted By:
+PennDOT Engineering District: Checked By:
+Agency/Company Name:
+Intersection & Approach Description:
+Analysis Period: Number of Approach Lanes:
+Design Hour: Undivided or Divided Highway:
+Intersection Control:
+Posted Speed Limit (MPH):
+Type of Terrain:
+Advancing Volume:
+Opposing Volume:
+Left Turn Volume:
+% Left Turns in Advancing Volume:
+Advancing Volume:
+Right Turn Volume:
+Applicable Warrant Figure: Applicable Warrant Figure:
+Warrant Met?:
+Intersection Control:
+Design Hour Volume of Turning Lane:
+Cycles Per Hour (Assumed):
+Cycles Per Hour (If Known): Average # of Vehicles/Cycle:
+Right Turn Lane Storage Length, Condition A: Feet
+Condition B: Feet
+Condition C: Feet
+Required Right Turn Lane Storage Length: Feet
+N/A
+Figure 9
+No
+414
+44
+STUDY LOCATION AND ANALYSIS INFORMATION
+VOLUME CALCULATIONS
+TURN LANE WARRANT FINDINGS
+Movement
+N/A
+N/A
+N/A
+N/A
+Advancing
+Opposing
+Left
+Through
+Right
+Volume % Trucks PCEV
+Left
+Through
+Right
+21
+435
+UndividedSAT Peak hour
+1.0%
+Westtown Township 7/10/2026
+Chester County DM
+6 DR
+TPD, Inc
+N Chester Road (SR 0352) & Site Driveway
+2028 Build
+Yes
+-
+Yes
+Yes 19
+364
+44
+-
+Right Turn LaneLeft or Right-Turn Lane Analysis?:
+N/A
+0.0%
+Unsignalized
+40
+Rolling
+N/A
+1.0% N/A
+0.0% N/A
+N/A
+1
+Left Turn Lane Volume Calculations
+Right Turn Lane Volume Calculations
+Unsignalized
+60
+44
+N/A
+N/A
+Yes
+6
+Include?
+364 1.0% 370
+N/A
+N/A
+0.0%
+B or C
+A A C B B or C B
+TURN LANE LENGTH CALCULATIONS
+Type of Traffic Control
+High Low High Low High Low
+Turn Demand Volume
+Speed (MPH)
+0.0%
+Additional Comments / Justifications:
+Include? Volume % Trucks PCEVMovement
+Through
+Right - 44 0.0% 44
+0.0%
+Left Turn Lane Warrant Findings Right Turn Lane Warrant Findings
+PennDOT Publication 46, Exhibit 11-6
+Signalized
+Unsignalized
+Warrant Met?:
+Advancing
+Left No 19
+50-60
+N/A
+N/A
+N/A
+N/A
+A A B or C B or C B or C
+25-35
+Type of Analysis
+40-45
+N/A
+Additional Findings:
+-
+7/10/2026 3 N Chester Road Driveway SAT.xlsx
+
+414, 44
+0
+20
+40
+60
+80
+100
+120
+140
+160
+200 400 600 800 1000 1200
+Right Turning Traffic (VPH)
+Advancing Volume including Right Turns (VPH)
+Figure 9. Warrant for right turn lanes on two-lane roadways 
+(40 mph or lower speeds, unsignalized and signalized intersections)
+Volume Data Point
+Right Turn 
+Lane Not 
+Warranted
+Right Turn Lane
+Warranted

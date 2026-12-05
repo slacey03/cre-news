@@ -1,0 +1,196 @@
+ 
+ 
+ 
+ 
+July 17, 2026 
+ 
+Liudmila (Mila) Carter, Township Manager 
+Director of Planning and Zoning  
+Westtown Township 
+1039 Wilmington Pike 
+West Chester, PA 19382 
+ 
+Re:  Westtown School Dining Hall 
+ Response to Comments #3  
+ 
+Please find our written responses and enclosed revised plans in response to Cedarville Engineering Group’s 
+(CEG) comments June 25, 2026.  
+Chapter 144 – Westtown Township Stormwater Management Ordinance 
+10. Current Comment: The Applicant responded that the Waiver Request has been updated on the cover 
+sheet. CEG has no objections to the Waiver Request conditioned upon addressing all other outstanding 
+stormwater management comments. 
+Studio Sustena Response: Noted. 
+13. Comment remains unresolved. A note shall be added to the Plan clearly stating that field measurements 
+to confirm an equivalent volume of storage is provided during demolition, and submitted to document the 
+same, prior to construction of the relocated facility. 
+Studio Sustena Response: A note clearly stating that field measurements to confirm an equivalent volume of 
+storage is provided prior to demolition of the facility has been added to G-001 and L-020. A note stating that 
+documentation of the existing dimensions and storage volume of BMP-2 shall be submitted to the Engineer 
+for documentation has also been added to G-001 and L-020. 
+14. The PADEP Volume Management Worksheet has been provided as requested. The drainage areas 
+provided on the PADEP worksheets and the Pre and Post Development Area Reports found in Appendix A-1 
+cannot be verified against the Plans. Currently, the Pre Development Drainage Area Plan does not clearly 
+delineate all the drainage areas accounted for in the area reports.   
+The Drainage Area Plans shall be revised to clearly delineate and label all of the drainage areas to be 
+consistent with the calculations. Currently Drainage Area EX-1 is not delineated on the Pre-Development 
+Watershed Map. Drainage area EX-2 is shown on the Plans to be 3,053 SF with 2,516 sf of impervious and 
+open space in good condition as 537 sf; the area Report indicates impervious surface as 1,778 sf and open 
+space as 1,209 sf.    
+Studio Sustena Response:  L161 has been revised to clearly delineate and label drainage areas EX-1, EX-2, 
+and EX-3 on the Pre-Development Watershed Map. Drainage area EX-2 is the existing land cover 
+superimposed over the post-development drainage area boundary to BMP-2 (Existing Recharge Bed) and is 
+
+
+used solely for the pre- vs. post-development land cover comparison across the Limit of Disturbance. 
+Drainage area EX-2 is therefore the same size and shape as drainage area PR-2. The drainage area to the 
+existing stone recharge bed under existing conditions, within the limit of disturbance, is 3,053 SF (2,516 SF 
+impervious, 537 SF open space in good condition), as shown on the Plan. This 3,053 SF drainage area is 
+shown on L161 to demonstrate that the pre-development flows to BMP-2 are reduced in the post-
+development condition, which can be confirmed by comparing this area to drainage area PR-2. 
+22. The Applicant has provided inlet area breakdown and peak flows for each of the structures but not pipe 
+calculations as required. The following comments shall be addressed:   
+ Calculations shall be provided to show the flow in the system, pipe size, allowable flow, actual flow 
+and velocity. 
+Studio Sustena Response: Excel calculations showing the flow in the system, pipe size, allowable 
+flow, and the actual flow during 100-yr storm were included in the previous submission. Calculations 
+for the actual velocity during 100-yr storm have been added to Appendix A-3 of the Stormwater 
+Report. Please note that that since calculating velocity of partially full pipes is an iterative process, 
+actual pipe velocity during the 100-year storm was calculated in Excel using the Goal Seek function. 
+ A minimum one foot of freeboard between the hydraulic grade line (HGL) of the design storm. 
+Studio Sustena Response: The hydraulic grade line calculations have been added to Appendix A-3. 
+Linework has also been added to the drainage profiles to delineate the elevation of the 1-ft of 
+freeboard over the HGL on sheet L400. 
+ Velocity within the storm sewer system shall be no less than three feet per second and no greater 
+than 11 feet per second for the design storm peak flow. 
+Studio Sustena Response: The proposed design meets these requirements. Please see the “100-
+Year Velocity (fps)” column on the pipe capacity table on L121 for pipe velocities within the storm 
+sewer system during the 100-yr design storm. Calculations for the velocity within the storm sewer 
+system have been added to Appendix A-3. 
+ Storm sewer profiles shall be revised to indicate the maximum and minimum pipe cover. 
+Studio Sustena Response: Storm sewer profiles have been revised to call out the maximum and 
+minimum cover over each pipe. 
+24. Comments from the May 15, 2026 review remain unresolved pertaining to the second and third bullet 
+comments. 
+ The callout for the #57 stone shall be revised to specify “in accordance with R-Tank specifications”. 
+Studio Sustena Response: The callout for the #57 stone has been revised to specify “in accordance 
+with R-Tank specifications.” Please see the updated detail 2/L540. 
+ A note is added to both BMP details which clearly states “all stone is to be clean washed” to ensure 
+no fines, dust, or undesirable material is within the BMP storage areas. 
+Studio Sustena Response: Details 2/L-540 and 5/L541 now specify the use of clean washed stone. 
+
+30. The proposed outlet filters and snouts shall be labeled on the Site Plan to clearly indicate which 
+structures are provided as water quality devices as previously required. Previous comment remains 
+unaddressed.  Please add a column to the table to indicate each structure that is provided as a water quality 
+device. 
+Studio Sustena Response: A column has been added to the table on Sheet L121 to indicate each structure 
+that is provided as a water quality device.  
+32. A Stormwater Management Operation & Maintenance Agreement must be executed and recorded for the 
+proposed stormwater BMPs to be incorporated. The O&M Agreement will be provided by Westtown Township 
+at the time that stamped and approved Plans are issued for the project. The applicable signatures must be 
+signed by the property owner prior to Plan recording. This comment is for informational purposes only. 
+Studio Sustena Response: Noted. 
+33. The Applicant shall notify the Municipality and CEG a minimum of 72 hours in advance of construction 
+activities to schedule site inspections. This comment is for informational purposes only. 
+Studio Sustena Response: Noted. 
+ 
+Chapter 149 – Subdivision of Land 
+37. A waiver has been requested from Section 149-700.A of the Ordinance instead of Section 149-600.C. 
+CEG has no objection to consideration of this waiver should the request be revised to reference 149-600.C 
+above instead of a waiver from the requirement to submit final plans within 60 days of preliminary plan 
+approval. This comment remains unaddressed.  Cover Sheet CS still references 149-600.A. 
+Studio Sustena Response: The waiver request has been revised to reference 149-600.C. instead of 149-
+600.A. 
+43. This comment remains applicable. Refer to Comment 22 above. 
+Studio Sustena Response: Please see response to Comment 22 above. 
+51. Section 149-903.B - All streets, whether public or private, shall be designed and constructed in 
+accordance with Township regulations. 
+ Section 149-907.A - Streets shall intersect as nearly as possible at right angles but in no event at less 
+than an angle of 60°. This comment shall remain applicable until a satisfactory letter is issued by the 
+Township Traffic Engineer. 
+Studio Sustena Response: Noted.  
+ The Applicant has responded that a clear sight triangle has been added to the Plans, however it is 
+unclear where this triangle is located. The clear sight triangle shall be added to the Landscape Plans 
+and Site Plan (L030, L140, L142, and L143). This comment shall remain applicable until a 
+satisfactory letter is issued by the Township Traffic Engineer. 
+
+Studio Sustena Response: Noted. 
+ The provided pavement details shall specify material information consistent with PennDOT 
+Publication 408 and to the satisfaction of the Township Traffic Engineer. 
+Studio Sustena Response: The provided pavement details have been revised to specify material 
+information consistent with PennDOT Publication 408 to the satisfaction of the Township Traffic 
+Engineer. As requested in discussion with the Township Engineer on July 9th 2026, the following 
+updates have been made to satisfy this comment: 
+o Heavy Duty Vehicular Asphalt Pavement (Detail 1/L-510): Depth of 2A modified stone 
+aggregate subbase was increased from 4” to 6” depth 
+o Heavy Duty Vehicular Asphalt Pavement (Detail 1/L-510): Concrete base course was 
+changed from Superpave 19MM to Superpave 25MM 
+o Asphalt Pavement – Vehicular (Detail 4/L-510): Asphalt Binder Course increased from 2.5” 
+to 3” depth 
+o Loading dock area has also been converted to heavy duty vehicular asphalt 
+Please see the revisions on Sheet L100 and Sheet L510.  
+52. A waiver has been requested from the above-referenced section of the Ordinance. This comment is for 
+informational purposes only. 
+Studio Sustena Response: Noted. 
+55. In the Table on Sheet L030, the specimen tree diameter to be removed is listed as 138”, but the 
+compensatory planting specimen tree diameter is listed as 168”. Please confirm that the specimen tree 
+diameter to be removed is correct, and that the intent is to exceed the 1:1 planting ratio per the Ordinance. 
+Studio Sustena Response: Specimen tree diameter of 138” is incorrect and has been revised to 168”.  
+56. A waiver has been requested from this section of the Ordinance. This comment is for informational 
+purposes only. 
+Studio Sustena Response: Noted. 
+59. CEG defers all comments regarding the sanitary sewer and sewage disposal to the Westtown Township 
+Sewer Authority. This comment shall remain applicable until a satisfactory letter is issued by the Township 
+Sewer Authority. 
+Studio Sustena Response: Noted. 
+Chapter 170 – Zoning 
+60. The Applicant has requested a variance from Section 170-402(D)2 to allow for temporary disturbance of 
+prohibitive steep slopes during construction.  CEG notes this matter must go before the Zoning Hearing 
+Board. 
+Studio Sustena Response: The requested variance was approved by the Zoning Hearing Board on June 10th, 
+2026. A note of the variance approval by the zoning hearing board has been added to the cover sheet.  
+
+63. Conformance with the applicable setback and bulk regulations of the site listed in Section 170-702.E are 
+subject to the review and approval of the Westtown Township Zoning Officer. This comment shall remain 
+applicable until a satisfactory letter is issued by the Township Zoning Officer. 
+Studio Sustena Response: Noted. 
+66. Comment remains unaddressed. The site lighting, per the Calculation Summary Table on the Electrical – 
+Photometric Site Plan, exceeds the Maintained Average Illumination levels, Average: Minimum, and 
+Maximum: Minimum requirements of Section 170-154.D  The site lighting shall be revised to provide 
+compliance with the Ordinance. 
+Studio Sustena Response: A revised lighting plan that is compliant with the Ordinance has been provided with 
+the resubmission. 
+67. Comment remains unaddressed. The Applicant has responded that the proposed project will not result in 
+an increase in the number of employees or other users of the school and no change in parking is required. 
+CEG defers to the Township Zoning Officer regarding this comment as it is a new/additional structure but 
+does not create more students for school use. CEG notes that one parking space is proposed to be removed 
+and striped at the parking lot to the north. 
+Studio Sustena Response: Studio Sustena notes the deference to the Township Zoning Officer regarding this 
+comment. The removal and striping of one parking spot in the north parking lot was included to allow for safer 
+emergency vehicle movement based on the updated driveway configuration. The change was coordinated 
+with Westtown School based on staff usage. The Health Center staff only require three spaces, therefore the 
+school approved reducing the Health Center lot from six to five spaces. 
+Additional Comments 
+71. Section 149-903.C.(1). The Applicant has requested a waiver from this section of the Ordinance. CEG 
+defers recommendations regarding this waiver request to the Township Traffic Engineer. 
+Studio Sustena Response: Noted. 
+72. Section 149-907.F - Street curb intersections shall be rounded by a tangent arc with a minimum radius of 
+35 feet. The Applicant has requested a waiver from this section of the Ordinance. CEG defers 
+recommendations regarding this waiver request to the Township Traffic Engineer. 
+Studio Sustena Response: Noted. 
+73. Section 170-1513.B - Minimum interior drive widths. The Applicant has requested a variance from this 
+section of the Ordinance. CEG defers recommendations regarding this variance request to the Township 
+Traffic Engineer but notes that the request must be presented before the Zoning Hearing Board. 
+Studio Sustena Response: The requested variance was approved by the Zoning Hearing Board on June 10th, 
+2026. A note of the variance approval by the zoning hearing board has been added to the cover sheet. 
+ 
+ 
+
+Please let us know if you are in need of any additional information. 
+ 
+  
+Sincerely,  
+ 
+  
+ 
+Michael Ryan, PE 
+Senior Civil Engineer, Studio Sustena 

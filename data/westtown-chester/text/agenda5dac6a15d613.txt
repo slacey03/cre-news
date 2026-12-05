@@ -1,0 +1,3173 @@
+ 
+ 
+ 
+EROSION & SEDIMENT CONTROL REPORT 
+ 
+ 
+FOR 
+  
+ 
+ 
+1013 Shiloh Road 
+Westtown Township 
+Chester County, Pennsylvania 
+  
+ 
+ 
+June 11, 2025 
+ 
+ 
+ 
+Howell Engineering # 3868 
+ 
+ 
+ 
+Prepared for: 
+ 
+Fox Clearing, LLC 
+227 Granite Run Drive, Suite 100 
+Lancaster, PA 17601 
+ 
+ 
+ 
+ 
+Prepared by: 
+HOWELL ENGINEERING. 
+1250 Wrights Lane, West Chester, PA 19380 
+Phone:  610-918-9002    Fax:  610-918-9003 
+
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page i 
+   
+ 
+TABLE OF CONTENTS 
+Section Page 
+ 
+1.0 INTRODUCTION ........................................................................................................................... 1 
+ 1.1 Land Use ............................................................................................................................. 1 
+ 
+2.0 SITE SOILS  ............................................................................................................................... 2 
+ 2.1 Soil Limitations ................................................................................................................... 3 
+ 
+3.0 EROSION AND SEDIMENT CONTROL NARRATIVE........................................................... 4-5 
+ 3.1 Erosion and Sediment Control Facilities ............................................................................ 4 
+ 3.2 Temporary Control Measures ............................................................................................. 4 
+ 3.3 Permanent Control Measures .............................................................................................. 5 
+ 3.4 Maintenance of Erosion Control Facilities ......................................................................... 5 
+ 3.5 Construction Notice ............................................................................................................ 5 
+ 
+  
+APPENDICES 
+ 
+Appendix A Soil Resource Report 
+Appendix B Sediment Basin/Trap Calculation  
+Appendix C Riprap Calculations 
+Appendix D Compost Filter Sock Calculations 
+Appendix E Swale Calculations 
+Appendix F Anti-Seep Collars Calculations 
+ 
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page 1 
+   
+1.0 INTRODUCTION  
+ 
+This Erosion Control Report presents the preliminary permanent control measures/facilities required to 
+support construction activities for the Stokes Estate Residential Development .  The 80 +/-acre combined 
+tract is located in Westtown Township (Figure 1-1).   
+ 
+The proposed land development consists of constructing 75 residential dwelling units combined with 
+three (3) existing dwellings (total 85 homes), access roads, stormwater management facilities, and public 
+utilities.  Two (2) access points to the parcel will be off Shiloh Road. The buildings and roads will be 
+constructed to comply with design standards and safety requirements of the Townships and local Fire 
+Marshals.    
+ 
+1.1 LAND USE 
+ 
+The existing land is currently utilized for agriculture and residential with pastures for livestock, with a few 
+hedgerows and mature trees scattered throughout, mostly along the existing driveway and near the existing 
+residence and outbuildings.  The site generally drains to two separate water bodies, where the southern 
+portion of the property drains to an Unnamed Tributary to the East Branch of Chester Creek that flows 
+through the property, and the eastern end of the site drains directly to the East Branch of Chester Creek, 
+also on the property.  Therefore, the entire site is located in the Chester Creek watershed. Per Pennsylvania 
+Department of Environmental Protection, 25 Pa. Code, 93.9g “Water Quality Standards” Chester Creek is 
+classified as Trout Stocking Fishery (TSF).   
+ 
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page 2 
+   
+2.0 SITE SOILS: 
+ 
+Site soils mapping provided by the United States Department of Agriculture Natural Resources 
+Conservation Service – Web Soil Survey.  According to the Web Soil Survey mapping, the following soil 
+types are located within the project study area;  
+ 
+Baile Silt Loam (Ba) 
+Codorus Silt Loam (Co) 
+Gladstone Gravelly Loam (GdB) (GdC) (GfD) 
+Hatboro Silt Loam (Ha) 
+Manor Loam (MaD) 
+Urban land – Gladstone complex, 0 to 8 percent 
+ 
+Refer to Appendix E for Soils Map and report. 
+ 
+2.1 SOIL LIMITATIONS: 
+ 
+Shallow bedrock and groundwater were encountered throughout the site in the majority of the 
+test locations.  See the Infiltration Report for further detail and soil testing locations. D.L. 
+Howell has taken into consideration these known soil limitations when designing the 
+infiltration BMPs for the project.  
+ 
+If during construction, any other unknown soil limitation (i.e. bedrock or high water) is 
+discovered the contractor is responsible for immediately contacting the site geo-technical 
+engineer, design engineer, conservation district and the township engineer for an appropriate 
+solution.  The site design drawings contain a pumped water filter bag detail which should be 
+utilized if any excavations need to be dewatered due to high groundwater or excessive rainfall.  
+ 
+Geologic formations/soil conditions that may have the potential to cause pollution:  
+The project site lies within a Granodiorite formation. There is no potential for pollution by 
+limestone on site during earth disturbance activities. If during construction, an unknown 
+geologic formations or soil conditions is discovered the contractor is responsible for 
+immediately contacting the Chester County Conservation District and the design engineer. 
+General Soil Limitations and Resolutions: 
+Acid soil types:  pH lower than 5.5 
+Soil tests should be taken to determine the actual soil ph reaction. A ph of 5.5 should be 
+achieved to resolve this limitation the soil ph should be adjusted by applying lime rates in 
+accordance with the Penn State Agronomy Guide and the recommendations from a reputable 
+laboratory. 
+Wet soil types 
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page 3 
+   
+To resolve this limitation vegetative species that are tolerant to wet conditions should be 
+selected for landscaping. 
+Poor topsoil 
+Soil should be imported from other areas on site. The Chester County Conservation District 
+must approve any deviation from the E&SC sequence. 
+Wet soil types / high water table during excavation activities 
+Water to be pumped to a dewatering structure, see detail 
+Poor suitability for winter grading / frost action 
+Adequate compaction of soil is required for the embankments, pipe backfill, road construction 
+and the building pads. If adequate compaction cannot be achieved due to frost action or wet soil 
+type, either soil should be imported from other areas on site or construction of these facilities 
+should not be worked on during periods prone to frost. The Chester County Conservation 
+District must approve any deviation from the E&SC sequence. 
+Permeable soil for embankment construction 
+Soil should be imported from other areas on site. The Chester County Conservation District 
+must approve any deviation from the E&SC sequence. 
+Poorly suited as sources of topsoil 
+Identifying and resolving characteristics, that render soil types poorly suited as topsoil. 
+Erodible soil 
+Types exhibiting k values greater than 0.36 or plasticity index values lower than 10, limit 
+vegetative stabilization of channels. Resolutions: temporary channel lining, providing 
+permanent channel lining, decreasing channel grade, increasing channel width, selection 
+vegetative with greater retardance, selecting permanent linings other than grasses, and 
+implementing combination of these and other methods. 
+Soils susceptible to sinkhole formation 
+Locate facilities, such as sediment basins or traps or stormwater detention or retention basins, 
+on other soil types. Line reservoir areas with impermeable linings, limiting standing water 
+depths, limiting retention times and implementing combinations of these and/or other methods. 
+ 
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page 4 
+   
+3.0 EROSION AND SEDIMENTATION CONTROL NARRATIVE 
+ 
+3.1 EROSION & SEDIMENT CONTROL FACILITIES 
+ 
+In order to control erosion during construction, compost filter sock, a rock construction 
+entrance, concrete washout, sediment basins/trap, vegetated swale, and a detailed construction 
+sequence, will be utilized. 
+ 
+The erosion controls provided will: 
+• Minimize the extent and duration of earth disturbance by utilizing orange construction 
+fencing, a detailed sequence of construction, and seeding/stabilizing as soon as possible. 
+• Minimize the extent of soil compaction by specifying the installation of orange 
+construction fencing to protect the areas of the proposed infiltration BMPs.   
+• Maximize protection of existing drainage features and vegetation by utilizing perimeter 
+sediment controls, more specifically compost filter sock downslope of all disturbed areas 
+prior to any runoff reaching the stream. 
+• Utilizing compost filter socks, rock filters, rock construction entrances, and staking the 
+limit of disturbance to prevent or minimize generation of increased stormwater runoff. 
+ 
+Thermal impacts are being mitigated by routing construction runoff through sediment basins 
+and traps and then through perimeter erosion control measures, ie. compost filter socks, then 
+through existing well vegetated areas which allow further cooling before entering surface 
+waters. 
+ 
+Drainage areas to the erosion and sediment control facilities have been delineated on the E&S 
+drawings. All erosion and sedimentation controls will be in accordance with PA DEP Chapter 
+102 Rules and Regulations.  
+ 
+ 3.2 TEMPORARY CONTROL MEASURES 
+ 
+Temporary control measures which are proposed for the site are as follows: 
+• Compost filter socks will be provided to retard runoff and collect sediment. 
+• Temporary seeding of topsoil stockpile areas and bare earth areas shall be provided for 
+any area which has been disturbed and will remain unstabilized. 
+• A temporary stone ballast tire cleaner will be provided at the construction entrance. 
+• Five Sediment Basins and one sediment trap 
+ 
+3.3 PERMANENT CONTROL MEASURES 
+ 
+Permanent control measures which are designed to control sediment and erosion and runoff 
+from the site are as follows: 
+• Paved driveways. 
+
+ 
+ 
+1013 Shiloh Road  E&S Control Plan 
+Westtown Township, Pennsylvania  Page 5 
+   
+• Vegetated swale. 
+• Riprap apron at outlet pipe. 
+• All lawn areas shall be adequately seeded and stabilized to provide permanent erosion 
+control after completion of construction. Stabilization means 70% vegetative coverage of 
+all disturbed areas. 
+• All landscaped areas shall be adequately planted and mulched to provide permanent 
+erosion control after completion of construction. 
+• The permanent stormwater management facilities shall control the rate of discharge and 
+volume from the site at rates lower than pre-developed conditions. 
+ 
+ 3.4 MAINTENANCE OF EROSION CONTROL FACILITIES 
+ 
+The General Contractor, or in the absence of a General Contractor, the Owner, shall be 
+responsible for implementing and maintaining all erosion control measures. 
+ 
+At the end of each week and after each runoff event the Contractor shall inspect all drainage 
+and erosion control measures to determine if they still function.  Compost filter socks shall be 
+cleared of sediment when it reaches half-way up the fence. Additional stone ballast shall be 
+placed, if necessary, to control the tracking of mud by construction vehicles onto adjacent roads.   
+ 
+If additional erosion control measures are necessary, they shall be provided as directed by the 
+Township Engineer.  All changes must be approved by the Chester County Conservation 
+District. Sediment deposited behind compost filter socks shall be removed and incorporated 
+into the final grading operations on the site.  It is not to be taken off site. 
+ 
+The operator shall remove from the site, recycle, or dispose of all building material and wastes 
+in accordance with the departments solid waste management regulations at 25 PA CODE 260.1 
+ET SEQ., 271.1 ET SEQ., and 287.1 ET SEQ.  The contractor shall not bury dump, or discharge, 
+any building material wastes at site. 
+ 
+Seeps or springs encountered during construction shall be handled in accordance with the 
+standard and specification for subsurface drain or other approved method.  §102.11(a)(1). 
+  
+When the entire project has become stabilized, any temporary sediment and erosion control 
+measures shall be removed, and the areas stabilized. 
+ 
+ 3.5 CONSTRUCTION NOTICE 
+ 
+This narrative shall be kept with the approved Erosion Control Plan so that it will be a ready 
+reference to all parcel activity. 
+
+ 
+1013 Shiloh Road  Stormwater Management Report 
+Westtown Township, Chester Co.  Page A 
+ 
+APPENDIX A 
+ 
+SOIL RESOURCE REPORT 
+ 
+
+United States
+Department of
+Agriculture
+A product of the National
+Cooperative Soil Survey,
+a joint effort of the United
+States Department of
+Agriculture and other
+Federal agencies, State
+agencies including the
+Agricultural Experiment
+Stations, and local
+participants
+Custom Soil Resource 
+Report for
+Chester County, 
+Pennsylvania
+Stokes Estate (+)
+Natural
+Resources
+Conservation
+Service
+March 22, 2023
+
+Preface
+Soil surveys contain information that affects land use planning in survey areas. 
+They highlight soil limitations that affect various land uses and provide information 
+about the properties of the soils in the survey areas. Soil surveys are designed for 
+many different users, including farmers, ranchers, foresters, agronomists, urban 
+planners, community officials, engineers, developers, builders, and home buyers. 
+Also, conservationists, teachers, students, and specialists in recreation, waste 
+disposal, and pollution control can use the surveys to help them understand, 
+protect, or enhance the environment.
+Various land use regulations of Federal, State, and local governments may impose 
+special restrictions on land use or land treatment. Soil surveys identify soil 
+properties that are used in making various land use or land treatment decisions. 
+The information is intended to help the land users identify and reduce the effects of 
+soil limitations on various land uses. The landowner or user is responsible for 
+identifying and complying with existing laws and regulations.
+Although soil survey information can be used for general farm, local, and wider area 
+planning, onsite investigation is needed to supplement this information in some 
+cases. Examples include soil quality assessments (http://www.nrcs.usda.gov/wps/
+portal/nrcs/main/soils/health/) and certain conservation and engineering 
+applications. For more detailed information, contact your local USDA Service Center 
+(https://offices.sc.egov.usda.gov/locator/app?agency=nrcs) or your NRCS State Soil 
+Scientist (http://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/contactus/?
+cid=nrcs142p2_053951).
+Great differences in soil properties can occur within short distances. Some soils are 
+seasonally wet or subject to flooding. Some are too unstable to be used as a 
+foundation for buildings or roads. Clayey or wet soils are poorly suited to use as 
+septic tank absorption fields. A high water table makes a soil poorly suited to 
+basements or underground installations.
+The National Cooperative Soil Survey is a joint effort of the United States 
+Department of Agriculture and other Federal agencies, State agencies including the 
+Agricultural Experiment Stations, and local agencies. The Natural Resources 
+Conservation Service (NRCS) has leadership for the Federal part of the National 
+Cooperative Soil Survey.
+Information about soils is updated periodically. Updated information is available 
+through the NRCS Web Soil Survey, the site for official soil survey information.
+The U.S. Department of Agriculture (USDA) prohibits discrimination in all its 
+programs and activities on the basis of race, color, national origin, age, disability, 
+and where applicable, sex, marital status, familial status, parental status, religion, 
+sexual orientation, genetic information, political beliefs, reprisal, or because all or a 
+part of an individual's income is derived from any public assistance program. (Not 
+all prohibited bases apply to all programs.) Persons with disabilities who require 
+2
+
+alternative means for communication of program information (Braille, large print, 
+audiotape, etc.) should contact USDA's TARGET Center at (202) 720-2600 (voice 
+and TDD). To file a complaint of discrimination, write to USDA, Director, Office of 
+Civil Rights, 1400 Independence Avenue, S.W., Washington, D.C. 20250-9410 or 
+call (800) 795-3272 (voice) or (202) 720-6382 (TDD). USDA is an equal opportunity 
+provider and employer.
+3
+
+Contents
+Preface.................................................................................................................... 2
+How Soil Surveys Are Made..................................................................................5
+Soil Map.................................................................................................................. 8
+Soil Map................................................................................................................9
+Legend................................................................................................................10
+Map Unit Legend................................................................................................ 11
+Map Unit Descriptions.........................................................................................11
+Chester County, Pennsylvania........................................................................13
+Ba—Baile silt loam...................................................................................... 13
+CaB—Califon loam, 3 to 8 percent slopes.................................................. 14
+Co—Codorus silt loam................................................................................ 16
+GdB—Gladstone gravelly loam, 3 to 8 percent slopes................................17
+GdC—Gladstone gravelly loam, 8 to 15 percent slopes............................. 19
+GfD—Gladstone gravelly loam, 8 to 25 percent slopes, very bouldery.......20
+Ha—Hatboro silt loam................................................................................. 22
+MaD—Manor loam, 15 to 25 percent slopes...............................................23
+UrlB—Urban land-Gladstone complex, 0 to 8 percent slopes.....................25
+4
+
+How Soil Surveys Are Made
+Soil surveys are made to provide information about the soils and miscellaneous 
+areas in a specific area. They include a description of the soils and miscellaneous 
+areas and their location on the landscape and tables that show soil properties and 
+limitations affecting various uses. Soil scientists observed the steepness, length, 
+and shape of the slopes; the general pattern of drainage; the kinds of crops and 
+native plants; and the kinds of bedrock. They observed and described many soil 
+profiles. A soil profile is the sequence of natural layers, or horizons, in a soil. The 
+profile extends from the surface down into the unconsolidated material in which the 
+soil formed or from the surface down to bedrock. The unconsolidated material is 
+devoid of roots and other living organisms and has not been changed by other 
+biological activity.
+Currently, soils are mapped according to the boundaries of major land resource 
+areas (MLRAs). MLRAs are geographically associated land resource units that 
+share common characteristics related to physiography, geology, climate, water 
+resources, soils, biological resources, and land uses (USDA, 2006). Soil survey 
+areas typically consist of parts of one or more MLRA.
+The soils and miscellaneous areas in a survey area occur in an orderly pattern that 
+is related to the geology, landforms, relief, climate, and natural vegetation of the 
+area. Each kind of soil and miscellaneous area is associated with a particular kind 
+of landform or with a segment of the landform. By observing the soils and 
+miscellaneous areas in the survey area and relating their position to specific 
+segments of the landform, a soil scientist develops a concept, or model, of how they 
+were formed. Thus, during mapping, this model enables the soil scientist to predict 
+with a considerable degree of accuracy the kind of soil or miscellaneous area at a 
+specific location on the landscape.
+Commonly, individual soils on the landscape merge into one another as their 
+characteristics gradually change. To construct an accurate soil map, however, soil 
+scientists must determine the boundaries between the soils. They can observe only 
+a limited number of soil profiles. Nevertheless, these observations, supplemented 
+by an understanding of the soil-vegetation-landscape relationship, are sufficient to 
+verify predictions of the kinds of soil in an area and to determine the boundaries.
+Soil scientists recorded the characteristics of the soil profiles that they studied. They 
+noted soil color, texture, size and shape of soil aggregates, kind and amount of rock 
+fragments, distribution of plant roots, reaction, and other features that enable them 
+to identify soils. After describing the soils in the survey area and determining their 
+properties, the soil scientists assigned the soils to taxonomic classes (units). 
+Taxonomic classes are concepts. Each taxonomic class has a set of soil 
+characteristics with precisely defined limits. The classes are used as a basis for 
+comparison to classify soils systematically. Soil taxonomy, the system of taxonomic 
+classification used in the United States, is based mainly on the kind and character 
+of soil properties and the arrangement of horizons within the profile. After the soil 
+5
+
+scientists classified and named the soils in the survey area, they compared the 
+individual soils with similar soils in the same taxonomic class in other areas so that 
+they could confirm data and assemble additional data based on experience and 
+research.
+The objective of soil mapping is not to delineate pure map unit components; the 
+objective is to separate the landscape into landforms or landform segments that 
+have similar use and management requirements. Each map unit is defined by a 
+unique combination of soil components and/or miscellaneous areas in predictable 
+proportions. Some components may be highly contrasting to the other components 
+of the map unit. The presence of minor components in a map unit in no way 
+diminishes the usefulness or accuracy of the data. The delineation of such 
+landforms and landform segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, onsite 
+investigation is needed to define and locate the soils and miscellaneous areas.
+Soil scientists make many field observations in the process of producing a soil map. 
+The frequency of observation is dependent upon several factors, including scale of 
+mapping, intensity of mapping, design of map units, complexity of the landscape, 
+and experience of the soil scientist. Observations are made to test and refine the 
+soil-landscape model and predictions and to verify the classification of the soils at 
+specific locations. Once the soil-landscape model is refined, a significantly smaller 
+number of measurements of individual soil properties are made and recorded. 
+These measurements may include field measurements, such as those for color, 
+depth to bedrock, and texture, and laboratory measurements, such as those for 
+content of sand, silt, clay, salt, and other components. Properties of each soil 
+typically vary from one point to another across the landscape.
+Observations for map unit components are aggregated to develop ranges of 
+characteristics for the components. The aggregated values are presented. Direct 
+measurements do not exist for every property presented for every map unit 
+component. Values for some properties are estimated from combinations of other 
+properties.
+While a soil survey is in progress, samples of some of the soils in the area generally 
+are collected for laboratory analyses and for engineering tests. Soil scientists 
+interpret the data from these analyses and tests as well as the field-observed 
+characteristics and the soil properties to determine the expected behavior of the 
+soils under different uses. Interpretations for all of the soils are field tested through 
+observation of the soils in different uses and under different levels of management. 
+Some interpretations are modified to fit local conditions, and some new 
+interpretations are developed to meet local needs. Data are assembled from other 
+sources, such as research information, production records, and field experience of 
+specialists. For example, data on crop yields under defined levels of management 
+are assembled from farm records and from field or plot experiments on the same 
+kinds of soil.
+Predictions about soil behavior are based not only on soil properties but also on 
+such variables as climate and biological activity. Soil conditions are predictable over 
+long periods of time, but they are not predictable from year to year. For example, 
+soil scientists can predict with a fairly high degree of accuracy that a given soil will 
+have a high water table within certain depths in most years, but they cannot predict 
+that a high water table will always be at a specific level in the soil on a specific date.
+After soil scientists located and identified the significant natural bodies of soil in the 
+survey area, they drew the boundaries of these bodies on aerial photographs and 
+Custom Soil Resource Report
+6
+
+identified each as a specific map unit. Aerial photographs show trees, buildings, 
+fields, roads, and rivers, all of which help in locating boundaries accurately.
+Custom Soil Resource Report
+7
+
+Soil Map
+The soil map section includes the soil map for the defined area of interest, a list of 
+soil map units on the map and extent of each map unit, and cartographic symbols 
+displayed on the map. Also presented are various metadata about data used to 
+produce the map, and a description of each soil map unit.
+8
+
+9
+Custom Soil Resource Report
+Soil Map
+4421900 4422000 4422100 4422200 4422300 4422400 4422500 4422600 4422700
+4421900 4422000 4422100 4422200 4422300 4422400 4422500 4422600 4422700
+452300 452400 452500 452600 452700 452800 452900 453000 453100 453200 453300 453400 453500
+452300 452400 452500 452600 452700 452800 452900 453000 453100 453200 453300 453400 453500
+39°  57' 12'' N
+75°  33' 31'' W
+39°  57' 12'' N
+75°  32' 35'' W
+39°  56' 44'' N
+75°  33' 31'' W
+39°  56' 44'' N
+75°  32' 35'' WN
+Map projection: Web Mercator   Corner coordinates: WGS84   Edge tics: UTM Zone 18N WGS84
+0 250 500 1000 1500
+Feet
+0 50 100 200 300
+Meters
+Map Scale: 1:6,080 if printed on A landscape (11" x 8.5") sheet.
+Soil Map may not be valid at this scale.
+
+MAP LEGEND MAP INFORMATION
+Area of Interest (AOI)
+Area of Interest (AOI)
+Soils
+Soil Map Unit Polygons
+Soil Map Unit Lines
+Soil Map Unit Points
+Special Point Features
+Blowout
+Borrow Pit
+Clay Spot
+Closed Depression
+Gravel Pit
+Gravelly Spot
+Landfill
+Lava Flow
+Marsh or swamp
+Mine or Quarry
+Miscellaneous Water
+Perennial Water
+Rock Outcrop
+Saline Spot
+Sandy Spot
+Severely Eroded Spot
+Sinkhole
+Slide or Slip
+Sodic Spot
+Spoil Area
+Stony Spot
+Very Stony Spot
+Wet Spot
+Other
+Special Line Features
+Water Features
+Streams and Canals
+Transportation
+Rails
+Interstate Highways
+US Routes
+Major Roads
+Local Roads
+Background
+Aerial Photography
+The soil surveys that comprise your AOI were mapped at 
+1:24,000.
+Warning: Soil Map may not be valid at this scale.
+Enlargement of maps beyond the scale of mapping can cause 
+misunderstanding of the detail of mapping and accuracy of soil 
+line placement. The maps do not show the small areas of 
+contrasting soils that could have been shown at a more detailed 
+scale.
+Please rely on the bar scale on each map sheet for map 
+measurements.
+Source of Map: Natural Resources Conservation Service
+Web Soil Survey URL: 
+Coordinate System: Web Mercator (EPSG:3857)
+Maps from the Web Soil Survey are based on the Web Mercator 
+projection, which preserves direction and shape but distorts 
+distance and area. A projection that preserves area, such as the 
+Albers equal-area conic projection, should be used if more 
+accurate calculations of distance or area are required.
+This product is generated from the USDA-NRCS certified data as 
+of the version date(s) listed below.
+Soil Survey Area: Chester County, Pennsylvania
+Survey Area Data: Version 15, Sep 6, 2022
+Soil map units are labeled (as space allows) for map scales 
+1:50,000 or larger.
+Date(s) aerial images were photographed: Jun 5, 2022—Jul 4, 
+2022
+The orthophoto or other base map on which the soil lines were 
+compiled and digitized probably differs from the background 
+imagery displayed on these maps. As a result, some minor 
+shifting of map unit boundaries may be evident.
+Custom Soil Resource Report
+10
+
+Map Unit Legend
+Map Unit Symbol Map Unit Name Acres in AOI Percent of AOI
+Ba Baile silt loam 17.0 21.1%
+CaB Califon loam, 3 to 8 percent 
+slopes
+2.1 2.6%
+Co Codorus silt loam 0.1 0.2%
+GdB Gladstone gravelly loam, 3 to 8 
+percent slopes
+6.1 7.6%
+GdC Gladstone gravelly loam, 8 to 
+15 percent slopes
+39.4 48.9%
+GfD Gladstone gravelly loam, 8 to 
+25 percent slopes, very 
+bouldery
+5.6 7.0%
+Ha Hatboro silt loam 5.0 6.2%
+MaD Manor loam, 15 to 25 percent 
+slopes
+3.7 4.6%
+UrlB Urban land-Gladstone complex, 
+0 to 8 percent slopes
+1.5 1.9%
+Totals for Area of Interest 80.6 100.0%
+Map Unit Descriptions
+The map units delineated on the detailed soil maps in a soil survey represent the 
+soils or miscellaneous areas in the survey area. The map unit descriptions, along 
+with the maps, can be used to determine the composition and properties of a unit.
+A map unit delineation on a soil map represents an area dominated by one or more 
+major kinds of soil or miscellaneous areas. A map unit is identified and named 
+according to the taxonomic classification of the dominant soils. Within a taxonomic 
+class there are precisely defined limits for the properties of the soils. On the 
+landscape, however, the soils are natural phenomena, and they have the 
+characteristic variability of all natural phenomena. Thus, the range of some 
+observed properties may extend beyond the limits defined for a taxonomic class. 
+Areas of soils of a single taxonomic class rarely, if ever, can be mapped without 
+including areas of other taxonomic classes. Consequently, every map unit is made 
+up of the soils or miscellaneous areas for which it is named and some minor 
+components that belong to taxonomic classes other than those of the major soils.
+Most minor soils have properties similar to those of the dominant soil or soils in the 
+map unit, and thus they do not affect use and management. These are called 
+noncontrasting, or similar, components. They may or may not be mentioned in a 
+particular map unit description. Other minor components, however, have properties 
+and behavioral characteristics divergent enough to affect use or to require different 
+management. These are called contrasting, or dissimilar, components. They 
+generally are in small areas and could not be mapped separately because of the 
+scale used. Some small areas of strongly contrasting soils or miscellaneous areas 
+Custom Soil Resource Report
+11
+
+are identified by a special symbol on the maps. If included in the database for a 
+given area, the contrasting minor components are identified in the map unit 
+descriptions along with some characteristics of each. A few areas of minor 
+components may not have been observed, and consequently they are not 
+mentioned in the descriptions, especially where the pattern was so complex that it 
+was impractical to make enough observations to identify all the soils and 
+miscellaneous areas on the landscape.
+The presence of minor components in a map unit in no way diminishes the 
+usefulness or accuracy of the data. The objective of mapping is not to delineate 
+pure taxonomic classes but rather to separate the landscape into landforms or 
+landform segments that have similar use and management requirements. The 
+delineation of such segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, however, 
+onsite investigation is needed to define and locate the soils and miscellaneous 
+areas.
+An identifying symbol precedes the map unit name in the map unit descriptions. 
+Each description includes general facts about the unit and gives important soil 
+properties and qualities.
+Soils that have profiles that are almost alike make up a soil series. Except for 
+differences in texture of the surface layer, all the soils of a series have major 
+horizons that are similar in composition, thickness, and arrangement.
+Soils of one series can differ in texture of the surface layer, slope, stoniness, 
+salinity, degree of erosion, and other characteristics that affect their use. On the 
+basis of such differences, a soil series is divided into soil phases. Most of the areas 
+shown on the detailed soil maps are phases of soil series. The name of a soil phase 
+commonly indicates a feature that affects use or management. For example, Alpha 
+silt loam, 0 to 2 percent slopes, is a phase of the Alpha series.
+Some map units are made up of two or more major soils or miscellaneous areas. 
+These map units are complexes, associations, or undifferentiated groups.
+A complex consists of two or more soils or miscellaneous areas in such an intricate 
+pattern or in such small areas that they cannot be shown separately on the maps. 
+The pattern and proportion of the soils or miscellaneous areas are somewhat similar 
+in all areas. Alpha-Beta complex, 0 to 6 percent slopes, is an example.
+An association is made up of two or more geographically associated soils or 
+miscellaneous areas that are shown as one unit on the maps. Because of present 
+or anticipated uses of the map units in the survey area, it was not considered 
+practical or necessary to map the soils or miscellaneous areas separately. The 
+pattern and relative proportion of the soils or miscellaneous areas are somewhat 
+similar. Alpha-Beta association, 0 to 2 percent slopes, is an example.
+An undifferentiated group is made up of two or more soils or miscellaneous areas 
+that could be mapped individually but are mapped as one unit because similar 
+interpretations can be made for use and management. The pattern and proportion 
+of the soils or miscellaneous areas in a mapped area are not uniform. An area can 
+be made up of only one of the major soils or miscellaneous areas, or it can be made 
+up of all of them. Alpha and Beta soils, 0 to 2 percent slopes, is an example.
+Some surveys include miscellaneous areas. Such areas have little or no soil 
+material and support little or no vegetation. Rock outcrop is an example.
+Custom Soil Resource Report
+12
+
+Chester County, Pennsylvania
+Ba—Baile silt loam
+Map Unit Setting
+National map unit symbol: pjb7
+Elevation: 200 to 2,000 feet
+Mean annual precipitation: 35 to 55 inches
+Mean annual air temperature: 45 to 61 degrees F
+Frost-free period: 110 to 235 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Baile and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Baile
+Setting
+Landform: Depressions
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Local alluvium over residuum weathered from mica schist
+Typical profile
+Ap - 0 to 10 inches: silt loam
+Btg - 10 to 40 inches: silt loam
+Cg - 40 to 60 inches: loam
+Properties and qualities
+Slope: 0 to 3 percent
+Depth to restrictive feature: 60 to 99 inches to lithic bedrock
+Drainage class: Poorly drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately low to 
+moderately high (0.06 to 0.20 in/hr)
+Depth to water table: About 0 to 6 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: High (about 11.0 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 5w
+Hydrologic Soil Group: C/D
+Ecological site: F148XY030PA - Hydric, Piedmont - felsic, Riparian Zone, Swamp 
+Meadow-Shrub-Forest
+Hydric soil rating: Yes
+Minor Components
+Glenville
+Percent of map unit: 9 percent
+Custom Soil Resource Report
+13
+
+Landform: Hillslopes
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope, side slope
+Down-slope shape: Concave, linear
+Across-slope shape: Linear, concave
+Hydric soil rating: No
+Manor
+Percent of map unit: 2 percent
+Landform: Hills
+Landform position (two-dimensional): Shoulder, backslope
+Landform position (three-dimensional): Nose slope, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Hydric soil rating: No
+Glenelg
+Percent of map unit: 2 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder, backslope
+Landform position (three-dimensional): Interfluve, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Hydric soil rating: No
+Chester
+Percent of map unit: 2 percent
+Landform: Hills
+Landform position (two-dimensional): Summit, shoulder
+Landform position (three-dimensional): Interfluve
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Hydric soil rating: No
+CaB—Califon loam, 3 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: yrhl
+Elevation: 200 to 2,000 feet
+Mean annual precipitation: 35 to 50 inches
+Mean annual air temperature: 45 to 57 degrees F
+Frost-free period: 120 to 220 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Califon and similar soils: 82 percent
+Minor components: 18 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Custom Soil Resource Report
+14
+
+Description of Califon
+Setting
+Landform: Hills
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Colluvium derived from granite and gneiss
+Typical profile
+Ap - 0 to 9 inches: loam
+Bt - 9 to 23 inches: clay loam
+Bx - 23 to 38 inches: sandy loam
+Cx - 38 to 57 inches: sandy loam
+C - 57 to 60 inches: sandy loam
+Properties and qualities
+Slope: 3 to 8 percent
+Depth to restrictive feature: 20 to 30 inches to fragipan; 72 to 99 inches to lithic 
+bedrock
+Drainage class: Moderately well drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately low to 
+moderately high (0.06 to 0.20 in/hr)
+Depth to water table: About 6 to 36 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Low (about 4.4 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: D
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Gladstone
+Percent of map unit: 10 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder
+Landform position (three-dimensional): Nose slope, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Hydric soil rating: No
+Hatboro
+Percent of map unit: 4 percent
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Custom Soil Resource Report
+15
+
+Hydric soil rating: Yes
+Baile
+Percent of map unit: 4 percent
+Landform: Depressions
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+Co—Codorus silt loam
+Map Unit Setting
+National map unit symbol: pjfx
+Elevation: 200 to 2,000 feet
+Mean annual precipitation: 35 to 50 inches
+Mean annual air temperature: 45 to 57 degrees F
+Frost-free period: 120 to 220 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Codorus and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Codorus
+Setting
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Linear
+Across-slope shape: Linear
+Parent material: Alluvium derived from gneiss and/or alluvium derived from mica 
+schist
+Typical profile
+Ap - 0 to 12 inches: silt loam
+Bw - 12 to 48 inches: silt loam
+C - 48 to 60 inches: silt loam
+Properties and qualities
+Slope: 0 to 3 percent
+Depth to restrictive feature: 72 to 99 inches to lithic bedrock
+Drainage class: Moderately well drained
+Runoff class: Low
+Capacity of the most limiting layer to transmit water (Ksat): Moderately high to high 
+(0.60 to 2.00 in/hr)
+Depth to water table: About 18 to 36 inches
+Frequency of flooding: NoneOccasional
+Custom Soil Resource Report
+16
+
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 8.5 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2w
+Hydrologic Soil Group: C
+Ecological site: F148XY027PA - Moist, Piedmont - felsic, Riparian Zone, Ecotonal 
+Meadow-Shrub-Forest
+Hydric soil rating: No
+Minor Components
+Hatboro
+Percent of map unit: 8 percent
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+Glenville
+Percent of map unit: 4 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope, side slope
+Down-slope shape: Concave, linear
+Across-slope shape: Linear, concave
+Hydric soil rating: No
+Baile
+Percent of map unit: 3 percent
+Landform: Depressions
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+GdB—Gladstone gravelly loam, 3 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: 2v7gk
+Elevation: 250 to 1,200 feet
+Mean annual precipitation: 30 to 64 inches
+Mean annual air temperature: 46 to 79 degrees F
+Frost-free period: 131 to 178 days
+Farmland classification: All areas are prime farmland
+Custom Soil Resource Report
+17
+
+Map Unit Composition
+Gladstone and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Gladstone
+Setting
+Landform: Hills
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Linear
+Across-slope shape: Convex
+Parent material: Loamy colluvium derived from granite and gneiss and/or loamy 
+residuum weathered from granite and gneiss
+Typical profile
+Ap - 0 to 10 inches: gravelly loam
+Bt1 - 10 to 22 inches: sandy clay loam
+Bt2 - 22 to 37 inches: loam
+C - 37 to 66 inches: sandy loam
+R - 66 to 76 inches: bedrock
+Properties and qualities
+Slope: 3 to 8 percent
+Depth to restrictive feature: 60 to 80 inches to lithic bedrock
+Drainage class: Well drained
+Capacity of the most limiting layer to transmit water (Ksat): Very low to moderately 
+low (0.00 to 0.06 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 8.4 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: B
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Parker
+Percent of map unit: 5 percent
+Landform: Hills
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Annandale
+Percent of map unit: 5 percent
+Landform: Hills
+Custom Soil Resource Report
+18
+
+Landform position (two-dimensional): Summit
+Landform position (three-dimensional): Interfluve
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Califon
+Percent of map unit: 5 percent
+Landform: Flats
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Linear
+Hydric soil rating: No
+GdC—Gladstone gravelly loam, 8 to 15 percent slopes
+Map Unit Setting
+National map unit symbol: 2v7gl
+Elevation: 250 to 1,200 feet
+Mean annual precipitation: 30 to 64 inches
+Mean annual air temperature: 46 to 79 degrees F
+Frost-free period: 170 to 240 days
+Farmland classification: Farmland of statewide importance
+Map Unit Composition
+Gladstone and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Gladstone
+Setting
+Landform: Hillslopes
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Linear
+Across-slope shape: Convex
+Parent material: Loamy colluvium derived from granite and gneiss and/or loamy 
+residuum weathered from granite and gneiss
+Typical profile
+Ap - 0 to 10 inches: gravelly loam
+Bt1 - 10 to 22 inches: gravelly sandy clay loam
+Bt2 - 22 to 37 inches: gravelly loam
+C - 37 to 66 inches: gravelly sandy loam
+R - 66 to 76 inches: bedrock
+Properties and qualities
+Slope: 8 to 15 percent
+Depth to restrictive feature: 65 to 67 inches to lithic bedrock
+Custom Soil Resource Report
+19
+
+Drainage class: Well drained
+Capacity of the most limiting layer to transmit water (Ksat): Very low to high (0.00 
+to 5.95 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 6.1 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 3e
+Hydrologic Soil Group: B
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Califon
+Percent of map unit: 5 percent
+Landform: Flats
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Linear
+Hydric soil rating: No
+Parker
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Annandale
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit
+Landform position (three-dimensional): Interfluve
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+GfD—Gladstone gravelly loam, 8 to 25 percent slopes, very bouldery
+Map Unit Setting
+National map unit symbol: wphh
+Elevation: 200 to 1,200 feet
+Mean annual precipitation: 40 to 48 inches
+Custom Soil Resource Report
+20
+
+Mean annual air temperature: 45 to 55 degrees F
+Frost-free period: 150 to 190 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Gladstone, very bouldery, and similar soils: 90 percent
+Minor components: 10 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Gladstone, Very Bouldery
+Setting
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder
+Landform position (three-dimensional): Nose slope, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Parent material: Local colluvium and residuum weathered from granite and gneiss
+Typical profile
+A - 0 to 10 inches: gravelly loam
+Bt - 10 to 42 inches: gravelly clay loam
+C - 42 to 68 inches: very gravelly loam
+R - 68 to 78 inches: bedrock
+Properties and qualities
+Slope: 8 to 25 percent
+Surface area covered with cobbles, stones or boulders: 1.6 percent
+Depth to restrictive feature: 60 to 100 inches to lithic bedrock
+Drainage class: Well drained
+Runoff class: Low
+Capacity of the most limiting layer to transmit water (Ksat): Very low to high (0.00 
+to 6.00 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 6.9 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 6s
+Hydrologic Soil Group: A
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Cokesbury
+Percent of map unit: 5 percent
+Landform: Depressions
+Landform position (two-dimensional): Footslope, toeslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Concave
+Hydric soil rating: Yes
+Custom Soil Resource Report
+21
+
+Califon
+Percent of map unit: 5 percent
+Landform: Hills
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: No
+Ha—Hatboro silt loam
+Map Unit Setting
+National map unit symbol: 1lwqq
+Elevation: 200 to 800 feet
+Mean annual precipitation: 36 to 50 inches
+Mean annual air temperature: 48 to 57 degrees F
+Frost-free period: 140 to 200 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Hatboro and similar soils: 95 percent
+Minor components: 5 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Hatboro
+Setting
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Alluvium derived from metamorphic and sedimentary rock
+Typical profile
+Ap - 0 to 9 inches: silt loam
+Bg - 9 to 44 inches: silt loam
+Cg - 44 to 56 inches: sandy clay loam
+C - 56 to 70 inches: stratified gravelly sand to clay
+Properties and qualities
+Slope: 0 to 3 percent
+Depth to restrictive feature: 60 to 99 inches to lithic bedrock
+Drainage class: Poorly drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately high to high 
+(0.60 to 2.00 in/hr)
+Depth to water table: About 0 to 6 inches
+Frequency of flooding: NoneFrequent
+Frequency of ponding: None
+Custom Soil Resource Report
+22
+
+Available water supply, 0 to 60 inches: High (about 9.7 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 4w
+Hydrologic Soil Group: B/D
+Ecological site: F130AY008PA - Poorly To Somewhat Poorly Drained Floodplains 
+And Toeslopes, F148XY030PA - Hydric, Piedmont - felsic, Riparian Zone, 
+Swamp Meadow-Shrub-Forest
+Hydric soil rating: Yes
+Minor Components
+Glenville
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope, side slope
+Down-slope shape: Concave, linear
+Across-slope shape: Linear, concave
+Hydric soil rating: No
+MaD—Manor loam, 15 to 25 percent slopes
+Map Unit Setting
+National map unit symbol: 2tmcg
+Elevation: 250 to 1,000 feet
+Mean annual precipitation: 40 to 55 inches
+Mean annual air temperature: 48 to 57 degrees F
+Frost-free period: 150 to 192 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Manor and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Manor
+Setting
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder, backslope
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Convex
+Parent material: Residuum weathered from mica schist
+Typical profile
+A1 - 0 to 2 inches: loam
+A2 - 2 to 6 inches: sandy loam
+Bw1 - 6 to 13 inches: fine sandy loam
+Custom Soil Resource Report
+23
+
+Bw2 - 13 to 22 inches: fine sandy loam
+C1 - 22 to 30 inches: fine sandy loam
+C2 - 30 to 44 inches: channery coarse sand
+C3 - 44 to 53 inches: loamy sand
+C4 - 53 to 83 inches: channery loamy sand
+Cr - 83 to 108 inches: bedrock
+R - 108 to 138 inches: bedrock
+Properties and qualities
+Slope: 15 to 25 percent
+Surface area covered with cobbles, stones or boulders: 0.0 percent
+Depth to restrictive feature: 59 to 100 inches to paralithic bedrock; 100 to 128 
+inches to lithic bedrock
+Drainage class: Well drained
+Capacity of the most limiting layer to transmit water (Ksat): Moderately low (0.01 to 
+0.07 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 8.0 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 4e
+Hydrologic Soil Group: B
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Mt. airy
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder, backslope
+Landform position (three-dimensional): Nose slope
+Down-slope shape: Convex
+Across-slope shape: Convex
+Hydric soil rating: No
+Glenville
+Percent of map unit: 5 percent
+Landform: Swales, drainageways
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Interfluve, head slope, base slope
+Down-slope shape: Linear
+Across-slope shape: Concave
+Hydric soil rating: No
+Blocktown
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Backslope
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Convex
+Hydric soil rating: No
+Custom Soil Resource Report
+24
+
+UrlB—Urban land-Gladstone complex, 0 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: 1r3cq
+Elevation: 200 to 1,200 feet
+Mean annual precipitation: 36 to 48 inches
+Mean annual air temperature: 44 to 57 degrees F
+Frost-free period: 130 to 190 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Urban land: 65 percent
+Gladstone and similar soils: 25 percent
+Minor components: 10 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Urban Land
+Setting
+Landform: Hills
+Down-slope shape: Linear
+Across-slope shape: Linear
+Parent material: Pavement, buildings and other artifically covered areas
+Typical profile
+C - 0 to 6 inches: variable
+Properties and qualities
+Slope: 0 to 8 percent
+Depth to restrictive feature: 10 to 100 inches to lithic bedrock
+Available water supply, 0 to 60 inches: Very low (about 0.0 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 8s
+Hydric soil rating: No
+Description of Gladstone
+Setting
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder
+Landform position (three-dimensional): Nose slope, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Parent material: Local colluvium and residuum weathered from granite and gneiss
+Typical profile
+A - 0 to 10 inches: gravelly loam
+C - 10 to 42 inches: gravelly clay loam
+2Ap - 42 to 68 inches: gravelly loam
+Custom Soil Resource Report
+25
+
+R - 68 to 78 inches: bedrock
+Properties and qualities
+Slope: 0 to 8 percent
+Depth to restrictive feature: 60 to 100 inches to lithic bedrock
+Drainage class: Well drained
+Runoff class: Very low
+Capacity of the most limiting layer to transmit water (Ksat): Very low to high (0.00 
+to 6.00 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 6.9 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: A
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Cokesbury
+Percent of map unit: 5 percent
+Landform: Depressions
+Landform position (two-dimensional): Footslope, toeslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Concave
+Hydric soil rating: Yes
+Califon
+Percent of map unit: 5 percent
+Landform: Hills
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: No
+Custom Soil Resource Report
+26
+
+ 
+1013 Shiloh Road  Stormwater Management Report 
+Westtown Township, Chester Co.  Page B 
+ 
+APPENDIX B  
+ 
+SEDIMENT BASIN/TRAP CALCULATIONS 
+
+STOKES ESTATE- SEDIMENT BASIN DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY
+3868 BY: ACB
+6/11/2025
+SEDIMENT BASIN 1 (SCM 1)
+REQUIRED SEDIMENT BASIN VOLUME & DISCHARGE CAPACITY
+- MAXIMUM TOTAL DRAINAGE AREA TO BASIN (AC) 11.43 AC
+- MAXIMUM TOTAL DISTURBED AREA TO BASIN (AC) 11.43 AC
+- REQUIRED SETTLING VOLUME (CF) 57,150 CF
+5000 CF/ Ac x Total Area
+REDUCTION - PERMANENT POOL 0 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - TOP DEWATERING 8,001 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - 4:1 FLOW LENGTH :WIDTH 4,001 CF
+- 350 CF/ Ac x Total Area
+REDUCTION - 4 TO 7 DAY DEWATERING 4,001 CF
+- 350 CF/ Ac x Total Area
+TOTAL SETTLING VOLUME (CF) 41,148 CF
+- REQUIRED SEDIMENT STORAGE VOLUME (CF) 11,430 CF
+1000 CF/ Ac x Disturbed Area
+- TOTAL REQUIRED STORAGE VOLUME (CF) 52,578 CF
+Settling Vol. + Sed. Storage Vol.  
+- REQUIRED DISCHARGE CAPACITY (CFS) 22.86 CFS
+2 CFS / Acre
+CALCULATION OF SEDIMENT BASIN STORAGE VOLUME PROVIDED
+POND DEPTH VS. STORAGE PROVIDED
+ELEV DEPTH AREA VOLUME SUM VOL
+ft. ft. sq.ft. cu.ft. cu.ft.
+321 14006 0
+1 14858
+322 15710 14858
+2 34998
+324 19288 49856
+2 42380
+326 23092 92236
+1 24086
+327 25079 116322
+JOB NO.:
+DATE:
+Cleanout
+Elevation
+Principal
+Spillway
+0
+20000
+40000
+60000
+80000
+100000
+120000
+140000
+320 321 322 323 324 325 326 327 328
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+3868 SED BASIN Calcs.xlsx PAGE 1
+
+DETERMINATION OF PRINCIPAL SPILLWAY ELEVATION (@ REQ'D SETTLING VOL. EL) *ELEVATION 3
+ELEV. SUM VOL. SURFACE AREA
+321.00 0 15710
+324.16 52578 19483 MIN. = 325.00
+324.00 49856 19288
+DETERMINATION OF CLEANOUT ELEVATION 
+ELEV. SUM VOL.
+321.00 0
+321.77 11,430 322.00 *Min. 1 Foot
+322.00 14858
+DETERMINATION OF SEDIMENT STORAGE ZONE SURFACE AREA
+ELEV. SUM VOL. SURFACE AREA
+321.00 0 14006
+322.00 14858 15710
+322.00 14858 15710
+DETERMINATION OF MINIMUM SURFACE AREA AT THE TOP OF THE SEDIMENT STORAGE ZONE
+SA(min) = 1.2 (Q/PARTICLE SETTLING VELOCITY)
+Q = 0.233 CFS
+Soil Type: Silt Loam
+Particle settling velocity= 7.3E-05 SA(min)= 3830 sf
+SUMMARY
+DISCHARGE PIPE ELEV. 314.00
+SEDIMENT STORAGE ELEV. 322.00
+ELEV. CREST OF PRINCIPAL SPILLWAY 325.00 TOP OF TEMP RISER
+STORAGE VOL. ELEV.
+EMERGENCY SPILLWAY CREST ELEV. 325.50
+MIN. 0.5' ABOVE PRIN. SPILLWAY
+2 CFS/ACRE FLOW ELEV. 325.00
+TOP OF EMBANKMENT 327.00
+BOTTOM ELEV. 321.00
+MAX. LENGTH OF BASIN AT TOP OF DEWATERING ZONE 290
+SURFACE AREA AT TOP OF DEWATERING ZONE (SF) 19483
+EMBANKMENT TOP WIDTH (FT) 8
+RISER DIAMETER (IN) 38.3 Type M Inlet Top Equivalent Diameter
+BARREL DIAMETER (IN) 24 SKIMMER
+LENGTH OF BARREL (FT) 80.53
+EMERGENCY SPILLWAY LENGTH (FT) 50
+EMERGENCY SPILLWAY SIDE SLOPES 3:1
+DESIGN MAX. WATER ELEV.
+TWO FOOT OF FREEBOARD ABOVE 2 CFS/ACRE ELEV.
+TOP OF BERM = 327.00 Q10 40.23 cfs
+327.00 - 2 FT. = 325.00 Q100 51.55 cfs
+C 0.55
+I100 8.2 in/hr
+325.00 = DESIGN MAX WATER ELEV. I10 6.4 in/hr
+325.00 = PRIN. SPILLWAY ELEV.
+321.00 =BOTTOM ELEV.
+314.00 =BASIN OUTLET ELEV.
+325.50 = EMERG. SPILLWAY ELEV.
+(MIN. 3' ABOVE CLEAN OUT)
+Cleanout 
+Elevation=
+3868 SED BASIN Calcs.xlsx PAGE 2
+
+PRINCIPAL SPILLWAY
+ORIFICE FLOW
+Q=CA(2gH)^0.5
+   C = 0.6
+   PIPE DIA.= 38.3 "
+   A = 3.14xr^2 8.00
+   g = 32.2 FT/SEC^2
+   H = 0.00
+Q = 0.00 cfs
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+L = CIRCUM.= 2(3.1416)(r) 38.3 " RISER
+= 10.03
+HEAD(H)= 0.00 FT.
+Q = 0.00 cfs
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+Pipe Diameter 24 Mannings N 0.012
+Area(sf) 3.14 Kp 0.0106
+Head (ft) 7.71 PipeLength(ft) 80.53
+Q(capacity)= 41.45 cfs
+EMERGENCY SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 2.8 x L x H^1.5
+L = 50 '  LENGTH   
+  
+HEAD(H)= -0.50 FT.
+*EMERGENCY SPILLWAY IS NOT NEEDED TO CONVEY PRINCIPAL FLOW
+Q = N/A cfs SEE BOTTOM OF PAGE FOR EMERGENCY SPILLWAY DESIGN
+PRINCIPAL SPILLWAY CAPACITY = 0.00 cfs ORIFICE FLOW CONTROLS
+EMERGENCY SPILLWAY CAPACITY = 0 cfs
+TOTAL = 0.00 cfs
+REQUIRED CAPACITY = 22.86 cfs
+BAFFLE DESIGN 4:1
+L(min) = (SA3/L3)x4
+Where: L(min) = Minimum Flow Length
+SA3 = Surface Area at the top of the dewatering volume
+L3 = Max. Length of the basin at the top of the dewatering zone
+L(min) = 269 FT Height = 4 FT
+SKIMMER DESIGN
+Required Volume to dewater 41,148 CF
+4.0 IN
+0.233 CFS
+127,869
+2 DAYS
+6 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+EMERGENCY SPILLWAY DESIGN
+22.86 cfs
+ 
+327.00
+L = 50 ' LENGTH
+325.50   
+HEAD(H)= 0.50 FT.
+Q = 54.80 cfs
+Q = 3.1 x L x H^1.5
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+Dewater time =
+Arm Length =
+REQUIRED CAPACITY =
+Q = C L H^1.5
+3868 SED BASIN Calcs.xlsx PAGE 3
+
+STOKES ESTATE- SEDIMENT BASIN DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY
+3868 BY: ACB
+6/11/2025
+SEDIMENT BASIN 2 (SCM 2)
+REQUIRED SEDIMENT BASIN VOLUME & DISCHARGE CAPACITY
+- MAXIMUM TOTAL DRAINAGE AREA TO BASIN (AC) 7.53 AC
+- MAXIMUM TOTAL DISTURBED AREA TO BASIN (AC) 7.53 AC
+- REQUIRED SETTLING VOLUME (CF) 37,650 CF
+5000 CF/ Ac x Total Area
+REDUCTION - PERMANENT POOL 0 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - TOP DEWATERING 5,271 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - 4:1 FLOW LENGTH :WIDTH 2,636 CF
+- 350 CF/ Ac x Total Area
+REDUCTION - 4 TO 7 DAY DEWATERING 2,636 CF
+- 350 CF/ Ac x Total Area
+TOTAL SETTLING VOLUME (CF) 27,108 CF
+- REQUIRED SEDIMENT STORAGE VOLUME (CF) 7,530 CF
+1000 CF/ Ac x Disturbed Area
+- TOTAL REQUIRED STORAGE VOLUME (CF) 34,638 CF
+Settling Vol. + Sed. Storage Vol.  
+- REQUIRED DISCHARGE CAPACITY (CFS) 15.06 CFS
+2 CFS / Acre
+CALCULATION OF SEDIMENT BASIN STORAGE VOLUME PROVIDED
+POND DEPTH VS. STORAGE PROVIDED
+ELEV DEPTH AREA VOLUME SUM VOL
+ft. ft. sq.ft. cu.ft. cu.ft.
+307 8926 0
+1 9705
+308 10483 9705
+2 24256
+310 13773 33961
+2 31059
+312 17286 65020
+1 18207
+313 19127 83226
+JOB NO.:
+DATE:
+Cleanout
+Elevation
+Principal
+Spillway
+0
+20000
+40000
+60000
+80000
+100000
+120000
+306 307 308 309 310 311 312 313 314
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+3868 SED BASIN Calcs.xlsx PAGE 4
+
+DETERMINATION OF PRINCIPAL SPILLWAY ELEVATION (@ REQ'D SETTLING VOL. EL) *ELEVATION 3
+ELEV. SUM VOL. SURFACE AREA
+308.00 9705 10483
+310.06 34638 13865 MIN. = 311.00
+310.00 33961 13773
+DETERMINATION OF CLEANOUT ELEVATION 
+ELEV. SUM VOL.
+307.00 0
+307.78 7,530 308.00 *Min. 1 Foot
+308.00 9705
+DETERMINATION OF SEDIMENT STORAGE ZONE SURFACE AREA
+ELEV. SUM VOL. SURFACE AREA
+307.00 0 8926
+308.00 9705 10483
+308.00 9705 10483
+DETERMINATION OF MINIMUM SURFACE AREA AT THE TOP OF THE SEDIMENT STORAGE ZONE
+SA(min) = 1.2 (Q/PARTICLE SETTLING VELOCITY)
+Q = 0.113 CFS
+Soil Type: Silt Loam
+Particle settling velocity= 7.3E-05 SA(min)= 1858 sf
+SUMMARY
+DISCHARGE PIPE ELEV. 304.00
+SEDIMENT STORAGE ELEV. 308.00
+ELEV. CREST OF PRINCIPAL SPILLWAY 311.00 TOP OF PERM. M INLET RISER
+STORAGE VOL. ELEV.
+EMERGENCY SPILLWAY CREST ELEV. 311.50
+MIN. 0.5' ABOVE PRIN. SPILLWAY
+2 CFS/ACRE FLOW ELEV. 311.00
+TOP OF EMBANKMENT 313.00
+BOTTOM ELEV. 307.00
+MAX. LENGTH OF BASIN AT TOP OF DEWATERING ZONE 250
+SURFACE AREA AT TOP OF DEWATERING ZONE (SF) 13865
+EMBANKMENT TOP WIDTH (FT) 10
+RISER DIAMETER (IN) 38.3 Type M Inlet Top Equivalent Diameter
+BARREL DIAMETER (IN) 24 SKIMMER
+LENGTH OF BARREL (FT) 66.28
+EMERGENCY SPILLWAY LENGTH (FT) 50
+EMERGENCY SPILLWAY SIDE SLOPES 3:1
+DESIGN MAX. WATER ELEV.
+TWO FOOT OF FREEBOARD ABOVE 2 CFS/ACRE ELEV.
+TOP OF BERM = 313.00 Q10 26.51 cfs
+313.00 - 2 FT. = 311.00 Q100 33.96 cfs
+C 0.55
+I100 8.2 in/hr
+311.00 = DESIGN MAX WATER ELEV. I10 6.4 in/hr
+311.00 = PRIN. SPILLWAY ELEV.
+307.00 =BOTTOM ELEV.
+304.00 =BASIN OUTLET ELEV.
+311.50 = EMERG. SPILLWAY ELEV.
+(MIN. 3' ABOVE CLEAN OUT)
+Cleanout 
+Elevation=
+3868 SED BASIN Calcs.xlsx PAGE 5
+
+PRINCIPAL SPILLWAY
+ORIFICE FLOW
+Q=CA(2gH)^0.5
+   C = 0.6
+   PIPE DIA.= 38.3 "
+   A = 3.14xr^2 8.00
+   g = 32.2 FT/SEC^2
+   H = 0.00
+Q = 0.00 cfs
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+L = CIRCUM.= 2(3.1416)(r) 38.3 " RISER
+= 10.03
+HEAD(H)= 0.00 FT.
+Q = 0.00 cfs
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+Pipe Diameter 24 Mannings N 0.012
+Area(sf) 3.14 Kp 0.0106
+Head (ft) 7.71 PipeLength(ft) 66.28
+Q(capacity)= 42.59 cfs
+EMERGENCY SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 2.8 x L x H^1.5
+L = 50 '  LENGTH   
+  
+HEAD(H)= -0.50 FT.
+*EMERGENCY SPILLWAY IS NOT NEEDED TO CONVEY PRINCIPAL FLOW
+Q = N/A cfs SEE BOTTOM OF PAGE FOR EMERGENCY SPILLWAY DESIGN
+PRINCIPAL SPILLWAY CAPACITY = 0.00 cfs WEIR FLOW CONTROLS
+EMERGENCY SPILLWAY CAPACITY = 0 cfs
+TOTAL = 0.00 cfs
+REQUIRED CAPACITY = 15.06 cfs
+BAFFLE DESIGN 4:1
+L(min) = (SA3/L3)x4
+Where: L(min) = Minimum Flow Length
+SA3 = Surface Area at the top of the dewatering volume
+L3 = Max. Length of the basin at the top of the dewatering zone
+L(min) = 222 FT Height = 4 FT
+SKIMMER DESIGN
+Required Volume to dewater 27,108 CF
+3.0 IN
+0.113 CFS
+59,500
+3 DAYS
+6 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+EMERGENCY SPILLWAY DESIGN
+15.06 cfs
+ 
+313.00
+L = 50 ' LENGTH
+311.50   
+HEAD(H)= 0.50 FT.
+Q = 54.80 cfs
+Q = 3.1 x L x H^1.5
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+Dewater time =
+Arm Length =
+REQUIRED CAPACITY =
+Q = C L H^1.5
+3868 SED BASIN Calcs.xlsx PAGE 6
+
+STOKES ESTATE- SEDIMENT BASIN DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY
+3868 BY: ACB
+6/11/2025
+SEDIMENT BASIN 3 (SCM 5)
+REQUIRED SEDIMENT BASIN VOLUME & DISCHARGE CAPACITY
+- MAXIMUM TOTAL DRAINAGE AREA TO BASIN (AC) 8.54 AC
+- MAXIMUM TOTAL DISTURBED AREA TO BASIN (AC) 8.54 AC
+- REQUIRED SETTLING VOLUME (CF) 42,700 CF
+5000 CF/ Ac x Total Area
+REDUCTION - PERMANENT POOL 0 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - TOP DEWATERING 5,978 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - 4:1 FLOW LENGTH :WIDTH 2,989 CF
+- 350 CF/ Ac x Total Area
+REDUCTION - 4 TO 7 DAY DEWATERING 2,989 CF
+- 350 CF/ Ac x Total Area
+TOTAL SETTLING VOLUME (CF) 30,744 CF
+- REQUIRED SEDIMENT STORAGE VOLUME (CF) 8,540 CF
+1000 CF/ Ac x Disturbed Area
+- TOTAL REQUIRED STORAGE VOLUME (CF) 39,284 CF
+Settling Vol. + Sed. Storage Vol.  
+- REQUIRED DISCHARGE CAPACITY (CFS) 17.08 CFS
+2 CFS / Acre
+CALCULATION OF SEDIMENT BASIN STORAGE VOLUME PROVIDED
+POND DEPTH VS. STORAGE PROVIDED
+ELEV DEPTH AREA VOLUME SUM VOL
+ft. ft. sq.ft. cu.ft. cu.ft.
+315 13269 0
+1 14307
+316 15345 14307
+2 35010
+318 19665 49317
+2 43876
+320 24211 93193
+1 25391
+321 26570 118584
+JOB NO.:
+DATE:
+Cleanout
+Elevation
+Principal
+Spillway
+0
+20000
+40000
+60000
+80000
+100000
+120000
+140000
+314 315 316 317 318 319 320 321 322
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+3868 SED BASIN Calcs.xlsx PAGE 7
+
+DETERMINATION OF PRINCIPAL SPILLWAY ELEVATION (@ REQ'D SETTLING VOL. EL) *ELEVATION 3
+ELEV. SUM VOL. SURFACE AREA
+318.00 49317 15345
+317.54 39284 14357 MIN. = 319.00
+320.00 93193 19665
+DETERMINATION OF CLEANOUT ELEVATION 
+ELEV. SUM VOL.
+316.00 14307
+315.67 8,540 316.00 *Min. 1 Foot
+318.00 49317
+DETERMINATION OF SEDIMENT STORAGE ZONE SURFACE AREA
+ELEV. SUM VOL. SURFACE AREA
+316.00 14307 13269
+316.00 14307 13269
+318.00 49317 15345
+DETERMINATION OF MINIMUM SURFACE AREA AT THE TOP OF THE SEDIMENT STORAGE ZONE
+SA(min) = 1.2 (Q/PARTICLE SETTLING VELOCITY)
+Q = 0.113 CFS
+Soil Type: Silt Loam
+Particle settling velocity= 7.3E-05 SA(min)= 1858 sf
+SUMMARY
+DISCHARGE PIPE ELEV. 312.00
+SEDIMENT STORAGE ELEV. 316.00
+ELEV. CREST OF PRINCIPAL SPILLWAY 319.00 TOP OF PERM. M INLET RISER
+STORAGE VOL. ELEV.
+EMERGENCY SPILLWAY CREST ELEV. 319.50
+MIN. 0.5' ABOVE PRIN. SPILLWAY
+2 CFS/ACRE FLOW ELEV. 320.00
+TOP OF EMBANKMENT 321.00
+BOTTOM ELEV. 314.00
+MAX. LENGTH OF BASIN AT TOP OF DEWATERING ZONE 360
+SURFACE AREA AT TOP OF DEWATERING ZONE (SF) 14357
+EMBANKMENT TOP WIDTH (FT) 8
+RISER DIAMETER (IN) 38.3 Type M Inlet Top Equivalent Diameter
+BARREL DIAMETER (IN) 18 SKIMMER
+LENGTH OF BARREL (FT) 78.06
+EMERGENCY SPILLWAY LENGTH (FT) 100
+EMERGENCY SPILLWAY SIDE SLOPES 3:1
+DESIGN MAX. WATER ELEV.
+ONE FOOT OF FREEBOARD ABOVE 2 CFS/ACRE ELEV.
+TOP OF BERM = 321.00 Q10 30.06 cfs
+321.00 - 1 FT. = 320.00 Q100 38.52 cfs
+C 0.55
+I100 8.2 in/hr
+320.00 = DESIGN MAX WATER ELEV. I10 6.4 in/hr
+319.00 = PRIN. SPILLWAY ELEV.
+314.00 =BOTTOM ELEV.
+312.00 =BASIN OUTLET ELEV.
+319.50 = EMERG. SPILLWAY ELEV.
+Cleanout 
+Elevation=
+(MIN. 3' ABOVE CLEAN OUT)
+3868 SED BASIN Calcs.xlsx PAGE 8
+
+PRINCIPAL SPILLWAY
+ORIFICE FLOW
+Q=CA(2gH)^0.5
+   C = 0.6
+   PIPE DIA.= 38.3 "
+   A = 3.14xr^2 8.00
+   g = 32.2 FT/SEC^2
+   H = 1.00
+Q = 38.52 cfs
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+L = CIRCUM.= 2(3.1416)(r) 38.3 " RISER
+= 10.03
+HEAD(H)= 1.00 FT.
+Q = 31.08 cfs
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+Pipe Diameter 18 Mannings N 0.012
+Area(sf) 1.77 Kp 0.0155
+Head (ft) 7.71 PipeLength(ft) 78.06
+Q(capacity)= 21.97 cfs
+EMERGENCY SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 2.8 x L x H^1.5
+L = 100 '  LENGTH   
+  
+HEAD(H)= 0.50 FT.
+Q = 98.99 cfs
+PRINCIPAL SPILLWAY CAPACITY = 38.52 cfs ORIFICE FLOW CONTROLS
+EMERGENCY SPILLWAY CAPACITY = 98.99 cfs
+TOTAL = 137.52 cfs
+REQUIRED CAPACITY = 17.08 cfs
+BAFFLE DESIGN 4:1
+L(min) = (SA3/L3)x4
+Where: L(min) = Minimum Flow Length
+SA3 = Surface Area at the top of the dewatering volume
+L3 = Max. Length of the basin at the top of the dewatering zone
+L(min) = 160 FT Height = 6 FT
+SKIMMER DESIGN
+Required Volume to dewater 30,744 CF
+3.0 IN
+0.113 CFS
+59,500
+3 DAYS
+7 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+EMERGENCY SPILLWAY DESIGN
+17.08 cfs
+ 
+321.00
+L = 100 ' LENGTH
+319.50   
+HEAD(H)= 0.50 FT.
+Q = 109.60 cfs
+Q = 3.1 x L x H^1.5
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+Dewater time =
+Arm Length =
+REQUIRED CAPACITY =
+Q = C L H^1.5
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+3868 SED BASIN Calcs.xlsx PAGE 9
+
+STOKES ESTATE- SEDIMENT BASIN DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY
+3868 BY: ACB
+6/11/2025
+SEDIMENT BASIN 4 (SCM 4)
+REQUIRED SEDIMENT BASIN VOLUME & DISCHARGE CAPACITY
+- MAXIMUM TOTAL DRAINAGE AREA TO BASIN (AC) 6.00 AC
+- MAXIMUM TOTAL DISTURBED AREA TO BASIN (AC) 6.00 AC
+- REQUIRED SETTLING VOLUME (CF) 30,000 CF
+5000 CF/ Ac x Total Area
+REDUCTION - PERMANENT POOL 0 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - TOP DEWATERING 4,200 CF
+- 700 CF/ Ac x Total Area
+REDUCTION - 4:1 FLOW LENGTH :WIDTH 2,100 CF
+- 350 CF/ Ac x Total Area
+REDUCTION - 4 TO 7 DAY DEWATERING 2,100 CF
+- 350 CF/ Ac x Total Area
+TOTAL SETTLING VOLUME (CF) 21,600 CF
+- REQUIRED SEDIMENT STORAGE VOLUME (CF) 6,000 CF
+1000 CF/ Ac x Disturbed Area
+- TOTAL REQUIRED STORAGE VOLUME (CF) 27,600 CF
+Settling Vol. + Sed. Storage Vol.  
+- REQUIRED DISCHARGE CAPACITY (CFS) 12.00 CFS
+2 CFS / Acre
+CALCULATION OF SEDIMENT BASIN STORAGE VOLUME PROVIDED
+POND DEPTH VS. STORAGE PROVIDED
+ELEV DEPTH AREA VOLUME SUM VOL
+ft. ft. sq.ft. cu.ft. cu.ft.
+338 2952 0
+2 7359
+340 4407 7359
+2 10494
+342 6087 17853
+2.25 15616
+344.25 7794 33469
+JOB NO.:
+DATE:
+Cleanout
+Elevation
+Principal
+Spillway
+0
+20000
+40000
+60000
+80000
+100000
+120000
+337 338 339 340 341 342 343 344 345
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+3868 SED BASIN Calcs.xlsx PAGE 10
+
+DETERMINATION OF PRINCIPAL SPILLWAY ELEVATION (@ REQ'D SETTLING VOL. EL) *ELEVATION 3
+ELEV. SUM VOL. SURFACE AREA
+342.00 17853 4407
+343.40 27600 5456 MIN. = 342.63
+344.25 33469 6087
+DETERMINATION OF CLEANOUT ELEVATION 
+ELEV. SUM VOL.
+338.00 0
+339.63 6000 339.63 *Min. 1 Foot
+340.00 7359
+DETERMINATION OF SEDIMENT STORAGE ZONE SURFACE AREA
+ELEV. SUM VOL. SURFACE AREA
+338.00 0 2952
+339.63 6000 4138
+340.00 7359 4407
+DETERMINATION OF MINIMUM SURFACE AREA AT THE TOP OF THE SEDIMENT STORAGE ZONE
+SA(min) = 1.2 (Q/PARTICLE SETTLING VELOCITY)
+Q = 0.072 CFS
+Soil Type: Silt Loam
+Particle settling velocity= 7.3E-05 SA(min)= 1184 sf
+SUMMARY
+DISCHARGE PIPE ELEV. 336.00
+SEDIMENT STORAGE ELEV. 339.63
+ELEV. CREST OF PRINCIPAL SPILLWAY 342.63 TOP OF TEMP RISER ON PERM. M INLET
+STORAGE VOL. ELEV.
+EMERGENCY SPILLWAY CREST ELEV. 343.13
+MIN. 0.5' ABOVE PRIN. SPILLWAY
+2 CFS/ACRE FLOW ELEV. 342.30
+TOP OF EMBANKMENT 344.30
+BOTTOM ELEV. 338.00
+MAX. LENGTH OF BASIN AT TOP OF DEWATERING ZONE 105
+SURFACE AREA AT TOP OF DEWATERING ZONE (SF) 5456
+EMBANKMENT TOP WIDTH (FT) 8
+RISER DIAMETER (IN) 38.3 Type M Inlet Top Equivalent Diameter
+BARREL DIAMETER (IN) 15
+LENGTH OF BARREL (FT) 47.13
+EMERGENCY SPILLWAY LENGTH (FT) 60
+EMERGENCY SPILLWAY SIDE SLOPES 3:1
+DESIGN MAX. WATER ELEV.
+TWO FOOT OF FREEBOARD ABOVE 2 CFS/ACRE ELEV.
+TOP OF BERM = 344.30 Q10 21.12 cfs
+344.30 - 2 FT. = 342.30 Q100 27.06 cfs
+C 0.55
+I100 8.2 in/hr
+342.30 = DESIGN MAX WATER ELEV. I10 6.4 in/hr
+342.63 = PRIN. SPILLWAY ELEV.
+338.00 =BOTTOM ELEV.
+336.00 =BASIN OUTLET ELEV.
+343.13 = EMERG. SPILLWAY ELEV.
+(MIN. 3' ABOVE CLEAN OUT)
+Cleanout 
+Elevation=
+3868 SED BASIN Calcs.xlsx PAGE 11
+
+PRINCIPAL SPILLWAY
+ORIFICE FLOW
+Q=CA(2gH)^0.5
+   C = 0.6
+   PIPE DIA.= 38.3 "
+   A = 3.14xr^2 8.00
+   g = 32.2 FT/SEC^2
+   H = -0.33
+Q = #NUM! cfs
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+L = CIRCUM.= 2(3.1416)(r) 38.3 " RISER
+= 10.03
+HEAD(H)= -0.33 FT.
+Q = #NUM! cfs
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+Pipe Diameter 15 Mannings N 0.012
+Area(sf) 1.23 Kp 0.0198
+Head (ft) 7.71 PipeLength(ft) 47.13
+Q(capacity)= 15.97 cfs
+EMERGENCY SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 2.8 x L x H^1.5
+L = 60 '  LENGTH   
+  
+HEAD(H)= -0.83 FT.
+*EMERGENCY SPILLWAY IS NOT NEEDED TO CONVEY PRINCIPAL FLOW
+Q = N/A cfs SEE BOTTOM OF PAGE FOR EMERGENCY SPILLWAY DESIGN
+PRINCIPAL SPILLWAY CAPACITY = 15.97 cfs PIPE FLOW CONTROLS
+EMERGENCY SPILLWAY CAPACITY = 0 cfs
+TOTAL = 15.97 cfs
+REQUIRED CAPACITY = 12.00 cfs
+BAFFLE DESIGN 4:1
+L(min) = (SA3/L3)x4
+Where: L(min) = Minimum Flow Length
+SA3 = Surface Area at the top of the dewatering volume
+L3 = Max. Length of the basin at the top of the dewatering zone
+L(min) = 208 FT Height = 5 FT
+SKIMMER DESIGN
+Required Volume to dewater 21,600 CF
+2.5 IN
+0.072 CFS
+43,638
+3 DAYS
+7 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+EMERGENCY SPILLWAY DESIGN
+12.00 cfs
+ 
+344.30
+L = 60 ' LENGTH
+343.13   
+HEAD(H)= 0.17 FT.
+Q = 13.04 cfs
+Q = 3.1 x L x H^1.5
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+Dewater time =
+Arm Length =
+REQUIRED CAPACITY =
+Q = C L H^1.5
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+3868 SED BASIN Calcs.xlsx PAGE 12
+
+1013 Shiloh Road - SEDIMENT TRAP DESIGN
+JOB NO.: 3868 BY: ACB
+DATE: 6/11/2025
+TRAP # 1
+STRUCTURE 1
+SEDIMENT TRAP DESIGN:
+POND DEPTH VS. STORAGE PROVIDED:
+ELEV DEPTH AREA VOLUME SUM VOL.
+ft. ft. sq.ft. cu.ft. cu.ft.
+370 2134 0
+2 6388
+372 4254 6388
+2 10858
+374 6604 17246
+2 15787
+376 9183 33033
+2 21175
+378 11992 54208
+REQUIRED STORAGE:
+3.6 AC         x 2000 CF/AC  = 7200.0 CF
+ELEV. SUM VOL.
+370.00 0
+372.25 7200
+372.00 6388
+SEDIMENT STORAGE ELEVATION:
+3.6 AC         x  700 CF/AC  = 2520 CF
+ELEV. SUM VOL.
+370.00 0
+370.79 2520
+372.00 6388
+WESTTOWN TOWNSHIP, CHESTER COUNTY
+Cleanout
+Elevation
+Principal
+Spillway
+0
+10000
+20000
+30000
+40000
+50000
+60000
+369 370 371 372 373 374 375 376 377 378 379
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+3868 SED TRAP.xls PAGE 1
+
+SUMMARY:
+DISCHARGE PIPE ELEV. 370.00
+SEDIMENT STORAGE ELEV. 371.00 Provide Min. 1' => 487
+ELEV. CREST OF PRINCIPAL SPILLWAY 376.00
+STORAGE VOL. ELEV.
+TOP OF EMBANKMENT 378.00
+BOTTOM ELEV. 370.00
+EMBANKMENT TOP WIDTH (FT) 8
+RISER DIAMETER (IN) 18 Temp. 18" HDPE Riser
+BARREL DIAMETER (IN) 15
+LENGTH OF BARREL (FT) 81
+MATERIAL OF BARREL (RCP or CMP) HDPE
+DESIGN MAX. WATER ELEV.:
+TOP OF BERM 378.00
+REQUIRED FREEBOARD 1.0 FT
+MAX WATER ELEV 377.00
+377.00 = DESIGN MAX WATER ELEV.
+376.00 = PRIN. SPILLWAY ELEV.
+370.00 = BOTTOM ELEV.
+370.00 = BASIN OUTLET ELEV.
+PRINCIPAL SPILLWAY
+ORIFICE FLOW Q=CA(2gH)^0.5
+   C = 0.6
+   D = (diameter) 18 IN
+   A = (3.14)*(r)^2 1.77 FT^2
+   g = 32.2 FT/SEC^2
+   H = 1.00 FT
+Q = 8.51 CFS
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+D = (diameter) 18 IN
+L = (circum) 4.71 FT
+H = (head) 1.00 FT
+Q = 14.60 CFS
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+D = (diamter) 15 IN
+A = (area) 1.23 FT^2
+H = (head) 6.4 FT
+n = (mannings n) FALSE
+Kp = 0.0000
+L = (pipe length) 81.0 FT
+Q = 17.58 CFS
+PRINCIPAL SPILLWAY CAPACITY 17.58 CFS PIPE FLOW CONTROLS
+REQUIRED CAPACITY 5.40 CFS 1.5 CFS PER TRIBUTARY ACRE
+SKIMMER DESIGN
+Required Volume to dewater 6,388 CF
+2.0 IN
+0.038 CFS
+22,982
+2 DAYS
+9 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+Arm Length =
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+Dewater time =
+3868 SED TRAP.xls PAGE 2
+
+ 
+1013 Shiloh Road  Stormwater Management Report 
+Westtown Township, Chester Co.  Page C 
+ 
+APPENDIX C  
+ 
+RIPRAP CALCULATIONS 
+
+EW100
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW100
+Q100=14.49 cfs
+Barrel=18”
+LA=12’
+Min. Width=4.5’
+Max. Width=16.5’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW700
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW 700
+Q100=13.48 cfs
+Barrel=24”
+LA=11’
+Min. Width=6’
+Max. Width=17’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 800
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW 800
+Q100=11.27 cfs
+Barrel=18”
+LA=10’
+Min. Width=4.5’
+Max. Width=14.5’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 300
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW 300
+Q100=26.85 cfs
+Barrel=24”
+LA=16’
+Min. Width=6’
+Max. Width=22’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 500
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW 500
+Q100=13.26 cfs
+Barrel=15”
+LA=14’
+Min. Width=3.75’
+Max. Width=17.75’
+Rock Size=R-5
+Rock Depth=27”
+
+
+Downstream Stability Analysis
+Outfall = Basin 1 L Basin 2 Basin 3 Basin 4 Basin 5
+L (ft) = 60 80 77 46 33
+Q (100-yr CFS) = 14.49 13.48 11.27 26.85 13.26
+Soil Series = Gladstone Silt Loam Gladstone Silt Loam Gladstone Silt Loam Gladstone Silt Loam Gladstone Silt Loam
+Erosion K-Factor 0.37 0.37 0.37 0.37 0.37
+Soil Classification1 = Erosion Resistant Erosion Resistant Erosion Resistant Erosion Resistant Erosion Resistant
+Channel Lining = 
+Established 
+Vegetative 
+Cover
+Established 
+Vegetative 
+Cover
+Established 
+Vegetative 
+Cover
+Established 
+Vegetative 
+Cover
+Established 
+Vegetative 
+Cover
+Max Permissible 
+Velocity = 2 fps 2 fps 2 fps 2 fps 2 fps
+Q
+A
+C = 3.1 3.1 3.1 3.1 3.1
+L (ft) = 60 80 77 46 33
+H (ft) = 0.18 0.14 0.13 0.33 0.26
+A (sqft)= 10.9 11.5 10.1 15.1 8.5
+Actual Velocity (fps) 
+(Q/A) = 1.32 1.17 1.12 1.78 1.57
+Max Permissible 
+Velocity3 = 2 fps 2 fps 2 fps 2 fps 2 fps
+Velmax >= Velact OK OK OK OK OK
+1. The PA DEP Erosion and Sediment Control Program Manual describes any soil with a K-Factor equal to 
+or less than 0.37 as being “erosion resistant”
+Date: 06/11/2025
+Project:  Stokes Estate Prepared by:  ACB
+Location:   Westtown Township Checked by:
+CLH1.5 v=
+
+
+EW104
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW104
+Q100=3.5 cfs
+Barrel=15”
+LA=10’
+Min. Width=4.0’
+Max. Width=14.0’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW200 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW200
+Q100=24.0 cfs
+Barrel=36”
+LA=22’
+Min. Width=9’
+Max. Width=31’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 302 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW302
+Q100=16.6 cfs
+Barrel=30”
+LA=18’
+Min. Width=8’
+Max. Width=26’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 400 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW400
+Q100=4.0 cfs
+Barrel=15”
+LA=10’
+Min. Width=4’
+Max. Width=14’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 502 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW502
+Q100=9.5 cfs
+Barrel=18”
+LA=12’
+Min. Width=5.5’
+Max. Width=18’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 600 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW600
+Q100=5.5 cfs
+Barrel=15”
+LA=10’
+Min. Width=4’
+Max. Width=14’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 702 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW702
+Q100=18.5 cfs
+Barrel=24”
+LA=15’
+Min. Width=6’
+Max. Width=22’
+Rock Size=R-5
+Rock Depth=27”
+
+
+EW 802 
+Riprap Apron Design 
+Minimum Tailwater Condition 
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+363-2134-008 Page 116
+Stokes Estate
+Westtown Township
+Chester County, Pennsylvania
+EW802
+Q100=10.5 cfs
+Barrel=15”
+LA=12’
+Min. Width=4’
+Max. Width=16’
+Rock Size=R-5
+Rock Depth=27”
+
+
+ 
+1013 Shiloh Road  Stormwater Management Report 
+Westtown Township, Chester Co.  Page D 
+ 
+APPENDIX D 
+ 
+COMPOST FILTER SOCKS CALCULATIONS 
+
+ 
+363-2134-008 / March 31, 2012 / Page 372 
+STANDARD E&S WORKSHEET #1 
+Compost Filter Socks 
+ 
+PROJECT NAME:   
+LOCATION:   
+PREPARED BY:   DATE:   
+CHECKED BY:   DATE:   
+ 
+ 
+ 
+SOCK 
+NO. 
+ 
+Dia. 
+In. LOCATION 
+SLOPE 
+PERCENT 
+SLOPE LENGTH 
+ABOVE BARRIER 
+(FT) 
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+     
+1013 Shiloh Road
+1013 Shiloh Road
+Alex Barlow
+06/11/2025
+1
+24"
+Downslope of SCM1/Sediment Basin 1
+18
+200
+2
+24"
+Downslope of SCM2/Sediment Basin 2
+27
+85
+3
+24"
+Downslope of Lot 38
+10
+366
+4
+24"
+Downslope of SCM5/Sediment Basin 3
+25
+70
+5
+32"
+Downslope of SCM3
+6
+500
+6
+24"
+Downslope of SCM4/Sediment Basin 4
+30
+35
+
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+Silt Sock located along the along eastern portions of the limit of disturbance. 
+
+3045 BIG ROAD - SEDIMENT TRAP STONE BANK DESIGN
+UPPER FREDERICK TOWNSHIP, MONTGOMERY COUNTY, PA
+JOB NO.: 4586 BY: ACB
+DATE: 4/17/2024
+SEDIMENT TRAP 2
+POND DEPTH VS. STORAGE PROVIDED
+ELEV DEPTH AREA VOLUME SUM VOL.
+ft. ft. sq.ft. cu.ft. cu.ft.
+332 4087 0
+2 11783
+334 7696 11783
+REQUIRED STORAGE:
+2.06 AC  x 2000 CF/AC  = 4120.0 CF
+ELEV. SUM VOL.
+332.00 0
+332.70 4120
+334.00 11783
+SEDIMENT STORAGE ELEVATION:
+2.06 AC  x 700 CF/AC  = 1442 CF
+ELEV. SUM VOL.
+332.00 0
+332.24 1442
+334.00 11783
+Minimum outlet top width = 2 x D.A. or 2 x HEIGHT
+2 x D.A. = 4.1 ft.
+2 x h = 1.4 ft.
+
+
+3045 BIG ROAD - SEDIMENT TRAP DESIGN
+JOB NO.: 4586 BY: ACB
+DATE: 4/17/2024
+TRAP # 1
+STRUCTURE 1
+SEDIMENT TRAP DESIGN:
+POND DEPTH VS. STORAGE PROVIDED:
+ELEV DEPTH AREA VOLUME SUM VOL.
+ft. ft. sq.ft. cu.ft. cu.ft.
+330 23117 0
+2 51499
+332 28382 51499
+2 62360
+334 33978 113859
+REQUIRED STORAGE:
+3.94 AC         x 2000 CF/AC  = 7880.0 CF
+ELEV. SUM VOL.
+330.00 0
+330.28 7880
+334.00 113859
+SEDIMENT STORAGE ELEVATION:
+3.94 AC         x  700 CF/AC  = 2758 CF
+ELEV. SUM VOL.
+330.00 0
+330.11 2758
+332.00 51499
+UPPER FREDERICK TOWNSHIP, MONTGOMERY COUNTY, PA
+Cleanout
+Elevation
+Principal
+Spillway
+0
+20000
+40000
+60000
+80000
+100000
+120000
+329 330 331 332 333 334 335
+STORAGE VOLUME (CF)
+ELEVATION (FT)
+STAGE STORAGE CURVE
+4586 SED TRAP 1.xls PAGE 1
+
+SUMMARY:
+DISCHARGE PIPE ELEV. 330.81
+SEDIMENT STORAGE ELEV. 330.11
+ELEV. CREST OF PRINCIPAL SPILLWAY 333.40
+STORAGE VOL. ELEV.
+TOP OF EMBANKMENT 334.67
+BOTTOM ELEV. 330.00
+EMBANKMENT TOP WIDTH (FT) 10
+RISER DIAMETER (IN) 38.8 Type M Inlet
+BARREL DIAMETER (IN) 15
+LENGTH OF BARREL (FT) 82.7
+MATERIAL OF BARREL (RCP or CMP) RCP
+DESIGN MAX. WATER ELEV.:
+TOP OF BERM 334.67
+REQUIRED FREEBOARD 1.3 FT
+MAX WATER ELEV 333.40
+333.40 = DESIGN MAX WATER ELEV.
+333.40 = PRIN. SPILLWAY ELEV.
+330.00 = BOTTOM ELEV.
+330.81 = BASIN OUTLET ELEV.
+PRINCIPAL SPILLWAY
+ORIFICE FLOW Q=CA(2gH)^0.5
+   C = 0.6
+   D = (diameter) 38.8 IN
+   A = (3.14)*(r)^2 8.21 FT^2
+   g = 32.2 FT/SEC^2
+   H = 0.00 FT
+Q = 0.00 CFS
+PRINCIPAL SPILLWAY
+WEIR FLOW Q = C L H^1.5
+Q = 3.1 x L x H^1.5
+D = (diameter) 38.8 IN
+L = (circum) 10.15 FT
+H = (head) 0.00 FT
+Q = 0.00 CFS
+PRINCIPAL SPILLWAY
+PIPE FLOW Q=a((2gh/(1+Km+KpL))^0.5
+D = (diamter) 15 IN
+A = (area) 1.23 FT^2
+H = (head) 2.0 FT
+n = (mannings n) 0.015
+Kp = 0.0309
+L = (pipe length) 82.7 FT
+Q = 6.47 CFS
+PRINCIPAL SPILLWAY CAPACITY 6.47 CFS PIPE FLOW CONTROLS
+REQUIRED CAPACITY 5.91 CFS 1.5 CFS PER TRIBUTARY ACRE
+SKIMMER DESIGN
+Required Volume to dewater 14,383 CF
+3.0 IN
+0.113 CFS
+59,500
+1 DAYS
+5 FT
+Note: Dewatering times per J.W. Faircloth & Son Manual for Designing, Installing, and Maintaining
+Skimmer Sediment Basins, dated 2010.
+BAFFLE DESIGN 4:1
+L(min) = (SA3/L3)x4
+Where: L(min) = Minimum Flow Length
+SA3 = Surface Area at the top of the dewatering volume = 7098 FT2
+L3 = Max. Length of the basin at the top of the dewatering zone = 129 FT
+L(min) = 220 FT Height = 4 FT
+Arm Length =
+FAIRCLOTH SKIMMER SIZE DIAMETER=
+FAIRCLOTH SKIMMER CAPACITY=
+FAIRCLOTH SKIMMER - (DEWATERING CAPACITY @ 7 DAYS - CF)=
+Dewater time =
+4586 SED TRAP 1.xls PAGE 2
+
+3045 Big Road - ANTI-SEEP COLLAR DESIGN
+UPPER FREDERICK TOWNSHIP, MONTGOMERY COUNTY, PA
+4586 BY: ACB
+4/17/2024
+BMP 1
+333.39
+330.81
+2.58
+3
+0.005
+1.25
+Ls: 18.4 feet
+LF: 21.2 feet
+# of collars: 2
+Vmin: 0.69 feet
+Maximum Collar Spacing:
+X: 18.43 feet
+Minimum Collar Spacing:
+Xmin: 4.38 feet
+3 ft.            X 3 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-1
+Q100=6.979 cfs
+Barrel=15”
+LA=9’ 
+Min. Width=3.75’
+Max. Width=7.35’
+Rock Size=R-5  
+Rock Depth=27”
+R-5 Used due to location 
+of endwall. 
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-3
+Q100=4.08 cfs
+Barrel=15”
+LA=6’ 
+Min. Width=3.75’
+Max. Width=6.15’
+Rock Size=R-4  
+Rock Depth=18”
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-14
+Q100=2.97 cfs
+Barrel=15”
+LA=6’ 
+Min. Width=3.75’
+Max. Width=6.15’
+Rock Size=R-4  
+Rock Depth=18”
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-18
+Q100=4.4 cfs
+Barrel=15”
+LA=6’ 
+Min. Width=3.75’
+Max. Width=6.15’
+Rock Size=R-4  
+Rock Depth=18”
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-23
+Q100=2.64 cfs
+Barrel=15”
+LA=6’ 
+Min. Width=3.75’
+Max. Width=6.15’
+Rock Size=R-4  
+Rock Depth=18”
+
+
+Title:
+Riprap Apron Design
+Minimum Tailwater Condition
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program 
+Manual
+3045 Big Road
+Upper Frederick Township
+Montgomery County, Pennsylvania
+EW-29
+Q100=5.69 cfs
+Barrel=15”
+LA=6’ 
+Min. Width=3.75’
+Max. Width=6.15’
+Rock Size=R-4  
+Rock Depth=18”
+
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of SCM1/Sediment Basin 1. 
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of SCM2/Sediment Basin 2. 
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of Lot 38. 
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of SCM5/Sediment Basin 3. 
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of SCM3. 
+
+Title:
+Compost Filter Sock Sizing
+Source:
+PA DEP
+Erosion & Sediment Pollution Control Program Manual 
+363-2134-008 / May 1, 2009 / Page 65
+1013 Shiloh Road
+Westtown Township
+Chester County, Pennsylvania
+Silt Sock located downslope of SCM4/Sediment Basin 4. 
+
+ 
+1013 Shiloh Road  Stormwater Management Report 
+Westtown Township, Chester Co.  Page F 
+ 
+  
+APPENDIX F  
+ 
+ANTI SEEP COLLAR CALCULATIONS 
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 1 UPPER
+324.16
+320
+4.16
+3
+0.0993
+2
+Ls: 48.3 feet
+LF: 55.6 feet
+# of collars: 2
+Vmin: 1.81 feet
+Maximum Collar Spacing:
+X: 48.31 feet
+Minimum Collar Spacing:
+Xmin: 10.00 feet
+6 ft.            X 6 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 1 LOWER
+306
+302
+4
+3
+0.0975
+1.5
+Ls: 45.9 feet
+LF: 52.8 feet
+# of collars: 2
+Vmin: 1.72 feet
+Maximum Collar Spacing:
+X: 45.90 feet
+Minimum Collar Spacing:
+Xmin: 8.75 feet
+5 ft.            X 5 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 2
+310.09
+304
+6.09
+3
+0.0993
+2
+Ls: 70.7 feet
+LF: 81.3 feet
+# of collars: 2
+Vmin: 2.65 feet
+Maximum Collar Spacing:
+X: 70.72 feet
+Minimum Collar Spacing:
+Xmin: 15.00 feet
+8 ft.            X 8 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 3
+318.85
+312
+6.85
+3
+0.1281
+1.5
+Ls: 98.3 feet
+LF: 113.1 feet
+# of collars: 3
+Vmin: 2.46 feet
+Maximum Collar Spacing:
+X: 49.17 feet
+Minimum Collar Spacing:
+Xmin: 13.75 feet
+7 ft.            X 7 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 4
+349.21
+345
+4.21
+3
+0.1281
+2
+Ls: 60.4 feet
+LF: 69.5 feet
+# of collars: 2
+Vmin: 2.27 feet
+Maximum Collar Spacing:
+X: 60.44 feet
+Minimum Collar Spacing:
+Xmin: 12.50 feet
+7 ft.            X 7 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:
+
+
+Stokes Estate - ANTI-SEEP COLLAR DESIGN
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+3868 BY: ACB
+5/30/2025
+BMP 5
+342.71
+336
+6.71
+3
+0.1281
+1.25
+Ls: 96.3 feet
+LF: 110.8 feet
+# of collars: 2
+Vmin: 3.61 feet
+Maximum Collar Spacing:
+X: 96.33 feet
+Minimum Collar Spacing:
+Xmin: 19.38 feet
+9 ft.            X 9 ft.USE COLLAR SIZE (ft.):
+JOB NO.:
+DATE:
+100-Year Water Surface Elevation:
+Discharge Pipe Invert Elevation:
+y, Distance from Upstream Invert of Principal Spillway Riser to Top of Dewatering:
+Z, Horizontal Component of Upstream Embankment Slope:
+Pipe Slope (ft./ft.)
+Pipe Diameter (ft.)
+Length of Pipe in Saturated Zone, Ls:
+Increase in Flow Path, LF:
+Minimum Collar Projection:

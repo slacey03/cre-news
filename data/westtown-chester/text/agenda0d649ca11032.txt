@@ -1,0 +1,5168 @@
+
+
+ 
+TABLE OF CONTENTS 
+ 
+USGS Location Map, West Chester, PA Quadrangle .................................................................... ……..i 
+ 
+Project Narrative   ................................................................................................................................... 1 
+ 
+Methodology   ......................................................................................................................................... 1 
+ 
+Design Components   .............................................................................................................................. 3 
+ 
+Summary Tables ..................................................................................................................................... 5 
+ 
+ 
+ 
+ 
+ 
+APPENDIX 
+ 
+NOAA Point Precipitation Frequency Estimates ......................................................................................  
+ 
+DEP Worksheet 4 – Change in Runoff Volume for 2 yr Storm Event .....................................................  
+ 
+ABT, Inc. “Permavoid 400MD” Storm Crate Specs.................................................................................  
+ 
+ 
+ 
+HYDRAFLOW CALCULATIONS 
+ 
+ 
+ 
+ATTACHMENTS   
+        
+Supplemental Hydraulic Conductivity Testing, prepared by DBA, June 30, 2025 
+ 
+Stormwater Study Area Plan (contained within Land Development Plan Set) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 1
+SARAH W. STARKWEATHER ELEMENTARY SCHOOL 
+WEST CHESTER AREA SCHOOL DISTRICT 
+ 
+SCHOOL ADDITIONS & SITE RENOVATIONS 
+ 
+Westtown Township, Chester County 
+ 
+STORMWATER MANAGEMENT CALCULATIONS 
+ 
+ 
+PROJECT NARRATIVE 
+ 
+The West Chester Area School District is proposing to make certain improvements and 
+modifications to the existing school building. Existing modular classrooms on the site will be 
+removed with those areas then returned to a paved play area or a lawn cover condition.  
+ 
+a)  Construct an 810 sf addition to the kitchen area of the existing building for additional 
+kitchen storage area, staff office, etc. 
+b)  Extend the easterly wing of the existing building for additional classroom spaces. 
+c)  Expand the administrative offices and main entrance area on the easterly side of the 
+existing building. 
+  
+The project site is the existing 37.9-acre Sarah W. Starkweather Elementary School property 
+located at 1050 Wilmington Pike, West Chester, PA 19382, Westtown Township, Chester 
+County.  
+ 
+METHODOLOGY 
+ 
+Stormwater management design shall be consistent with the Westtown Township Ordinance 
+Chapter 144 Stormwater Management, the Act 167 Stormwater Management Plan Chester Creek 
+Watershed, and in compliance with the Pennsylvania Clean Streams Law and the Pennsylvania 
+Stormwater Act.  
+ 
+The project is located at the top of a drainage divide with the easterly portion or front of the site 
+draining within the Chester Creek watershed (TSF-MF). This portion of the project site is located 
+within Subarea 32 of the Chester Creek Act 167 Stormwater Management Plan.  
+ 
+The rear of the site or westerly section drains within the Upper Brandywine Creek watershed 
+WWF-MF). This portion of the site is not in any Act 167 Stormwater Management study area. All 
+proposed building additions and modular structure removals are within this watershed. 
+ 
+The Township stormwater management ordinance requires that for redevelopment regulated 
+activities, post development peak flow rates shall not exceed existing condition rates for all 
+
+ 2
+corresponding storms. Also, “For regulated activities, involving only redevelopment, no peak 
+flow rate controls are required when and only if the total regulated impervious surface area is at 
+least 20% less that the total existing impervious surface area to be disturbed by the regulated 
+activity”.  As the project is not decreasing impervious surfaces, existing impervious surfaces that 
+are being removed are considered as 40% meadow in these calculations. 
+ 
+There is a single Point of Study (POS) for this project, each within the Upper Brandywine Creek 
+watershed.  This is divided into two subareas, POS 1A and POS 1B.  Both subareas drain via 
+swales and pipes to Point of Study (POS) 1, which is an existing detention feature located 
+midway down the steep slope area on the westerly side of the school. This feature was 
+constructed as part of the original design plans for the original school improvements.  This 
+stormwater facility then drains to another detention basin located on the school district property 
+before conveyed off-site. Calculations are made only for those areas which will incur a change in 
+cover type.  
+ 
+POS 1A – Drainage to the East or Front of the Existing School Building 
+ 
+Point of Study 1A includes only the two building additions and new building enclosure on the 
+easterly side of the school. A new 790 sf building addition for expansion of the administrative 
+offices and main entrance along with a 6,625-sf expansion for additional classrooms is proposed 
+in this study area. Also included is the enclosure of a 600-sf area which is currently a covered 
+open entrance area which has existing roof drain connections to an existing storm pipe system.  
+Runoff from the roof of the 6,625-sf expansion will be directed into a proposed subsurface 
+infiltration/detention bed.  The 790-sf addition and the 600-sf enclosure area are considered as a 
+bypass flow as the runoff from these areas will not enter the proposed subsurface bed.  
+ 
+A subsurface infiltration bed is proposed under the existing paved play area to provide volume, 
+water quality and peak rate controls. The bed is oversized to accommodate the bypass flow 
+management requirements. Cover over the bed will be returned as a paved play area like existing 
+conditions. 
+ 
+Areas of site improvements such as storm and sanitary sewer line installations are not included in 
+the storm water management calculations as these areas will be returned to existing condition 
+cover types immediately after installation of the lines. 
+ 
+POS 1B – Drainage Areas on the Westerly Side of the Existing School Building 
+ 
+Proposed regulated activities in this study portion of the site include two areas of construction. 
+They are 1) construction of a new 810 sf building addition over an existing parking area near the 
+existing kitchen on the northerly side of the existing school building and 2) removal of three 
+modular classroom buildings and associated wooden ramps and decks located on the westerly 
+side of the existing building. A new paved play area is proposed in the area of two of the 
+modulars with other areas to be returned to a lawn cover similar to the site conditions of the area 
+prior to placement of the temporary modulars.  
+
+ 3
+ 
+The existing modular buildings are placed on concrete block foundations which will limit earth 
+disturbance for their removals. The limited disturbed areas other than the proposed paved play 
+area shall be fine graded with topsoil and seeded and mulched and restored to a permanent 
+vegetated cover.  
+ 
+There is a slight increase in post-development peak rate and volume for this study area but the 
+water quality and storm water management (peak rate and volume) requirements for this area will 
+be attained by the over sizing of the subsurface bed in POS 1A.  
+ 
+DESIGN COMPONENTS 
+ 
+Peak runoff rates and estimated hydrographs are computed for the 1-, 2-, 5-, 10-, 25-, 50-, and 
+100-year frequency rainfall events.  Pre- and post-development flows are computed using the Soil 
+Cover Complex (SCS) Method as set forth in the latest edition of Urban Hydrology for Small 
+Watersheds, Technical Release No. 55 (TR-55). Hydraflow Hydrographs Extension for 
+Autodesk ® Civil 3D ® 2019 by Autodesk, Inc. v2020 software is utilized for the storm water 
+management calculations. 
+ 
+The following rainfall intensities for frequencies, as shown in Table 1 below, are used for the 24-
+hour, Type II distribution storm with average antecedent moisture conditions. Values are taken 
+from Point Precipitation Frequency Estimates for West Chester, Pennsylvania 39.9315 N, -
+75.5886 W “Precipitation-Frequency Atlas of the United States,” NOAA Atlas 14, Volume 2, 
+Version 3 (See Appendix).  
+Table 1 
+Rainfall Intensities  
+Return Period  24-hr Rainfall Depth 
+1-year 2.71 inches 
+2-year 3.27 inches 
+5-year 4.10 inches 
+10-year 4.80 inches 
+25-year 5.80 inches 
+50-year 6.65 inches 
+100-year 7.57 inches 
+ 
+Existing condition and developed condition time of concentrations (Tc) were assumed to be 5 
+minutes.  
+ 
+Storm runoff volumes from disturbed areas were computed to determine infiltration volume 
+requirements (Delta 2) utilizing the Soil Complex Curve Number method and the Hydraflow 
+software calculations. The 2-year 24-hour storm event values for each storm were obtained from 
+
+ 4
+Point Precipitation Frequency Estimates for West Chester, Pennsylvania 39.9315 N, -75.5886 W 
+“Precipitation-Frequency Atlas of the United States,” NOAA Atlas 14, Volume 2, Version 3 (See 
+Appendix). 
+ 
+Forty percent (40%) of existing impervious cover areas within proposed disturbed areas are to be 
+assumed as “meadow” condition for the existing condition calculations.  
+ 
+Parameters used in the calculations are listed in Table 2. 
+Table 2 
+“CN”  Values 
+Ground Cover Hydrologic Soil 
+Group 
+SCS Curve 
+Number 
+(CN) 
+Impervious n/a 98 
+Meadow B 58 
+Lawn B 61 
+ 
+ 
+Soil types are listed in Table 3. Soils type information for the site was obtained from the Web 
+Soil Survey of the U.S. Department of Agriculture Natural Resources Conservation Service. 
+Table 3 - Soils Data 
+Symbol Hydrologic 
+Soil Group 
+Full Name Slope 
+(percent) 
+GdB B Gladstone gravelly loam     3 - 8 
+GdC B Gladstone gravelly loam    8 - 15 
+GeD A Gladstone-Parker gravelly loams   15 - 25 
+ 
+ 
+ 
+Volume Control Requirements 
+ 
+As noted in Section 144-306 of the Stormwater Ordinance, for regulated activities involving 
+redevelopment, the design used the less volume option to be infiltrated. For the design, the 
+volume of a minimum one (1) inch of runoff from all proposed impervious surface was used. This 
+project proposes a subsurface infiltration bed to meet the infiltration requirements. 
+ 
+Infiltration testing was conducted on the project site and the report is included within this report.  
+Testing results indicated that several areas are feasible for infiltration due to the soils.     As noted 
+in the BMP Calculation provided, the BMP dewaters within less than 72 hours. 
+ 
+ 
+ 
+
+ 5
+ 
+SUMMARY  
+ 
+POS 1A – Drainage to the East or Front of the Existing School Building 
+POS 1A Peak Flows and Runoff Volumes 
+ Existing 
+Conditions  
+Proposed Conditions  
+Storm 
+Event 
+Peak 
+Flow 
+(cfs) 
+Peak Flow 
+to 
+Infiltration 
+Bed 
+(cfs) 
+Peak 
+Flow 
+Infiltratio
+n Bed 
+Outflow 
+(cfs) 
+ Bypass 
+Peak Flow 
+(cfs) 
+Total Peak 
+Flow 
+(cfs) 
+Peak 
+Rate 
+Delta 
+(cfs)  
+1 yr 0.250 0.603 0.022 0.126 0.126 -0.124 
+2 yr 0.343 0.731 0.073 0.153 0.153 -0.19 
+5 yr 0.506 0.92 0.247 0.193 0.343 -0.163 
+10 yr 0.655 1.079 0.357 0.226 0.505 -0.15 
+25 yr 0.883 1.306 0.502 0.274 0.67 -0.213 
+50 yr 1.088 1.499 0.645 0.314 0.857 -0.231 
+100 yr 1.318 1.707 1.202 0.358 1.456 +0.138 
+ 
+POS 1B – Drainage Areas on the Westerly Side of the Existing School Building 
+ 
+POS 1B Peak Flows & Runoff Volumes 
+ Existing 
+Conditions 
+Proposed Conditions 
+Storm 
+Event 
+ Peak Flow 
+Rate 
+(cfs) 
+Peak Flow 
+Rate 
+(cfs) 
+Peak 
+Rate 
+Delta 
+(cfs) 
+1 yr 0.275 0.307 + 0.032 
+2 yr 0.347 0.387 + 0.040 
+5 yr 0.465 0.511 + 0.046 
+10 yr 0.569 0.620 + 0.051 
+25 yr 0.723 0.780 + 0.057 
+50 yr 0.858 0.919 + 0.061 
+100 yr 1.007 1.072 + 0.065 
+ 
+
+ 6
+POS 1 (Total Drainage Area)– Total Project Site Summary 
+ 
+POS 1 Peak Flows  
+ Existing 
+Conditions 
+Proposed 
+Conditions  
+No BMP 
+Proposed 
+Conditions 
+With BMP 
+ 
+Storm 
+Event 
+ Peak Flow 
+Rate 
+(cfs) 
+Peak Flow 
+Rate 
+(cfs) 
+Peak Flow 
+Rate  
+(cfs) 
+Peak 
+Rate 
+Delta 
+(cfs) 
+1 yr 0.545 1.035 0.433 -0.092 
+2 yr 0.689 1.270 0.54 -0.149 
+5 yr 0.968 1.624 0.801 -0.167 
+10 yr 1.221 1.925 1.102 -0.119 
+25 yr 1.602 2.359 1.438 -0.164 
+50 yr 1.943 2.732 1.732 -0.211 
+100 yr 2.323 3.137 2.23 -0.093 
+ 
+ 
+POS 1A and POS 1B both drain via swales to Point of Study (POS) 1, which is an existing 
+detention feature located midway down the steep slope area on the westerly side of the school. 
+Calculations are made only for those areas which will incur a change in cover type. As outlined 
+above, while the site slightly increases rates for the 100-year storm event in post development 
+conditions in POS 1A and all storm events in sub analysis area POS 1B, the combined 
+hydrographs at POS 1 provide a decrease in stormwater discharges for all storms through the 100-
+year storm event.   
+The project proposes to manage peak rates with the underground bed. Post-development peak 
+flow rates for all storm events are less than existing condition values. As a result, there should be 
+no impact from the project site on any physical, biological or chemical qualities of the receiving 
+surface waters nor should there be any impact on any downstream watercourses resistance to 
+erosion. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 7
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+APPENDIX 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 8 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+APPENDIX 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+NOAA Atlas 14, Volume 2, Version 3
+Location name: West Chester, Pennsylvania, USA*
+Latitude: 39.9315°, Longitude: -75.5886°
+Elevation: 473 ft**
+* source: ESRI Maps
+** source: USGS
+POINT PRECIPITATION FREQUENCY ESTIMATES
+G.M. Bonnin, D. Martin, B. Lin, T. Parzybok, M.Yekta, and D. Riley
+NOAA, National Weather Service, Silver Spring, Maryland
+PF_tabular | PF_graphical | Maps_&_aerials
+PF tabular
+PDS-based point precipitation frequency estimates with 90% confidence intervals (in inches)1
+Duration
+Average recurrence interval (years)
+1 2 5 10 25 50 100 200 500 1000
+5-min 0.353 (0.323‑0.386) 0.421 (0.385‑0.460) 0.492 (0.450‑0.538) 0.542 (0.494‑0.592) 0.600 (0.545‑0.656) 0.640 (0.577‑0.699) 0.678 (0.609‑0.743) 0.711 (0.635‑0.781) 0.748 (0.662‑0.825) 0.776 (0.682‑0.859)
+10-min 0.564 (0.517‑0.617) 0.673 (0.616‑0.736) 0.788 (0.720‑0.861) 0.866 (0.791‑0.947) 0.957 (0.868‑1.05) 1.02 (0.919‑1.11) 1.08 (0.968‑1.18) 1.13 (1.01‑1.24) 1.18 (1.05‑1.30) 1.22 (1.07‑1.35)
+15-min 0.706 (0.646‑0.772) 0.846 (0.775‑0.925) 0.997 (0.911‑1.09) 1.10 (1.00‑1.20) 1.21 (1.10‑1.32) 1.29 (1.16‑1.41) 1.36 (1.22‑1.49) 1.42 (1.27‑1.56) 1.49 (1.32‑1.64) 1.53 (1.35‑1.70)
+30-min 0.967 (0.885‑1.06) 1.17 (1.07‑1.28) 1.42 (1.29‑1.55) 1.59 (1.45‑1.74) 1.80 (1.63‑1.96) 1.94 (1.75‑2.12) 2.09 (1.88‑2.28) 2.21 (1.98‑2.43) 2.37 (2.10‑2.61) 2.48 (2.18‑2.75)
+60-min 1.21 (1.10‑1.32) 1.47 (1.34‑1.60) 1.82 (1.66‑1.98) 2.07 (1.89‑2.26) 2.39 (2.17‑2.61) 2.63 (2.38‑2.88) 2.87 (2.58‑3.15) 3.10 (2.78‑3.41) 3.40 (3.01‑3.75) 3.63 (3.19‑4.01)
+2-hr 1.44 (1.30‑1.59) 1.75 (1.59‑1.93) 2.18 (1.97‑2.41) 2.50 (2.26‑2.76) 2.94 (2.63‑3.24) 3.27 (2.92‑3.61) 3.61 (3.20‑3.98) 3.95 (3.48‑4.36) 4.40 (3.83‑4.88) 4.75 (4.09‑5.29)
+3-hr 1.57 (1.42‑1.73) 1.90 (1.73‑2.10) 2.37 (2.15‑2.62) 2.73 (2.47‑3.01) 3.21 (2.88‑3.54) 3.58 (3.20‑3.95) 3.96 (3.52‑4.37) 4.35 (3.82‑4.80) 4.86 (4.22‑5.39) 5.26 (4.52‑5.85)
+6-hr 1.93 (1.75‑2.14) 2.33 (2.12‑2.59) 2.90 (2.63‑3.22) 3.36 (3.03‑3.72) 4.00 (3.58‑4.42) 4.51 (4.01‑4.98) 5.05 (4.45‑5.58) 5.61 (4.89‑6.20) 6.40 (5.48‑7.10) 7.03 (5.94‑7.83)
+12-hr 2.35 (2.13‑2.63) 2.84 (2.57‑3.17) 3.55 (3.21‑3.96) 4.14 (3.73‑4.61) 5.00 (4.45‑5.55) 5.71 (5.04‑6.33) 6.49 (5.66‑7.20) 7.32 (6.30‑8.14) 8.53 (7.19‑9.51) 9.54 (7.89‑10.7)
+24-hr 2.71 (2.50‑2.96) 3.27 (3.01‑3.56) 4.10 (3.77‑4.48) 4.80 (4.40‑5.23) 5.80 (5.30‑6.31) 6.65 (6.04‑7.22) 7.57 (6.83‑8.20) 8.56 (7.67‑9.27) 10.0 (8.86‑10.8) 11.2 (9.84‑12.1)
+2-day 3.14 (2.89‑3.44) 3.79 (3.49‑4.15) 4.77 (4.38‑5.21) 5.56 (5.10‑6.08) 6.70 (6.11‑7.31) 7.64 (6.94‑8.33) 8.64 (7.80‑9.42) 9.70 (8.71‑10.6) 11.2 (10.0‑12.2) 12.5 (11.0‑13.6)
+3-day 3.31 (3.05‑3.62) 4.00 (3.68‑4.37) 5.01 (4.60‑5.47) 5.84 (5.35‑6.37) 7.01 (6.40‑7.65) 7.98 (7.25‑8.70) 9.02 (8.15‑9.82) 10.1 (9.09‑11.0) 11.7 (10.4‑12.7) 13.0 (11.5‑14.1)
+4-day 3.48 (3.21‑3.81) 4.20 (3.86‑4.59) 5.25 (4.83‑5.74) 6.11 (5.60‑6.66) 7.33 (6.69‑7.99) 8.33 (7.57‑9.08) 9.40 (8.50‑10.2) 10.5 (9.46‑11.5) 12.2 (10.8‑13.2) 13.5 (11.9‑14.7)
+7-day 4.08 (3.79‑4.42) 4.89 (4.54‑5.30) 6.05 (5.61‑6.56) 7.00 (6.48‑7.59) 8.37 (7.71‑9.06) 9.50 (8.70‑10.3) 10.7 (9.75‑11.6) 12.0 (10.9‑12.9) 13.8 (12.4‑14.9) 15.3 (13.6‑16.6)
+10-day 4.65 (4.33‑5.01) 5.55 (5.17‑5.98) 6.77 (6.30‑7.30) 7.75 (7.20‑8.35) 9.12 (8.44‑9.81) 10.2 (9.44‑11.0) 11.4 (10.5‑12.2) 12.6 (11.5‑13.5) 14.3 (12.9‑15.4) 15.6 (14.0‑16.9)
+20-day 6.28 (5.88‑6.73) 7.45 (6.98‑7.98) 8.89 (8.32‑9.52) 10.0 (9.37‑10.7) 11.6 (10.8‑12.4) 12.8 (11.9‑13.6) 14.0 (12.9‑14.9) 15.2 (14.0‑16.2) 16.8 (15.4‑18.0) 18.1 (16.5‑19.4)
+30-day 7.81 (7.37‑8.29) 9.21 (8.69‑9.77) 10.8 (10.1‑11.4) 11.9 (11.2‑12.7) 13.5 (12.7‑14.3) 14.7 (13.8‑15.6) 15.9 (14.8‑16.8) 17.0 (15.9‑18.1) 18.5 (17.2‑19.7) 19.7 (18.1‑20.9)
+45-day 9.92 (9.41‑10.5) 11.7 (11.1‑12.3) 13.4 (12.7‑14.1) 14.7 (14.0‑15.5) 16.4 (15.5‑17.3) 17.6 (16.7‑18.6) 18.8 (17.8‑19.9) 19.9 (18.8‑21.0) 21.3 (20.0‑22.5) 22.3 (20.9‑23.6)
+60-day 11.9 (11.3‑12.5) 13.9 (13.3‑14.7) 15.9 (15.1‑16.7) 17.4 (16.5‑18.3) 19.2 (18.2‑20.2) 20.5 (19.5‑21.6) 21.8 (20.6‑22.9) 22.9 (21.7‑24.2) 24.4 (23.0‑25.7) 25.4 (23.9‑26.8)
+1 Precipitation frequency (PF) estimates in this table are based on frequency analysis of partial duration series (PDS).
+Numbers in parenthesis are PF estimates at lower and upper bounds of the 90% confidence interval. The probability that precipitation frequency estimates (for
+a given duration and average recurrence interval) will be greater than the upper bound (or less than the lower bound) is 5%. Estimates at upper bounds are not
+checked against probable maximum precipitation (PMP) estimates and may be higher than currently valid PMP values.
+Please refer to NOAA Atlas 14 document for more information.
+Back to Top
+PF graphical
+
+Worksheet 4: Change in Runoff Volume for 2 YR Storm Event
+Project: Starkweather Elementary School TOTAL SITE IMPROVEMENTS
+Drainage Area: 0.299
+2-Year Rainfall: 3.27 in.
+Total Site Area: 0.299 Ac.
+Protected Site Area: 0 Ac.
+Managed Area: 0.299 Ac.
+Existing Conditions:
+Cover Type / 
+Condition Soil Type HSG Area (sf) Area (ac) CN S la (0.2*S) Q Runoff (in)
+Runoff 
+Volume 
+(ft3)
+Meadow GdB,GdC B 3570 0.082 58 7.241 1.448 0.37 108.9
+Impervious n/a n/a 5664 0.130 98 0.204 0.041 3.04 1433.6
+Imperv - 40% Mead Gdb,GdC B 3776 0.087 58 7.241 1.448 0.37 115.2
+TOTAL: 13010 0.299 . 1657.7
+Developed Conditions:
+Cover Type / 
+Condition Soil Type
+HSG
+Area (sf) Area (ac) CN S
+la 
+(0.2*S)
+Q Runoff 
+(in)
+Runoff 
+Volume 
+(ft3)
+Lawn GdB,GdC B 1720 0.039 61 6.393 1.279 0.47 67.8
+Impervious n/a n/a 11290 0.259 98 0.204 0.041 3.04 2857.5
+TOTAL: 13010 0.299 2925.3
+1268
+2-Year Volume Increase = Developed Conditions Runoff Volume - Existing Conditions Runoff Volume
+1. Runoff (in) = Q = (P - 0.2S)2 / (P + 0.8S) where
+P = 2-Year Rainfall (in)
+S = (1000/CN) - 10
+2. Runoff Volume (CF) = Q x Area x 1/12
+Q = Runoff (in)
+Area = Land Use Area (SF)
+Note: Runoff Volume must be calculated for EACH land use type/condition and HSGI.  The use of a 
+weighted CN value for volume calculations is not acceptable.
+One (1)-inch Runoff
+Total Impervious =11,290 sf *1 in * 1/12 ft/in =940.83 ~ 941 cf 
+Volume to be Managed = 941 cf
+2-Year Volume Increase (ft3):
+
+Worksheet : BMP Calculation
+Project: Starkweather Elementary School
+Drainage Area:
+2-Year Rainfall: 3.27 in.
+Proposed Subsurface Bed
+Cover Type / 
+Condition Soil Type HSG Area (sf) Area (ac) CN S la (0.2*S) Q Runoff (in)
+Runoff 
+Volume 
+(ft3)
+Impervious n/a n/a 6626 0.152 98 0.204 0.041 3.04 1677.1
+TOTAL: 6626 0.152 . 1677.1
+Iniltration Rate Test Pits 5 and 6 - Calculated Rates of 0.38 and 0.50, respectively. 
+Weighted Average =0.44 in/hr / factor of safety of 2 =0.22 in/hr
+Infiltration Volume = 950 cubic feet below orifice at elevation 464.65
+Volume infiltrated 950 cf < 1,667 cf (total inflow)
+Dewatering depth=14 inches
+Dewatering time =14 in/0.22 in/hr=63.63 ~ 64 hours
+
+NOAA Atlas 14, Volume 2, Version 3
+Location name: West Chester, Pennsylvania, USA*
+Latitude: 39.9315°, Longitude: -75.5886°
+Elevation: 473 ft**
+* source: ESRI Maps
+** source: USGS
+POINT PRECIPITATION FREQUENCY ESTIMATES
+G.M. Bonnin, D. Martin, B. Lin, T. Parzybok, M.Yekta, and D. Riley
+NOAA, National Weather Service, Silver Spring, Maryland
+PF_tabular | PF_graphical | Maps_&_aerials
+PF tabular
+PDS-based point precipitation frequency estimates with 90% confidence intervals (in inches/hour)1
+Duration
+Average recurrence interval (years)
+1 2 5 10 25 50 100 200 500 1000
+5-min 4.24 (3.88‑4.63) 5.05 (4.62‑5.52) 5.90 (5.40‑6.46) 6.50 (5.93‑7.10) 7.20 (6.54‑7.87) 7.68 (6.92‑8.39) 8.14 (7.31‑8.92) 8.53 (7.62‑9.37) 8.98 (7.94‑9.90) 9.31 (8.18‑10.3)
+10-min 3.38 (3.10‑3.70) 4.04 (3.70‑4.42) 4.73 (4.32‑5.17) 5.20 (4.75‑5.68) 5.74 (5.21‑6.28) 6.11 (5.51‑6.68) 6.47 (5.81‑7.08) 6.76 (6.04‑7.42) 7.10 (6.29‑7.82) 7.33 (6.44‑8.11)
+15-min 2.82 (2.58‑3.09) 3.38 (3.10‑3.70) 3.99 (3.64‑4.36) 4.38 (4.00‑4.79) 4.85 (4.40‑5.30) 5.16 (4.66‑5.64) 5.45 (4.90‑5.97) 5.69 (5.08‑6.24) 5.96 (5.28‑6.57) 6.14 (5.39‑6.79)
+30-min 1.93 (1.77‑2.12) 2.34 (2.14‑2.56) 2.83 (2.59‑3.10) 3.18 (2.90‑3.47) 3.59 (3.26‑3.93) 3.88 (3.51‑4.25) 4.17 (3.75‑4.57) 4.43 (3.96‑4.86) 4.74 (4.20‑5.22) 4.97 (4.36‑5.50)
+60-min 1.21 (1.10‑1.32) 1.47 (1.34‑1.60) 1.82 (1.66‑1.98) 2.07 (1.89‑2.26) 2.39 (2.17‑2.61) 2.63 (2.38‑2.88) 2.87 (2.58‑3.15) 3.10 (2.78‑3.41) 3.40 (3.01‑3.75) 3.63 (3.19‑4.01)
+2-hr 0.720 (0.652‑0.795) 0.875 (0.794‑0.967) 1.09 (0.986‑1.20) 1.25 (1.13‑1.38) 1.47 (1.32‑1.62) 1.64 (1.46‑1.80) 1.80 (1.60‑1.99) 1.97 (1.74‑2.18) 2.20 (1.92‑2.44) 2.38 (2.05‑2.64)
+3-hr 0.521 (0.474‑0.576) 0.632 (0.574‑0.699) 0.789 (0.715‑0.871) 0.909 (0.821‑1.00) 1.07 (0.958‑1.18) 1.19 (1.06‑1.31) 1.32 (1.17‑1.45) 1.45 (1.27‑1.60) 1.62 (1.40‑1.79) 1.75 (1.50‑1.95)
+6-hr 0.322 (0.292‑0.357) 0.389 (0.353‑0.432) 0.484 (0.438‑0.537) 0.561 (0.506‑0.620) 0.667 (0.598‑0.737) 0.753 (0.669‑0.831) 0.843 (0.743‑0.931) 0.937 (0.816‑1.04) 1.07 (0.915‑1.19) 1.17 (0.991‑1.31)
+12-hr 0.195 (0.176‑0.218) 0.235 (0.213‑0.263) 0.294 (0.266‑0.328) 0.343 (0.309‑0.382) 0.414 (0.369‑0.460) 0.474 (0.418‑0.525) 0.538 (0.469‑0.597) 0.607 (0.522‑0.675) 0.708 (0.596‑0.789) 0.791 (0.655‑0.884)
+24-hr 0.113 (0.104‑0.123) 0.136 (0.125‑0.148) 0.170 (0.157‑0.186) 0.199 (0.183‑0.217) 0.241 (0.220‑0.263) 0.277 (0.251‑0.301) 0.315 (0.284‑0.341) 0.356 (0.319‑0.386) 0.416 (0.369‑0.451) 0.466 (0.409‑0.505)
+2-day 0.065 (0.060‑0.071) 0.079 (0.072‑0.086) 0.099 (0.091‑0.108) 0.115 (0.106‑0.126) 0.139 (0.127‑0.152) 0.159 (0.144‑0.173) 0.179 (0.162‑0.196) 0.202 (0.181‑0.220) 0.233 (0.208‑0.255) 0.260 (0.229‑0.283)
+3-day 0.046 (0.042‑0.050) 0.055 (0.051‑0.060) 0.069 (0.063‑0.076) 0.081 (0.074‑0.088) 0.097 (0.088‑0.106) 0.110 (0.100‑0.120) 0.125 (0.113‑0.136) 0.140 (0.126‑0.153) 0.162 (0.144‑0.176) 0.180 (0.159‑0.196)
+4-day 0.036 (0.033‑0.039) 0.043 (0.040‑0.047) 0.054 (0.050‑0.059) 0.063 (0.058‑0.069) 0.076 (0.069‑0.083) 0.086 (0.078‑0.094) 0.097 (0.088‑0.106) 0.109 (0.098‑0.119) 0.126 (0.112‑0.137) 0.140 (0.123‑0.152)
+7-day 0.024 (0.022‑0.026) 0.029 (0.027‑0.031) 0.036 (0.033‑0.039) 0.041 (0.038‑0.045) 0.049 (0.045‑0.053) 0.056 (0.051‑0.061) 0.063 (0.058‑0.068) 0.071 (0.064‑0.076) 0.082 (0.073‑0.088) 0.090 (0.080‑0.098)
+10-day 0.019 (0.018‑0.020) 0.023 (0.021‑0.024) 0.028 (0.026‑0.030) 0.032 (0.030‑0.034) 0.038 (0.035‑0.040) 0.042 (0.039‑0.045) 0.047 (0.043‑0.050) 0.052 (0.047‑0.056) 0.059 (0.053‑0.064) 0.065 (0.058‑0.070)
+20-day 0.013 (0.012‑0.014) 0.015 (0.014‑0.016) 0.018 (0.017‑0.019) 0.020 (0.019‑0.022) 0.024 (0.022‑0.025) 0.026 (0.024‑0.028) 0.029 (0.026‑0.031) 0.031 (0.029‑0.033) 0.035 (0.032‑0.037) 0.037 (0.034‑0.040)
+30-day 0.010 (0.010‑0.011) 0.012 (0.012‑0.013) 0.014 (0.014‑0.015) 0.016 (0.015‑0.017) 0.018 (0.017‑0.019) 0.020 (0.019‑0.021) 0.022 (0.020‑0.023) 0.023 (0.022‑0.025) 0.025 (0.023‑0.027) 0.027 (0.025‑0.029)
+45-day 0.009 (0.008‑0.009) 0.010 (0.010‑0.011) 0.012 (0.011‑0.013) 0.013 (0.012‑0.014) 0.015 (0.014‑0.016) 0.016 (0.015‑0.017) 0.017 (0.016‑0.018) 0.018 (0.017‑0.019) 0.019 (0.018‑0.020) 0.020 (0.019‑0.021)
+60-day 0.008 (0.007‑0.008) 0.009 (0.009‑0.010) 0.011 (0.010‑0.011) 0.012 (0.011‑0.012) 0.013 (0.012‑0.014) 0.014 (0.013‑0.015) 0.015 (0.014‑0.015) 0.015 (0.015‑0.016) 0.016 (0.015‑0.017) 0.017 (0.016‑0.018)
+1 Precipitation frequency (PF) estimates in this table are based on frequency analysis of partial duration series (PDS).
+Numbers in parenthesis are PF estimates at lower and upper bounds of the 90% confidence interval. The probability that precipitation frequency estimates (for
+a given duration and average recurrence interval) will be greater than the upper bound (or less than the lower bound) is 5%. Estimates at upper bounds are not
+checked against probable maximum precipitation (PMP) estimates and may be higher than currently valid PMP values.
+Please refer to NOAA Atlas 14 document for more information.
+Back to Top
+PF graphical
+
+Menu
+Permavoid 400MD
+INNOVATIVE SUSTAINABLE DRAINAGE PRODUCTS AND SOLUTIONS
+Permavoid MD (PV400) structural cells are a water management solution designed for both stormwater quality and quantity. High-strength units capture large volumes of water and promote more natural stormwater behavior
+through infiltration, retention or detention.
+Water quality is also enhanced within the system through patented Biomat filtration. The floating composite adsorbs hydrocarbons on the water's surface and allows microbes to naturally digest and eliminate the pollutant.
+Permavoid MD is suitable for many stormwater management applications ranging from high-speed, heavy duty traffic through landscape areas.
+Products
+Specifications Catalog
+Resources
+Applications
+Installation
+Technical
+ Close and accept Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use. To find out more, including how to control cookies, see here: Cookie Policy
+SEND FEEDBACK
+
+Accessories
+Geotextiles
+The following are for guidance only. Refer to design documents for site specific requirements.
+1. Non-woven fabric for separation and/or infiltration:
+– Tencate – Mirafi 1100N (or approved equal)
+2. Woven fabric for separation and/or infiltration:
+– Tencate – Mirafi HP270 (or approved equal)
+3. Waterproof Membrane Liner for retention and/or detention:
+– 40 mil HDPE or LLDPE (or approved equal)
+Physical Properties
+Material Polypropylene
+Weight per unit 21.49 lbs 9.75 kg
+Length 39.37 in 1000 mm
+Width 19.69 in 500 mm
+Depth 15.75 in 400 mm
+Area per unit 5.382 ft² 0.500 m²
+Occupied volume per
+unit 7.063 ft³ 0.200 m³
+Structural Properties
+Vertical compressive
+yield 88.5 psi 610 kPa
+Lateral compressive
+yield 9.1 psi 63 kPa
+Vertical deflection
+strength 221 psi / in 60 kPa/mm
+Lateral deflection
+strength 16.2 psi / in 4.4 kPa/mm
+Vertical creep limit
+(60 year) 23.5 psi 162 kPa
+Lateral creep limit
+(60 year) 4.5 psi 30.9 kPa
+Hydraulic Properties
+Average perforated
+surface area 55%
+Volumetric void ratio 95%
+Void volume per unit 6.710 ft³ 0.190 m³
+Other Properties
+Recycled content 100%
+Recyclability 100%
+Country of origin United States of America
+ Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here: Cookie Policy
+SEND FEEDBACK
+
+ Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here: Cookie Policy
+SEND FEEDBACK
+
+Learn more >
+Permavoid
+Innovative Sustainable Drainage Products and Solutions
+ Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here: Cookie Policy
+SEND FEEDBACK
+
+ Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here: Cookie Policy
+SEND FEEDBACK
+
+2 3 4
+5
+7
+9
+10
+12
+14 15
+16
+18
+19
+20
+23
+24
+25
+1
+Watershed Model Schematic Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022
+Project: Hydraflow SGAL00066-07-29-25.gpw Thursday, 07 / 31 / 2025
+Hyd. Origin Description
+Legend
+2 SCS Runoff POS 1 Pre  Meadow
+3 SCS Runoff POS 1 Pre Imp-Meadow
+4 SCS Runoff POS 1 Pre Imperv
+5 Combine POS 1 Pre Total
+7 SCS Runoff POS 1 Post Bypass
+9 SCS Runoff POS 1 Post Imp
+10 Reservoir POS 1
+12 Combine POS 1 Post Total
+14 SCS Runoff POI 2 Pre Imp- Meadow
+15 SCS Runoff POI 2 Pre Imp
+16 Combine POI 2 Pre Total
+18 SCS Runoff POI 2 Post Lawn
+19 SCS Runoff POI 2 Post Imp
+20 Combine POI 2 Post Total
+23 Combine Pre POS 1 +POS 2
+24 Combine Post POS 1 + POS 2
+25 Combine Post w Basin
+
+ 9 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HYDRAFLOW 
+CALCULATIONS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Hydrograph Return Period Recap
+2
+Hyd. Hydrograph Inflow Peak Outflow (cfs) Hydrograph
+No. type hyd(s) Description
+(origin) 1-yr 2-yr 3-yr 5-yr 10-yr 25-yr 50-yr 100-yr
+2 SCS Runoff ------ 0.011 0.038 ------- 0.094 0.152 0.244 0.330 0.428 POS 1 Pre  Meadow
+3 SCS Runoff ------ 0.006 0.019 ------- 0.047 0.075 0.121 0.164 0.213 POS 1 Pre Imp-Meadow
+4 SCS Runoff ------ 0.242 0.294 ------- 0.370 0.434 0.525 0.603 0.687 POS 1 Pre Imperv
+5 Combine 2, 3, 4 0.250 0.343 ------- 0.506 0.655 0.883 1.088 1.318 POS 1 Pre Total
+7 SCS Runoff ------ 0.126 0.153 ------- 0.193 0.226 0.274 0.314 0.358 POS 1 Post Bypass
+9 SCS Runoff ------ 0.603 0.731 ------- 0.920 1.079 1.306 1.499 1.707 POS 1 Post Imp
+10 Reservoir 9 0.022 0.073 ------- 0.247 0.357 0.502 0.645 1.202 POS 1
+12 Combine 7, 10, 0.126 0.153 ------- 0.343 0.505 0.670 0.857 1.456 POS 1 Post Total
+14 SCS Runoff ------ 0.006 0.021 ------- 0.053 0.085 0.137 0.185 0.240 POI 2 Pre Imp- Meadow
+15 SCS Runoff ------ 0.273 0.330 ------- 0.416 0.488 0.591 0.678 0.772 POI 2 Pre Imp
+16 Combine 14, 15 0.275 0.347 ------- 0.465 0.569 0.723 0.858 1.007 POI 2 Pre Total
+18 SCS Runoff ------ 0.012 0.028 ------- 0.059 0.089 0.137 0.180 0.230 POI 2 Post Lawn
+19 SCS Runoff ------ 0.298 0.362 ------- 0.455 0.534 0.646 0.742 0.845 POI 2 Post Imp
+20 Combine 18, 19 0.307 0.387 ------- 0.511 0.620 0.780 0.919 1.072 POI 2 Post Total
+23 Combine 5, 16, 0.525 0.689 ------- 0.968 1.221 1.602 1.943 2.323 Pre POS 1 +POS 2
+24 Combine 7, 9, 20, 1.035 1.270 ------- 1.624 1.925 2.359 2.732 3.137 Post POS 1 + POS 2
+25 Combine 7, 10, 20, 0.433 0.540 ------- 0.801 1.102 1.438 1.732 2.235 Post w Basin
+Proj. file: Hydraflow SGAL00066-07-29-25.gpw Thursday, 07 / 31 / 2025
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022
+
+Hydraflow Table of Contents Hydraflow SGAL00066-07-29-25.gpw
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Watershed Model Schematic...................................................................................... 1
+Hydrograph Return Period Recap............................................................................. 2
+1 - Year
+Hydrograph Reports................................................................................................................... 3
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow............................................................. 3
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow....................................................... 4
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv................................................................. 5
+Hydrograph No. 5, Combine, POS 1 Pre Total......................................................................... 6
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass.............................................................. 7
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................... 8
+Hydrograph No. 10, Reservoir, POS 1..................................................................................... 9
+Pond Report - Infiltration Crates........................................................................................ 10
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 11
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 12
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 13
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 14
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................... 15
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp.................................................................. 16
+Hydrograph No. 20, Combine, POI 2 Post Total..................................................................... 17
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2................................................................ 18
+Hydrograph No. 24, Combine, Post POS 1 + POS 2............................................................. 19
+Hydrograph No. 25, Combine, Post w Basin.......................................................................... 20
+2 - Year
+Hydrograph Reports................................................................................................................. 21
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow........................................................... 21
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow..................................................... 22
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................... 23
+Hydrograph No. 5, Combine, POS 1 Pre Total....................................................................... 24
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass............................................................ 25
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................. 26
+Hydrograph No. 10, Reservoir, POS 1................................................................................... 27
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 28
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 29
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 30
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 31
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................... 32
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp.................................................................. 33
+Hydrograph No. 20, Combine, POI 2 Post Total..................................................................... 34
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2................................................................ 35
+Hydrograph No. 24, Combine, Post POS 1 + POS 2............................................................. 36
+Hydrograph No. 25, Combine, Post w Basin.......................................................................... 37
+5 - Year
+Hydrograph Reports................................................................................................................. 38
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow........................................................... 38
+
+Contents continued... Hydraflow SGAL00066-07-29-25.gpw
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow..................................................... 39
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................... 40
+Hydrograph No. 5, Combine, POS 1 Pre Total....................................................................... 41
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass............................................................ 42
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................. 43
+Hydrograph No. 10, Reservoir, POS 1................................................................................... 44
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 45
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 46
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 47
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 48
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................... 49
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp.................................................................. 50
+Hydrograph No. 20, Combine, POI 2 Post Total..................................................................... 51
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2................................................................ 52
+Hydrograph No. 24, Combine, Post POS 1 + POS 2............................................................. 53
+Hydrograph No. 25, Combine, Post w Basin.......................................................................... 54
+10 - Year
+Hydrograph Reports................................................................................................................. 55
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow........................................................... 55
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow..................................................... 56
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................... 57
+Hydrograph No. 5, Combine, POS 1 Pre Total....................................................................... 58
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass............................................................ 59
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................. 60
+Hydrograph No. 10, Reservoir, POS 1................................................................................... 61
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 62
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 63
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 64
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 65
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................... 66
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp.................................................................. 67
+Hydrograph No. 20, Combine, POI 2 Post Total..................................................................... 68
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2................................................................ 69
+Hydrograph No. 24, Combine, Post POS 1 + POS 2............................................................. 70
+Hydrograph No. 25, Combine, Post w Basin.......................................................................... 71
+25 - Year
+Hydrograph Reports................................................................................................................. 72
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow........................................................... 72
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow..................................................... 73
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................... 74
+Hydrograph No. 5, Combine, POS 1 Pre Total....................................................................... 75
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass............................................................ 76
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................. 77
+Hydrograph No. 10, Reservoir, POS 1................................................................................... 78
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 79
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 80
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 81
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 82
+
+Contents continued... Hydraflow SGAL00066-07-29-25.gpw
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................... 83
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp.................................................................. 84
+Hydrograph No. 20, Combine, POI 2 Post Total..................................................................... 85
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2................................................................ 86
+Hydrograph No. 24, Combine, Post POS 1 + POS 2............................................................. 87
+Hydrograph No. 25, Combine, Post w Basin.......................................................................... 88
+50 - Year
+Hydrograph Reports................................................................................................................. 89
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow........................................................... 89
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow..................................................... 90
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................... 91
+Hydrograph No. 5, Combine, POS 1 Pre Total....................................................................... 92
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass............................................................ 93
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp.................................................................. 94
+Hydrograph No. 10, Reservoir, POS 1................................................................................... 95
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................... 96
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................... 97
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................... 98
+Hydrograph No. 16, Combine, POI 2 Pre Total...................................................................... 99
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................. 100
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp................................................................ 101
+Hydrograph No. 20, Combine, POI 2 Post Total................................................................... 102
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2.............................................................. 103
+Hydrograph No. 24, Combine, Post POS 1 + POS 2........................................................... 104
+Hydrograph No. 25, Combine, Post w Basin........................................................................ 105
+100 - Year
+Hydrograph Reports............................................................................................................... 106
+Hydrograph No. 2, SCS Runoff, POS 1 Pre  Meadow......................................................... 106
+Hydrograph No. 3, SCS Runoff, POS 1 Pre Imp-Meadow................................................... 107
+Hydrograph No. 4, SCS Runoff, POS 1 Pre Imperv............................................................. 108
+Hydrograph No. 5, Combine, POS 1 Pre Total..................................................................... 109
+Hydrograph No. 7, SCS Runoff, POS 1 Post Bypass.......................................................... 110
+Hydrograph No. 9, SCS Runoff, POS 1 Post Imp................................................................ 111
+Hydrograph No. 10, Reservoir, POS 1................................................................................. 112
+Hydrograph No. 12, Combine, POS 1 Post Total................................................................. 113
+Hydrograph No. 14, SCS Runoff, POI 2 Pre Imp- Meadow................................................. 114
+Hydrograph No. 15, SCS Runoff, POI 2 Pre Imp................................................................. 115
+Hydrograph No. 16, Combine, POI 2 Pre Total.................................................................... 116
+Hydrograph No. 18, SCS Runoff, POI 2 Post Lawn............................................................. 117
+Hydrograph No. 19, SCS Runoff, POI 2 Post Imp................................................................ 118
+Hydrograph No. 20, Combine, POI 2 Post Total................................................................... 119
+Hydrograph No. 23, Combine, Pre POS 1 +POS 2.............................................................. 120
+Hydrograph No. 24, Combine, Post POS 1 + POS 2........................................................... 121
+Hydrograph No. 25, Combine, Post w Basin........................................................................ 122
+IDF Report................................................................................................................ 123
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.011 cfs
+Storm frequency =  1 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  57 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+3
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 1 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.006 cfs
+Storm frequency =  1 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  29 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+4
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 1 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.242 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  568 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+5
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 1 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.250 cfs
+Storm frequency =  1 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  654 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+6
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 1 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.126 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  296 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+7
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 1 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.603 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,412 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+8
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 1 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.022 cfs
+Storm frequency =  1 yrs Time to peak =  13.40 hrs
+Time interval =  1 min Hyd. volume =  455 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  464.74 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,030 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+9
+0 3 6 9 12 15 18 21 24 27 30
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 1 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,030 cuft
+
+Pond Report 10
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Pond No. 9 -  Infiltration Crates
+Pond Data
+Pond storage is based on user-defined values.
+Stage / Storage Table
+Stage (ft) Elevation (ft) Contour area (sqft) Incr. Storage (cuft) Total storage (cuft)
+0.00 463.50 n/a 0 0
+0.50 464.00 n/a 219 219
+0.63 464.13 n/a 144 363
+0.76 464.26 n/a 144 507
+0.89 464.39 n/a 144 651
+1.02 464.52 n/a 144 795
+1.15 464.65 n/a 144 939
+1.29 464.79 n/a 144 1,083
+1.42 464.92 n/a 144 1,227
+1.55 465.05 n/a 144 1,371
+1.68 465.18 n/a 144 1,515
+1.81 465.31 n/a 144 1,659
+2.56 466.06 n/a 329 1,988
+Culvert / Orifice Structures Weir Structures
+[A] [B] [C] [PrfRsr] [A] [B] [C] [D]
+Rise (in) =  12.00 5.00 Inactive 0.00
+Span (in) =  12.00 5.00 0.00 0.00
+No. Barrels =  1 1 1 0
+Invert El. (ft) =  462.00 464.65 0.00 0.00
+Length (ft) =  30.00 0.00 0.00 0.00
+Slope (%) =  0.50 0.00 0.00 n/a
+N-Value =  .013 .013 .013 n/a
+Orifice Coeff. =  0.60 0.60 0.60 0.60
+Multi-Stage =  n/a Yes Yes No
+Crest Len (ft) =  4.50 Inactive 0.00 0.00
+Crest El. (ft) =  465.95 0.00 0.00 0.00
+Weir Coeff. =  3.33 3.33 3.33 3.33
+Weir Type =  Rect Rect --- ---
+Multi-Stage =  Yes Yes No No
+Exfil.(in/hr) =  0.250 (by Wet area)
+TW Elev. (ft) =  0.00
+Note: Culvert/Orifice outflows are analyzed under inlet (ic) and outlet (oc) control.  Weir risers checked for orifice conditions (ic) and submergence (s).
+Stage / Storage / Discharge Table
+Stage Storage Elevation Clv A Clv B Clv C PrfRsr Wr A Wr B Wr C Wr D Exfil User Total
+ft cuft ft cfs cfs cfs cfs cfs cfs cfs cfs cfs cfs cfs
+0.00 0 463.50 0.00 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+0.50 219 464.00 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+0.63 363 464.13 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+0.76 507 464.26 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+0.89 651 464.39 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+1.02 795 464.52 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+1.15 939 464.65 3.26 oc 0.00 --- --- 0.00 --- --- --- 0.000 --- 0.000
+1.29 1,083 464.79 3.26 oc 0.05 ic --- --- 0.00 --- --- --- 0.000 --- 0.052
+1.42 1,227 464.92 3.26 oc 0.17 ic --- --- 0.00 --- --- --- 0.000 --- 0.167
+1.55 1,371 465.05 3.26 oc 0.29 ic --- --- 0.00 --- --- --- 0.000 --- 0.290
+1.68 1,515 465.18 3.26 oc 0.37 ic --- --- 0.00 --- --- --- 0.000 --- 0.372
+1.81 1,659 465.31 3.26 oc 0.44 ic --- --- 0.00 --- --- --- 0.000 --- 0.441
+2.56 1,988 466.06 3.26 oc 0.72 ic --- --- 0.55 --- --- --- 0.000 --- 1.266
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.126 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  751 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+11
+0 3 6 9 12 15 18 21 24 27
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 1 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.006 cfs
+Storm frequency =  1 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  32 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+12
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 1 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.273 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  639 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+13
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 1 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.275 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  671 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+14
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 1 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.012 cfs
+Storm frequency =  1 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  39 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+15
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 1 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.298 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  699 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  2.71 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+16
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 1 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.307 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  738 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+17
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 1 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  0.525 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,325 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+18
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 1 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  1.035 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,446 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+19
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 1 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  0.433 cfs
+Storm frequency =  1 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,489 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+20
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 1 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.038 cfs
+Storm frequency =  2 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  112 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+21
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 2 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.019 cfs
+Storm frequency =  2 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  56 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+22
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 2 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.294 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  696 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+23
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 2 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.343 cfs
+Storm frequency =  2 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  864 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+24
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 2 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.153 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  363 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+25
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 2 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.731 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,729 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+26
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 2 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.073 cfs
+Storm frequency =  2 yrs Time to peak =  12.33 hrs
+Time interval =  1 min Hyd. volume =  773 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  464.82 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,115 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+27
+0 3 6 9 12 15 18 21 24 27 30
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 2 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,115 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.153 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,135 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+28
+0 3 6 9 12 15 18 21 24 27
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 2 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.021 cfs
+Storm frequency =  2 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  63 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+29
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 2 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.330 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  782 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+30
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 2 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.347 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  845 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+31
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 2 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.028 cfs
+Storm frequency =  2 yrs Time to peak =  11.98 hrs
+Time interval =  1 min Hyd. volume =  70 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+32
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 2 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.362 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  856 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  3.27 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+33
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 2 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.387 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  926 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+34
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 2 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  0.689 cfs
+Storm frequency =  2 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  1,709 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+35
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 2 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  1.270 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  3,018 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+36
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 2 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  0.540 cfs
+Storm frequency =  2 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,061 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+37
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 2 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.094 cfs
+Storm frequency =  5 yrs Time to peak =  11.98 hrs
+Time interval =  1 min Hyd. volume =  218 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+38
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 5 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.047 cfs
+Storm frequency =  5 yrs Time to peak =  11.98 hrs
+Time interval =  1 min Hyd. volume =  109 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+39
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 5 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.370 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  885 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+40
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 5 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.506 cfs
+Storm frequency =  5 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  1,212 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+41
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 5 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.193 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  462 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+42
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 5 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.920 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,201 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+43
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 5 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.247 cfs
+Storm frequency =  5 yrs Time to peak =  12.08 hrs
+Time interval =  1 min Hyd. volume =  1,244 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  465.00 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,316 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+44
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 5 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,316 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.343 cfs
+Storm frequency =  5 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  1,705 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+45
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 5 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.053 cfs
+Storm frequency =  5 yrs Time to peak =  11.98 hrs
+Time interval =  1 min Hyd. volume =  122 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+46
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 5 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.416 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  995 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+47
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 5 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.465 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,118 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+48
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 5 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.059 cfs
+Storm frequency =  5 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  128 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+49
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 5 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.455 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,089 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.10 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+50
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 5 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.511 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,217 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+51
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 5 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  0.968 cfs
+Storm frequency =  5 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,330 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+52
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 5 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  1.624 cfs
+Storm frequency =  5 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  3,879 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+53
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 5 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  0.801 cfs
+Storm frequency =  5 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,923 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+54
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 5 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.152 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  326 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+55
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 10 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.075 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  162 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+56
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 10 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.434 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,045 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+57
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 10 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.655 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  1,533 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+58
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 10 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.226 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  545 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+59
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 10 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  1.079 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,598 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+60
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 10 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.357 cfs
+Storm frequency =  10 yrs Time to peak =  12.07 hrs
+Time interval =  1 min Hyd. volume =  1,642 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  465.15 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,486 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+61
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 10 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,486 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.505 cfs
+Storm frequency =  10 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  2,187 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+62
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 10 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.085 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  182 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+63
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 10 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.488 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,175 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+64
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 10 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.569 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,358 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+65
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 10 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.089 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  185 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+66
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.01 0.01
+0.02 0.02
+0.03 0.03
+0.04 0.04
+0.05 0.05
+0.06 0.06
+0.07 0.07
+0.08 0.08
+0.09 0.09
+0.10 0.10
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 10 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.534 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,286 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  4.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+67
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 10 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.620 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,471 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+68
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 10 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  1.221 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,891 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+69
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 10 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  1.925 cfs
+Storm frequency =  10 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  4,615 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+70
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 10 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  1.102 cfs
+Storm frequency =  10 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  3,658 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+71
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 10 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.244 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  501 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+72
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 25 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.121 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  249 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+73
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 25 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.525 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,274 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+74
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 25 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.883 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,025 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+75
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 25 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.274 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  664 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+76
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 25 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  1.306 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  3,167 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+77
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 25 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.502 cfs
+Storm frequency =  25 yrs Time to peak =  12.07 hrs
+Time interval =  1 min Hyd. volume =  2,210 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  465.44 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,717 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+78
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 25 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,717 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.670 cfs
+Storm frequency =  25 yrs Time to peak =  11.98 hrs
+Time interval =  1 min Hyd. volume =  2,875 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+79
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 25 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.137 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  281 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+80
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 25 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.591 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,433 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+81
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 25 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.723 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,713 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+82
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 25 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.137 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  277 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+83
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 25 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.646 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,568 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  5.80 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+84
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 25 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.780 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,845 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+85
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 25 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  1.602 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  3,738 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+86
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 25 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  2.359 cfs
+Storm frequency =  25 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  5,676 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+87
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+3.00 3.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 25 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  1.438 cfs
+Storm frequency =  25 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  4,719 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+88
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 25 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.330 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  667 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+89
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 50 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.164 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  332 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+90
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 50 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.603 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,469 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+91
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 50 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  1.088 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,468 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+92
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 50 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.314 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  766 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+93
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 50 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  1.499 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  3,650 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+94
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 50 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  0.645 cfs
+Storm frequency =  50 yrs Time to peak =  12.05 hrs
+Time interval =  1 min Hyd. volume =  2,694 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  465.82 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,884 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+95
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 50 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,884 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  0.857 cfs
+Storm frequency =  50 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  3,459 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+96
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 50 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.185 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  374 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+97
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 50 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.678 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,651 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+98
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 50 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  0.858 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,025 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+99
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 50 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.180 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  363 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+100
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 50 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.742 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,807 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  6.65 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+101
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 50 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  0.919 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,170 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+102
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 50 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  1.943 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  4,493 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+103
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 50 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  2.732 cfs
+Storm frequency =  50 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  6,586 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+104
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+3.00 3.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 50 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  1.732 cfs
+Storm frequency =  50 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  5,629 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+105
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 50 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 2
+POS 1 Pre  Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.428 cfs
+Storm frequency =  100 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  861 cuft
+Drainage area =  0.082 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+106
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre  Meadow
+Hyd. No. 2 -- 100 Year
+Hyd No. 2
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 3
+POS 1 Pre Imp-Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.213 cfs
+Storm frequency =  100 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  428 cuft
+Drainage area =  0.041 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+107
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imp-Meadow
+Hyd. No. 3 -- 100 Year
+Hyd No. 3
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 4
+POS 1 Pre Imperv
+Hydrograph type =  SCS Runoff Peak discharge =  0.687 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,679 cuft
+Drainage area =  0.061 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+108
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Imperv
+Hyd. No. 4 -- 100 Year
+Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 5
+POS 1 Pre Total
+Hydrograph type =  Combine Peak discharge =  1.318 cfs
+Storm frequency =  100 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  2,969 cuft
+Inflow hyds. =  2, 3, 4 Contrib. drain. area =  0.184 ac
+109
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Pre Total
+Hyd. No. 5 -- 100 Year
+Hyd No. 5 Hyd No. 2 Hyd No. 3 Hyd No. 4
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 7
+POS 1 Post Bypass
+Hydrograph type =  SCS Runoff Peak discharge =  0.358 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  875 cuft
+Drainage area =  0.032 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+110
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POS 1 Post Bypass
+Hyd. No. 7 -- 100 Year
+Hyd No. 7
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 9
+POS 1 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  1.707 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  4,174 cuft
+Drainage area =  0.152 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+111
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Imp
+Hyd. No. 9 -- 100 Year
+Hyd No. 9
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 10
+POS 1
+Hydrograph type =  Reservoir Peak discharge =  1.202 cfs
+Storm frequency =  100 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  3,217 cuft
+Inflow hyd. No. =  9 - POS 1 Post Imp Max. Elevation =  466.05 ft
+Reservoir name =  Infiltration Crates Max. Storage =  1,984 cuft
+Storage Indication method used.  Exfiltration extracted from Outflow.
+112
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1
+Hyd. No. 10 -- 100 Year
+Hyd No. 10 Hyd No. 9
+ Total storage used = 1,984 cuft
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 12
+POS 1 Post Total
+Hydrograph type =  Combine Peak discharge =  1.456 cfs
+Storm frequency =  100 yrs Time to peak =  12.02 hrs
+Time interval =  1 min Hyd. volume =  4,093 cuft
+Inflow hyds. =  7, 10 Contrib. drain. area =  0.032 ac
+113
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POS 1 Post Total
+Hyd. No. 12 -- 100 Year
+Hyd No. 12 Hyd No. 7 Hyd No. 10
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 14
+POI 2 Pre Imp- Meadow
+Hydrograph type =  SCS Runoff Peak discharge =  0.240 cfs
+Storm frequency =  100 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  482 cuft
+Drainage area =  0.046 ac Curve number =  58
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+114
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp- Meadow
+Hyd. No. 14 -- 100 Year
+Hyd No. 14
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 15
+POI 2 Pre Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.772 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  1,888 cuft
+Drainage area =  0.069 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+115
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Imp
+Hyd. No. 15 -- 100 Year
+Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 16
+POI 2 Pre Total
+Hydrograph type =  Combine Peak discharge =  1.007 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,370 cuft
+Inflow hyds. =  14, 15 Contrib. drain. area =  0.115 ac
+116
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POI 2 Pre Total
+Hyd. No. 16 -- 100 Year
+Hyd No. 16 Hyd No. 14 Hyd No. 15
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 18
+POI 2 Post Lawn
+Hydrograph type =  SCS Runoff Peak discharge =  0.230 cfs
+Storm frequency =  100 yrs Time to peak =  11.97 hrs
+Time interval =  1 min Hyd. volume =  461 cuft
+Drainage area =  0.040 ac Curve number =  61
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+117
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+0.05 0.05
+0.10 0.10
+0.15 0.15
+0.20 0.20
+0.25 0.25
+0.30 0.30
+0.35 0.35
+0.40 0.40
+0.45 0.45
+0.50 0.50
+Q (cfs)
+Time (hrs)
+POI 2 Post Lawn
+Hyd. No. 18 -- 100 Year
+Hyd No. 18
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 19
+POI 2 Post Imp
+Hydrograph type =  SCS Runoff Peak discharge =  0.845 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,066 cuft
+Drainage area =  0.075 ac Curve number =  98
+Basin Slope =  0.0 % Hydraulic length =  0 ft
+Tc method =  User Time of conc. (Tc) =  5.00 min
+Total precip. =  7.57 in Distribution =  Type II
+Storm duration =  24 hrs Shape factor =  484
+118
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+0.10 0.10
+0.20 0.20
+0.30 0.30
+0.40 0.40
+0.50 0.50
+0.60 0.60
+0.70 0.70
+0.80 0.80
+0.90 0.90
+1.00 1.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Imp
+Hyd. No. 19 -- 100 Year
+Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 20
+POI 2 Post Total
+Hydrograph type =  Combine Peak discharge =  1.072 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  2,528 cuft
+Inflow hyds. =  18, 19 Contrib. drain. area =  0.115 ac
+119
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0 22.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+Q (cfs)
+Time (hrs)
+POI 2 Post Total
+Hyd. No. 20 -- 100 Year
+Hyd No. 20 Hyd No. 18 Hyd No. 19
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 23
+Pre POS 1 +POS 2
+Hydrograph type =  Combine Peak discharge =  2.323 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  5,338 cuft
+Inflow hyds. =  5, 16 Contrib. drain. area =  0.000 ac
+120
+0 2 4 6 8 10 12 14 16 18 20 22 24
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+3.00 3.00
+Q (cfs)
+Time (hrs)
+Pre POS 1 +POS 2
+Hyd. No. 23 -- 100 Year
+Hyd No. 23 Hyd No. 5 Hyd No. 16
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 24
+Post POS 1 + POS 2
+Hydrograph type =  Combine Peak discharge =  3.137 cfs
+Storm frequency =  100 yrs Time to peak =  11.95 hrs
+Time interval =  1 min Hyd. volume =  7,577 cuft
+Inflow hyds. =  7, 9, 20 Contrib. drain. area =  0.184 ac
+121
+0.0 2.0 4.0 6.0 8.0 10.0 12.0 14.0 16.0 18.0 20.0
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+3.00 3.00
+4.00 4.00
+Q (cfs)
+Time (hrs)
+Post POS 1 + POS 2
+Hyd. No. 24 -- 100 Year
+Hyd No. 24 Hyd No. 7 Hyd No. 9 Hyd No. 20
+
+Hydrograph Report
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Hyd. No. 25
+Post w Basin
+Hydrograph type =  Combine Peak discharge =  2.235 cfs
+Storm frequency =  100 yrs Time to peak =  12.00 hrs
+Time interval =  1 min Hyd. volume =  6,620 cuft
+Inflow hyds. =  7, 10, 20 Contrib. drain. area =  0.032 ac
+122
+0 2 4 6 8 10 12 14 16 18 20 22 24 26
+Q (cfs)
+0.00 0.00
+1.00 1.00
+2.00 2.00
+3.00 3.00
+Q (cfs)
+Time (hrs)
+Post w Basin
+Hyd. No. 25 -- 100 Year
+Hyd No. 25 Hyd No. 7 Hyd No. 10 Hyd No. 20
+
+Hydraflow Rainfall Report
+123
+Hydraflow Hydrographs Extension for Autodesk® Civil 3D® by Autodesk, Inc. v2022 Thursday, 07 / 31 / 2025
+Return Intensity-Duration-Frequency Equation Coefficients (FHA)
+Period
+(Yrs) B D E (N/A)
+1 42.8436 10.0000 0.8475 --------
+2 52.1233 10.1000 0.8478 --------
+3 0.0000 0.0000 0.0000 --------
+5 47.3607 9.1000 0.7773 --------
+10 48.5691 8.8000 0.7504 --------
+25 110.5154 18.8000 0.8779 --------
+50 97.9205 16.6000 0.8364 --------
+100 97.3358 16.7000 0.8080 --------
+File name: SGAL00066-West Chester, PA.IDF
+Intensity = B / (Tc + D)^E
+Return Intensity Values (in/hr)
+Period
+(Yrs) 5 min 10 15 20 25 30 35 40 45 50 55 60
+1 4.32 3.38 2.80 2.40 2.11 1.88 1.70 1.56 1.44 1.33 1.25 1.17
+2 5.22 4.09 3.39 2.91 2.55 2.28 2.06 1.89 1.74 1.62 1.51 1.42
+3 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+5 6.05 4.78 3.99 3.45 3.05 2.74 2.50 2.30 2.13 1.99 1.87 1.76
+10 6.78 5.37 4.50 3.90 3.46 3.12 2.85 2.63 2.44 2.28 2.15 2.03
+25 6.84 5.78 5.02 4.45 4.00 3.64 3.34 3.09 2.88 2.69 2.53 2.39
+50 7.50 6.30 5.45 4.82 4.33 3.94 3.62 3.35 3.12 2.92 2.75 2.60
+100 8.10 6.85 5.96 5.30 4.78 4.36 4.02 3.73 3.48 3.27 3.08 2.92
+Tc = time in minutes. Values may exceed 60.
+Rainfall Precipitation Table (in)
+Precip. file name: G:\Projects\SGAL\00066\Drainage\SGAL00066-West Chester PA.pcp
+Storm
+Distribution 1-yr 2-yr 3-yr 5-yr 10-yr 25-yr 50-yr 100-yr
+SCS 24-hour 2.71 3.27 0.00 4.10 4.80 5.80 6.65 7.57
+SCS 6-Hr 0.00 1.80 0.00 0.00 2.60 0.00 0.00 4.00
+Huff-1st 0.00 1.55 0.00 2.75 4.00 5.38 6.50 8.00
+Huff-2nd 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Huff-3rd 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Huff-4th 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Huff-Indy 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Custom 0.00 1.75 0.00 2.80 3.90 5.25 6.00 7.10
+
+PROJECT NAME: Starkweather Elementary School
+PROJECT LOCATION: Westtown Township
+PROJECT #: SGAL00066
+DATE PREPARED: 7/31/2025 DATE CHECKED: 7/31/2025
+PREPARED BY: T&M CHECKED BY: T&M
+SOCK NO. DIA. FILTREXX SILT SOCK (IN.) LOCATION SLOPE             PERCENT SLOPE LENGTH ABOVE BARRIER            (FT)
+1 12 2.5 90
+2 12 2.5 100
+3 12 1.0 110
+STANDARD E&S WORKSHEET #1
+Compost Filter Socks
+SEE PLANS
+
+
+  
+ 
+ 
+Project 5654HL1 
+June 30, 2025 
+SHRADER GROUP ARCHITECTS INC. 
+555 E. North Lane 
+Suite 5100, Building D 
+Conshohocken, PA 19428 
+ATTN: Mr. Doug Perry, AIA, LEED AP 
+RE: Supplemental Hydraulic Conductivity Testing  
+Sarah W. Starkweather Elementary  
+ 1050 Wilmington Pike, 
+ Westtown Township, Chester County, PA 
+Dear Mr. Perry: 
+DBA has completed the supplementary hydraulic conductivity testing at the subject site in 
+accordance with our proposal 5654H1P1 dated April 29, 2025. Hydraulic conductivity testing via the 
+double ring infiltrometer method is performed to establish the anticipated infiltration rate for the 
+use in the design stormwater seepage bed(s) in accordance with the Pennsylvania Stormwater Best 
+Management Practices Manual. Seepage bed designs require the use of soil properties, including UCS 
+classification and hydraulic conductivity. The discovery of these parameters in the four (4) 
+designated areas is the sole focus of this report. 
+BACKGROUND 
+As part of our previous Geotechnical Exploration program at this site (DBA report 5654G1R1 
+dated October 4, 2024) we completed two (2) double ring infiltration tests within an anticipated 
+storm water management area to the northwest of the existing school building. Subsequently, DBA 
+was asked to complete supplementary infiltration testing at two contemplated storm water 
+management areas on the east side of the existing school building. The details of this testing and our 
+findings are included herein. 
+  
+
+
+Project 5654H1L1  
+Page 2 
+ 
+INFILTRATION TESTING PROGRAM 
+A total of four (4) double-ring infiltration tests, IT-3 through IT-6 were completed. IT-3 and IT-4 
+were completed within the parking lot island area on the east side of the school and IT-5 and IT-6 
+were completed within the playground/basketball court area to the south of the parking area. Testing 
+was completed at elevations ranging from 462.81 feet to 465.37 feet.  
+The double-ring infiltrometer test apparatus consists of two (2) concentric steel thin-walled 
+cylinders, 8” and 12” in diameter, both of which are driven into the ground – the smaller inner ring 
+to a depth of approximately 2 inches shallower than the larger outer ring. Water was then introduced 
+to the same level within both rings. The change in water level in each ring was then recorded in 30-
+minute intervals. Once three consecutive stabilized changes in water levels were measured, the test 
+was completed. The value of infiltration measured when the water drop is stabilized is reported as 
+the saturated infiltration rate.  
+The data collected during these tests is included in the Appendix of this letter report as is a site 
+plan showing the locations at which the testing was performed. 
+GEOTECHNICAL ANALYSIS AND RECOMMENDATIONS 
+The test pits encountered approximately 2 to 2.5 feet of existing fill (Stratum IF) across both 
+contemplated infiltration bed locations. Note: there could be deeper fill associated with the existing 
+storm pipe which traverses the parking island in a northeast – southwest direction. Beneath this fill 
+stratum is a tannish brown fine sand and silt with a trace to many gneiss fragments (Stratum II). 
+Backhoe bucket refusal (bedrock) was encountered at each of the test pit locations at depths ranging 
+from 3.42 to 4.83 feet below existing grade. Testing was completed within Stratum II  
+All infiltration testing was completed in accordance with Appendix C of the PADEP Best 
+Management Practices (BMP) Manual. Infiltration rates at these locations were recorded at specific 
+time intervals, with data sheets provided in the Appendix of this report. The results of the double ring 
+infiltration testing are presented in the following table: 
+  
+
+Project 5654H1L1 
+Page 3 
+Test ID 
+Surface 
+Elevation Test Depth 
+Test 
+Elevation 
+Soil 
+Stratum 
+Measured 
+Infiltration Rate 
+TP – 3 467.87 feet 2.50 feet 365.37 feet II 0.50 in/hr. 
+TP – 4 466.73 feet 2.75 feet 463.98 feet II 0.25 in/hr. 
+TP – 5 465.92 feet 2.42 feet 463.50 feet II 0.38 in/hr. 
+TP - 6 465.64 feet 2.83 feet 462.81 feet II 0.50 in/hr. 
+As shown in the table above, the measured infiltration rates at the test locations ranged from 0.25 
+in/hr. to 0.50 in/hr. Infiltration rates above 0.1 inches per hour are typically considered to be suitable 
+for the promotion of groundwater recharge. It should be noted that there is a limited volume of 
+stratum II soils due to the depth of existing fill and the shallow depth to bedrock.  
+LIMITATIONS OF SITE INVESTIGATION 
+Services performed by DBA, including this Geotechnical Investigation, report, any subsequent 
+supplemental site investigation, and construction monitoring, have been or will be conducted in a 
+manner consistent with that level of care and skill ordinarily exercised by members of the profession 
+currently practicing in the same locality under similar conditions. No other warranty or guarantee is 
+indicated or intended in this report or any opinion, document, or otherwise stated. 
+ 
+If you have any questions regarding this letter, please contact our office. 
+Sincerely, 
+DAVID BLACKMORE & ASSOCIATES, INC. 
+Angel Y. Matos, EIT 
+Geotechnical Engineer 
+Brian D. McCree, PE 
+President 
+Attachments: 
+Infiltration Test Results 
+Test Pit Logs 
+Infiltration Testing Location Plan
+AYM
+
+ 
+ 
+APPENDIX
+
+INFILTRATION 
+TEST PIT LOGS 
+
+0
+1
+2
+3
+4
+5
+6
+Topsoil (7")
+Stratum IF
+FILL consisting of brown and light brown fine sand and
+silt with rock fragments
+Stratum II
+Tan, brown and gray fine sand and silt with many gneiss
+fragments
+Stratum III
+Tan, brown and gray weathered gneiss
+Bucket Refusal on Dense Weathered Gneiss
+Hard Excavating from 3.25' Infiltration 
+Testing conducted at depth of 2.50' (Elev. 
+465.37)
+Measured rate of 0.50"/hr.
+467.29
+465.45
+464.62
+464.45
+DAVID BLACKMORE & ASSOCIATIES, INC.
+Geotechnical & Environmental Engineers Test Pit Number: TP-3
+Phone: 610-495-6255   Fax: 610-495-7353
+www.dbaengineering.com
+Project: Sarah W. Starkweather Elementary School Addition Project Number: 5654G1
+Location: 1050 Wilmington Pike Date Excavated: 5/20/2025
+Twp/City/State: West Chester/ Chester County/ PA Logged By: ZMH
+Excavation Contractor: Wayne Carmint Landscaping, Inc. Test Pit Depth: 3.42'
+Excavation Equipment: Mini-Excavator Ground Surface Elevation (ft msl): 467.87
+Operator: Wayne Carmint Landscaping, Inc. Water Level - Immediate (ft bgs): DRY (5 min)
+X Coordinate (ft): Y Coordinate (ft): Water Level - Static (ft bgs): DRY (4 hrs)
+The test pit results represent subsurface conditions at the boring locations only and are not necessarily representative of conditions at other locations. Water levels are taken at the time of excavation and are
+not indicative of seasonal variations in the ground water lovel. NR = No Recovery, S = Split Spoon sample (2" O.D.), C = Rock Coring Run.
+DEPTH BELOW
+WATER LEVEL
+LITHOLOGIC
+SYMBOL
+LITHOLOGY
+GEOLOGIC DESCRIPTION OF 
+SOIL AND ROCK STRATA
+ELEVATION (FT)
+NUMBER
+SAMPLING DATA
+Water Content
+10 20 30 40
+Comments/Notes
+Sheet 1 of 1
+
+0
+1
+2
+3
+4
+5
+6
+Topsoil (7")
+Stratum IF
+FILL consisting of brown and light brown fine sand and
+silt with rock fragments and boulders
+Stratum II
+Tan, brown and gray fine sand and silt with gneiss
+fragments
+Stratum III
+Tan, brown and gray weathered gneiss
+Bucket Refusal on Dense Weathered Gneiss
+Hard Excavating from 3.50'
+Infiltration Testing conducted at depth of 
+2.75' (Elev. 463.98) Measured rate of 
+0.25"/hr.
+466.06
+464.15
+463.23
+462.90
+DAVID BLACKMORE & ASSOCIATIES, INC.
+Geotechnical & Environmental Engineers Test Pit Number: TP-4
+Phone: 610-495-6255   Fax: 610-495-7353
+www.dbaengineering.com
+Project: Sarah W. Starkweather Elementary School Addition Project Number: 5654G1
+Location: 1050 Wilmington Pike Date Excavated: 5/20/2025
+Twp/City/State: West Chester/ Chester County/ PA Logged By: ZMH
+Excavation Contractor: Wayne Carmint Landscaping, Inc. Test Pit Depth: 3.83'
+Excavation Equipment: Mini-Excavator Ground Surface Elevation (ft msl): 466.73
+Operator: Wayne Carmint Landscaping, Inc. Water Level - Immediate (ft bgs): DRY (5 min)
+X Coordinate (ft): Y Coordinate (ft): Water Level - Static (ft bgs): DRY (4 hrs)
+The test pit results represent subsurface conditions at the boring locations only and are not necessarily representative of conditions at other locations. Water levels are taken at the time of excavation and are
+not indicative of seasonal variations in the ground water lovel. NR = No Recovery, S = Split Spoon sample (2" O.D.), C = Rock Coring Run.
+DEPTH BELOW
+WATER LEVEL
+LITHOLOGIC
+SYMBOL
+LITHOLOGY
+GEOLOGIC DESCRIPTION OF 
+SOIL AND ROCK STRATA
+ELEVATION (FT)
+NUMBER
+SAMPLING DATA
+Water Content
+10 20 30 40
+Comments/Notes
+Sheet 1 of 1
+
+0
+1
+2
+3
+4
+5
+6
+Asphalt Paving(4")
+Modified Stone (4 1/2")
+Stratum IF
+FILL consisting of brown and light brown micaceous fine
+sand and silt with rock fragments and boulders
+Stratum II
+Brown, tan and gray micaceous fine to medium sand and
+silt with gneiss fragments
+Stratum III
+Brown, tan and gray weathered gneiss
+Bucket Refusal on Dense Weathered Gneiss
+Hard Excavating from 3.00'
+Infiltration Testing conducted at depth of 
+2.42' (Elev. 463.50) Measured rate of 
+0.38"/hr.
+465.21
+463.59
+463.09
+462.42
+DAVID BLACKMORE & ASSOCIATIES, INC.
+Geotechnical & Environmental Engineers Test Pit Number: TP-5
+Phone: 610-495-6255   Fax: 610-495-7353
+www.dbaengineering.com
+Project: Sarah W. Starkweather Elementary School Addition Project Number: 5654G1
+Location: 1050 Wilmington Pike Date Excavated: 5/20/2025
+Twp/City/State: West Chester/ Chester County/ PA Logged By: ZMH
+Excavation Contractor: Wayne Carmint Landscaping, Inc. Test Pit Depth: 3.5'
+Excavation Equipment: Mini-Excavator Ground Surface Elevation (ft msl): 465.92
+Operator: Wayne Carmint Landscaping, Inc. Water Level - Immediate (ft bgs): DRY (5 min)
+X Coordinate (ft): Y Coordinate (ft): Water Level - Static (ft bgs): DRY (4 hrs)
+The test pit results represent subsurface conditions at the boring locations only and are not necessarily representative of conditions at other locations. Water levels are taken at the time of excavation and are
+not indicative of seasonal variations in the ground water lovel. NR = No Recovery, S = Split Spoon sample (2" O.D.), C = Rock Coring Run.
+DEPTH BELOW
+WATER LEVEL
+LITHOLOGIC
+SYMBOL
+LITHOLOGY
+GEOLOGIC DESCRIPTION OF 
+SOIL AND ROCK STRATA
+ELEVATION (FT)
+NUMBER
+SAMPLING DATA
+Water Content
+10 20 30 40
+Comments/Notes
+Sheet 1 of 1
+
+0
+1
+2
+3
+4
+5
+6
+Asphalt Paving - 4.125"
+Modified Stone (4 1/2")
+Stratum IF
+FILL consisting of brown and light brown fine sand and
+silt with rock fragments and boulders
+Stratum II
+Brown and light brown slightly micaceous fine to medium
+sand and silt with gneiss fragments
+Stratum III
+Tan, brown and gray weathered gneiss
+Bucket Refusal on Dense Weathered Gneiss
+Hard Excavating from 4.50'
+Infiltration Testing conducted at depth of 
+2.83' (Elev. 462.81) Measured rate of 
+0.50"/hr.
+464.93
+462.97
+461.39
+460.81
+DAVID BLACKMORE & ASSOCIATIES, INC.
+Geotechnical & Environmental Engineers Test Pit Number: TP-6
+Phone: 610-495-6255   Fax: 610-495-7353
+www.dbaengineering.com
+Project: Sarah W. Starkweather Elementary School Addition Project Number: 5654G1
+Location: 1050 Wilmington Pike Date Excavated: 5/20/2025
+Twp/City/State: West Chester/ Chester County/ PA Logged By: ZMH
+Excavation Contractor: Wayne Carmint Landscaping, Inc. Test Pit Depth: 4.83'
+Excavation Equipment: Mini-Excavator Ground Surface Elevation (ft msl): 465.64
+Operator: Wayne Carmint Landscaping, Inc. Water Level - Immediate (ft bgs): DRY (5 min)
+X Coordinate (ft): Y Coordinate (ft): Water Level - Static (ft bgs): DRY (4 hrs)
+The test pit results represent subsurface conditions at the boring locations only and are not necessarily representative of conditions at other locations. Water levels are taken at the time of excavation and are
+not indicative of seasonal variations in the ground water lovel. NR = No Recovery, S = Split Spoon sample (2" O.D.), C = Rock Coring Run.
+DEPTH BELOW
+WATER LEVEL
+LITHOLOGIC
+SYMBOL
+LITHOLOGY
+GEOLOGIC DESCRIPTION OF 
+SOIL AND ROCK STRATA
+ELEVATION (FT)
+NUMBER
+SAMPLING DATA
+Water Content
+10 20 30 40
+Comments/Notes
+Sheet 1 of 1
+
+INFILTRATION TEST 
+RESULTS
+
+Area, in2
+Inner ring 50.3
+Annular space 62.9
+Inner ring penetration 2 in
+Outer ring penetration 4 in
+Start
+No. or Date Time Elpd Time, hr Liq Temp Inner Annular Remarks
+End (Total) level (h), in Δh, in level (h), in Δh, in ºF in / h in / h
+S 10:55 AM 0.50 8.00 7.00
+E 11:25 AM (.50) 7.75 7.00
+S 11:25 AM 0.50 8.00 7.00
+E 11:55 AM (1.00) 7.75 7.00
+S 11:55 AM 0.50 8.00 7.00
+E 12:25 PM (1.50) 7.75 7.00
+S 12:25 PM 0.50 8.00 7.00
+E 12:55 PM (2.00) 7.75 7.00
+S 12:55 PM 0.50 8.00 7.00
+E 1:25 PM (2.50) 7.75 7.00
+S 1:25 PM 0.50 8.00 7.00
+E 1:55 PM (3.00) 7.75 7.00
+S 1:55 PM 0.50 8.00 7.00
+E 2:25 PM (3.50) 7.75 7.00
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+Infiltration 
+(in\hr) 0.50
+Tested By A.Matos
+Surface Elevation 467.87
+Depth of Testing 2.50'
+INFILTROMETER DATA
+Project Identification 5654G1 Constants
+Test Location IT-3
+1
+0.25 0.00 0.50 0.00
+Testing Elevation 465.37
+Water Measurements Infiltration Rate
+Inner Annular
+3
+0.25 0.00 0.50 0.00
+2
+0.25 0.00 0.50 0.00
+6
+0.25 0.00 0.50 0.00
+4
+0.25 0.00 0.50 0.00
+9
+0.25 0.00 0.50 0.00
+8
+0.25 0.00 0.50 0.00
+11
+10
+13
+12
+15
+14
+17
+16
+19
+18
+21
+20
+21
+21
+21
+21
+at elevation 465.37
+21
+21
+
+Area, in2
+Inner ring 50.3
+Annular space 62.9
+Inner ring penetration 2 in
+Outer ring penetration 4 in
+Start
+No. or Date Time Elpd Time, hr Liq Temp Inner Annular Remarks
+End (Total) level (h), in Δh, in level (h), in Δh, in ºF in / h in / h
+S 5/20/2025 10:55 AM 0.50 7.00 6.00
+E 11:25 AM (.50) 6.50 5.50
+S 11:25 AM 0.50 7.00 6.00
+E 11:55 AM (1.00) 6.88 5.88
+S 11:55 AM 0.50 7.00 6.00
+E 12:25 PM (1.50) 6.88 5.88
+S 12:25 PM 0.50 7.00 6.00
+E 12:55 PM (2.00) 6.88 5.88
+S 12:55 PM 0.50 7.00 6.00
+E 1:25 PM (2.50) 6.88 5.88
+S 1:25 PM 0.50 7.00 6.00
+E 1:55 PM (3.00) 6.88 5.88
+S 1:55 PM 0.50 7.00 6.00
+E 2:25 PM (3.50) 6.88 5.88
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+Infiltration 
+(in\hr) 0.25
+Tested By A.Matos
+Surface Elevation 466.73
+Depth of Testing
+INFILTROMETER DATA
+Project Identification 5654H1 Constants
+Test Location IT-4
+1
+0.50 0.50 1.00 1.00
+Testing Elevation
+Water Measurements Infiltration Rate
+Inner Annular
+3
+0.13 0.13 0.25 0.25
+2
+0.13 0.13 0.25 0.25
+5
+0.13 0.13 0.25 0.25
+4
+0.13 0.13 0.25 0.25
+7
+0.13 0.13 0.25 0.25
+6
+0.13 0.13 0.25 0.25
+11
+10
+13
+12
+15
+14
+17
+16
+19
+18
+21
+20
+21
+21
+21
+21
+at elevation 463.98
+21
+21
+
+Area, in2
+Inner ring 50.3
+Annular space 62.9
+Inner ring penetration 2 in
+Outer ring penetration 4 in
+Start
+No. or Date Time Elpd Time, hr Liq Temp Inner Annular Remarks
+End (Total) level (h), in Δh, in level (h), in Δh, in ºF in / h in / h
+S 5/20/2025 10:55 AM 0.50 6.00 6.00
+E 11:25 AM (.50) 5.75 5.875
+S 11:25 AM 0.50 6.00 6.00
+E 11:55 AM (1.00) 5.8125 5.875
+S 11:55 AM 0.50 6.00 6.00
+E 12:25 PM (1.50) 5.8125 5.875
+S 12:25 PM 0.50 6.00 6.00
+E 12:55 PM (2.00) 5.8125 5.875
+S 12:55 PM 0.50 6.00 6.00
+E 1:25 PM (2.50) 5.8125 5.875
+S 1:25 PM 0.50 6.00 6.00
+E 1:55 PM (3.00) 5.8125 5.875
+S 1:55 PM 0.50 6.00 6.00
+E 2:25 PM (3.50) 5.8125 5.875
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+Infiltration 
+(in\hr) 0.38
+Tested By ZMH
+Surface Elevation 465.92
+Depth of Testing 2.42 Feet
+INFILTROMETER DATA
+Project Identification 5654G1 Constants
+Test Location IT - 5
+1
+0.25 0.13 0.50 0.25
+Testing Elevation 463.50
+Water Measurements Infiltration Rate
+Inner Annular
+3
+0.19 0.13 0.38 0.25
+2
+0.19 0.13 0.38 0.25
+6
+0.19 0.13 0.38 0.25
+4
+0.19 0.13 0.38 0.25
+9
+0.19 0.13 0.38 0.25
+8
+0.19 0.13 0.38 0.25
+11
+10
+13
+12
+15
+14
+17
+16
+19
+18
+21
+20
+21
+21
+21
+21
+at elevation 463.50
+21
+21
+
+Area, in2
+Inner ring 50.3
+Annular space 62.9
+Inner ring penetration 2 in
+Outer ring penetration 4 in
+Start
+No. or Date Time Elpd Time, hr Liq Temp Inner Annular Remarks
+End (Total) level (h), in Δh, in level (h), in Δh, in ºF in / h in / h
+S 5/20/2025 10:55 AM 0.50 6.00 6.00
+E 11:25 AM (.50) 5.50 5.5625
+S 11:25 AM 0.50 6.00 6.00
+E 11:55 AM (1.00) 5.75
+S 11:55 AM 0.50 6.00 6.00
+E 12:25 PM (1.50) 5.75
+S 12:25 PM 0.50 6.00 6.00
+E 12:55 PM (2.00) 5.75
+S 12:55 PM 0.50 6.00 6.00
+E 1:25 PM (2.50) 5.75
+S 1:25 PM 0.50 6.00 6.00
+E 1:55 PM (3.00) 5.75
+S 1:55 PM 0.50 6.00 6.00
+E 2:25 PM (3.50) 5.75
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+S
+E
+Infiltration 
+(in\hr) 0.50
+21
+21
+21
+21
+Inner Annular
+2
+21
+21
+0.50 12.00
+3
+0.50 12.00
+4
+0.50 12.00
+0.25
+0.25
+0.25
+INFILTROMETER DATA
+Constants
+Water Measurements Infiltration Rate
+1
+1.00 0.88
+5654G1
+IT- 6
+Project Identification
+Test Location 
+Tested By
+Depth of Testing
+0.50
+Testing Elevation
+Surface Elevation 465.64
+0.50 12.00
+6
+0.25
+8
+0.50 12.00
+0.50 12.00
+12
+14
+15
+16
+at elevation 462.81
+0.44
+6.00
+6.00
+6.00
+6.00
+6.00
+6.00
+21
+0.25
+19
+20
+17
+18
+13
+11
+9
+0.25
+10
+
+INFILTRATION 
+TESTING LOCATION 
+PLAN 
+ 
+
+KEY GEOTECHNICAL & ENVIRONMENTAL ENGINEERS Project 5654G1
+Infiltration Test Location DAVID BLACKMORE & ASSOC., INC. INFILTRATION TEST LOCATION PLAN
+3335 West Ridge Pike Sarah Starkweather Elementary School
+Pottstown, Pennsylvania  19464 1050 Wilmington Pike
+Telephone: (610) 495-6255   FAX: (610) 495-7353 Westtown Township, Chester County, PA
+IT 6
+IT 5
+IT 4
+IT 3
+IT #

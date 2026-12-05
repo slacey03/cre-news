@@ -5,5 +5,12 @@
 "found": 75,
 "new": 75,
 "error": null
+},
+{
+"run_at": "2026-12-04T19:04:06+00:00",
+"status": "ok",
+"found": 75,
+"new": 1,
+"error": null
 }
 ]

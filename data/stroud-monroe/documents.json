@@ -29,6 +29,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_2.3.26__Revised.pdf"
  },
+ "agenda114b34682188": {
+  "board": "Board of Supervisors",
+  "chars": 2503,
+  "collected_at": "2026-12-04T20:39:05+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-04-01",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/ZHB_4.1.26_Agenda.pdf"
+ },
  "agenda15495129aa19": {
   "board": "Board of Supervisors",
   "chars": 2161,
@@ -58,6 +73,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_12.16.25_Agenda_Revised.pdf"
+ },
+ "agenda2f028cafff7f": {
+  "board": "Board of Supervisors",
+  "chars": 3616,
+  "collected_at": "2026-12-04T20:39:12+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-04-07",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_4.7.26_revised.pdf"
+ },
+ "agenda30e1cd340406": {
+  "board": "Board of Supervisors",
+  "chars": 3078,
+  "collected_at": "2026-12-04T20:39:31+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-05-05",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/May_5__2026_BOS_Agenda_Revised.pdf"
  },
  "agenda43eb70104153": {
   "board": "Board of Supervisors",
@@ -119,6 +164,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_9.2.25.pdf"
  },
+ "agenda6a5233a3ab4c": {
+  "board": "Board of Supervisors",
+  "chars": 3302,
+  "collected_at": "2026-12-04T20:42:20+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-11-30",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/11/PC-Agenda-11.30.26.pdf"
+ },
  "agenda7695c5b0f464": {
   "board": "Board of Supervisors",
   "chars": 2767,
@@ -133,6 +193,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Meeting_Agenda_1.20.26_Revised.pdf"
+ },
+ "agenda807898101463": {
+  "board": "Board of Supervisors",
+  "chars": 1714,
+  "collected_at": "2026-12-04T20:41:23+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-09-15",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/9.15.26-BOS-Meeting-Agenda-revised.pdf"
+ },
+ "agenda832ec8ce2642": {
+  "board": "Board of Supervisors",
+  "chars": 3335,
+  "collected_at": "2026-12-04T20:40:53+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-08-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Meeting_Agenda_8.17.26__Revised.pdf"
  },
  "agenda8a3b3ee390ff": {
   "board": "Board of Supervisors",
@@ -194,6 +284,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_7.1.25.pdf"
  },
+ "agenda98e00b4c2a04": {
+  "board": "Board of Supervisors",
+  "chars": 2241,
+  "collected_at": "2026-12-04T20:40:32+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-07-21",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_7.21.26_revised.pdf"
+ },
  "agendaa0f77c278445": {
   "board": "Board of Supervisors",
   "chars": 1692,
@@ -223,6 +328,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Meeting_Agenda_12.2.25_Revised_2.pdf"
+ },
+ "agendaad6b46f900af": {
+  "board": "Board of Supervisors",
+  "chars": 1650,
+  "collected_at": "2026-12-04T20:39:41+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-05-18",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Meeting_agenda_5.18.26__revised.pdf"
  },
  "agendab0dba3260e7f": {
   "board": "Board of Supervisors",
@@ -254,6 +374,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_4.30.25.pdf"
  },
+ "agendac68d5a2d872a": {
+  "board": "Board of Supervisors",
+  "chars": 2538,
+  "collected_at": "2026-12-04T20:38:40+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-03-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_3.17.26__Revised.pdf"
+ },
  "agendac70c2d3bd6f7": {
   "board": "Board of Supervisors",
   "chars": 1743,
@@ -284,6 +419,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda___Rev._1.5.26.pdf"
  },
+ "agendad1aa402703dc": {
+  "board": "Board of Supervisors",
+  "chars": 2174,
+  "collected_at": "2026-12-04T20:40:07+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-06-16",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_6.16.26_Agenda_revised.pdf"
+ },
  "agendad1d5203cff8b": {
   "board": "Board of Supervisors",
   "chars": 2358,
@@ -299,6 +449,21 @@
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Meeting_Agenda_12.1.25__Rev.pdf"
  },
+ "agendad953391a57ec": {
+  "board": "Board of Supervisors",
+  "chars": 3696,
+  "collected_at": "2026-12-04T20:39:26+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-04-29",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/PC_Agenda_4.29.26.pdf"
+ },
  "agendadc304839ff1e": {
   "board": "Board of Supervisors",
   "chars": 1972,
@@ -313,6 +478,66 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Agenda PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_6.3.25__Revised.pdf"
+ },
+ "agendadfde0e34b47e": {
+  "board": "Board of Supervisors",
+  "chars": 2926,
+  "collected_at": "2026-12-04T20:38:19+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-03-03",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_3.3.26_revised.pdf"
+ },
+ "agendae0b509ac9d25": {
+  "board": "Board of Supervisors",
+  "chars": 3755,
+  "collected_at": "2026-12-04T20:41:08+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-08-26",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/PC_Agenda_8.26.26.pdf"
+ },
+ "agendaf2aed1816a60": {
+  "board": "Board of Supervisors",
+  "chars": 2215,
+  "collected_at": "2026-12-04T20:39:56+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-06-02",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_6.2.26__revised.pdf"
+ },
+ "agendafc0b55aa3276": {
+  "board": "Board of Supervisors",
+  "chars": 2547,
+  "collected_at": "2026-12-04T20:40:22+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-07-07",
+  "municipality": "Stroud Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Agenda PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_Agenda_7.7.26_Revised.pdf"
  },
  "minutes01355274a242": {
   "board": "Board of Supervisors",
@@ -343,6 +568,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-11-18-2025-KH-Stroudsburg.pdf"
+ },
+ "minutes115bde01c9a6": {
+  "board": "Board of Supervisors",
+  "chars": 2578,
+  "collected_at": "2026-12-04T20:38:50+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-19",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.__3-19-2026_-__Wai_lau__2_.pdf"
  },
  "minutes156af841166c": {
   "board": "Board of Supervisors",
@@ -388,6 +628,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-7-15-2025-Minutes.pdf"
+ },
+ "minutes1f49d3453779": {
+  "board": "Board of Supervisors",
+  "chars": 10627,
+  "collected_at": "2026-12-04T20:39:18+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-04-07",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/04/BOS-4-7-2026-Minutes.pdf"
  },
  "minutes24aeb9f0bcc9": {
   "board": "Board of Supervisors",
@@ -449,6 +704,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-2-6-2025-McKeown.pdf"
  },
+ "minutes2936d719f012": {
+  "board": "Board of Supervisors",
+  "chars": 10543,
+  "collected_at": "2026-12-04T20:39:21+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-04-22",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/04/BOS-4-22-2026-Minutes.pdf"
+ },
  "minutes298d5406f9bd": {
   "board": "Board of Supervisors",
   "chars": 9531,
@@ -463,6 +733,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-5-19-2025-Minutes.pdf"
+ },
+ "minutes29a5e67d92ce": {
+  "board": "Board of Supervisors",
+  "chars": 902,
+  "collected_at": "2026-12-04T20:41:39+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-30",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/Workshop-9-30-2026.pdf"
  },
  "minutes2a2498d9b737": {
   "board": "Board of Supervisors",
@@ -554,6 +839,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-8-5-2025-Minutes.pdf"
  },
+ "minutes36141c1e77d5": {
+  "board": "Board of Supervisors",
+  "chars": 1108,
+  "collected_at": "2026-12-04T20:41:54+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/11/Workshop-10-28-2026.pdf"
+ },
  "minutes40be552b625f": {
   "board": "Board of Supervisors",
   "chars": 2496,
@@ -568,6 +868,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-8-19-2025-Group-Home.pdf"
+ },
+ "minutes41fed1155255": {
+  "board": "Board of Supervisors",
+  "chars": 2863,
+  "collected_at": "2026-12-04T20:38:30+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H._3-17-2026-__SW_Ordinance_Amendment.pdf"
  },
  "minutes4208a43c8f40": {
   "board": "Board of Supervisors",
@@ -614,6 +929,36 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-10-7-2025-LERTA.pdf"
  },
+ "minutes4604f0362424": {
+  "board": "Board of Supervisors",
+  "chars": 9360,
+  "collected_at": "2026-12-04T20:40:13+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-06-16",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_6-16-2026_Minutes5469.pdf"
+ },
+ "minutes4a835b98aaf4": {
+  "board": "Board of Supervisors",
+  "chars": 1014,
+  "collected_at": "2026-12-04T20:41:13+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-26",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop-8-26-2026.pdf"
+ },
  "minutes4fef372b76c0": {
   "board": "Board of Supervisors",
   "chars": 3090,
@@ -628,6 +973,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-10-21-2025-C-4-to-C-2.pdf"
+ },
+ "minutes50e02a689158": {
+  "board": "Board of Supervisors",
+  "chars": 2935,
+  "collected_at": "2026-12-04T20:42:04+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/11/P.H.-11-2-2026-SALDO-Revised-Deadline.pdf"
+ },
+ "minutes535a30209b25": {
+  "board": "Board of Supervisors",
+  "chars": 1093,
+  "collected_at": "2026-12-04T20:39:00+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-25",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop_3-25-2026.pdf"
  },
  "minutes53abaadbeac5": {
   "board": "Board of Supervisors",
@@ -659,6 +1034,51 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-4-01-25-Minutes.pdf"
  },
+ "minutes559465d6766b": {
+  "board": "Board of Supervisors",
+  "chars": 974,
+  "collected_at": "2026-12-04T20:40:43+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-07-29",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop_7-29-2026.pdf"
+ },
+ "minutes5644319fe282": {
+  "board": "Board of Supervisors",
+  "chars": 8180,
+  "collected_at": "2026-12-04T20:41:30+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-15",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/BOS-9-15-2026-Minutes.pdf"
+ },
+ "minutes56599b8b0266": {
+  "board": "Board of Supervisors",
+  "chars": 3684,
+  "collected_at": "2026-12-04T20:41:34+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-15",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/P.H.-9-15-2026-Well-Isolation-Mt-Zion.pdf"
+ },
  "minutes56bd544d48ea": {
   "board": "Board of Supervisors",
   "chars": 4102,
@@ -673,6 +1093,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H._1-28-2025_Ord__1__Chicken_Ordinance_.pdf"
+ },
+ "minutes577e1df1d513": {
+  "board": "Board of Supervisors",
+  "chars": 9622,
+  "collected_at": "2026-12-04T20:41:59+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/12/BOS-11-2-2026-Minutes.pdf"
+ },
+ "minutes648afbc866c5": {
+  "board": "Board of Supervisors",
+  "chars": 908,
+  "collected_at": "2026-12-04T20:42:15+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-25",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/12/Workshop-11-25-2026.pdf"
  },
  "minutes655d364d3a9b": {
   "board": "Board of Supervisors",
@@ -703,6 +1153,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-2-04-2025-Minutes.pdf"
+ },
+ "minutes6a10bdad5c31": {
+  "board": "Board of Supervisors",
+  "chars": 9556,
+  "collected_at": "2026-12-04T20:40:39+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-07-21",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_7-21-2026__Minutes.pdf"
+ },
+ "minutes6a202ed4ac6e": {
+  "board": "Board of Supervisors",
+  "chars": 11177,
+  "collected_at": "2026-12-04T20:41:44+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-06",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/BOS-10-6-2026-Minutes.pdf"
  },
  "minutes6a363156320a": {
   "board": "Board of Supervisors",
@@ -748,6 +1228,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/04/BOS-2-17-2026-Minutes.pdf"
+ },
+ "minutes76826699faee": {
+  "board": "Board of Supervisors",
+  "chars": 7848,
+  "collected_at": "2026-12-04T20:40:29+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-07-07",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_7-7-2026_Minutes.pdf"
+ },
+ "minutes79f9f8f1ec6e": {
+  "board": "Board of Supervisors",
+  "chars": 7058,
+  "collected_at": "2026-12-04T20:40:03+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-06-02",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_6-2-2026_Minutes22205.pdf"
  },
  "minutes7b606dd83edb": {
   "board": "Board of Supervisors",
@@ -823,6 +1333,36 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop-4-30-2025.pdf"
+ },
+ "minutes8500282baefa": {
+  "board": "Board of Supervisors",
+  "chars": 2483,
+  "collected_at": "2026-12-04T20:38:35+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.__3-17-2026_-_2457_Chipperfield_Drive.pdf"
+ },
+ "minutes8793dd19a954": {
+  "board": "Board of Supervisors",
+  "chars": 7467,
+  "collected_at": "2026-12-04T20:41:18+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-09-01",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/BOS-9-1-2026-Minutes.pdf"
  },
  "minutes8ae55d311429": {
   "board": "Board of Supervisors",
@@ -914,6 +1454,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-6-17-2025-Minutes.pdf"
  },
+ "minutes9fb69f57242d": {
+  "board": "Board of Supervisors",
+  "chars": 2216,
+  "collected_at": "2026-12-04T20:38:55+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-19",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.__3-19-2026_-__LTS__2_.pdf"
+ },
  "minutesa43187fc467b": {
   "board": "Board of Supervisors",
   "chars": 6415,
@@ -928,6 +1483,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-10-7-2025-Minutes.pdf"
+ },
+ "minutesa6ae0119a912": {
+  "board": "Board of Supervisors",
+  "chars": 8362,
+  "collected_at": "2026-12-04T20:39:38+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-05-05",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_5-5-2026_Minutes.pdf"
  },
  "minutesa716e407d27c": {
   "board": "Board of Supervisors",
@@ -974,6 +1544,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_2-3-2026_Minutes.pdf"
  },
+ "minutesb094d735df31": {
+  "board": "Board of Supervisors",
+  "chars": 10764,
+  "collected_at": "2026-12-04T20:42:09+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/12/BOS-11-17-2026-Minutes.pdf"
+ },
  "minutesb8408d6a8639": {
   "board": "Board of Supervisors",
   "chars": 2748,
@@ -988,6 +1573,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-8-27-2025-Nauman.pdf"
+ },
+ "minutesc00325e36489": {
+  "board": "Board of Supervisors",
+  "chars": 6811,
+  "collected_at": "2026-12-04T20:41:00+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-18",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.-8-18-2026-Grey-Fox-Dr.pdf"
  },
  "minutesc1cb79f15365": {
   "board": "Board of Supervisors",
@@ -1019,6 +1619,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/11/SM-12-12-2024-Golf-Budget.pdf"
  },
+ "minutesc337c8a09fa8": {
+  "board": "Board of Supervisors",
+  "chars": 5370,
+  "collected_at": "2026-12-04T20:40:48+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-04",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_8-4-2026_Minutes.pdf"
+ },
  "minutesc37ea5cb2870": {
   "board": "Board of Supervisors",
   "chars": 3244,
@@ -1033,6 +1648,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/P.H.__2-3-2026__Data_Centers_.pdf"
+ },
+ "minutesc636223caade": {
+  "board": "Board of Supervisors",
+  "chars": 904,
+  "collected_at": "2026-12-04T20:39:51+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-05-27",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop_5-27-2026.pdf"
  },
  "minutescac151bc78ce": {
   "board": "Board of Supervisors",
@@ -1063,6 +1693,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS_8-19-2025_Minutes.pdf"
+ },
+ "minutescce10884e589": {
+  "board": "Board of Supervisors",
+  "chars": 10775,
+  "collected_at": "2026-12-04T20:41:03+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-08-18",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-8-18-2026-Minutes.pdf"
  },
  "minutesd17ec206f748": {
   "board": "Board of Supervisors",
@@ -1109,6 +1754,21 @@
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop-8-27-2025.pdf"
  },
+ "minutesd94043ffa04f": {
+  "board": "Board of Supervisors",
+  "chars": 8666,
+  "collected_at": "2026-12-04T20:38:26+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-03",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/04/BOS-3-3-2026-Minutes.pdf"
+ },
  "minutesd9ccd0bfbe11": {
   "board": "Board of Supervisors",
   "chars": 2378,
@@ -1153,6 +1813,21 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop_2-25-2026.pdf"
+ },
+ "minutese1a9c5162f02": {
+  "board": "Board of Supervisors",
+  "chars": 9473,
+  "collected_at": "2026-12-04T20:41:49+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/10/BOS-10-20-2026-Minutes.pdf"
  },
  "minutese80c2c20a5ad": {
   "board": "Board of Supervisors",
@@ -1213,6 +1888,51 @@
   "source_page": "https://www.stroudtownship.org/meeting-minutes/",
   "title": "Minutes PDF",
   "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/BOS-11-18-2025-Minutes-1.pdf"
+ },
+ "minutesebf76cb4b44e": {
+  "board": "Board of Supervisors",
+  "chars": 988,
+  "collected_at": "2026-12-04T20:40:17+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-06-24",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Workshop_6-24-2026.pdf"
+ },
+ "minutesf1a696bef639": {
+  "board": "Board of Supervisors",
+  "chars": 11562,
+  "collected_at": "2026-12-04T20:38:47+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-03-17",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/04/BOS-3-17-2026-Minutes.pdf"
+ },
+ "minutesf76e1f042237": {
+  "board": "Board of Supervisors",
+  "chars": 1266,
+  "collected_at": "2026-12-04T20:39:48+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-05-18",
+  "municipality": "Stroud Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.stroudtownship.org/meeting-minutes/",
+  "title": "Minutes PDF",
+  "url": "https://www.stroudtownship.org/wp-content/uploads/2026/09/Spec._Mtg_5-18-2026_BOS___PC.pdf"
  },
  "minutesfd531730bf0d": {
   "board": "Board of Supervisors",

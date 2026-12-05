@@ -1,0 +1,1295 @@
+Stormwater Management Report 
+PNY Sports Arena Building Addition 
+1646 West Chester Pike 
+Westtown Township, West Chester County, Pennsylvania 
+Tax Parcel Number: 67-3-132 
+Prepared for: 
+Westtown Township   
+1039 Wilmington Pike 
+West Chester County, PA 19382 
+Prepared by: 
+Verdantas LLC 
+5400 Limestone Road 
+Wilmington, Delaware 19808 
+Verdantas Project No. 37060 
+October 2025 
+Revised January 2026 
+_____________________________ 
+Samuel T. Guarnieri, P.E. 
+Project Manager 
+1-07-2026
+
+ 
+ 
+  
+Project No. 37060 
+Stormwater Management Report 
+October 2025 (Revised January 2026) 
+ 
+Verdantas.com         i 
+  Table of Contents 
+1. PURPOSE .......................................................................................... 1 
+2. NARRATIVE ....................................................................................... 1 
+2.1. LOCATION ................................................................................ 1 
+2.2. SITE INFORMATION ................................................................ 1 
+2.3. PRE / POST-DEVELOPMENT STORMWATER ANALYSIS ..... 2 
+2.4. EROSION AND SEDIMENT CONTROL ................................... 2 
+ 
+ 
+Exhibits 
+Exhibit 1 Aerial Map and USGS Quadrangle Map 
+Exhibit 2  NRCS Web Soil Survey Report 
+Exhibit 3  HydroCAD Computations      
+
+ 
+ 
+ 
+ 
+Project No. 37060 
+Stormwater Management Report 
+October 2025 (Revised January 2026) 
+ 
+Verdantas.com         1 
+1. Purpose 
+This report summarizes the stormwater management for the proposed Preliminary / 
+Final Minor Land Development Plan titled “PNY Sports Arena Building Addition”, 
+submitted to Westtown Township. This report addresses requirements identified in 
+Section § 149-803 of the Township of Westtown Code. Information provided in this report 
+discusses the proposed development of the property and how there shall be no 
+adversary impacts to the existing stormwater drainage and management on site. 
+2. Narrative 
+The purpose of the project is to construct a 1,200 sf building addition onto the PNY 
+Sports Arena and an 88 sf concrete pad for a proposed relocated humidifier pad. The 
+site is located on Tax Parcel 67-3-132 (11.8 +/- acres).  
+2.1. Location 
+The site is located at the southeast corner of the intersection of West Chester Pike  
+(PA 3) and Green Lane (T359) in Westtown Township, Pennsylvania. According to the 
+ChescoViews parcel search, the total property area is approximately 11.8 +/- acres and 
+zoned Residence Office District. The proposed site is developed with the current PNY 
+Sports Arena. The proposed limit of disturbance on site is approximately 2,476 sf.  
+2.2. Site Information 
+The site is currently fully developed with the current PNY Sports Arena, other impervious 
+surfaces, and green open space. Along with an existing pond and biofiltration facility. 
+Site soils mapping provided by the United States Department of Agriculture Natural 
+Resources Conservation Service – Web Soil Survey, see Exhibit 2 included in this 
+report. According to the Web Soil Survey mapping, the following soil types are located 
+within the project study area; 
+ UrB (Urban Land) 
+ Ha (Hatboro Silt Loam) 
+Where the proposed improvements will be constructed, the soil type is UrB.  
+According to the federal emergency flood management agency flood inventory rate map 
+42029C0215G, effective date 09/29/2017, this site does not lie within a flood zone X and 
+(0.2 PCT annual chance flood hazard). This site does not lie within a wetlands protection 
+area.  
+  
+
+ 
+ 
+ 
+ 
+Project No. 37060 
+Preliminary Stormwater Management Report 
+October 2025 
+ 
+Verdantas.com         2 
+2.3. Pre and Post-Development Stormwater Analysis 
+Per Section 149-803.2 of the Township of Westtown Code, the peak rate of runoff after 
+development shall not exceed the peak rate prior to development. Design shall be by 
+Modified Rational Method or Soil Conservation Service (Technical Release No. 55) 
+Urban Hydrology for Small Watersheds. 
+The existing site consists of an existing stormwater management pond and biofiltration 
+facility. The proposed limit of disturbance is 2,758 sf. Within this limit of disturbance, the 
+existing land cover consists of 1,181 sf of impervious surface and 1,577 sf of green open 
+space. The proposed land cover consists of 1,288 sf of impervious surface and 1,470 sf 
+of green open space.  In accordance with the Westtown Township Ordinance Chapter 
+144, we have accounted for 20% of the existing impervious area as meadow ground 
+cover. 
+We have provided a HydroCAD analysis comparing the pre-development and post-
+development total runoff volume and peak flow rates for all storms equal to or less than 
+the two-year, twenty-four hour duration precipitation.  See Table 1 below summarizing 
+this information. Given the minimal increase (0.01 cfs and 0.001 ac-feet) in peak flow 
+rate and volume, respectively, the proposed improvements are not anticipated to have 
+any adverse impact on the existing stormwater management facilities. The pre and post 
+development HydroCAD stormwater computations are included in this report as  
+Exhibit 3. 
+Table 1 
+Pre and Post-Development Conditions Peak Discharge Rates and Volumes 
+ 2-YR 
+Q (cfs) V (ac-ft) 
+Pre-Development  0.220 0.010 
+Post-Development 0.230 0.011 
+2.4. Erosion and Sediment Control 
+Erosion and sediment control measures are designed to capture any sediment-laden 
+runoff prior to leaving the site and are in accordance with the Pennsylvania Department 
+of Environmental Protection. Perimeter controls and stockpile are key elements of this 
+project's erosion and sediment control practices. Compost filter sock is proposed for 
+sediment trapping over paved surfaces. Compost filter sock and silt fence will also be 
+incorporated in the design. An Erosion and Sediment Control Plan has been provided 
+with this submission. 
+
+ 
+ 
+ 
+Project No. 37060 
+Stormwater Management Report 
+October 2025 (Revised January 2026) 
+ 
+Verdantas.com  
+Exhibit 1 
+USGS QUADRANGLE MAP AND AERIAL MAP  
+
+CHECKED BY:
+DRAWN BY:
+DESIGNED BY:
+SHEET:
+PROJECT NO.:  
+SCALE:
+DATE: 
+\\verdantas.com\dfs\project files\ya-zz\zrm builders\37060 - pny sport arena\cad\sheets and plans\sas-37060.dwg 10/13/2025 12:09 PM
+STORMWATER MANAGEMENT PLANS 
+AERIAL VIEW
+PNY SPORTS ARENA BUILDING ADDITION
+1646 WEST CHESTER PIKE
+WESTTOWN TOWNSHIP ~ CHESTER COUNTY ~ PENNSYLVANIAOCTOBER 13, 2025
+1" = 200'
+37060
+1 OF 2
+STG
+AMT
+VMD
+5400 LIMESTONE ROAD
+WILMINGTON, DE 19808
+TEL.  302-239-6634
+DRAWING SCALE
+0 100' 200'
+LEGEND:
+SITE LOCATION
+
+CHECKED BY:
+DRAWN BY:
+DESIGNED BY:
+SHEET:
+PROJECT NO.:  
+SCALE:
+DATE: 
+DRAWING SCALE
+0 100' 200'
+\\verdantas.com\dfs\project files\ya-zz\zrm builders\37060 - pny sport arena\cad\sheets and plans\sas-37060.dwg 10/13/2025 12:09 PM
+STORMWATER MANAGEMENT PLANS 
+USGS MAP
+PNY SPORTS ARENA BUILDING ADDITION
+1646 WEST CHESTER PIKE
+WESTTOWN TOWNSHIP ~ CHESTER COUNTY ~ PENNSYLVANIAOCTOBER 13, 2025
+1" = 200'
+37060
+2 OF 2
+STG
+AMT
+VMD
+5400 LIMESTONE ROAD
+WILMINGTON, DE 19808
+TEL.  302-239-6634
+LEGEND:
+SITE LOCATION
+
+ 
+ 
+ 
+Project No. 37060 
+Preliminary Stormwater Management Report 
+October 2025 
+ 
+Verdantas.com  
+Exhibit 2 
+NRCS WEB SOIL SURVEY REPORT  
+
+United States
+Department of
+Agriculture
+A product of the National
+Cooperative Soil Survey,
+a joint effort of the United
+States Department of
+Agriculture and other
+Federal agencies, State
+agencies including the
+Agricultural Experiment
+Stations, and local
+participants
+Custom Soil Resource 
+Report for
+Chester County, 
+Pennsylvania
+Natural
+Resources
+Conservation
+Service
+October 10, 2025
+
+Preface
+Soil surveys contain information that affects land use planning in survey areas. 
+They highlight soil limitations that affect various land uses and provide information 
+about the properties of the soils in the survey areas. Soil surveys are designed for 
+many different users, including farmers, ranchers, foresters, agronomists, urban 
+planners, community officials, engineers, developers, builders, and home buyers. 
+Also, conservationists, teachers, students, and specialists in recreation, waste 
+disposal, and pollution control can use the surveys to help them understand, 
+protect, or enhance the environment.
+Various land use regulations of Federal, State, and local governments may impose 
+special restrictions on land use or land treatment. Soil surveys identify soil 
+properties that are used in making various land use or land treatment decisions. 
+The information is intended to help the land users identify and reduce the effects of 
+soil limitations on various land uses. The landowner or user is responsible for 
+identifying and complying with existing laws and regulations.
+Although soil survey information can be used for general farm, local, and wider area 
+planning, onsite investigation is needed to supplement this information in some 
+cases. Examples include soil quality assessments (http://www.nrcs.usda.gov/wps/
+portal/nrcs/main/soils/health/) and certain conservation and engineering 
+applications. For more detailed information, contact your local USDA Service Center 
+(https://offices.sc.egov.usda.gov/locator/app?agency=nrcs) or your NRCS State Soil 
+Scientist (http://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/contactus/?
+cid=nrcs142p2_053951).
+Great differences in soil properties can occur within short distances. Some soils are 
+seasonally wet or subject to flooding. Some are too unstable to be used as a 
+foundation for buildings or roads. Clayey or wet soils are poorly suited to use as 
+septic tank absorption fields. A high water table makes a soil poorly suited to 
+basements or underground installations.
+The National Cooperative Soil Survey is a joint effort of the United States 
+Department of Agriculture and other Federal agencies, State agencies including the 
+Agricultural Experiment Stations, and local agencies. The Natural Resources 
+Conservation Service (NRCS) has leadership for the Federal part of the National 
+Cooperative Soil Survey.
+Information about soils is updated periodically. Updated information is available 
+through the NRCS Web Soil Survey, the site for official soil survey information.
+The U.S. Department of Agriculture (USDA) prohibits discrimination in all its 
+programs and activities on the basis of race, color, national origin, age, disability, 
+and where applicable, sex, marital status, familial status, parental status, religion, 
+sexual orientation, genetic information, political beliefs, reprisal, or because all or a 
+part of an individual's income is derived from any public assistance program. (Not 
+all prohibited bases apply to all programs.) Persons with disabilities who require 
+2
+
+alternative means for communication of program information (Braille, large print, 
+audiotape, etc.) should contact USDA's TARGET Center at (202) 720-2600 (voice 
+and TDD). To file a complaint of discrimination, write to USDA, Director, Office of 
+Civil Rights, 1400 Independence Avenue, S.W., Washington, D.C. 20250-9410 or 
+call (800) 795-3272 (voice) or (202) 720-6382 (TDD). USDA is an equal opportunity 
+provider and employer.
+3
+
+Contents
+Preface.................................................................................................................... 2
+How Soil Surveys Are Made..................................................................................5
+Soil Map.................................................................................................................. 8
+Soil Map................................................................................................................9
+Legend................................................................................................................10
+Map Unit Legend................................................................................................ 11
+Map Unit Descriptions.........................................................................................11
+Chester County, Pennsylvania........................................................................13
+CaB—Califon loam, 3 to 8 percent slopes.................................................. 13
+GdB—Gladstone gravelly loam, 3 to 8 percent slopes................................14
+GdC—Gladstone gravelly loam, 8 to 15 percent slopes............................. 16
+Ha—Hatboro silt loam................................................................................. 17
+UrB—Urban land, 0 to 8 percent slopes......................................................19
+References............................................................................................................20
+4
+
+How Soil Surveys Are Made
+Soil surveys are made to provide information about the soils and miscellaneous 
+areas in a specific area. They include a description of the soils and miscellaneous 
+areas and their location on the landscape and tables that show soil properties and 
+limitations affecting various uses. Soil scientists observed the steepness, length, 
+and shape of the slopes; the general pattern of drainage; the kinds of crops and 
+native plants; and the kinds of bedrock. They observed and described many soil 
+profiles. A soil profile is the sequence of natural layers, or horizons, in a soil. The 
+profile extends from the surface down into the unconsolidated material in which the 
+soil formed or from the surface down to bedrock. The unconsolidated material is 
+devoid of roots and other living organisms and has not been changed by other 
+biological activity.
+Currently, soils are mapped according to the boundaries of major land resource 
+areas (MLRAs). MLRAs are geographically associated land resource units that 
+share common characteristics related to physiography, geology, climate, water 
+resources, soils, biological resources, and land uses (USDA, 2006). Soil survey 
+areas typically consist of parts of one or more MLRA.
+The soils and miscellaneous areas in a survey area occur in an orderly pattern that 
+is related to the geology, landforms, relief, climate, and natural vegetation of the 
+area. Each kind of soil and miscellaneous area is associated with a particular kind 
+of landform or with a segment of the landform. By observing the soils and 
+miscellaneous areas in the survey area and relating their position to specific 
+segments of the landform, a soil scientist develops a concept, or model, of how they 
+were formed. Thus, during mapping, this model enables the soil scientist to predict 
+with a considerable degree of accuracy the kind of soil or miscellaneous area at a 
+specific location on the landscape.
+Commonly, individual soils on the landscape merge into one another as their 
+characteristics gradually change. To construct an accurate soil map, however, soil 
+scientists must determine the boundaries between the soils. They can observe only 
+a limited number of soil profiles. Nevertheless, these observations, supplemented 
+by an understanding of the soil-vegetation-landscape relationship, are sufficient to 
+verify predictions of the kinds of soil in an area and to determine the boundaries.
+Soil scientists recorded the characteristics of the soil profiles that they studied. They 
+noted soil color, texture, size and shape of soil aggregates, kind and amount of rock 
+fragments, distribution of plant roots, reaction, and other features that enable them 
+to identify soils. After describing the soils in the survey area and determining their 
+properties, the soil scientists assigned the soils to taxonomic classes (units). 
+Taxonomic classes are concepts. Each taxonomic class has a set of soil 
+characteristics with precisely defined limits. The classes are used as a basis for 
+comparison to classify soils systematically. Soil taxonomy, the system of taxonomic 
+classification used in the United States, is based mainly on the kind and character 
+of soil properties and the arrangement of horizons within the profile. After the soil 
+5
+
+scientists classified and named the soils in the survey area, they compared the 
+individual soils with similar soils in the same taxonomic class in other areas so that 
+they could confirm data and assemble additional data based on experience and 
+research.
+The objective of soil mapping is not to delineate pure map unit components; the 
+objective is to separate the landscape into landforms or landform segments that 
+have similar use and management requirements. Each map unit is defined by a 
+unique combination of soil components and/or miscellaneous areas in predictable 
+proportions. Some components may be highly contrasting to the other components 
+of the map unit. The presence of minor components in a map unit in no way 
+diminishes the usefulness or accuracy of the data. The delineation of such 
+landforms and landform segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, onsite 
+investigation is needed to define and locate the soils and miscellaneous areas.
+Soil scientists make many field observations in the process of producing a soil map. 
+The frequency of observation is dependent upon several factors, including scale of 
+mapping, intensity of mapping, design of map units, complexity of the landscape, 
+and experience of the soil scientist. Observations are made to test and refine the 
+soil-landscape model and predictions and to verify the classification of the soils at 
+specific locations. Once the soil-landscape model is refined, a significantly smaller 
+number of measurements of individual soil properties are made and recorded. 
+These measurements may include field measurements, such as those for color, 
+depth to bedrock, and texture, and laboratory measurements, such as those for 
+content of sand, silt, clay, salt, and other components. Properties of each soil 
+typically vary from one point to another across the landscape.
+Observations for map unit components are aggregated to develop ranges of 
+characteristics for the components. The aggregated values are presented. Direct 
+measurements do not exist for every property presented for every map unit 
+component. Values for some properties are estimated from combinations of other 
+properties.
+While a soil survey is in progress, samples of some of the soils in the area generally 
+are collected for laboratory analyses and for engineering tests. Soil scientists 
+interpret the data from these analyses and tests as well as the field-observed 
+characteristics and the soil properties to determine the expected behavior of the 
+soils under different uses. Interpretations for all of the soils are field tested through 
+observation of the soils in different uses and under different levels of management. 
+Some interpretations are modified to fit local conditions, and some new 
+interpretations are developed to meet local needs. Data are assembled from other 
+sources, such as research information, production records, and field experience of 
+specialists. For example, data on crop yields under defined levels of management 
+are assembled from farm records and from field or plot experiments on the same 
+kinds of soil.
+Predictions about soil behavior are based not only on soil properties but also on 
+such variables as climate and biological activity. Soil conditions are predictable over 
+long periods of time, but they are not predictable from year to year. For example, 
+soil scientists can predict with a fairly high degree of accuracy that a given soil will 
+have a high water table within certain depths in most years, but they cannot predict 
+that a high water table will always be at a specific level in the soil on a specific date.
+After soil scientists located and identified the significant natural bodies of soil in the 
+survey area, they drew the boundaries of these bodies on aerial photographs and 
+Custom Soil Resource Report
+6
+
+identified each as a specific map unit. Aerial photographs show trees, buildings, 
+fields, roads, and rivers, all of which help in locating boundaries accurately.
+Custom Soil Resource Report
+7
+
+Soil Map
+The soil map section includes the soil map for the defined area of interest, a list of 
+soil map units on the map and extent of each map unit, and cartographic symbols 
+displayed on the map. Also presented are various metadata about data used to 
+produce the map, and a description of each soil map unit.
+8
+
+9
+Custom Soil Resource Report
+Soil Map
+4423820 4423870 4423920 4423970 4424020 4424070 4424120
+4423820 4423870 4423920 4423970 4424020 4424070 4424120
+456010 456060 456110 456160 456210 456260 456310 456360 456410 456460 456510
+456010 456060 456110 456160 456210 456260 456310 456360 456410 456460 456510
+39°  57' 58'' N
+75°  30' 54'' W
+39°  57' 58'' N
+75°  30' 32'' W
+39°  57' 47'' N
+75°  30' 54'' W
+39°  57' 47'' N
+75°  30' 32'' WN
+Map projection: Web Mercator   Corner coordinates: WGS84   Edge tics: UTM Zone 18N WGS84
+0 100 200 400 600
+Feet
+0 35 70 140 210
+Meters
+Map Scale: 1:2,410 if printed on A landscape (11" x 8.5") sheet.
+Soil Map may not be valid at this scale.
+
+MAP LEGEND MAP INFORMATION
+Area of Interest (AOI)
+Area of Interest (AOI)
+Soils
+Soil Map Unit Polygons
+Soil Map Unit Lines
+Soil Map Unit Points
+Special Point Features
+Blowout
+Borrow Pit
+Clay Spot
+Closed Depression
+Gravel Pit
+Gravelly Spot
+Landfill
+Lava Flow
+Marsh or swamp
+Mine or Quarry
+Miscellaneous Water
+Perennial Water
+Rock Outcrop
+Saline Spot
+Sandy Spot
+Severely Eroded Spot
+Sinkhole
+Slide or Slip
+Sodic Spot
+Spoil Area
+Stony Spot
+Very Stony Spot
+Wet Spot
+Other
+Special Line Features
+Water Features
+Streams and Canals
+Transportation
+Rails
+Interstate Highways
+US Routes
+Major Roads
+Local Roads
+Background
+Aerial Photography
+The soil surveys that comprise your AOI were mapped at 
+1:24,000.
+Warning: Soil Map may not be valid at this scale.
+Enlargement of maps beyond the scale of mapping can cause 
+misunderstanding of the detail of mapping and accuracy of soil 
+line placement. The maps do not show the small areas of 
+contrasting soils that could have been shown at a more detailed 
+scale.
+Please rely on the bar scale on each map sheet for map 
+measurements.
+Source of Map: Natural Resources Conservation Service
+Web Soil Survey URL: 
+Coordinate System: Web Mercator (EPSG:3857)
+Maps from the Web Soil Survey are based on the Web Mercator 
+projection, which preserves direction and shape but distorts 
+distance and area. A projection that preserves area, such as the 
+Albers equal-area conic projection, should be used if more 
+accurate calculations of distance or area are required.
+This product is generated from the USDA-NRCS certified data as 
+of the version date(s) listed below.
+Soil Survey Area: Chester County, Pennsylvania
+Survey Area Data: Version 18, Sep 5, 2025
+Soil map units are labeled (as space allows) for map scales 
+1:50,000 or larger.
+Date(s) aerial images were photographed: Jun 5, 2022—Jul 4, 
+2022
+The orthophoto or other base map on which the soil lines were 
+compiled and digitized probably differs from the background 
+imagery displayed on these maps. As a result, some minor 
+shifting of map unit boundaries may be evident.
+Custom Soil Resource Report
+10
+
+Map Unit Legend
+Map Unit Symbol Map Unit Name Acres in AOI Percent of AOI
+CaB Califon loam, 3 to 8 percent 
+slopes
+0.6 2.7%
+GdB Gladstone gravelly loam, 3 to 8 
+percent slopes
+4.7 21.0%
+GdC Gladstone gravelly loam, 8 to 
+15 percent slopes
+0.7 3.0%
+Ha Hatboro silt loam 3.8 16.9%
+UrB Urban land, 0 to 8 percent 
+slopes
+12.7 56.3%
+Totals for Area of Interest 22.6 100.0%
+Map Unit Descriptions
+The map units delineated on the detailed soil maps in a soil survey represent the 
+soils or miscellaneous areas in the survey area. The map unit descriptions, along 
+with the maps, can be used to determine the composition and properties of a unit.
+A map unit delineation on a soil map represents an area dominated by one or more 
+major kinds of soil or miscellaneous areas. A map unit is identified and named 
+according to the taxonomic classification of the dominant soils. Within a taxonomic 
+class there are precisely defined limits for the properties of the soils. On the 
+landscape, however, the soils are natural phenomena, and they have the 
+characteristic variability of all natural phenomena. Thus, the range of some 
+observed properties may extend beyond the limits defined for a taxonomic class. 
+Areas of soils of a single taxonomic class rarely, if ever, can be mapped without 
+including areas of other taxonomic classes. Consequently, every map unit is made 
+up of the soils or miscellaneous areas for which it is named and some minor 
+components that belong to taxonomic classes other than those of the major soils.
+Most minor soils have properties similar to those of the dominant soil or soils in the 
+map unit, and thus they do not affect use and management. These are called 
+noncontrasting, or similar, components. They may or may not be mentioned in a 
+particular map unit description. Other minor components, however, have properties 
+and behavioral characteristics divergent enough to affect use or to require different 
+management. These are called contrasting, or dissimilar, components. They 
+generally are in small areas and could not be mapped separately because of the 
+scale used. Some small areas of strongly contrasting soils or miscellaneous areas 
+are identified by a special symbol on the maps. If included in the database for a 
+given area, the contrasting minor components are identified in the map unit 
+descriptions along with some characteristics of each. A few areas of minor 
+components may not have been observed, and consequently they are not 
+mentioned in the descriptions, especially where the pattern was so complex that it 
+was impractical to make enough observations to identify all the soils and 
+miscellaneous areas on the landscape.
+Custom Soil Resource Report
+11
+
+The presence of minor components in a map unit in no way diminishes the 
+usefulness or accuracy of the data. The objective of mapping is not to delineate 
+pure taxonomic classes but rather to separate the landscape into landforms or 
+landform segments that have similar use and management requirements. The 
+delineation of such segments on the map provides sufficient information for the 
+development of resource plans. If intensive use of small areas is planned, however, 
+onsite investigation is needed to define and locate the soils and miscellaneous 
+areas.
+An identifying symbol precedes the map unit name in the map unit descriptions. 
+Each description includes general facts about the unit and gives important soil 
+properties and qualities.
+Soils that have profiles that are almost alike make up a soil series. Except for 
+differences in texture of the surface layer, all the soils of a series have major 
+horizons that are similar in composition, thickness, and arrangement.
+Soils of one series can differ in texture of the surface layer, slope, stoniness, 
+salinity, degree of erosion, and other characteristics that affect their use. On the 
+basis of such differences, a soil series is divided into soil phases. Most of the areas 
+shown on the detailed soil maps are phases of soil series. The name of a soil phase 
+commonly indicates a feature that affects use or management. For example, Alpha 
+silt loam, 0 to 2 percent slopes, is a phase of the Alpha series.
+Some map units are made up of two or more major soils or miscellaneous areas. 
+These map units are complexes, associations, or undifferentiated groups.
+A complex consists of two or more soils or miscellaneous areas in such an intricate 
+pattern or in such small areas that they cannot be shown separately on the maps. 
+The pattern and proportion of the soils or miscellaneous areas are somewhat similar 
+in all areas. Alpha-Beta complex, 0 to 6 percent slopes, is an example.
+An association is made up of two or more geographically associated soils or 
+miscellaneous areas that are shown as one unit on the maps. Because of present 
+or anticipated uses of the map units in the survey area, it was not considered 
+practical or necessary to map the soils or miscellaneous areas separately. The 
+pattern and relative proportion of the soils or miscellaneous areas are somewhat 
+similar. Alpha-Beta association, 0 to 2 percent slopes, is an example.
+An undifferentiated group is made up of two or more soils or miscellaneous areas 
+that could be mapped individually but are mapped as one unit because similar 
+interpretations can be made for use and management. The pattern and proportion 
+of the soils or miscellaneous areas in a mapped area are not uniform. An area can 
+be made up of only one of the major soils or miscellaneous areas, or it can be made 
+up of all of them. Alpha and Beta soils, 0 to 2 percent slopes, is an example.
+Some surveys include miscellaneous areas. Such areas have little or no soil 
+material and support little or no vegetation. Rock outcrop is an example.
+Custom Soil Resource Report
+12
+
+Chester County, Pennsylvania
+CaB—Califon loam, 3 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: yrhl
+Elevation: 200 to 2,000 feet
+Mean annual precipitation: 35 to 50 inches
+Mean annual air temperature: 45 to 57 degrees F
+Frost-free period: 120 to 220 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Califon and similar soils: 82 percent
+Minor components: 18 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Califon
+Setting
+Landform: Hills
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Colluvium derived from granite and gneiss
+Typical profile
+Ap - 0 to 9 inches: loam
+Bt - 9 to 23 inches: clay loam
+Bx - 23 to 38 inches: sandy loam
+Cx - 38 to 57 inches: sandy loam
+C - 57 to 60 inches: sandy loam
+Properties and qualities
+Slope: 3 to 8 percent
+Depth to restrictive feature: 20 to 30 inches to fragipan; 72 to 99 inches to lithic 
+bedrock
+Drainage class: Moderately well drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately low to 
+moderately high (0.06 to 0.20 in/hr)
+Depth to water table: About 6 to 36 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Low (about 4.4 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: D
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Custom Soil Resource Report
+13
+
+Minor Components
+Gladstone
+Percent of map unit: 10 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit, shoulder
+Landform position (three-dimensional): Nose slope, side slope
+Down-slope shape: Convex, linear
+Across-slope shape: Linear, convex
+Hydric soil rating: No
+Hatboro
+Percent of map unit: 4 percent
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+Baile
+Percent of map unit: 4 percent
+Landform: Depressions
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Hydric soil rating: Yes
+GdB—Gladstone gravelly loam, 3 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: 2v7gk
+Elevation: 250 to 1,200 feet
+Mean annual precipitation: 30 to 64 inches
+Mean annual air temperature: 46 to 79 degrees F
+Frost-free period: 131 to 178 days
+Farmland classification: All areas are prime farmland
+Map Unit Composition
+Gladstone and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Gladstone
+Setting
+Landform: Hills
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Custom Soil Resource Report
+14
+
+Down-slope shape: Linear
+Across-slope shape: Convex
+Parent material: Loamy colluvium derived from granite and gneiss and/or loamy 
+residuum weathered from granite and gneiss
+Typical profile
+Ap - 0 to 10 inches: gravelly loam
+Bt1 - 10 to 22 inches: sandy clay loam
+Bt2 - 22 to 37 inches: loam
+C - 37 to 66 inches: sandy loam
+R - 66 to 76 inches: bedrock
+Properties and qualities
+Slope: 3 to 8 percent
+Depth to restrictive feature: 60 to 80 inches to lithic bedrock
+Drainage class: Well drained
+Capacity of the most limiting layer to transmit water (Ksat): Very low to moderately 
+low (0.00 to 0.06 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 8.4 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 2e
+Hydrologic Soil Group: B
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Parker
+Percent of map unit: 5 percent
+Landform: Hills
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Annandale
+Percent of map unit: 5 percent
+Landform: Hills
+Landform position (two-dimensional): Summit
+Landform position (three-dimensional): Interfluve
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Califon
+Percent of map unit: 5 percent
+Landform: Flats
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Custom Soil Resource Report
+15
+
+Across-slope shape: Linear
+Hydric soil rating: No
+GdC—Gladstone gravelly loam, 8 to 15 percent slopes
+Map Unit Setting
+National map unit symbol: 2v7gl
+Elevation: 250 to 1,200 feet
+Mean annual precipitation: 30 to 64 inches
+Mean annual air temperature: 46 to 79 degrees F
+Frost-free period: 170 to 240 days
+Farmland classification: Farmland of statewide importance
+Map Unit Composition
+Gladstone and similar soils: 85 percent
+Minor components: 15 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Gladstone
+Setting
+Landform: Hillslopes
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Linear
+Across-slope shape: Convex
+Parent material: Loamy colluvium derived from granite and gneiss and/or loamy 
+residuum weathered from granite and gneiss
+Typical profile
+Ap - 0 to 10 inches: gravelly loam
+Bt1 - 10 to 22 inches: gravelly sandy clay loam
+Bt2 - 22 to 37 inches: gravelly loam
+C - 37 to 66 inches: gravelly sandy loam
+R - 66 to 76 inches: bedrock
+Properties and qualities
+Slope: 8 to 15 percent
+Depth to restrictive feature: 65 to 67 inches to lithic bedrock
+Drainage class: Well drained
+Capacity of the most limiting layer to transmit water (Ksat): Very low to high (0.00 
+to 5.95 in/hr)
+Depth to water table: More than 80 inches
+Frequency of flooding: None
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: Moderate (about 6.1 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 3e
+Hydrologic Soil Group: B
+Custom Soil Resource Report
+16
+
+Ecological site: F148XY024PA - Moist, Piedmont - felsic, Upland, Mixed Oak - 
+Hardwood - Conifer Forest
+Hydric soil rating: No
+Minor Components
+Califon
+Percent of map unit: 5 percent
+Landform: Flats
+Landform position (two-dimensional): Footslope
+Landform position (three-dimensional): Base slope
+Down-slope shape: Concave
+Across-slope shape: Linear
+Hydric soil rating: No
+Parker
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Shoulder
+Landform position (three-dimensional): Side slope
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Annandale
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Summit
+Landform position (three-dimensional): Interfluve
+Down-slope shape: Convex
+Across-slope shape: Linear
+Hydric soil rating: No
+Ha—Hatboro silt loam
+Map Unit Setting
+National map unit symbol: 1lwqq
+Elevation: 200 to 800 feet
+Mean annual precipitation: 36 to 50 inches
+Mean annual air temperature: 48 to 57 degrees F
+Frost-free period: 140 to 200 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Hatboro and similar soils: 95 percent
+Minor components: 5 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Custom Soil Resource Report
+17
+
+Description of Hatboro
+Setting
+Landform: Flood plains
+Landform position (two-dimensional): Toeslope
+Landform position (three-dimensional): Tread
+Down-slope shape: Concave, linear
+Across-slope shape: Concave, linear
+Parent material: Alluvium derived from metamorphic and sedimentary rock
+Typical profile
+Ap - 0 to 9 inches: silt loam
+Bg - 9 to 44 inches: silt loam
+Cg - 44 to 56 inches: sandy clay loam
+C - 56 to 70 inches: stratified gravelly sand to clay
+Properties and qualities
+Slope: 0 to 3 percent
+Depth to restrictive feature: 60 to 99 inches to lithic bedrock
+Drainage class: Poorly drained
+Runoff class: Very high
+Capacity of the most limiting layer to transmit water (Ksat): Moderately high to high 
+(0.60 to 2.00 in/hr)
+Depth to water table: About 0 to 6 inches
+Frequency of flooding: Frequent
+Frequency of ponding: None
+Available water supply, 0 to 60 inches: High (about 9.7 inches)
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 4w
+Hydrologic Soil Group: B/D
+Ecological site: F130AY008PA - Poorly To Somewhat Poorly Drained Floodplains 
+And Toeslopes, F148XY030PA - Hydric, Piedmont - felsic, Riparian Zone, 
+Swamp Meadow-Shrub-Forest
+Hydric soil rating: Yes
+Minor Components
+Glenville
+Percent of map unit: 5 percent
+Landform: Hillslopes
+Landform position (two-dimensional): Backslope, footslope
+Landform position (three-dimensional): Head slope, side slope
+Down-slope shape: Concave, linear
+Across-slope shape: Linear, concave
+Hydric soil rating: No
+Custom Soil Resource Report
+18
+
+UrB—Urban land, 0 to 8 percent slopes
+Map Unit Setting
+National map unit symbol: 1r3nt
+Elevation: 800 to 1,500 feet
+Mean annual precipitation: 36 to 46 inches
+Mean annual air temperature: 41 to 62 degrees F
+Frost-free period: 130 to 170 days
+Farmland classification: Not prime farmland
+Map Unit Composition
+Urban land: 90 percent
+Minor components: 10 percent
+Estimates are based on observations, descriptions, and transects of the mapunit.
+Description of Urban Land
+Setting
+Parent material: Pavement, buildings and other artifically covered areas human 
+transported material
+Interpretive groups
+Land capability classification (irrigated): None specified
+Land capability classification (nonirrigated): 8s
+Hydric soil rating: No
+Minor Components
+Udorthents, unstable fill
+Percent of map unit: 10 percent
+Down-slope shape: Linear
+Across-slope shape: Linear
+Hydric soil rating: No
+Custom Soil Resource Report
+19
+
+References
+American Association of State Highway and Transportation Officials (AASHTO). 
+2004. Standard specifications for transportation materials and methods of sampling 
+and testing. 24th edition.
+American Society for Testing and Materials (ASTM). 2005. Standard classification of 
+soils for engineering purposes. ASTM Standard D2487-00.
+Cowardin, L.M., V. Carter, F.C. Golet, and E.T. LaRoe. 1979. Classification of 
+wetlands and deep-water habitats of the United States. U.S. Fish and Wildlife 
+Service FWS/OBS-79/31.
+Federal Register. July 13, 1994. Changes in hydric soils of the United States.
+Federal Register. September 18, 2002. Hydric soils of the United States.
+Hurt, G.W., and L.M. Vasilas, editors. Version 6.0, 2006. Field indicators of hydric 
+soils in the United States.
+National Research Council. 1995. Wetlands: Characteristics and boundaries.
+Soil Survey Division Staff. 1993. Soil survey manual. Soil Conservation Service. 
+U.S. Department of Agriculture Handbook 18. http://www.nrcs.usda.gov/wps/portal/
+nrcs/detail/national/soils/?cid=nrcs142p2_054262 
+Soil Survey Staff. 1999. Soil taxonomy: A basic system of soil classification for 
+making and interpreting soil surveys. 2nd edition. Natural Resources Conservation 
+Service, U.S. Department of Agriculture Handbook 436. http://
+www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?cid=nrcs142p2_053577 
+Soil Survey Staff. 2010. Keys to soil taxonomy. 11th edition. U.S. Department of 
+Agriculture, Natural Resources Conservation Service. http://
+www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?cid=nrcs142p2_053580 
+Tiner, R.W., Jr. 1985. Wetlands of Delaware. U.S. Fish and Wildlife Service and 
+Delaware Department of Natural Resources and Environmental Control, Wetlands 
+Section.
+United States Army Corps of Engineers, Environmental Laboratory. 1987. Corps of 
+Engineers wetlands delineation manual. Waterways Experiment Station Technical 
+Report Y-87-1.
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National forestry manual. http://www.nrcs.usda.gov/wps/portal/nrcs/detail/soils/
+home/?cid=nrcs142p2_053374 
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National range and pasture handbook. http://www.nrcs.usda.gov/wps/portal/nrcs/
+detail/national/landuse/rangepasture/?cid=stelprdb1043084 
+20
+
+United States Department of Agriculture, Natural Resources Conservation Service. 
+National soil survey handbook, title 430-VI. http://www.nrcs.usda.gov/wps/portal/
+nrcs/detail/soils/scientists/?cid=nrcs142p2_054242 
+United States Department of Agriculture, Natural Resources Conservation Service. 
+2006. Land resource regions and major land resource areas of the United States, 
+the Caribbean, and the Pacific Basin. U.S. Department of Agriculture Handbook 
+296. http://www.nrcs.usda.gov/wps/portal/nrcs/detail/national/soils/?
+cid=nrcs142p2_053624 
+United States Department of Agriculture, Soil Conservation Service. 1961. Land 
+capability classification. U.S. Department of Agriculture Handbook 210. http://
+www.nrcs.usda.gov/Internet/FSE_DOCUMENTS/nrcs142p2_052290.pdf 
+Custom Soil Resource Report
+21
+
+ 
+ 
+ 
+Project No. 37060 
+Preliminary Stormwater Management Report 
+October 2025 
+ 
+Verdantas.com  
+Exhibit 3 
+HYDROCAD COMPUTATIONS 
+
+1S
+Pre-Development
+ Drainage Area
+2S
+Post-Development
+ Drainage Area
+Routing Diagram for 37060 - PNY Arena
+Prepared by Verdantas LLC,  Printed 1/7/2026
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Subcat Reach Pond Link
+
+37060 - PNY Arena
+  Printed  1/7/2026Prepared by Verdantas LLC
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Rainfall Events Listing (selected events)
+Event# Event
+Name
+Storm Type Curve Mode Duration
+(hours)
+B/B Depth
+(inches)
+AMC
+1 2-YR Type II 24-hr Default 24.00 1 3.26 2
+
+Type II 24-hr  2-YR Rainfall=3.26"37060 - PNY Arena
+  Printed  1/7/2026Prepared by Verdantas LLC
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 1S: Pre-Development Drainage Area
+Runoff = 0.22 cfs @ 11.97 hrs,  Volume= 0.010 af,  Depth= 1.97"
+     Routed to nonexistent node 1P
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.00-72.00 hrs, dt= 0.01 hrs
+Type II 24-hr  2-YR Rainfall=3.26"
+Area (sf) CN Description
+1,181 98 Paved parking, HSG D
+1,282 78 Meadow, non-grazed, HSG D
+295 78 Meadow, non-grazed, HSG D
+2,758 87 Weighted Average
+1,577 57.18% Pervious Area
+1,181 42.82% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, 
+Subcatchment 1S: Pre-Development Drainage Area
+Runoff
+Hydrograph
+Time  (hours)
+727068666462605856545250484644424038363432302826242220181614121086420
+Flow  (cfs)
+0.24
+0.23
+0.22
+0.21
+0.2
+0.19
+0.18
+0.17
+0.16
+0.15
+0.14
+0.13
+0.12
+0.11
+0.1
+0.09
+0.08
+0.07
+0.06
+0.05
+0.04
+0.03
+0.02
+0.01
+0
+Type II 24-hr
+2-YR Rainfall=3.26"
+Runoff Area=2,758 sf
+Runoff Volume=0.010 af
+Runoff Depth=1.97"
+Tc=6.0 min
+CN=87
+  0.22 cfs  
+
+Type II 24-hr  2-YR Rainfall=3.26"37060 - PNY Arena
+  Printed  1/7/2026Prepared by Verdantas LLC
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Hydrograph for Subcatchment 1S: Pre-Development Drainage Area
+Time
+(hours)
+Precip.
+(inches)
+Excess
+(inches)
+Runoff
+(cfs)
+0.00 0.00 0.00 0.00
+1.00 0.03 0.00 0.00
+2.00 0.07 0.00 0.00
+3.00 0.11 0.00 0.00
+4.00 0.16 0.00 0.00
+5.00 0.21 0.00 0.00
+6.00 0.26 0.00 0.00
+7.00 0.32 0.00 0.00
+8.00 0.39 0.01 0.00
+9.00 0.48 0.02 0.00
+10.00 0.59 0.05 0.00
+11.00 0.77 0.11 0.01
+12.00 2.16 1.03 0.20
+13.00 2.52 1.33 0.01
+14.00 2.67 1.46 0.01
+15.00 2.78 1.55 0.01
+16.00 2.87 1.63 0.00
+17.00 2.94 1.69 0.00
+18.00 3.00 1.74 0.00
+19.00 3.06 1.79 0.00
+20.00 3.10 1.83 0.00
+21.00 3.15 1.87 0.00
+22.00 3.19 1.90 0.00
+23.00 3.22 1.94 0.00
+24.00 3.26 1.97 0.00
+25.00 3.26 1.97 0.00
+26.00 3.26 1.97 0.00
+27.00 3.26 1.97 0.00
+28.00 3.26 1.97 0.00
+29.00 3.26 1.97 0.00
+30.00 3.26 1.97 0.00
+31.00 3.26 1.97 0.00
+32.00 3.26 1.97 0.00
+33.00 3.26 1.97 0.00
+34.00 3.26 1.97 0.00
+35.00 3.26 1.97 0.00
+36.00 3.26 1.97 0.00
+37.00 3.26 1.97 0.00
+38.00 3.26 1.97 0.00
+39.00 3.26 1.97 0.00
+40.00 3.26 1.97 0.00
+41.00 3.26 1.97 0.00
+42.00 3.26 1.97 0.00
+43.00 3.26 1.97 0.00
+44.00 3.26 1.97 0.00
+45.00 3.26 1.97 0.00
+46.00 3.26 1.97 0.00
+47.00 3.26 1.97 0.00
+48.00 3.26 1.97 0.00
+49.00 3.26 1.97 0.00
+50.00 3.26 1.97 0.00
+51.00 3.26 1.97 0.00
+Time
+(hours)
+Precip.
+(inches)
+Excess
+(inches)
+Runoff
+(cfs)
+52.00 3.26 1.97 0.00
+53.00 3.26 1.97 0.00
+54.00 3.26 1.97 0.00
+55.00 3.26 1.97 0.00
+56.00 3.26 1.97 0.00
+57.00 3.26 1.97 0.00
+58.00 3.26 1.97 0.00
+59.00 3.26 1.97 0.00
+60.00 3.26 1.97 0.00
+61.00 3.26 1.97 0.00
+62.00 3.26 1.97 0.00
+63.00 3.26 1.97 0.00
+64.00 3.26 1.97 0.00
+65.00 3.26 1.97 0.00
+66.00 3.26 1.97 0.00
+67.00 3.26 1.97 0.00
+68.00 3.26 1.97 0.00
+69.00 3.26 1.97 0.00
+70.00 3.26 1.97 0.00
+71.00 3.26 1.97 0.00
+72.00 3.26 1.97 0.00
+
+Type II 24-hr  2-YR Rainfall=3.26"37060 - PNY Arena
+  Printed  1/7/2026Prepared by Verdantas LLC
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Summary for Subcatchment 2S: Post-Development Drainage Area
+Runoff = 0.23 cfs @ 11.97 hrs,  Volume= 0.011 af,  Depth= 2.05"
+     Routed to nonexistent node 2P
+Runoff by SCS TR-20 method, UH=SCS, Weighted-CN, Time Span= 0.00-72.00 hrs, dt= 0.01 hrs
+Type II 24-hr  2-YR Rainfall=3.26"
+Area (sf) CN Description
+1,288 98 Paved parking, HSG D
+1,470 80 >75% Grass cover, Good, HSG D
+2,758 88 Weighted Average
+1,470 53.30% Pervious Area
+1,288 46.70% Impervious Area
+Tc Length Slope Velocity Capacity Description
+(min) (feet) (ft/ft) (ft/sec) (cfs)
+6.0 Direct Entry, 
+Subcatchment 2S: Post-Development Drainage Area
+Runoff
+Hydrograph
+Time  (hours)
+727068666462605856545250484644424038363432302826242220181614121086420
+Flow  (cfs)
+0.25
+0.24
+0.23
+0.22
+0.21
+0.2
+0.19
+0.18
+0.17
+0.16
+0.15
+0.14
+0.13
+0.12
+0.11
+0.1
+0.09
+0.08
+0.07
+0.06
+0.05
+0.04
+0.03
+0.02
+0.01
+0
+Type II 24-hr
+2-YR Rainfall=3.26"
+Runoff Area=2,758 sf
+Runoff Volume=0.011 af
+Runoff Depth=2.05"
+Tc=6.0 min
+CN=88
+  0.23 cfs  
+
+Type II 24-hr  2-YR Rainfall=3.26"37060 - PNY Arena
+  Printed  1/7/2026Prepared by Verdantas LLC
+HydroCAD® 10.20-7a  s/n 00473  © 2025 HydroCAD Software Solutions LLC
+Hydrograph for Subcatchment 2S: Post-Development Drainage Area
+Time
+(hours)
+Precip.
+(inches)
+Excess
+(inches)
+Runoff
+(cfs)
+0.00 0.00 0.00 0.00
+1.00 0.03 0.00 0.00
+2.00 0.07 0.00 0.00
+3.00 0.11 0.00 0.00
+4.00 0.16 0.00 0.00
+5.00 0.21 0.00 0.00
+6.00 0.26 0.00 0.00
+7.00 0.32 0.00 0.00
+8.00 0.39 0.01 0.00
+9.00 0.48 0.03 0.00
+10.00 0.59 0.06 0.00
+11.00 0.77 0.13 0.01
+12.00 2.16 1.10 0.21
+13.00 2.52 1.40 0.01
+14.00 2.67 1.53 0.01
+15.00 2.78 1.63 0.01
+16.00 2.87 1.70 0.00
+17.00 2.94 1.76 0.00
+18.00 3.00 1.82 0.00
+19.00 3.06 1.87 0.00
+20.00 3.10 1.91 0.00
+21.00 3.15 1.95 0.00
+22.00 3.19 1.98 0.00
+23.00 3.22 2.02 0.00
+24.00 3.26 2.05 0.00
+25.00 3.26 2.05 0.00
+26.00 3.26 2.05 0.00
+27.00 3.26 2.05 0.00
+28.00 3.26 2.05 0.00
+29.00 3.26 2.05 0.00
+30.00 3.26 2.05 0.00
+31.00 3.26 2.05 0.00
+32.00 3.26 2.05 0.00
+33.00 3.26 2.05 0.00
+34.00 3.26 2.05 0.00
+35.00 3.26 2.05 0.00
+36.00 3.26 2.05 0.00
+37.00 3.26 2.05 0.00
+38.00 3.26 2.05 0.00
+39.00 3.26 2.05 0.00
+40.00 3.26 2.05 0.00
+41.00 3.26 2.05 0.00
+42.00 3.26 2.05 0.00
+43.00 3.26 2.05 0.00
+44.00 3.26 2.05 0.00
+45.00 3.26 2.05 0.00
+46.00 3.26 2.05 0.00
+47.00 3.26 2.05 0.00
+48.00 3.26 2.05 0.00
+49.00 3.26 2.05 0.00
+50.00 3.26 2.05 0.00
+51.00 3.26 2.05 0.00
+Time
+(hours)
+Precip.
+(inches)
+Excess
+(inches)
+Runoff
+(cfs)
+52.00 3.26 2.05 0.00
+53.00 3.26 2.05 0.00
+54.00 3.26 2.05 0.00
+55.00 3.26 2.05 0.00
+56.00 3.26 2.05 0.00
+57.00 3.26 2.05 0.00
+58.00 3.26 2.05 0.00
+59.00 3.26 2.05 0.00
+60.00 3.26 2.05 0.00
+61.00 3.26 2.05 0.00
+62.00 3.26 2.05 0.00
+63.00 3.26 2.05 0.00
+64.00 3.26 2.05 0.00
+65.00 3.26 2.05 0.00
+66.00 3.26 2.05 0.00
+67.00 3.26 2.05 0.00
+68.00 3.26 2.05 0.00
+69.00 3.26 2.05 0.00
+70.00 3.26 2.05 0.00
+71.00 3.26 2.05 0.00
+72.00 3.26 2.05 0.00
