@@ -1139,6 +1139,21 @@
   "title": "Historical Commission Meeting - CANCELLED",
   "url": "https://www.lowerpaxton-pa.gov/AgendaCenter/ViewFile/Agenda/_12032026-1548"
  },
+ "agenda_12082026-1525": {
+  "board": "Board of Supervisors Agendas",
+  "chars": 300,
+  "collected_at": "2026-12-05T00:12:08+00:00",
+  "county": "Dauphin",
+  "doc_id": "agenda_12082026-1525",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Lower Paxton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Workshop Meeting - Cancelled",
+  "url": "https://www.lowerpaxton-pa.gov/AgendaCenter/ViewFile/Agenda/_12082026-1525"
+ },
  "minutes_01052026-1344": {
   "board": "Board of Supervisors Agendas",
   "chars": 18712,
