@@ -209,6 +209,21 @@
   "title": "Dec 11, 2024",
   "url": "https://tulpytwp.org/wp-content/uploads/2025/01/12-11-24-BOS-Minutes.pdf"
  },
+ "minutes2f69678b3cc2": {
+  "board": "Planning Commission",
+  "chars": 8902,
+  "collected_at": "2026-12-05T00:12:36+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "Tulpehocken Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://tulpytwp.org/minutes/",
+  "title": "Oct 1, 2026",
+  "url": "https://tulpytwp.org/wp-content/uploads/2026/12/10-01-26-PC-Minutes.pdf"
+ },
  "minutes33ec4025f152": {
   "board": "Governing Body",
   "chars": 13217,
@@ -748,5 +763,20 @@
   "source_page": "https://tulpytwp.org/minutes/",
   "title": "Sep 16, 2026 Preliminary Budget Meeting",
   "url": "https://tulpytwp.org/wp-content/uploads/2026/10/09-16-26-Preliminary-2027-Budget-Mtg-Minutes.pdf"
+ },
+ "minutesf4bd09e3ff4b": {
+  "board": "Governing Body",
+  "chars": 14802,
+  "collected_at": "2026-12-05T00:13:06+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "Tulpehocken Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://tulpytwp.org/minutes/",
+  "title": "Oct 14, 2026",
+  "url": "https://tulpytwp.org/wp-content/uploads/2026/12/10-14-26-BOS-Minutes.pdf"
  }
 }

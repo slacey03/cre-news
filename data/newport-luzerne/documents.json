@@ -1,4 +1,19 @@
 {
+ "agenda64872366bc2e": {
+  "board": "Board of Commissioners",
+  "chars": 3066,
+  "collected_at": "2026-12-05T00:20:15+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Newport Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.newporttownship.org/agpage",
+  "title": "12/7/2026 Agenda",
+  "url": "https://www.newporttownship.org/_files/ugd/160730_3807758f931c4395add492c69a0d3760.pdf"
+ },
  "agenda90053b912f1b": {
   "board": "Planning Commission",
   "chars": 522,
