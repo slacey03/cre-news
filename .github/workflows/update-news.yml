@@ -48,6 +48,13 @@ jobs:
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
 
+      - name: Real article links (so clicks go to the publisher, not a Google redirect)
+        continue-on-error: true
+        timeout-minutes: 20
+        run: pip install -q googlenewsdecoder && python tools/news_links.py
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+
       - name: Commit date cache and place points (stories themselves stay out of the repo)
         run: |
           git config user.name "github-actions[bot]"
