@@ -87,12 +87,24 @@ def _count(url):
                         headers=UA, timeout=60).json()["count"]
 
 
+def _ordinal(m):
+    n = int(m.group(2))
+    suf = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return f"{m.group(1)}{n}{suf}"
+
+
+UNREAD = {}
+
+
 def _rows(county, muni, address, lat, lon, extra_nums=()):
     """county record -> address_points rows (one per house number the record carries)."""
+    # Berks writes numbered streets as '400 N 10 ST': read the street number as '10th'
+    address = re.sub(r"^(\d+[A-Za-z]?\s+(?:[NSEW]\s+)?)(\d{1,3})(?=\s+[A-Za-z])", _ordinal, address.strip())
     if lat is None or lon is None or not (39 < lat < 43 and -81 < lon < -74):
         return []
     parsed = addr.parse(address)
     if not parsed:
+        UNREAD[county] = UNREAD.get(county, 0) + 1
         return []
     rows = [(county, muni, p[0], p[1], p[2], p[3], lat, lon) for p in parsed]
     p0 = parsed[0]
@@ -146,13 +158,13 @@ def fetch_berks():
 FETCH = {"lehigh": (fetch_lehigh, LEHIGH), "northampton": (fetch_northampton, NORTHAMPTON), "berks": (fetch_berks, BERKS)}
 
 
-def refresh(conn, force=False):
+def refresh(conn, force=()):
     """Reload any county file older than a week. A failed or short download keeps the previous copy."""
     run_ddl(conn, SETUP)
     meta = dict(conn.execute("select county, loaded_at from address_points_meta").fetchall())
     now = datetime.now(timezone.utc)
     for county in COUNTIES:
-        if not force and meta.get(county) and now - meta[county] < REFRESH:
+        if county not in force and meta.get(county) and now - meta[county] < REFRESH:
             continue
         fn, url = FETCH[county]
         try:
@@ -171,7 +183,7 @@ def refresh(conn, force=False):
                             on conflict (county) do update set loaded_at = now(), n = excluded.n, source = excluded.source""",
                          (county, len(rows), url))
         conn.commit()
-        print(f"  {county} address points: {got} county records -> {len(rows)} address rows")
+        print(f"  {county} address points: {got} county records -> {len(rows)} address rows ({UNREAD.get(county, 0)} records unreadable)")
 
 
 def _dist_m(a, b):
@@ -196,11 +208,16 @@ def match(conn, items):
     out = {}
     for k, it in items.items():
         mid = muni_id(it["muni"])
+        listed = [c for c in COUNTIES if c in (it["county"] or "")]
+        if it["county"] and not listed:
+            continue                              # another county: not covered here
         home = it["county"] if it["county"] in COUNTIES else None
         if home and mid in munis[home]:
             scope = [(home, mid)]
         else:
-            scope = [(c, mid) for c in COUNTIES if mid in munis[c]]
+            scope = [(c, mid) for c in (listed or COUNTIES) if mid in munis[c]]
+            if not scope:                         # county on file is wrong (e.g. Palmer Township filed under Lehigh)
+                scope = [(c, mid) for c in COUNTIES if mid in munis[c]]
             if not scope and home and munis[home]:
                 scope = [(home, None)]            # a village/place name, not a municipality: the whole county
         if not scope:
@@ -223,7 +240,7 @@ def match(conn, items):
 if __name__ == "__main__":
     from db import connect
     c = connect()
-    refresh(c, force="--force" in sys.argv)
+    refresh(c, force=[a for a in sys.argv[1:] if a in COUNTIES])
     print(c.execute("select county, n, loaded_at from address_points_meta order by 1").fetchall())
     test = {"imperial": dict(parsed=addr.parse("7660 Imperial Way"), muni="Upper Macungie Township", county="lehigh")}
     print("7660 Imperial Way:", match(c, test))
