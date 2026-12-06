@@ -210,10 +210,12 @@ revoke all on public.news_teaser from anon, authenticated;
 grant select on public.news_teaser to anon, authenticated;
 
 -- Exact pins for stories tied to a tracked project with a matched address (news plan only).
-create or replace function public.news_pins() returns table (article_id text, lat double precision, lon double precision,
-                                                           project_id text, project_name text)
+drop function if exists public.news_pins();
+create function public.news_pins() returns table (article_id text, lat double precision, lon double precision,
+                                                 project_id text, project_name text, project_status text, last_seen text)
   language sql stable security definer set search_path = public as $$
-  select distinct on (substr(t ->> 'document_id', 6)) substr(t ->> 'document_id', 6), p.lat::double precision, p.lon::double precision, p.id::text, p.name
+  select distinct on (substr(t ->> 'document_id', 6)) substr(t ->> 'document_id', 6), p.lat::double precision, p.lon::double precision,
+         p.id::text, p.name, p.status, p.last_seen::text
     from pipeline p, jsonb_array_elements(p.timeline) t
    where public.has_news() and p.lat is not null and t ->> 'document_id' like 'news:%'
    order by substr(t ->> 'document_id', 6), p.mentions desc

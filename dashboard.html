@@ -403,12 +403,20 @@
     </div>
     <select class="sort-select" id="county"><option value="all">All Counties</option></select>
     <select class="sort-select" id="township"><option value="all">All Municipalities</option></select>
+    <select class="sort-select" id="range">
+      <option value="90">Activity: last 3 months</option>
+      <option value="180">Activity: last 6 months</option>
+      <option value="365" selected>Activity: last 12 months</option>
+      <option value="all">Activity: any time</option>
+    </select>
     <select class="sort-select" id="status">
       <option value="all">All statuses</option>
-      <option value="live">Active &amp; approved</option>
+      <option value="live" selected>Live: active, approved, under construction</option>
       <option value="dead">Dead or stalled (denied, withdrawn, stalled)</option>
       <option value="extension requested">Extension requested</option>
       <option value="approved">Approved</option>
+      <option value="under construction">Under construction</option>
+      <option value="completed">Completed / opened</option>
       <option value="denied">Denied</option>
       <option value="withdrawn">Withdrawn</option>
       <option value="stalled">Stalled 12+ months</option>
@@ -588,8 +596,10 @@ function matches(r) {
   if (town !== 'all' && r.municipality !== town) return false;
   if (document.getElementById('dep-only').checked && !isDep(r)) return false;
   const st = document.getElementById('status').value;
-  if (st === 'dead' ? !DEAD.includes(r.status) : st === 'live' ? !['active', 'approved', 'extension requested'].includes(r.status)
-      : st !== 'all' && r.status !== st) return false;
+  const rg = document.getElementById('range').value;   // default view: activity in the last 12 months
+  if (rg !== 'all' && (!r.last_seen || r.last_seen < daysAgo(+rg))) return false;
+  if (r.status !== undefined && (st === 'dead' ? !DEAD.includes(r.status) : st === 'live' ? !LIVE.includes(r.status)
+      : st !== 'all' && r.status !== st)) return false;
   if (unpinnedOnly && r.lat != null) return false;
   if (activeFilter !== 'all' && !GROUPS[activeFilter].includes(r.category)) return false;
   if (q) {
@@ -631,11 +641,16 @@ const isNew = r => r.first_seen && (Date.now() - new Date(r.first_seen + 'T12:00
 function isDep(r) { return (r.boards || []).includes('PA DEP'); }
 // Where a project stands (tools/link_projects.py status_of): decisions, plus 12+ months of silence in the town's own records
 const DEAD = ['denied', 'withdrawn', 'stalled'];
+const LIVE = ['active', 'approved', 'extension requested', 'under construction'];
+const FADED = DEAD.concat(['completed']);   // finished or dead: quieter pins
+const daysAgo = n => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
 function statusTag(r) {
   const s = r.status;
   if (!s || s === 'active') return '';
-  const cls = DEAD.includes(s) ? 'dead' : s === 'approved' ? 'ok' : s === 'extension requested' ? 'open' : '';
-  const label = s === 'stalled' ? 'Stalled 12+ mo' : s.charAt(0).toUpperCase() + s.slice(1);
+  const cls = DEAD.includes(s) ? 'dead' : (s === 'approved' || s === 'completed') ? 'ok' : (s === 'extension requested' || s === 'under construction') ? 'open' : '';
+  const quiet = s === 'approved' && r.last_seen && r.last_seen < daysAgo(365);
+  const label = s === 'stalled' ? 'Stalled 12+ mo' : s === 'completed' ? 'Completed / opened'
+    : quiet ? 'Approved · no recent activity' : s.charAt(0).toUpperCase() + s.slice(1);
   return `<span class="tag ${cls}">${esc(label)}</span>`;
 }
 // Projects we only know from local news (towns that block us, or before the agenda is posted)
@@ -821,7 +836,7 @@ document.getElementById('filter-group').addEventListener('click', e => {
   document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active'); activeFilter = b.dataset.filter; renderFeed();
 });
-['search', 'county', 'township', 'status', 'hide-minor', 'dep-only'].forEach(id =>
+['search', 'county', 'township', 'status', 'range', 'hide-minor', 'dep-only'].forEach(id =>
   document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => { if (id === 'county') fillTownships(); renderFeed(); }));
 
 // Breadcrumb: back to the whole list, or to this municipality's projects
@@ -900,7 +915,7 @@ function renderMap() {
   pinLayer.clearLayers(); markers = {};
   pinned.sort((a, b) => (a.id === activeId) - (b.id === activeId)).forEach(r => {
     const on = r.id === activeId;
-    const m = L.circleMarker([r.lat, r.lon], { radius: on ? 11 : 8, color: on ? '#FFD84D' : '#fff', weight: on ? 4 : 2.5, fillColor: MAP_COLORS[groupOf(r.category)], fillOpacity: 1 });
+    const m = L.circleMarker([r.lat, r.lon], { radius: on ? 11 : 8, color: on ? '#FFD84D' : '#fff', weight: on ? 4 : 2.5, fillColor: MAP_COLORS[groupOf(r.category)], fillOpacity: FADED.includes(r.status) && !on ? .35 : 1, opacity: FADED.includes(r.status) && !on ? .6 : 1 });
     m.bindPopup(`<div class="pp"><div class="pt">${esc(r.municipality)}</div><b>${esc(r.name)}</b><div class="pa">${esc(r.address || '')}</div>
       <div class="pc">${esc(r.category)} · ${esc(r.stage || '')}</div><a href="${esc(urlFor(r.id))}" onclick="return openFromMap('${r.id}')">View project →</a></div>`, { maxWidth: 260 });
     m.on('click', () => {
@@ -918,7 +933,7 @@ function renderMap() {
 // ---- Member tools: saved searches with email alerts, weekly digest preference ----
 const val = id => document.getElementById(id).value, chk = id => document.getElementById(id).checked;
 function currentFilters() {
-  return { q: val('search').trim(), county: val('county'), township: val('township'), status: val('status'),
+  return { q: val('search').trim(), county: val('county'), township: val('township'), status: val('status'), range: val('range'),
            group: activeFilter, hide_minor: chk('hide-minor'), dep_only: chk('dep-only') };
 }
 function applyFilters(f) {
@@ -926,6 +941,7 @@ function applyFilters(f) {
   document.getElementById('county').value = f.county || 'all'; fillTownships();
   document.getElementById('township').value = f.township || 'all';
   document.getElementById('status').value = f.status || 'all';
+  document.getElementById('range').value = f.range || 'all';
   document.getElementById('hide-minor').checked = f.hide_minor !== false;
   document.getElementById('dep-only').checked = !!f.dep_only;
   activeFilter = f.group || 'all';

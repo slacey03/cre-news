@@ -195,6 +195,10 @@ def status_of(stage, outcome, category, last_seen, today, direct=True):
         return "withdrawn"
     if stage == "decision denied" or re.match(r"\s*(denied|disapproved|rejected)", o):
         return "denied"
+    if stage == "opened":                 # from news: the business opened / the building is finished
+        return "completed"
+    if stage == "under construction":     # from news: shovels in the ground
+        return "under construction"
     if stage in ("plan approved", "decision granted", "recorded", "state permit issued") or \
             (stage in ("final plan", "ordinance/rezoning") and re.match(r"\s*(approved|adopted|enacted|granted)", o)):
         return "approved"
@@ -425,7 +429,7 @@ def statewide_key(text, county):
     return f"{slug(base)}-{slug(county)}", name
 
 
-NEWS_STAGE = {"under construction": "plan approved", "opened": "recorded"}
+NEWS_STAGE = {}   # news stages pass through as-is ("opened" -> completed, "under construction")
 
 
 def add_news_mentions(conn, rows, resolve):

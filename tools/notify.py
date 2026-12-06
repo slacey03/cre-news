@@ -52,6 +52,8 @@ def search_hit(hay, q):
 
 
 def matches(r, f):
+    rg = f.get("range", "all")
+    if rg not in (None, "", "all") and (not r["last_seen"] or r["last_seen"] < TODAY - timedelta(days=int(rg))): return False
     if f.get("county", "all") != "all" and r["county"] != f["county"]: return False
     if f.get("hide_minor", True) and r["category"] in ("residential minor", "property maintenance"): return False
     if f.get("township", "all") != "all" and r["municipality"] != f["township"]: return False
@@ -60,7 +62,7 @@ def matches(r, f):
     if st == "dead":
         if r["status"] not in DEAD: return False
     elif st == "live":
-        if r["status"] not in ("active", "approved", "extension requested"): return False
+        if r["status"] not in ("active", "approved", "extension requested", "under construction"): return False
     elif st != "all" and r["status"] != st: return False
     g = f.get("group", "all")
     if g != "all" and r["category"] not in GROUPS.get(g, []): return False
