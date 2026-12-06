@@ -564,6 +564,9 @@ async function loadData(session) {
     document.getElementById('county').innerHTML = '<option value="all">All Counties</option>' +
       counties.map(c => `<option value="${esc(c)}">${esc(c)} County</option>`).join('');
     fillTownships();
+    // Back / a reload keeps the filters you had (saved for this tab only)
+    let saved = null; try { saved = JSON.parse(sessionStorage.getItem('zt_filters') || 'null'); } catch (e) {}
+    if (saved && !new URLSearchParams(location.search).get('f')) applyFilters(saved);
   }
   document.getElementById('tools-bar').style.display = paid ? '' : 'none';
   if (!paid) document.getElementById('alerts-panel').style.display = 'none';
@@ -718,6 +721,7 @@ async function renderPulse() {
 }
 
 function renderFeed() {
+  if (member) { try { sessionStorage.setItem('zt_filters', JSON.stringify(currentFilters())); } catch (e) {} }
   const list = ROWS.filter(matches);
   const tc = document.getElementById('tb-count'); if (tc) tc.textContent = member ? `${num(list.length)} projects match` : '';
   renderMap();
@@ -833,6 +837,11 @@ window.addEventListener('popstate', e => {
   const p = st.p || new URLSearchParams(location.search).get('p');
   if (p && p !== activeId && ROWS.some(r => r.id === p)) { activeId = p; renderFeed(); renderDetail(); }
   showDetail(!!st.detail && isPhone());
+  if (!st.detail && mapReturn) {         // closing a project that was opened from a map pin
+    const r = mapReturn; mapReturn = null;
+    setMapView('map', true);
+    setTimeout(() => { if (map) { map.invalidateSize(); map.setView(r.c, r.z, { animate: false }); } window.scrollTo({ top: r.y }); }, 120);
+  }
 });
 
 document.getElementById('filter-group').addEventListener('click', e => {
@@ -881,18 +890,23 @@ function initMap() {
   pinLayer = L.layerGroup().addTo(map);
 }
 
-function setMapView(v) {
+function setMapView(v, keepView) {
   document.querySelectorAll('#map-seg button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
   document.body.classList.toggle('view-map', v === 'map');
   document.body.classList.toggle('list-only', v === 'list' && !isPhone());
-  setTimeout(() => { if (map) { map.invalidateSize(); fitKey = null; renderMap(); } }, 60);
+  try { sessionStorage.setItem('zt_view', v); } catch (e) {}
+  setTimeout(() => { if (map) { map.invalidateSize(); if (!keepView) fitKey = null; renderMap(); } }, 60);
 }
 document.getElementById('map-seg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setMapView(b.dataset.v); });
 document.getElementById('unpinned').addEventListener('click', () => { unpinnedOnly = !unpinnedOnly; renderFeed(); });
-setMapView(isPhone() ? 'list' : 'map');
+{ let v = null; try { v = sessionStorage.getItem('zt_view'); } catch (e) {} setMapView(v || (isPhone() ? 'list' : 'map')); }
 
+let mapReturn = null;
 function openFromMap(id) {               // the pin card's "View project" link
-  if (isPhone()) setMapView('list');
+  if (isPhone()) {
+    mapReturn = map ? { c: map.getCenter(), z: map.getZoom(), y: window.scrollY } : null;
+    setMapView('list', true);
+  }
   selectItem(id);
   return false;
 }
