@@ -26,5 +26,12 @@
 "found": 138,
 "new": 7,
 "error": null
+},
+{
+"run_at": "2026-12-06T18:54:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.lansdowneborough.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lansdowneborough.com', port=443) at 0x7bad6841e780>, 'Connection to www.lansdowneborough.com timed out. (connect timeout=60)'))"
 }
 ]
