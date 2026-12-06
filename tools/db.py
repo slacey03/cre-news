@@ -21,3 +21,17 @@ def connect():
         except psycopg.OperationalError as e:
             print(f"DB connect attempt {i+1} failed: {(str(e).replace(p, '***') if p else str(e))[:300]}")
     sys.exit(1)
+
+
+def run_ddl(conn, sql, tries=150, wait=15):
+    """Run table changes without stalling the site: wait at most 4s for a lock, then step aside and retry.
+    (A lock request that waits makes every dashboard read queue up behind it.)"""
+    import time, psycopg
+    for attempt in range(tries):
+        try:
+            conn.execute("set statement_timeout = '10min'"); conn.execute("set lock_timeout = '4s'")
+            conn.execute(sql); conn.commit()
+            conn.execute("set lock_timeout = 0"); conn.commit(); return
+        except (psycopg.errors.LockNotAvailable, psycopg.errors.DeadlockDetected):
+            conn.rollback(); print(f"  tables busy, retrying ({attempt + 1})"); time.sleep(wait)
+    raise SystemExit("tables stayed busy; try again later")

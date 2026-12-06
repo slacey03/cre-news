@@ -1,16 +1,38 @@
-import requests, json, sys, os
+import sys, collections, random
 sys.path.insert(0, "tools")
 from db import connect
-def stats(u, f):
-    r = requests.get(u + "/query", params={"f": "json", "where": "1=1", "outStatistics": json.dumps([{"statisticType": "count", "onStatisticField": "OBJECTID", "outStatisticFieldName": "n"}]), "groupByFieldsForStatistics": f}, timeout=120).json()
-    return sorted((tuple(x["attributes"].get(k) for k in f.split(",")), x["attributes"]["n"]) for x in r.get("features", [])) or r
-N = "https://gis.northamptoncounty.org/arcgisweb/rest/services/Assessment_Services/Land_Records_LGM/MapServer/6"
-print("NMUNI", stats(N, "Muni,Municipality"))
-m = requests.get(N, params={"f": "json"}, timeout=60).json(); print("NADV", m.get("advancedQueryCapabilities"))
-B = "https://services.pasda.psu.edu/server/rest/services/pasda/BerksCounty/MapServer/0"
-print("BMUNI", stats(B, "MUNI"))
-m = requests.get(B, params={"f": "json"}, timeout=60).json(); print("BADV", m.get("advancedQueryCapabilities"))
+import addr, county_points as cp
 c = connect()
-print("PMUNI", c.execute("""select m.county, m.key, m.name, count(p.id), count(p.address) from municipalities m left join pipeline p on p.municipality_key = m.key
-   where lower(m.county) similar to '%(lehigh|northampton|berks)%' group by 1,2,3 order by 1,2""").fetchall())
-print("PCOUNTS", c.execute("""select lower(m.county), count(p.id), count(p.address), count(p.lat) from pipeline p join municipalities m on m.key = p.municipality_key group by 1 order by 2 desc limit 12""").fetchall())
+cp.refresh(c)
+print("META", c.execute("select county, n, loaded_at from address_points_meta order by 1").fetchall())
+county_of = {k: (v or "").lower() for k, v in c.execute("select key, county from municipalities").fetchall()}
+rows = c.execute("select id, address, municipality, municipality_key, lat, lon, name from pipeline where address is not null").fetchall()
+items, info = {}, {}
+for pid, a, muni, mkey, lat, lon, name in rows:
+    parsed = addr.parse(a)
+    town = (addr.town_names(muni) or [""])[0]
+    if not parsed or not town: continue
+    items[pid] = dict(parsed=parsed, muni=muni or town, county=county_of.get(mkey, "").replace(" county", "").strip())
+    info[pid] = (a, muni, lat, lon, name)
+res = cp.match(c, items)
+print("STATUS", collections.Counter(r["status"] for r in res.values()))
+moved, dropped, added, same = [], [], [], 0
+for pid, r in res.items():
+    a, muni, lat, lon, name = info[pid]
+    if r["status"] == "county":
+        if lat is None: added.append(pid)
+        elif cp._dist_m((lat, lon), (r["lat"], r["lon"])) > 30: moved.append((cp._dist_m((lat, lon), (r["lat"], r["lon"])), pid))
+        else: same += 1
+    elif lat is not None: dropped.append(pid)
+print(f"SUMMARY checked={len(res)} same={same} moved={len(moved)} added={len(added)} dropped={len(dropped)}")
+moved.sort(reverse=True)
+print("MOVEDDIST", [round(d) for d, _ in moved[::max(1, len(moved)//20)]])
+for d, pid in moved[:8] + random.sample(moved, min(6, len(moved))):
+    a, muni, lat, lon, name = info[pid]; r = res[pid]
+    print(f"MOVED {round(d)}m | {a} | {muni} | census {lat:.5f},{lon:.5f} -> county {r['lat']:.5f},{r['lon']:.5f}")
+for pid in random.sample(dropped, min(15, len(dropped))):
+    a, muni, lat, lon, name = info[pid]; print(f"DROP {res[pid]['status']} | {a} | {muni}")
+for pid in random.sample(added, min(6, len(added))):
+    a, muni, *_ = info[pid]; print(f"ADD | {a} | {muni}")
+imp = [pid for pid, v in info.items() if "7660 imperial" in (v[0] or "").lower()]
+for pid in imp: print("IMPERIAL", info[pid], res.get(pid))
