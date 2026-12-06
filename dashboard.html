@@ -536,14 +536,18 @@ async function loadData(session) {
     const { data: t } = await sb.rpc('start_trial');
     trial = t || null;
     // The database returns at most 1,000 rows per request: page through until every project is loaded
-    const PAGE = 1000; let data = [], error = null;
-    for (let from = 0; ; from += PAGE) {
+    // Pages are fetched 6 at a time (not one after another), which matters most on phones.
+    const PAGE = 1000, WAVE = 6; let data = [], error = null;
+    const page = from => sb.from('pipeline').select(SLIM).order('last_seen', { ascending: false, nullsFirst: false })
+      .order('id', { ascending: true }).range(from, from + PAGE - 1);
+    for (let start = 0, done = false; !done && !error; start += PAGE * WAVE) {
       // the list needs everything but each project's meeting history; that loads when a project is opened
-      const res = await sb.from('pipeline').select(SLIM).order('last_seen', { ascending: false, nullsFirst: false })
-        .order('id', { ascending: true }).range(from, from + PAGE - 1);
-      if (res.error) { error = res.error; break; }
-      data = data.concat(res.data || []);
-      if (!res.data || res.data.length < PAGE) break;
+      const res = await Promise.all(Array.from({ length: WAVE }, (_, i) => page(start + i * PAGE)));
+      for (const r of res) {
+        if (r.error) { error = r.error; break; }
+        data = data.concat(r.data || []);
+        if (!r.data || r.data.length < PAGE) { done = true; break; }
+      }
     }
     if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = paid = true; }
     // a busy database is not a lost membership: try again a few times before showing the public view

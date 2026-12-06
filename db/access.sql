@@ -48,11 +48,12 @@ grant execute on function public.has_zoning() to anon, authenticated;
 grant execute on function public.has_news() to anon, authenticated;
 
 drop policy if exists members_read_pipeline on pipeline;
-create policy members_read_pipeline on pipeline for select to authenticated using (public.has_zoning());
+-- '(select ...)' makes Postgres check membership once per request instead of once per row (was ~4 s per 1,000 rows)
+create policy members_read_pipeline on pipeline for select to authenticated using ((select public.has_zoning()));
 drop policy if exists members_read_projects on projects;
-create policy members_read_projects on projects for select to authenticated using (public.has_zoning());
+create policy members_read_projects on projects for select to authenticated using ((select public.has_zoning()));
 drop policy if exists members_read_munis on municipalities;
-create policy members_read_munis on municipalities for select to authenticated using (public.has_zoning());
+create policy members_read_munis on municipalities for select to authenticated using ((select public.has_zoning()));
 
 -- Public teaser: latest notable projects, no address / parcel / owner / applicant / documents.
 create or replace view public.pipeline_teaser as
@@ -114,7 +115,7 @@ create table if not exists saved_searches (
 alter table saved_searches enable row level security;
 drop policy if exists own_searches on saved_searches;
 create policy own_searches on saved_searches for all to authenticated
-  using (user_id = auth.uid() and public.has_zoning()) with check (user_id = auth.uid() and public.has_zoning());
+  using (user_id = (select auth.uid()) and (select public.has_zoning())) with check (user_id = (select auth.uid()) and (select public.has_zoning()));
 grant select, insert, update, delete on saved_searches to authenticated;
 grant usage on sequence saved_searches_id_seq to authenticated;
 
@@ -128,7 +129,7 @@ create table if not exists email_prefs (
 alter table email_prefs enable row level security;
 drop policy if exists own_prefs on email_prefs;
 create policy own_prefs on email_prefs for all to authenticated
-  using (user_id = auth.uid()) with check (user_id = auth.uid());
+  using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 grant select, insert, update on email_prefs to authenticated;
 
 create or replace function public.unsubscribe(t uuid, what text) returns boolean
@@ -193,9 +194,9 @@ create table if not exists news_meta (key text primary key, value jsonb, updated
 alter table news_articles enable row level security;
 alter table news_meta enable row level security;
 drop policy if exists news_read on news_articles;
-create policy news_read on news_articles for select to authenticated using (public.has_news());
+create policy news_read on news_articles for select to authenticated using ((select public.has_news()));
 drop policy if exists news_meta_read on news_meta;
-create policy news_meta_read on news_meta for select to authenticated using (public.has_news());
+create policy news_meta_read on news_meta for select to authenticated using ((select public.has_news()));
 grant select on news_articles, news_meta to authenticated;
 
 -- What the public sees: the 10 newest headlines (title, outlet, date, link), nothing else.
@@ -222,7 +223,7 @@ create function public.news_pins() returns table (article_id text, lat double pr
            p.lon::double precision as lon, p.id::text as pid, p.name, p.status, p.last_seen::text as last_seen
       from pipeline p cross join jsonb_array_elements(p.timeline) t
       left join news_articles a on a.id = substr(t ->> 'document_id', 6)
-     where public.has_news() and t ->> 'document_id' like 'news:%'
+     where (select public.has_news()) and t ->> 'document_id' like 'news:%'
      order by substr(t ->> 'document_id', 6),
               (select count(*) from regexp_split_to_table(lower(p.name), '[^a-z0-9]+') w
                 where length(w) > 3 and position(w in lower(coalesce(a.data ->> 'title', ''))) > 0) desc,
