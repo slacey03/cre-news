@@ -651,6 +651,7 @@
   .leaflet-popup-content small { color: #646B74; }
   .nt-count { background: transparent; border: 0; box-shadow: none; color: #fff; font: 500 11px "DM Sans", sans-serif; padding: 0; }
   .nt-count::before { display: none; }
+  .nt-town { background: rgba(17,20,23,.72); color: #fff; font: 500 11px 'DM Sans', sans-serif; padding: 3px 8px; border-radius: 3px; white-space: nowrap; transform: translate(-50%, -50%); width: auto !important; height: auto !important; }
   @media (max-width: 700px) { #news-map { height: 300px; } }
 </style>
 </head>
@@ -740,7 +741,7 @@
   </div>
 
   <div class="news-map-wrap">
-    <div class="news-map-head"><span id="news-map-count">Stories by town</span><span><span style="color:#D85A30">●</span> exact project location &nbsp; <span style="color:#2d5a3d">●</span> town or county</span></div>
+    <div class="news-map-head"><span id="news-map-count">Stories by town</span><span><span style="color:#D85A30">●</span> exact project location &nbsp; <span style="color:#2d5a3d">○</span> somewhere in the town or county</span></div>
     <div id="news-map"></div>
   </div>
   <div class="articles" id="articles"></div>
@@ -953,12 +954,11 @@ function drawNewsMap() {
     if (fan && n > 1) {
       // spread the stories on rings around the town center, one pin each
       const c = newsMap.latLngToLayerPoint(g.pt);
-      L.circleMarker(g.pt, { radius: 4, color: '#ffffff', weight: 1, fillColor: '#ffffff', fillOpacity: .9 }).addTo(newsLayer);
+      L.marker(g.pt, { interactive: false, icon: L.divIcon({ className: 'nt-town', html: `${esc(g.place)} · ${n} stories, no exact spot`, iconSize: null }) }).addTo(newsLayer);
       items.forEach((a, i) => {
         const r = 16 + 13 * Math.sqrt(i), ang = i * 2.39996;   // sunflower spiral: evenly spaced, no overlaps
         const p = newsMap.layerPointToLatLng(L.point(c.x + r * Math.cos(ang), c.y + r * Math.sin(ang)));
-        L.polyline([g.pt, p], { color: '#ffffff', weight: 1, opacity: .6, interactive: false }).addTo(newsLayer);
-        L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .95 })
+        L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 2, fillColor: '#2d5a3d', fillOpacity: .25 })
           .bindPopup(`<h4>${esc(g.place)}</h4><a href="${esc(a.link)}" target="_blank" rel="noopener">${clean(a.title)}</a><small>${esc(a.outlet || a.source || '')}</small>`)
           .bindTooltip(clean(a.title), { direction: 'top' })
           .addTo(newsLayer);
