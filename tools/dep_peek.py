@@ -1,25 +1,10 @@
 import requests, json
-def j(u, **p):
-    try:
-        r = requests.get(u, params={"f": "json", **p}, timeout=60); return r.json()
-    except Exception as e:
-        return {"ERR": str(e)[:200]}
-# Lehigh county server catalog
-L = "https://gis.lehighcounty.org/arcgis/rest/services"
-root = j(L); print("LROOT", root.get("folders"), [s["name"] for s in root.get("services", [])])
-for f in root.get("folders", []):
-    s = j(f"{L}/{f}"); print("LFOLDER", f, [x["name"] + ":" + x["type"] for x in s.get("services", [])])
-# Lehigh geocoder full candidate
-g = j(L + "/EmergencyManagement/SSAP_Composite_Geocoder/GeocodeServer/findAddressCandidates",
-      SingleLine="7660 Imperial Way, Allentown, PA", outFields="*", maxLocations=3, outSR=4326)
-print("LGEO", json.dumps(g)[:1500])
-# Berks fields + sample
-B = "https://services.pasda.psu.edu/server/rest/services/pasda/BerksCounty/MapServer/0"
-m = j(B); print("BFIELDS", [f["name"] for f in m.get("fields", [])], m.get("maxRecordCount"))
-q = j(B + "/query", where="1=1", outFields="*", resultRecordCount=2, outSR=4326); print("BSAMPLE", json.dumps(q.get("features"))[:1200])
-print("BCOUNT", j(B + "/query", where="1=1", returnCountOnly="true"))
-# Northampton guesses
-for u in ["https://gis.norcopa.gov/arcgis/rest/services", "https://gis.northamptoncounty.org/arcgis/rest/services",
-          "https://maps.norcopa.gov/arcgis/rest/services", "https://gis.norcopa.gov/server/rest/services",
-          "https://ncgis.norcopa.gov/arcgis/rest/services"]:
-    r = j(u); print("NORCO", u, str(r)[:300])
+L = "https://gis.lehighcounty.org/arcgis/rest/services/EmergencyManagement/"
+def cand(svc, a):
+    r = requests.get(L + svc + "/GeocodeServer/findAddressCandidates", params={"f": "json", "SingleLine": a, "outFields": "Addr_type,AddNum,StName,StType,Nbrhd,Subregion,Score,Match_addr,Loc_name", "maxLocations": 3, "outSR": 4326}, timeout=60).json()
+    return [(c["score"], c["attributes"]["Addr_type"], c["attributes"]["Loc_name"], c["attributes"]["Match_addr"], c["attributes"].get("Nbrhd"), c["attributes"].get("Subregion"), round(c["location"]["y"], 6), round(c["location"]["x"], 6)) for c in r.get("candidates", [])]
+info = requests.get(L + "StateWideSSAPRCL_Locator/GeocodeServer", params={"f": "json"}, timeout=60).json()
+print("SWINFO", info.get("serviceDescription", "")[:300], [f["name"] for f in info.get("candidateFields", [])][:60])
+for a in ["669 Washington St, Easton, PA", "3700 Easton Ave, Bethlehem, PA", "2203 Lancaster Pike, Reading, PA", "7660 Imperial Way, Allentown, PA", "1 Fake Nowhere Rd, Easton, PA"]:
+    for svc in ["StateWideSSAPRCL_Locator", "SSAP_Composite_Geocoder"]:
+        print("CAND", svc[:9], a, "->", cand(svc, a))
