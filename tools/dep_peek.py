@@ -1,9 +1,6 @@
-import sys, json
+import sys
 sys.path.insert(0, "tools")
 from db import connect
 c = connect()
-for pid in ['5214c5b0a14e11bb', 'a1fa95c1258b1919', '3bfc59e195ca7077']:
-    r = c.execute("select name, applicant, use, size, parcel, timeline from pipeline where id=%s", (pid,)).fetchone()
-    print("P", pid, r[:5])
-    for t in r[5]:
-        print("   T", t.get("date"), t.get("board"), str(t.get("document_id"))[:30], (t.get("request") or "")[:220])
+for r in c.execute("""select id, name, address, status, lat, lon, first_seen, last_seen, mentions from pipeline
+                      where municipality_key='macungie' and (name ilike '%%lumber%%' or name ilike '%%young%%')""").fetchall(): print("P", r)
