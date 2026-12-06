@@ -97,6 +97,22 @@ def name_key(name):
     return k
 
 
+def _same_projects():
+    """registry/same_project.json -> {(municipality_key, name_key): (group number, name, address)}"""
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(__file__), "..", "registry", "same_project.json")))
+    except FileNotFoundError:
+        return {}
+    out = {}
+    for i, g in enumerate(d.get("groups", [])):
+        for n in g["names"]:
+            out[(g["municipality"], re.sub(r"[^a-z0-9]+", " ", n.lower()).strip())] = (i, g.get("name"), g.get("address"))
+    return out
+
+
+SAME = _same_projects()
+
+
 REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json", "pa.json")]
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
@@ -275,6 +291,10 @@ def build(rows):
             r["_brand"] = None
         elif nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
             keys.add(("name", nk))
+        same = SAME.get((m, re.sub(r"[^a-z0-9]+", " ", (r.get("name") or "").lower()).strip()))
+        if same:
+            keys.add(("same", str(same[0])))
+            r["_same"] = same
         r["_keys"] = keys
         uf.find(r["id"])
         for k in keys:
@@ -342,6 +362,10 @@ def build(rows):
             boards=sorted({r["board"] for r in g if r.get("board")}),
             first_seen=g[0].get("meeting_date"), last_seen=g[-1].get("meeting_date"), mentions=len(g),
             timeline=timeline)
+        same = next((r["_same"] for r in g if r.get("_same")), None)
+        if same:
+            rec["name"] = same[1] or rec["name"]
+            rec["address"] = same[2] or rec["address"]
         if rec["status"] == "stalled" and rec["category"] in ZONING_CATS:
             rec["status"] = "no recent update"
         pipeline.append(rec)
