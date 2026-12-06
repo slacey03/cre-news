@@ -32,7 +32,7 @@ jobs:
         run: python tools/link_projects.py
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
-      - name: Map pins (Census geocoder, exact address matches only)
+      - name: Map pins (county address records in Lehigh, Northampton, Berks; Census elsewhere; exact matches only)
         if: ${{ !cancelled() }}   # rebuild with whatever was saved, even if the AI step stopped
         run: pip install requests && python tools/geocode.py
         env:

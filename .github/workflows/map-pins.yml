@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/geocode.py"]
+    paths: ["tools/geocode.py", "tools/county_points.py"]
 jobs:
   pins:
     runs-on: ubuntu-latest
@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install "psycopg[binary]" requests
-      - name: Put map pins on projects (free Census geocoder)
+      - name: Put map pins on projects (county address records, Census fallback)
         run: python tools/geocode.py
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
