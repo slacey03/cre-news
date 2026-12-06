@@ -1177,9 +1177,10 @@ async function loadData() {
     if (!ok) return showTeaser(!!session);
     let rows = [];
     for (let from = 0; ; from += 1000) {
-      const r = await SB.from('news_articles').select('data').order('published_ts', { ascending: false, nullsFirst: false }).order('id').range(from, from + 999);
+      const r = await SB.from('news_articles').select('data,real_link').order('published_ts', { ascending: false, nullsFirst: false }).order('id').range(from, from + 999);
       if (r.error) throw r.error;
-      rows = rows.concat(r.data.map(x => x.data));
+      // link to the publisher's own page when we know it (Google's redirect links sometimes block people)
+      rows = rows.concat(r.data.map(x => x.real_link ? Object.assign({}, x.data, { link: x.real_link }) : x.data));
       if (r.data.length < 1000) break;
     }
     const meta = {}; ((await SB.from('news_meta').select('key,value')).data || []).forEach(m => meta[m.key] = m.value);
