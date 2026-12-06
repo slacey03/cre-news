@@ -26,5 +26,12 @@
 "found": 57,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-06T18:58:06+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.hermitage.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hermitage.net', port=443) at 0x70d4b0b91eb0>, 'Connection to www.hermitage.net timed out. (connect timeout=60)'))"
 }
 ]

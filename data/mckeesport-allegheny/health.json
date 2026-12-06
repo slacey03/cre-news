@@ -26,5 +26,12 @@
 "found": 37,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-06T18:54:06+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='mckeesport-pa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='mckeesport-pa.gov', port=443) at 0x70d4b3368d40>, 'Connection to mckeesport-pa.gov timed out. (connect timeout=60)'))"
 }
 ]

@@ -26,5 +26,12 @@
 "found": 66,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-06T19:02:07+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.eastbradford.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eastbradford.org', port=443) at 0x70d4b03de870>, 'Connection to www.eastbradford.org timed out. (connect timeout=60)'))"
 }
 ]

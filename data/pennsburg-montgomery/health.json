@@ -26,5 +26,12 @@
 "found": 0,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-06T19:02:28+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.pennsburg.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pennsburg.us', port=443) at 0x70d4b0b94830>, 'Connection to www.pennsburg.us timed out. (connect timeout=60)'))"
 }
 ]

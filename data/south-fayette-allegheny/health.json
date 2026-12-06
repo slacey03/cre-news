@@ -26,5 +26,12 @@
 "found": 54,
 "new": 3,
 "error": null
+},
+{
+"run_at": "2026-12-06T18:58:07+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='southfayettepa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='southfayettepa.com', port=443) at 0x70d4b0b932f0>, 'Connection to southfayettepa.com timed out. (connect timeout=60)'))"
 }
 ]
