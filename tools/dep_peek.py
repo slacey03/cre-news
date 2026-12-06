@@ -6,6 +6,6 @@ def cand(svc, a):
     except Exception: return ["HTTP", rr.status_code, rr.text[:120]]
     return [(c["score"], c["attributes"]["Addr_type"], c["attributes"]["Loc_name"], c["attributes"]["Match_addr"], c["attributes"].get("Nbrhd"), c["attributes"].get("Subregion"), round(c["location"]["y"], 6), round(c["location"]["x"], 6)) for c in r.get("candidates", [])]
 r0 = requests.get(L + "StateWideSSAPRCL_Locator/GeocodeServer", params={"f": "json"}, timeout=60); print("SWINFO", r0.status_code, r0.text[:300])
-for a in ["669 Washington St, Easton, PA", "3700 Easton Ave, Bethlehem, PA", "2203 Lancaster Pike, Reading, PA", "7660 Imperial Way, Allentown, PA", "1 Fake Nowhere Rd, Easton, PA"]:
-    for svc in ["SSAP_Composite_Geocoder", "Lehigh_Composite_Locator"]:
+for a in ["669 Washington St, Easton, PA", "669 Washington St, Easton, PA 18042", "3701 Corriere Rd, Easton, PA", "2203 Lancaster Pike, Reading, PA", "7660 Imperial Way, Allentown, PA", "1 Fake Nowhere Rd, Easton, PA"]:
+    for svc in ["StateWideSSAPRCL_Locator"]:
         print("CAND", svc[:9], a, "->", cand(svc, a))
