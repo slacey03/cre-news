@@ -1,7 +1,5 @@
-import requests, time, os, psycopg
-URL="https://jrlircehkzivwkcauzdt.supabase.co/rest/v1/"; K="sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX"
-for q in ["pipeline_stats?select=*", "news_teaser?select=title"]:
-    t=time.time(); r=requests.get(URL+q, headers={"apikey":K}); print("Q", q, r.status_code, round(time.time()-t,2), r.text[:500])
+import os, psycopg
 c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-print("ART", c.execute("select count(*) from news_articles").fetchone())
-print("PINS", c.execute("""select count(distinct substr(t->>'document_id',6)) from pipeline p, jsonb_array_elements(p.timeline) t where p.lat is not null and t->>'document_id' like 'news:%%'""").fetchone())
+print("ST", c.execute("select status, count(*) from pipeline group by 1 order by 2 desc").fetchall())
+for r in c.execute("select municipality, name, address, last_seen from pipeline where status='completed' order by last_seen desc limit 4"): print("DONE", r)
+print("PINCOLS", [d[0] for d in c.execute("select * from pg_proc where proname='news_pins'").description][:3], c.execute("select pg_get_function_result('public.news_pins'::regproc)").fetchone())
