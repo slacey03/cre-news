@@ -214,11 +214,20 @@ drop function if exists public.news_pins();
 create function public.news_pins() returns table (article_id text, lat double precision, lon double precision,
                                                  project_id text, project_name text, project_status text, last_seen text)
   language sql stable security definer set search_path = public as $$
-  select distinct on (substr(t ->> 'document_id', 6)) substr(t ->> 'document_id', 6), p.lat::double precision, p.lon::double precision,
-         p.id::text, p.name, p.status, p.last_seen::text
-    from pipeline p, jsonb_array_elements(p.timeline) t
-   where public.has_news() and p.lat is not null and t ->> 'document_id' like 'news:%'
-   order by substr(t ->> 'document_id', 6), p.mentions desc
+  -- One pin per story: the story's main project = the linked project whose name shares the most words with the
+  -- headline (a story can mention a second project in passing). Chosen before looking at pins, so a story whose main
+  -- project has no exact location never borrows a side project's pin.
+  select x.aid, x.lat, x.lon, x.pid, x.name, x.status, x.last_seen from (
+    select distinct on (substr(t ->> 'document_id', 6)) substr(t ->> 'document_id', 6) as aid, p.lat::double precision as lat,
+           p.lon::double precision as lon, p.id::text as pid, p.name, p.status, p.last_seen::text as last_seen
+      from pipeline p cross join jsonb_array_elements(p.timeline) t
+      left join news_articles a on a.id = substr(t ->> 'document_id', 6)
+     where public.has_news() and t ->> 'document_id' like 'news:%'
+     order by substr(t ->> 'document_id', 6),
+              (select count(*) from regexp_split_to_table(lower(p.name), '[^a-z0-9]+') w
+                where length(w) > 3 and position(w in lower(coalesce(a.title, ''))) > 0) desc,
+              p.mentions desc) x
+   where x.lat is not null
 $$;
 revoke all on function public.news_pins() from public;
 grant execute on function public.news_pins() to authenticated;
