@@ -267,10 +267,15 @@ def build(rows):
         keys |= {("parcel", k) for k in parcel_keys(r.get("parcel"))}
         keys |= {("addr", k) for k in addr_keys(r.get("address"), r.get("name"))}
         nk = name_key(r.get("name"))
-        if nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
+        r["_brand"] = brand_of(r.get("name"), r.get("applicant"))
+        # A news story about a chain (Sheetz, Wawa...) joins a project only by address: a town can have several of
+        # the same chain, and a story with no address must never borrow another store's location.
+        chain_news = str(r["id"]).startswith("news:") and r["_brand"]
+        if chain_news:
+            r["_brand"] = None
+        elif nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
             keys.add(("name", nk))
         r["_keys"] = keys
-        r["_brand"] = brand_of(r.get("name"), r.get("applicant"))
         uf.find(r["id"])
         for k in keys:
             owners[(m,) + k].append(r["id"])
