@@ -40,5 +40,12 @@
 "found": 24,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-06T18:55:05+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://astontownship.net/government/committees-boards-commissions/zoning-hearing-board/: HTTPSConnectionPool(host='astontownship.net', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='astontownship.net', port=443) at 0x72d2b1d4af60>, 'Conne"
 }
 ]
