@@ -62,10 +62,11 @@ with ranked as (
            (board ~* 'zoning|planning|notice|public')::int desc, (kind in ('minutes'))::int, meeting_date desc nulls last) rn
   from documents where coalesce(chars,0) between 300 and 400000 and body is not null)
 select d.* from documents d join ranked r using (id) where r.rn = 1 order by d.municipality_key limit %s"""
-PENDING_SQL = """select * from documents d where (extracted_at is null or coalesce(extract_version, 0) < """ + str(EXTRACT_VERSION) + """)
+# ids first (cheap), then the documents themselves in chunks: one big read of 1,000 full documents times out
+PENDING_IDS_SQL = """select id from documents where (extracted_at is null or coalesce(extract_version, 0) < """ + str(EXTRACT_VERSION) + """)
   and body is not null and coalesce(chars,0) >= 100
-  and not exists (select 1 from extract_batches b, jsonb_each_text(b.doc_ids) e where b.status = 'submitted' and e.value = d.id)
   order by meeting_date desc nulls last limit %s"""
+IN_BATCH_SQL = "select e.value from extract_batches b, jsonb_each_text(b.doc_ids) e where b.status = 'submitted'"
 
 
 SETUP_SQL = """
@@ -192,7 +193,12 @@ def run_batch(conn, client, limit):
     collect_batches(conn, client)
     model = pick_model(client)
     cur = conn.cursor(row_factory=dict_row)
-    docs = cur.execute(PENDING_SQL, (int(limit),)).fetchall()
+    busy = {r["value"] for r in cur.execute(IN_BATCH_SQL).fetchall()}
+    want = [r["id"] for r in cur.execute(PENDING_IDS_SQL, (int(limit) + len(busy),)).fetchall() if r["id"] not in busy][:int(limit)]
+    docs = []
+    for i in range(0, len(want), 100):
+        docs += cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()
+    conn.commit()
     if docs:
         ids = {f"d{i}": d["id"] for i, d in enumerate(docs)}
         reqs = [{"custom_id": cid, "params": request_for(d, model)} for cid, d in zip(ids, docs)]
