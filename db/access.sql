@@ -225,7 +225,7 @@ create function public.news_pins() returns table (article_id text, lat double pr
      where public.has_news() and t ->> 'document_id' like 'news:%'
      order by substr(t ->> 'document_id', 6),
               (select count(*) from regexp_split_to_table(lower(p.name), '[^a-z0-9]+') w
-                where length(w) > 3 and position(w in lower(coalesce(a.title, ''))) > 0) desc,
+                where length(w) > 3 and position(w in lower(coalesce(a.data ->> 'title', ''))) > 0) desc,
               p.mentions desc) x
    where x.lat is not null
 $$;
