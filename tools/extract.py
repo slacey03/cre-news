@@ -139,7 +139,13 @@ def pick_model(client):
 def run_standard(conn, client, mode, limit):
     model = pick_model(client)
     cur = conn.cursor(row_factory=dict_row)
-    docs = cur.execute(TRIAL_SQL if mode == "trial" else PENDING_SQL, (int(limit),)).fetchall()
+    if mode == "trial":
+        docs = cur.execute(TRIAL_SQL, (int(limit),)).fetchall()
+    else:
+        want = [r["id"] for r in cur.execute(PENDING_IDS_SQL, (int(limit),)).fetchall()]
+        docs = []
+        for i in range(0, len(want), 100):
+            docs += cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()
     print(f"{len(docs)} documents to extract ({mode}, {model})")
     tin = tout = nproj = 0
     for d in docs:
