@@ -138,5 +138,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.easton-pa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.easton-pa.com', port=443) at 0x70d4b3324bc0>, 'Connection to www.easton-pa.com timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-07T23:53:40+00:00",
+"status": "ok",
+"found": 129,
+"new": 3,
+"error": null
 }
 ]
