@@ -1243,5 +1243,20 @@
   "pages": 7,
   "title": "Meeting of the Town Council Minutes",
   "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Minutes/_10262026-566"
+ },
+ "minutes_11092026-570": {
+  "board": "Meeting of the Town Council",
+  "chars": 10823,
+  "collected_at": "2026-12-07T23:53:05+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11092026-570",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "McCandless Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Meeting of the Town Council Minutes",
+  "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Minutes/_11092026-570"
  }
 }

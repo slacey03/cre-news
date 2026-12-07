@@ -1289,6 +1289,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.leacocktwp.com/AgendaCenter/ViewFile/Minutes/_10192026-62"
  },
+ "minutes_11052026-65": {
+  "board": "Leacock Township Municipal Authority",
+  "chars": 2561,
+  "collected_at": "2026-12-07T23:53:22+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_11052026-65",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Leacock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Leacock Township Municipal Authority Minutes",
+  "url": "https://www.leacocktwp.com/AgendaCenter/ViewFile/Minutes/_11052026-65"
+ },
  "minutes_11162026-66": {
   "board": "Board of Supervisors",
   "chars": 5242,
