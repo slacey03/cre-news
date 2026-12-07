@@ -764,6 +764,21 @@
   "title": "Planning Commission Regular Meeting Agenda",
   "url": "https://www.twp.antrim.pa.us/AgendaCenter/ViewFile/Agenda/_12072026-127"
  },
+ "agenda_12082026-129": {
+  "board": "Board of Supervisors",
+  "chars": 1538,
+  "collected_at": "2026-12-07T23:53:02+00:00",
+  "county": "Franklin",
+  "doc_id": "agenda_12082026-129",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Antrim Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Regular Meeting Agenda",
+  "url": "https://www.twp.antrim.pa.us/AgendaCenter/ViewFile/Agenda/_12082026-129"
+ },
  "minutes_01052026-35": {
   "board": "Board of Supervisors",
   "chars": 15574,
