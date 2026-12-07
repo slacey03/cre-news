@@ -43,6 +43,9 @@ STAGE_RANK = {"sketch/concept": 1, "ordinance/rezoning": 1, "preliminary plan": 
               "withdrawn": 6, "recorded": 7}
 
 
+FUTURE_CAP = str(__import__("datetime").date.today() + __import__("datetime").timedelta(days=180))
+
+
 def norm_plan(s):
     s = re.sub(r"[^A-Z0-9]", "", (s or "").upper())
     return s if len(s) >= 3 and not s.isdigit() or len(s) >= 5 else None
@@ -94,9 +97,31 @@ def name_key(name):
     return k
 
 
-REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json")]
+def _same_projects():
+    """registry/same_project.json -> {(municipality_key, name_key): (group number, name, address)}"""
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(__file__), "..", "registry", "same_project.json")))
+    except FileNotFoundError:
+        return {}
+    out = {}
+    for i, g in enumerate(d.get("groups", [])):
+        for n in g["names"]:
+            out[(g["municipality"], re.sub(r"[^a-z0-9]+", " ", n.lower()).strip())] = (i, g.get("name"), g.get("address"))
+    return out
+
+
+SAME = _same_projects()
+
+
+REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json", "pa.json")]
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
+PA_COUNTIES = set("""adams allegheny armstrong beaver bedford berks blair bradford bucks butler cambria cameron carbon centre chester
+clarion clearfield clinton columbia crawford cumberland dauphin delaware elk erie fayette forest franklin fulton greene huntingdon
+indiana jefferson juniata lackawanna lancaster lawrence lebanon lehigh luzerne lycoming mckean mercer mifflin monroe montgomery
+montour northampton northumberland perry philadelphia pike potter schuylkill snyder somerset sullivan susquehanna tioga union
+venango warren washington wayne westmoreland wyoming york""".split())
+
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
                      "bcpc": ("berks",), "berks-county": ("berks",), "cumberland-county-reviews": ("cumberland",),
                      # county planning commissions statewide (key: <county>-county)
@@ -112,7 +137,11 @@ def load_registry():
     out = []
     for f in REGISTRIES:
         if os.path.exists(f):
-            out += json.load(open(f))
+            rows = json.load(open(f))
+            if f.endswith("pa.json"):   # statewide list: lower priority when a bare town name is ambiguous
+                for m in rows:
+                    m["_statewide"] = True
+            out += rows
     return out
 
 
@@ -133,7 +162,8 @@ def muni_resolver():
             return None
         t = text.lower()
         head = norm(re.split(r"[,(;]", text)[0])
-        cands = by.get(head) or [m for k, ms in by.items() for m in ms if k and re.search(rf"\b{re.escape(k)}\b", norm(text))]
+        exact = {id(m): m for m in (by.get(head) or []) + (bare.get(head) or [])}   # 'Hanover Township (Northampton)' too
+        cands = list(exact.values()) or [m for k, ms in by.items() for m in ms if k and re.search(rf"\b{re.escape(k)}\b", norm(text))]
         if counties:  # a county planning commission's report only covers its own county
             inc = lambda m: any(c in (m.get("county") or "").lower() for c in counties)
             cands = [m for m in cands if inc(m)]
@@ -149,6 +179,8 @@ def muni_resolver():
                 cands = [m for m in cands if m.get("type") == kind] or cands
             cty = [m for m in cands if (m.get("county") or "").lower() in t]
             cands = cty or cands
+            if not cty and not counties:   # no county to go on: keep to our core regions over same-named towns statewide
+                cands = [m for m in cands if not m.get("_statewide")] or cands
             # prefer the longest name match ('lower macungie' over 'macungie')
             cands.sort(key=lambda m: -len(norm(m["name"])))
         return cands[0]
@@ -185,6 +217,10 @@ def status_of(stage, outcome, category, last_seen, today, direct=True):
         return "withdrawn"
     if stage == "decision denied" or re.match(r"\s*(denied|disapproved|rejected)", o):
         return "denied"
+    if stage == "opened":                 # from news: the business opened / the building is finished
+        return "completed"
+    if stage == "under construction":     # from news: shovels in the ground
+        return "under construction"
     if stage in ("plan approved", "decision granted", "recorded", "state permit issued") or \
             (stage in ("final plan", "ordinance/rezoning") and re.match(r"\s*(approved|adopted|enacted|granted)", o)):
         return "approved"
@@ -253,10 +289,19 @@ def build(rows):
         keys |= {("parcel", k) for k in parcel_keys(r.get("parcel"))}
         keys |= {("addr", k) for k in addr_keys(r.get("address"), r.get("name"))}
         nk = name_key(r.get("name"))
-        if nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
-            keys.add(("name", nk))
-        r["_keys"] = keys
         r["_brand"] = brand_of(r.get("name"), r.get("applicant"))
+        # A news story about a chain (Sheetz, Wawa...) joins a project only by address: a town can have several of
+        # the same chain, and a story with no address must never borrow another store's location.
+        chain_news = str(r["id"]).startswith("news:") and r["_brand"]
+        if chain_news:
+            r["_brand"] = None
+        elif nk and (r.get("category") or "") not in ("zoning text or map amendment", "zoning text amendment") or (nk and r.get("plan_number")):
+            keys.add(("name", nk))
+        same = SAME.get((m, re.sub(r"[^a-z0-9]+", " ", (r.get("name") or "").lower()).strip()))
+        if same:
+            keys.add(("same", str(same[0])))
+            r["_same"] = same
+        r["_keys"] = keys
         uf.find(r["id"])
         for k in keys:
             owners[(m,) + k].append(r["id"])
@@ -277,12 +322,20 @@ def build(rows):
     for r in rows:
         groups[uf.find(r["id"])].append(r)
 
-    pipeline, mapping = [], {}
+    pipeline, mapping, used_ids = [], {}, set()
     for g in groups.values():
-        g.sort(key=lambda r: (r.get("meeting_date") or "", r["id"]))
+        for r in g:   # a date far in the future is a misread file name, never a real meeting
+            if r.get("meeting_date") and str(r["meeting_date"]) > FUTURE_CAP:
+                r["meeting_date"] = None
+        g.sort(key=lambda r: (str(r.get("meeting_date") or ""), str(r["id"])))
         m = g[0]["municipality_key"]
         anchor = sorted(f"{k[0]}:{k[1]}" for r in g for k in r["_keys"]) or [f"row:{g[0]['document_id']}:{g[0]['name']}"]
-        pid = hashlib.md5(f"{m}|{anchor[0]}".encode()).hexdigest()[:16]
+        # two groups can share their first key (same brand in one town, different addresses): use the next key that's free
+        for a in anchor + ["|".join(anchor) + "|" + str(g[0]["id"])]:
+            pid = hashlib.md5(f"{m}|{a}".encode()).hexdigest()[:16]
+            if pid not in used_ids:
+                break
+        used_ids.add(pid)
 
         def latest(field):
             for r in reversed(g):
@@ -315,6 +368,10 @@ def build(rows):
             boards=sorted({r["board"] for r in g if r.get("board")}),
             first_seen=g[0].get("meeting_date"), last_seen=g[-1].get("meeting_date"), mentions=len(g),
             timeline=timeline)
+        same = next((r["_same"] for r in g if r.get("_same")), None)
+        if same:
+            rec["name"] = same[1] or rec["name"]
+            rec["address"] = same[2] or rec["address"]
         if rec["status"] == "stalled" and rec["category"] in ZONING_CATS:
             rec["status"] = "no recent update"
         pipeline.append(rec)
@@ -334,6 +391,7 @@ alter table projects add column if not exists pipeline_id text;
 alter table pipeline add column if not exists news jsonb;
 alter table pipeline add column if not exists news_first date;
 alter table pipeline add column if not exists status text;
+alter table pipeline add column if not exists county text;
 create index if not exists pipeline_muni on pipeline (municipality_key, last_seen desc);
 create index if not exists pipeline_cat on pipeline (category, last_seen desc);
 """
@@ -406,6 +464,49 @@ def statewide_key(text, county):
     return f"{slug(base)}-{slug(county)}", name
 
 
+NEWS_STAGE = {}   # news stages pass through as-is ("opened" -> completed, "under construction")
+
+
+def add_news_mentions(conn, rows, resolve):
+    """Projects found by reading development news stories (tools/news_projects.py). Each joins a project already tracked
+    when its address or name matches in the same town, otherwise it starts one marked as coming from the news."""
+    try:
+        news = conn.execute("""select id, article_id, outlet, title, url, published::text, name, address, municipality, county,
+                                      developer, use, category, stage, acres, square_feet, units, summary from news_mentions""").fetchall()
+    except Exception:
+        conn.rollback(); return {}
+    extra, n = {}, 0
+    for (nid, aid, outlet, title, url, pub, name, addr, muni, county, dev, use, cat, stage, acres, sqft, units, summary) in news:
+        cty = re.sub(r"\s*county$", "", county or "", flags=re.I).strip()
+        if not muni or not name:
+            continue
+        if cty and cty.lower() not in PA_COUNTIES:
+            # Not a Pennsylvania county: an out-of-state story (Harrisburg, NC; New Castle County, DE) is left out.
+            # The one fix: a PA town given as the county ('Lower Nazareth', county 'Nazareth') -> that town's county.
+            place = resolve(cty)
+            if not place or re.sub(r"[^a-z]", "", cty.lower()) == re.sub(r"[^a-z]", "", muni.lower()) or (place.get("county") or "").lower() not in PA_COUNTIES:
+                continue
+            cty = place["county"]
+        m = resolve(muni, (cty.lower(),)) if cty else resolve(muni)
+        if m:
+            key, mname = m["key"], m["name"]
+        else:
+            key, mname = statewide_key(muni, cty)
+            if not key:
+                continue
+            extra[key] = {"name": mname, "county": cty}
+        size = ", ".join(x for x in [f"{int(units)} units" if units else "", f"{acres:g} acres" if acres else "",
+                                     f"{int(sqft):,} sq ft" if sqft else ""] if x) or None
+        rows.append(dict(id=f"news:{nid}", document_id=f"news:{aid}", municipality_key=key, municipality=mname, board=f"News: {outlet}",
+                         meeting_date=pub, plan_number=None, name=name, address=addr, parcel=None, owner=None, applicant=dev,
+                         request=summary or title, zoning=None, size=size, acres=acres, square_feet=sqft, use=use,
+                         category=cat, stage=NEWS_STAGE.get(stage, stage), outcome=None, kind="news", url=url, source_page=url,
+                         project_municipality=muni))
+        n += 1
+    print(f"news stories added as mentions: {n} ({len(extra)} towns outside the tracked regions)")
+    return extra
+
+
 def add_dep_filings(conn, rows, resolve):
     """Statewide DEP construction stormwater filings (tools/dep_permits.py) as project mentions: each joins a project already
     found in reviews/agendas when its permit number, name or address matches, otherwise it starts one. Towns outside the
@@ -447,11 +548,11 @@ def add_dep_filings(conn, rows, resolve):
 
 def main():
     sys.path.insert(0, os.path.dirname(__file__))
-    from db import connect
+    from db import connect, run_ddl
     from psycopg.rows import dict_row
     from psycopg.types.json import Jsonb
     conn = connect()
-    conn.execute(SQL_SETUP); conn.execute("alter table projects add column if not exists project_municipality text"); conn.commit()
+    run_ddl(conn, SQL_SETUP + "\nalter table projects add column if not exists project_municipality text;")
     rows = conn.cursor(row_factory=dict_row).execute("""
         select p.id, p.document_id, p.municipality_key, p.board, p.meeting_date::text as meeting_date, p.plan_number, p.name,
                p.address, p.parcel, p.owner, p.applicant, p.request, p.zoning, p.size, p.acres::float as acres,
@@ -473,6 +574,7 @@ def main():
                     r["municipality_key"], r["municipality"] = key, name
                     extra_munis[key] = {"name": name, "county": cties[0].title()}
     extra_munis.update(add_dep_filings(conn, rows, resolve))
+    extra_munis.update(add_news_mentions(conn, rows, resolve))
     pipeline, mapping = build(rows)
     if os.environ.get("LINK_DRY"):   # test mode: compare with what is saved now, change nothing
         before = conn.execute("select count(*) from pipeline").fetchone()[0]
@@ -493,18 +595,27 @@ def main():
             m = reg.get(k) or extra_munis.get(k) or {"name": k, "county": None}
             conn.execute("insert into municipalities (key, name, county) values (%s,%s,%s) on conflict do nothing",
                          (k, m["name"], m.get("county")))
+        county_of = {k: ((reg.get(k) or extra_munis.get(k) or {}).get("county") or "").title() or None
+                     for k in {p["municipality_key"] for p in pipeline}}
         conn.execute("delete from pipeline")
         with conn.cursor() as cur:
             cur.executemany("""insert into pipeline (id, municipality_key, municipality, name, address, parcel, plan_numbers, owner, applicant,
-                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first, status)
-                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    zoning, use, size, acres, square_feet, category, stage, outcome, request, boards, first_seen, last_seen, mentions, timeline, news, news_first, status, county)
+                    values (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
                 [(p["id"], p["municipality_key"], p["municipality"], p["name"], p["address"], p["parcel"], p["plan_numbers"],
                   p["owner"], p["applicant"], p["zoning"], p["use"], p["size"], p["acres"], p["square_feet"], p["category"],
                   p["stage"], p["outcome"], p["request"], p["boards"], p["first_seen"], p["last_seen"], p["mentions"],
-                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"]) for p in pipeline])
+                  Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"],
+                  county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
-                            [(v, k) for k, v in mapping.items() if not str(k).startswith("dep:")])
-    conn.execute(open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read()); conn.commit()
+                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:"))])
+    run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
+    conn.commit(); conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
+    try:
+        conn.execute("vacuum (analyze) pipeline")
+    except Exception as ex:
+        print("  vacuum skipped:", str(ex)[:80])
+    conn.autocommit = False
     print("access rules applied (public teaser + members-only pipeline); members on list:",
           conn.execute("select count(*) from members").fetchone()[0])
     report(rows, pipeline)

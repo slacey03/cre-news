@@ -12,5 +12,9 @@ rows = conn.execute("""select to_char(date_trunc('month', coalesce(finished_at, 
                        group by 1 order by 1""").fetchall()
 for m, n, cost, tin, tout, first in rows:
     print(f"EXTRACT {m} batches={n} cost={float(cost):.2f} in={tin} out={tout} first={first}")
+conn.execute("set statement_timeout = '5min'")
+size = conn.execute("""select pg_size_pretty(pg_database_size(current_database())), pg_database_size(current_database()),
+                              pg_size_pretty(pg_total_relation_size('documents'))""").fetchone()
+print(f"DATABASE size={size[0]} documents_table={size[2]} (Pro plan: 8 GB included)")
 docs = conn.execute("select count(*), count(extracted_at) from documents").fetchone()
 print(f"DOCUMENTS total={docs[0]} read={docs[1]}")

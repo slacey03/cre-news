@@ -62,10 +62,11 @@ with ranked as (
            (board ~* 'zoning|planning|notice|public')::int desc, (kind in ('minutes'))::int, meeting_date desc nulls last) rn
   from documents where coalesce(chars,0) between 300 and 400000 and body is not null)
 select d.* from documents d join ranked r using (id) where r.rn = 1 order by d.municipality_key limit %s"""
-PENDING_SQL = """select * from documents d where (extracted_at is null or coalesce(extract_version, 0) < """ + str(EXTRACT_VERSION) + """)
+# ids first (cheap), then the documents themselves in chunks: one big read of 1,000 full documents times out
+PENDING_IDS_SQL = """select id from documents where (extracted_at is null or coalesce(extract_version, 0) < """ + str(EXTRACT_VERSION) + """)
   and body is not null and coalesce(chars,0) >= 100
-  and not exists (select 1 from extract_batches b, jsonb_each_text(b.doc_ids) e where b.status = 'submitted' and e.value = d.id)
   order by meeting_date desc nulls last limit %s"""
+IN_BATCH_SQL = "select e.value from extract_batches b, jsonb_each_text(b.doc_ids) e where b.status = 'submitted'"
 
 
 SETUP_SQL = """
@@ -138,7 +139,13 @@ def pick_model(client):
 def run_standard(conn, client, mode, limit):
     model = pick_model(client)
     cur = conn.cursor(row_factory=dict_row)
-    docs = cur.execute(TRIAL_SQL if mode == "trial" else PENDING_SQL, (int(limit),)).fetchall()
+    if mode == "trial":
+        docs = cur.execute(TRIAL_SQL, (int(limit),)).fetchall()
+    else:
+        want = [r["id"] for r in cur.execute(PENDING_IDS_SQL, (int(limit),)).fetchall()]
+        docs = []
+        for i in range(0, len(want), 100):
+            docs += cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()
     print(f"{len(docs)} documents to extract ({mode}, {model})")
     tin = tout = nproj = 0
     for d in docs:
@@ -163,7 +170,10 @@ def collect_batches(conn, client):
             print(f"batch {b['id']}: {info.processing_status} ({c.succeeded} done, {c.processing} processing)")
             running += 1; continue
         ids = b["doc_ids"]  # custom_id -> document id
-        docs = {r["id"]: r for r in cur.execute("select * from documents where id = any(%s)", (list(ids.values()),)).fetchall()}
+        # read the saved documents 100 at a time (one big read can exceed the database's time limit under load)
+        docs, want = {}, list(ids.values())
+        for i in range(0, len(want), 100):
+            docs.update({r["id"]: r for r in cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()})
         tin = tout = nproj = ok = 0
         for res in client.messages.batches.results(b["id"]):
             d = docs.get(ids.get(res.custom_id))
@@ -181,6 +191,7 @@ def collect_batches(conn, client):
                         where id=%s""", (tin, tout, cost, b["id"])); conn.commit()
         print(f"\nBATCH {b['id']} DONE: {ok}/{len(ids)} documents, {nproj} project records, "
               f"{tin} in + {tout} out tokens = ${cost:.2f} (batch pricing)")
+    conn.commit()   # never sit "idle in transaction" while waiting: it blocks table changes elsewhere
     return running
 
 
@@ -188,7 +199,12 @@ def run_batch(conn, client, limit):
     collect_batches(conn, client)
     model = pick_model(client)
     cur = conn.cursor(row_factory=dict_row)
-    docs = cur.execute(PENDING_SQL, (int(limit),)).fetchall()
+    busy = {r["value"] for r in cur.execute(IN_BATCH_SQL).fetchall()}
+    want = [r["id"] for r in cur.execute(PENDING_IDS_SQL, (int(limit) + len(busy),)).fetchall() if r["id"] not in busy][:int(limit)]
+    docs = []
+    for i in range(0, len(want), 100):
+        docs += cur.execute("select * from documents where id = any(%s)", (want[i:i + 100],)).fetchall()
+    conn.commit()
     if docs:
         ids = {f"d{i}": d["id"] for i, d in enumerate(docs)}
         reqs = [{"custom_id": cid, "params": request_for(d, model)} for cid, d in zip(ids, docs)]
@@ -200,13 +216,21 @@ def run_batch(conn, client, limit):
         print("No pending documents to submit.")
     deadline = time.time() + int(os.environ.get("WAIT_MIN", "50")) * 60
     while collect_batches(conn, client) and time.time() < deadline:
+        conn.commit()
         time.sleep(60)
 
 
 def main(mode="trial", limit="20"):
     client = anthropic.Anthropic()
     conn = connect()
-    conn.execute(SETUP_SQL); conn.commit()
+    conn.execute("set statement_timeout = '15min'"); conn.commit()   # big reads of saved documents under load
+    # schema changes need a table lock; only run them when something is actually missing
+    have = conn.execute("""select count(*) from information_schema.columns where table_schema = 'public' and
+                           ((table_name = 'projects' and column_name in ('category', 'project_municipality', 'acres', 'square_feet'))
+                            or (table_name = 'documents' and column_name = 'extract_version'))""").fetchone()[0]
+    if have < 5 or not conn.execute("select to_regclass('public.extract_batches')").fetchone()[0]:
+        conn.execute(SETUP_SQL)
+    conn.commit()
     if mode == "redo-all":
         n = conn.execute("update documents set extracted_at = null, extract_version = null where extracted_at is not null").rowcount
         conn.commit(); print(f"{n} documents marked for re-extraction"); return

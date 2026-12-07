@@ -8,6 +8,11 @@ Townships are rarely mailing cities ("Lower Saucon" mail goes to Hellertown), so
 the municipality name is retried with that municipality's mailing cities. Every lookup is cached in geocode_cache
 (private table), so an address is only sent once; misses are retried after 30 days.
 
+In Lehigh, Northampton and Berks the county's own address records decide every pin (see county_points.py): the pin
+goes on the matching county address point / parcel, and an address with no exact county match gets no pin, even if the
+Census geocoder found one (Census places addresses by estimating along the street, which can land on the wrong lot).
+The Census geocoder is only used where no county address data is loaded.
+
 Runs after link_projects.py (which rebuilds the pipeline table each run).
 """
 import collections, csv, io, os, re, sys, time
@@ -18,6 +23,7 @@ import requests
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
 import addr
+import county_points
 
 URL = "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
 _PA = ("adams allegheny armstrong beaver bedford berks blair bradford bucks butler cambria cameron carbon centre chester clarion "
@@ -118,7 +124,7 @@ def main():
     now = datetime.now(timezone.utc)
 
     # one lookup per distinct (street, town); projects are matched back by key
-    want, project_keys = {}, collections.defaultdict(list)
+    want, project_keys, items = {}, collections.defaultdict(list), {}
     for pid, address, muni, mkey in rows:
         parsed = addr.parse(address)
         if not parsed:
@@ -129,6 +135,7 @@ def main():
             continue
         k = key_of(street, mkey or town)
         project_keys[k].append(pid)
+        items[k] = dict(parsed=parsed, muni=muni or town, county=county_of.get(mkey, "").replace(" county", "").strip())
         c = cache.get(k)
         if c and (c[1] == "pinned" or now - c[4] < RETRY_AFTER):
             continue
@@ -176,6 +183,24 @@ def main():
         print("new lookups:", dict(collections.Counter(r["status"] for r in result.values())))
 
     pins = {r[0]: (r[1], r[2]) for r in conn.execute("select addr_key, lat, lon from geocode_cache where status = 'pinned'").fetchall()}
+
+    # County address records override Census in the counties that publish them
+    county_points.refresh(conn)
+    county = county_points.match(conn, items)
+    moved = removed = added = 0
+    for k, r in county.items():
+        old = pins.get(k)
+        if r["status"] == "county":
+            if old is None:
+                added += 1
+            elif county_points._dist_m(old, (r["lat"], r["lon"])) > 30:
+                moved += 1
+            pins[k] = (r["lat"], r["lon"])
+        elif old is not None:
+            removed += 1
+            del pins[k]
+    print(f"county address data: {len(county)} addresses checked, " + ", ".join(f"{v} {s}" for s, v in collections.Counter(r['status'] for r in county.values()).items())
+          + f"; vs Census: {moved} moved >30 m, {added} newly pinned, {removed} Census pins dropped (no exact county match)")
     updates = [(pins[k][0], pins[k][1], pid) for k, pids in project_keys.items() if k in pins for pid in pids]
     with conn.transaction():
         conn.execute("update pipeline set lat = null, lon = null")

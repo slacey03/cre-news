@@ -1,0 +1,9 @@
+{
+  "_about": "Entries the linker must treat as ONE project (different write-ups of the same development). Matched by municipality key + project name (case and punctuation ignored). 'name' and 'address' set the merged project's display name and the address its map pin comes from.",
+  "groups": [
+    {"municipality": "macungie",
+     "names": ["Lumber Street Development", "Young Development (Lumber Street development)", "Lumber Street Residential Development"],
+     "name": "Lumber Street Development (49 apartments)", "address": "102 Lehigh Street, Macungie",
+     "why": "Young Development's 49-unit apartment plan on Lumber St: same applicant, waivers and Green Street paper-alley dispute in every record (checked 2026-12-06)"}
+  ]
+}

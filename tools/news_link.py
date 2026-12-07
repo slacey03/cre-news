@@ -37,17 +37,31 @@ NEWS_DOMAINS = {
     "wfmz.com": "WFMZ-TV 69 News", "readingeagle.com": "Reading Eagle", "berksweekly.com": "Berks Weekly", "lehighvalleypublicmedia.org": "Lehigh Valley Public Media", "lvb.com": "Lehigh Valley Business",
     "sauconsource.com": "Saucon Source", "patch.com": "Patch", "pennlive.com": "PennLive", "inquirer.com": "Philadelphia Inquirer",
     "readingeagle.com": "Reading Eagle", "poconorecord.com": "Pocono Record", "tapinto.net": "TAPinto", "69news.com": "WFMZ-TV 69 News",
-    "wlvr.org": "Lehigh Valley Public Media", "bizjournals.com": "Philadelphia Business Journal", "therecordherald.com": "The Record Herald",
+    "wlvr.org": "Lehigh Valley Public Media", "bizjournals.com": "Business Journal", "therecordherald.com": "The Record Herald",
     "pressenterpriseonline.com": "Press Enterprise", "thehomenewspa.com": "The Home News", "bethlehempress.com": "Bethlehem Press",
     "tnonline.com": "Times News", "pahomepage.com": "PA Home Page", "wnep.com": "WNEP", "lehighvalleystyle.com": "Lehigh Valley Style",
     "therealdeal.com": "The Real Deal", "rebusinessonline.com": "REBusiness", "connectcre.com": "Connect CRE",
     "lvpnews.com": "LVP News", "spotlightpa.org": "Spotlight PA", "whyy.org": "WHYY",
+    # statewide (Dec 2026)
+    "post-gazette.com": "Pittsburgh Post-Gazette", "triblive.com": "TribLive", "nextpittsburgh.com": "NEXTpittsburgh",
+    "wesa.fm": "WESA", "goerie.com": "Erie Times-News", "altoonamirror.com": "Altoona Mirror", "tribdem.com": "Tribune-Democrat",
+    "butlereagle.com": "Butler Eagle", "timesonline.com": "Beaver County Times", "observer-reporter.com": "Observer-Reporter",
+    "heraldstandard.com": "Herald-Standard", "indianagazette.com": "Indiana Gazette", "meadvilletribune.com": "Meadville Tribune",
+    "sharonherald.com": "Sharon Herald", "ncnewsonline.com": "New Castle News", "publicopiniononline.com": "Public Opinion",
+    "gettysburgtimes.com": "Gettysburg Times", "eveningsun.com": "Evening Sun", "centredaily.com": "Centre Daily Times",
+    "statecollege.com": "StateCollege.com", "sungazette.com": "Williamsport Sun-Gazette", "lockhaven.com": "Lock Haven Express",
+    "dailyitem.com": "The Daily Item", "lancasteronline.com": "LNP | LancasterOnline", "ydr.com": "York Daily Record",
+    "cumberlink.com": "The Sentinel", "cpbj.com": "Central Penn Business Journal", "timesleader.com": "Times Leader",
+    "citizensvoice.com": "Citizens' Voice", "thetimes-tribune.com": "Times-Tribune", "republicanherald.com": "Republican Herald",
+    "standardspeaker.com": "Standard-Speaker", "pottsmerc.com": "The Mercury", "dailylocal.com": "Daily Local News",
+    "timesherald.com": "Times Herald", "buckscountycouriertimes.com": "Bucks County Courier Times", "wgal.com": "WGAL",
+    "pghcitypaper.com": "Pittsburgh City Paper",
 }
+from pa_regions import COUNTY_REGION, REGION_OUTLETS
 
 SEARCH_PROMPT = ("Search the web for news articles that mention the exact street address \"{addr}\" in {town}, "
                  "Pennsylvania (development, construction, zoning, planning, a business opening or a sale at that "
-                 "address). Search news outlets such as lehighvalleynews.com, mcall.com, lehighvalleylive.com, wfmz.com, "
-                 "lehighvalleypublicmedia.org, lvb.com and sauconsource.com. Do not explain; just run the searches.")
+                 "address). Search local news outlets such as {outlets}. Do not explain; just run the searches.")
 VERIFY_TOOL = {"name": "verdict", "description": "Verdict on whether the article is about this project's property.",
                "input_schema": {"type": "object", "required": ["about_this_property"], "properties": {
                    "about_this_property": {"type": "boolean", "description": "True only if a main subject of the article is development, construction, zoning/planning approval, a sale, or a business opening AT this exact property. False if the address appears only as a meeting location, government office, polling place, contact/mailing address, event venue, in a list or roundup item unrelated to land use, or in passing."},
@@ -132,8 +146,8 @@ def article_text(html, url=""):
 
 def notable_projects(conn, only):
     rows = conn.cursor(row_factory=dict_row).execute(
-        "select id, municipality_key, municipality, name, address, category, first_seen, last_seen from pipeline "
-        "where address ~ '\\d' and category = any(%s) and municipality_key <> all(%s)",
+        "select id, municipality_key, municipality, county, name, address, category, first_seen, last_seen from pipeline "
+        "where address ~ '\\d' and category = any(%s) and municipality_key <> all(%s) and municipality_key not like '%%-county'",
         (list(NOTABLE), list(REGIONAL))).fetchall()
     if only:
         rows = [r for r in rows if r["id"] in only or r["municipality_key"] in only]
@@ -251,7 +265,8 @@ def main(limit=40, *only):
             try:
                 msg = client.messages.create(model=m, max_tokens=1500,
                                              tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}],
-                                             messages=[{"role": "user", "content": SEARCH_PROMPT.format(addr=street, town=town)}])
+                                             messages=[{"role": "user", "content": SEARCH_PROMPT.format(addr=street, town=town, outlets=", ".join(
+                                                 REGION_OUTLETS.get(COUNTY_REGION.get(((r.get("county") or "").split("/")[0].strip().title()).replace("Mckean", "McKean")), REGION_OUTLETS["Lehigh Valley"])))}])
                 model = m; break
             except anthropic.NotFoundError:
                 continue

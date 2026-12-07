@@ -20,50 +20,59 @@ SKIP = re.compile(r"\.(jpe?g|png|gif|zip|mp4|mp3)(\?|$)|mailto:|tel:|facebook|tw
 MAX_PAGES = 40
 
 
+def discover(r, log=print):
+    """Pages on one town's site that link to documents: [{url, docs: [[text, href], ...], years: [...]}]."""
+    starts = [u for u in (r["website"], r.get("documents_page"), r.get("planning_link"), r.get("zoning_link")) if u and u.startswith("http")]
+    host = urlparse(r["website"]).netloc.replace("www.", "")
+    found = []
+    try:
+        sess = PoliteSession(r["website"])
+    except Exception as e:
+        log(f"  ! cannot open: {e}"); return found
+    sess.delay = min(sess.delay, 5)
+    seen, queue, n = set(), deque((u, 0) for u in starts), 0
+    while queue and n < MAX_PAGES:
+        url, depth = queue.popleft()
+        url = url.split("#")[0]
+        if url in seen or host not in urlparse(url).netloc.replace("www.", ""):
+            continue
+        seen.add(url)
+        try:
+            resp = sess.get(url); n += 1
+        except Exception as e:
+            log(f"  ! {url}: {str(e)[:80]}"); continue
+        if "html" not in resp.headers.get("content-type", ""):
+            continue
+        soup = BeautifulSoup(resp.text, "html.parser")
+        title = (soup.title.get_text(" ", strip=True) if soup.title else "")[:120]
+        docs, pages = [], []
+        for a in soup.find_all("a", href=True):
+            href = urljoin(url, a["href"]); text = a.get_text(" ", strip=True)[:70]
+            if SKIP.search(href):
+                continue
+            if DOC.search(href):
+                docs.append((text, href))
+            elif depth < 2 and (PAGEY.search(text) or PAGEY.search(urlparse(href).path)):
+                pages.append(href)
+        for p in pages:
+            if p not in seen:
+                queue.append((p, depth + 1))
+        if docs:
+            years = sorted(set(re.findall(r"20(2[4-7])", " ".join(t + " " + unquote(h) for t, h in docs))))
+            log(f"  PAGE {url}  docs={len(docs)}  years={years}")
+            for t, h in docs[:12]:
+                log(f"      - {t!r} {h[:150]}")
+            found.append(dict(url=url, title=title, docs=[list(d) for d in docs[:200]], years=years))
+    log(f"  ({n} pages read)")
+    return found
+
+
 def main(region, keys):
     rows = {r["key"]: r for r in csv.DictReader(open(f"registry/out/{region}_registry.csv"))}
     for key in keys:
         r = rows[key]
-        starts = [u for u in (r["website"], r["documents_page"], r["planning_link"], r["zoning_link"]) if u and u.startswith("http")]
-        host = urlparse(r["website"]).netloc.replace("www.", "")
         print(f"\n######## {key} ({r['name']}) {r['website']}")
-        try:
-            sess = PoliteSession(r["website"])
-        except Exception as e:
-            print("  ! cannot open:", e); continue
-        sess.delay = min(sess.delay, 5)
-        seen, queue, n = set(), deque((u, 0) for u in starts), 0
-        while queue and n < MAX_PAGES:
-            url, depth = queue.popleft()
-            url = url.split("#")[0]
-            if url in seen or host not in urlparse(url).netloc.replace("www.", ""):
-                continue
-            seen.add(url)
-            try:
-                resp = sess.get(url); n += 1
-            except Exception as e:
-                print(f"  ! {url}: {str(e)[:80]}"); continue
-            if "html" not in resp.headers.get("content-type", ""):
-                continue
-            soup = BeautifulSoup(resp.text, "html.parser")
-            docs, pages = [], []
-            for a in soup.find_all("a", href=True):
-                href = urljoin(url, a["href"]); text = a.get_text(" ", strip=True)[:70]
-                if SKIP.search(href):
-                    continue
-                if DOC.search(href):
-                    docs.append((text, href))
-                elif depth < 2 and (PAGEY.search(text) or PAGEY.search(urlparse(href).path)):
-                    pages.append(href)
-            for p in pages:
-                if p not in seen:
-                    queue.append((p, depth + 1))
-            if docs:
-                years = re.findall(r"20(2[4-7])", " ".join(t + " " + unquote(h) for t, h in docs))
-                print(f"  PAGE {url}  docs={len(docs)}  years={sorted(set(years))}")
-                for t, h in docs[:12]:
-                    print(f"      - {t!r} {h[:150]}")
-        print(f"  ({n} pages read)")
+        discover(r)
 
 
 if __name__ == "__main__":
