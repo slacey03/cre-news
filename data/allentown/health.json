@@ -334,5 +334,12 @@
 "found": 69,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-07T23:56:04+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/allentownpa/events?%24filter=EventDate+ge+datetime%272026-05-31%27&%24orderby=EventDate+desc&%24top=1000"
 }
 ]
