@@ -283,7 +283,7 @@ const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb
 const $ = id => document.getElementById(id);
 const msg = $('msg'), go = $('go');
 const say = (el, text, ok, html) => { el.className = 'msg' + (ok ? ' ok' : ''); el[html ? 'innerHTML' : 'textContent'] = text; };
-const WAIT = 'Member logins aren\'t open yet. <a href="/waitlist">Join the waitlist</a> and we\'ll let you know as soon as they are.';
+const WAIT = 'No ZoningTrack account for that email yet. <a href="/signup">Start a free 3-day trial</a>. No card needed.';
 const recovering = /type=recovery/.test(location.hash + location.search);
 
 function showSetPassword() {

@@ -116,6 +116,12 @@ SAME = _same_projects()
 REGISTRIES = [os.path.join(os.path.dirname(__file__), "..", "registry", f) for f in ("lehigh_valley.json", "berks.json", "southeast.json", "pa.json")]
 REGISTRY = REGISTRIES[0]
 # regional bodies whose documents cover many towns -> the counties those towns can be in
+PA_COUNTIES = set("""adams allegheny armstrong beaver bedford berks blair bradford bucks butler cambria cameron carbon centre chester
+clarion clearfield clinton columbia crawford cumberland dauphin delaware elk erie fayette forest franklin fulton greene huntingdon
+indiana jefferson juniata lackawanna lancaster lawrence lebanon lehigh luzerne lycoming mckean mercer mifflin monroe montgomery
+montour northampton northumberland perry philadelphia pike potter schuylkill snyder somerset sullivan susquehanna tioga union
+venango warren washington wayne westmoreland wyoming york""".split())
+
 REGIONAL_COUNTIES = {"lvpc": ("lehigh", "northampton"), "lehigh-county": ("lehigh",), "northampton-county": ("northampton",),
                      "bcpc": ("berks",), "berks-county": ("berks",), "cumberland-county-reviews": ("cumberland",),
                      # county planning commissions statewide (key: <county>-county)
@@ -474,6 +480,13 @@ def add_news_mentions(conn, rows, resolve):
         cty = re.sub(r"\s*county$", "", county or "", flags=re.I).strip()
         if not muni or not name:
             continue
+        if cty and cty.lower() not in PA_COUNTIES:
+            # Not a Pennsylvania county: an out-of-state story (Harrisburg, NC; New Castle County, DE) is left out.
+            # The one fix: a PA town given as the county ('Lower Nazareth', county 'Nazareth') -> that town's county.
+            place = resolve(cty)
+            if not place or re.sub(r"[^a-z]", "", cty.lower()) == re.sub(r"[^a-z]", "", muni.lower()) or (place.get("county") or "").lower() not in PA_COUNTIES:
+                continue
+            cty = place["county"]
         m = resolve(muni, (cty.lower(),)) if cty else resolve(muni)
         if m:
             key, mname = m["key"], m["name"]
