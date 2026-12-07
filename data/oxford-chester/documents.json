@@ -1048,5 +1048,35 @@
   "pages": 4,
   "title": "Borough Council Minutes",
   "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_10192026-410"
+ },
+ "minutes_11022026-413": {
+  "board": "Borough Council",
+  "chars": 15470,
+  "collected_at": "2026-12-07T23:53:24+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11022026-413",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Minutes",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_11022026-413"
+ },
+ "minutes_11122026-415": {
+  "board": "Borough Council",
+  "chars": 8337,
+  "collected_at": "2026-12-07T23:53:13+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11122026-415",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Minutes",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_11122026-415"
  }
 }

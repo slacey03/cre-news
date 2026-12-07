@@ -853,5 +853,20 @@
   "pages": 2,
   "title": "12.2.2026 BOS WS Meeting Agenda",
   "url": "https://www.middlesextownship.org/AgendaCenter/ViewFile/Agenda/_12022026-513"
+ },
+ "agenda_12092026-515": {
+  "board": "Planning Commission Meeting Agenda",
+  "chars": 740,
+  "collected_at": "2026-12-07T23:53:11+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_12092026-515",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Middlesex Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "12.9.2026 PC Meeting Agenda",
+  "url": "https://www.middlesextownship.org/AgendaCenter/ViewFile/Agenda/_12092026-515"
  }
 }

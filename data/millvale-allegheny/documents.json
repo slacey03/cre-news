@@ -374,6 +374,21 @@
   "title": "Borough Workshop Agenda - Tuesday, December 1, 2026, 6:00 PM",
   "url": "https://www.millvalepa.com/AgendaCenter/ViewFile/Agenda/_12012026-52"
  },
+ "agenda_12082026-53": {
+  "board": "Borough Council",
+  "chars": 2853,
+  "collected_at": "2026-12-07T23:53:35+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12082026-53",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Millvale Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Council Voting Meeting Agenda - December 8, 2026 at 6:00pm",
+  "url": "https://www.millvalepa.com/AgendaCenter/ViewFile/Agenda/_12082026-53"
+ },
  "minutes_01052026-27": {
   "board": "Borough Council",
   "chars": 11794,
