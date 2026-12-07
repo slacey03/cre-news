@@ -2,5 +2,5 @@ import sys
 sys.path.insert(0, "tools")
 from db import connect
 c = connect()
-for r in c.execute("""select m.key, m.name, m.county, p.id, p.name, p.address from pipeline p join municipalities m on m.key=p.municipality_key
-                      where m.county in ('Cabarrus','New Castle','Nazareth','Wyoming','Jefferson')""").fetchall(): print("S", r)
+print("S", c.execute("""select m.county, p.name from pipeline p join municipalities m on m.key=p.municipality_key
+  where p.name in ('Development near Stallings Road','Project Washington') or p.name like 'Dave''s Hot Chicken%%'""").fetchall())
