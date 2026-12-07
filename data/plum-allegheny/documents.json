@@ -554,6 +554,21 @@
   "title": "Planning Commission Meeting Agenda",
   "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Agenda/_11162026-87"
  },
+ "agenda_12072026-88": {
+  "board": "Borough Council",
+  "chars": 840,
+  "collected_at": "2026-12-07T23:53:04+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12072026-88",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Plum Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Work Session Agenda",
+  "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Agenda/_12072026-88"
+ },
  "minutes_01052026-42": {
   "board": "Borough Council",
   "chars": 2426,

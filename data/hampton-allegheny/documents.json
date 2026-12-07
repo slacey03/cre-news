@@ -1393,5 +1393,35 @@
   "pages": 6,
   "title": "Township Council Minutes",
   "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_10142026-861"
+ },
+ "minutes_10282026-862": {
+  "board": "Township Council",
+  "chars": 19006,
+  "collected_at": "2026-12-07T23:53:24+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_10282026-862",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Township Council Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_10282026-862"
+ },
+ "minutes_11042026-864": {
+  "board": "Township Council",
+  "chars": 4751,
+  "collected_at": "2026-12-07T23:53:14+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11042026-864",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Township Council Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_11042026-864"
  }
 }

@@ -823,5 +823,20 @@
   "pages": 5,
   "title": "Planning Commission Minutes",
   "url": "https://www.northfayettepa.gov/AgendaCenter/ViewFile/Minutes/_10012026-1034"
+ },
+ "minutes_11052026-1035": {
+  "board": "Planning Commission",
+  "chars": 15160,
+  "collected_at": "2026-12-07T23:53:15+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11052026-1035",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "North Fayette Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.northfayettepa.gov/AgendaCenter/ViewFile/Minutes/_11052026-1035"
  }
 }

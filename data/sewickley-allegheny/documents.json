@@ -644,6 +644,21 @@
   "title": "Meeting agenda",
   "url": "https://www.sewickleyborough.org/AgendaCenter/ViewFile/Agenda/_12072026-728"
  },
+ "agenda_12082026-729": {
+  "board": "Borough Council",
+  "chars": 4023,
+  "collected_at": "2026-12-07T23:53:26+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12082026-729",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Sewickley Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "December Meeting",
+  "url": "https://www.sewickleyborough.org/AgendaCenter/ViewFile/Agenda/_12082026-729"
+ },
  "minutes_01052026-667": {
   "board": "Borough Council",
   "chars": 5609,
