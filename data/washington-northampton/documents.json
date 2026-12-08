@@ -35,6 +35,24 @@
   "text": "Board of Supervisors",
   "url": "https://washington-township.com/agendas/bosagenda.pdf"
  },
+ "agenda_governing-body_2026-12-09_edda1e173d": {
+  "board": "Governing Body",
+  "chars": 1737,
+  "collected_at": "2026-12-08T22:00:14+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 2,
+  "rolling": true,
+  "sha256": "edda1e173dc17e5c35769c75ecf36d781be2edc6b84f9cef47cf54a384118e34",
+  "source_page": "https://washington-township.com/",
+  "text": "Board of Supervisors",
+  "url": "https://washington-township.com/agendas/bosagenda.pdf"
+ },
  "agenda_planning-commission_2026-10-20_3604c2cf3d": {
   "board": "Planning Commission",
   "chars": 532,
@@ -304,5 +322,23 @@
   "source_page": "https://washington-township.com/minutes.html",
   "text": "October 7, 2026",
   "url": "https://washington-township.com/minutes/7oct26.pdf"
+ },
+ "minutes_governing-body_2026-10-14_323a98aa51": {
+  "board": "Governing Body",
+  "chars": 8782,
+  "collected_at": "2026-12-08T22:01:00+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 4,
+  "rolling": false,
+  "sha256": "323a98aa513ac41aa0cb9c155a3e66ad2272f770b7813a7f790893ffa6eb18b1",
+  "source_page": "https://washington-township.com/minutes.html",
+  "text": "October 14, 2026",
+  "url": "https://washington-township.com/minutes/14oct26.pdf"
  }
 }

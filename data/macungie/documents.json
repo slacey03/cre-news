@@ -1,4 +1,22 @@
 {
+ "agenda_governing-body_2026-10-26_de6d1f7e46": {
+  "board": "Governing Body",
+  "chars": 433,
+  "collected_at": "2026-12-08T21:59:36+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-10-26",
+  "municipality": "Macungie Borough",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "de6d1f7e462185bf3e09626a2f2799568be404c1cba1ad869d48efe85304f51d",
+  "source_page": "https://www.macungie.pa.us/council_minutes.html",
+  "text": "AGENDA",
+  "url": "https://www.macungie.pa.us/council/26oct26agenda.pdf"
+ },
  "minutes_governing-body_2026-01-05_ad1fc84e1c": {
   "board": "Governing Body",
   "chars": 7281,
