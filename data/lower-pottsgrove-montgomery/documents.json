@@ -524,6 +524,21 @@
   "title": "Agenda",
   "url": "https://www.lowerpottsgrove.org/Agenda/BOC/Agenda 11.19.26_261116_103305.pdf?t=202611161548400"
  },
+ "agenda845a01b7ce5b": {
+  "board": "Zoning Hearing Board",
+  "chars": 846,
+  "collected_at": "2026-12-08T22:05:06+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Lower Pottsgrove Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.lowerpottsgrove.org/government/boards___commissions/zoning_hearing_board.php",
+  "title": "Agenda",
+  "url": "https://www.lowerpottsgrove.org/Agenda/ZHB/Agenda ZHB 12.15.26.pdf?t=202612080901170"
+ },
  "agenda8482e39f44be": {
   "board": "Zoning Hearing Board",
   "chars": 489,
@@ -1438,6 +1453,21 @@
   "source_page": "https://www.lowerpottsgrove.org/government/boards___commissions/board_of_commissioners.php",
   "title": "Minutes",
   "url": "https://www.lowerpottsgrove.org/Agenda/BOC/Minutes 4.7.25_250506_090806.pdf?t=202506021216390"
+ },
+ "minutesd232e37944fe": {
+  "board": "Board of Commissioners",
+  "chars": 14197,
+  "collected_at": "2026-12-08T22:04:48+00:00",
+  "county": "Montgomery",
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "Lower Pottsgrove Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.lowerpottsgrove.org/government/boards___commissions/board_of_commissioners.php",
+  "title": "Minutes",
+  "url": "https://www.lowerpottsgrove.org/Agenda/BOC/11.19.26 Minutes_261208_100919.pdf?t=202612080859460"
  },
  "minutesd397faf4e9d0": {
   "board": "Board of Commissioners",

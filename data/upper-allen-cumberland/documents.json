@@ -2639,6 +2639,21 @@
   "title": "Minutes",
   "url": "https://www.uatwp.org/03-05-25 BOC Minutes.pdf?t=202504031545390"
  },
+ "minutes7cf2b5ddf614": {
+  "board": "Township Meetings",
+  "chars": 11608,
+  "collected_at": "2026-12-08T22:12:29+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-10-22",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.uatwp.org/government/agendas___minutes/sewer_advisory_board.php",
+  "title": "Minutes",
+  "url": "https://www.uatwp.org/SAB Meeting Minutes (10-22-26).pdf?t=202612081150090"
+ },
  "minutes80e29cf993a5": {
   "board": "Zoning Hearing Board",
   "chars": 13377,

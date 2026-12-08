@@ -329,6 +329,21 @@
   "title": "2025-08-11 Council Meeting Agenda",
   "url": "https://greencastlepa.gov/documents/1567/2025-08-11_Council_Meeting_Agenda.pdf"
  },
+ "agenda48926dd3e33f": {
+  "board": "Borough Council",
+  "chars": 22213,
+  "collected_at": "2026-12-08T22:03:59+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Mayor Reports",
+  "title": "2026-12-07 Borough Manager Report",
+  "url": "https://greencastlepa.gov/documents/1753/2026-12-07_Borough_Manager_Report.pdf"
+ },
  "agenda496dc1f60979": {
   "board": "Planning Commission",
   "chars": 940,
@@ -899,6 +914,21 @@
   "title": "2026-09-08 Mayor Report",
   "url": "https://greencastlepa.gov/documents/1714/2026-09-08_Mayor_Report.pdf"
  },
+ "agendac045d3eeb0f9": {
+  "board": "Borough Council",
+  "chars": 5158,
+  "collected_at": "2026-12-08T22:03:54+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Mayor Reports",
+  "title": "2026-12-07 Mayor Report",
+  "url": "https://greencastlepa.gov/documents/1751/2026-12-07_Mayor_Report.pdf"
+ },
  "agendac33e71a86a54": {
   "board": "Planning Commission",
   "chars": 5526,
@@ -1078,6 +1108,21 @@
   "source_page": "https://greencastlepa.gov/documents/?collection_list=Mayor Reports",
   "title": "2025-10-06 Mayor Report",
   "url": "https://greencastlepa.gov/documents/1589/2025-10-06_Mayor_Report.pdf"
+ },
+ "agendaf0187c49dab1": {
+  "board": "Planning Commission",
+  "chars": 4815,
+  "collected_at": "2026-12-08T22:03:43+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Other Committee/Commission Agendas and Minutes",
+  "title": "2026-12-07 Council Meeting Agenda",
+  "url": "https://greencastlepa.gov/documents/1754/2026-12-07_Council_Meeting_Agenda.pdf"
  },
  "agendaf09559bf3c95": {
   "board": "Borough Council",
@@ -1289,6 +1334,21 @@
   "title": "2025-05-25 Council Meeting Minutes",
   "url": "https://greencastlepa.gov/documents/1547/2025-05-25_Council_Meeting_Minutes.pdf"
  },
+ "minutes48926dd3e33f": {
+  "board": "Planning Commission",
+  "chars": 22213,
+  "collected_at": "2026-12-08T22:03:49+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Other Committee/Commission Agendas and Minutes",
+  "title": "2026-12-07 Borough Manager Report",
+  "url": "https://greencastlepa.gov/documents/1753/2026-12-07_Borough_Manager_Report.pdf"
+ },
  "minutes52e91ef03e16": {
   "board": "Borough Council",
   "chars": 15545,
@@ -1483,6 +1543,21 @@
   "source_page": "https://greencastlepa.gov/documents/?collection_list=Borough Council Minutes",
   "title": "2025-03-25 Council Town Hall Plaza Meeting Minutes",
   "url": "https://greencastlepa.gov/documents/1520/2025-03-25_Council_Town_Hall_Plaza_Meeting_Minutes.pdf"
+ },
+ "minutesbba7fe1bc238": {
+  "board": "Planning Commission",
+  "chars": 5964,
+  "collected_at": "2026-12-08T22:03:37+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Greencastle Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://greencastlepa.gov/documents/?collection_list=Other Committee/Commission Agendas and Minutes",
+  "title": "2026-11-02 Council Meeting Minutes",
+  "url": "https://greencastlepa.gov/documents/1755/2026-11-02_Council_Meeting_Minutes.pdf"
  },
  "minutescc6e55a727c5": {
   "board": "Borough Council",

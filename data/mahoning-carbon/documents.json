@@ -1,4 +1,19 @@
 {
+ "agenda88f892d13c36": {
+  "board": "Township Meetings",
+  "chars": 6430,
+  "collected_at": "2026-12-08T22:05:44+00:00",
+  "county": "Carbon",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Mahoning Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://mahoningtownshiponline.com/meetings",
+  "title": "Next Meeting's Agenda",
+  "url": "https://mahoningtownshiponline.com/wp-content/uploads/2026/12/december92026agenda.pdf"
+ },
  "agendadd23b0ca6c25": {
   "board": "Township Meetings",
   "chars": 3981,
