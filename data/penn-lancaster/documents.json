@@ -239,6 +239,21 @@
   "title": "View Agenda",
   "url": "https://penntwplanco.org/wp-content/uploads/2026/10/10-14-2026-ZHB-Agenda.pdf"
  },
+ "agendaf9ab2dcfbd61": {
+  "board": "Board of Supervisors",
+  "chars": 1955,
+  "collected_at": "2026-12-08T00:06:08+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwplanco.org/agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://penntwplanco.org/wp-content/uploads/2026/12/12.07.26-Agenda.docx"
+ },
  "agendafb95ce1924fb": {
   "board": "Board of Supervisors",
   "chars": 620,

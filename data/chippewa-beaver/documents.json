@@ -29,6 +29,21 @@
   "title": "View Agenda",
   "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/04142026_0651-AGENDA-APRIL-15-2026.pdf"
  },
+ "agenda20a7901ab1a9": {
+  "board": "Board of Supervisors",
+  "chars": 324,
+  "collected_at": "2026-12-07T23:55:10+00:00",
+  "county": "Beaver",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Chippewa Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://chippewa-twp.org/meeting-agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/12072026_0430-Planning-Commission-Meeting-December-8-2026.pdf"
+ },
  "agenda26ae0d515ee4": {
   "board": "Board of Supervisors",
   "chars": 754,
@@ -268,6 +283,21 @@
   "source_page": "https://chippewa-twp.org/meeting-agendas-minutes/",
   "title": "View Agenda",
   "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/02172026_0450-AGENDA-FEBRUARY-18-2026.pdf"
+ },
+ "agenda66b26cba3b43": {
+  "board": "Board of Supervisors",
+  "chars": 74,
+  "collected_at": "2026-12-07T23:55:21+00:00",
+  "county": "Beaver",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Chippewa Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://chippewa-twp.org/meeting-agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/12072026_0549-Planning-Commission-Zoomlink-for-December-8-2026.pdf"
  },
  "agenda70944614668a": {
   "board": "Board of Supervisors",

@@ -40,5 +40,12 @@
 "found": null,
 "new": null,
 "error": "https://www.stroudtownship.org/meeting-minutes/: Exceeded 30 redirects."
+},
+{
+"run_at": "2026-12-08T00:16:56+00:00",
+"status": "ok",
+"found": 302,
+"new": 0,
+"error": null
 }
 ]

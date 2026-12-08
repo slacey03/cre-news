@@ -134,6 +134,21 @@
   "title": "March 5, 2025 PC Agenda",
   "url": "https://buffalotownship.com/wp-content/uploads/2025/03/03.05.25-PC-Agenda.pdf"
  },
+ "agenda1a46b88f06ca": {
+  "board": "Planning Commission",
+  "chars": 3050,
+  "collected_at": "2026-12-08T00:01:36+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://buffalotownship.com/meeting-agendas/",
+  "title": "December 9, 2026 RMM Agenda",
+  "url": "https://buffalotownship.com/wp-content/uploads/2026/12/12.09.26-RMM-Agenda.pdf"
+ },
  "agenda27cd40ac87d6": {
   "board": "Planning Commission",
   "chars": 1015,
@@ -568,6 +583,21 @@
   "source_page": "https://buffalotownship.com/meeting-agendas/",
   "title": "October 14, 2026 RMM Agenda",
   "url": "https://buffalotownship.com/wp-content/uploads/2026/10/10.14.26-RMM-Agenda-1.pdf"
+ },
+ "agendaa0d4453fa632": {
+  "board": "Planning Commission",
+  "chars": 1021,
+  "collected_at": "2026-12-08T00:03:36+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://buffalotownship.com/meeting-agendas/",
+  "title": "December 9, 2026 Public Hearing Agenda",
+  "url": "https://buffalotownship.com/wp-content/uploads/2026/12/12.09.26-Agenda-Zoning-Ordinance-Amendment.pdf"
  },
  "agendaa37aebb16cfd": {
   "board": "Planning Commission",
@@ -1063,6 +1093,21 @@
   "source_page": "https://buffalotownship.com/2025-minutes/",
   "title": "August 6, 2025 PC Regular Meeting Minutes",
   "url": "https://buffalotownship.com/wp-content/uploads/2025/09/PC-RMM-Minutes-080625.pdf"
+ },
+ "minutes4efd3f432643": {
+  "board": "Planning Commission",
+  "chars": 1741,
+  "collected_at": "2026-12-07T23:59:36+00:00",
+  "county": "Butler",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://buffalotownship.com/minutes/",
+  "title": "November 4, 2026 PC Regular Meeting Minutes",
+  "url": "https://buffalotownship.com/wp-content/uploads/2026/12/PC-RMM-Minutes-110426.pdf"
  },
  "minutes4fa1254ce59a": {
   "board": "Planning Commission",
