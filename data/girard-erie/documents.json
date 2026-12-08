@@ -839,6 +839,21 @@
   "title": "August 25, 2026 Shatto & Dobson Conditional Use",
   "url": "https://www.girardtownship.com/wp-content/uploads/2026/08/08-25-26-CU-Shatto-Dobson.pdf"
  },
+ "agenda9bd73ffd9f48": {
+  "board": "Planning Commission",
+  "chars": 559,
+  "collected_at": "2026-12-07T23:58:00+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Girard Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.girardtownship.com/agendas/",
+  "title": "December 9, 2026",
+  "url": "https://www.girardtownship.com/wp-content/uploads/2026/12/GTWSA-Agenda-12-9-26.pdf"
+ },
  "agenda9be2f10f71ea": {
   "board": "Planning Commission",
   "chars": 1347,
@@ -1033,6 +1048,21 @@
   "source_page": "https://www.girardtownship.com/agendas/",
   "title": "June 10, 2026",
   "url": "https://www.girardtownship.com/wp-content/uploads/2026/06/June-10-2026-Agenda.pdf"
+ },
+ "agendad3186eb98899": {
+  "board": "Planning Commission",
+  "chars": 1681,
+  "collected_at": "2026-12-07T23:57:54+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Girard Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.girardtownship.com/agendas/",
+  "title": "December 8, 2026",
+  "url": "https://www.girardtownship.com/wp-content/uploads/2026/12/12-08-26.pdf"
  },
  "agendad7882ffc4245": {
   "board": "Planning Commission",

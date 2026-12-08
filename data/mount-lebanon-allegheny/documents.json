@@ -313,5 +313,20 @@
   "source_page": "https://mtlebanon.org/about/agendas-minutes/",
   "title": "View",
   "url": "https://mtlebanon.org/wp-content/uploads/2026/11/PRB-10212026M.pdf"
+ },
+ "minutesffb7d4e07f98": {
+  "board": "Planning Commission",
+  "chars": 40360,
+  "collected_at": "2026-12-07T23:58:46+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-08",
+  "municipality": "Mt. Lebanon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 29,
+  "source_page": "https://mtlebanon.org/about/agendas-minutes/",
+  "title": "View",
+  "url": "https://mtlebanon.org/wp-content/uploads/2026/12/CM-12082026A-r.pdf"
  }
 }
