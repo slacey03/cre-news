@@ -390,6 +390,23 @@
   "text": "Agenda",
   "url": "https://lowernazareth.com/Documents/Boards and Commissions/Board of Supervisors/Agenda and Minutes/2026/111126 BOS Agenda.pdf?t=202611101456030"
  },
+ "agenda_governing-body_2026-12-09_17ca103be3": {
+  "board": "Governing Body",
+  "chars": 2965,
+  "collected_at": "2026-12-08T21:58:43+00:00",
+  "context": "12/09/26 Regular Meeting Agenda",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 2,
+  "rolling": false,
+  "sha256": "17ca103be31f4ef71b328cb9e1758334bd0abd226242311ed77624d4c75e6ef5",
+  "source_page": "https://lowernazareth.com/boards_commissions/agendas___minutes.php",
+  "text": "Agenda",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Board of Supervisors/Agenda and Minutes/2026/120926 BOS Agenda.pdf?t=202612081441150"
+ },
  "agenda_planning-commission_2026-01-19_1c40139d03": {
   "board": "Planning Commission",
   "chars": 999,
