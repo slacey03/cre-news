@@ -1334,6 +1334,21 @@
   "title": "January",
   "url": "https://bridgevilleboro.com/wp-content/uploads/2025/02/January-2025-Minutes.pdf"
  },
+ "minutescd26d9ce3c4d": {
+  "board": "Planning Commission",
+  "chars": 3168,
+  "collected_at": "2026-12-08T21:59:59+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "Bridgeville Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://bridgevilleboro.com/planning-commission/",
+  "title": "October",
+  "url": "https://bridgevilleboro.com/wp-content/uploads/2026/12/Planning-Minutes-October2026.pdf"
+ },
  "minutesd0b42b121cc3": {
   "board": "Borough Council",
   "chars": 16914,

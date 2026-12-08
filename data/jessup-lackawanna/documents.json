@@ -1214,6 +1214,21 @@
   "title": "01.05.2026.pdf",
   "url": "https://www.jessupborough.com/app/download/769935987/01.05.2026.pdf"
  },
+ "minutes201bb79454a3": {
+  "board": "Borough Council",
+  "chars": 7754,
+  "collected_at": "2026-12-08T22:03:02+00:00",
+  "county": "Lackawanna",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Jessup Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.jessupborough.com/government/council/minutes/",
+  "title": "11.04.2026.pdf",
+  "url": "https://www.jessupborough.com/app/download/770066696/11.04.2026.pdf"
+ },
  "minutes33470a770b7f": {
   "board": "Borough Council",
   "chars": 8848,
@@ -1498,6 +1513,21 @@
   "source_page": "https://www.jessupborough.com/government/council/minutes/",
   "title": "02.04.2026.pdf",
   "url": "https://www.jessupborough.com/app/download/769949473/02.04.2026.pdf"
+ },
+ "minutesc971edce8c25": {
+  "board": "Borough Council",
+  "chars": 1414,
+  "collected_at": "2026-12-08T22:03:12+00:00",
+  "county": "Lackawanna",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Jessup Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.jessupborough.com/government/council/minutes/",
+  "title": "11.09.2026 Special Meeting.pdf",
+  "url": "https://www.jessupborough.com/app/download/770066698/11.09.2026+Special+Meeting.pdf"
  },
  "minutesd3284ca3bf6e": {
   "board": "Borough Council",

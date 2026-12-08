@@ -1349,6 +1349,21 @@
   "title": "05-01-2025 BOS Minutes",
   "url": "https://codorustownship.org/wp-content/uploads/2025/06/20250501-Minutes.pdf"
  },
+ "minutesc18a04606839": {
+  "board": "Board of Supervisors",
+  "chars": 3710,
+  "collected_at": "2026-12-08T22:01:29+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Codorus Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://codorustownship.org/meeting-minutes/",
+  "title": "11-5-2026 BOS Minutes",
+  "url": "https://codorustownship.org/wp-content/uploads/2026/12/November-BOS-Mins.docx"
+ },
  "minutesd72b15f9ce69": {
   "board": "Board of Supervisors",
   "chars": 5089,

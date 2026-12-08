@@ -974,6 +974,21 @@
   "title": "View Agenda",
   "url": "https://eastlampetertownship.org/wp-content/uploads/2026/09/9-23-2026-ELSA-Special-Meeting-Agenda.pdf"
  },
+ "agenda8d99d6b80729": {
+  "board": "Board of Supervisors",
+  "chars": 995,
+  "collected_at": "2026-12-08T22:02:23+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "East Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
+  "title": "View Agenda",
+  "url": "https://eastlampetertownship.org/wp-content/uploads/2026/12/12-9-2026-ELSA-Agenda.pdf"
+ },
  "agenda908b44a4440d": {
   "board": "Board of Supervisors",
   "chars": 1185,
@@ -1153,6 +1168,21 @@
   "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
   "title": "View Agenda",
   "url": "https://eastlampetertownship.org/wp-content/uploads/2026/10/BID-Agenda-October-13-2026-meeting.pdf"
+ },
+ "agendaa084680a0f60": {
+  "board": "Board of Supervisors",
+  "chars": 1092,
+  "collected_at": "2026-12-08T22:02:19+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-11-19",
+  "municipality": "East Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
+  "title": "View Agenda",
+  "url": "https://eastlampetertownship.org/wp-content/uploads/2026/12/ESC-agenda-11-19-26-1.pdf"
  },
  "agendaa3e7d3375ca1": {
   "board": "Board of Supervisors",
@@ -2728,6 +2758,21 @@
   "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
   "title": "View Minutes",
   "url": "https://eastlampetertownship.org/wp-content/uploads/2026/07/6.01.26-BOS-Minutes.pdf"
+ },
+ "minutes69a0e88a8836": {
+  "board": "Board of Supervisors",
+  "chars": 25907,
+  "collected_at": "2026-12-08T22:02:13+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-09-01",
+  "municipality": "East Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 18,
+  "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
+  "title": "View Minutes",
+  "url": "https://eastlampetertownship.org/wp-content/uploads/2026/12/ESC-Sept-2026-Minutes.pdf"
  },
  "minutes6aed1112d692": {
   "board": "Board of Supervisors",

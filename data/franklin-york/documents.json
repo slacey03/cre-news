@@ -644,6 +644,21 @@
   "title": "May 12, 2026, Planning Commission Meeting Agenda",
   "url": "https://franklintownship.org/wp-content/uploads/5.12.26-PC-Tentaive-Agenda.pdf"
  },
+ "agendaa9eab5c29c30": {
+  "board": "Board of Supervisors",
+  "chars": 2069,
+  "collected_at": "2026-12-08T22:02:26+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Franklin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://franklintownship.org/meeting-minutes-agendas/",
+  "title": "https://franklintownship.org/wp-content/uploads/12.9.26-BOS-Mtg-Tentative-Agenda-1-1.pdf",
+  "url": "https://franklintownship.org/wp-content/uploads/12.9.26-BOS-Mtg-Tentative-Agenda-1-1.pdf"
+ },
  "agendaaa0c18d92268": {
   "board": "Board of Supervisors",
   "chars": 564,
