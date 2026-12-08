@@ -40,5 +40,12 @@
 "found": 58,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-08T22:10:36+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.birminghamtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.birminghamtownship.org', port=443) at 0x7ec3c0431c70>, 'Connection to www.birminghamtownship.org timed out. (connect timeout=60)'))"
 }
 ]

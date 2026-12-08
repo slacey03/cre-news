@@ -254,6 +254,21 @@
   "title": "Borough Council Regular Meeting Agenda",
   "url": "https://www.boyertownborough.org/AgendaCenter/ViewFile/Agenda/_12072026-198"
  },
+ "agenda_12172026-199": {
+  "board": "Planning Commission",
+  "chars": 15113,
+  "collected_at": "2026-12-08T21:58:57+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12172026-199",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Boyertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Planning Commission Regular Meeting Agenda",
+  "url": "https://www.boyertownborough.org/AgendaCenter/ViewFile/Agenda/_12172026-199"
+ },
  "minutes_01052026-1": {
   "board": "Borough Council",
   "chars": 18373,
@@ -448,5 +463,35 @@
   "pages": 2,
   "title": "Planning Commission Minutes",
   "url": "https://www.boyertownborough.org/AgendaCenter/ViewFile/Minutes/_10222026-178"
+ },
+ "minutes_11022026-186": {
+  "board": "Borough Council",
+  "chars": 24932,
+  "collected_at": "2026-12-08T21:58:47+00:00",
+  "county": "Berks",
+  "doc_id": "minutes_11022026-186",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Boyertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "title": "Borough Council Minutes",
+  "url": "https://www.boyertownborough.org/AgendaCenter/ViewFile/Minutes/_11022026-186"
+ },
+ "minutes_11242026-190": {
+  "board": "Borough Council",
+  "chars": 3057,
+  "collected_at": "2026-12-08T21:58:37+00:00",
+  "county": "Berks",
+  "doc_id": "minutes_11242026-190",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Boyertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Minutes",
+  "url": "https://www.boyertownborough.org/AgendaCenter/ViewFile/Minutes/_11242026-190"
  }
 }
