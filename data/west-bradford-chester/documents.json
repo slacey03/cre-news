@@ -299,6 +299,21 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.westbradford.org/AgendaCenter/ViewFile/Agenda/_11172026-177"
  },
+ "agenda_12082026-179": {
+  "board": "Board of Supervisors",
+  "chars": 3103,
+  "collected_at": "2026-12-07T23:53:06+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12082026-179",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "West Bradford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board Of Supervisors Meeting Agenda",
+  "url": "https://www.westbradford.org/AgendaCenter/ViewFile/Agenda/_12082026-179"
+ },
  "minutes_01052026-152": {
   "board": "Board of Supervisors",
   "chars": 10329,
