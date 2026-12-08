@@ -1679,6 +1679,21 @@
   "title": "July 28, 2025",
   "url": "https://claytwp.com/wp-content/uploads/2025/10/July-28-2025.pdf"
  },
+ "minutes47bc49faa912": {
+  "board": "Board of Supervisors",
+  "chars": 5816,
+  "collected_at": "2026-12-07T23:56:01+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-10-27",
+  "municipality": "Clay Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://claytwp.com/meeting-minutes-board-of-supervisors/",
+  "title": "October 27, 2026",
+  "url": "https://claytwp.com/wp-content/uploads/2026/12/October-27-2026.pdf"
+ },
  "minutes4e5a73275948": {
   "board": "Planning Commission",
   "chars": 6433,
@@ -1918,6 +1933,21 @@
   "source_page": "https://claytwp.com/meeting-minutes-planning-commission/",
   "title": "June 23, 2025",
   "url": "https://claytwp.com/wp-content/uploads/2025/08/June-23-2025.pdf"
+ },
+ "minutes8d18803a77c7": {
+  "board": "Planning Commission",
+  "chars": 2928,
+  "collected_at": "2026-12-07T23:55:55+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-10-26",
+  "municipality": "Clay Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://claytwp.com/meeting-minutes-planning-commission/",
+  "title": "October 26, 2026",
+  "url": "https://claytwp.com/wp-content/uploads/2026/12/October-26-2026.pdf"
  },
  "minutes8ea200fe79bc": {
   "board": "Board of Supervisors",

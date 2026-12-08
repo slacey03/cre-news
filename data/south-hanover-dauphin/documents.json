@@ -494,6 +494,21 @@
   "title": "Agenda",
   "url": "https://www.southhanover.org/07-07-26 PC Agenda.pdf?t=202607021543210"
  },
+ "agenda56b4aa006f28": {
+  "board": "Board of Supervisors",
+  "chars": 1166,
+  "collected_at": "2026-12-08T00:14:30+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+  "title": "Agenda",
+  "url": "https://www.southhanover.org/BOS AGENDA 12-08-26.pdf?t=202612071414500"
+ },
  "agenda58d9ef992b62": {
   "board": "Board of Supervisors",
   "chars": 1282,
@@ -1783,6 +1798,21 @@
   "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
   "title": "Minutes",
   "url": "https://www.southhanover.org/Documents/Agenda & Minutes/Board of Supervisors/2025/1-14-25 BOS Meeting Minutes.pdf?t=202501301534220"
+ },
+ "minutes5f73e95c8e0b": {
+  "board": "Board of Supervisors",
+  "chars": 10564,
+  "collected_at": "2026-12-08T00:14:25+00:00",
+  "county": "Dauphin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+  "title": "Minutes",
+  "url": "https://www.southhanover.org/11-10-26 BOS Minutes - APPROVED.pdf?t=202612071458200"
  },
  "minutes630eeb904a57": {
   "board": "Board of Supervisors",

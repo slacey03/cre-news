@@ -47,5 +47,12 @@
 "found": 309,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-08T00:12:09+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.collegeville-pa.gov/meeting-dates-agendas-ctma-ctjpw/: HTTPSConnectionPool(host='www.collegeville-pa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.collegeville-pa.gov', port=443) at 0x779999e93e00>, 'Connection to ww"
 }
 ]

@@ -29,6 +29,21 @@
   "title": "March 2025 Meeting Agenda",
   "url": "https://germantownship.org/wp-content/uploads/2026/05/march-2025.pdf"
  },
+ "agenda0e04140cca9d": {
+  "board": "Township Meetings",
+  "chars": 430,
+  "collected_at": "2026-12-08T00:07:40+00:00",
+  "county": "Fayette",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "German Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://germantownship.org/agendas/",
+  "title": "December 2026 Agenda",
+  "url": "https://germantownship.org/wp-content/uploads/2026/12/Agenda-26-12.pdf"
+ },
  "agenda15fc1185d21a": {
   "board": "Township Meetings",
   "chars": 909,
@@ -313,6 +328,21 @@
   "source_page": "https://germantownship.org/agendas/",
   "title": "September 2026",
   "url": "https://germantownship.org/wp-content/uploads/2026/09/0305_260908092541_001.pdf"
+ },
+ "agenda6762751e1cdf": {
+  "board": "Township Meetings",
+  "chars": 840,
+  "collected_at": "2026-12-08T00:07:35+00:00",
+  "county": "Fayette",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "German Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://germantownship.org/agendas/",
+  "title": "December 2026",
+  "url": "https://germantownship.org/wp-content/uploads/2026/12/0330_261207134054_001.pdf"
  },
  "agenda67945eaefb87": {
   "board": "Township Meetings",

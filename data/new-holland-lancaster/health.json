@@ -47,5 +47,12 @@
 "found": 62,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-08T00:17:02+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newhollandborough.org/meetings/minutesagendas/: HTTPSConnectionPool(host='newhollandborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='newhollandborough.org', port=443) at 0x779998878350>, 'Connection to newhollandborough"
 }
 ]

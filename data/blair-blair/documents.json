@@ -344,6 +344,21 @@
   "title": "2026 09 15 BTPC Agenda",
   "url": "https://blairtownship-pa.org/wp-content/uploads/bsk-pdf-manager/2026/09/2026-09-15-BTPC-Agenda-1.pdf"
  },
+ "agenda80ae8e5f74d1": {
+  "board": "Planning Commission",
+  "chars": 7513,
+  "collected_at": "2026-12-07T23:54:22+00:00",
+  "county": "Blair",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Blair Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://blairtownship-pa.org/planning-commission-agendas-minutes/",
+  "title": "2026 12 08 Supervisors Agenda",
+  "url": "https://blairtownship-pa.org/wp-content/uploads/bsk-pdf-manager/2026/12/2026-12-08-Supervisors-Agenda.pdf"
+ },
  "agenda958a320b27a8": {
   "board": "Planning Commission",
   "chars": 1245,
@@ -463,6 +478,21 @@
   "source_page": "https://blairtownship-pa.org/planning-commission-agendas-minutes/",
   "title": "2025 11 03 BTPC Agenda",
   "url": "https://blairtownship-pa.org/wp-content/uploads/bsk-pdf-manager/2025/11/2025-11-03-BTPC-Agenda.pdf"
+ },
+ "agendabe033317529a": {
+  "board": "Planning Commission",
+  "chars": 911,
+  "collected_at": "2026-12-07T23:54:17+00:00",
+  "county": "Blair",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "Blair Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://blairtownship-pa.org/planning-commission-agendas-minutes/",
+  "title": "2026 12 07 BTPC Agenda",
+  "url": "https://blairtownship-pa.org/wp-content/uploads/bsk-pdf-manager/2026/12/2026-12-07-BTPC-Agenda.pdf"
  },
  "agendac0533a1bcdee": {
   "board": "Planning Commission",
