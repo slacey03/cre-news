@@ -644,6 +644,21 @@
   "title": "Historical Commission Agenda",
   "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_12012026-532"
  },
+ "agenda_12092026-534": {
+  "board": "Planning Commission",
+  "chars": 9007,
+  "collected_at": "2026-12-08T21:58:37+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12092026-534",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Planning Commission Meeting Packet",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_12092026-534"
+ },
  "minutes_01052026-445": {
   "board": "Board of Supervisors",
   "chars": 13296,

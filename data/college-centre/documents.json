@@ -1334,6 +1334,36 @@
   "title": "Planning Commission Minutes",
   "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_10062026-667"
  },
+ "minutes_10152026-670": {
+  "board": "College Township Council Meeting Agendas & Minutes",
+  "chars": 20044,
+  "collected_at": "2026-12-08T21:59:37+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_10152026-670",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "College Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 9,
+  "title": "College Township Council Meeting Agendas & Minutes Minutes",
+  "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_10152026-670"
+ },
+ "minutes_10222026-672": {
+  "board": "College Township Council Meeting Agendas & Minutes",
+  "chars": 16311,
+  "collected_at": "2026-12-08T21:58:58+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_10222026-672",
+  "kind": "minutes",
+  "meeting_date": "2026-10-22",
+  "municipality": "College Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 8,
+  "title": "College Township Council Meeting Agendas & Minutes Minutes",
+  "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_10222026-672"
+ },
  "minutes_10262026-677": {
   "board": "College Township Council Meeting Agendas & Minutes",
   "chars": 1534,
@@ -1348,5 +1378,35 @@
   "pages": 1,
   "title": "College Township Council Meeting Agendas & Minutes Minutes",
   "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_10262026-677"
+ },
+ "minutes_11052026-675": {
+  "board": "College Township Council Meeting Agendas & Minutes",
+  "chars": 15442,
+  "collected_at": "2026-12-08T21:58:38+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_11052026-675",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "College Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "College Township Council Meeting Agendas & Minutes Minutes",
+  "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_11052026-675"
+ },
+ "minutes_11172026-678": {
+  "board": "Planning Commission",
+  "chars": 6525,
+  "collected_at": "2026-12-08T21:59:56+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_11172026-678",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "College Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Minutes/_11172026-678"
  }
 }
