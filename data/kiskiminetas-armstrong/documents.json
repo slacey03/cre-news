@@ -119,6 +119,21 @@
   "title": "July 2026 Financial Reports",
   "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/07/July-2026-Treasures-Reports.pdf"
  },
+ "agenda4cc3dfc1fc7d": {
+  "board": "Zoning Hearing Board",
+  "chars": 1038,
+  "collected_at": "2026-12-08T22:06:20+00:00",
+  "county": "Armstrong",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Kiskiminetas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2026/",
+  "title": "December Regular Meeting Agenda 12/09/26",
+  "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/12/12.09.2026-Regular-Meeting-Agenda.pdf"
+ },
  "agenda66ecb551a0d4": {
   "board": "Zoning Hearing Board",
   "chars": 845,
@@ -418,6 +433,21 @@
   "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2026/",
   "title": "February 2026 Financial Reports",
   "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/04/Kiski-Treasurers-Rpt-March.pdf"
+ },
+ "agendade04b0e3bc75": {
+  "board": "Zoning Hearing Board",
+  "chars": 43052,
+  "collected_at": "2026-12-08T22:06:14+00:00",
+  "county": "Armstrong",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Kiskiminetas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 19,
+  "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2026/",
+  "title": "December 2026 Financial Reports",
+  "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/12/December-Financial-Reports.pdf"
  },
  "agendaf210e1af4a2e": {
   "board": "Township Meetings",

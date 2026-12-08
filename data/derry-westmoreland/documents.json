@@ -59,6 +59,21 @@
   "title": "View",
   "url": "https://www.derrytownship.com/pdf/October_7_2025.pdf"
  },
+ "minutes27d70247d975": {
+  "board": "Township Meetings",
+  "chars": 1059,
+  "collected_at": "2026-12-08T22:00:20+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-25",
+  "municipality": "Derry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.derrytownship.com/meetingminutes.php",
+  "title": "View",
+  "url": "https://www.derrytownship.com/pdf/November_25_2026.pdf"
+ },
  "minutes2a6ea2dd6809": {
   "board": "Township Meetings",
   "chars": 4056,

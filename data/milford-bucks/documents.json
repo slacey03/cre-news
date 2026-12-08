@@ -854,6 +854,21 @@
   "title": "Minutes",
   "url": "https://milfordtownship.org/wp-content/uploads/2026/09/PC07292026Minutes.pdf"
  },
+ "minutes28a35ad4eaab": {
+  "board": "Board of Supervisors",
+  "chars": 17468,
+  "collected_at": "2026-12-08T22:07:51+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Milford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://milfordtownship.org/board-of-supervisors-minutes/",
+  "title": "Board of Supervisors Minutes",
+  "url": "https://milfordtownship.org/wp-content/uploads/2026/12/BOS10202026Minutes.pdf"
+ },
  "minutes2afec733543b": {
   "board": "Board of Supervisors",
   "chars": 15256,
@@ -973,6 +988,21 @@
   "source_page": "https://milfordtownship.org/board-of-supervisors-minutes/",
   "title": "Board of Supervisor Minutes",
   "url": "https://milfordtownship.org/wp-content/uploads/2025/07/BOS06032025Minutes.pdf"
+ },
+ "minutes5609bf442b4f": {
+  "board": "Board of Supervisors",
+  "chars": 28647,
+  "collected_at": "2026-12-08T22:07:56+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Milford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://milfordtownship.org/board-of-supervisors-minutes/",
+  "title": "Board of Supervisors Minutes",
+  "url": "https://milfordtownship.org/wp-content/uploads/2026/12/BOS11042026Minutes.pdf"
  },
  "minutes637ac2549062": {
   "board": "Planning Commission",

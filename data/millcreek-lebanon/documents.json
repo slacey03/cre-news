@@ -314,6 +314,21 @@
   "title": "View Agenda",
   "url": "https://millcreektwp.org/wp-content/uploads/2025/06/Agenda-June-2025.pdf"
  },
+ "agenda6d171e4ca32e": {
+  "board": "Planning Commission",
+  "chars": 2565,
+  "collected_at": "2026-12-08T22:08:14+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Millcreek Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://millcreektwp.org/agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://millcreektwp.org/wp-content/uploads/2026/12/Agenda-Dec-2026.pdf"
+ },
  "agenda77dac5e32968": {
   "board": "Planning Commission",
   "chars": 1985,

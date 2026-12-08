@@ -494,6 +494,21 @@
   "title": "View Agenda",
   "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/07072026_0156-AGENDA-JULY-8-2026-COMBINED-MTG.pdf"
  },
+ "agendaa768a5973680": {
+  "board": "Board of Supervisors",
+  "chars": 547,
+  "collected_at": "2026-12-08T21:59:27+00:00",
+  "county": "Beaver",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Chippewa Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://chippewa-twp.org/meeting-agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/12082026_0259-AGENDA-DEC--9-2026-SUPV.pdf"
+ },
  "agendaa7d12861b26f": {
   "board": "Board of Supervisors",
   "chars": 2013,

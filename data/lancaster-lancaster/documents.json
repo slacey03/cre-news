@@ -884,6 +884,21 @@
   "title": "Minutes",
   "url": "https://www.twp.lancaster.pa.us/05-12-2025 BoS Mtg Minutes.pdf?t=202506181144130"
  },
+ "minutes283d08791e2c": {
+  "board": "Zoning Hearing Board",
+  "chars": 1935,
+  "collected_at": "2026-12-08T22:06:25+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-08-25",
+  "municipality": "Lancaster Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.twp.lancaster.pa.us/government/boards___commissions/zoning_hearing_board/agendas___minutes.php",
+  "title": "Minutes",
+  "url": "https://www.twp.lancaster.pa.us/8-25-26 ZHB Minutes.pdf?t=202612081230440"
+ },
  "minutes29a0bf40b397": {
   "board": "Planning Commission",
   "chars": 3767,

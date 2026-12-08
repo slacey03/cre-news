@@ -14,6 +14,21 @@
   "title": "08jun26.pdf",
   "url": "https://www.lehightonborough.org/minutes/08jun26.pdf"
  },
+ "minutes26623df127a7": {
+  "board": "Borough Council",
+  "chars": 3556,
+  "collected_at": "2026-12-08T22:07:04+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Lehighton Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.lehightonborough.org/council-minutes",
+  "title": "28oct26.pdf",
+  "url": "https://www.lehightonborough.org/minutes/28oct26.pdf"
+ },
  "minutes3eb1c99ddcb2": {
   "board": "Borough Council",
   "chars": 11011,
@@ -104,6 +119,36 @@
   "title": "12feb26.pdf",
   "url": "https://www.lehightonborough.org/minutes/12feb26.pdf"
  },
+ "minutes7fc9c9368ae1": {
+  "board": "Borough Council",
+  "chars": 13310,
+  "collected_at": "2026-12-08T22:07:09+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Lehighton Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://www.lehightonborough.org/council-minutes",
+  "title": "02nov26.pdf",
+  "url": "https://www.lehightonborough.org/minutes/02nov26.pdf"
+ },
+ "minutes917fc66982fb": {
+  "board": "Borough Council",
+  "chars": 4026,
+  "collected_at": "2026-12-08T22:06:25+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Lehighton Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.lehightonborough.org/council-minutes",
+  "title": "20oct26.pdf",
+  "url": "https://www.lehightonborough.org/minutes/20oct26.pdf"
+ },
  "minutes9c6e43e2becf": {
   "board": "Borough Council",
   "chars": 14493,
@@ -133,6 +178,21 @@
   "source_page": "https://www.lehightonborough.org/council-minutes",
   "title": "04may26.pdf",
   "url": "https://www.lehightonborough.org/minutes/04may26.pdf"
+ },
+ "minutesb655e931d6c7": {
+  "board": "Borough Council",
+  "chars": 4305,
+  "collected_at": "2026-12-08T22:07:21+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Lehighton Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.lehightonborough.org/council-minutes",
+  "title": "17nov26.pdf",
+  "url": "https://www.lehightonborough.org/minutes/17nov26.pdf"
  },
  "minutese0ed2b094e70": {
   "board": "Borough Council",

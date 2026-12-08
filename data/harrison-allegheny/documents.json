@@ -29,6 +29,21 @@
   "title": "March 2026 AGENDA",
   "url": "https://harrisontwp.com/wp-content/uploads/2026/03/MARCH-2-2026-AGENDA.pdf"
  },
+ "agenda3cbef93188ac": {
+  "board": "Planning Commission",
+  "chars": 937,
+  "collected_at": "2026-12-08T22:05:52+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-08-03",
+  "municipality": "Harrison Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
+  "title": "AGENDA",
+  "url": "https://harrisontwp.com/wp-content/uploads/2026/08/AUGUST-3-2026-AGENDA.pdf"
+ },
  "agenda4af733a634ad": {
   "board": "Planning Commission",
   "chars": 1011,
@@ -43,6 +58,21 @@
   "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
   "title": "AGENDA",
   "url": "https://harrisontwp.com/wp-content/uploads/2025/01/FEBRUARY-3-2025-AGENDA.pdf"
+ },
+ "agenda69b7a2ac54a7": {
+  "board": "Planning Commission",
+  "chars": 944,
+  "collected_at": "2026-12-08T22:06:03+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Harrison Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
+  "title": "AGENDA",
+  "url": "https://harrisontwp.com/wp-content/uploads/2026/09/SEPTEMBER-8-2026-AGENDA.pdf"
  },
  "agenda72a98620662d": {
   "board": "Planning Commission",
@@ -179,6 +209,21 @@
   "title": "MINUTES OCTOBER 6 2025",
   "url": "https://harrisontwp.com/wp-content/uploads/2026/02/MINUTES-OCTOBER-6-2025.pdf"
  },
+ "minutes956af9ceaab4": {
+  "board": "Planning Commission",
+  "chars": 1132,
+  "collected_at": "2026-12-08T22:06:08+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-09-08",
+  "municipality": "Harrison Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
+  "title": "Minutes September 8 2026",
+  "url": "https://harrisontwp.com/wp-content/uploads/2026/12/DOC120826-12082026151523.pdf"
+ },
  "minutesb09b6811d338": {
   "board": "Planning Commission",
   "chars": 1392,
@@ -193,6 +238,21 @@
   "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
   "title": "PC Meeting Minutes 01-06-2025",
   "url": "https://harrisontwp.com/wp-content/uploads/2025/02/DOC020425-02042025112125.pdf"
+ },
+ "minutesb66b1b7ce946": {
+  "board": "Planning Commission",
+  "chars": 1043,
+  "collected_at": "2026-12-08T22:05:57+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-08-03",
+  "municipality": "Harrison Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://harrisontwp.com/planning-commission-meeting-documents/",
+  "title": "Minutes August 3 2026",
+  "url": "https://harrisontwp.com/wp-content/uploads/2026/12/DOC120826-12082026151514.pdf"
  },
  "minutese1f0dff4471e": {
   "board": "Planning Commission",
