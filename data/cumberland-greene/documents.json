@@ -373,5 +373,20 @@
   "pages": 3,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.cmbtownship.com/AgendaCenter/ViewFile/Minutes/_10052026-134"
+ },
+ "minutes_11022026-135": {
+  "board": "Board of Supervisors",
+  "chars": 5343,
+  "collected_at": "2026-12-08T21:59:08+00:00",
+  "county": "Greene",
+  "doc_id": "minutes_11022026-135",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Cumberland Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.cmbtownship.com/AgendaCenter/ViewFile/Minutes/_11022026-135"
  }
 }

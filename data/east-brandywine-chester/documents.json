@@ -914,6 +914,21 @@
   "title": "December 8, 2026",
   "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Agenda/_12082026-1441"
  },
+ "agenda_12092026-1443": {
+  "board": "Historical Commission",
+  "chars": 482,
+  "collected_at": "2026-12-08T21:58:28+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12092026-1443",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "East Brandywine Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "December 9, 2026, Meeting",
+  "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Agenda/_12092026-1443"
+ },
  "minutes_01052026-1357": {
   "board": "Board of Supervisors",
   "chars": 17532,
@@ -1604,6 +1619,21 @@
   "title": "Municipal Authority Minutes",
   "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_10132026-1426"
  },
+ "minutes_10142026-1428": {
+  "board": "Historical Commission",
+  "chars": 2556,
+  "collected_at": "2026-12-08T21:58:39+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10142026-1428",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "East Brandywine Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Historical Commission Minutes",
+  "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_10142026-1428"
+ },
  "minutes_10152026-1427": {
   "board": "Board of Supervisors",
   "chars": 16894,
@@ -1648,6 +1678,21 @@
   "pages": 5,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_11052026-1433"
+ },
+ "minutes_11102026-1435": {
+  "board": "Municipal Authority",
+  "chars": 8695,
+  "collected_at": "2026-12-08T21:58:49+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-1435",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "East Brandywine Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "Municipal Authority Minutes",
+  "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_11102026-1435"
  },
  "minutes_11192026-1437": {
   "board": "Board of Supervisors",

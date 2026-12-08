@@ -164,6 +164,21 @@
   "title": "Borough Council Regular Meeting Agenda (PDF)",
   "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Agenda/_11112026-27"
  },
+ "agenda_12092026-28": {
+  "board": "Borough Council",
+  "chars": 2608,
+  "collected_at": "2026-12-08T21:58:44+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12092026-28",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "West View Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Regular Meeting Agenda (PDF)",
+  "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Agenda/_12092026-28"
+ },
  "minutes_01052026-16": {
   "board": "Borough Council",
   "chars": 15026,
@@ -298,5 +313,20 @@
   "pages": 4,
   "title": "Borough Council Minutes",
   "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Minutes/_09092026-25"
+ },
+ "minutes_10142026-26": {
+  "board": "Borough Council",
+  "chars": 9803,
+  "collected_at": "2026-12-08T21:58:55+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_10142026-26",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "West View Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Borough Council Minutes",
+  "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Minutes/_10142026-26"
  }
 }
