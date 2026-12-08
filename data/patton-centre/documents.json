@@ -688,5 +688,35 @@
   "pages": 9,
   "title": "Board of Supervisors Minutes",
   "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_10282026-265"
+ },
+ "minutes_11042026-267": {
+  "board": "Board of Supervisors",
+  "chars": 5328,
+  "collected_at": "2026-12-08T21:58:57+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_11042026-267",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_11042026-267"
+ },
+ "minutes_11182026-269": {
+  "board": "Board of Supervisors",
+  "chars": 8598,
+  "collected_at": "2026-12-08T21:58:47+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_11182026-269",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_11182026-269"
  }
 }

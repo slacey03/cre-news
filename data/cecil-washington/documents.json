@@ -1138,5 +1138,50 @@
   "pages": 7,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.ceciltownship-pa.gov/AgendaCenter/ViewFile/Minutes/_10052026-560"
+ },
+ "minutes_11092026-567": {
+  "board": "Board of Supervisors",
+  "chars": 1545,
+  "collected_at": "2026-12-08T21:59:57+00:00",
+  "county": "Washington",
+  "doc_id": "minutes_11092026-567",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Cecil Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.ceciltownship-pa.gov/AgendaCenter/ViewFile/Minutes/_11092026-567"
+ },
+ "minutes_11162026-572": {
+  "board": "Board of Supervisors",
+  "chars": 929,
+  "collected_at": "2026-12-08T21:59:36+00:00",
+  "county": "Washington",
+  "doc_id": "minutes_11162026-572",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Cecil Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.ceciltownship-pa.gov/AgendaCenter/ViewFile/Minutes/_11162026-572"
+ },
+ "minutes_11162026-574": {
+  "board": "Board of Supervisors",
+  "chars": 929,
+  "collected_at": "2026-12-08T21:59:26+00:00",
+  "county": "Washington",
+  "doc_id": "minutes_11162026-574",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Cecil Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.ceciltownship-pa.gov/AgendaCenter/ViewFile/Minutes/_11162026-574"
  }
 }

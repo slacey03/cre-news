@@ -509,6 +509,21 @@
   "title": "Board of Supervisors Meeting",
   "url": "https://www.eastbradford.org/AgendaCenter/ViewFile/Agenda/_12102026-706"
  },
+ "agenda_12152026-707": {
+  "board": "Planning Commission",
+  "chars": 563,
+  "collected_at": "2026-12-08T21:59:32+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12152026-707",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "East Bradford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission",
+  "url": "https://www.eastbradford.org/AgendaCenter/ViewFile/Agenda/_12152026-707"
+ },
  "minutes_01052026-626": {
   "board": "Board of Supervisors",
   "chars": 21227,

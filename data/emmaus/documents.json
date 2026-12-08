@@ -958,5 +958,20 @@
   "pages": 5,
   "title": "Borough Council Meetings Minutes",
   "url": "https://www.emmauspa.gov/AgendaCenter/ViewFile/Minutes/_11022026-171"
+ },
+ "minutes_11162026-175": {
+  "board": "Borough Council Meetings",
+  "chars": 8419,
+  "collected_at": "2026-12-08T21:58:25+00:00",
+  "county": "Lehigh",
+  "doc_id": "minutes_11162026-175",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Emmaus Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Meetings Minutes",
+  "url": "https://www.emmauspa.gov/AgendaCenter/ViewFile/Minutes/_11162026-175"
  }
 }
