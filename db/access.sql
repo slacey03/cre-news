@@ -246,6 +246,8 @@ grant execute on function public.news_pins() to authenticated;
 create table if not exists plan_sheets (document_id text not null, page int not null, w real, h real, path text not null,
   created_at timestamptz default now(), primary key (document_id, page));
 alter table plan_sheets enable row level security;
+alter table plan_sheets add column if not exists score real default 0;
+alter table plan_sheets add column if not exists label text;
 drop policy if exists members_read_plan_sheets on plan_sheets;
 create policy members_read_plan_sheets on plan_sheets for select to authenticated using ((select public.has_zoning()));
 drop policy if exists members_read_plans on storage.objects;

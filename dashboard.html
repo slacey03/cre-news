@@ -236,6 +236,15 @@
   .news { border: 1px solid var(--rule); border-left: 3px solid var(--warn); border-radius: 4px; padding: 16px 18px; margin-bottom: 26px; background: var(--bg); }
   .news .label { margin-bottom: 10px; }
   .news-first { font-size: 13px; color: var(--primary); margin: -4px 0 12px; }
+  .plans { margin-bottom: 26px; }
+  .plans-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 8px; }
+  .plan { border: 1px solid var(--rule); border-radius: 4px; background: #fff; overflow: hidden; display: flex; flex-direction: column; }
+  .plan a.img { display: block; aspect-ratio: 3 / 2; background: #f4f5f7; }
+  .plan img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .plan .cap { font-size: 12px; padding: 6px 8px; line-height: 1.35; color: var(--muted, #5b6675); }
+  .plan .cap b { color: var(--ink, #1d2a3a); font-weight: 600; }
+  .plans-note { font-size: 12px; color: var(--muted, #5b6675); margin-top: 8px; }
+  .plans-more { margin-top: 8px; font-size: 13px; background: none; border: 0; color: var(--primary); cursor: pointer; padding: 0; }
   .news-item + .news-item { margin-top: 14px; padding-top: 14px; border-top: 1px dotted var(--rule); }
   .news-src { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faded); margin-bottom: 4px; }
   .news-head { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 17px; line-height: 1.3; margin-bottom: 6px; }
@@ -514,6 +523,38 @@ function renderAuth(session) {
 
 const SLIM = 'id,municipality_key,municipality,county,name,address,parcel,plan_numbers,owner,applicant,zoning,use,size,acres,square_feet,category,stage,outcome,request,boards,first_seen,last_seen,mentions,news,news_first,status,lat,lon';
 
+// Plan sheets: preview images of the drawing pages in this project's meeting documents (members-only storage).
+async function loadPlans(r) {
+  if (r._plans !== undefined || r._plansLoading) return;
+  r._plansLoading = true;
+  const docs = [...new Set((r.timeline || []).map(t => t.document_id).filter(d => d && !/^(dep|news):/.test(String(d))))];
+  let plans = [];
+  if (docs.length) {
+    const { data } = await sb.from('plan_sheets').select('document_id,page,path,score,label').in('document_id', docs)
+      .order('score', { ascending: false }).order('page', { ascending: true }).limit(36);
+    if (data && data.length) {
+      const signed = await sb.storage.from('plans').createSignedUrls(data.map(x => x.path), 3600);
+      const urls = {}; (signed.data || []).forEach(x => { if (x.signedUrl) urls[x.path] = x.signedUrl; });
+      const byDoc = {}; (r.timeline || []).forEach(t => { if (t.document_id && !byDoc[t.document_id]) byDoc[t.document_id] = t; });
+      plans = data.filter(x => urls[x.path]).map(x => Object.assign({}, x, { url: urls[x.path], t: byDoc[x.document_id] || {} }));
+    }
+  }
+  r._plans = plans; r._plansLoading = false;
+  if (r.id === activeId) renderDetail();
+}
+function plansHtml(r) {
+  const P = r._plans || [];
+  if (!P.length) return '';
+  const show = r._plansAll ? P : P.slice(0, 6);
+  const orig = t => { const u = (t.url || '').includes('webapi.legistar.com') ? t.source_page : (t.url || t.source_page); return u ? ` · <a href="${esc(u)}" target="_blank" rel="noopener">Original ↗</a>` : ''; };
+  return `<div class="plans section"><div class="label">Plans · ${P.length} sheet${P.length > 1 ? 's' : ''}</div>
+    <div class="plans-grid">${show.map(x => `<div class="plan"><a class="img" href="${esc(x.url)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(x.url)}" alt="Plan sheet, page ${x.page}" loading="lazy"></a>
+      <div class="cap"><b>${esc(x.label || 'Plan sheet')}</b> · p. ${x.page}<br>${esc(x.t.board || '')}${x.t.date ? ' · ' + esc(fmtDate(x.t.date)) : ''}${orig(x.t)}</div></div>`).join('')}</div>
+    ${P.length > 6 ? `<button class="plans-more" onclick="toggleAllPlans()">${r._plansAll ? 'Show fewer' : 'Show all ' + P.length + ' sheets'}</button>` : ''}
+    <div class="plans-note">From the meeting documents the town posted. Tap a sheet to open it full size; the original stays on the town's site.</div></div>`;
+}
+function toggleAllPlans() { const r = ROWS.find(x => x.id === activeId); if (r) { r._plansAll = !r._plansAll; renderDetail(); } }
+
 async function loadTimeline(r) {
   if (r.timeline || r._loading) return;
   r._loading = true;
@@ -755,6 +796,7 @@ function renderDetail() {
   const el = document.getElementById('detail');
   if (!r) { el.innerHTML = ''; return; }
   if (member && !r.timeline) loadTimeline(r);   // shows the rest now; the meeting history fills in when it arrives
+  if (paid && r.timeline && r._plans === undefined) loadPlans(r);
   const head = `
     <button class="btn back-btn" onclick="closeDetail()">← Back to list</button>
     <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
@@ -799,6 +841,7 @@ function renderDetail() {
       ${field('Use', r.use)}${field('Acres', num(r.acres ?? NF.acres), r.acres == null && NF.acres != null)}${field('Square feet', num(r.square_feet ?? NF.square_feet), r.square_feet == null && NF.square_feet != null)}
       ${field('Size', r.size)}${field('Boards', (r.boards || []).join(', '))}${field('Stage', r.stage)}
     </div>
+    ${plansHtml(r)}
     <div class="section"><div class="label">Timeline</div><div class="tl">
       ${tl.map(t => `<div class="tl-item ${t.newsy ? 'newsy' : ''} ${t === nowItem ? 'now' : ''}"><div class="tl-date">${esc(fmtDate(t.date))}${t.newsy ? ' · IN THE NEWS' : ''}</div>
         <div class="tl-board">${esc(t.board)} · ${esc(t.kind)}</div>
