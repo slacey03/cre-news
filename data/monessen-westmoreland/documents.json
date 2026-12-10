@@ -479,6 +479,21 @@
   "title": "Agenda",
   "url": "https://monessen.us/wp-content/uploads/2025/09/Special-Meeting-Agenda-October-1-2025.pdf"
  },
+ "agendaadcfe3af9a76": {
+  "board": "Borough Council",
+  "chars": 4231,
+  "collected_at": "2026-12-10T01:07:35+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "City of Monessen",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
+  "title": "Agenda",
+  "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/12/Agenda-December-10-2026-Council-Work-Session.pdf"
+ },
  "agendaae4d61cea1fd": {
   "board": "Borough Council",
   "chars": 6095,

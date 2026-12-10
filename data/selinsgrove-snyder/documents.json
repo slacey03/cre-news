@@ -344,6 +344,21 @@
   "title": "October 5, 2026",
   "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/11/October-5-2026.pdf"
  },
+ "minutes600ea70eaf93": {
+  "board": "Borough Council",
+  "chars": 1585,
+  "collected_at": "2026-12-10T01:09:47+00:00",
+  "county": "Snyder",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Selinsgrove Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://selinsgrove.org/government/borough-council-agendas-minutes/",
+  "title": "November 23, 2026",
+  "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/12/November-23-2026.pdf"
+ },
  "minutes675b8615dc91": {
   "board": "Borough Council",
   "chars": 16467,
@@ -358,6 +373,21 @@
   "source_page": "https://selinsgrove.org/government/borough-council-agendas-minutes/",
   "title": "June 1, 2026",
   "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/07/June-1-2026.pdf"
+ },
+ "minutes81b578c066de": {
+  "board": "Borough Council",
+  "chars": 11375,
+  "collected_at": "2026-12-10T01:09:42+00:00",
+  "county": "Snyder",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Selinsgrove Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://selinsgrove.org/government/borough-council-agendas-minutes/",
+  "title": "November 2, 2026",
+  "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/12/November-2-2026.pdf"
  },
  "minutesa89fde37fbf2": {
   "board": "Borough Council",

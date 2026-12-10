@@ -149,6 +149,21 @@
   "title": "January 5, 2026",
   "url": "https://www.berwickborough.org/cms/assets/_core/file/01_05_2026_minutes.pdf"
  },
+ "minutes370a8ade6b78": {
+  "board": "Township Meetings",
+  "chars": 7338,
+  "collected_at": "2026-12-10T01:01:54+00:00",
+  "county": "Columbia",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Berwick Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.berwickborough.org/FIND...-314.htm",
+  "title": "November 16, 2026",
+  "url": "https://www.berwickborough.org/cms/assets/_core/file/11_16_2026_Minutes.pdf"
+ },
  "minutes37a8c5dcf19e": {
   "board": "Township Meetings",
   "chars": 7573,
@@ -268,6 +283,21 @@
   "source_page": "https://www.berwickborough.org/FIND...-314.htm",
   "title": "Monday July 21, 2025",
   "url": "https://www.berwickborough.org/cms/assets/_core/file/07_21_2025_minutes.pdf"
+ },
+ "minutes875ebee5216c": {
+  "board": "Township Meetings",
+  "chars": 8251,
+  "collected_at": "2026-12-10T00:59:52+00:00",
+  "county": "Columbia",
+  "kind": "minutes",
+  "meeting_date": "2026-10-19",
+  "municipality": "Berwick Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.berwickborough.org/FIND...-314.htm",
+  "title": "October 19, 2026",
+  "url": "https://www.berwickborough.org/cms/assets/_core/file/10_19_2026_minutes.pdf"
  },
  "minutes89a34441ce6a": {
   "board": "Township Meetings",
@@ -448,6 +478,36 @@
   "source_page": "https://www.berwickborough.org/FIND...-314.htm",
   "title": "June 15, 2026",
   "url": "https://www.berwickborough.org/cms/assets/_core/file/06_15_2026_minutes.pdf"
+ },
+ "minutesb262d7cb9d63": {
+  "board": "Township Meetings",
+  "chars": 7350,
+  "collected_at": "2026-12-10T00:58:51+00:00",
+  "county": "Columbia",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "Berwick Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.berwickborough.org/FIND...-314.htm",
+  "title": "October 5, 2026",
+  "url": "https://www.berwickborough.org/cms/assets/_core/file/10_05_2026_minutes.pdf"
+ },
+ "minutesb595506c010f": {
+  "board": "Township Meetings",
+  "chars": 7743,
+  "collected_at": "2026-12-10T01:00:53+00:00",
+  "county": "Columbia",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Berwick Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.berwickborough.org/FIND...-314.htm",
+  "title": "November 2, 2026",
+  "url": "https://www.berwickborough.org/cms/assets/_core/file/11_02_2026_minutes.pdf"
  },
  "minutesc408696347de": {
   "board": "Township Meetings",

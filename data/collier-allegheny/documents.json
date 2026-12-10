@@ -1859,6 +1859,21 @@
   "title": "View Minutes",
   "url": "https://colliertownship.net/wp-content/uploads/2025/06/BOC-Meeting-Minutes-5-27-2025.pdf"
  },
+ "minutesf3d8edfffe72": {
+  "board": "Board of Commissioners",
+  "chars": 2683,
+  "collected_at": "2026-12-10T01:03:49+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-07-14",
+  "municipality": "Collier Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Minutes",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/July-14-2026-Minutes.pdf"
+ },
  "minutesf43b4b92d138": {
   "board": "Board of Commissioners",
   "chars": 2425,
