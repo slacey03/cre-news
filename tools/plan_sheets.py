@@ -164,7 +164,9 @@ county pennsylvania street road avenue drive lane pike highway route north south
 proposed existing amendment text zoning hearing board planning commission conditional special exception variance
 appeal request application project property properties building buildings phase llc inc company associates partners
 group holdings estate real the and for with from residential commercial industrial mixed use center plaza park
-village crossing square place court ridge creek farm farms hill hills new old upper lower main""".split())
+village crossing square place court ridge creek farm farms hill hills new old upper lower main construction data
+improvements improvement landscaping green great memorial heritage renovation renovations addition expansion store
+stores office offices center centre services service""".split())
 
 
 def _words(*vals):
@@ -197,7 +199,7 @@ def match_score(text, proj):
             score += pts; why.append(f"{field} on sheet"); break
     hits = [w for w in _words(proj["name"], proj["applicant"], proj["owner"]) if re.search(rf"\b{re.escape(w)}\b", t)]
     if hits:
-        score += min(len(hits), 3) * 2; why.append("name: " + ", ".join(sorted(hits)[:3]))
+        score += min(len(hits), 3) * 1.5; why.append("name: " + ", ".join(sorted(hits)[:3]))   # name words alone need 3
     return score, "; ".join(why)
 
 
