@@ -449,6 +449,21 @@
   "title": "PC 2026 0210",
   "url": "https://www.dingmantownship.org/uploads/9/0/4/6/9046391/pc_2026_0310.pdf"
  },
+ "agendac2ad531fb77e": {
+  "board": "Planning Commission",
+  "chars": 885,
+  "collected_at": "2026-12-10T00:59:51+00:00",
+  "county": "Pike",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Dingman Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.dingmantownship.org/planning-commission.html",
+  "title": "current agenda for next planning commission meeting",
+  "url": "https://www.dingmantownship.org/uploads/9/0/4/6/9046391/pc_2026_1208.pdf"
+ },
  "agendac47ed87a59ca": {
   "board": "Board of Supervisors",
   "chars": 5619,

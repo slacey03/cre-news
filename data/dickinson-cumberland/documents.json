@@ -1184,6 +1184,21 @@
   "title": "Minutes",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/11/October-20-2026-Budget-Approved-Mins.pdf"
  },
+ "minutes4b185cb8fc18": {
+  "board": "Board of Supervisors",
+  "chars": 35339,
+  "collected_at": "2026-12-10T00:59:41+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Draft Minutes",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/November-18-2026-Draft-Mins.pdf"
+ },
  "minutes4ef26fed7da5": {
   "board": "Board of Supervisors",
   "chars": 5529,

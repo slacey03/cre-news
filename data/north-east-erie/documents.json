@@ -1049,6 +1049,21 @@
   "title": "Feb. 17, '25 Minutes",
   "url": "http://www.northeasttwp.org/Portals/0/February%2017%202025%20Minutes.pdf"
  },
+ "minutes2136973ba818": {
+  "board": "Planning Commission",
+  "chars": 1748,
+  "collected_at": "2026-12-10T01:04:48+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "North East Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "http://www.northeasttwp.org/Planning-Zoning",
+  "title": "Oct. 5, '26 Minutes",
+  "url": "http://www.northeasttwp.org/Portals/0/Meeting Minutes 10-5-26.pdf"
+ },
  "minutes2341e72fad23": {
   "board": "Planning Commission",
   "chars": 2845,
@@ -1679,6 +1694,21 @@
   "title": "Oct. 5, '26 Minutes",
   "url": "http://www.northeasttwp.org/Portals/0/OCTOBER 5, 2026 MEETING .pdf"
  },
+ "minutesd4a685b3cbac": {
+  "board": "Planning Commission",
+  "chars": 872,
+  "collected_at": "2026-12-10T01:04:59+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "North East Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "http://www.northeasttwp.org/Planning-Zoning",
+  "title": "Nov. 2, '26 Minutes",
+  "url": "http://www.northeasttwp.org/Portals/0/Meeting Minutes 11-2-26.pdf"
+ },
  "minutesd4bb75bc3829": {
   "board": "Planning Commission",
   "chars": 2891,
@@ -1738,6 +1768,21 @@
   "source_page": "http://www.northeasttwp.org/Home/ModuleID/382/ItemID/292/mctl/EventDetails",
   "title": "Oct. 20, '25 Minutes",
   "url": "http://www.northeasttwp.org/Portals/0/OCTOBER 20, 2025 MEETING.pdf"
+ },
+ "minutese51b439371a5": {
+  "board": "Planning Commission",
+  "chars": 13650,
+  "collected_at": "2026-12-10T01:04:55+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "North East Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "http://www.northeasttwp.org/Home/ModuleID/382/ItemID/292/mctl/EventDetails",
+  "title": "Nov. 2, '26 Minutes",
+  "url": "http://www.northeasttwp.org/Portals/0/NOVEMBER 2 2026 MEETING_.pdf"
  },
  "minutesebf77852a07f": {
   "board": "Planning Commission",

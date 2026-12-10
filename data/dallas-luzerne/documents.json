@@ -929,6 +929,21 @@
   "title": "Planning Commission Agenda January 14, 2025",
   "url": "https://dallastwp.org/wp-content/uploads/2025/01/PC-AGENDA-JAN.-14-2025.pdf"
  },
+ "agendab4fd6592263b": {
+  "board": "Zoning Hearing Board",
+  "chars": 1509,
+  "collected_at": "2026-12-10T00:59:24+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Dallas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://dallastwp.org/meetings/zoning-hearing-board-meetings/",
+  "title": "ZHB Agenda December 21, 2026",
+  "url": "https://dallastwp.org/wp-content/uploads/2026/12/ZHB-Agenda-December-21-2026-1.pdf"
+ },
  "agendab583f9143be0": {
   "board": "Planning Commission",
   "chars": 570,
@@ -1468,6 +1483,21 @@
   "source_page": "https://dallastwp.org/meetings/supervisor-meetings/",
   "title": "Supervisors Meeting Minutes December 2, 2025",
   "url": "https://dallastwp.org/wp-content/uploads/2026/01/Supervisors-Meeting-Minutes-12_02_25.pdf"
+ },
+ "minutes41f817c6a1bb": {
+  "board": "Planning Commission",
+  "chars": 7024,
+  "collected_at": "2026-12-10T00:59:19+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Dallas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://dallastwp.org/meetings/planning-commission-meetings/",
+  "title": "Planning Commission Minutes November 10, 2026",
+  "url": "https://dallastwp.org/wp-content/uploads/2026/12/Planning-Commission-Minutes-November-10-2026.pdf"
  },
  "minutes451c8aa9ce00": {
   "board": "Planning Commission",

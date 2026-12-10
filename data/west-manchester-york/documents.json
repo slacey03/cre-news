@@ -404,6 +404,21 @@
   "title": "January 2026 \u2013 Agenda",
   "url": "https://westmanchestertownship.com/wp-content/uploads/January-2026-Agenda-1.pdf"
  },
+ "agenda6eba109bbd87": {
+  "board": "Planning Commission",
+  "chars": 1093,
+  "collected_at": "2026-12-10T00:58:31+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "West Manchester Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://westmanchestertownship.com/boards-committees/planning-commission/",
+  "title": "Agenda",
+  "url": "https://westmanchestertownship.com/wp-content/uploads/12-8-2026-PC-Agenda.pdf"
+ },
  "agenda709f723f0f3a": {
   "board": "Planning Commission",
   "chars": 2598,
@@ -1334,6 +1349,21 @@
   "title": "Minutes",
   "url": "https://westmanchestertownship.com/wp-content/uploads/Minutes-2-10-2026.pdf"
  },
+ "minutes51196e687428": {
+  "board": "Planning Commission",
+  "chars": 6074,
+  "collected_at": "2026-12-10T00:58:21+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "West Manchester Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://westmanchestertownship.com/boards-committees/planning-commission/",
+  "title": "Minutes",
+  "url": "https://westmanchestertownship.com/wp-content/uploads/Minutes-10-13-2026.pdf"
+ },
  "minutes55beeaace81c": {
   "board": "Board of Supervisors",
   "chars": 29805,
@@ -1423,6 +1453,21 @@
   "source_page": "https://westmanchestertownship.com/boards-committees/board-of-supervisors/",
   "title": "PUBLIC HEARING MINUTES \u2013 July 23, 2026",
   "url": "https://westmanchestertownship.com/wp-content/uploads/PUBLIC-HEARING-MINUTES-July-23-2026.pdf"
+ },
+ "minutes7c64aeabf549": {
+  "board": "Planning Commission",
+  "chars": 13218,
+  "collected_at": "2026-12-10T00:58:26+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Manchester Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://westmanchestertownship.com/boards-committees/planning-commission/",
+  "title": "Minutes",
+  "url": "https://westmanchestertownship.com/wp-content/uploads/Minutes-11-10-2026.pdf"
  },
  "minutes8220f8dedf02": {
   "board": "Planning Commission",

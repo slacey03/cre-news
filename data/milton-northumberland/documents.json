@@ -524,6 +524,21 @@
   "title": "July 8, 2026 Agenda",
   "url": "https://www.miltonpa.org/wp-content/uploads/July-8-2026-Agenda.pdf"
  },
+ "agendaaaf4fdcf9cb3": {
+  "board": "Borough Council",
+  "chars": 1817,
+  "collected_at": "2026-12-10T01:04:02+00:00",
+  "county": "Northumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Milton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.miltonpa.org/government/council-meeting-agendas/",
+  "title": "December 9, 2026 Agenda",
+  "url": "https://www.miltonpa.org/wp-content/uploads/December-9-2026-Agenda.pdf"
+ },
  "agendab593eee15d7e": {
   "board": "Borough Council",
   "chars": 1085,
@@ -718,6 +733,21 @@
   "source_page": "https://www.miltonpa.org/government/council-meetings/",
   "title": "July 9, 2025 Minutes",
   "url": "https://www.miltonpa.org/wp-content/uploads/July-9-2025-Minutes.pdf"
+ },
+ "minutes1091e6970b5a": {
+  "board": "Borough Council",
+  "chars": 4312,
+  "collected_at": "2026-12-10T01:03:32+00:00",
+  "county": "Northumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "Milton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.miltonpa.org/government/council-meetings/",
+  "title": "November 11, 2026 Minutes",
+  "url": "https://www.miltonpa.org/wp-content/uploads/November-11-2026-Minutes.pdf"
  },
  "minutes1a0ffdabda32": {
   "board": "Borough Council",
