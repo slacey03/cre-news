@@ -1034,6 +1034,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Minutes/_09012026-763"
  },
+ "minutes_09082026-764": {
+  "board": "Planning Commission",
+  "chars": 15284,
+  "collected_at": "2026-12-10T00:57:53+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_09082026-764",
+  "kind": "minutes",
+  "meeting_date": "2026-09-08",
+  "municipality": "Whitpain Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Minutes/_09082026-764"
+ },
  "minutes_09152026-767": {
   "board": "Board of Supervisors",
   "chars": 12439,

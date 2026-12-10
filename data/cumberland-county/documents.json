@@ -298,5 +298,20 @@
   "pages": 4,
   "title": "Planning Commission Meetings Minutes",
   "url": "https://www.cumberlandcountypa.gov/AgendaCenter/ViewFile/Minutes/_09172026-325"
+ },
+ "minutes_10152026-338": {
+  "board": "Planning Commission Meetings",
+  "chars": 11861,
+  "collected_at": "2026-12-10T00:58:29+00:00",
+  "county": "Cumberland",
+  "doc_id": "minutes_10152026-338",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "Cumberland County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Planning Commission Meetings Minutes",
+  "url": "https://www.cumberlandcountypa.gov/AgendaCenter/ViewFile/Minutes/_10152026-338"
  }
 }
