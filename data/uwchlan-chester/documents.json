@@ -824,6 +824,21 @@
   "title": "Board of Supervisors - Workshop Meeting - Cancelled",
   "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_12102026-811"
  },
+ "agenda_12102026-812": {
+  "board": "Historical Commission",
+  "chars": 0,
+  "collected_at": "2026-12-10T00:58:27+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12102026-812",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Historical Commission - Regular Meeting - Cancelled",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_12102026-812"
+ },
  "minutes_01052026-732": {
   "board": "Board of Supervisors",
   "chars": 9423,

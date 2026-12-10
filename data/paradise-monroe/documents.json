@@ -1154,6 +1154,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.paradisetownship.com/AgendaCenter/ViewFile/Minutes/_11022026-143"
  },
+ "minutes_11102026-144": {
+  "board": "Planning Commission",
+  "chars": 3160,
+  "collected_at": "2026-12-10T00:59:08+00:00",
+  "county": "Monroe",
+  "doc_id": "minutes_11102026-144",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Paradise Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.paradisetownship.com/AgendaCenter/ViewFile/Minutes/_11102026-144"
+ },
  "minutes_11162026-145": {
   "board": "Board of Supervisors",
   "chars": 9480,
