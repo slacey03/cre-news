@@ -779,6 +779,21 @@
   "title": "December 2, 2026 Public Hearing and Agenda Meeting",
   "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Agenda/_12022026-869"
  },
+ "agenda_12162026-870": {
+  "board": "Township Council",
+  "chars": 5459,
+  "collected_at": "2026-12-10T00:58:21+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12162026-870",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Hampton Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "December 16, 2026 Regular Meeting",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Agenda/_12162026-870"
+ },
  "minutes_01052026-810": {
   "board": "Township Council",
   "chars": 8847,
