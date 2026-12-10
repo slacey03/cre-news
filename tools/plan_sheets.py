@@ -39,6 +39,8 @@ alter table plan_docs enable row level security;
 create table if not exists plan_sheets (document_id text not null, page int not null, w real, h real, path text not null,
   created_at timestamptz default now(), primary key (document_id, page));
 alter table plan_sheets enable row level security;
+alter table plan_sheets add column if not exists score real default 0;
+alter table plan_sheets add column if not exists label text;
 """
 
 CANDIDATES = """
@@ -100,6 +102,20 @@ PLAN_WORDS = [re.compile(x, re.I) for x in (
     r"\bsite data\b|\bsite notes\b|general notes", r"\bstreet\b|\b(st|rd|ave|pike|hwy)\.?\b")]
 
 
+KEY_SHEET = re.compile(r"(sketch|site|layout|record|overall|subdivision|land development|lot (line|consolidation)|concept(ual)?|master)\s+plan", re.I)
+
+
+def rank(page):
+    """Higher = more useful to show first: the site/sketch/layout plan beats cover, notes and detail sheets."""
+    text = page.get_text()
+    words = len(text.split())
+    m = KEY_SHEET.search(text)
+    score = (3 if m else 0) + (2 if words < 500 else 1 if words < 1200 else -1)
+    if re.search(r"general notes|construction details|details?\s+sheet|profiles?\b|erosion|e\s*&\s*s\b", text, re.I) and not m:
+        score -= 2
+    return score, (m.group(0).title() if m else None)
+
+
 def is_drawing(page):
     text = page.get_text()
     words = len(text.split())
@@ -125,13 +141,14 @@ def sheets_of(pdf_bytes):
             if os.environ.get("PLAN_DEBUG"):
                 print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
             if ok:
-                found.append((i, w, h))
+                found.append((i, w, h) + rank(page))
+    best = sorted(found, key=lambda f: (-f[3], f[0]))[:MAX_SHEETS]
     out = []
-    for i, w, h in found[:MAX_SHEETS]:
+    for i, w, h, score, label in sorted(best, key=lambda f: f[0]):
         page = doc[i]
         zoom = WIDTH_PX / max(w, h)
         pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
-        out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72)))
+        out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72), score, label))
     return len(doc), len(found), out
 
 
@@ -179,12 +196,13 @@ def main():
                     status = "not pdf"
                 else:
                     pages, total, imgs = sheets_of(body)
-                    for pno, w, h, jpg in imgs:
+                    for pno, w, h, jpg, score, label in imgs:
                         path = f"{safe(doc_id)}/p{pno}.jpg"
                         upload(path, jpg)
-                        conn.execute("""insert into plan_sheets (document_id, page, w, h, path) values (%s,%s,%s,%s,%s)
-                                        on conflict (document_id, page) do update set path = excluded.path, w = excluded.w, h = excluded.h""",
-                                     (doc_id, pno, w, h, path))
+                        conn.execute("""insert into plan_sheets (document_id, page, w, h, path, score, label) values (%s,%s,%s,%s,%s,%s,%s)
+                                        on conflict (document_id, page) do update set path = excluded.path, w = excluded.w,
+                                          h = excluded.h, score = excluded.score, label = excluded.label""",
+                                     (doc_id, pno, w, h, path, score, label))
                     n = len(imgs)
                     note = f"{total} drawing pages" if total else None
         except Exception as ex:
