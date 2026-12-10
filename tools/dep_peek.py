@@ -1,11 +1,13 @@
-import sys, collections
+import sys, os, base64, requests
 sys.path.insert(0, "tools")
 from db import connect
 c = connect()
-base = "from documents where meeting_date >= current_date - 730 and url like 'http%%'"
-print("ALL24", c.execute("select count(*), sum(pages) " + base).fetchone())
-print("PAGES", c.execute("select case when pages is null then 'null' when pages<=2 then '1-2' when pages<=5 then '3-5' when pages<=15 then '6-15' when pages<=50 then '16-50' else '51+' end b, count(*), sum(pages) " + base + " group by 1 order by 1").fetchall())
-print("KIND3", c.execute("select kind, count(*), sum(pages) " + base + " and pages >= 3 group by 1 order by 2 desc").fetchall())
-print("PDFISH", c.execute("select count(*) " + base + " and pages >= 3 and (url ~* '\\.pdf' or url ~* 'ViewFile|DocumentCenter|download|GetFile|Blob')").fetchone())
-print("PROJDOCS", c.execute("select count(distinct d.id), sum(d.pages) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3 and exists (select 1 from projects p where p.document_id = d.id)").fetchone())
-print("PROJDOCS_MIN", c.execute("select count(distinct d.id) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3 and d.kind <> 'minutes' and exists (select 1 from projects p where p.document_id = d.id)").fetchone())
+U, K = os.environ.get("SUPABASE_URL","").rstrip("/"), os.environ.get("SUPABASE_SERVICE_KEY","")
+print("POL", c.execute("select policyname from pg_policies where tablename in ('objects','plan_sheets') and policyname like '%%plan%%'").fetchall())
+rows = c.execute("""select s.document_id, s.page, s.path, d.title from plan_sheets s join documents d on d.id = s.document_id
+   where s.document_id in ('west-whiteland-chester/agenda_12092026-1684','wyomissing-berks/agenda_12082026-1118','hanover-york/agenda_11242026-1024','college-centre/agenda_12032026-682') and s.page = (select min(page) from plan_sheets x where x.document_id = s.document_id)""").fetchall()
+import pymupdf
+for doc, pg, path, title in rows:
+    r = requests.get(f"{U}/storage/v1/object/plans/{path}", headers={"Authorization": f"Bearer {K}", "apikey": K}, timeout=60)
+    pix = pymupdf.Pixmap(r.content); small = pymupdf.Pixmap(pix, 520, int(520 * pix.height / pix.width), None) if pix.width > 520 else pix
+    print("IMG", doc, pg, title[:50], "B64:" + base64.b64encode(small.tobytes("jpeg", jpg_quality=55)).decode())
