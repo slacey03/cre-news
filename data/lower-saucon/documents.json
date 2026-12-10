@@ -33,6 +33,23 @@
   "text": "Current Agenda",
   "url": "https://www.lowersaucontownship.org/Documents/Government/Planning Commission/Agendas/PC Packet - 11-19-2026.pdf"
  },
+ "agenda_planning-commission_2026-12-17_bb1524283a": {
+  "board": "Planning Commission",
+  "chars": 125,
+  "collected_at": "2026-12-10T00:58:12+00:00",
+  "context": "",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Lower Saucon Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "bb1524283a2867cb6bc6c05582dcd99211a913711d6b6204e125c9976e3dfc6a",
+  "source_page": "https://www.lowersaucontownship.org/government/planning_commission/index.php",
+  "text": "Current Agenda",
+  "url": "https://www.lowersaucontownship.org/Documents/Government/Planning Commission/Agendas/PCAG - 26-12-17 - Cancelled.pdf"
+ },
  "agenda_zoning-hearing-board_2026-10-26_d5b0acdc0b": {
   "board": "Zoning Hearing Board",
   "chars": 8066,
