@@ -71,6 +71,24 @@
   "text": "CLICK HERE",
   "url": "https://www.coplayborough.org/forms/council_agenda_app.pdf"
  },
+ "agenda_governing-body_2026-12-14_b2e0ff1215": {
+  "board": "Governing Body",
+  "chars": 2230,
+  "collected_at": "2026-12-10T00:58:03+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Coplay Borough",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "b2e0ff12154232af14002dd2c8707b1f119db2144713344e9b20b44af1eedb88",
+  "source_page": "https://www.coplayborough.org/minutes.html",
+  "text": "CLICK HERE",
+  "url": "https://www.coplayborough.org/forms/council_agenda_app.pdf"
+ },
  "minutes_governing-body_2026-01-05_51eebcf4b7": {
   "board": "Governing Body",
   "chars": 3521,

@@ -268,5 +268,23 @@
   "source_page": "https://www.allentownship.org/bos-minutes.html",
   "text": "October 13, 2026",
   "url": "https://www.allentownship.org/minutes/13oct26.pdf"
+ },
+ "minutes_governing-body_2026-11-10_4931774080": {
+  "board": "Governing Body",
+  "chars": 9730,
+  "collected_at": "2026-12-10T00:58:19+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Allen Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 4,
+  "rolling": false,
+  "sha256": "4931774080347c062be30d6c4ff9eeacbf1f0ec1ab110b7d393da2f517189b5a",
+  "source_page": "https://www.allentownship.org/bos-minutes.html",
+  "text": "November 10, 2026",
+  "url": "https://www.allentownship.org/minutes/10nov26.pdf"
  }
 }

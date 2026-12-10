@@ -448,5 +448,23 @@
   "source_page": "https://www.lehightownship.com/bos_minutes.html",
   "text": "November 10, 2026 7:00 PM Municipal Building",
   "url": "https://www.lehightownship.com/minutes/10nov26.pdf"
+ },
+ "minutes_governing-body_2026-11-24_ac2e8e34f5": {
+  "board": "Governing Body",
+  "chars": 8069,
+  "collected_at": "2026-12-10T00:59:44+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Lehigh Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "ac2e8e34f5e52559da893e5584b3a7f3872590da6d2fe38f37388c7819246d00",
+  "source_page": "https://www.lehightownship.com/bos_minutes.html",
+  "text": "November 24, 2026 7:00 PM Municipal Building",
+  "url": "https://www.lehightownship.com/minutes/24nov26.pdf"
  }
 }
