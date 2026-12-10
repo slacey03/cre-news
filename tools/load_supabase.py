@@ -1,9 +1,11 @@
-"""Create/refresh the schema and upsert every collected document into Supabase Postgres.
-Reads data/<key>/documents.json + text files. Idempotent: safe to run after every collection."""
+"""Create/refresh the schema and upsert collected documents into Supabase Postgres.
+Reads data/<key>/documents.json + text files. Idempotent: safe to run after every collection.
+Only new or changed documents are written (same id + file hash + url/date/kind/title = skipped), in small committed
+batches, so a run takes minutes and never holds long locks that block the site or other jobs."""
 import glob, json, os, sys
 import psycopg
 sys.path.insert(0, os.path.dirname(__file__))
-from db import connect
+from db import connect, run_ddl
 from psycopg.types.json import Jsonb
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -18,11 +20,16 @@ def clean(x):
     return x
 
 
+BATCH = 200
+
+
 def main():
     conn = connect()
+    run_ddl(conn, open(os.path.join(ROOT, "db", "schema.sql")).read())
+    have = {r[0]: tuple(r[1:]) for r in conn.execute(
+        "select id, sha256, url, meeting_date::text, kind, title from documents").fetchall()}
     with conn:
-        conn.execute(open(os.path.join(ROOT, "db", "schema.sql")).read())
-        n = 0
+        n = skipped = pending = 0
         for idx in sorted(glob.glob(os.path.join(ROOT, "data", "*", "documents.json"))):
             key = os.path.basename(os.path.dirname(idx))
             docs = json.load(open(idx))
@@ -34,6 +41,10 @@ def main():
                          (key, first.get("municipality"), first.get("county")))
             for doc_id, v in docs.items():
                 v = clean(v)
+                title0 = v.get("title") or (v.get("text") if isinstance(v.get("text"), str) else None)
+                if have.get(f"{key}/{doc_id}") == (v.get("sha256"), v.get("url"), v.get("meeting_date") or None, v.get("kind"), title0):
+                    skipped += 1
+                    continue
                 tp = os.path.join(os.path.dirname(idx), "text", doc_id + ".txt")
                 body = open(tp, errors="replace").read().replace("\x00", "") if os.path.exists(tp) else None
                 title = v.get("title") or (v.get("text") if isinstance(v.get("text"), str) else None)
@@ -54,10 +65,13 @@ def main():
                      v.get("pages"), v.get("chars"), v.get("ocr"), v.get("rolling"),
                      Jsonb(v["agenda_items"]) if v.get("agenda_items") is not None else None, Jsonb(meta), body,
                      v.get("collected_at")))
-                n += 1
+                n += 1; pending += 1
+                if pending >= BATCH:
+                    conn.commit(); pending = 0
+                    print(f"  {n} written so far", flush=True)
         conn.commit()
         tot = conn.execute("select count(*), count(distinct municipality_key) from documents").fetchone()
-        print(f"Loaded {n} documents. Supabase now holds {tot[0]} documents from {tot[1]} municipalities.")
+        print(f"Wrote {n} new or changed documents ({skipped} unchanged, skipped). Supabase now holds {tot[0]} documents from {tot[1]} municipalities.")
 
 if __name__ == "__main__":
     main()

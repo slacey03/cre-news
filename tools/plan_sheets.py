@@ -1,0 +1,212 @@
+"""
+Plan sheets: find the site/sketch/land-development plan drawings inside the PDFs ZoningTrack has already collected,
+and save a preview image of each, so members see the plan on the project.
+
+How a plan sheet is recognized: by page size. Engineering drawings are printed on oversized sheets (11x17 and up:
+24x36, 30x42...), so any page whose long side is >= ~16.7 in (1200 pt) is treated as a drawing. This works even when
+the drawing has no readable text. Letter/legal pages (agenda text, letters, reports) are ignored.
+
+- Which PDFs: agendas, packets, county reviews, decisions (not minutes) with 3+ pages from the last 24 months;
+  those already tied to a project first, newest first. Each PDF is checked once (plan_docs table).
+- Politeness: robots.txt is respected for every host, one request at a time, a pause between downloads.
+- Previews: JPEG, ~1600 px wide, at most 12 sheets per PDF, saved to the private 'plans' storage bucket.
+  Only signed-in members can view them (storage policy in db/access.sql). The original stays on the town's site and
+  is always linked.
+
+Run: python tools/plan_sheets.py [max_docs]   (time-boxed by PLAN_MINUTES, default 40)
+"""
+import io, os, re, sys, time, urllib.robotparser
+from urllib.parse import urlparse
+sys.path.insert(0, os.path.dirname(__file__))
+import requests
+from db import connect, run_ddl
+
+UA = "ZoningTrack (zoningtrack.com)"
+SB_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
+SB_KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
+BUCKET = "plans"
+MIN_LONG_SIDE = 1200          # points (1/72 in): >= ~16.7 in
+MAX_SHEETS = 12
+MAX_MB = 120
+WIDTH_PX = 1600
+MAX_DOCS = int(sys.argv[1]) if len(sys.argv) > 1 else 400
+DEADLINE = time.time() + 60 * int(os.environ.get("PLAN_MINUTES", "40"))
+
+SETUP = """
+create table if not exists plan_docs (document_id text primary key, checked_at timestamptz default now(),
+  status text, pages int, sheets int, note text);
+alter table plan_docs enable row level security;
+create table if not exists plan_sheets (document_id text not null, page int not null, w real, h real, path text not null,
+  created_at timestamptz default now(), primary key (document_id, page));
+alter table plan_sheets enable row level security;
+"""
+
+CANDIDATES = """
+select d.id, d.url, exists (select 1 from projects p where p.document_id = d.id) as linked
+  from documents d
+ where d.meeting_date >= current_date - 730 and d.pages >= 3 and coalesce(d.kind, '') <> 'minutes'
+   and d.url like 'http%%'
+   and not exists (select 1 from plan_docs x where x.document_id = d.id)
+ order by linked desc, d.meeting_date desc
+ limit %s"""
+
+_robots = {}
+
+
+def allowed(url):
+    h = urlparse(url)
+    base = f"{h.scheme}://{h.netloc}"
+    if base not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            r = requests.get(base + "/robots.txt", timeout=20, headers={"User-Agent": UA})
+            rp.parse(r.text.splitlines() if r.ok else [])
+        except Exception:
+            rp.parse([])
+        _robots[base] = rp
+    return _robots[base].can_fetch(UA, url)
+
+
+def ensure_bucket():
+    h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
+    r = requests.get(f"{SB_URL}/storage/v1/bucket/{BUCKET}", headers=h, timeout=30)
+    if r.status_code == 200:
+        return
+    r = requests.post(f"{SB_URL}/storage/v1/bucket", headers=h, timeout=30,
+                      json={"id": BUCKET, "name": BUCKET, "public": False, "file_size_limit": 5_000_000,
+                            "allowed_mime_types": ["image/jpeg"]})
+    if r.status_code not in (200, 201) and "already exists" not in r.text:
+        raise SystemExit(f"could not create storage bucket: {r.status_code} {r.text[:200]}")
+
+
+def upload(path, data):
+    r = requests.post(f"{SB_URL}/storage/v1/object/{BUCKET}/{path}", data=data, timeout=60,
+                      headers={"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY,
+                               "Content-Type": "image/jpeg", "x-upsert": "true", "cache-control": "31536000"})
+    if r.status_code not in (200, 201):
+        raise RuntimeError(f"upload {r.status_code} {r.text[:120]}")
+
+
+def safe(doc_id):
+    return re.sub(r"[^A-Za-z0-9._-]+", "_", doc_id)[:180]
+
+
+# An oversized page is only a drawing if it reads like one: towns also print budgets, bid tabs and reports on 11x17.
+PLAN_WORDS = [re.compile(x, re.I) for x in (
+    r"\bscale\b", r"\bnorth\b", r"sheet\s*(no\.?\s*)?\d", r"\blegend\b", r"\bproposed\b", r"\bexisting\b|\bex\.\s",
+    r"set\s?back", r"right[- ]of[- ]way|r\.o\.w|\br/w\b", r"\bcurb", r"site plan|sketch plan|land development|subdivision|lot line",
+    r"\bp\.e\.|professional engineer|land surveyor|registered surveyor", r"zoning (district|data|requirements)",
+    r"tax parcel|\bparcel\b|\btmp\b|\bpin\b", r"\bacres?\b|\bac\.|square feet|\bs\.f\.", r"contour|grading|elev\.?\s|benchmark",
+    r"\bsite data\b|\bsite notes\b|general notes", r"\bstreet\b|\b(st|rd|ave|pike|hwy)\.?\b")]
+
+
+def is_drawing(page):
+    text = page.get_text()
+    words = len(text.split())
+    dollars = text.count("$")
+    kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
+    if dollars >= 5 and kw < 4:
+        return False, f"table ({dollars} $)"
+    if kw >= 3:
+        return True, f"{kw} drawing terms"
+    if words < 40 and page.get_images():
+        return True, "scanned drawing"
+    return False, f"{kw} drawing terms, {words} words"
+
+
+def sheets_of(pdf_bytes):
+    import pymupdf as fitz
+    doc = fitz.open(stream=pdf_bytes, filetype="pdf")
+    found = []
+    for i, page in enumerate(doc):
+        w, h = page.rect.width, page.rect.height
+        if max(w, h) >= MIN_LONG_SIDE:
+            ok, why = is_drawing(page)
+            if os.environ.get("PLAN_DEBUG"):
+                print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
+            if ok:
+                found.append((i, w, h))
+    out = []
+    for i, w, h in found[:MAX_SHEETS]:
+        page = doc[i]
+        zoom = WIDTH_PX / max(w, h)
+        pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
+        out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72)))
+    return len(doc), len(found), out
+
+
+def reset(conn):
+    paths = [r[0] for r in conn.execute("select path from plan_sheets").fetchall()]
+    h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
+    for i in range(0, len(paths), 100):
+        requests.delete(f"{SB_URL}/storage/v1/object/{BUCKET}", headers=h, json={"prefixes": paths[i:i + 100]}, timeout=60)
+    conn.execute("delete from plan_sheets"); conn.execute("delete from plan_docs"); conn.commit()
+    print(f"reset: removed {len(paths)} previews")
+
+
+def main():
+    if not (SB_URL and SB_KEY):
+        raise SystemExit("SUPABASE_URL / SUPABASE_SERVICE_KEY missing")
+    conn = connect()
+    run_ddl(conn, SETUP)
+    ensure_bucket()
+    if os.environ.get("PLAN_RESET") == "yes":
+        reset(conn)
+    todo = conn.execute(CANDIDATES, (MAX_DOCS,)).fetchall()
+    print(f"{len(todo)} PDFs to check this run")
+    stats = {"checked": 0, "with_plans": 0, "sheets": 0, "skipped": 0, "errors": 0}
+    last_host = {}
+    for doc_id, url, linked in todo:
+        if time.time() > DEADLINE:
+            print("time box reached; the rest continue next run"); break
+        status, pages, n, note = "ok", None, 0, None
+        try:
+            if not allowed(url):
+                status = "robots"
+            else:
+                host = urlparse(url).netloc
+                wait = 2 - (time.time() - last_host.get(host, 0))
+                if wait > 0:
+                    time.sleep(wait)
+                r = requests.get(url, timeout=90, headers={"User-Agent": UA}, stream=True)
+                last_host[host] = time.time()
+                body = r.raw.read(MAX_MB * 1_000_000 + 1, decode_content=True) if r.ok else b""
+                if not r.ok:
+                    status = f"http {r.status_code}"
+                elif len(body) > MAX_MB * 1_000_000:
+                    status, note = "too big", f">{MAX_MB} MB"
+                elif not body.startswith(b"%PDF"):
+                    status = "not pdf"
+                else:
+                    pages, total, imgs = sheets_of(body)
+                    for pno, w, h, jpg in imgs:
+                        path = f"{safe(doc_id)}/p{pno}.jpg"
+                        upload(path, jpg)
+                        conn.execute("""insert into plan_sheets (document_id, page, w, h, path) values (%s,%s,%s,%s,%s)
+                                        on conflict (document_id, page) do update set path = excluded.path, w = excluded.w, h = excluded.h""",
+                                     (doc_id, pno, w, h, path))
+                    n = len(imgs)
+                    note = f"{total} drawing pages" if total else None
+        except Exception as ex:
+            status, note = "error", str(ex)[:200]
+            stats["errors"] += 1
+        conn.execute("""insert into plan_docs (document_id, status, pages, sheets, note) values (%s,%s,%s,%s,%s)
+                        on conflict (document_id) do update set checked_at = now(), status = excluded.status,
+                          pages = excluded.pages, sheets = excluded.sheets, note = excluded.note""",
+                     (doc_id, status, pages, n, note))
+        conn.commit()
+        stats["checked"] += 1
+        if status != "ok":
+            stats["skipped"] += 1
+        if n:
+            stats["with_plans"] += 1; stats["sheets"] += n
+            print(f"  plans: {doc_id} ({n} sheets{', project' if linked else ''})", flush=True)
+    left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3
+                             and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
+                             and not exists (select 1 from plan_docs x where x.document_id = d.id)""").fetchone()[0]
+    print(f"checked {stats['checked']} PDFs: {stats['with_plans']} had plan sheets ({stats['sheets']} previews saved); "
+          f"{stats['skipped']} skipped (robots/blocked/not PDF), {stats['errors']} errors; {left} PDFs left to check")
+
+
+if __name__ == "__main__":
+    main()

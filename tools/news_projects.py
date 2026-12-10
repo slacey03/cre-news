@@ -171,7 +171,10 @@ def main():
         try:
             projects, usage = extract(client, a, text)
         except Exception as ex:
-            print("  AI error:", str(ex)[:120]); time.sleep(5); continue
+            print("  AI error:", str(ex)[:120])
+            if "401" in str(ex) or "403" in str(ex) or "authentication" in str(ex).lower():
+                sys.exit("::error::Anthropic rejected the API key; stopping (see the AI key check step)")
+            time.sleep(5); continue
         tin += usage.input_tokens; tout += usage.output_tokens
         pub = (a.get("published") or "")[:10] or None
         with conn.cursor() as c:
