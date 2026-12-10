@@ -240,3 +240,14 @@ create function public.news_pins() returns table (article_id text, lat double pr
 $$;
 revoke all on function public.news_pins() from public;
 grant execute on function public.news_pins() to authenticated;
+
+-- Plan sheets (tools/plan_sheets.py): preview images of the drawing pages in collected PDFs. Members with ZoningTrack
+-- access can list them and view the images (private 'plans' storage bucket); the public cannot.
+create table if not exists plan_sheets (document_id text not null, page int not null, w real, h real, path text not null,
+  created_at timestamptz default now(), primary key (document_id, page));
+alter table plan_sheets enable row level security;
+drop policy if exists members_read_plan_sheets on plan_sheets;
+create policy members_read_plan_sheets on plan_sheets for select to authenticated using ((select public.has_zoning()));
+drop policy if exists members_read_plans on storage.objects;
+create policy members_read_plans on storage.objects for select to authenticated
+  using (bucket_id = 'plans' and (select public.has_zoning()));
