@@ -91,6 +91,29 @@ def safe(doc_id):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", doc_id)[:180]
 
 
+# An oversized page is only a drawing if it reads like one: towns also print budgets, bid tabs and reports on 11x17.
+PLAN_WORDS = [re.compile(x, re.I) for x in (
+    r"\bscale\b", r"\bnorth\b", r"sheet\s*(no\.?\s*)?\d", r"\blegend\b", r"\bproposed\b", r"\bexisting\b|\bex\.\s",
+    r"set\s?back", r"right[- ]of[- ]way|r\.o\.w|\br/w\b", r"\bcurb", r"site plan|sketch plan|land development|subdivision|lot line",
+    r"\bp\.e\.|professional engineer|land surveyor|registered surveyor", r"zoning (district|data|requirements)",
+    r"tax parcel|\bparcel\b|\btmp\b|\bpin\b", r"\bacres?\b|\bac\.|square feet|\bs\.f\.", r"contour|grading|elev\.?\s|benchmark",
+    r"\bsite data\b|\bsite notes\b|general notes", r"\bstreet\b|\b(st|rd|ave|pike|hwy)\.?\b")]
+
+
+def is_drawing(page):
+    text = page.get_text()
+    words = len(text.split())
+    dollars = text.count("$")
+    kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
+    if dollars >= 5 and kw < 4:
+        return False, f"table ({dollars} $)"
+    if kw >= 3:
+        return True, f"{kw} drawing terms"
+    if words < 40 and page.get_images():
+        return True, "scanned drawing"
+    return False, f"{kw} drawing terms, {words} words"
+
+
 def sheets_of(pdf_bytes):
     import pymupdf as fitz
     doc = fitz.open(stream=pdf_bytes, filetype="pdf")
@@ -98,7 +121,11 @@ def sheets_of(pdf_bytes):
     for i, page in enumerate(doc):
         w, h = page.rect.width, page.rect.height
         if max(w, h) >= MIN_LONG_SIDE:
-            found.append((i, w, h))
+            ok, why = is_drawing(page)
+            if os.environ.get("PLAN_DEBUG"):
+                print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
+            if ok:
+                found.append((i, w, h))
     out = []
     for i, w, h in found[:MAX_SHEETS]:
         page = doc[i]
@@ -108,12 +135,23 @@ def sheets_of(pdf_bytes):
     return len(doc), len(found), out
 
 
+def reset(conn):
+    paths = [r[0] for r in conn.execute("select path from plan_sheets").fetchall()]
+    h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
+    for i in range(0, len(paths), 100):
+        requests.delete(f"{SB_URL}/storage/v1/object/{BUCKET}", headers=h, json={"prefixes": paths[i:i + 100]}, timeout=60)
+    conn.execute("delete from plan_sheets"); conn.execute("delete from plan_docs"); conn.commit()
+    print(f"reset: removed {len(paths)} previews")
+
+
 def main():
     if not (SB_URL and SB_KEY):
         raise SystemExit("SUPABASE_URL / SUPABASE_SERVICE_KEY missing")
     conn = connect()
     run_ddl(conn, SETUP)
     ensure_bucket()
+    if os.environ.get("PLAN_RESET") == "yes":
+        reset(conn)
     todo = conn.execute(CANDIDATES, (MAX_DOCS,)).fetchall()
     print(f"{len(todo)} PDFs to check this run")
     stats = {"checked": 0, "with_plans": 0, "sheets": 0, "skipped": 0, "errors": 0}
