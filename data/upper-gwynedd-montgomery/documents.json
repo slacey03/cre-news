@@ -838,5 +838,35 @@
   "pages": 6,
   "title": "Board of Commissioners Minutes",
   "url": "https://www.uppergwynedd.org/AgendaCenter/ViewFile/Minutes/_10222026-136"
+ },
+ "minutes_11102026-138": {
+  "board": "Board of Commissioners",
+  "chars": 13582,
+  "collected_at": "2026-12-10T00:58:30+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_11102026-138",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Upper Gwynedd Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://www.uppergwynedd.org/AgendaCenter/ViewFile/Minutes/_11102026-138"
+ },
+ "minutes_11162026-140": {
+  "board": "Board of Commissioners",
+  "chars": 14359,
+  "collected_at": "2026-12-10T00:58:00+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_11162026-140",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Upper Gwynedd Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://www.uppergwynedd.org/AgendaCenter/ViewFile/Minutes/_11162026-140"
  }
 }

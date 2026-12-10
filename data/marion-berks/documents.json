@@ -389,6 +389,21 @@
   "title": "Board of Supervisors Meeting",
   "url": "https://www.mariontwpberks.com/AgendaCenter/ViewFile/Agenda/_11192026-64"
  },
+ "agenda_12102026-65": {
+  "board": "Board of Supervisors",
+  "chars": 5908,
+  "collected_at": "2026-12-10T00:57:59+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12102026-65",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Marion Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Workshop Meeting",
+  "url": "https://www.mariontwpberks.com/AgendaCenter/ViewFile/Agenda/_12102026-65"
+ },
  "minutes_03192026-45": {
   "board": "Board of Supervisors",
   "chars": 8612,

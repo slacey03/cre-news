@@ -134,6 +134,21 @@
   "title": "Agenda for the November 2026 Public Meeting and minutes from the October 2026 Public Meeting",
   "url": "https://www.eastmckeesportboro.com/AgendaCenter/ViewFile/Agenda/_11122026-12"
  },
+ "agenda_12102026-13": {
+  "board": "Borough Council",
+  "chars": 2568,
+  "collected_at": "2026-12-10T00:58:14+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12102026-13",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "East McKeesport Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Agenda for the December 2026 meeting and minutes from the November meeting.",
+  "url": "https://www.eastmckeesportboro.com/AgendaCenter/ViewFile/Agenda/_12102026-13"
+ },
  "minutes_02122026-3": {
   "board": "Borough Council",
   "chars": 5887,
@@ -223,5 +238,20 @@
   "pages": 7,
   "title": "Borough Council Minutes",
   "url": "https://www.eastmckeesportboro.com/AgendaCenter/ViewFile/Minutes/_11122026-12"
+ },
+ "minutes_12102026-13": {
+  "board": "Borough Council",
+  "chars": 6929,
+  "collected_at": "2026-12-10T00:58:24+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_12102026-13",
+  "kind": "minutes",
+  "meeting_date": "2026-12-10",
+  "municipality": "East McKeesport Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Minutes",
+  "url": "https://www.eastmckeesportboro.com/AgendaCenter/ViewFile/Minutes/_12102026-13"
  }
 }

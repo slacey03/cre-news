@@ -149,6 +149,21 @@
   "title": "Centre County Planning Commission 11/17/2026",
   "url": "https://www.centrecountypa.gov/AgendaCenter/ViewFile/Agenda/_11172026-2449"
  },
+ "agenda_12152026-2468": {
+  "board": "Planning Commission",
+  "chars": 1026,
+  "collected_at": "2026-12-10T00:58:20+00:00",
+  "county": "Centre",
+  "doc_id": "agenda_12152026-2468",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Centre County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Centre County Planning Commission 12/15/2026",
+  "url": "https://www.centrecountypa.gov/AgendaCenter/ViewFile/Agenda/_12152026-2468"
+ },
  "minutes_01202026-2257": {
   "board": "Planning Commission",
   "chars": 25529,
