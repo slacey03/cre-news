@@ -527,10 +527,10 @@ const SLIM = 'id,municipality_key,municipality,county,name,address,parcel,plan_n
 async function loadPlans(r) {
   if (r._plans !== undefined || r._plansLoading) return;
   r._plansLoading = true;
-  const docs = [...new Set((r.timeline || []).map(t => t.document_id).filter(d => d && !/^(dep|news):/.test(String(d))))];
   let plans = [];
-  if (docs.length) {
-    const { data } = await sb.from('plan_sheets').select('document_id,page,path,score,label').in('document_id', docs)
+  {
+    // only sheets whose title block matched THIS project (tools/plan_sheets.py assigns them)
+    const { data } = await sb.from('plan_links').select('document_id,page,path,score,label').eq('project_id', String(r.id))
       .order('score', { ascending: false }).order('page', { ascending: true }).limit(36);
     if (data && data.length) {
       const signed = await sb.storage.from('plans').createSignedUrls(data.map(x => x.path), 3600);
@@ -796,7 +796,7 @@ function renderDetail() {
   const el = document.getElementById('detail');
   if (!r) { el.innerHTML = ''; return; }
   if (member && !r.timeline) loadTimeline(r);   // shows the rest now; the meeting history fills in when it arrives
-  if (paid && r.timeline && r._plans === undefined) loadPlans(r);
+  if (paid && r._plans === undefined) loadPlans(r);
   const head = `
     <button class="btn back-btn" onclick="closeDetail()">← Back to list</button>
     <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
