@@ -16,6 +16,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install "psycopg[binary]" anthropic requests trafilatura googlenewsdecoder
+      - name: Check the AI key (free; emails the owner if Anthropic rejects it)
+        run: python tools/ai_check.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
       - name: Read stories
         run: python tools/news_projects.py
         env:
