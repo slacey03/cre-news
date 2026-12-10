@@ -11,7 +11,7 @@ concurrency: { group: load-supabase, cancel-in-progress: false }
 jobs:
   load:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
