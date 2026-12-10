@@ -119,6 +119,21 @@
   "title": "08_2026M",
   "url": "http://www.berntownship.org/newsite/wp-content/uploads/08_2026-Plannning-Commission-1.pdf"
  },
+ "agenda23ba14fb9a27": {
+  "board": "Planning Commission",
+  "chars": 5267,
+  "collected_at": "2026-12-10T01:01:52+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-01",
+  "municipality": "Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "http://www.berntownship.org/newsite/township-of-bern/planning-commission/",
+  "title": "11_2026M",
+  "url": "http://www.berntownship.org/newsite/wp-content/uploads/11_2026-Plannning-Commission.pdf"
+ },
  "agenda37d392062125": {
   "board": "Planning Commission",
   "chars": 277,
@@ -268,6 +283,21 @@
   "source_page": "http://www.berntownship.org/newsite/township-of-bern/planning-commission/",
   "title": "08_2026 Amended Agenda",
   "url": "http://www.berntownship.org/newsite/wp-content/uploads/PC-agenda-8-11-26-Revised-2.pdf"
+ },
+ "agenda7a562959448a": {
+  "board": "Planning Commission",
+  "chars": 654,
+  "collected_at": "2026-12-10T01:01:52+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.berntownship.org/newsite/township-of-bern/planning-commission/",
+  "title": "12_2026",
+  "url": "http://www.berntownship.org/newsite/wp-content/uploads/PC-agenda-12-8-26-REV-20261202.pdf"
  },
  "agendaab42cbfad6bb": {
   "board": "Planning Commission",

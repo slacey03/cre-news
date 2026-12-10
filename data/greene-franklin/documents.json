@@ -854,6 +854,21 @@
   "title": "2025-07-08",
   "url": "https://greenetwp.org/wp-content/uploads/2025/07/Mins-7.8.25-Reg.pdf"
  },
+ "minutes17532e9a4ed0": {
+  "board": "Township Meetings",
+  "chars": 9822,
+  "collected_at": "2026-12-10T01:02:41+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Greene Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://greenetwp.org/minutes/",
+  "title": "2026-11-10",
+  "url": "https://greenetwp.org/wp-content/uploads/2026/12/Mins-11.10.26-Reg.pdf"
+ },
  "minutes2256f78f3e13": {
   "board": "Township Meetings",
   "chars": 14737,
@@ -1498,6 +1513,21 @@
   "source_page": "https://greenetwp.org/minutes/",
   "title": "2026-6-09",
   "url": "https://greenetwp.org/wp-content/uploads/2026/06/Mins-6.9.26-Reg.pdf"
+ },
+ "minutesf12cddb1aaed": {
+  "board": "Township Meetings",
+  "chars": 6061,
+  "collected_at": "2026-12-10T01:02:46+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Greene Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://greenetwp.org/minutes/",
+  "title": "2026-11-24",
+  "url": "https://greenetwp.org/wp-content/uploads/2026/12/Mins-11.24.26-Reg.pdf"
  },
  "minutesf6554e2f1db6": {
   "board": "Township Meetings",

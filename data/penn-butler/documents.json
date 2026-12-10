@@ -854,6 +854,21 @@
   "title": "November 12, 2025",
   "url": "https://penntownship.org/wp-content/uploads/2025/12/November-12-2025-2.pdf"
  },
+ "agendaa4e66af78b34": {
+  "board": "Board of Supervisors",
+  "chars": 10943,
+  "collected_at": "2026-12-10T01:07:02+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-11-24",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://penntownship.org/documents/",
+  "title": "November 24, 2026",
+  "url": "https://penntownship.org/wp-content/uploads/2026/12/November-24-2026.pdf"
+ },
  "agendaae157867ef74": {
   "board": "Board of Supervisors",
   "chars": 9462,
@@ -1663,6 +1678,21 @@
   "source_page": "https://penntownship.org/document-category/2025-board-of-supervisor-minutes/",
   "title": "November 12, 2025",
   "url": "https://penntownship.org/wp-content/uploads/2025/12/November-12-2025-2.pdf"
+ },
+ "minutesa4e66af78b34": {
+  "board": "Board of Supervisors",
+  "chars": 10943,
+  "collected_at": "2026-12-10T01:07:08+00:00",
+  "county": "Butler",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://penntownship.org/document-category/2026-board-of-supervisor-minutes/",
+  "title": "November 24, 2026",
+  "url": "https://penntownship.org/wp-content/uploads/2026/12/November-24-2026.pdf"
  },
  "minutesae157867ef74": {
   "board": "Board of Supervisors",
