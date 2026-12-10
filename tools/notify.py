@@ -180,7 +180,8 @@ OWNER = set()
 # Before launch, the weekly digest also goes to these members (sha256 of their emails; Seth approved Dec 4, 2026).
 # Tests and alerts still go to the owner only.
 DIGEST_ALSO = {"8cee59bb01179abc8441dffb72d7dcd8e17730bb0ee83129343cab693eab0cc3",   # Summit Realty Advisors member
-               "75a70b0ffc526998adbe6e8f36e242f01b3bfa354d5708431383ea2067dddfc9"}   # member added Nov 12 (gets it once he has signed in)
+               "75a70b0ffc526998adbe6e8f36e242f01b3bfa354d5708431383ea2067dddfc9",   # member added Nov 12 (gets it once he has signed in)
+               "0faa0a8c0c4a3604fa91d58b43520a744c08cde04a55a70e1eec9a8bb68110a1"}   # Bennett Williams trial user (Seth approved Dec 9, 2026)
 
 
 def send(to, subject, body_html, token=None, what="all", also=()):
