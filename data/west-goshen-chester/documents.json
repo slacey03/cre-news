@@ -1423,5 +1423,20 @@
   "pages": 11,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.westgoshen.org/AgendaCenter/ViewFile/Minutes/_11052026-713"
+ },
+ "minutes_11102026-715": {
+  "board": "Planning Commission",
+  "chars": 4728,
+  "collected_at": "2026-12-10T00:57:58+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-715",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Goshen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.westgoshen.org/AgendaCenter/ViewFile/Minutes/_11102026-715"
  }
 }

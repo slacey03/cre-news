@@ -1094,6 +1094,36 @@
   "title": "Borough Council Meeting Documents (PDF)",
   "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Agenda/_12082026-1118"
  },
+ "agenda_12152026-1119": {
+  "board": "Borough Council",
+  "chars": 1165,
+  "collected_at": "2026-12-10T00:57:57+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12152026-1119",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Wyomissing Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Borough Council Meeting Agenda (PDF)",
+  "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Agenda/_12152026-1119"
+ },
+ "agenda_12152026-1120": {
+  "board": "Borough Council",
+  "chars": 131112,
+  "collected_at": "2026-12-10T00:58:07+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12152026-1120",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Wyomissing Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 58,
+  "title": "Borough Council Meeting Documents (PDF)",
+  "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Agenda/_12152026-1120"
+ },
  "minutes_01052026-964": {
   "board": "Borough Council",
   "chars": 10671,
@@ -1348,5 +1378,20 @@
   "pages": 8,
   "title": "Borough Council Minutes",
   "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Minutes/_11032026-1112"
+ },
+ "minutes_11102026-1113": {
+  "board": "Borough Council",
+  "chars": 34786,
+  "collected_at": "2026-12-10T00:58:19+00:00",
+  "county": "Berks",
+  "doc_id": "minutes_11102026-1113",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Wyomissing Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 13,
+  "title": "Borough Council Minutes",
+  "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Minutes/_11102026-1113"
  }
 }
