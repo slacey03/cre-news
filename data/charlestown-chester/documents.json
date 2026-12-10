@@ -718,5 +718,20 @@
   "pages": 2,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Minutes/_09082026-239"
+ },
+ "minutes_10052026-243": {
+  "board": "Board of Supervisors",
+  "chars": 11920,
+  "collected_at": "2026-12-10T00:58:35+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10052026-243",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Minutes/_10052026-243"
  }
 }
