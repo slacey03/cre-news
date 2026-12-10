@@ -15,6 +15,10 @@ insert into members (email_hash, note) values
 insert into members (email_hash, note, expires_at) values
   ('8cee59bb01179abc8441dffb72d7dcd8e17730bb0ee83129343cab693eab0cc3', 'complimentary through 2027-06-30 (added by owner 2026-11-19, extended 2026-12-04)', '2027-07-01 00:00 America/New_York')
   on conflict (email_hash) do update set note = excluded.note, expires_at = excluded.expires_at;
+-- extended free trial (Bennett Williams sign-up) through Dec 31, 2026 (Eastern); extended by owner Dec 9, 2026; ends on its own
+insert into members (email_hash, note, expires_at) values
+  ('0faa0a8c0c4a3604fa91d58b43520a744c08cde04a55a70e1eec9a8bb68110a1', 'trial extended by owner through 2026-12-31 (added 2026-12-09)', '2027-01-01 00:00 America/New_York')
+  on conflict (email_hash) do update set note = excluded.note, expires_at = excluded.expires_at;
 -- complimentary access through May 1, 2027 (Eastern); added by owner Dec 7, 2026; ends on its own
 insert into members (email_hash, note, expires_at) values
   ('5d06a7b7b0020c7e86741b981839ce6b4d920b7a6674d67c9d79121f5fd87c7a', 'complimentary through 2027-05-01 (added by owner 2026-12-07)', '2027-05-02 00:00 America/New_York')
