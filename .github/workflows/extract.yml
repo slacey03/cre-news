@@ -43,3 +43,11 @@ jobs:
         run: pip install requests && python tools/geocode.py
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      - name: Match plan sheets to projects (only sheets whose title block names the project)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: pip install -q requests && python tools/plan_sheets.py --assign-only
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}

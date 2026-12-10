@@ -253,3 +253,9 @@ create policy members_read_plan_sheets on plan_sheets for select to authenticate
 drop policy if exists members_read_plans on storage.objects;
 create policy members_read_plans on storage.objects for select to authenticated
   using (bucket_id = 'plans' and (select public.has_zoning()));
+
+create table if not exists plan_links (project_id text not null, document_id text not null, page int not null,
+  path text not null, score real, label text, how text, primary key (project_id, document_id, page));
+alter table plan_links enable row level security;
+drop policy if exists members_read_plan_links on plan_links;
+create policy members_read_plan_links on plan_links for select to authenticated using ((select public.has_zoning()));

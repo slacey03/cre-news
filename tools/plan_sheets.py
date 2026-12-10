@@ -29,7 +29,7 @@ MIN_LONG_SIDE = 1200          # points (1/72 in): >= ~16.7 in
 MAX_SHEETS = 12
 MAX_MB = 120
 WIDTH_PX = 1600
-MAX_DOCS = int(sys.argv[1]) if len(sys.argv) > 1 else 400
+MAX_DOCS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 400
 DEADLINE = time.time() + 60 * int(os.environ.get("PLAN_MINUTES", "40"))
 
 SETUP = """
@@ -41,6 +41,10 @@ create table if not exists plan_sheets (document_id text not null, page int not 
 alter table plan_sheets enable row level security;
 alter table plan_sheets add column if not exists score real default 0;
 alter table plan_sheets add column if not exists label text;
+alter table plan_sheets add column if not exists text text;
+create table if not exists plan_links (project_id text not null, document_id text not null, page int not null,
+  path text not null, score real, label text, how text, primary key (project_id, document_id, page));
+alter table plan_links enable row level security;
 """
 
 CANDIDATES = """
@@ -141,15 +145,91 @@ def sheets_of(pdf_bytes):
             if os.environ.get("PLAN_DEBUG"):
                 print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
             if ok:
-                found.append((i, w, h) + rank(page))
+                found.append((i, w, h) + rank(page) + (page.get_text()[:6000],))
     best = sorted(found, key=lambda f: (-f[3], f[0]))[:MAX_SHEETS]
     out = []
-    for i, w, h, score, label in sorted(best, key=lambda f: f[0]):
+    for i, w, h, score, label, text in sorted(best, key=lambda f: f[0]):
         page = doc[i]
         zoom = WIDTH_PX / max(w, h)
         pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
-        out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72), score, label))
+        out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72), score, label, text))
     return len(doc), len(found), out
+
+
+# ---------- which project does a sheet belong to? ----------
+# A packet often covers several projects, so a sheet is attached only to the project its title block names:
+# the project's street address, distinctive words of its name/applicant/owner, or its parcel number.
+GENERIC = set("""plan plans site sketch land development subdivision preliminary final record review township borough city
+county pennsylvania street road avenue drive lane pike highway route north south east west lot lots parcel parcels
+proposed existing amendment text zoning hearing board planning commission conditional special exception variance
+appeal request application project property properties building buildings phase llc inc company associates partners
+group holdings estate real the and for with from residential commercial industrial mixed use center plaza park
+village crossing square place court ridge creek farm farms hill hills new old upper lower main""".split())
+
+
+def _words(*vals):
+    out = set()
+    for v in vals:
+        for w in re.findall(r"[a-z][a-z'\-]{3,}", (v or "").lower()):
+            w = w.strip("'-")
+            if len(w) >= 4 and w not in GENERIC:
+                out.add(w)
+    return out
+
+
+def match_score(text, proj):
+    import addr
+    t = (text or "").lower()
+    if not t.strip():
+        return 0, ""
+    score, why = 0, []
+    for a in addr.parse(proj["address"] or "")[:3]:
+        num, name = a[0], a[2]
+        if num and name and re.search(rf"\b{re.escape(str(num))}\b", t) and re.search(rf"\b{re.escape(name)}\b", t):
+            score += 6; why.append("address"); break
+    par = re.sub(r"\D", "", proj["parcel"] or "")
+    if len(par) >= 6 and par in re.sub(r"\D", "", t):
+        score += 4; why.append("parcel")
+    flat = " ".join(re.findall(r"[a-z0-9]+", t))
+    for field, pts in (("name", 5), ("applicant", 4), ("owner", 4)):
+        phrase = " ".join(re.findall(r"[a-z0-9]+", re.sub(r"\(.*?\)|\b(llc|inc|lp|l\.p|corp|co)\b\.?", " ", (proj[field] or "").lower())))
+        if len(phrase) >= 10 and len(phrase.split()) >= 2 and f" {phrase} " in f" {flat} ":
+            score += pts; why.append(f"{field} on sheet"); break
+    hits = [w for w in _words(proj["name"], proj["applicant"], proj["owner"]) if re.search(rf"\b{re.escape(w)}\b", t)]
+    if hits:
+        score += min(len(hits), 3) * 2; why.append("name: " + ", ".join(sorted(hits)[:3]))
+    return score, "; ".join(why)
+
+
+def assign(conn):
+    """Rebuild plan_links: each sheet -> the one project it names. Runs after every plan run and pipeline rebuild."""
+    sheets = conn.execute("select document_id, page, path, score, label, text from plan_sheets").fetchall()
+    docs = sorted({s[0] for s in sheets})
+    projs = {}
+    for i in range(0, len(docs), 200):
+        for pid, name, address, applicant, owner, parcel, doc in conn.execute("""
+              select p.id::text, p.name, p.address, p.applicant, p.owner, p.parcel, t->>'document_id'
+                from pipeline p, jsonb_array_elements(p.timeline) t where t->>'document_id' = any(%s)""", (docs[i:i + 200],)).fetchall():
+            projs.setdefault(doc, {})[pid] = dict(name=name, address=address, applicant=applicant, owner=owner, parcel=parcel)
+    links = []
+    for doc, page, path, score, label, text in sheets:
+        cands = projs.get(doc, {})
+        if not cands:
+            continue
+        scored = sorted(((match_score(text, p), pid) for pid, p in cands.items()), key=lambda x: -x[0][0])
+        (best, why), pid = scored[0]
+        second = scored[1][0][0] if len(scored) > 1 else -1
+        if best >= 4 and best > second:
+            links.append((pid, doc, page, path, score, label, why))
+        elif len(cands) == 1 and (cands[pid]["address"] or "").strip() and not (text or "").strip():
+            links.append((pid, doc, page, path, score, label, "only project in this document (scanned sheet)"))
+    with conn.transaction():
+        conn.execute("delete from plan_links")
+        with conn.cursor() as cur:
+            cur.executemany("insert into plan_links (project_id, document_id, page, path, score, label, how) values (%s,%s,%s,%s,%s,%s,%s) on conflict do nothing", links)
+    conn.commit()
+    n_proj = len({l[0] for l in links})
+    print(f"plan matching: {len(links)} of {len(sheets)} sheets matched to {n_proj} projects; the rest stay hidden")
 
 
 def reset(conn):
@@ -157,7 +237,7 @@ def reset(conn):
     h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
     for i in range(0, len(paths), 100):
         requests.delete(f"{SB_URL}/storage/v1/object/{BUCKET}", headers=h, json={"prefixes": paths[i:i + 100]}, timeout=60)
-    conn.execute("delete from plan_sheets"); conn.execute("delete from plan_docs"); conn.commit()
+    conn.execute("delete from plan_sheets"); conn.execute("delete from plan_docs"); conn.execute("delete from plan_links"); conn.commit()
     print(f"reset: removed {len(paths)} previews")
 
 
@@ -169,6 +249,8 @@ def main():
     ensure_bucket()
     if os.environ.get("PLAN_RESET") == "yes":
         reset(conn)
+    if "--assign-only" in sys.argv:
+        assign(conn); return
     todo = conn.execute(CANDIDATES, (MAX_DOCS,)).fetchall()
     print(f"{len(todo)} PDFs to check this run")
     stats = {"checked": 0, "with_plans": 0, "sheets": 0, "skipped": 0, "errors": 0}
@@ -196,13 +278,13 @@ def main():
                     status = "not pdf"
                 else:
                     pages, total, imgs = sheets_of(body)
-                    for pno, w, h, jpg, score, label in imgs:
+                    for pno, w, h, jpg, score, label, text in imgs:
                         path = f"{safe(doc_id)}/p{pno}.jpg"
                         upload(path, jpg)
-                        conn.execute("""insert into plan_sheets (document_id, page, w, h, path, score, label) values (%s,%s,%s,%s,%s,%s,%s)
+                        conn.execute("""insert into plan_sheets (document_id, page, w, h, path, score, label, text) values (%s,%s,%s,%s,%s,%s,%s,%s)
                                         on conflict (document_id, page) do update set path = excluded.path, w = excluded.w,
-                                          h = excluded.h, score = excluded.score, label = excluded.label""",
-                                     (doc_id, pno, w, h, path, score, label))
+                                          h = excluded.h, score = excluded.score, label = excluded.label, text = excluded.text""",
+                                     (doc_id, pno, w, h, path, score, label, (text or "").replace("\x00", "")))
                     n = len(imgs)
                     note = f"{total} drawing pages" if total else None
         except Exception as ex:
@@ -222,6 +304,7 @@ def main():
     left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
                              and not exists (select 1 from plan_docs x where x.document_id = d.id)""").fetchone()[0]
+    assign(conn)
     print(f"checked {stats['checked']} PDFs: {stats['with_plans']} had plan sheets ({stats['sheets']} previews saved); "
           f"{stats['skipped']} skipped (robots/blocked/not PDF), {stats['errors']} errors; {left} PDFs left to check")
 
