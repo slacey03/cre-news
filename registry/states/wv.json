@@ -1,0 +1,4189 @@
+[
+ {
+  "key": "kanawha-county-kanawha-wv",
+  "name": "Kanawha County",
+  "county": "Kanawha",
+  "type": "county",
+  "population": 172381,
+  "urls": [
+   "https://kanawha.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kanawha_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "berkeley-county-berkeley-wv",
+  "name": "Berkeley County",
+  "county": "Berkeley",
+  "type": "county",
+  "population": 139522,
+  "urls": [
+   "https://www.berkeleywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Berkeley_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "monongalia-county-monongalia-wv",
+  "name": "Monongalia County",
+  "county": "Monongalia",
+  "type": "county",
+  "population": 107991,
+  "urls": [
+   "https://www.monongaliacounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Monongalia_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cabell-county-cabell-wv",
+  "name": "Cabell County",
+  "county": "Cabell",
+  "type": "county",
+  "population": 91183,
+  "urls": [
+   "https://www.cabellcounty.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cabell_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wood-county-wood-wv",
+  "name": "Wood County",
+  "county": "Wood",
+  "type": "county",
+  "population": 82385,
+  "urls": [
+   "https://woodcountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wood_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "raleigh-county-raleigh-wv",
+  "name": "Raleigh County",
+  "county": "Raleigh",
+  "type": "county",
+  "population": 71775,
+  "urls": [
+   "https://raleighcounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Raleigh_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harrison-county-harrison-wv",
+  "name": "Harrison County",
+  "county": "Harrison",
+  "type": "county",
+  "population": 64221,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harrison_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "jefferson-county-jefferson-wv",
+  "name": "Jefferson County",
+  "county": "Jefferson",
+  "type": "county",
+  "population": 63102,
+  "urls": [
+   "https://www.jeffersoncountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Jefferson_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mercer-county-mercer-wv",
+  "name": "Mercer County",
+  "county": "Mercer",
+  "type": "county",
+  "population": 57503,
+  "urls": [
+   "https://mercercountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mercer_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "putnam-county-putnam-wv",
+  "name": "Putnam County",
+  "county": "Putnam",
+  "type": "county",
+  "population": 56885,
+  "urls": [
+   "https://putnamcountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Putnam_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "marion-county-marion-wv",
+  "name": "Marion County",
+  "county": "Marion",
+  "type": "county",
+  "population": 55584,
+  "urls": [
+   "https://www.marioncountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Marion_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charleston-city-kanawha-wv",
+  "name": "City of Charleston",
+  "county": "Kanawha",
+  "type": "city",
+  "population": 46482,
+  "urls": [
+   "https://charlestonwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charleston,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "huntington-city-cabell-wayne-wv",
+  "name": "City of Huntington",
+  "county": "Cabell Wayne",
+  "type": "city",
+  "population": 44942,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Huntington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ohio-county-ohio-wv",
+  "name": "Ohio County",
+  "county": "Ohio",
+  "type": "county",
+  "population": 40496,
+  "urls": [
+   "https://www.ohiocountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ohio_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fayette-county-fayette-wv",
+  "name": "Fayette County",
+  "county": "Fayette",
+  "type": "county",
+  "population": 38165,
+  "urls": [
+   "https://fayettecounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fayette_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wayne-county-wayne-wv",
+  "name": "Wayne County",
+  "county": "Wayne",
+  "type": "county",
+  "population": 37309,
+  "urls": [
+   "http://www.waynecountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wayne_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "preston-county-preston-wv",
+  "name": "Preston County",
+  "county": "Preston",
+  "type": "county",
+  "population": 34004,
+  "urls": [
+   "https://www.prestoncountywv.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Preston_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "greenbrier-county-greenbrier-wv",
+  "name": "Greenbrier County",
+  "county": "Greenbrier",
+  "type": "county",
+  "population": 31578,
+  "urls": [
+   "https://www.greenbrierwv.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Greenbrier_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "morgantown-city-monongalia-wv",
+  "name": "City of Morgantown",
+  "county": "Monongalia",
+  "type": "city",
+  "population": 30490,
+  "urls": [
+   "http://www.morgantownwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Morgantown,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "logan-county-logan-wv",
+  "name": "Logan County",
+  "county": "Logan",
+  "type": "county",
+  "population": 30375,
+  "urls": [
+   "https://logancounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Logan_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "marshall-county-marshall-wv",
+  "name": "Marshall County",
+  "county": "Marshall",
+  "type": "county",
+  "population": 29159,
+  "urls": [
+   "https://marshallcountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Marshall_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "parkersburg-city-wood-wv",
+  "name": "City of Parkersburg",
+  "county": "Wood",
+  "type": "city",
+  "population": 28834,
+  "urls": [
+   "https://parkersburgwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Parkersburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hancock-county-hancock-wv",
+  "name": "Hancock County",
+  "county": "Hancock",
+  "type": "county",
+  "population": 27729,
+  "urls": [
+   "https://www.hancockcountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hancock_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "jackson-county-jackson-wv",
+  "name": "Jackson County",
+  "county": "Jackson",
+  "type": "county",
+  "population": 27450,
+  "urls": [
+   "https://jacksoncounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Jackson_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "randolph-county-randolph-wv",
+  "name": "Randolph County",
+  "county": "Randolph",
+  "type": "county",
+  "population": 26882,
+  "urls": [
+   "https://randolphctywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Randolph_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mineral-county-mineral-wv",
+  "name": "Mineral County",
+  "county": "Mineral",
+  "type": "county",
+  "population": 26792,
+  "urls": [
+   "https://www.mineralwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mineral_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wheeling-city-ohio-marshall-wv",
+  "name": "City of Wheeling",
+  "county": "Ohio Marshall",
+  "type": "city",
+  "population": 26060,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wheeling,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mason-county-mason-wv",
+  "name": "Mason County",
+  "county": "Mason",
+  "type": "county",
+  "population": 24707,
+  "urls": [
+   "https://masoncountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mason_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hampshire-county-hampshire-wv",
+  "name": "Hampshire County",
+  "county": "Hampshire",
+  "type": "county",
+  "population": 24105,
+  "urls": [
+   "http://www.hampshirewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hampshire_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nicholas-county-nicholas-wv",
+  "name": "Nicholas County",
+  "county": "Nicholas",
+  "type": "county",
+  "population": 23848,
+  "urls": [
+   "https://nicholascountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nicholas_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "upshur-county-upshur-wv",
+  "name": "Upshur County",
+  "county": "Upshur",
+  "type": "county",
+  "population": 23758,
+  "urls": [
+   "https://www.upshurcounty.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Upshur_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mingo-county-mingo-wv",
+  "name": "Mingo County",
+  "county": "Mingo",
+  "type": "county",
+  "population": 21455,
+  "urls": [
+   "https://www.mingocountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mingo_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "brooke-county-brooke-wv",
+  "name": "Brooke County",
+  "county": "Brooke",
+  "type": "county",
+  "population": 21142,
+  "urls": [
+   "https://www.brookecountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Brooke_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "boone-county-boone-wv",
+  "name": "Boone County",
+  "county": "Boone",
+  "type": "county",
+  "population": 20251,
+  "urls": [
+   "http://www.boonecountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Boone_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wyoming-county-wyoming-wv",
+  "name": "Wyoming County",
+  "county": "Wyoming",
+  "type": "county",
+  "population": 19801,
+  "urls": [
+   "https://wyomingcounty.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wyoming_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lincoln-county-lincoln-wv",
+  "name": "Lincoln County",
+  "county": "Lincoln",
+  "type": "county",
+  "population": 19177,
+  "urls": [
+   "https://lincolncountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lincoln_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "martinsburg-city-berkeley-wv",
+  "name": "City of Martinsburg",
+  "county": "Berkeley",
+  "type": "city",
+  "population": 19047,
+  "urls": [
+   "https://www.cityofmartinsburg.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Martinsburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "weirton-city-hancock-brooke-wv",
+  "name": "City of Weirton",
+  "county": "Hancock Brooke",
+  "type": "city",
+  "population": 18317,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Weirton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fairmont-city-marion-wv",
+  "name": "City of Fairmont",
+  "county": "Marion",
+  "type": "city",
+  "population": 18063,
+  "urls": [
+   "https://www.fairmontwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fairmont,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "morgan-county-morgan-wv",
+  "name": "Morgan County",
+  "county": "Morgan",
+  "type": "county",
+  "population": 18027,
+  "urls": [
+   "https://morgancountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Morgan_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mcdowell-county-mcdowell-wv",
+  "name": "McDowell County",
+  "county": "McDowell",
+  "type": "county",
+  "population": 16878,
+  "urls": [
+   "https://mcdowellcountycommission.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/McDowell_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "beckley-city-raleigh-wv",
+  "name": "City of Beckley",
+  "county": "Raleigh",
+  "type": "city",
+  "population": 16515,
+  "urls": [
+   "https://beckley.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Beckley,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lewis-county-lewis-wv",
+  "name": "Lewis County",
+  "county": "Lewis",
+  "type": "county",
+  "population": 16394,
+  "urls": [
+   "https://www.lewiscountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lewis_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "taylor-county-taylor-wv",
+  "name": "Taylor County",
+  "county": "Taylor",
+  "type": "county",
+  "population": 16287,
+  "urls": [
+   "https://www.wvcountytaylor.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Taylor_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "barbour-county-barbour-wv",
+  "name": "Barbour County",
+  "county": "Barbour",
+  "type": "county",
+  "population": 15414,
+  "urls": [
+   "https://barbourcountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Barbour_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clarksburg-city-harrison-wv",
+  "name": "City of Clarksburg",
+  "county": "Harrison",
+  "type": "city",
+  "population": 15262,
+  "urls": [
+   "https://www.clarksburgwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clarksburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hardy-county-hardy-wv",
+  "name": "Hardy County",
+  "county": "Hardy",
+  "type": "county",
+  "population": 14337,
+  "urls": [
+   "http://www.hardycounty.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hardy_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wetzel-county-wetzel-wv",
+  "name": "Wetzel County",
+  "county": "Wetzel",
+  "type": "county",
+  "population": 13734,
+  "urls": [
+   "https://www.wetzelcountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wetzel_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "roane-county-roane-wv",
+  "name": "Roane County",
+  "county": "Roane",
+  "type": "county",
+  "population": 13317,
+  "urls": [
+   "https://www.roanewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Roane_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "south-charleston-city-kanawha-wv",
+  "name": "City of South Charleston",
+  "county": "Kanawha",
+  "type": "city",
+  "population": 13177,
+  "urls": [
+   "https://cityofsouthcharleston.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/South_Charleston,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "monroe-county-monroe-wv",
+  "name": "Monroe County",
+  "county": "Monroe",
+  "type": "county",
+  "population": 12491,
+  "urls": [
+   "https://www.monroecountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Monroe_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "braxton-county-braxton-wv",
+  "name": "Braxton County",
+  "county": "Braxton",
+  "type": "county",
+  "population": 11885,
+  "urls": [
+   "https://www.braxtoncountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Braxton_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "summers-county-summers-wv",
+  "name": "Summers County",
+  "county": "Summers",
+  "type": "county",
+  "population": 11532,
+  "urls": [
+   "https://www.summerscountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Summers_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grant-county-grant-wv",
+  "name": "Grant County",
+  "county": "Grant",
+  "type": "county",
+  "population": 11041,
+  "urls": [
+   "https://www.grantcountywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grant_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "vienna-city-wood-wv",
+  "name": "City of Vienna",
+  "county": "Wood",
+  "type": "city",
+  "population": 10406,
+  "urls": [
+   "https://vienna-wv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Vienna,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "st-albans-city-kanawha-wv",
+  "name": "City of St. Albans",
+  "county": "Kanawha",
+  "type": "city",
+  "population": 10301,
+  "urls": [
+   "https://stalbanswv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/St._Albans,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bridgeport-city-harrison-wv",
+  "name": "City of Bridgeport",
+  "county": "Harrison",
+  "type": "city",
+  "population": 9397,
+  "urls": [
+   "https://www.bridgeportwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bridgeport,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bluefield-city-mercer-wv",
+  "name": "City of Bluefield",
+  "county": "Mercer",
+  "type": "city",
+  "population": 9157,
+  "urls": [
+   "https://www.bluefieldwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bluefield,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charles-town-city-jefferson-wv",
+  "name": "City of Charles Town",
+  "county": "Jefferson",
+  "type": "city",
+  "population": 8869,
+  "urls": [
+   "https://www.charlestownwv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charles_Town,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ritchie-county-ritchie-wv",
+  "name": "Ritchie County",
+  "county": "Ritchie",
+  "type": "county",
+  "population": 8034,
+  "urls": [
+   "https://ritchiecounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ritchie_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tyler-county-tyler-wv",
+  "name": "Tyler County",
+  "county": "Tyler",
+  "type": "county",
+  "population": 7881,
+  "urls": [
+   "https://tylercountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tyler_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "webster-county-webster-wv",
+  "name": "Webster County",
+  "county": "Webster",
+  "type": "county",
+  "population": 7760,
+  "urls": [
+   "https://www.webstercountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Webster_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "oak-hill-city-fayette-wv",
+  "name": "City of Oak Hill",
+  "county": "Fayette",
+  "type": "city",
+  "population": 7732,
+  "urls": [
+   "https://oakhillwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Oak_Hill,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "moundsville-city-marshall-wv",
+  "name": "City of Moundsville",
+  "county": "Marshall",
+  "type": "city",
+  "population": 7703,
+  "urls": [
+   "https://www.cityofmoundsville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Moundsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "doddridge-county-doddridge-wv",
+  "name": "Doddridge County",
+  "county": "Doddridge",
+  "type": "county",
+  "population": 7634,
+  "urls": [
+   "https://www.doddridgecountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Doddridge_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pocahontas-county-pocahontas-wv",
+  "name": "Pocahontas County",
+  "county": "Pocahontas",
+  "type": "county",
+  "population": 7602,
+  "urls": [
+   "https://pocahontascountycommission.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pocahontas_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clay-county-clay-wv",
+  "name": "Clay County",
+  "county": "Clay",
+  "type": "county",
+  "population": 7538,
+  "urls": [
+   "https://www.claycountywv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clay_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pleasants-county-pleasants-wv",
+  "name": "Pleasants County",
+  "county": "Pleasants",
+  "type": "county",
+  "population": 7338,
+  "urls": [
+   "https://www.pleasantscountywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pleasants_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dunbar-city-kanawha-wv",
+  "name": "City of Dunbar",
+  "county": "Kanawha",
+  "type": "city",
+  "population": 7111,
+  "urls": [
+   "https://www.cityofdunbarwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dunbar,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gilmer-county-gilmer-wv",
+  "name": "Gilmer County",
+  "county": "Gilmer",
+  "type": "county",
+  "population": 7085,
+  "urls": [
+   "https://gilmercounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gilmer_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hurricane-city-putnam-wv",
+  "name": "City of Hurricane",
+  "county": "Putnam",
+  "type": "city",
+  "population": 6813,
+  "urls": [
+   "https://hurricanewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hurricane,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "elkins-city-randolph-wv",
+  "name": "City of Elkins",
+  "county": "Randolph",
+  "type": "city",
+  "population": 6698,
+  "urls": [
+   "https://cityofelkinswv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elkins,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tucker-county-tucker-wv",
+  "name": "Tucker County",
+  "county": "Tucker",
+  "type": "county",
+  "population": 6540,
+  "urls": [
+   "https://tuckercountycommission.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tucker_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nitro-city-kanawha-putnam-wv",
+  "name": "City of Nitro",
+  "county": "Kanawha Putnam",
+  "type": "city",
+  "population": 6366,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nitro,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ranson-city-jefferson-wv",
+  "name": "City of Ranson",
+  "county": "Jefferson",
+  "type": "city",
+  "population": 6035,
+  "urls": [
+   "https://ransonwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ranson,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "calhoun-county-calhoun-wv",
+  "name": "Calhoun County",
+  "county": "Calhoun",
+  "type": "county",
+  "population": 5978,
+  "urls": [
+   "https://www.calhouncountywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Calhoun_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pendleton-county-pendleton-wv",
+  "name": "Pendleton County",
+  "county": "Pendleton",
+  "type": "county",
+  "population": 5826,
+  "urls": [
+   "https://pencowv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pendleton_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "princeton-city-mercer-wv",
+  "name": "City of Princeton",
+  "county": "Mercer",
+  "type": "city",
+  "population": 5595,
+  "urls": [
+   "https://cityofprinceton.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Princeton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "buckhannon-city-upshur-wv",
+  "name": "City of Buckhannon",
+  "county": "Upshur",
+  "type": "city",
+  "population": 5049,
+  "urls": [
+   "https://buckhannonwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buckhannon,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-martinsville-city-wetzel-wv",
+  "name": "City of New Martinsville",
+  "county": "Wetzel",
+  "type": "city",
+  "population": 5038,
+  "urls": [
+   "https://newmartinsville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Martinsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wirt-county-wirt-wv",
+  "name": "Wirt County",
+  "county": "Wirt",
+  "type": "county",
+  "population": 4879,
+  "urls": [
+   "https://wirtcounty.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wirt_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "keyser-city-mineral-wv",
+  "name": "City of Keyser",
+  "county": "Mineral",
+  "type": "city",
+  "population": 4802,
+  "urls": [
+   "https://www.cityofkeyser.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Keyser,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grafton-city-taylor-wv",
+  "name": "City of Grafton",
+  "county": "Taylor",
+  "type": "city",
+  "population": 4575,
+  "urls": [
+   "https://www.graftonwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grafton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "barboursville-village-cabell-wv",
+  "name": "Barboursville Village",
+  "county": "Cabell",
+  "type": "village",
+  "population": 4326,
+  "urls": [
+   "https://www.barboursville.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Barboursville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "westover-city-monongalia-wv",
+  "name": "City of Westover",
+  "county": "Monongalia",
+  "type": "city",
+  "population": 4088,
+  "urls": [
+   "https://www.westoverwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Westover,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "point-pleasant-city-mason-wv",
+  "name": "City of Point Pleasant",
+  "county": "Mason",
+  "type": "city",
+  "population": 3886,
+  "urls": [
+   "https://visitpointpleasantwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Point_Pleasant,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ravenswood-city-jackson-wv",
+  "name": "City of Ravenswood",
+  "county": "Jackson",
+  "type": "city",
+  "population": 3821,
+  "urls": [
+   "https://www.cityofravenswood.com"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ravenswood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lewisburg-city-greenbrier-wv",
+  "name": "City of Lewisburg",
+  "county": "Greenbrier",
+  "type": "city",
+  "population": 3765,
+  "urls": [
+   "http://lewisburg-wv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lewisburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "weston-city-lewis-wv",
+  "name": "City of Weston",
+  "county": "Lewis",
+  "type": "city",
+  "population": 3758,
+  "urls": [
+   "https://www.cityofwestonwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Weston,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pleasant-valley-city-marion-wv",
+  "name": "City of Pleasant Valley",
+  "county": "Marion",
+  "type": "city",
+  "population": 3470,
+  "urls": [
+   "https://cityofpleasantvalley.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pleasant_Valley,_Marion_County,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "welch-city-mcdowell-wv",
+  "name": "City of Welch",
+  "county": "McDowell",
+  "type": "city",
+  "population": 3413,
+  "urls": [
+   "https://www.cityofwelch.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Welch,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "summersville-city-nicholas-wv",
+  "name": "City of Summersville",
+  "county": "Nicholas",
+  "type": "city",
+  "population": 3326,
+  "urls": [
+   "https://www.summersvillewv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Summersville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ripley-city-jackson-wv",
+  "name": "City of Ripley",
+  "county": "Jackson",
+  "type": "city",
+  "population": 3067,
+  "urls": [
+   "https://www.cityofripley.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ripley,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kingwood-city-preston-wv",
+  "name": "City of Kingwood",
+  "county": "Preston",
+  "type": "city",
+  "population": 2953,
+  "urls": [
+   "https://kingwoodwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kingwood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "williamstown-city-wood-wv",
+  "name": "City of Williamstown",
+  "county": "Wood",
+  "type": "city",
+  "population": 2951,
+  "urls": [
+   "https://williamstownwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Williamstown,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kenova-city-wayne-wv",
+  "name": "City of Kenova",
+  "county": "Wayne",
+  "type": "city",
+  "population": 2877,
+  "urls": [
+   "https://kenovawv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kenova,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "philippi-city-barbour-wv",
+  "name": "City of Philippi",
+  "county": "Barbour",
+  "type": "city",
+  "population": 2845,
+  "urls": [
+   "https://www.philippi.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Philippi,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "milton-town-cabell-wv",
+  "name": "Milton Town",
+  "county": "Cabell",
+  "type": "town",
+  "population": 2799,
+  "urls": [
+   "https://www.cityofmiltonwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Milton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "williamson-city-mingo-wv",
+  "name": "City of Williamson",
+  "county": "Mingo",
+  "type": "city",
+  "population": 2779,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Williamson,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fayetteville-town-fayette-wv",
+  "name": "Fayetteville Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 2753,
+  "urls": [
+   "https://fayettevillewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fayetteville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "madison-city-boone-wv",
+  "name": "City of Madison",
+  "county": "Boone",
+  "type": "city",
+  "population": 2719,
+  "urls": [
+   "https://www.madisonwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Madison,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "follansbee-city-brooke-wv",
+  "name": "City of Follansbee",
+  "county": "Brooke",
+  "type": "city",
+  "population": 2686,
+  "urls": [
+   "https://thecityoffollansbee.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Follansbee,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "moorefield-town-hardy-wv",
+  "name": "Moorefield Town",
+  "county": "Hardy",
+  "type": "town",
+  "population": 2679,
+  "urls": [
+   "https://www.moorefieldwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Moorefield,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bethlehem-village-ohio-wv",
+  "name": "Bethlehem Village",
+  "county": "Ohio",
+  "type": "village",
+  "population": 2563,
+  "urls": [
+   "https://bethlehemwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethlehem,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "winfield-town-putnam-wv",
+  "name": "Winfield Town",
+  "county": "Putnam",
+  "type": "town",
+  "population": 2428,
+  "urls": [
+   "https://www.cityofwinfield.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Winfield,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "paden-city-wetzel-tyler-wv",
+  "name": "City of Paden",
+  "county": "Wetzel Tyler",
+  "type": "city",
+  "population": 2388,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Paden_City,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wellsburg-city-brooke-wv",
+  "name": "City of Wellsburg",
+  "county": "Brooke",
+  "type": "city",
+  "population": 2280,
+  "urls": [
+   "https://www.cityofwellsburg.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wellsburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "petersburg-city-grant-wv",
+  "name": "City of Petersburg",
+  "county": "Grant",
+  "type": "city",
+  "population": 2277,
+  "urls": [
+   "https://cityofpetersburgwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Petersburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "shinnston-city-harrison-wv",
+  "name": "City of Shinnston",
+  "county": "Harrison",
+  "type": "city",
+  "population": 2258,
+  "urls": [
+   "https://shinnstonwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Shinnston,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hinton-city-summers-wv",
+  "name": "City of Hinton",
+  "county": "Summers",
+  "type": "city",
+  "population": 2159,
+  "urls": [
+   "http://www.hintonwva.com"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hinton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "white-sulphur-springs-city-greenbrier-wv",
+  "name": "City of White Sulphur Springs",
+  "county": "Greenbrier",
+  "type": "city",
+  "population": 2154,
+  "urls": [
+   "https://www.whitesulphurspringswv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/White_Sulphur_Springs,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chester-city-hancock-wv",
+  "name": "City of Chester",
+  "county": "Hancock",
+  "type": "city",
+  "population": 2105,
+  "urls": [
+   "https://www.chesterwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chester,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "spencer-city-roane-wv",
+  "name": "City of Spencer",
+  "county": "Roane",
+  "type": "city",
+  "population": 1936,
+  "urls": [
+   "https://www.cityofspencer.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Spencer,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mannington-city-marion-wv",
+  "name": "City of Mannington",
+  "county": "Marion",
+  "type": "city",
+  "population": 1909,
+  "urls": [
+   "https://www.cityofmannington.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mannington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "star-city-town-monongalia-wv",
+  "name": "Star City Town",
+  "county": "Monongalia",
+  "type": "town",
+  "population": 1803,
+  "urls": [
+   "https://www.starcitywv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Star_City,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "belington-town-barbour-wv",
+  "name": "Belington Town",
+  "county": "Barbour",
+  "type": "town",
+  "population": 1795,
+  "urls": [
+   "https://cityofbelington.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Belington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "romney-city-hampshire-wv",
+  "name": "City of Romney",
+  "county": "Hampshire",
+  "type": "city",
+  "population": 1755,
+  "urls": [
+   "https://www.townofromney.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Romney,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "st-marys-city-pleasants-wv",
+  "name": "City of St. Marys",
+  "county": "Pleasants",
+  "type": "city",
+  "population": 1749,
+  "urls": [
+   "https://stmarys.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/St._Marys,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stonewood-city-harrison-wv",
+  "name": "City of Stonewood",
+  "county": "Harrison",
+  "type": "city",
+  "population": 1748,
+  "urls": [
+   "https://www.cityofstonewood.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stonewood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "richwood-city-nicholas-wv",
+  "name": "City of Richwood",
+  "county": "Nicholas",
+  "type": "city",
+  "population": 1607,
+  "urls": [
+   "https://www.cityofrichwoodwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Richwood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mcmechen-city-marshall-wv",
+  "name": "City of McMechen",
+  "county": "Marshall",
+  "type": "city",
+  "population": 1604,
+  "urls": [
+   "https://cityofmcmechen.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/McMechen,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harrisville-town-ritchie-wv",
+  "name": "Harrisville Town",
+  "county": "Ritchie",
+  "type": "town",
+  "population": 1547,
+  "urls": [
+   "https://cityofharrisville.wixsite.com/mysite"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harrisville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "shepherdstown-town-jefferson-wv",
+  "name": "Shepherdstown Town",
+  "county": "Jefferson",
+  "type": "town",
+  "population": 1524,
+  "urls": [
+   "https://www.shepherdstown.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Shepherdstown,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "eleanor-town-putnam-wv",
+  "name": "Eleanor Town",
+  "county": "Putnam",
+  "type": "town",
+  "population": 1523,
+  "urls": [
+   "https://eleanorwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Eleanor,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ronceverte-city-greenbrier-wv",
+  "name": "City of Ronceverte",
+  "county": "Greenbrier",
+  "type": "city",
+  "population": 1510,
+  "urls": [
+   "https://cityofroncevertewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ronceverte,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "salem-city-harrison-wv",
+  "name": "City of Salem",
+  "county": "Harrison",
+  "type": "city",
+  "population": 1474,
+  "urls": [
+   "https://salemwestvirginia.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Salem,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nutter-fort-town-harrison-wv",
+  "name": "Nutter Fort Town",
+  "county": "Harrison",
+  "type": "town",
+  "population": 1450,
+  "urls": [
+   "https://townofnutterfort.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nutter_Fort,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "west-liberty-town-ohio-wv",
+  "name": "West Liberty Town",
+  "county": "Ohio",
+  "type": "town",
+  "population": 1434,
+  "urls": [
+   "https://www.westlibertywv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Liberty,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "marmet-city-kanawha-wv",
+  "name": "City of Marmet",
+  "county": "Kanawha",
+  "type": "city",
+  "population": 1423,
+  "urls": [
+   "https://townofmarmetwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Marmet,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-haven-town-mason-wv",
+  "name": "New Haven Town",
+  "county": "Mason",
+  "type": "town",
+  "population": 1414,
+  "urls": [
+   "https://www.townofnewhavenwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Haven,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "glen-dale-city-marshall-wv",
+  "name": "City of Glen Dale",
+  "county": "Marshall",
+  "type": "city",
+  "population": 1413,
+  "urls": [
+   "https://glendalewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Glen_Dale,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "terra-alta-town-preston-wv",
+  "name": "Terra Alta Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 1413,
+  "urls": [
+   "https://terraalta.wv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Terra_Alta,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wayne-town-wayne-wv",
+  "name": "Wayne Town",
+  "county": "Wayne",
+  "type": "town",
+  "population": 1394,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wayne,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "granville-town-monongalia-wv",
+  "name": "Granville Town",
+  "county": "Monongalia",
+  "type": "town",
+  "population": 1378,
+  "urls": [
+   "https://townofgranvillewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Granville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "oceana-town-wyoming-wv",
+  "name": "Oceana Town",
+  "county": "Wyoming",
+  "type": "town",
+  "population": 1376,
+  "urls": [
+   "https://www.oceanacityhall.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Oceana,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mullens-city-wyoming-wv",
+  "name": "City of Mullens",
+  "county": "Wyoming",
+  "type": "city",
+  "population": 1357,
+  "urls": [
+   "https://www.mullenswv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mullens,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ceredo-city-wayne-wv",
+  "name": "City of Ceredo",
+  "county": "Wayne",
+  "type": "city",
+  "population": 1334,
+  "urls": [
+   "https://ceredowv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ceredo,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "logan-city-logan-wv",
+  "name": "City of Logan",
+  "county": "Logan",
+  "type": "city",
+  "population": 1319,
+  "urls": [
+   "https://www.cityofloganwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Logan,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sistersville-city-tyler-wv",
+  "name": "City of Sistersville",
+  "county": "Tyler",
+  "type": "city",
+  "population": 1309,
+  "urls": [
+   "https://www.cityofsistersville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sistersville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ansted-town-fayette-wv",
+  "name": "Ansted Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 1288,
+  "urls": [
+   "https://www.townofansted.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ansted,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "parsons-city-tucker-wv",
+  "name": "City of Parsons",
+  "county": "Tucker",
+  "type": "city",
+  "population": 1287,
+  "urls": [
+   "https://cityofparsonswv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Parsons,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chesapeake-town-kanawha-wv",
+  "name": "Chesapeake Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 1281,
+  "urls": [
+   "https://chesapeake.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chesapeake,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mabscott-town-raleigh-wv",
+  "name": "Mabscott Town",
+  "county": "Raleigh",
+  "type": "town",
+  "population": 1278,
+  "urls": [
+   "https://local.wv.gov/Mabscott/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mabscott,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mount-hope-city-fayette-wv",
+  "name": "City of Mount Hope",
+  "county": "Fayette",
+  "type": "city",
+  "population": 1252,
+  "urls": [
+   "https://mthopewv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mount_Hope,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "benwood-city-marshall-wv",
+  "name": "City of Benwood",
+  "county": "Marshall",
+  "type": "city",
+  "population": 1204,
+  "urls": [
+   "https://benwoodwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Benwood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "buffalo-town-putnam-wv",
+  "name": "Buffalo Town",
+  "county": "Putnam",
+  "type": "town",
+  "population": 1200,
+  "urls": [
+   "https://buffalo.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buffalo,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "montgomery-city-fayette-kanawha-wv",
+  "name": "City of Montgomery",
+  "county": "Fayette Kanawha",
+  "type": "city",
+  "population": 1198,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Montgomery,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "barrackville-town-marion-wv",
+  "name": "Barrackville Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 1197,
+  "urls": [
+   "https://local.wv.gov/barrackville/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Barrackville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rainelle-town-greenbrier-wv",
+  "name": "Rainelle Town",
+  "county": "Greenbrier",
+  "type": "town",
+  "population": 1190,
+  "urls": [
+   "https://townofrainellewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rainelle,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "athens-town-mercer-wv",
+  "name": "Athens Town",
+  "county": "Mercer",
+  "type": "town",
+  "population": 1178,
+  "urls": [
+   "https://www.townofathens.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Athens,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "belle-town-kanawha-wv",
+  "name": "Belle Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 1097,
+  "urls": [
+   "https://www.townofbellewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Belle,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sophia-town-raleigh-wv",
+  "name": "Sophia Town",
+  "county": "Raleigh",
+  "type": "town",
+  "population": 1081,
+  "urls": [
+   "https://sophiawv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sophia,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "glenville-town-gilmer-wv",
+  "name": "Glenville Town",
+  "county": "Gilmer",
+  "type": "town",
+  "population": 1054,
+  "urls": [
+   "https://glenvillewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Glenville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "monongah-town-marion-wv",
+  "name": "Monongah Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 1046,
+  "urls": [
+   "https://local.wv.gov/monongah/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Monongah,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pennsboro-city-ritchie-wv",
+  "name": "City of Pennsboro",
+  "county": "Ritchie",
+  "type": "city",
+  "population": 1009,
+  "urls": [
+   "https://local.wv.gov/Pennsboro/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pennsboro,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bolivar-town-jefferson-wv",
+  "name": "Bolivar Town",
+  "county": "Jefferson",
+  "type": "town",
+  "population": 989,
+  "urls": [
+   "https://www.bolivarwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bolivar,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-cumberland-city-hancock-wv",
+  "name": "City of New Cumberland",
+  "county": "Hancock",
+  "type": "city",
+  "population": 974,
+  "urls": [
+   "https://www.cityofnewcumberland.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Cumberland,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hamlin-town-lincoln-wv",
+  "name": "Hamlin Town",
+  "county": "Lincoln",
+  "type": "town",
+  "population": 973,
+  "urls": [
+   "https://local.wv.gov/hamlin/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hamlin,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "marlinton-town-pocahontas-wv",
+  "name": "Marlinton Town",
+  "county": "Pocahontas",
+  "type": "town",
+  "population": 954,
+  "urls": [
+   "https://townofmarlintonwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Marlinton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chapmanville-town-logan-wv",
+  "name": "Chapmanville Town",
+  "county": "Logan",
+  "type": "town",
+  "population": 946,
+  "urls": [
+   "https://chapmanvillewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chapmanville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "alderson-town-greenbrier-monroe-wv",
+  "name": "Alderson Town",
+  "county": "Greenbrier Monroe",
+  "type": "town",
+  "population": 933,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Alderson,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "poca-town-putnam-wv",
+  "name": "Poca Town",
+  "county": "Putnam",
+  "type": "town",
+  "population": 869,
+  "urls": [
+   "https://local.wv.gov/poca/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Poca,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clendenin-town-kanawha-wv",
+  "name": "Clendenin Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 866,
+  "urls": [
+   "https://clendeninwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clendenin,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "carpendale-town-mineral-wv",
+  "name": "Carpendale Town",
+  "county": "Mineral",
+  "type": "town",
+  "population": 842,
+  "urls": [
+   "https://www.townofcarpendale.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Carpendale,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mason-town-mason-wv",
+  "name": "Mason Town",
+  "county": "Mason",
+  "type": "town",
+  "population": 834,
+  "urls": [
+   "https://townofmason.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mason,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rupert-town-greenbrier-wv",
+  "name": "Rupert Town",
+  "county": "Greenbrier",
+  "type": "town",
+  "population": 834,
+  "urls": [
+   "https://local.wv.gov/rupert/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rupert,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "belmont-city-pleasants-wv",
+  "name": "City of Belmont",
+  "county": "Pleasants",
+  "type": "city",
+  "population": 822,
+  "urls": [
+   "https://www.cityofbelmont.info/about"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Belmont,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sutton-town-braxton-wv",
+  "name": "Sutton Town",
+  "county": "Braxton",
+  "type": "town",
+  "population": 821,
+  "urls": [
+   "https://www.suttonwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sutton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cameron-city-marshall-wv",
+  "name": "City of Cameron",
+  "county": "Marshall",
+  "type": "city",
+  "population": 818,
+  "urls": [
+   "https://cameronwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cameron,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "north-hills-town-wood-wv",
+  "name": "North Hills Town",
+  "county": "Wood",
+  "type": "town",
+  "population": 812,
+  "urls": [
+   "https://www.northhillswv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/North_Hills,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rivesville-town-marion-wv",
+  "name": "Rivesville Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 808,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rivesville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "east-bank-town-kanawha-wv",
+  "name": "East Bank Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 781,
+  "urls": [
+   "https://alpha.townofeastbank.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/East_Bank,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bethany-town-brooke-wv",
+  "name": "Bethany Town",
+  "county": "Brooke",
+  "type": "town",
+  "population": 753,
+  "urls": [
+   "https://www.bethanywv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethany,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "berkeley-springs-bath-town-morgan-wv",
+  "name": "Berkeley Springs (Bath) Town",
+  "county": "Morgan",
+  "type": "town",
+  "population": 752,
+  "urls": [
+   "https://townofbathwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Berkeley_Springs,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gassaway-town-braxton-wv",
+  "name": "Gassaway Town",
+  "county": "Braxton",
+  "type": "town",
+  "population": 725,
+  "urls": [
+   "https://local.wv.gov/Gassaway/Pages/about.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gassaway,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "man-town-logan-wv",
+  "name": "Man Town",
+  "county": "Logan",
+  "type": "town",
+  "population": 717,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Man,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "white-hall-town-marion-wv",
+  "name": "White Hall Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 704,
+  "urls": [
+   "https://www.townofwhitehallwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/White_Hall,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "smithers-city-fayette-kanawha-wv",
+  "name": "City of Smithers",
+  "county": "Fayette Kanawha",
+  "type": "city",
+  "population": 703,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Smithers,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "piedmont-town-mineral-wv",
+  "name": "Piedmont Town",
+  "county": "Mineral",
+  "type": "town",
+  "population": 696,
+  "urls": [
+   "https://local.wv.gov/Piedmont/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Piedmont,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lumberport-town-harrison-wv",
+  "name": "Lumberport Town",
+  "county": "Harrison",
+  "type": "town",
+  "population": 692,
+  "urls": [
+   "https://wvlumberport.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lumberport,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gary-city-mcdowell-wv",
+  "name": "City of Gary",
+  "county": "McDowell",
+  "type": "city",
+  "population": 687,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gary,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "glasgow-town-kanawha-wv",
+  "name": "Glasgow Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 687,
+  "urls": [
+   "https://www.townofglasgow.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Glasgow,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cedar-grove-town-kanawha-wv",
+  "name": "Cedar Grove Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 685,
+  "urls": [
+   "https://townofcedargrovewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cedar_Grove,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "elizabeth-town-wirt-wv",
+  "name": "Elizabeth Town",
+  "county": "Wirt",
+  "type": "town",
+  "population": 681,
+  "urls": [
+   "https://www.elizabethwv.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elizabeth,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "webster-springs-addison-town-webster-wv",
+  "name": "Webster Springs (Addison) Town",
+  "county": "Webster",
+  "type": "town",
+  "population": 679,
+  "urls": [
+   "https://www.townofaddisonws.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Webster_Springs,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "middlebourne-town-tyler-wv",
+  "name": "Middlebourne Town",
+  "county": "Tyler",
+  "type": "town",
+  "population": 671,
+  "urls": [
+   "https://middlebourne.wv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middlebourne,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grant-town-marion-wv",
+  "name": "Grant Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 669,
+  "urls": [
+   "https://granttown.myruralwater.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grant_Town,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "triadelphia-town-ohio-wv",
+  "name": "Triadelphia Town",
+  "county": "Ohio",
+  "type": "town",
+  "population": 662,
+  "urls": [
+   "https://triadelphia.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Triadelphia,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fort-gay-town-wayne-wv",
+  "name": "Fort Gay Town",
+  "county": "Wayne",
+  "type": "town",
+  "population": 656,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fort_Gay,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pineville-town-wyoming-wv",
+  "name": "Pineville Town",
+  "county": "Wyoming",
+  "type": "town",
+  "population": 654,
+  "urls": [
+   "https://www.townpinevillewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pineville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "west-union-town-doddridge-wv",
+  "name": "West Union Town",
+  "county": "Doddridge",
+  "type": "town",
+  "population": 643,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Union,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "danville-town-boone-wv",
+  "name": "Danville Town",
+  "county": "Boone",
+  "type": "town",
+  "population": 636,
+  "urls": [
+   "https://danvillewv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Danville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "thomas-city-tucker-wv",
+  "name": "City of Thomas",
+  "county": "Tucker",
+  "type": "city",
+  "population": 593,
+  "urls": [
+   "https://local.wv.gov/thomas/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Thomas,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "davis-town-tucker-wv",
+  "name": "Davis Town",
+  "county": "Tucker",
+  "type": "town",
+  "population": 578,
+  "urls": [
+   "https://daviswv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Davis,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "beverly-town-randolph-wv",
+  "name": "Beverly Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 574,
+  "urls": [
+   "https://townofbeverly.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Beverly,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ridgeley-town-mineral-wv",
+  "name": "Ridgeley Town",
+  "county": "Mineral",
+  "type": "town",
+  "population": 574,
+  "urls": [
+   "https://local.wv.gov/ridgeley/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ridgeley,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "war-city-mcdowell-wv",
+  "name": "City of War",
+  "county": "McDowell",
+  "type": "city",
+  "population": 546,
+  "urls": [
+   "https://cityofwarwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/War,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "franklin-town-pendleton-wv",
+  "name": "Franklin Town",
+  "county": "Pendleton",
+  "type": "town",
+  "population": 540,
+  "urls": [
+   "https://www.townfranklinwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Franklin,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mill-creek-town-randolph-wv",
+  "name": "Mill Creek Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 538,
+  "urls": [
+   "https://townofmillcreekwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mill_Creek,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "reedsville-town-preston-wv",
+  "name": "Reedsville Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 527,
+  "urls": [
+   "https://reedsvillewv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Reedsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gauley-bridge-town-fayette-wv",
+  "name": "Gauley Bridge Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 521,
+  "urls": [
+   "https://local.wv.gov/gauleybridge/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gauley_Bridge,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "beech-bottom-village-brooke-wv",
+  "name": "Beech Bottom Village",
+  "county": "Brooke",
+  "type": "village",
+  "population": 516,
+  "urls": [
+   "https://www.beechbottomwv.org/index.php"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Beech_Bottom,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "masontown-town-preston-wv",
+  "name": "Masontown Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 507,
+  "urls": [
+   "https://local.wv.gov/masontown/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Masontown,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "anmoore-town-harrison-wv",
+  "name": "Anmoore Town",
+  "county": "Harrison",
+  "type": "town",
+  "population": 503,
+  "urls": [
+   "https://www.anmoorewv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Anmoore,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hartford-city-town-mason-wv",
+  "name": "Hartford City Town",
+  "county": "Mason",
+  "type": "town",
+  "population": 499,
+  "urls": [
+   "https://local.wv.gov/hartford/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hartford_City,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "west-hamlin-town-lincoln-wv",
+  "name": "West Hamlin Town",
+  "county": "Lincoln",
+  "type": "town",
+  "population": 495,
+  "urls": [
+   "https://local.wv.gov/westhamlin/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Hamlin,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cowen-town-webster-wv",
+  "name": "Cowen Town",
+  "county": "Webster",
+  "type": "town",
+  "population": 466,
+  "urls": [
+   "https://www.townofcowen.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cowen,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grantsville-town-calhoun-wv",
+  "name": "Grantsville Town",
+  "county": "Calhoun",
+  "type": "town",
+  "population": 463,
+  "urls": [
+   "https://townofgrantsvillemunicipality.squarespace.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grantsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pratt-town-kanawha-wv",
+  "name": "Pratt Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 461,
+  "urls": [
+   "https://townofpratt.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pratt,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clearview-village-ohio-wv",
+  "name": "Clearview Village",
+  "county": "Ohio",
+  "type": "village",
+  "population": 457,
+  "urls": [
+   "https://local.wv.gov/clearview/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clearview,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "west-milford-town-harrison-wv",
+  "name": "West Milford Town",
+  "county": "Harrison",
+  "type": "town",
+  "population": 454,
+  "urls": [
+   "https://local.wv.gov/westmilford/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Milford,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "peterstown-town-monroe-wv",
+  "name": "Peterstown Town",
+  "county": "Monroe",
+  "type": "town",
+  "population": 452,
+  "urls": [
+   "https://local.wv.gov/peterstown/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Peterstown,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rowlesburg-town-preston-wv",
+  "name": "Rowlesburg Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 433,
+  "urls": [
+   "https://www.townofrowlesburg.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rowlesburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "capon-bridge-town-hampshire-wv",
+  "name": "Capon Bridge Town",
+  "county": "Hampshire",
+  "type": "town",
+  "population": 426,
+  "urls": [
+   "https://townofcaponbridge.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Capon_Bridge,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "union-town-monroe-wv",
+  "name": "Union Town",
+  "county": "Monroe",
+  "type": "town",
+  "population": 417,
+  "urls": [
+   "https://local.wv.gov/union/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Union,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "paw-paw-town-morgan-wv",
+  "name": "Paw Paw Town",
+  "county": "Morgan",
+  "type": "town",
+  "population": 410,
+  "urls": [
+   "https://www.townofpawpaw.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Paw_Paw,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "jane-lew-town-lewis-wv",
+  "name": "Jane Lew Town",
+  "county": "Lewis",
+  "type": "town",
+  "population": 399,
+  "urls": [
+   "https://www.townofjanelew.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Jane_Lew,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "farmington-town-marion-wv",
+  "name": "Farmington Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 393,
+  "urls": [
+   "https://www.townoffarmingtonwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Farmington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "delbarton-town-mingo-wv",
+  "name": "Delbarton Town",
+  "county": "Mingo",
+  "type": "town",
+  "population": 388,
+  "urls": [
+   "https://www.delbarton-wv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Delbarton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "junior-town-barbour-wv",
+  "name": "Junior Town",
+  "county": "Barbour",
+  "type": "town",
+  "population": 378,
+  "urls": [
+   "https://www.townofjunior.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Junior,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "burnsville-town-braxton-wv",
+  "name": "Burnsville Town",
+  "county": "Braxton",
+  "type": "town",
+  "population": 377,
+  "urls": [
+   "https://local.wv.gov/burnsville/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Burnsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "matewan-town-mingo-wv",
+  "name": "Matewan Town",
+  "county": "Mingo",
+  "type": "town",
+  "population": 374,
+  "urls": [
+   "https://matewanwv.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Matewan,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bancroft-town-putnam-wv",
+  "name": "Bancroft Town",
+  "county": "Putnam",
+  "type": "town",
+  "population": 372,
+  "urls": [
+   "https://bancroftwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bancroft,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clay-town-clay-wv",
+  "name": "Clay Town",
+  "county": "Clay",
+  "type": "town",
+  "population": 371,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clay,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "west-logan-town-logan-wv",
+  "name": "West Logan Town",
+  "county": "Logan",
+  "type": "town",
+  "population": 370,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Logan,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fairview-town-marion-wv",
+  "name": "Fairview Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 369,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fairview,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lost-creek-town-harrison-wv",
+  "name": "Lost Creek Town",
+  "county": "Harrison",
+  "type": "town",
+  "population": 342,
+  "urls": [
+   "https://local.wv.gov/lostcreek/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lost_Creek,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "whitesville-town-boone-wv",
+  "name": "Whitesville Town",
+  "county": "Boone",
+  "type": "town",
+  "population": 342,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Whitesville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pine-grove-town-wetzel-wv",
+  "name": "Pine Grove Town",
+  "county": "Wetzel",
+  "type": "town",
+  "population": 340,
+  "urls": [
+   "https://www.townofpinegrove.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pine_Grove,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "windsor-heights-village-brooke-wv",
+  "name": "Windsor Heights Village",
+  "county": "Brooke",
+  "type": "village",
+  "population": 339,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Windsor_Heights,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lester-town-raleigh-wv",
+  "name": "Lester Town",
+  "county": "Raleigh",
+  "type": "town",
+  "population": 333,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lester,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "meadow-bridge-town-fayette-wv",
+  "name": "Meadow Bridge Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 311,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Meadow_Bridge,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "flemington-town-taylor-wv",
+  "name": "Flemington Town",
+  "county": "Taylor",
+  "type": "town",
+  "population": 307,
+  "urls": [
+   "https://local.wv.gov/flemington/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Flemington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gilbert-town-mingo-wv",
+  "name": "Gilbert Town",
+  "county": "Mingo",
+  "type": "town",
+  "population": 303,
+  "urls": [
+   "https://www.gilbertwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gilbert,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hedgesville-town-berkeley-wv",
+  "name": "Hedgesville Town",
+  "county": "Berkeley",
+  "type": "town",
+  "population": 299,
+  "urls": [
+   "https://www.hedgesvillewv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hedgesville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mitchell-heights-town-logan-wv",
+  "name": "Mitchell Heights Town",
+  "county": "Logan",
+  "type": "town",
+  "population": 292,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mitchell_Heights,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tunnelton-town-preston-wv",
+  "name": "Tunnelton Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 292,
+  "urls": [
+   "https://local.wv.gov/tunnelton/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tunnelton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kermit-town-mingo-wv",
+  "name": "Kermit Town",
+  "county": "Mingo",
+  "type": "town",
+  "population": 289,
+  "urls": [
+   "https://local.wv.gov/kermit/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kermit,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "valley-grove-village-ohio-wv",
+  "name": "Valley Grove Village",
+  "county": "Ohio",
+  "type": "village",
+  "population": 271,
+  "urls": [
+   "https://local.wv.gov/ValleyGrove/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Valley_Grove,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bramwell-town-mercer-wv",
+  "name": "Bramwell Town",
+  "county": "Mercer",
+  "type": "town",
+  "population": 263,
+  "urls": [
+   "https://www.bramwellwestva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bramwell,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harpers-ferry-town-jefferson-wv",
+  "name": "Harpers Ferry Town",
+  "county": "Jefferson",
+  "type": "town",
+  "population": 263,
+  "urls": [
+   "https://www.harpersferrywv.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harpers_Ferry,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wardensville-town-hardy-wv",
+  "name": "Wardensville Town",
+  "county": "Hardy",
+  "type": "town",
+  "population": 260,
+  "urls": [
+   "https://wardensville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wardensville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "newburg-town-preston-wv",
+  "name": "Newburg Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 258,
+  "urls": [
+   "https://townofnewburg.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newburg,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "flatwoods-town-braxton-wv",
+  "name": "Flatwoods Town",
+  "county": "Braxton",
+  "type": "town",
+  "population": 255,
+  "urls": [
+   "https://flatwoodswv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Flatwoods,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ellenboro-town-ritchie-wv",
+  "name": "Ellenboro Town",
+  "county": "Ritchie",
+  "type": "town",
+  "population": 248,
+  "urls": [
+   "https://local.wv.gov/Ellenboro/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ellenboro,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kimball-town-mcdowell-wv",
+  "name": "Kimball Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 248,
+  "urls": [
+   "https://kimball.wv.gov/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kimball,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "albright-town-preston-wv",
+  "name": "Albright Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 246,
+  "urls": [
+   "https://local.wv.gov/Albright/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Albright,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "durbin-town-pocahontas-wv",
+  "name": "Durbin Town",
+  "county": "Pocahontas",
+  "type": "town",
+  "population": 243,
+  "urls": [
+   "https://www.durbinwv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Durbin,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "iaeger-town-mcdowell-wv",
+  "name": "Iaeger Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 243,
+  "urls": [
+   "https://local.wv.gov/iaeger/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Iaeger,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hundred-town-wetzel-wv",
+  "name": "Hundred Town",
+  "county": "Wetzel",
+  "type": "town",
+  "population": 242,
+  "urls": [
+   "https://www.townofhundred.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hundred,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hillsboro-town-pocahontas-wv",
+  "name": "Hillsboro Town",
+  "county": "Pocahontas",
+  "type": "town",
+  "population": 225,
+  "urls": [
+   "https://hillsborowv.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hillsboro,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hambleton-town-tucker-wv",
+  "name": "Hambleton Town",
+  "county": "Tucker",
+  "type": "town",
+  "population": 222,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hambleton,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "henderson-town-mason-wv",
+  "name": "Henderson Town",
+  "county": "Mason",
+  "type": "town",
+  "population": 222,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Henderson,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "handley-town-kanawha-wv",
+  "name": "Handley Town",
+  "county": "Kanawha",
+  "type": "town",
+  "population": 212,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Handley,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bayard-town-grant-wv",
+  "name": "Bayard Town",
+  "county": "Grant",
+  "type": "town",
+  "population": 210,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bayard,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "elk-garden-town-mineral-wv",
+  "name": "Elk Garden Town",
+  "county": "Mineral",
+  "type": "town",
+  "population": 208,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elk_Garden,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hendricks-town-tucker-wv",
+  "name": "Hendricks Town",
+  "county": "Tucker",
+  "type": "town",
+  "population": 208,
+  "urls": [
+   "https://local.wv.gov/hendricks/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hendricks,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "quinwood-town-greenbrier-wv",
+  "name": "Quinwood Town",
+  "county": "Greenbrier",
+  "type": "town",
+  "population": 207,
+  "urls": [
+   "https://townofquinwood.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Quinwood,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "northfork-town-mcdowell-wv",
+  "name": "Northfork Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 205,
+  "urls": [
+   "https://local.wv.gov/northfork/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Northfork,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "davy-town-mcdowell-wv",
+  "name": "Davy Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 185,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Davy,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bradshaw-town-mcdowell-wv",
+  "name": "Bradshaw Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 182,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bradshaw,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "womelsdorf-coalton-town-randolph-wv",
+  "name": "Womelsdorf (Coalton) Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 179,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Womelsdorf_(Coalton),_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "worthington-town-marion-wv",
+  "name": "Worthington Town",
+  "county": "Marion",
+  "type": "town",
+  "population": 173,
+  "urls": [
+   "https://local.wv.gov/worthington/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Worthington,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sand-fork-town-gilmer-wv",
+  "name": "Sand Fork Town",
+  "county": "Gilmer",
+  "type": "town",
+  "population": 169,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sand_Fork,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cairo-town-ritchie-wv",
+  "name": "Cairo Town",
+  "county": "Ritchie",
+  "type": "town",
+  "population": 168,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cairo,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "falling-spring-town-greenbrier-wv",
+  "name": "Falling Spring Town",
+  "county": "Greenbrier",
+  "type": "town",
+  "population": 166,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Falling_Spring,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "huttonsville-town-randolph-wv",
+  "name": "Huttonsville Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 157,
+  "urls": [
+   "https://townofhuttonsville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Huttonsville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "keystone-city-mcdowell-wv",
+  "name": "City of Keystone",
+  "county": "McDowell",
+  "type": "city",
+  "population": 153,
+  "urls": [
+   "https://local.wv.gov/keystone/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Keystone,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sylvester-town-boone-wv",
+  "name": "Sylvester Town",
+  "county": "Boone",
+  "type": "town",
+  "population": 151,
+  "urls": [
+   "https://local.wv.gov/Sylvester/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sylvester,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "anawalt-town-mcdowell-wv",
+  "name": "Anawalt Town",
+  "county": "McDowell",
+  "type": "town",
+  "population": 148,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Anawalt,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "reedy-town-roane-wv",
+  "name": "Reedy Town",
+  "county": "Roane",
+  "type": "town",
+  "population": 144,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Reedy,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "montrose-town-randolph-wv",
+  "name": "Montrose Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 138,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Montrose,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pullman-town-ritchie-wv",
+  "name": "Pullman Town",
+  "county": "Ritchie",
+  "type": "town",
+  "population": 133,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pullman,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "leon-town-mason-wv",
+  "name": "Leon Town",
+  "county": "Mason",
+  "type": "town",
+  "population": 130,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Leon,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "oakvale-town-mercer-wv",
+  "name": "Oakvale Town",
+  "county": "Mercer",
+  "type": "town",
+  "population": 130,
+  "urls": [
+   "https://local.wv.gov/oakvale/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Oakvale,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "brandonville-town-preston-wv",
+  "name": "Brandonville Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 128,
+  "urls": [
+   "https://local.wv.gov/brandonville/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Brandonville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "camden-on-gauley-town-webster-wv",
+  "name": "Camden-on-Gauley Town",
+  "county": "Webster",
+  "type": "town",
+  "population": 120,
+  "urls": [
+   "https://local.wv.gov/CamdenOnGauley/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Camden-on-Gauley,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pax-town-fayette-wv",
+  "name": "Pax Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 120,
+  "urls": [
+   "https://paxwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pax,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "blacksville-town-monongalia-wv",
+  "name": "Blacksville Town",
+  "county": "Monongalia",
+  "type": "town",
+  "population": 119,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Blacksville,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "smithfield-town-wetzel-wv",
+  "name": "Smithfield Town",
+  "county": "Wetzel",
+  "type": "town",
+  "population": 98,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Smithfield,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "friendly-town-tyler-wv",
+  "name": "Friendly Town",
+  "county": "Tyler",
+  "type": "town",
+  "population": 94,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Friendly,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harman-town-randolph-wv",
+  "name": "Harman Town",
+  "county": "Randolph",
+  "type": "town",
+  "population": 92,
+  "urls": [
+   "https://local.wv.gov/harman/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harman,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "auburn-town-ritchie-wv",
+  "name": "Auburn Town",
+  "county": "Ritchie",
+  "type": "town",
+  "population": 76,
+  "urls": [
+   "https://local.wv.gov/Auburn/Pages/default.aspx"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Auburn,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bruceton-mills-town-preston-wv",
+  "name": "Bruceton Mills Town",
+  "county": "Preston",
+  "type": "town",
+  "population": 63,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bruceton_Mills,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "thurmond-town-fayette-wv",
+  "name": "Thurmond Town",
+  "county": "Fayette",
+  "type": "town",
+  "population": 2,
+  "urls": [
+   "https://thurmondwv.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Thurmond,_West_Virginia",
+  "state": "WV",
+  "state_name": "West Virginia",
+  "independent": false,
+  "staged": true
+ }
+]
