@@ -494,6 +494,21 @@
   "title": "Committee of the Whole Agenda 04/20/2026",
   "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_4-20-26.pdf"
  },
+ "agenda16e40e7f0920": {
+  "board": "City Council",
+  "chars": 392013,
+  "collected_at": "2026-12-11T13:30:18+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 168,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Regular Council Meeting Agenda 12/14/2026",
+  "url": "https://www.readingpa.gov/images/City_Council_regular_agenda/12-14-26v2.pdf"
+ },
  "agenda16eb4dd03b17": {
   "board": "City Council",
   "chars": 74302,
@@ -4498,6 +4513,21 @@
   "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
   "title": "Special Council Meeting Agenda 06/27/2025",
   "url": "https://www.readingpa.gov/images/council_special/Special_Mtg_Agenda_6-27-25.pdf"
+ },
+ "agendaf8ffcee9d06e": {
+  "board": "City Council",
+  "chars": 576,
+  "collected_at": "2026-12-11T13:30:37+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Agenda 12/14/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_12-14-26v2.pdf"
  },
  "agendaf9136753b67d": {
   "board": "City Council",
