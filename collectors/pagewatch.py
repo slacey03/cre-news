@@ -56,9 +56,7 @@ SITES = [
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-agendas/", "Planning Commission", {"match": r"/wp-content/uploads/"}),
         ("https://westreadingborough.com/zoning-hearing-board/zoning-appeal-hearing/", "Zoning Hearing Board", {"match": r"/wp-content/uploads/"})]),
-    # Robeson (Dec 2026): one page lists every board's agendas and minutes, files on the site builder's CDN
-    ("robeson-berks", "Robeson Township", "Berks", [
-        ("https://www.robesontownship.com/meeting-minutes-agendas", None, {"doc": r"cdn-website\.com/.*\.pdf", "default": "Board of Supervisors"})]),
+    # Robeson: its files sit on a site-builder CDN whose robots.txt disallows collectors; not collected
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("fleetwood-berks", "Fleetwood Borough", "Berks", [
