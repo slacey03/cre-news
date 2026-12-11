@@ -42,6 +42,13 @@ HARD_SKIP = re.compile(r"authorit|land.bank|pension|library|recreation|historic"
 MEETINGISH = re.compile(r"agenda|minute|meeting|hearing|packet|session", re.I)
 
 
+def pages_dir(region):
+    """Pennsylvania keeps registry/out/pages; a staged state ('states/nj') gets registry/out/states/pages/nj."""
+    if "/" in region:
+        return os.path.join(OUT, os.path.dirname(region), "pages", os.path.basename(region))
+    return PAGES
+
+
 def towns(region):
     rows = list(csv.DictReader(open(os.path.join(OUT, f"{region}_registry.csv"))))
     rows = [r for r in rows if r["collection_route"].startswith("Page watcher")]
@@ -55,12 +62,13 @@ def discover_all(region):
     s = os.environ.get("SHARD")
     if s:
         i, n = map(int, s.split("/")); rows = rows[i::n]
-    os.makedirs(PAGES, exist_ok=True)
+    pdir = pages_dir(region)
+    os.makedirs(pdir, exist_ok=True)
     def one(r):
         lines = []
         found = discover(r, log=lines.append)
         json.dump(dict(key=r["key"], name=r["name"], county=r["county"], population=r.get("population"),
-                       website=r["website"], pages=found), open(os.path.join(PAGES, r["key"] + ".json"), "w"))
+                       website=r["website"], pages=found), open(os.path.join(pdir, r["key"] + ".json"), "w"))
         print(f"[{r['key']}] {len(found)} document pages")
     with ThreadPoolExecutor(max_workers=6) as ex:   # different sites in parallel; each site stays paced
         list(ex.map(one, rows))
@@ -80,7 +88,7 @@ def board_of(page):
 def build(region):
     from pagewatch import parse_date
     out, stats = [], dict(towns=0, with_pages=0, pages=0)
-    for f in sorted(glob.glob(os.path.join(PAGES, "*.json"))):
+    for f in sorted(glob.glob(os.path.join(pages_dir(region), "*.json"))):
         t = json.load(open(f)); stats["towns"] += 1
         kept = []
         seen_pages = set()
@@ -117,7 +125,9 @@ def build(region):
         if chosen:
             stats["with_pages"] += 1; stats["pages"] += len(chosen)
             out.append(dict(key=t["key"], name=t["name"], county=t["county"], population=t.get("population"), pages=chosen))
-    json.dump(out, open(os.path.join(OUT, "auto_sites_candidate.json"), "w"), indent=1)
+    # staged states never write Pennsylvania's candidate file
+    dest = os.path.join(OUT, f"{region}_auto_sites.json") if "/" in region else os.path.join(OUT, "auto_sites_candidate.json")
+    json.dump(out, open(dest, "w"), indent=1)
     print(f"{stats['towns']} towns scanned; {stats['with_pages']} have usable meeting pages ({stats['pages']} pages)")
     for t in out[:25]:
         print(f"  {t['name']}, {t['county']} ({t.get('population')}): " + "; ".join(f"{b} {u[:70]}" for u, b, _ in t["pages"]))

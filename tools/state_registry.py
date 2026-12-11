@@ -132,7 +132,8 @@ def build(st):
                 if di is not None and len(c) > di and clean(c[di].get_text(" ", strip=True)):
                     continue   # defunct township
                 typ = (clean(c[ti].get_text(" ", strip=True)).lower() if ti is not None and len(c) > ti else "") or dtype or "municipality"
-                typ = re.sub(r"\s.*$", "", typ) if typ not in ("independent city",) else typ
+                typ = {"coterminous": "town/village", "consolidated": "city"}.get(typ.split()[0], typ) if typ else typ
+                typ = re.sub(r"\s.*$", "", typ) if typ not in ("independent city", "town/village") else typ
                 county = county_name(c[ci].get_text(" ", strip=True))
                 if not county or "—" in county:
                     continue

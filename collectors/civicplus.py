@@ -22,6 +22,11 @@ UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
+# Checked Dec 11, 2026: these CivicPlus sites have an empty Agenda Center (0 found every run) and post elsewhere:
+#   catasauqua -> Diligent Community portal; pennsburg-montgomery -> eCode360; peters-washington, moon-allegheny,
+#   richland-allegheny, upper-darby-delaware, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
+#   ferguson-centre, marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which their
+#   robots.txt disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
 MUNICIPALITIES = [
     {"key": "forks", "name": "Forks Township", "county": "Northampton",
      "base": "https://www.forkstownship.org"},
@@ -116,7 +121,7 @@ MUNICIPALITIES = [
     {"key": "gettysburg-adams", "name": "Gettysburg Borough", "county": "Adams", "base": "https://www.gettysburgpa.gov"},
     {"key": "west-brandywine-chester", "name": "West Brandywine Township", "county": "Chester", "base": "https://www.wbrandywine.org"},
     {"key": "east-brandywine-chester", "name": "East Brandywine Township", "county": "Chester", "base": "https://www.ebrandywine.org"},
-    # Marshall Township: moved to pagewatch (its agendas sit in Document Center folders, not the Agenda Center)
+    {"key": "marshall-allegheny", "name": "Marshall Township", "county": "Allegheny", "base": "https://www.twp.marshall.pa.us"},
     {"key": "west-view-allegheny", "name": "West View Borough", "county": "Allegheny", "base": "https://www.wvboro.com"},
     {"key": "cumberland-greene", "name": "Cumberland Township", "county": "Greene", "base": "https://www.cmbtownship.com"},
     {"key": "swarthmore-delaware", "name": "Swarthmore Borough", "county": "Delaware", "base": "https://www.swarthmorepa.org"},
@@ -214,19 +219,6 @@ class PoliteSession:
                 if i == tries - 1:
                     raise
                 time.sleep(30 * (i + 1))
-
-    def post_json(self, url, payload):
-        """POST a JSON body (the data request a site's own page makes), with the same robots check and pacing."""
-        if not self.rp.can_fetch(UA, url):
-            raise PermissionError(f"robots.txt disallows {url}")
-        wait = self.last + self.delay - time.time()
-        if wait > 0:
-            time.sleep(wait)
-        r = self.s.post(url, data=json.dumps(payload), timeout=60,
-                        headers={"Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest"})
-        self.last = time.time()
-        r.raise_for_status()
-        return r.json()
 
     def get(self, url):
         if not self.rp.can_fetch(UA, url):
