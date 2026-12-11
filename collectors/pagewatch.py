@@ -29,6 +29,39 @@ SITES = [
         ("https://www.readingpa.gov/planning-commission-1", PC),
         ("https://www.readingpa.gov/zoning-hearing-board", ZHB),
         ("https://www.readingpa.gov/council-meeting-minutes-and-agendas", "City Council")]),
+    # ---- Lehigh Valley: more towns (Dec 2026) ----
+    ("wilson", "Wilson Borough", "Northampton", [
+        ("https://www.wilsonborough.org/boards-and-commissions/council/council-meeting-agendas/", "Borough Council", {"match": r"/uploads/20\d\d/"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/council/meetings-minutes/", "Borough Council", {"match": r"/uploads/20\d\d/", "kind": "minutes"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/agenda/", "Planning Commission", {"match": r"/uploads/20\d\d/"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/minutes/", "Planning Commission", {"match": r"/uploads/20\d\d/", "kind": "minutes"}),
+        ("https://www.wilsonborough.org/boards-and-commissions/zoning-board/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"/uploads/20\d\d/"})]),
+    ("nazareth", "Nazareth Borough", "Northampton", [
+        ("https://www.nazarethboroughpa.com/council-minutes", "Borough Council", {"match": r"/minutes/", "kind": "minutes"})]),
+    # ---- Berks corridor towns (Dec 2026) ----
+    ("tilden-berks", "Tilden Township", "Berks", [
+        ("https://tildentownship.com/category/agendas", "Board of Supervisors", {"match": r"/wp-content/uploads/"}),
+        ("https://tildentownship.com/category/minutes/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
+        ("https://tildentownship.com/category/planning-commission-minutes", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("caernarvon-berks", "Caernarvon Township", "Berks", [
+        ("http://www.caernarvon.org/government/board_of_supervisors/meeting_minutes.php", "Board of Supervisors", {"match": r"Board.of.Supervis"}),
+        ("http://www.caernarvon.org/government/planning_commission/planning_commission_minutes.php", "Planning Commission", {"match": r"Planning.Commission.Meeting", "kind": "minutes"}),
+        ("http://www.caernarvon.org/government/hearing_documents.php", "Hearings", {"match": r"Zoning|Hearing|Ordinance|Exhibit"})]),
+    ("upper-bern-berks", "Upper Bern Township", "Berks", [
+        ("https://upperberntownship.org/", "Board of Supervisors", {"match": r"BOS|Supervisor"}),
+        ("https://upperberntownship.org/planning-commission/", "Planning Commission", {"match": r"pc-|planning"})]),
+    ("west-reading-berks", "West Reading Borough", "Berks", [
+        ("https://westreadingborough.com/borough-council/borough-council-meeting-agendas/", "Borough Council", {"match": r"/wp-content/uploads/"}),
+        ("https://westreadingborough.com/borough-council/borough-council-meeting-minutes/", "Borough Council", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
+        ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
+        ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+    ("fleetwood-berks", "Fleetwood Borough", "Berks", [
+        ("https://www.fleetwoodboro.com/officials-minutes/", "Borough Council", {"match": r"/wp-content/uploads/.*(agenda|minutes)"})]),
+    ("richmond-berks", "Richmond Township", "Berks", [
+        ("https://www.richmond-township.org/bos-minutes.html", "Board of Supervisors", {"match": r"/minutes/", "kind": "minutes"})]),
+    ("oley-berks", "Oley Township", "Berks", [
+        ("https://oleytownship.org/wrp/minutes/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     # ---- Montgomery / Bucks / York: largest towns not on CivicPlus ----
     ("horsham-montgomery", "Horsham Township", "Montgomery", [
         (f"https://www.horsham.org/list.aspx?categoryid={c}", "Township Meetings", {"doc": r"files\.municipalone\.com", "match": r"agenda|minutes"})
@@ -133,6 +166,13 @@ SITES = [
         ("https://www.bethlehem-pa.gov/calendar-planning-zoning/?y={y}&m={m}", ZHB,
          {"follow": r"/meetings/20\d\d/zoning-hearing-board/"})]),
 ]
+
+# Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.
+_AUTO = os.path.join(os.path.dirname(__file__), "auto_sites.json")
+if os.path.exists(_AUTO):
+    _have = {x[0] for x in SITES}
+    SITES += [(t["key"], t["name"], t["county"], [tuple(p) for p in t["pages"]])
+              for t in json.load(open(_AUTO)) if t["key"] not in _have]
 # Not yet: Palmer (agendas on Granicus, needs its own connector), Salisbury (no agendas/minutes found on its site).
 # Not yet: Maidencreek (files on Dropbox, no year in links), West Reading (nothing posted since late 2025),
 # Sinking Spring, Shoemakersville, Bernville, Bethel and Penn (no recent agendas/minutes online).
@@ -156,9 +196,14 @@ MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct no
 def _d(y, m, d):
     y = int(y); y = y + 2000 if y < 100 else y
     try:
-        return date(y, int(m), int(d))
+        out = date(y, int(m), int(d))
     except ValueError:
         return None
+    # meetings are posted at most a few months ahead; anything later is a typo or a code in the file name
+    # (Silver Spring's "AgendaAmendedZHB 7.10.32.pdf" was 2023), so keep looking for another date
+    if out > date.today() + timedelta(days=180) or out.year < 2000:
+        return None
+    return out
 
 
 def parse_date(*texts):
@@ -180,6 +225,9 @@ def parse_date(*texts):
             return d
         m = re.search(r"(?<!\d)(0[1-9]|1[0-2])([0-3]\d)(20\d\d)(?!\d)", t)
         if m and (d := _d(m.group(3), m.group(1), m.group(2))):
+            return d
+        m = re.search(r"(?<!\d)(20\d\d)_(0[1-9]|1[0-2])_([0-3]\d)(?!\d)", t)   # 2025_09_16_council_minutes
+        if m and (d := _d(m.group(1), m.group(2), m.group(3))):
             return d
         m = re.search(r"(?<!\d)(20\d\d)[_\s]?(0[1-9]|1[0-2])([0-3]\d)(?!\d)", t)   # 2026_1111_Planning-Agency
         if m and (d := _d(m.group(1), m.group(2), m.group(3))):
@@ -230,9 +278,17 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     doc_rx = re.compile(opts["doc"], re.I) if opts.get("doc") else DOC
     match_rx = re.compile(opts["match"], re.I) if opts.get("match") else None
     soup = BeautifulSoup(html, "html.parser")
+    # some site builders (Revize) set <base href>: relative links resolve against it, not the page's own folder.
+    # Use it only where it changes the path, so links on other sites keep the same URL (and the same doc_id).
+    base_tag = soup.find("base", href=True)
+    base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
     best = {}
     for a in soup.find_all("a", href=True):
         url = urljoin(page_url, a["href"].strip()).split("#")[0]
+        if base:
+            via_base = urljoin(base, a["href"].strip()).split("#")[0]
+            if urlparse(via_base).path != urlparse(url).path:
+                url = via_base
         if not doc_rx.search(url):
             continue
         text = " ".join(a.get_text(" ", strip=True).replace("\xa0", " ").split())
@@ -359,11 +415,15 @@ def collect(site):
 
 
 if __name__ == "__main__":
+    from concurrent.futures import ThreadPoolExecutor
+    from civicplus import shard_of
     only = sys.argv[1:]
-    for s in SITES:
-        if not only or s[0] in only:
-            try:
-                record_health(s[0], new=collect(s))
-            except Exception as e:
-                print(f"[{s[0]}] SKIPPED: {e}")
-                record_health(s[0], error=e)
+    todo = shard_of([x for x in SITES if not only or x[0] in only], lambda x: x[0])
+    def run(site):
+        try:
+            record_health(site[0], new=collect(site))
+        except Exception as e:
+            print(f"[{site[0]}] SKIPPED: {e}")
+            record_health(site[0], error=e)
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        list(ex.map(run, todo))

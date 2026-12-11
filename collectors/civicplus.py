@@ -9,7 +9,7 @@ For each configured municipality it:
 
 It is incremental: documents already collected are skipped, so daily runs only fetch what's new.
 """
-import io, json, os, re, sys, time
+import hashlib, io, json, os, re, sys, time
 from datetime import date, datetime, timedelta, timezone
 from urllib import robotparser
 from urllib.parse import urljoin
@@ -33,7 +33,7 @@ MUNICIPALITIES = [
     # Berks County (Nov 2026)
     {"key": "boyertown-berks", "name": "Boyertown Borough", "county": "Berks", "base": "https://www.boyertownborough.org"},
     {"key": "marion-berks", "name": "Marion Township", "county": "Berks", "base": "https://www.mariontwpberks.com"},
-    {"key": "muhlenberg-berks", "name": "Muhlenberg Township", "county": "Berks", "base": "https://www.muhlenbergtwp.com"},
+    # Muhlenberg (Berks) moved its agendas to CivicClerk: collected by civicclerk.py
     {"key": "south-heidelberg-berks", "name": "South Heidelberg Township", "county": "Berks", "base": "https://www.shtwp.org"},
     {"key": "womelsdorf-berks", "name": "Womelsdorf Borough", "county": "Berks", "base": "https://www.womelsdorfborough.org"},
     {"key": "wyomissing-berks", "name": "Wyomissing Borough", "county": "Berks", "base": "https://wyomissingboro.org"},
@@ -46,6 +46,105 @@ MUNICIPALITIES = [
     {"key": "bristol-bucks", "name": "Bristol Township", "county": "Bucks", "base": "https://www.bristoltwppa.gov"},
     {"key": "buckingham-bucks", "name": "Buckingham Township", "county": "Bucks", "base": "https://www.buckinghampa.org"},
     {"key": "hanover-york", "name": "Hanover Borough", "county": "York", "base": "https://hanoverboroughpa.gov"},
+    # Statewide: towns on CivicPlus found by the statewide registry (98 towns, Dec 2026)
+    {"key": "upper-darby-delaware", "name": "Upper Darby Township", "county": "Delaware", "base": "https://www.upperdarby.org"},
+    {"key": "millcreek-erie", "name": "Millcreek Township", "county": "Erie", "base": "https://www.millcreektownship.com"},
+    {"key": "lower-paxton-dauphin", "name": "Lower Paxton Township", "county": "Dauphin", "base": "https://www.lowerpaxton-pa.gov"},
+    {"key": "hempfield-westmoreland", "name": "Hempfield Township", "county": "Westmoreland", "base": "https://www.hempfieldtwp.com"},
+    {"key": "wilkes-barre-luzerne", "name": "City of Wilkes-Barre", "county": "Luzerne", "base": "https://www.wilkes-barre.city"},
+    {"key": "manheim-lancaster", "name": "Manheim Township", "county": "Lancaster", "base": "https://www.manheimtownship.org"},
+    {"key": "north-huntingdon-westmoreland", "name": "North Huntingdon Township", "county": "Westmoreland", "base": "https://www.township.north-huntingdon.pa.us"},
+    {"key": "shaler-allegheny", "name": "Shaler Township", "county": "Allegheny", "base": "https://www.shaler.org"},
+    {"key": "mccandless-allegheny", "name": "McCandless Township", "county": "Allegheny", "base": "https://www.townofmccandless.org"},
+    {"key": "monroeville-allegheny", "name": "Monroeville Borough", "county": "Allegheny", "base": "https://www.monroeville.pa.us"},
+    {"key": "plum-allegheny", "name": "Plum Borough", "county": "Allegheny", "base": "https://www.plumboro.com"},
+    {"key": "moon-allegheny", "name": "Moon Township", "county": "Allegheny", "base": "https://www.moontwp.us"},
+    {"key": "upper-moreland-montgomery", "name": "Upper Moreland Township", "county": "Montgomery", "base": "https://www.uppermoreland.org"},
+    {"key": "marple-delaware", "name": "Marple Township", "county": "Delaware", "base": "https://www.marpletwp.com"},
+    {"key": "west-goshen-chester", "name": "West Goshen Township", "county": "Chester", "base": "https://www.westgoshen.org"},
+    {"key": "peters-washington", "name": "Peters Township", "county": "Washington", "base": "https://www.peterstownship.com"},
+    {"key": "west-mifflin-allegheny", "name": "West Mifflin Borough", "county": "Allegheny", "base": "https://www.westmifflin.gov"},
+    {"key": "murrysville-westmoreland", "name": "Murrysville Borough", "county": "Westmoreland", "base": "https://www.murrysville.com"},
+    {"key": "baldwin-allegheny", "name": "Baldwin Borough", "county": "Allegheny", "base": "https://www.baldwinborough.org"},
+    {"key": "mckeesport-allegheny", "name": "City of McKeesport", "county": "Allegheny", "base": "https://mckeesport-pa.gov"},
+    {"key": "hampton-allegheny", "name": "Hampton Township", "county": "Allegheny", "base": "https://www.hampton-pa.gov"},
+    {"key": "west-whiteland-chester", "name": "West Whiteland Township", "county": "Chester", "base": "https://www.westwhiteland.org"},
+    {"key": "uwchlan-chester", "name": "Uwchlan Township", "county": "Chester", "base": "https://www.uwchlan.com"},
+    {"key": "warwick-lancaster", "name": "Warwick Township", "county": "Lancaster", "base": "https://www.warwicktownship.org"},
+    {"key": "ferguson-centre", "name": "Ferguson Township", "county": "Centre", "base": "https://www.twp.ferguson.pa.us"},
+    {"key": "whitemarsh-montgomery", "name": "Whitemarsh Township", "county": "Montgomery", "base": "https://www.whitemarshtwp.org"},
+    {"key": "hermitage-mercer", "name": "Hermitage city (comb.) Township", "county": "Mercer", "base": "https://www.hermitage.net"},
+    {"key": "phoenixville-chester", "name": "Phoenixville Borough", "county": "Chester", "base": "https://www.phoenixville.org"},
+    {"key": "middle-smithfield-monroe", "name": "Middle Smithfield Township", "county": "Monroe", "base": "https://www.middlesmithfieldtownship.com"},
+    {"key": "upper-gwynedd-montgomery", "name": "Upper Gwynedd Township", "county": "Montgomery", "base": "https://www.uppergwynedd.org"},
+    {"key": "west-norriton-montgomery", "name": "West Norriton Township", "county": "Montgomery", "base": "https://www.westnorritontwp.org"},
+    {"key": "patton-centre", "name": "Patton Township", "county": "Centre", "base": "https://twp.patton.pa.us"},
+    {"key": "west-lampeter-lancaster", "name": "West Lampeter Township", "county": "Lancaster", "base": "https://www.westlampeter.com"},
+    {"key": "antrim-franklin", "name": "Antrim Township", "county": "Franklin", "base": "https://www.twp.antrim.pa.us"},
+    {"key": "south-fayette-allegheny", "name": "South Fayette Township", "county": "Allegheny", "base": "https://southfayettepa.com"},
+    {"key": "south-middleton-cumberland", "name": "South Middleton Township", "county": "Cumberland", "base": "https://www.smiddleton.com"},
+    {"key": "north-fayette-allegheny", "name": "North Fayette Township", "county": "Allegheny", "base": "https://www.northfayettepa.gov"},
+    {"key": "franklin-park-allegheny", "name": "Franklin Park Borough", "county": "Allegheny", "base": "https://www.franklinparkborough.us"},
+    {"key": "north-strabane-washington", "name": "North Strabane Township", "county": "Washington", "base": "https://northstrabanetwp.com"},
+    {"key": "ephrata-lancaster", "name": "Ephrata Borough", "county": "Lancaster", "base": "https://ephrataboro.org"},
+    {"key": "west-bradford-chester", "name": "West Bradford Township", "county": "Chester", "base": "https://www.westbradford.org"},
+    {"key": "new-garden-chester", "name": "New Garden Township", "county": "Chester", "base": "https://www.newgarden.org"},
+    {"key": "pine-allegheny", "name": "Pine Township", "county": "Allegheny", "base": "https://www.twp.pine.pa.us"},
+    {"key": "lower-burrell-westmoreland", "name": "City of Lower Burrell", "county": "Westmoreland", "base": "https://www.cityoflowerburrell.com"},
+    {"key": "cecil-washington", "name": "Cecil Township", "county": "Washington", "base": "https://www.ceciltownship-pa.gov"},
+    {"key": "elizabethtown-lancaster", "name": "Elizabethtown Borough", "county": "Lancaster", "base": "https://www.etownonline.com"},
+    {"key": "upper-uwchlan-chester", "name": "Upper Uwchlan Township", "county": "Chester", "base": "https://www.upperuwchlan-pa.gov"},
+    {"key": "richland-allegheny", "name": "Richland Township", "county": "Allegheny", "base": "https://richland.pa.us"},
+    {"key": "north-middleton-cumberland", "name": "North Middleton Township", "county": "Cumberland", "base": "https://www.nmiddleton.com"},
+    {"key": "lansdowne-delaware", "name": "Lansdowne Borough", "county": "Delaware", "base": "https://www.lansdowneborough.com"},
+    {"key": "willistown-chester", "name": "Willistown Township", "county": "Chester", "base": "https://www.willistown.pa.us"},
+    {"key": "upper-providence-delaware", "name": "Upper Providence Township", "county": "Delaware", "base": "https://www.upperprovidence.org"},
+    {"key": "east-bradford-chester", "name": "East Bradford Township", "county": "Chester", "base": "https://www.eastbradford.org"},
+    {"key": "west-hanover-dauphin", "name": "West Hanover Township", "county": "Dauphin", "base": "https://westhanover.com"},
+    {"key": "college-centre", "name": "College Township", "county": "Centre", "base": "https://www.collegetownship.org"},
+    {"key": "neshannock-lawrence", "name": "Neshannock Township", "county": "Lawrence", "base": "https://www.neshannock.org"},
+    {"key": "swissvale-allegheny", "name": "Swissvale Borough", "county": "Allegheny", "base": "https://www.swissvaleborough.com"},
+    {"key": "schuylkill-chester", "name": "Schuylkill Township", "county": "Chester", "base": "https://schuylkilltwp.org"},
+    {"key": "west-earl-lancaster", "name": "West Earl Township", "county": "Lancaster", "base": "https://www.westearltwp.org"},
+    {"key": "downingtown-chester", "name": "Downingtown Borough", "county": "Chester", "base": "https://www.downingtown.org"},
+    {"key": "east-huntingdon-westmoreland", "name": "East Huntingdon Township", "county": "Westmoreland", "base": "https://www.easthuntingdontownship.org"},
+    {"key": "kennett-chester", "name": "Kennett Township", "county": "Chester", "base": "https://www.kennett.pa.us"},
+    {"key": "gettysburg-adams", "name": "Gettysburg Borough", "county": "Adams", "base": "https://www.gettysburgpa.gov"},
+    {"key": "west-brandywine-chester", "name": "West Brandywine Township", "county": "Chester", "base": "https://www.wbrandywine.org"},
+    {"key": "east-brandywine-chester", "name": "East Brandywine Township", "county": "Chester", "base": "https://www.ebrandywine.org"},
+    {"key": "marshall-allegheny", "name": "Marshall Township", "county": "Allegheny", "base": "https://www.twp.marshall.pa.us"},
+    {"key": "west-view-allegheny", "name": "West View Borough", "county": "Allegheny", "base": "https://www.wvboro.com"},
+    {"key": "cumberland-greene", "name": "Cumberland Township", "county": "Greene", "base": "https://www.cmbtownship.com"},
+    {"key": "swarthmore-delaware", "name": "Swarthmore Borough", "county": "Delaware", "base": "https://www.swarthmorepa.org"},
+    {"key": "sewickley-westmoreland", "name": "Sewickley Township", "county": "Westmoreland", "base": "https://www.sewickleytownship.org"},
+    {"key": "east-hanover-dauphin", "name": "East Hanover Township", "county": "Dauphin", "base": "https://www.easthanovertwpdcpa.org"},
+    {"key": "monaca-beaver", "name": "Monaca Borough", "county": "Beaver", "base": "https://www.monacapa.net"},
+    {"key": "charlestown-chester", "name": "Charlestown Township", "county": "Chester", "base": "https://www.charlestowntwp.org"},
+    {"key": "middlesex-butler", "name": "Middlesex Township", "county": "Butler", "base": "https://www.middlesextownship.org"},
+    {"key": "media-delaware", "name": "Media Borough", "county": "Delaware", "base": "https://www.mediaborough.com"},
+    {"key": "leacock-lancaster", "name": "Leacock Township", "county": "Lancaster", "base": "https://www.leacocktwp.com"},
+    {"key": "findlay-allegheny", "name": "Findlay Township", "county": "Allegheny", "base": "https://www.findlay.pa.us"},
+    {"key": "oxford-chester", "name": "Oxford Borough", "county": "Chester", "base": "https://www.oxfordboro.org"},
+    {"key": "east-caln-chester", "name": "East Caln Township", "county": "Chester", "base": "https://www.eastcalntownship.gov"},
+    {"key": "birmingham-chester", "name": "Birmingham Township", "county": "Chester", "base": "https://www.birminghamtownship.org"},
+    {"key": "aldan-delaware", "name": "Aldan Borough", "county": "Delaware", "base": "https://www.aldanpa.gov"},
+    {"key": "carroll-valley-adams", "name": "Carroll Valley Borough", "county": "Adams", "base": "https://www.carrollvalley.gov"},
+    {"key": "pennsburg-montgomery", "name": "Pennsburg Borough", "county": "Montgomery", "base": "https://www.pennsburg.us"},
+    {"key": "sewickley-allegheny", "name": "Sewickley Borough", "county": "Allegheny", "base": "https://www.sewickleyborough.org"},
+    {"key": "millvale-allegheny", "name": "Millvale Borough", "county": "Allegheny", "base": "https://www.millvalepa.com"},
+    {"key": "paradise-monroe", "name": "Paradise Township", "county": "Monroe", "base": "https://www.paradisetownship.com"},
+    {"key": "malvern-chester", "name": "Malvern Borough", "county": "Chester", "base": "https://www.malvern.org"},
+    {"key": "harmar-allegheny", "name": "Harmar Township", "county": "Allegheny", "base": "https://www.harmartownship-pa.gov"},
+    {"key": "seven-fields-butler", "name": "Seven Fields Borough", "county": "Butler", "base": "https://www.sevenfields.org"},
+    {"key": "bridgewater-susquehanna", "name": "Bridgewater Township", "county": "Susquehanna", "base": "https://www.bridgewatertwp.us"},
+    {"key": "monaghan-york", "name": "Monaghan Township", "county": "York", "base": "https://www.monaghantownship.com"},
+    {"key": "new-hope-bucks", "name": "New Hope Borough", "county": "Bucks", "base": "https://www.newhopeborough.org"},
+    {"key": "red-hill-montgomery", "name": "Red Hill Borough", "county": "Montgomery", "base": "https://www.redhillborough.org"},
+    {"key": "east-mckeesport-allegheny", "name": "East McKeesport Borough", "county": "Allegheny", "base": "https://www.eastmckeesportboro.com"},
+    {"key": "blawnox-allegheny", "name": "Blawnox Borough", "county": "Allegheny", "base": "https://www.blawnox.com"},
+    {"key": "bradford-woods-allegheny", "name": "Bradford Woods Borough", "county": "Allegheny", "base": "https://www.bradfordwoodspa.org"},
+    {"key": "plum-venango", "name": "Plum Township", "county": "Venango", "base": "https://www.plumboro.com"},
+    {"key": "pine-armstrong", "name": "Pine Township", "county": "Armstrong", "base": "https://www.twp.pine.pa.us"},
     # County planning commissions (statewide): only the planning board, projects filed under the town they're in
     {"key": "lancaster-county", "name": "Lancaster County Planning", "county": "Lancaster", "base": "https://lancastercountyplanning.org", "boards": r"^planning commission"},
     {"key": "cumberland-county", "name": "Cumberland County Planning", "county": "Cumberland", "base": "https://www.cumberlandcountypa.gov", "boards": r"^planning commission"},
@@ -163,12 +262,27 @@ def pdf_text(content):
     return "\n\n".join((p.extract_text() or "") for p in reader.pages), len(reader.pages)
 
 
+import threading
+_OCR_LOCK = threading.Lock()   # one scanned document at a time per job: OCR is memory-heavy
+OCR_MAX_PAGES = 150
+
+
 def ocr_text(content):
-    """Read text from a scanned PDF with Tesseract OCR (installed on the GitHub runner)."""
-    from pdf2image import convert_from_bytes
+    """Read text from a scanned PDF with Tesseract OCR (installed on the GitHub runner), one page at a time so a
+    long scanned packet can't exhaust the runner's memory."""
+    from pdf2image import convert_from_bytes, pdfinfo_from_bytes
     import pytesseract
-    pages = convert_from_bytes(content, dpi=300)
-    return "\n\n".join(pytesseract.image_to_string(img) for img in pages)
+    with _OCR_LOCK:
+        try:
+            n = int(pdfinfo_from_bytes(content).get("Pages", 0))
+        except Exception:
+            n = OCR_MAX_PAGES
+        out = []
+        for p in range(1, min(n, OCR_MAX_PAGES) + 1):
+            imgs = convert_from_bytes(content, dpi=200, first_page=p, last_page=p)
+            for img in imgs:
+                out.append(pytesseract.image_to_string(img)); img.close()
+        return "\n\n".join(out)
 
 
 def collect(muni):
@@ -214,12 +328,24 @@ def collect(muni):
     return len(todo)
 
 
+def shard_of(items, key):
+    """SHARD="i/N" (parallel collection jobs): this job takes every N-th town."""
+    s = os.environ.get("SHARD")
+    if not s:
+        return items
+    i, n = map(int, s.split("/"))
+    return [x for x in items if int(hashlib.md5(key(x).encode()).hexdigest(), 16) % n == i]
+
+
 if __name__ == "__main__":
+    from concurrent.futures import ThreadPoolExecutor
     only = sys.argv[1:]
-    for m in MUNICIPALITIES:
-        if not only or m["key"] in only:
-            try:
-                record_health(m["key"], new=collect(m))
-            except Exception as e:  # one township being down shouldn't stop the others
-                print(f"[{m['key']}] SKIPPED: {e}")
-                record_health(m["key"], error=e)
+    todo = shard_of([m for m in MUNICIPALITIES if not only or m["key"] in only], lambda m: m["key"])
+    def run(m):
+        try:
+            record_health(m["key"], new=collect(m))
+        except Exception as e:  # one township being down shouldn't stop the others
+            print(f"[{m['key']}] SKIPPED: {e}")
+            record_health(m["key"], error=e)
+    with ThreadPoolExecutor(max_workers=4) as ex:   # different towns in parallel; each site stays paced
+        list(ex.map(run, todo))

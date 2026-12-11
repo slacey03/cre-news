@@ -134,7 +134,7 @@ def collect(key):
 
 
 if __name__ == "__main__":
-    for k in sys.argv[1:] or list(CITIES):
+    for k in ([k for k in sys.argv[1:] if k in CITIES] if sys.argv[1:] else list(CITIES)):   # ignore other collectors' towns
         try:
             n = collect(k); record_health(k, new=n); print("SUMMARY", k, n)
         except Exception as ex:  # one city being down shouldn't stop the others

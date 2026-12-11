@@ -161,7 +161,7 @@ def is_reduced_plan(page):
         paths = len(page.get_drawings())
     except Exception:
         paths = 0
-    if paths >= 400 and kw >= 3 and words < 1500:
+    if paths >= 2000 and kw >= 3 and words < 1500:
         return True, f"CAD drawing ({paths} paths, {kw} terms)"
     return False, f"{paths} paths, image {img_cover:.0%}, {kw} terms, {words} words"
 
