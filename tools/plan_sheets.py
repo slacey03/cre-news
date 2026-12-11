@@ -140,7 +140,7 @@ STRONG = re.compile(r"\bscale\b|\bnorth\b|\blegend\b|sheet\s*(no\.?\s*)?\d|site 
                     r"lot line|record plan|concept(ual)? plan|layout plan|grading plan", re.I)
 
 
-LETTER = re.compile(r"\bdear\b|\bsincerely\b|\bre:\s|respectfully|the applicant (proposes|is)|please (contact|find)|agenda\b", re.I)
+LETTER = re.compile(r"\bdear\b|\bsincerely\b|\bre:\s|respectfully|the applicant (proposes|is)|please (contact|find)|agenda\b|the lvpc|planning commission (considered|will)|recommends", re.I)
 
 
 def is_reduced_plan(page):
@@ -166,7 +166,7 @@ def is_reduced_plan(page):
         paths = 0
     if paths >= 400 and kw >= 3 and words < 1500:
         return True, f"CAD drawing ({paths} paths, {kw} terms)"
-    if img_cover >= 0.55 and kw >= 2 and 3 <= words < 150 and not LETTER.search(text):
+    if img_cover >= 0.55 and kw >= 2 and 3 <= words < 350 and not LETTER.search(text):
         # a picture of a plan is mostly white paper with dark linework; a photo or a slide is not
         import pymupdf as fitz
         z = 120 / max(page.rect.width, page.rect.height)
