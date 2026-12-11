@@ -5,7 +5,7 @@ Philadelphia doesn't post development agendas the way townships do; the City pub
   - appeals: every ZBA case (variance, special exception, appeal of a zoning decision) with address, parcel, owner,
     appellant, grounds, hearing date and decision. L&I violation appeals (LIRB/BBS) are left out: not development.
   - permits: zoning permits for new construction, additions, floor-area changes, lot-line changes with new development,
-    and commercial changes of use.
+    and changes of use: commercial work, and residential only when multifamily or mixed use.
 Rows go into phl_zoning; tools/link_projects.py turns them into projects (a ZBA case and the zoning permit it concerns
 share the permit number, so they become one project with both steps on its timeline).
 
@@ -46,8 +46,10 @@ select permitnumber, address, zip, parcel_id_num, opa_account_num, opa_owner, co
        permitissuedate, status, commercialorresidential, st_y(the_geom) as lat, st_x(the_geom) as lon
 from permits
 where permitdescription ilike '%%zoning%%' and permitissuedate >= '{SINCE}'
-  and (typeofwork in ('New construction, addition, GFA change', 'Combined Lot Line Relocation and New Development', 'Lot Line Relocation')
-       or (typeofwork = 'Change of Use' and commercialorresidential ilike 'commercial%%'))
+  and typeofwork in ('New construction, addition, GFA change', 'Combined Lot Line Relocation and New Development', 'Change of Use')
+  -- commercial work, or residential that is multifamily / mixed use (single-family rowhome builds would bury the rest)
+  and (commercialorresidential ilike 'commercial%%'
+       or approvedscopeofwork ~* '(multi[- ]?family|mixed[- ]use|apartment|\m([3-9]|[1-9][0-9]+)\M[ -]*(dwelling |residential )?units)')
 """
 
 
