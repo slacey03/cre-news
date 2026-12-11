@@ -82,5 +82,12 @@
 "found": null,
 "new": null,
 "error": "https://www.girardtownship.com/agendas/: 404 Client Error: Not Found for url: https://www.girardtownship.com/agendas/; https://www.girardtownship.com/minutes/: 404 Client Error: Not Found for url: https://www.girardtownship.com/minutes/"
+},
+{
+"run_at": "2026-12-11T12:52:23+00:00",
+"status": "ok",
+"found": 72,
+"new": 0,
+"error": null
 }
 ]
