@@ -56,12 +56,27 @@ def run(d):
     try:
         base = d["final_url"]
         sess = PoliteSession(f"{urlparse(base).scheme}://{urlparse(base).netloc}")
-        if d.get("agenda_center"):
+        if d["key"] in AUTO:   # meeting pages chosen by the same page-finding step Pennsylvania's towns went through
+            out["route"] = "page watcher"
+            for u, board, opts in AUTO[d["key"]]:
+                try:
+                    r = sess.get(u); out["pages_read"] += 1
+                except Exception as e:
+                    out["error"] = str(e)[:120]; continue
+                for x in pagewatch.find_docs(r.text, u, board, opts):
+                    if x["url"] not in seen:
+                        seen.add(x["url"]); docs.append(x)
+        elif d.get("agenda_center"):
             out["route"] = "CivicPlus"
             r = sess.get(d["agenda_center"]); out["pages_read"] += 1
             docs = [x for x in parse_agenda_center(r.text, base)]
+            if not docs:
+                out["error"] = f"agenda center HTTP {r.status_code}, {r.text.count('catAgendaRow')} rows, {len(r.text)} bytes"
+        elif vendors:
+            out["route"] = f"vendor: {vendors[0]}"   # needs that vendor's connector; not read in the dry run
+            return out
         else:
-            out["route"] = f"vendor: {vendors[0]}" if vendors else "page watcher"
+            out["route"] = "no meeting pages found"
             pages = []
             if d.get("doc_page") and d["doc_page"].get("url"):
                 pages.append(d["doc_page"]["url"])
@@ -106,8 +121,13 @@ def run(d):
     return out
 
 
+AUTO = {}
+
 if __name__ == "__main__":
     st = sys.argv[1]
+    ap = os.path.join(HERE, "..", "registry", "out", "states", f"{st}_auto_sites.json")
+    if os.path.exists(ap):
+        AUTO.update({t["key"]: t["pages"] for t in json.load(open(ap))})
     det = json.load(open(os.path.join(HERE, "..", "registry", "out", "states", f"{st}_detected.json")))
     det.sort(key=lambda d: d["key"])
     tag = st
