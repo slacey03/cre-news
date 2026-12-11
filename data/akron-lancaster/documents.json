@@ -434,6 +434,21 @@
   "title": "August 10",
   "url": "https://www.akron-pa.com/wp-content/uploads/2026/03/1.-agenda-council-meeting-2026-08-10.pdf"
  },
+ "agendab0dc6f8abcb3": {
+  "board": "Borough Council",
+  "chars": 1151,
+  "collected_at": "2026-12-11T05:37:38+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-07-27",
+  "municipality": "Akron Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.akron-pa.com/communications/meeting-minutes",
+  "title": "July 27",
+  "url": "https://www.akron-pa.com/wp-content/uploads/2026/07/agenda-council-meeting-2026.07.27.pdf"
+ },
  "agendab2174850a2f0": {
   "board": "Borough Council",
   "chars": 908,
