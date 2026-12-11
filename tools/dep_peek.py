@@ -1,46 +1,31 @@
-import sys, os, re, json
+import sys, re
 sys.path.insert(0, "collectors")
-from civicplus import PoliteSession, MUNICIPALITIES
-import pagewatch
+from civicplus import PoliteSession, parse_agenda_center, KEEP_BOARD, SKIP_BOARD
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
-PW = ["brecknock-lancaster", "salem-luzerne", "solebury-bucks", "tobyhanna-monroe", "cranberry-venango", "grove-city-mercer",
-      "lehman-pike", "ridley-park-delaware", "tarentum-allegheny", "shamokin-northumberland", "smithfield-monroe", "tredyffrin-chester",
-      "west-cocalico-lancaster", "dickson-city-lackawanna", "east-earl-lancaster", "north-coventry-chester", "arnold-westmoreland",
-      "south-lebanon-lebanon", "north-sewickley-beaver", "foster-mckean"]
-CP = ["manheim-lancaster", "ephrata-lancaster", "upper-darby-delaware", "upper-uwchlan-chester", "ferguson-centre", "west-brandywine-chester",
-      "moon-allegheny", "pennsburg-montgomery", "peters-washington", "richland-allegheny", "marshall-allegheny", "south-middleton-cumberland", "swarthmore-delaware"]
 sess = {}
 def S(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
     return sess.setdefault(h, PoliteSession(h))
-sites = {s[0]: s for s in pagewatch.SITES}
-for k in PW:
-    s = sites.get(k)
-    if not s: print("PW", k, "not in SITES"); continue
-    for page in s[3][:4]:
-        u, board, opts = (list(page) + [None])[:3]
-        if "{y}" in u: u = u.format(y=2026, m=11)
-        try:
-            r = S(u).get(u)
-            docs = pagewatch.find_docs(r.text, u, board, opts)
-            newest = sorted(docs, key=lambda d: d["meeting_date"])[-2:]
-            soup = BeautifulSoup(r.text, "html.parser")
-            yrs = sorted(set(re.findall(r"20(?:2[5-7])", " ".join(a.get_text(" ") + " " + a["href"] for a in soup.find_all("a", href=True)))))
-            print("PW", k, u[:90], r.status_code, len(r.text), "docs", len(docs), "newest", [(d["meeting_date"], d["title"][:40]) for d in newest], "years-in-links", yrs)
-            if not docs or newest[-1]["meeting_date"] < "2026-06":
-                for a in soup.find_all("a", href=True):
-                    t = " ".join(a.get_text(" ", strip=True).split())
-                    if re.search(r"2026|agenda|minute", t + a["href"], re.I): print("     ", urljoin(u, a["href"])[:120], "|", t[:50])
-        except Exception as e:
-            print("PW", k, u[:90], "ERR", str(e)[:120])
-cps = {m["key"]: m for m in MUNICIPALITIES}
-for k in CP:
-    m = cps.get(k)
-    if not m: print("CP", k, "missing"); continue
-    u = urljoin(m["base"], "/AgendaCenter")
+r = S("https://ephrataboro.org").get("https://ephrataboro.org/AgendaCenter")
+docs = parse_agenda_center(r.text, "https://ephrataboro.org")
+print("EPH parsed", len(docs), sorted(set(d["board"] for d in docs)))
+print("EPH kept", [b for b in set(d["board"] for d in docs) if KEEP_BOARD.search(b) and not SKIP_BOARD.search(b)])
+soup = BeautifulSoup(r.text, "html.parser")
+print("EPH h2", [h.get_text(strip=True)[:40] for h in soup.find_all("h2")][:20])
+row = soup.select_one("tr.catAgendaRow"); print("EPH row", str(row)[:900] if row else None)
+for u in ["https://www.manheimtownship.org/", "https://www.upperdarby.org/", "https://www.upperuwchlan-pa.gov/", "https://www.twp.ferguson.pa.us/",
+          "https://www.wbrandywine.org/", "https://www.moontwp.us/", "https://www.pennsburg.us/", "https://www.peterstownship.com/",
+          "https://richland.pa.us/", "https://www.twp.marshall.pa.us/", "https://tarentumboro.com/resources/meetings", "https://www.tredyffrin.gov/Home",
+          "https://www.smiddleton.com/", "https://www.statecollegepa.us/"]:
     try:
-        r = S(u).get(u)
-        print("CP", k, u, "->", r.url, r.status_code, len(r.text), "ViewFile", r.text.count("ViewFile"), "cats", len(re.findall(r'id="cat\d+"', r.text)), "2026", r.text.count("2026"))
+        r = S(u).get(u); soup = BeautifulSoup(r.text, "html.parser")
+        seen = set(); out = []
+        for a in soup.find_all("a", href=True):
+            l = urljoin(u, a["href"]); t = " ".join(a.get_text(" ", strip=True).split())[:50]
+            if l in seen: continue
+            if re.search(r"agenda|minute|meeting|planning|zoning|archive|civicclerk|granicus|boarddocs|ecode|municode|docs\.google|laserfiche|edoc", l + " " + t, re.I):
+                seen.add(l); out.append(f"{l[:110]} | {t}")
+        print("HOME", u, "->", r.url, r.status_code, len(r.text)); [print("     ", x) for x in out[:25]]
     except Exception as e:
-        print("CP", k, u, "ERR", str(e)[:150])
+        print("HOME", u, "ERR", str(e)[:140])
