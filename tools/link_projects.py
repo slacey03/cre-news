@@ -40,7 +40,7 @@ CATEGORY_RULES = [  # (regex over name/use/request, category) applied when the m
 ]
 STAGE_RANK = {"sketch/concept": 1, "ordinance/rezoning": 1, "preliminary plan": 2, "hearing scheduled": 2, "hearing continued": 3,
               "final plan": 4, "extension/time request": 5, "plan approved": 6, "decision granted": 6, "decision denied": 6,
-              "withdrawn": 6, "recorded": 7}
+              "withdrawn": 6, "recorded": 7, "zoning permit issued": 7}
 
 
 FUTURE_CAP = str(__import__("datetime").date.today() + __import__("datetime").timedelta(days=180))
@@ -221,7 +221,7 @@ def status_of(stage, outcome, category, last_seen, today, direct=True):
         return "completed"
     if stage == "under construction":     # from news: shovels in the ground
         return "under construction"
-    if stage in ("plan approved", "decision granted", "recorded", "state permit issued") or \
+    if stage in ("plan approved", "decision granted", "recorded", "state permit issued", "zoning permit issued") or \
             (stage in ("final plan", "ordinance/rezoning") and re.match(r"\s*(approved|adopted|enacted|granted)", o)):
         return "approved"
     from datetime import date
@@ -546,6 +546,56 @@ def add_dep_filings(conn, rows, resolve):
     return extra
 
 
+PHL_MINOR = re.compile(r"single[- ]family|two[- ]family|household living \((?:one|two|single|1|2)|\brow ?(?:home|house)|accessory|roof ?deck|\bdeck\b|"
+                       r"\bfence\b|\bgarage\b|\bcurb ?cut\b|home occupation|family day ?care|\bsign(?:s|age)?\b", re.I)
+
+
+def add_phl_zoning(conn, rows, resolve):
+    """Philadelphia ZBA cases and zoning permits (tools/phl_zoning.py) as project mentions. A ZBA case carries the number
+    of the permit it's about, so the case and the permit land on one project."""
+    try:
+        recs = conn.execute("""select id, source, number, related_permit, address, parcel, opa_account, owner, applicant, kind,
+                                      description, event_date::text, status, decision, commercial, raw from phl_zoning""").fetchall()
+    except Exception:
+        conn.rollback(); return 0
+    from urllib.parse import quote
+    m = resolve("City of Philadelphia", ("philadelphia",))
+    key, mname = (m["key"], m["name"]) if m else ("philadelphia-city-philadelphia", "City of Philadelphia")
+    n = 0
+    for (rid, src, number, related, addr, parcel, opa, owner, applicant, kind, desc, when, status, decision, commercial, raw) in recs:
+        if not addr or not when:
+            continue
+        desc = re.sub(r"\s+", " ", desc or "").strip()
+        res = " ".join(str((raw or {}).get(k) or "") for k in ("decision", "meetingresult", "appealstatus")).lower()
+        if src == "zba":
+            if re.search(r"withdrawn", res):
+                stage, outcome = "withdrawn", "withdrawn"
+            elif re.search(r"refused|denied|city affirmed", res):
+                stage, outcome = "decision denied", "denied"
+            elif re.search(r"granted|approved", res):
+                stage, outcome = "decision granted", "granted"
+            elif re.search(r"continu", res):
+                stage, outcome = "hearing continued", None
+            else:
+                stage, outcome = "hearing scheduled", None
+            board, plan = "Philadelphia Zoning Board of Adjustment", related or number
+            url = "https://www.phila.gov/departments/zoning-board-of-adjustment/"
+        else:
+            stage, outcome = "zoning permit issued", status
+            board, plan = "Philadelphia L&I (zoning permit)", number
+            url = "https://www.phila.gov/departments/department-of-licenses-and-inspections/"
+        cat = "residential minor" if PHL_MINOR.search(desc) and not re.search(r"\b([3-9]|\d{2,})\s*(?:dwelling )?units\b|multi-?family|mixed[- ]use", desc, re.I) else None
+        rows.append(dict(id=f"phl:{rid}", document_id=f"phl:{rid}", municipality_key=key, municipality=mname, board=board,
+                         meeting_date=when, plan_number=plan, name=addr.title(), address=addr.title(), parcel=opa or parcel,
+                         owner=owner, applicant=applicant, request=(f"{kind}: {desc}" if kind else desc)[:900], zoning=None,
+                         size=None, acres=None, square_feet=None, use=None, category=cat, stage=stage, outcome=outcome,
+                         kind="permit" if src == "permit" else "hearing", url=f"https://atlas.phila.gov/{quote(addr)}/zoning",
+                         source_page=url, project_municipality="Philadelphia"))
+        n += 1
+    print(f"Philadelphia zoning cases and permits added as mentions: {n}")
+    return n
+
+
 def main():
     sys.path.insert(0, os.path.dirname(__file__))
     from db import connect, run_ddl
@@ -574,6 +624,7 @@ def main():
                     r["municipality_key"], r["municipality"] = key, name
                     extra_munis[key] = {"name": name, "county": cties[0].title()}
     extra_munis.update(add_dep_filings(conn, rows, resolve))
+    add_phl_zoning(conn, rows, resolve)
     extra_munis.update(add_news_mentions(conn, rows, resolve))
     pipeline, mapping = build(rows)
     if os.environ.get("LINK_DRY"):   # test mode: compare with what is saved now, change nothing
@@ -608,7 +659,7 @@ def main():
                   Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"],
                   county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
-                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:"))])
+                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:", "phl:"))])
     run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
     conn.commit(); conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
     try:
