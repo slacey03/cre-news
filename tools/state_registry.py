@@ -49,7 +49,9 @@ def tables(soup, skip=None):
         rows = t.select("tr")
         if not rows:
             continue
-        heads = [clean(c.get_text(" ", strip=True)) for c in rows[0].find_all(["th", "td"])]
+        heads = []   # a header spanning two columns (Land: sq mi | km2) counts twice, so cells line up
+        for c in rows[0].find_all(["th", "td"]):
+            heads += [clean(c.get_text(" ", strip=True))] * int(re.sub(r"\D", "", c.get("colspan", "1")) or 1)
         if skip and any(re.search(skip, h, re.I) for h in heads):
             continue
         yield heads, rows[1:]
@@ -71,7 +73,7 @@ def link(td):
 
 
 def county_name(s):
-    s = clean(s)
+    s = re.sub(r"\([^)]*\)", "", clean(s))
     s = re.split(r"\d|°|,| and |/|;", s)[0]
     return re.sub(r"\s+County$", "", s).strip()
 
@@ -125,13 +127,15 @@ def build(st):
                 if len(c) <= max(ni, ci):
                     continue
                 nm = clean(c[ni].get_text(" ", strip=True))
-                if not nm or re.search(r"sq ?mi|km|^name$", nm, re.I) or re.fullmatch(r"[\d.,]+", nm):
+                if not nm or re.search(r"sq ?mi|km|^name$|^total|—", nm, re.I) or re.fullmatch(r"[\d.,]+", nm) or nm == state:
                     continue
                 if di is not None and len(c) > di and clean(c[di].get_text(" ", strip=True)):
                     continue   # defunct township
                 typ = (clean(c[ti].get_text(" ", strip=True)).lower() if ti is not None and len(c) > ti else "") or dtype or "municipality"
                 typ = re.sub(r"\s.*$", "", typ) if typ not in ("independent city",) else typ
                 county = county_name(c[ci].get_text(" ", strip=True))
+                if not county or "—" in county:
+                    continue
                 pop = num(c[pi].get_text(" ", strip=True)) if pi is not None and len(c) > pi else 0
                 add(nm, typ, county, pop, link(c[ni]))
     out.sort(key=lambda m: -(m["population"] or 0))
