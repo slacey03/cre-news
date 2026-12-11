@@ -524,6 +524,21 @@
   "title": "Regular Planning Commission Meeting",
   "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Agenda/_12082026-89"
  },
+ "agenda_12152026-90": {
+  "board": "Historical Architectural Review Board",
+  "chars": 314,
+  "collected_at": "2026-12-11T03:36:34+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12152026-90",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Birmingham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Regular HARB Meeting",
+  "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Agenda/_12152026-90"
+ },
  "minutes_01052026-19": {
   "board": "Board of Supervisors",
   "chars": 8913,
@@ -868,5 +883,20 @@
   "pages": 2,
   "title": "Historical Commission Minutes",
   "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Minutes/_10272026-82"
+ },
+ "minutes_11022026-83": {
+  "board": "Board of Supervisors",
+  "chars": 5425,
+  "collected_at": "2026-12-11T03:36:24+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11022026-83",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Birmingham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Minutes/_11022026-83"
  }
 }

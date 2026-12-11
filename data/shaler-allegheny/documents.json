@@ -1048,5 +1048,20 @@
   "pages": 5,
   "title": "Board of Commissioners Committee Meeting Minutes",
   "url": "https://www.shaler.org/AgendaCenter/ViewFile/Minutes/_10272026-576"
+ },
+ "minutes_11102026-579": {
+  "board": "Board of Commissioners",
+  "chars": 10198,
+  "collected_at": "2026-12-11T03:36:21+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11102026-579",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Shaler Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://www.shaler.org/AgendaCenter/ViewFile/Minutes/_11102026-579"
  }
 }
