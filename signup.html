@@ -262,8 +262,13 @@
   <form class="login-card" id="signup">
     <label for="email">Email</label>
     <input type="email" id="email" placeholder="you@company.com" autocomplete="email" required>
+    <label for="pw">Choose a password</label>
+    <input type="password" id="pw" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required>
+    <label for="pw2">Type it again</label>
+    <input type="password" id="pw2" autocomplete="new-password" minlength="8" required>
     <button class="btn primary" type="submit" id="go">Start my free trial</button>
     <div class="msg" id="msg"></div>
+    <p class="alt" style="margin-top:14px;font-size:14px"><a href="#" id="linkonly">Prefer no password? Email me a sign-in link instead</a></p>
   </form>
   <p class="note">Already have an account? <a href="/login">Log in</a>. One free trial per email address.</p>
 
@@ -280,15 +285,32 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const say = (text, ok) => { $('msg').className = 'msg' + (ok ? ' ok' : ''); $('msg').textContent = text; };
 sb.auth.getSession().then(({ data }) => { if (data.session) location.replace('/dashboard'); });
+const SENDER = 'ZoningTrack (hello@zoningtrack.com)';
 $('signup').onsubmit = async e => {
   e.preventDefault();
-  const email = $('email').value.trim().toLowerCase();
-  $('go').disabled = true; say('Sending…');
-  const redirect = location.origin + '/dashboard';
-  const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: redirect, shouldCreateUser: true } });
+  const email = $('email').value.trim().toLowerCase(), pw = $('pw').value;
+  if (pw.length < 8) return say('Please choose a password of at least 8 characters.');
+  if (pw !== $('pw2').value) return say("The two passwords don't match. Please type them again.");
+  $('go').disabled = true; say('Creating your account…');
+  const { data, error } = await sb.auth.signUp({ email, password: pw, options: { emailRedirectTo: location.origin + '/dashboard' } });
   $('go').disabled = false;
+  if (error) return say('Could not create the account: ' + error.message);
+  if (data.session) return location.replace('/dashboard');
+  if (data.user && Array.isArray(data.user.identities) && data.user.identities.length === 0) {
+    $('msg').className = 'msg';
+    $('msg').innerHTML = 'There\'s already an account for that email. <a href="/login">Log in here</a>. If you never chose a password, use "Set or reset your password" on the login page.';
+    return;
+  }
+  say('Almost done: we sent a "Confirm your email" message from ' + SENDER + ' to ' + email + '. Click the link in it (check junk too) and you\'re in. After that, just log in with your email and password on any device. Your 3-day trial starts when you confirm.', true);
+};
+$('linkonly').onclick = async e => {
+  e.preventDefault();
+  const email = $('email').value.trim().toLowerCase();
+  if (!email || !email.includes('@')) return say('Enter your email above first.');
+  say('Sending…');
+  const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + '/dashboard', shouldCreateUser: true } });
   say(error ? 'Could not send the link: ' + error.message
-    : 'Check your inbox for a sign-in link (check junk too). Your 3-day trial starts when you open it.', !error);
+    : 'Check your inbox for a sign-in link from ' + SENDER + ' (check junk too). Your 3-day trial starts when you open it.', !error);
 };
 </script>
 <script>

@@ -328,7 +328,7 @@ $('forgot').onclick = async e => {
   if (!(await allowed(email))) return;
   const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: location.origin + '/login' });
   say(msg, error ? 'Could not send the email: ' + error.message
-    : 'Check your inbox for a "Reset your password" email (from Supabase; check junk). Open it on this device, choose a password, and you\'re set on every device after that.', !error);
+    : 'Check your inbox for a "Reset your password" email (from ZoningTrack, hello@zoningtrack.com; check junk). Open it on this device, choose a password, and you\'re set on every device after that.', !error);
 };
 
 $('magic').onclick = async e => {
@@ -340,7 +340,7 @@ $('magic').onclick = async e => {
   try { if (NEXT !== '/dashboard') localStorage.setItem('zt_next', NEXT); } catch (e) {}
   const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + '/dashboard', shouldCreateUser: true } });
   say(msg, error ? 'Could not send the link: ' + error.message
-    : 'Check your inbox for a sign-in link. It signs in the device you open it on.', !error);
+    : 'Check your inbox for a sign-in link from ZoningTrack (hello@zoningtrack.com; check junk too). It signs in the device you open it on.', !error);
 };
 
 $('setpw').onsubmit = async e => {
