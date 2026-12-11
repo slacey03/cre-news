@@ -1,17 +1,12 @@
-import requests, re
+import requests, re, json
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
 S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack (+https://zoningtrack.com; hello@zoningtrack.com)"
-r = S.get("https://boardwalkai.com/robots.txt", timeout=30)
-print("ROBOTS", r.status_code); print(r.text[:3000])
-for u in ["https://boardwalkai.com/development/", "https://boardwalkai.com/development/pennsylvania/"]:
-    try:
-        r = S.get(u, timeout=30); soup = BeautifulSoup(r.text, "html.parser")
-        print("PAGE", u, r.status_code, len(r.text), soup.title.get_text(strip=True) if soup.title else "")
-        links = [(urljoin(u, a["href"]), a.get_text(" ", strip=True)[:50]) for a in soup.find_all("a", href=True)]
-        pa = [l for l in links if re.search(r"pennsylvania|/pa[/-]", l[0], re.I)]
-        print("   links", len(links), "pa-ish", len(pa))
-        for l in pa[:25]: print("   ", l)
-        print("   TEXT", re.sub(r"\s+", " ", soup.get_text(" "))[:800])
-    except Exception as e:
-        print("PAGE", u, "ERR", e)
+for u in ["https://boardwalkai.com/development/pennsylvania/allentown/", "https://boardwalkai.com/development/pennsylvania/chester/"]:
+    r = S.get(u, timeout=30); soup = BeautifulSoup(r.text, "html.parser")
+    print("PAGE", u, r.status_code, len(r.text))
+    txt = re.sub(r"\s+", " ", soup.get_text(" "))
+    print("   TEXT", txt[:3500])
+    for s in soup.find_all("script", type="application/ld+json")[:3]:
+        print("   LD", s.get_text()[:1500])
+    print("   NEXT", "__NEXT_DATA__" in r.text, "projects/" in r.text, r.text.count("/projects/"))
+    import time; time.sleep(5)
