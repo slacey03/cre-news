@@ -1,16 +1,16 @@
 import sys, re
 sys.path.insert(0, "collectors")
 import civicplus as cp
-keys = "catasauqua ferguson-centre manheim-lancaster marshall-allegheny moon-allegheny pennsburg-montgomery peters-washington richland-allegheny upper-darby-delaware west-brandywine-chester upper-uwchlan-chester".split()
-for m in cp.MUNICIPALITIES:
-    if m["key"] not in keys: continue
-    try:
-        s = cp.PoliteSession(m["base"]); r = s.get(m["base"] + "/AgendaCenter"); t = r.text
-    except Exception as e:
-        print("X", m["key"], str(e)[:150]); continue
-    cats = re.findall(r'<h2[^>]*>(.*?)</h2>', t, re.S)
-    print("K", m["key"], r.status_code, r.url, len(t), "rows", t.count("catAgendaRow"), "viewfile", t.count("ViewFile"),
-          "incap" if re.search(r"incapsula|_Incapsula|cf-chl|challenge", t, re.I) else "",
-          "| h2:", [re.sub(r"<[^>]+>|\s+", " ", c).strip()[:30] for c in cats][:8])
-    yrs = sorted(set(re.findall(r"UpdateCategoryList|changeYear\((\d{4})", t)))[:5]
-    print("   js:", yrs, re.findall(r'(/AgendaCenter/[A-Za-z]+[^"\']{0,40})', t)[:6])
+for key in ["peters-washington", "moon-allegheny"]:
+    m = [x for x in cp.MUNICIPALITIES if x["key"] == key][0]; b = m["base"]
+    s = cp.PoliteSession(b); t = s.get(b + "/AgendaCenter").text
+    print("K", key, "robots:", s.s.get(b + "/robots.txt").text[:400].replace("\n", " | "))
+    for x in re.findall(r'<input[^>]+(?:chkCategoryID|CategoryID)[^>]*>', t)[:20]: print("  IN", x[:160])
+    for x in re.findall(r'<[^>]+id="(?:cat|category-panel-)\d+"[^>]*>', t)[:20]: print("  ID", x[:160])
+    i = t.find("UpdateCategoryList"); print("  CTX", re.sub(r"\s+", " ", t[i-600:i+500]))
+    for u in [f"{b}/AgendaCenter/UpdateCategoryList?year=2026&catID=&startDate=&endDate=&term=&prevVersionScreen=false",
+              f"{b}/AgendaCenter/Search/?term=&CIDs=all&startDate=06/01/2026&endDate=12/31/2026&dateRange=&dateSelector="]:
+        try:
+            r = s.get(u); print("  U", u[len(b):len(b)+60], r.status_code, len(r.text), "rows", r.text.count("catAgendaRow"), "vf", r.text.count("ViewFile"),
+                                 "parsed", len(cp.parse_agenda_center(r.text, b)))
+        except Exception as e: print("  U", u[len(b):len(b)+60], "EXC", str(e)[:120])
