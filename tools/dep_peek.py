@@ -1,18 +1,20 @@
-import requests, re, time
+import sys, re, time
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession
+import pagewatch
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin, urlparse
-S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack (+https://zoningtrack.com; hello@zoningtrack.com)"
-seen = set()
-def show(u, depth=0):
-    if u in seen or len(seen) > 12: return
-    seen.add(u); time.sleep(5)
-    r = S.get(u, timeout=40); soup = BeautifulSoup(r.text, "html.parser")
-    links = [(urljoin(u, a["href"]), a.get_text(" ", strip=True)[:70]) for a in soup.find_all("a", href=True)]
-    rel = [l for l in links if re.search(r"zoning|planning|ZBA|commission|decision|hearing|development", l[0] + " " + l[1], re.I)]
-    print("PAGE", u, r.status_code, "rel", len(rel))
-    for l in rel[:25]: print("    ", l[0][:150], "|", l[1], "| granicus" if "granicus" in l[0] else "")
-    if depth < 1:
-        for l, t in rel:
-            if urlparse(l).netloc.endswith("pittsburghpa.gov") and re.search(r"zoning|planning", l, re.I) and not l.endswith(".pdf"):
-                show(l, depth + 1)
-show("https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions/Agendas-Minutes")
+from urllib.parse import urljoin
+s = PoliteSession("https://www.pittsburghpa.gov")
+for u in ["https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meetings", "https://pittsburghpa.gov/dcp/upcoming",
+          "https://www.pittsburghpa.gov/Business-Development/City-Planning/Zoning-Board-of-Adjustment",
+          "https://www.pittsburghpa.gov/Business-Development/City-Planning/Planning-Commission"]:
+    try:
+        r = s.get(u); soup = BeautifulSoup(r.text, "html.parser")
+        pdfs = [(urljoin(r.url, a["href"]), a.get_text(" ", strip=True)[:60]) for a in soup.find_all("a", href=True) if ".pdf" in a["href"].lower() or "/files/assets/" in a["href"]]
+        docs = pagewatch.find_docs(r.text, r.url, None, {"default": "Zoning Board"})
+        print("PAGE", u, "->", r.url, r.status_code, len(r.text), "pdfs", len(pdfs), "dated", len(docs), "newest", sorted(d["meeting_date"] for d in docs)[-3:] if docs else None)
+        for l in pdfs[:12]: print("    ", l[0][:150], "|", l[1])
+        sub = [(urljoin(r.url, a["href"]), a.get_text(" ", strip=True)[:50]) for a in soup.find_all("a", href=True) if re.search(r"zoning|planning|commission|zba|hearing|agenda|archive", a["href"] + a.get_text(), re.I)]
+        for l in sub[:12]: print("    SUB", l[0][:140], "|", l[1])
+    except Exception as e:
+        print("PAGE", u, "ERR", e)
