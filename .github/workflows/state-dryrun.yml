@@ -1,0 +1,54 @@
+name: State dry run (staged)
+# Six-state build-out, staged: does each town actually post usable records? Counts documents and samples plan sheets.
+# Nothing goes to the database or the AI; writes only registry/out/states/<state>_dryrun.csv.
+on:
+  workflow_dispatch:
+    inputs:
+      state: { description: "de, nj, ny, oh, va or wv", required: true }
+permissions:
+  contents: write
+concurrency: { group: "state-dryrun-${{ inputs.state }}", cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 lxml pymupdf pypdf "psycopg[binary]"
+      - run: python -u tools/state_dryrun.py ${{ inputs.state }}
+        timeout-minutes: 280
+        env: { SHARD: "${{ matrix.shard }}/10" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "dry-${{ inputs.state }}-${{ matrix.shard }}", path: "registry/out/states/${{ inputs.state }}_*_dryrun.csv" }
+  merge:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    env: { ST: "${{ inputs.state }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "dry-${{ inputs.state }}-*", path: registry/out/states, merge-multiple: true }
+      - name: Merge and save
+        run: |
+          python - <<'PY'
+          import csv, glob, os
+          st = os.environ["ST"]; rows = []
+          for f in sorted(glob.glob(f"registry/out/states/{st}_[0-9][0-9]_dryrun.csv")):
+              rows += list(csv.DictReader(open(f)))
+          rows.sort(key=lambda r: -int(r.get("population") or 0))
+          with open(f"registry/out/states/{st}_dryrun.csv", "w", newline="") as f:
+              w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+          print(len(rows), "towns;", sum(1 for r in rows if int(r["docs_12mo"] or 0)), "posting in 12 months")
+          PY
+          rm -f registry/out/states/${ST}_[0-9][0-9]_dryrun.csv
+          git config user.name "zoningtrack-bot"; git config user.email "actions@users.noreply.github.com"
+          git add registry/out/states/${ST}_dryrun.csv
+          git commit -m "Staged dry run: ${ST} $(date -u +%Y-%m-%d)" || exit 0
+          git pull --rebase -X theirs origin main && git push
