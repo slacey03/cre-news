@@ -12,8 +12,7 @@ for d, pg, path in bad:
 db.commit()
 print("SMALL", db.execute("select count(*), count(distinct l.project_id) from plan_links l join plan_sheets s using (document_id, page) where greatest(s.w, s.h) < 1200").fetchone())
 print("TOTAL", db.execute("select count(*), count(distinct project_id) from plan_links").fetchone())
-print("COUNTY", db.execute("""select p.county, count(distinct l.project_id) from plan_links l join projects p on p.id::text = l.project_id group by 1 order by 2 desc limit 12""").fetchall())
-rows = db.execute("""select l.document_id, l.page, l.path, p.name, p.municipality from plan_links l join plan_sheets s using (document_id, page)
+rows = db.execute("""select l.document_id, l.page, l.path, p.name, p.data->>'municipality' from plan_links l join plan_sheets s using (document_id, page)
   join projects p on p.id::text = l.project_id where s.created_at > now() - interval '6 hours' order by random() limit 16""").fetchall()
 for did, pg, path, name, muni in rows:
     r = requests.get(f"{U}/storage/v1/object/plans/{path}", headers=H, timeout=60)
