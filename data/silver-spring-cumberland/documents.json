@@ -89,6 +89,21 @@
   "title": "Agenda",
   "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2026/Agendas/AgendaZHB 09.28.26.pdf?t=202609141054160"
  },
+ "agenda231cfd22d7df": {
+  "board": "Zoning Hearing Board",
+  "chars": 1499,
+  "collected_at": "2026-12-11T05:39:44+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-08-10",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2026/Agendas/ZHBAgenda2026.08.10 (1).pdf?t=202608100928260"
+ },
  "agenda27928356882b": {
   "board": "Township Meetings",
   "chars": 3754,
@@ -133,6 +148,21 @@
   "source_page": "https://www.sstwp.org/government/resolutions/index.php",
   "title": "2026-04 Schrim ASA Adoption",
   "url": "https://www.sstwp.org/Documents/Government/Ordinances & Resolutions/Resolutions/2026/2026-04 Schrim Property ASA .pdf?t=202606240959020"
+ },
+ "agenda2da8cf7c7552": {
+  "board": "Planning Commission",
+  "chars": 3376,
+  "collected_at": "2026-12-11T05:39:22+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-06-04",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Agendas/PCAgenda2026.06.04.pdf?t=202606010942060"
  },
  "agenda343610aa2322": {
   "board": "Township Meetings",
@@ -209,6 +239,36 @@
   "title": "Agenda",
   "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2025/Agendas/AgendaZHB 08.11.25.pdf?t=202507230807180"
  },
+ "agenda5151feea631e": {
+  "board": "Planning Commission",
+  "chars": 1390,
+  "collected_at": "2026-12-11T05:40:00+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Agendas/PCAgenda2026.12.03 amended.pdf?t=202612011531280"
+ },
+ "agenda597735b3ce67": {
+  "board": "Planning Commission",
+  "chars": 1491,
+  "collected_at": "2026-12-11T05:39:54+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-11-05",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Agendas/PCAgenda2026.11.05.pdf?t=202611021440480"
+ },
  "agenda5c5c03da26c9": {
   "board": "Zoning Hearing Board",
   "chars": 1131,
@@ -253,6 +313,36 @@
   "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
   "title": "Agenda",
   "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2026/Agendas/AgendaZHB 02.09.26.pdf?t=202603120801080"
+ },
+ "agenda6f1c101730ff": {
+  "board": "Planning Commission",
+  "chars": 2664,
+  "collected_at": "2026-12-11T05:39:38+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-07-02",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Agendas/PCAgenda2026.07.02.pdf?t=202606260745480"
+ },
+ "agenda7a7756bf28dd": {
+  "board": "Planning Commission",
+  "chars": 1737,
+  "collected_at": "2026-12-11T05:39:49+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-09-03",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Agenda",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Agendas/PCAgenda2026.09.03.pdf?t=202608311220420"
  },
  "agenda7ce69bf74a7e": {
   "board": "Zoning Hearing Board",
@@ -524,6 +614,21 @@
   "title": "Minutes",
   "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Minutes/PC Minutes 10.1.2026 EXECUTED.pdf?t=202611101225240"
  },
+ "minutes1e13fec63de0": {
+  "board": "Planning Commission",
+  "chars": 7325,
+  "collected_at": "2026-12-11T05:39:28+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-06-04",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/planning_commission.php",
+  "title": "Minutes",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Planning Commission/2026/Minutes/PCMinutes2026.06.04.pdf?t=202607060831320"
+ },
  "minutes2d1a0ff61691": {
   "board": "Planning Commission",
   "chars": 10416,
@@ -643,6 +748,21 @@
   "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
   "title": "Minutes",
   "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2025/Minutes/SILVER SPRING - Meeting Minutes (12.9.25)(21101567.1).docx?t=202603301248110"
+ },
+ "minutes92f180f5873e": {
+  "board": "Zoning Hearing Board",
+  "chars": 6370,
+  "collected_at": "2026-12-11T05:39:38+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-06-08",
+  "municipality": "Silver Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.sstwp.org/agendas_minutes/agendas_minutes_archives/zoning_hearing_board.php",
+  "title": "Minutes",
+  "url": "https://www.sstwp.org/Documents/Government/Agendas & Minutes/Zoning Hearing Board/2026/Minutes/ZHBMinutes2026.06.08.pdf?t=202607140818550"
  },
  "minutesa671223a5a76": {
   "board": "Planning Commission",

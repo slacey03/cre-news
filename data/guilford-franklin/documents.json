@@ -44,6 +44,21 @@
   "title": "Jan 10, 2025",
   "url": "https://www.guilfordtwp.us/media/PC Agenda/Jan 10, 2025.pdf"
  },
+ "agenda1a170204511a": {
+  "board": "Planning Commission",
+  "chars": 470,
+  "collected_at": "2026-12-11T05:38:51+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-06-09",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "June 9, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC Agenda/june-9-2026.pdf"
+ },
  "agenda1fba8d3091ff": {
   "board": "Board of Supervisors",
   "chars": 798,
@@ -178,6 +193,21 @@
   "source_page": "https://www.guilfordtwp.us/departments/supervisors/2025Agenda",
   "title": "March 6, 2025",
   "url": "https://www.guilfordtwp.us/media/Agenda/March 6, 2025.pdf"
+ },
+ "agenda601d15730e30": {
+  "board": "Planning Commission",
+  "chars": 602,
+  "collected_at": "2026-12-11T05:38:58+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-07-07",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "July 7, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC Agenda/july-7-2026.pdf"
  },
  "agenda6054053c2516": {
   "board": "Board of Supervisors",
@@ -314,6 +344,21 @@
   "title": "October 15, 2026",
   "url": "https://www.guilfordtwp.us/media/Agenda/October%2015%202026%202.pdf"
  },
+ "agenda8f6339eb7f3c": {
+  "board": "Planning Commission",
+  "chars": 558,
+  "collected_at": "2026-12-11T05:39:21+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-11-10",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "November 10, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC%20Agenda/November%2010%202026.pdf"
+ },
  "agenda946a75a18433": {
   "board": "Planning Commission",
   "chars": 1002,
@@ -374,6 +419,21 @@
   "title": "June 5, 2025",
   "url": "https://www.guilfordtwp.us/media/Agenda/June 5, 2025.pdf"
  },
+ "agenda9d5886d39117": {
+  "board": "Planning Commission",
+  "chars": 557,
+  "collected_at": "2026-12-11T05:39:26+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "December 8, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC%20Agenda/December%208%202026.pdf"
+ },
  "agendaa1286dbe49fe": {
   "board": "Planning Commission",
   "chars": 848,
@@ -388,6 +448,21 @@
   "source_page": "https://www.guilfordtwp.us/departments/zoning/2025PCAgenda",
   "title": "September 9, 2025",
   "url": "https://www.guilfordtwp.us/media/PC Agenda/September 9, 2025.pdf"
+ },
+ "agendaa58b2d0da1cf": {
+  "board": "Planning Commission",
+  "chars": 663,
+  "collected_at": "2026-12-11T05:39:15+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "October 6, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC%20Agenda/October%206%202026.pdf"
  },
  "agendab52e90016fcc": {
   "board": "Board of Supervisors",
@@ -554,6 +629,21 @@
   "title": "November 6, 2025",
   "url": "https://www.guilfordtwp.us/media/Agenda/November 6, 2025.pdf"
  },
+ "agendae2cb8a5e1251": {
+  "board": "Planning Commission",
+  "chars": 641,
+  "collected_at": "2026-12-11T05:39:09+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "September 8, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC%20Agenda/copierguilfordtwpus_20260903_141418.pdf"
+ },
  "agendae3bcdacea2ca": {
   "board": "Board of Supervisors",
   "chars": 800,
@@ -658,6 +748,21 @@
   "source_page": "https://www.guilfordtwp.us/departments/supervisors/2025Agenda",
   "title": "January 16, 2025",
   "url": "https://www.guilfordtwp.us/media/Agenda/January 16, 2025b.pdf"
+ },
+ "agendafae26795539e": {
+  "board": "Planning Commission",
+  "chars": 748,
+  "collected_at": "2026-12-11T05:39:04+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-08-11",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.guilfordtwp.us/departments/zoning/2026PCAgenda",
+  "title": "August 11, 2026",
+  "url": "https://www.guilfordtwp.us/media/PC%20Agenda/August%2011%202026.pdf"
  },
  "minutes016a37705a6a": {
   "board": "Board of Supervisors",
