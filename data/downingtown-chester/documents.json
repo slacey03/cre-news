@@ -884,6 +884,21 @@
   "title": "Borough Council Minutes",
   "url": "https://www.downingtown.org/AgendaCenter/ViewFile/Minutes/_10072026-303"
  },
+ "minutes_10192026-306": {
+  "board": "Planning Commission",
+  "chars": 17022,
+  "collected_at": "2026-12-11T03:36:26+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10192026-306",
+  "kind": "minutes",
+  "meeting_date": "2026-10-19",
+  "municipality": "Downingtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.downingtown.org/AgendaCenter/ViewFile/Minutes/_10192026-306"
+ },
  "minutes_10212026-307": {
   "board": "Borough Council",
   "chars": 3740,

@@ -719,6 +719,21 @@
   "title": "Special Meeting of Town Council on December 2, 2026 at 7:00 PM",
   "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Agenda/_12022026-575"
  },
+ "agenda_12142026-579": {
+  "board": "Meeting of the Town Council",
+  "chars": 196256,
+  "collected_at": "2026-12-11T03:36:22+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12142026-579",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "McCandless Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 142,
+  "title": "Meeting of Town Council on December 14, 2026",
+  "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Agenda/_12142026-579"
+ },
  "agenda_12162026-573": {
   "board": "Zoning Hearing Board",
   "chars": 1218,
