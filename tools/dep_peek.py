@@ -1,30 +1,45 @@
-import sys, json, time, urllib.robotparser
-from urllib.parse import urlparse
+import sys, io, re, time, base64, random, urllib.robotparser
+from urllib.parse import urljoin, urlparse
 sys.path.insert(0, "tools")
-import requests
+import requests, pymupdf
+from bs4 import BeautifulSoup
+import plan_sheets as ps
 from db import connect
-UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-rows = json.load(open("tools/problems.json"))
+UA = "ZoningTrack (zoningtrack.com)"
+def get(u):
+    r = requests.get(u, timeout=150, headers={"User-Agent": UA}); return r.content if r.content[:4] == b"%PDF" else None
+srcs = []
+lv = BeautifulSoup(requests.get("https://lvpc.org/lvpc-meetings", timeout=60, headers={"User-Agent": UA}).text, "html.parser")
+lvl = [urljoin("https://lvpc.org/", a["href"]) for a in lv.find_all("a", href=True) if re.search(r"wsimg|downloads|\.pdf", a["href"], re.I)]
+for u in lvl[1:4]: srcs.append(("LVPC", u))
+lc = BeautifulSoup(requests.get("https://lancastercountyplanning.org/AgendaCenter", timeout=60, headers={"User-Agent": UA}).text, "html.parser")
+lcl = [urljoin("https://lancastercountyplanning.org/", a["href"]) for a in lc.find_all("a", href=True) if "ViewFile/Agenda" in a["href"]]
+for u in lcl[:2]: srcs.append(("Lancaster", u))
+srcs.append(("Chester", "https://www.chescoplanning.org/AboutUs/BoardPackets/2026/04-April.pdf"))
 c = connect()
-proj = dict(c.execute("select municipality_key, count(*) from pipeline group by 1").fetchall())
-for r in rows:
-    site = r["website"] or ""
-    res = {"key": r["key"], "projects": proj.get(r["key"], 0)}
-    if site:
-        if not site.startswith("http"): site = "https://" + site
-        h = urlparse(site); base = f"{h.scheme}://{h.netloc}"
-        try:
-            rb = requests.get(base + "/robots.txt", timeout=25, headers={"User-Agent": UA})
-            rp = urllib.robotparser.RobotFileParser(); rp.parse(rb.text.splitlines() if rb.ok else [])
-            res["robots_ok"] = rp.can_fetch(UA, site)
-        except Exception as e:
-            res["robots_ok"] = None; res["robots_err"] = type(e).__name__
-        try:
-            g = requests.get(site, timeout=30, headers={"User-Agent": UA})
-            body = g.text[:4000].lower()
-            prot = next((w for w in ("cloudflare", "incapsula", "imperva", "akamai", "sucuri", "captcha", "access denied", "just a moment") if w in body), "")
-            res.update(status=g.status_code, protection=prot)
-        except Exception as e:
-            res.update(status=None, err=type(e).__name__)
-    print("LIVE", json.dumps(res))
-    time.sleep(1)
+random.seed(21)
+rows = c.execute("""select d.id, d.url from documents d join plan_docs p on p.document_id = d.id
+   where p.status = 'ok' and coalesce(p.sheets,0) = 0 and d.pages >= 8 order by random() limit 15""").fetchall()
+for i, u in rows: srcs.append(("Ours:" + i.split("/")[0], u))
+kept_imgs = []
+for name, u in srcs:
+    t = time.time()
+    try:
+        b = get(u)
+        if not b: print("SRC", name, "not pdf"); continue
+        doc = pymupdf.open(stream=b, filetype="pdf")
+        keep = []; reasons = {}
+        for i, page in enumerate(doc):
+            w, h = page.rect.width, page.rect.height
+            if max(w, h) >= ps.MIN_LONG_SIDE: ok, why = ps.is_drawing(page)
+            else: ok, why = ps.is_reduced_plan(page)
+            if ok: keep.append((i, why))
+        print("SRC", name, "pages", len(doc), "kept", len(keep), "secs", round(time.time() - t), "|", [f"p{i+1}:{w[:28]}" for i, w in keep[:6]])
+        for i, why in keep[:3]:
+            pg = doc[i]; z = 420 / max(pg.rect.width, pg.rect.height)
+            pix = pg.get_pixmap(matrix=pymupdf.Matrix(z, z), alpha=False)
+            kept_imgs.append((name, i + 1, why, base64.b64encode(pix.tobytes("jpeg", jpg_quality=55)).decode()))
+    except Exception as e: print("SRC", name, "err", str(e)[:80])
+    time.sleep(2)
+random.shuffle(kept_imgs)
+for name, pno, why, b64 in kept_imgs[:30]: print("IMG", name, pno, why, "B64:" + b64)
