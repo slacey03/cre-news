@@ -1,16 +1,9 @@
-import subprocess, os, sys
-sys.path.insert(0, "tools")
-from db import connect
-connect().execute("delete from phl_zoning").connection.commit() if False else None
-c0 = connect(); c0.execute("truncate phl_zoning"); c0.commit()
-subprocess.run([sys.executable, "-u", "tools/phl_zoning.py"], check=True)
+import sys, json
 sys.path.insert(0, "tools")
 from db import connect
 c = connect()
-print("PHL", c.execute("select source, count(*), min(event_date), max(event_date) from phl_zoning group by 1").fetchall())
-print("PHL joined", c.execute("select count(*) from phl_zoning z where source='zba' and exists (select 1 from phl_zoning p where p.source='permit' and p.number = z.related_permit)").fetchone())
-env = dict(os.environ, LINK_DRY="1")
-r = subprocess.run([sys.executable, "-u", "tools/link_projects.py"], env=env, capture_output=True, text=True)
-import re
-print("LINK", "\n".join(l for l in r.stdout.splitlines() if re.search(r"DRY RUN|DRY status|mentions", l)), r.stderr[-800:])
-print("PHLCATS", c.execute("select source, count(*) filter (where description ~* 'single[- ]family|two[- ]family|household living|accessory|roof ?deck|deck|fence|garage|sign') from phl_zoning group by 1").fetchall())
+print("PHLPIPE", c.execute("""select count(*), count(*) filter (where last_seen >= current_date - 365), count(lat), count(*) filter (where category='residential minor'),
+  count(*) filter (where status='approved') from pipeline where county='Philadelphia'""").fetchone())
+print("PHLCAT", c.execute("select category, count(*) from pipeline where county='Philadelphia' and last_seen >= current_date - 365 group by 1 order by 2 desc limit 12").fetchall())
+for r in c.execute("""select name, category, status, left(request, 140), mentions from pipeline where county='Philadelphia' and coalesce(category,'') <> 'residential minor'
+   and last_seen >= current_date - 120 order by random() limit 8""").fetchall(): print("SAMPLE", r)
