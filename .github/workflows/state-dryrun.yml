@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests beautifulsoup4 lxml
+      - run: pip install requests beautifulsoup4 lxml pypdf pymupdf
       - run: python -u tools/auto_pages.py discover states/${{ inputs.state }}
         timeout-minutes: 280
         env: { SHARD: "${{ matrix.shard }}/10", TOP: "100000" }
@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests beautifulsoup4 lxml
+      - run: pip install requests beautifulsoup4 lxml pypdf pymupdf
       - uses: actions/download-artifact@v4
         with: { pattern: "pages-${{ inputs.state }}-*", path: "registry/out/states/pages/${{ inputs.state }}", merge-multiple: true }
       - run: python -u tools/auto_pages.py build states/${{ inputs.state }}
