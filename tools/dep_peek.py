@@ -1,7 +1,4 @@
-import sys
-sys.path.insert(0, "collectors")
-import pagewatch as pw
-site = [s for s in pw.SITES if s[0] == "marshall-allegheny"][0]
-print("NEW", pw.collect(site))
-import json; d = json.load(open("data/marshall-allegheny/documents.json"))
-for k, v in sorted(d.items(), key=lambda x: x[1]["meeting_date"])[-8:]: print("DOC", k, v["meeting_date"], v["board"], v["kind"], v.get("pages"), v["title"][:60])
+import requests, json
+r = requests.get("https://jrlircehkzivwkcauzdt.supabase.co/auth/v1/settings", headers={"apikey": "sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX"}, timeout=30)
+d = r.json()
+print("AUTH", r.status_code, {k: d.get(k) for k in ("mailer_autoconfirm", "disable_signup", "phone_autoconfirm")}, "email" , d.get("external", {}).get("email"))
