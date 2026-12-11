@@ -22,6 +22,11 @@ UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
+# Checked Dec 11, 2026: these CivicPlus sites have an empty Agenda Center (0 found every run) and post elsewhere:
+#   catasauqua -> Diligent Community portal; pennsburg-montgomery -> eCode360; peters-washington, moon-allegheny,
+#   richland-allegheny, upper-darby-delaware, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
+#   ferguson-centre, marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which their
+#   robots.txt disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
 MUNICIPALITIES = [
     {"key": "forks", "name": "Forks Township", "county": "Northampton",
      "base": "https://www.forkstownship.org"},
