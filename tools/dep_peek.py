@@ -1,6 +1,7 @@
 import sys, re
 sys.path.insert(0, "collectors")
 from civicplus import PoliteSession, parse_agenda_center, KEEP_BOARD, SKIP_BOARD
+import pagewatch
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 sess = {}
@@ -9,23 +10,32 @@ def S(u):
     return sess.setdefault(h, PoliteSession(h))
 r = S("https://ephrataboro.org").get("https://ephrataboro.org/AgendaCenter")
 docs = parse_agenda_center(r.text, "https://ephrataboro.org")
-print("EPH parsed", len(docs), sorted(set(d["board"] for d in docs)))
-print("EPH kept", [b for b in set(d["board"] for d in docs) if KEEP_BOARD.search(b) and not SKIP_BOARD.search(b)])
-soup = BeautifulSoup(r.text, "html.parser")
-print("EPH h2", [h.get_text(strip=True)[:40] for h in soup.find_all("h2")][:20])
-row = soup.select_one("tr.catAgendaRow"); print("EPH row", str(row)[:900] if row else None)
-for u in ["https://www.manheimtownship.org/", "https://www.upperdarby.org/", "https://www.upperuwchlan-pa.gov/", "https://www.twp.ferguson.pa.us/",
-          "https://www.wbrandywine.org/", "https://www.moontwp.us/", "https://www.pennsburg.us/", "https://www.peterstownship.com/",
-          "https://richland.pa.us/", "https://www.twp.marshall.pa.us/", "https://tarentumboro.com/resources/meetings", "https://www.tredyffrin.gov/Home",
-          "https://www.smiddleton.com/", "https://www.statecollegepa.us/"]:
+keep = [d for d in docs if KEEP_BOARD.search(d["board"]) and not SKIP_BOARD.search(d["board"])]
+print("EPH", len(docs), len(keep), sorted(set(d["board"] for d in keep)), max(d["meeting_date"] for d in keep) if keep else None)
+DC = {"doc": r"DocumentCenter/View/\d+|\.pdf"}
+for u, board, opts in [
+    ("https://www.manheimtownship.org/Archive.aspx", None, {"doc": r"Archive\.aspx\?ADID="}),
+    ("https://www.upperuwchlan-pa.gov/archive.aspx", None, {"doc": r"Archive\.aspx\?ADID="}),
+    ("https://www.upperdarby.org/476/Agendas-Minutes", None, DC),
+    ("https://www.twp.ferguson.pa.us/1253/Meeting-Agendas-Minutes", None, DC),
+    ("https://www.moontwp.us/129", None, DC),
+    ("https://richland.pa.us/129/Agendas-Minutes", None, DC),
+    ("https://www.smiddleton.com/2147/Agendas-Minutes", None, DC),
+    ("https://www.twp.marshall.pa.us/DocumentCenter/Index/23", None, DC),
+    ("https://tarentumboro.com/resources/meetings", "Borough Council", {}),
+    ("https://www.tredyffrin.gov/Boards-Commissions/Board-of-Supervisors/Board-of-Supervisors-Meetings", "Board of Supervisors", {}),
+    ("https://www.tredyffrin.gov/Boards-Commissions/Planning-Commission/Planning-Commission-Meetings", "Planning Commission", {}),
+    ("https://www.tredyffrin.gov/Boards-Commissions/Zoning-Hearing-Board/Zoning-Hearing-Board-Meetings", "Zoning Hearing Board", {})]:
     try:
-        r = S(u).get(u); soup = BeautifulSoup(r.text, "html.parser")
-        seen = set(); out = []
-        for a in soup.find_all("a", href=True):
-            l = urljoin(u, a["href"]); t = " ".join(a.get_text(" ", strip=True).split())[:50]
-            if l in seen: continue
-            if re.search(r"agenda|minute|meeting|planning|zoning|archive|civicclerk|granicus|boarddocs|ecode|municode|docs\.google|laserfiche|edoc", l + " " + t, re.I):
-                seen.add(l); out.append(f"{l[:110]} | {t}")
-        print("HOME", u, "->", r.url, r.status_code, len(r.text)); [print("     ", x) for x in out[:25]]
+        r = S(u).get(u)
+        d = pagewatch.find_docs(r.text, u, board, opts)
+        new = sorted(d, key=lambda x: x["meeting_date"])[-3:]
+        print("PG", u, r.status_code, len(r.text), "docs", len(d), "boards", sorted(set(x["board"] for x in d)), [(x["meeting_date"], x["title"][:35], x["url"][-50:]) for x in new])
+        if len(d) < 3:
+            soup = BeautifulSoup(r.text, "html.parser"); seen = set()
+            for a in soup.find_all("a", href=True):
+                l = urljoin(u, a["href"]); t = " ".join(a.get_text(" ", strip=True).split())[:50]
+                if l not in seen and re.search(r"AMID|ADID|DocumentCenter|\.pdf|Meeting|Agenda|Minute|20\d\d", l + t, re.I):
+                    seen.add(l); print("     ", l[:120], "|", t)
     except Exception as e:
-        print("HOME", u, "ERR", str(e)[:140])
+        print("PG", u, "ERR", str(e)[:140])
