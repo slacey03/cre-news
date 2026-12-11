@@ -1318,5 +1318,50 @@
   "pages": 5,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_10262026-523"
+ },
+ "minutes_11042026-525": {
+  "board": "Planning Commission",
+  "chars": 2322,
+  "collected_at": "2026-12-11T03:37:04+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11042026-525",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_11042026-525"
+ },
+ "minutes_11052026-524": {
+  "board": "Historical Commission",
+  "chars": 2523,
+  "collected_at": "2026-12-11T03:36:33+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11052026-524",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Historical Commission Minutes",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_11052026-524"
+ },
+ "minutes_11182026-530": {
+  "board": "Planning Commission",
+  "chars": 3460,
+  "collected_at": "2026-12-11T03:37:00+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11182026-530",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_11182026-530"
  }
 }

@@ -823,5 +823,20 @@
   "pages": 3,
   "title": "Borough Council Minutes",
   "url": "https://www.sewickleyborough.org/AgendaCenter/ViewFile/Minutes/_10132026-719"
+ },
+ "minutes_11102026-724": {
+  "board": "Borough Council",
+  "chars": 5745,
+  "collected_at": "2026-12-11T03:36:35+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11102026-724",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Sewickley Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Minutes",
+  "url": "https://www.sewickleyborough.org/AgendaCenter/ViewFile/Minutes/_11102026-724"
  }
 }
