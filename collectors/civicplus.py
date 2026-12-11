@@ -95,6 +95,8 @@ MUNICIPALITIES = [
     {"key": "lower-burrell-westmoreland", "name": "City of Lower Burrell", "county": "Westmoreland", "base": "https://www.cityoflowerburrell.com"},
     {"key": "cecil-washington", "name": "Cecil Township", "county": "Washington", "base": "https://www.ceciltownship-pa.gov"},
     {"key": "elizabethtown-lancaster", "name": "Elizabethtown Borough", "county": "Lancaster", "base": "https://www.etownonline.com"},
+    # Girard moved from a WordPress site to CivicPlus in Dec 2026; earlier meetings were already collected from the old pages
+    {"key": "girard-erie", "name": "Girard Township", "county": "Erie", "base": "https://www.girardtownship.com", "since": "2026-12-10"},
     {"key": "upper-uwchlan-chester", "name": "Upper Uwchlan Township", "county": "Chester", "base": "https://www.upperuwchlan-pa.gov"},
     {"key": "richland-allegheny", "name": "Richland Township", "county": "Allegheny", "base": "https://richland.pa.us"},
     {"key": "north-middleton-cumberland", "name": "North Middleton Township", "county": "Cumberland", "base": "https://www.nmiddleton.com"},
@@ -305,7 +307,8 @@ def collect(muni):
         listing = [d for d in listing if re.search(muni["boards"], d["board"].strip(), re.I)]
     elif muni["key"] != "forks":   # Forks keeps its existing all-boards history
         listing = [d for d in listing if KEEP_BOARD.search(d["board"]) and not SKIP_BOARD.search(d["board"])]
-    todo = [d for d in listing if d["meeting_date"] >= cutoff.isoformat()
+    since = max(cutoff.isoformat(), muni.get("since", ""))   # "since": site moved; older meetings came from its old pages
+    todo = [d for d in listing if d["meeting_date"] >= since
             and (d["doc_id"] not in index or (index[d["doc_id"]].get("needs_ocr") and not index[d["doc_id"]].get("ocr")))]
     FOUND[muni["key"]] = len(listing)
     print(f"[{muni['key']}] {len(listing)} listed, {len(todo)} new within {LOOKBACK_DAYS} days "

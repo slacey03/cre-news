@@ -1817,26 +1817,6 @@
   ]
  },
  {
-  "key": "girard-erie",
-  "name": "Girard Township",
-  "county": "Erie",
-  "population": "5083",
-  "pages": [
-   [
-    "https://www.girardtownship.com/agendas/",
-    "Planning Commission",
-    {}
-   ],
-   [
-    "https://www.girardtownship.com/minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
-   ]
-  ]
- },
- {
   "key": "glassport-allegheny",
   "name": "Glassport Borough",
   "county": "Allegheny",
