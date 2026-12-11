@@ -96,5 +96,12 @@
 "found": null,
 "new": null,
 "error": "https://www.horsham.org/list.aspx?categoryid=11761: 403 Client Error: Forbidden for url: https://www.horsham.org/list.aspx?categoryid=11761; https://www.horsham.org/list.aspx?categoryid=11803: 403 Client Error: Forbidden for url: https://www.horsham.org/list.aspx?categoryid=11803; https://www.horsha"
+},
+{
+"run_at": "2026-12-11T05:36:57+00:00",
+"status": "ok",
+"found": 74,
+"new": 2,
+"error": null
 }
 ]

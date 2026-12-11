@@ -479,6 +479,21 @@
   "title": "Minutes",
   "url": "https://files.municipalone.com/horsham-pa/minutes-10-14-26-145636110520262234.pdf"
  },
+ "minutes92937e891d88": {
+  "board": "Township Meetings",
+  "chars": 11186,
+  "collected_at": "2026-12-11T05:36:52+00:00",
+  "county": "Montgomery",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Horsham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.horsham.org/list.aspx?categoryid=11761",
+  "title": "Minutes",
+  "url": "https://files.municipalone.com/horsham-pa/minutes-11-04-26-145906121020262234.pdf"
+ },
  "minutes9b0d0a0f0cb2": {
   "board": "Township Meetings",
   "chars": 4402,
@@ -523,6 +538,21 @@
   "source_page": "https://www.horsham.org/list.aspx?categoryid=11761",
   "title": "Minutes",
   "url": "https://files.municipalone.com/horsham-pa/minutes-09-23-26-145554110520262234.pdf"
+ },
+ "minutesbcaf03a606f6": {
+  "board": "Township Meetings",
+  "chars": 12811,
+  "collected_at": "2026-12-11T05:36:52+00:00",
+  "county": "Montgomery",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Horsham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.horsham.org/list.aspx?categoryid=11761",
+  "title": "Minutes",
+  "url": "https://files.municipalone.com/horsham-pa/minutes-11-18-26-145937121020262234.pdf"
  },
  "minutesd1b4541eeb29": {
   "board": "Township Meetings",
