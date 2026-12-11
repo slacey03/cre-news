@@ -2,20 +2,19 @@ import sys, re, time
 sys.path.insert(0, "collectors")
 import civicplus as cp
 from urllib.parse import urljoin
-pages = {"catasauqua": "/165/Agendas-Minutes", "upper-darby-delaware": "/476/Agendas-Minutes", "moon-allegheny": "/129",
-         "west-brandywine-chester": "/", "manheim-lancaster": "/", "peters-washington": "/", "ferguson-centre": "/",
-         "richland-allegheny": "/", "marshall-allegheny": "/", "pennsburg-montgomery": "/"}
-DOCRX = re.compile(r"DocumentCenter/View/\d+|\.pdf|Archive\.aspx\?ADID=\d+|/AgendaCenter/ViewFile", re.I)
-for m in cp.MUNICIPALITIES:
-    if m["key"] not in pages: continue
-    b = m["base"]; u = b + pages[m["key"]]
-    try:
-        s = cp.PoliteSession(b); p = s.get(u).text
-    except Exception as e:
-        print("K", m["key"], "EXC", str(e)[:100]); time.sleep(5); continue
-    links = [(urljoin(u, h), re.sub(r"<[^>]+>|\s+", " ", t).strip()[:45]) for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', p, re.S)]
-    docs = [l for l in links if DOCRX.search(l[0])]
-    rel = [l for l in links if re.search(r"agenda|minute|planning|zoning|supervisor|council|commission", l[1] + l[0], re.I) and not DOCRX.search(l[0])]
-    print("K", m["key"], u, "docs", len(docs), docs[:4])
-    print("   R", list(dict.fromkeys(rel))[:14])
-    time.sleep(3)
+def links(u, p): return [(urljoin(u, h), re.sub(r"<[^>]+>|\s+", " ", t).strip()[:60]) for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', p, re.S)]
+b = "https://www.manheimtownship.org"; s = cp.PoliteSession(b)
+for u in [b + "/Archive.aspx", b + "/478/Planning-Zoning"]:
+    p = s.get(u).text; L = links(u, p)
+    print("M", u, len(p))
+    for l in L:
+        if re.search(r"AMID|ADID|DocumentCenter|\.pdf|tracker|subdivision|land dev|/\d{3,4}/", l[0] + l[1], re.I) and not re.search(r"facebook|twitter", l[0]): print("   ", l)
+    for f in re.findall(r'<iframe[^>]+src="([^"]+)"', p): print("   IFRAME", f)
+for key, path in [("catasauqua", "/165/Agendas-Minutes"), ("moon-allegheny", "/129/Agendas-Minutes"), ("upper-darby-delaware", "/476/Agendas-Minutes"),
+                  ("richland-allegheny", "/129/Agendas-Minutes"), ("ferguson-centre", "/1253/Meeting-Agendas-Minutes")]:
+    m = [x for x in cp.MUNICIPALITIES if x["key"] == key][0]; s2 = cp.PoliteSession(m["base"]); u = m["base"] + path
+    try: p = s2.get(u).text
+    except Exception as e: print("K", key, "EXC", str(e)[:90]); continue
+    i = p.find('id="moduleContent"'); body = p[i:i+60000] if i > 0 else p
+    print("K", key, len(p), "iframes", re.findall(r'<iframe[^>]+src="([^"]+)"', p)[:3])
+    print("   ", [l for l in links(u, body) if not re.search(r"facebook|twitter|mailto|#", l[0])][:16])
