@@ -1,13 +1,16 @@
-import os, psycopg
-db = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-q = lambda s, *a: db.execute(s, a).fetchall()
-print("TOTAL", q("select count(*), count(distinct project_id) from plan_links"))
-print("DOCS", q("select status, count(*) from plan_docs group by 1 order by 2 desc limit 8"))
-print("LEFT", q("""select count(*) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3
-  and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
-  and not exists (select 1 from plan_docs x where x.document_id=d.id and coalesce(x.detector,1) >= 2)"""))
-print("NEW24h", q("select count(*), count(distinct project_id) from plan_links l join plan_sheets s using (document_id, page) where s.created_at > now() - interval '18 hours'"))
-for r in q("""select l.project_id, l.document_id, l.page, round(s.w), round(s.h), l.label, l.how, s.score,
-       left(regexp_replace(coalesce(s.text,''), '\\s+', ' ', 'g'), 220)
-  from plan_links l join plan_sheets s using (document_id, page) order by s.created_at desc limit 40"""):
-    print("S", r)
+import requests, re
+from urllib.parse import urljoin
+UA = {"User-Agent": "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com/about.html)"}
+def get(u):
+    try:
+        r = requests.get(u, headers=UA, timeout=30); return r.status_code, r.url, r.text
+    except Exception as e: return str(e)[:100], u, ""
+for site in ["https://www.girardtownship.com", "https://northheidelbergtwp.org", "https://bennertownship.org"]:
+    s, u, t = get(site + "/robots.txt"); print("ROBOTS", site, s, t[:300].replace("\n", " | "))
+    s, u, t = get(site + "/"); print("HOME", site, s, u, len(t))
+    links = sorted(set(urljoin(u, h) for h in re.findall(r'href="([^"#]+)"', t)))
+    for l in links:
+        if re.search(r"agenda|minute|planning|meeting|supervisor|zoning|commission|document", l, re.I): print("  L", l)
+for u in ["https://bennertownship.org/planning-zoning/planning-commission/", "https://www.girardtownship.com/agendas/"]:
+    s, u2, t = get(u); print("PAGE", u, s, u2, len(t))
+    for l in sorted(set(re.findall(r'href="([^"#]+\.pdf[^"]*)"', t, re.I)))[:15]: print("  P", l)
