@@ -1,20 +1,18 @@
 import requests, re, time
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack (+https://zoningtrack.com; hello@zoningtrack.com)"
-for u in ["https://pittsburgh.granicus.com/robots.txt", "https://www.pittsburghpa.gov/robots.txt"]:
-    try: r = S.get(u, timeout=30); print("ROBOTS", u, r.status_code, r.text[:500].replace("\n", " | "))
-    except Exception as e: print("ROBOTS", u, "ERR", e)
-for u in ["https://pittsburgh.granicus.com/ViewPublisher.php?view_id=6", "https://pittsburgh.granicus.com/ViewPublisher.php?view_id=2",
-          "https://www.pittsburghpa.gov/City-Government/City-Departments/Department-of-City-Planning/Zoning-Board-of-Adjustment",
-          "https://www.pittsburghpa.gov/City-Government/City-Departments/Department-of-City-Planning/Planning-Commission"]:
-    try:
-        time.sleep(5); r = S.get(u, timeout=40); soup = BeautifulSoup(r.text, "html.parser")
-        t = soup.title.get_text(strip=True) if soup.title else ""
-        bodies = sorted(set(re.findall(r"(Zoning Board[^<]{0,40}|Planning Commission[^<]{0,40}|City Council[^<]{0,30})", r.text)))[:10]
-        links = [(urljoin(u, a["href"]), a.get_text(" ", strip=True)[:60]) for a in soup.find_all("a", href=True)]
-        docs = [l for l in links if re.search(r"AgendaViewer|MinutesViewer|\.pdf|agenda|decision|hearing|briefing", l[0] + " " + l[1], re.I)]
-        print("PAGE", u, r.status_code, len(r.text), t[:70], "| bodies", bodies, "| doclinks", len(docs))
-        for l in docs[:15]: print("    ", l[0][:150], "|", l[1])
-    except Exception as e:
-        print("PAGE", u, "ERR", e)
+seen = set()
+def show(u, depth=0):
+    if u in seen or len(seen) > 12: return
+    seen.add(u); time.sleep(5)
+    r = S.get(u, timeout=40); soup = BeautifulSoup(r.text, "html.parser")
+    links = [(urljoin(u, a["href"]), a.get_text(" ", strip=True)[:70]) for a in soup.find_all("a", href=True)]
+    rel = [l for l in links if re.search(r"zoning|planning|ZBA|commission|decision|hearing|development", l[0] + " " + l[1], re.I)]
+    print("PAGE", u, r.status_code, "rel", len(rel))
+    for l in rel[:25]: print("    ", l[0][:150], "|", l[1], "| granicus" if "granicus" in l[0] else "")
+    if depth < 1:
+        for l, t in rel:
+            if urlparse(l).netloc.endswith("pittsburghpa.gov") and re.search(r"zoning|planning", l, re.I) and not l.endswith(".pdf"):
+                show(l, depth + 1)
+show("https://www.pittsburghpa.gov/City-Government/Boards-Authorities-Commissions/Agendas-Minutes")
