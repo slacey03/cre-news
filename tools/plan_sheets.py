@@ -161,6 +161,8 @@ def is_reduced_plan(page):
         paths = len(page.get_drawings())
     except Exception:
         paths = 0
+    if re.search(r"\bdear\s+(mr|ms|mrs|dr|sir|madam|members|board)\b|\bsincerely\b|\bregards\b|\brespectfully submitted\b", text, re.I):
+        return False, "letter"
     if paths >= 2000 and kw >= 3 and words < 1500:
         return True, f"CAD drawing ({paths} paths, {kw} terms)"
     return False, f"{paths} paths, image {img_cover:.0%}, {kw} terms, {words} words"
