@@ -140,6 +140,9 @@ STRONG = re.compile(r"\bscale\b|\bnorth\b|\blegend\b|sheet\s*(no\.?\s*)?\d|site 
                     r"lot line|record plan|concept(ual)? plan|layout plan|grading plan", re.I)
 
 
+LETTER = re.compile(r"\bdear\b|\bsincerely\b|\bre:\s|respectfully|the applicant (proposes|is)|please (contact|find)|agenda\b", re.I)
+
+
 def is_reduced_plan(page):
     """A regular-size page (letter/legal) that is a plan shrunk down: packets and county reviews often include the
     plan this way. Either a CAD drawing (hundreds of drawn paths) or a picture covering most of the page, and in both
@@ -163,8 +166,17 @@ def is_reduced_plan(page):
         paths = 0
     if paths >= 400 and kw >= 3 and words < 1500:
         return True, f"CAD drawing ({paths} paths, {kw} terms)"
-    if img_cover >= 0.55 and kw >= 2 and words < 400:
-        return True, f"plan image ({img_cover:.0%} of page, {kw} terms)"
+    if img_cover >= 0.55 and kw >= 2 and 3 <= words < 150 and not LETTER.search(text):
+        # a picture of a plan is mostly white paper with dark linework; a photo or a slide is not
+        import pymupdf as fitz
+        z = 120 / max(page.rect.width, page.rect.height)
+        pix = page.get_pixmap(matrix=fitz.Matrix(z, z), colorspace=fitz.csGRAY, alpha=False)
+        px = pix.samples
+        white = sum(1 for v in px if v > 225) / max(1, len(px))
+        dark = sum(1 for v in px if v < 90) / max(1, len(px))
+        if white >= 0.5 and dark <= 0.25:
+            return True, f"plan image ({img_cover:.0%} of page, {kw} terms, {white:.0%} white)"
+        return False, f"picture, not a drawing ({white:.0%} white)"
     return False, f"{paths} paths, image {img_cover:.0%}, {kw} terms, {words} words"
 
 
