@@ -568,5 +568,20 @@
   "pages": 2,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.westbradford.org/AgendaCenter/ViewFile/Minutes/_10132026-174"
+ },
+ "minutes_11102026-176": {
+  "board": "Board of Supervisors",
+  "chars": 6928,
+  "collected_at": "2026-12-11T03:36:20+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-176",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Bradford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.westbradford.org/AgendaCenter/ViewFile/Minutes/_11102026-176"
  }
 }

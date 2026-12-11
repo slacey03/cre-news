@@ -1858,5 +1858,20 @@
   "pages": 6,
   "title": "Planning Commission Minutes",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Minutes/_11172026-1675"
+ },
+ "minutes_11242026-1677": {
+  "board": "Board of Supervisors",
+  "chars": 14940,
+  "collected_at": "2026-12-11T03:37:46+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11242026-1677",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Minutes/_11242026-1677"
  }
 }
