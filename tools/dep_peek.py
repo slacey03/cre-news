@@ -1,20 +1,13 @@
-import sys, re, time
+import sys, re
 sys.path.insert(0, "collectors")
 import civicplus as cp
 from urllib.parse import urljoin
-def links(u, p): return [(urljoin(u, h), re.sub(r"<[^>]+>|\s+", " ", t).strip()[:60]) for h, t in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', p, re.S)]
-b = "https://www.manheimtownship.org"; s = cp.PoliteSession(b)
-for u in [b + "/Archive.aspx", b + "/478/Planning-Zoning"]:
-    p = s.get(u).text; L = links(u, p)
-    print("M", u, len(p))
-    for l in L:
-        if re.search(r"AMID|ADID|DocumentCenter|\.pdf|tracker|subdivision|land dev|/\d{3,4}/", l[0] + l[1], re.I) and not re.search(r"facebook|twitter", l[0]): print("   ", l)
-    for f in re.findall(r'<iframe[^>]+src="([^"]+)"', p): print("   IFRAME", f)
-for key, path in [("catasauqua", "/165/Agendas-Minutes"), ("moon-allegheny", "/129/Agendas-Minutes"), ("upper-darby-delaware", "/476/Agendas-Minutes"),
-                  ("richland-allegheny", "/129/Agendas-Minutes"), ("ferguson-centre", "/1253/Meeting-Agendas-Minutes")]:
-    m = [x for x in cp.MUNICIPALITIES if x["key"] == key][0]; s2 = cp.PoliteSession(m["base"]); u = m["base"] + path
-    try: p = s2.get(u).text
-    except Exception as e: print("K", key, "EXC", str(e)[:90]); continue
-    i = p.find('id="moduleContent"'); body = p[i:i+60000] if i > 0 else p
-    print("K", key, len(p), "iframes", re.findall(r'<iframe[^>]+src="([^"]+)"', p)[:3])
-    print("   ", [l for l in links(u, body) if not re.search(r"facebook|twitter|mailto|#", l[0])][:16])
+for b, ids in [("https://www.twp.ferguson.pa.us", [338, 301]), ("https://www.twp.marshall.pa.us", [23])]:
+    s = cp.PoliteSession(b)
+    print("ROBOTS", b, s.rp.can_fetch(cp.UA, b + "/DocumentCenter/Index/1"), s.rp.can_fetch(cp.UA, b + "/Admin/DocumentCenter/Home/Document_AjaxBinding"))
+    for i in ids:
+        u = f"{b}/DocumentCenter/Index/{i}"; p = s.get(u).text
+        v = re.findall(r'href="([^"]*DocumentCenter/View/\d+[^"]*)"[^>]*>(.*?)</a>', p, re.S)
+        print("F", u, len(p), "view", len(v), [(a[:70], re.sub(r'<[^>]+>|\s+', ' ', t).strip()[:40]) for a, t in v[:5]])
+        print("   sub", re.findall(r'DocumentCenter/Index/\d+', p)[:10], "ajax", re.findall(r'(/[A-Za-z/]*DocumentCenter/[A-Za-z/]*Ajax[A-Za-z_/]*)', p)[:3])
+        j = p.find("folderId"); print("   ctx", re.sub(r"\s+", " ", p[j-200:j+400]) if j > 0 else "")
