@@ -596,6 +596,41 @@ def add_phl_zoning(conn, rows, resolve):
     return n
 
 
+def add_pgh_permits(conn, rows, resolve):
+    """Pittsburgh development permits (tools/pgh_permits.py) as project mentions; they join a project already found in
+    the City's or county's records when the permit number, name or address matches."""
+    try:
+        recs = conn.execute("""select id, permit_type, work_type, description, owner, contractor, commercial, value::float,
+                                      issue_date::text, parcel, address, neighborhood, status from pgh_permits""").fetchall()
+    except Exception:
+        conn.rollback(); return 0
+    from urllib.parse import quote
+    m = resolve("City of Pittsburgh", ("allegheny",))
+    key, mname = (m["key"], m["name"]) if m else ("pittsburgh-allegheny", "City of Pittsburgh")
+    n = 0
+    for (pid, ptype, wtype, desc, owner, contractor, comm, value, when, parcel, addr, hood, status) in recs:
+        if not addr or not when:
+            continue
+        desc = re.sub(r"\s+", " ", desc or "").strip()
+        early = ptype in ("Plan Review Meeting", "Land Operations Permit")
+        stage = "sketch/concept" if ptype == "Plan Review Meeting" else "zoning permit issued"
+        cat = "residential minor" if (comm or "").lower().startswith("resid") and PHL_MINOR.search(desc) and \
+            not re.search(r"\b([3-9]|\d{2,})\s*(?:dwelling )?units\b|multi-?family|townho", desc, re.I) else None
+        req = f"{ptype}" + (f" ({wtype})" if wtype else "") + (f": {desc}" if desc else "") + \
+              (f" — project value ${value:,.0f}" if value else "") + (f" — {hood}" if hood else "")
+        rows.append(dict(id=f"pgh:{pid}", document_id=f"pgh:{pid}", municipality_key=key, municipality=mname,
+                         board="Pittsburgh PLI (permit)" if not early else f"Pittsburgh PLI ({ptype.lower()})",
+                         meeting_date=when, plan_number=pid, name=addr.title(), address=addr.title(), parcel=parcel,
+                         owner=owner if owner not in (None, "None") else None,
+                         applicant=contractor if contractor not in (None, "None") else None, request=req[:900], zoning=None,
+                         size=None, acres=None, square_feet=None, use=None, category=cat, stage=stage, outcome=None if early else status,
+                         kind="permit", url=f"https://pittsburghpa.gov/pli/", source_page="https://data.wprdc.org/dataset/pli-permits",
+                         project_municipality="Pittsburgh"))
+        n += 1
+    print(f"Pittsburgh permits added as mentions: {n}")
+    return n
+
+
 def main():
     sys.path.insert(0, os.path.dirname(__file__))
     from db import connect, run_ddl
@@ -625,6 +660,7 @@ def main():
                     extra_munis[key] = {"name": name, "county": cties[0].title()}
     extra_munis.update(add_dep_filings(conn, rows, resolve))
     add_phl_zoning(conn, rows, resolve)
+    add_pgh_permits(conn, rows, resolve)
     extra_munis.update(add_news_mentions(conn, rows, resolve))
     pipeline, mapping = build(rows)
     if os.environ.get("LINK_DRY"):   # test mode: compare with what is saved now, change nothing
@@ -659,7 +695,7 @@ def main():
                   Jsonb(p["timeline"]), Jsonb(p.get("news") or []), p.get("news_first"), p["status"],
                   county_of.get(p["municipality_key"])) for p in pipeline])
             cur.executemany("update projects set pipeline_id = %s where id = %s",
-                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:", "phl:"))])
+                            [(v, k) for k, v in mapping.items() if not str(k).startswith(("dep:", "news:", "phl:", "pgh:"))])
     run_ddl(conn, open(os.path.join(os.path.dirname(__file__), "..", "db", "access.sql")).read())
     conn.commit(); conn.autocommit = True   # clear out the rows the rebuild replaced, so reads stay fast
     try:
