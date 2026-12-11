@@ -154,6 +154,11 @@ SITES = [
         ("https://tulpytwp.org/minutes/", None, {"default": "Board of Supervisors"})]),
     ("jefferson-berks", "Jefferson Township", "Berks", [
         ("https://jeffersontwpbc.com/meet-dates/", None, {"default": "Board of Supervisors"})]),
+    # Marshall Township (Allegheny): agendas and minutes in Document Center folders by board / year / Agendas|Minutes
+    ("marshall-allegheny", "Marshall Township", "Allegheny", [
+        ("https://www.twp.marshall.pa.us/DocumentCenter/Index/65", PC, {"doccenter": True}),
+        ("https://www.twp.marshall.pa.us/DocumentCenter/Index/24", "Board of Supervisors", {"doccenter": True}),
+        ("https://www.twp.marshall.pa.us/DocumentCenter/Index/85", ZHB, {"doccenter": True})]),
     ("north-heidelberg-berks", "North Heidelberg Township", "Berks", [
         ("https://northheidelbergtwp.org/board-of-supervisors-agenda/", None, {"default": "Board of Supervisors"})]),
     # Lehigh Valley (Nov 2026)
@@ -326,6 +331,40 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     return docs
 
 
+def doccenter_html(sess, page_url, cutoff):
+    """CivicPlus Document Center folders (/DocumentCenter/Index/<id>) are filled in by a script on the page, so read the
+    same two data requests the page makes: the sub-folders of a folder and the files in it. Year folders older than the
+    lookback are skipped. Returns plain links (<a href=/DocumentCenter/View/id>name</a>) for find_docs."""
+    base = "{0.scheme}://{0.netloc}".format(urlparse(page_url))
+    top = int(re.search(r"/DocumentCenter/Index/(\d+)", page_url, re.I).group(1))
+    links, stack, seen = [], [(top, "", 0)], set()
+    while stack:
+        fid, label, depth = stack.pop()
+        if fid in seen:
+            continue
+        seen.add(fid)
+        got = sess.post_json(f"{base}/Admin/DocumentCenter/Home/Document_AjaxBinding?renderMode=0&loadSource=7",
+                             {"folderId": fid, "getDocuments": 1, "imageRepo": False, "renderMode": 0, "loadSource": 7,
+                              "requestingModuleID": 75, "searchString": "", "pageNumber": 1, "rowsPerPage": 200,
+                              "sortColumn": "DisplayName", "sortOrder": 0})
+        for d in got.get("Documents") or []:
+            name = (d.get("DisplayName") or "").replace("_", "-")
+            if label and not re.search(re.escape(label.rstrip("s")), name, re.I):
+                name = f"{name} {label}"   # 'Minutes' folder: say so when the file name doesn't
+            links.append(f'<a href="{base}/DocumentCenter/View/{d["ID"]}">{htmllib.escape(name)}</a>')
+        if depth >= 3:
+            continue
+        tree = sess.post_json(f"{base}/admin/DocumentCenter/Home/_AjaxLoadingReact?type=0",
+                              {"value": fid, "expandTree": False, "loadSource": 7, "selectedFolder": fid})
+        for c in tree.get("Data") or []:
+            text = (c.get("Text") or "").strip()
+            yr = re.fullmatch(r"(20\d\d)", text)
+            if yr and int(yr.group(1)) < int(cutoff[:4]):
+                continue
+            stack.append((int(c["Value"]), text if re.search(r"agenda|minute", text, re.I) else label, depth + 1))
+    return "<html><body>" + "\n".join(links) + "</body></html>"
+
+
 def collect(site):
     key, name, county, pages = site
     out_dir = os.path.join(DATA_DIR, key); text_dir = os.path.join(out_dir, "text")
@@ -388,8 +427,14 @@ def collect(site):
     listing, errors = {}, []
     for page_url, board, opts in expanded:
         try:
-            resp = session_for(page_url).get(page_url)
-            found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else find_docs(resp.text, page_url, board, opts)
+            if (opts or {}).get("doccenter"):
+                html = doccenter_html(session_for(page_url), page_url, cutoff)
+                resp = type("R", (), {"text": html, "status_code": 200})()
+                inner = {k: v for k, v in opts.items() if k != "doccenter"}
+                found = find_docs(html, page_url, board, dict(inner, doc=r"DocumentCenter/View/\d+"))
+            else:
+                resp = session_for(page_url).get(page_url)
+                found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else find_docs(resp.text, page_url, board, opts)
             for d in found:
                 listing.setdefault(d["doc_id"], d)
             if not found:   # say what came back, so an empty page can be told from a block or a redesign

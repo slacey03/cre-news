@@ -116,7 +116,7 @@ MUNICIPALITIES = [
     {"key": "gettysburg-adams", "name": "Gettysburg Borough", "county": "Adams", "base": "https://www.gettysburgpa.gov"},
     {"key": "west-brandywine-chester", "name": "West Brandywine Township", "county": "Chester", "base": "https://www.wbrandywine.org"},
     {"key": "east-brandywine-chester", "name": "East Brandywine Township", "county": "Chester", "base": "https://www.ebrandywine.org"},
-    {"key": "marshall-allegheny", "name": "Marshall Township", "county": "Allegheny", "base": "https://www.twp.marshall.pa.us"},
+    # Marshall Township: moved to pagewatch (its agendas sit in Document Center folders, not the Agenda Center)
     {"key": "west-view-allegheny", "name": "West View Borough", "county": "Allegheny", "base": "https://www.wvboro.com"},
     {"key": "cumberland-greene", "name": "Cumberland Township", "county": "Greene", "base": "https://www.cmbtownship.com"},
     {"key": "swarthmore-delaware", "name": "Swarthmore Borough", "county": "Delaware", "base": "https://www.swarthmorepa.org"},
@@ -214,6 +214,19 @@ class PoliteSession:
                 if i == tries - 1:
                     raise
                 time.sleep(30 * (i + 1))
+
+    def post_json(self, url, payload):
+        """POST a JSON body (the data request a site's own page makes), with the same robots check and pacing."""
+        if not self.rp.can_fetch(UA, url):
+            raise PermissionError(f"robots.txt disallows {url}")
+        wait = self.last + self.delay - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        r = self.s.post(url, data=json.dumps(payload), timeout=60,
+                        headers={"Content-Type": "application/json; charset=utf-8", "X-Requested-With": "XMLHttpRequest"})
+        self.last = time.time()
+        r.raise_for_status()
+        return r.json()
 
     def get(self, url):
         if not self.rp.can_fetch(UA, url):
