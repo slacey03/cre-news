@@ -1,13 +1,15 @@
-import sys, re
+import sys, re, time, json
 sys.path.insert(0, "collectors")
 import civicplus as cp
-from urllib.parse import urljoin
-for b, ids in [("https://www.twp.ferguson.pa.us", [338, 301]), ("https://www.twp.marshall.pa.us", [23])]:
-    s = cp.PoliteSession(b)
-    print("ROBOTS", b, s.rp.can_fetch(cp.UA, b + "/DocumentCenter/Index/1"), s.rp.can_fetch(cp.UA, b + "/Admin/DocumentCenter/Home/Document_AjaxBinding"))
-    for i in ids:
-        u = f"{b}/DocumentCenter/Index/{i}"; p = s.get(u).text
-        v = re.findall(r'href="([^"]*DocumentCenter/View/\d+[^"]*)"[^>]*>(.*?)</a>', p, re.S)
-        print("F", u, len(p), "view", len(v), [(a[:70], re.sub(r'<[^>]+>|\s+', ' ', t).strip()[:40]) for a, t in v[:5]])
-        print("   sub", re.findall(r'DocumentCenter/Index/\d+', p)[:10], "ajax", re.findall(r'(/[A-Za-z/]*DocumentCenter/[A-Za-z/]*Ajax[A-Za-z_/]*)', p)[:3])
-        j = p.find("folderId"); print("   ctx", re.sub(r"\s+", " ", p[j-200:j+400]) if j > 0 else "")
+b = "https://www.twp.ferguson.pa.us"; s = cp.PoliteSession(b)
+js = s.get(b + "/Areas/DocumentCenter/Assets/Scripts/docCenterFrontendAndRelatedBidAndJobsApp.react.js").text
+print("JS", len(js))
+for x in sorted(set(re.findall(r'["\'`](/?(?:api|Admin|DocumentCenter)/[A-Za-z0-9_/\-\.?=&${}]+)["\'`]', js)))[:60]: print("  E", x)
+for kw in ["AjaxBinding", "GetDocuments", "getDocuments", "folderId:"]:
+    i = js.find(kw)
+    if i > 0: print("  CTX", kw, re.sub(r"\s+", " ", js[i-300:i+300]))
+time.sleep(6)
+r = s.s.post(b + "/Admin/DocumentCenter/Home/Document_AjaxBinding?renderMode=0&loadSource=7",
+             data={"folderId": 338, "getDocuments": 1, "imageRepo": "false", "renderMode": 0, "loadSource": 7, "requestingModuleID": 75,
+                   "searchString": "", "pageNumber": 1, "rowsPerPage": 50, "sortColumn": "DisplayName", "sortOrder": 0}, timeout=60)
+print("POST", r.status_code, r.headers.get("content-type"), r.text[:1500])
