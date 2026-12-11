@@ -358,5 +358,23 @@
   "source_page": "https://www.hanleco.org/minutes.html",
   "text": "November 4, 2026",
   "url": "https://www.hanleco.org/minutes/04nov26.pdf"
+ },
+ "minutes_governing-body_2026-11-18_df4e2b3635": {
+  "board": "Governing Body",
+  "chars": 4978,
+  "collected_at": "2026-12-11T03:37:37+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Hanover Township (Lehigh)",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "df4e2b36352d4c8eef228766e3ed4bdf2e6af6f0c96fc009a08f923b95e4be69",
+  "source_page": "https://www.hanleco.org/minutes.html",
+  "text": "November 18, 2026",
+  "url": "https://www.hanleco.org/minutes/18nov26.pdf"
  }
 }
