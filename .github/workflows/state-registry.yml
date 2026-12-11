@@ -1,0 +1,81 @@
+name: State registry (staged)
+# Six-state build-out, staged: list every county and town in one state, then find each website and agenda system.
+# Writes only to registry/states/ and registry/out/states/, which nothing on the live site reads.
+on:
+  workflow_dispatch:
+    inputs:
+      state: { description: "de, nj, ny, oh, va or wv", required: true }
+permissions:
+  contents: write
+concurrency: { group: "state-registry-${{ inputs.state }}", cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4
+      - run: python -u tools/state_registry.py ${{ inputs.state }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "list-${{ inputs.state }}", path: "registry/states/${{ inputs.state }}.json" }
+  detect:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 lxml
+      - uses: actions/download-artifact@v4
+        with: { name: "list-${{ inputs.state }}", path: registry/states }
+      - run: python -u registry/detect.py states/${{ inputs.state }}
+        env: { SHARD: "${{ matrix.shard }}/20" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shard-${{ inputs.state }}-${{ matrix.shard }}", path: "registry/out/states/${{ inputs.state }}_*" }
+  merge:
+    needs: detect
+    if: always()
+    runs-on: ubuntu-latest
+    env: { ST: "${{ inputs.state }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: "list-${{ inputs.state }}", path: registry/states }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "shard-${{ inputs.state }}-*", path: registry/out/states, merge-multiple: true }
+      - name: Merge shards
+        run: |
+          python - <<'PY'
+          import csv, glob, json, os
+          st = os.environ["ST"]
+          rows, det = [], []
+          for f in sorted(glob.glob(f"registry/out/states/{st}_[0-9][0-9]_registry.csv")):
+              rows += list(csv.DictReader(open(f)))
+          for f in sorted(glob.glob(f"registry/out/states/{st}_[0-9][0-9]_detected.json")):
+              det += json.load(open(f))
+          rows.sort(key=lambda r: -int(r.get("population") or 0))
+          with open(f"registry/out/states/{st}_registry.csv", "w", newline="") as f:
+              w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+          json.dump(det, open(f"registry/out/states/{st}_detected.json", "w"), indent=1, default=list)
+          sites = {r["key"]: r["website"] for r in rows if r.get("website")}
+          lst = json.load(open(f"registry/states/{st}.json"))
+          for m in lst:
+              if sites.get(m["key"]): m["urls"] = [sites[m["key"]]]
+          json.dump(lst, open(f"registry/states/{st}.json", "w"), indent=1)
+          from collections import Counter
+          print(len(lst), "places;", len(rows), "with websites checked")
+          for k, n in Counter(r["collection_route"].split(":")[0] for r in rows).most_common(): print(f"  {n:5} {k}")
+          PY
+          rm -f registry/out/states/${ST}_[0-9][0-9]_*
+      - name: Save
+        run: |
+          git config user.name "zoningtrack-bot"; git config user.email "actions@users.noreply.github.com"
+          git add registry/states/${ST}.json registry/out/states/${ST}_registry.csv registry/out/states/${ST}_detected.json
+          git commit -m "Staged state registry: ${ST} $(date -u +%Y-%m-%d)" || exit 0
+          git pull --rebase -X theirs origin main && git push

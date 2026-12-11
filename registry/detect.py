@@ -226,9 +226,10 @@ def summarize(d):
 def wiki_site(m):
     """Official website from the town's English Wikipedia infobox, trying the usual article titles."""
     from urllib.parse import quote
-    base = re.sub(r"\s+(Township|Borough|Municipality|City)$", "", m["name"].replace("City of ", ""))
+    state = m.get("state_name") or "Pennsylvania"   # staged states carry their own (registry/states/*.json)
+    base = re.sub(r"\s+(Township|Borough|Municipality|City|Town|Village|County)$", "", m["name"].replace("City of ", ""))
     full = m.get("wiki") or m["name"]
-    tries = [f"{full}, {m['county']} County, Pennsylvania", f"{full}, Pennsylvania", f"{base}, Pennsylvania"]
+    tries = [f"{full}, {m['county']} County, {state}", f"{full}, {state}", f"{base}, {state}"]
     if m.get("wiki_href"):   # the exact article, from the statewide list
         tries = [m["wiki_href"].rsplit("/wiki/", 1)[-1]] + tries
     for t in tries:
@@ -238,7 +239,8 @@ def wiki_site(m):
         except Exception:
             continue
         time.sleep(1)
-        if r.status_code != 200 or f"{m['county']} County" not in r.text:
+        county_ok = m.get("type") in ("county", "independent city") or f"{m['county']} County" in r.text
+        if r.status_code != 200 or not county_ok:
             continue
         soup = BeautifulSoup(r.text, "html.parser")
         for row in soup.select("table.infobox tr"):
@@ -274,7 +276,7 @@ if __name__ == "__main__":
     munis = [m for m in allm if m.get("urls")]
     with ThreadPoolExecutor(max_workers=8) as ex:  # different sites in parallel; each site is paced
         results = list(ex.map(detect, munis))
-    os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
+    os.makedirs(os.path.dirname(os.path.join(HERE, "out", f"{tag}_detected.json")), exist_ok=True)
     json.dump(results, open(os.path.join(HERE, "out", f"{tag}_detected.json"), "w"), indent=1, default=list)
     rows = [summarize(d) for d in results]
     for r, m in zip(rows, munis):
