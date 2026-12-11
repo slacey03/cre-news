@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["tools/dep_permits.py", "tools/phl_zoning.py"]
+    paths: ["tools/dep_permits.py", "tools/phl_zoning.py", "tools/pgh_permits.py"]
 concurrency:
   group: pipeline-write
   cancel-in-progress: false
@@ -24,6 +24,10 @@ jobs:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
       - name: Collect Philadelphia zoning board cases and zoning permits (City open data)
         run: python tools/phl_zoning.py
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      - name: Collect Pittsburgh development permits (City open data)
+        run: python tools/pgh_permits.py
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
       - name: Link projects
