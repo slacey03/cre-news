@@ -23,6 +23,10 @@ insert into members (email_hash, note, expires_at) values
 insert into members (email_hash, note, expires_at) values
   ('5d06a7b7b0020c7e86741b981839ce6b4d920b7a6674d67c9d79121f5fd87c7a', 'complimentary through 2027-05-01 (added by owner 2026-12-07)', '2027-05-02 00:00 America/New_York')
   on conflict (email_hash) do update set note = excluded.note, expires_at = excluded.expires_at;
+-- complimentary access through Feb 15, 2027 (Eastern); added by owner Dec 11, 2026; ends on its own
+insert into members (email_hash, note, expires_at) values
+  ('bdfc545002806529a0da23e0b09bad08df97aeb69106197960b0dbe088bfba78', 'complimentary through 2027-02-15 (added by owner 2026-12-11)', '2027-02-16 00:00 America/New_York')
+  on conflict (email_hash) do update set note = excluded.note, expires_at = excluded.expires_at;
 
 create or replace function public.is_member() returns boolean
   language sql stable security definer set search_path = public as $$
