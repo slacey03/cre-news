@@ -659,6 +659,21 @@
   "title": "Borough Council Meeting",
   "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Agenda/_12072026-420"
  },
+ "agenda_12092026-421": {
+  "board": "Historical Architectural Review Board",
+  "chars": 293,
+  "collected_at": "2026-12-11T03:37:32+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12092026-421",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Historical Architectural Review Board",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Agenda/_12092026-421"
+ },
  "minutes_01052026-343": {
   "board": "Borough Council",
   "chars": 6389,
@@ -1078,5 +1093,35 @@
   "pages": 3,
   "title": "Borough Council Minutes",
   "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_11122026-415"
+ },
+ "minutes_11162026-417": {
+  "board": "Borough Council",
+  "chars": 30207,
+  "collected_at": "2026-12-11T03:37:21+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11162026-417",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Borough Council Minutes",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_11162026-417"
+ },
+ "minutes_11232026-418": {
+  "board": "Borough Council",
+  "chars": 8765,
+  "collected_at": "2026-12-11T03:37:10+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11232026-418",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Minutes",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Minutes/_11232026-418"
  }
 }
