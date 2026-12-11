@@ -1364,6 +1364,21 @@
   "title": "City Council Meeting Agenda (PDF)",
   "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_12092026-773"
  },
+ "agenda_12142026-776": {
+  "board": "Historic District Commission",
+  "chars": 1221,
+  "collected_at": "2026-12-11T03:36:25+00:00",
+  "county": "Northampton",
+  "doc_id": "agenda_12142026-776",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Historic District Commission Regular Meeting Agenda (PDF)",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_12142026-776"
+ },
  "agenda_12212026-772": {
   "board": "Zoning Hearing Board",
   "chars": 2328,
