@@ -26,7 +26,8 @@ SB_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 SB_KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
 BUCKET = "plans"
 MIN_LONG_SIDE = 1200          # points (1/72 in): >= ~16.7 in
-MAX_SHEETS = 12
+MAX_SHEETS = 30
+DETECTOR = 2          # bump when detection changes: PDFs checked by an older detector are re-checked
 MAX_MB = 120
 WIDTH_PX = 1600
 MAX_DOCS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 400
@@ -42,6 +43,7 @@ alter table plan_sheets enable row level security;
 alter table plan_sheets add column if not exists score real default 0;
 alter table plan_sheets add column if not exists label text;
 alter table plan_sheets add column if not exists text text;
+alter table plan_docs add column if not exists detector int default 1;
 create table if not exists plan_links (project_id text not null, document_id text not null, page int not null,
   path text not null, score real, label text, how text, primary key (project_id, document_id, page));
 alter table plan_links enable row level security;
@@ -52,7 +54,7 @@ select d.id, d.url, exists (select 1 from projects p where p.document_id = d.id)
   from documents d
  where d.meeting_date >= current_date - 730 and d.pages >= 3 and coalesce(d.kind, '') <> 'minutes'
    and d.url like 'http%%'
-   and not exists (select 1 from plan_docs x where x.document_id = d.id)
+   and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)
  order by linked desc, d.meeting_date desc
  limit %s"""
 
@@ -134,23 +136,52 @@ def is_drawing(page):
     return False, f"{kw} drawing terms, {words} words"
 
 
+STRONG = re.compile(r"\bscale\b|\bnorth\b|\blegend\b|sheet\s*(no\.?\s*)?\d|site plan|sketch plan|land development|subdivision|"
+                    r"lot line|record plan|concept(ual)? plan|layout plan|grading plan", re.I)
+
+
+def is_reduced_plan(page):
+    """A regular-size page (letter/legal) that is a plan shrunk down: packets and county reviews often include the
+    plan this way. Either a CAD drawing (hundreds of drawn paths) or a picture covering most of the page, and in both
+    cases plan words on the page (title block, scale, north arrow, legend)."""
+    text = page.get_text()
+    words = len(text.split())
+    if text.count("$") >= 5:
+        return False, "table ($)"
+    kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
+    strong = len(set(m.group(0).lower() for m in STRONG.finditer(text)))
+    if not strong:
+        return False, f"no plan words ({kw})"
+    area = page.rect.width * page.rect.height
+    img_cover = 0.0
+    for info in page.get_image_info():
+        x0, y0, x1, y1 = info["bbox"]
+        img_cover = max(img_cover, max(0, x1 - x0) * max(0, y1 - y0) / area)
+    try:
+        paths = len(page.get_drawings())
+    except Exception:
+        paths = 0
+    if paths >= 2000 and kw >= 3 and words < 1500:
+        return True, f"CAD drawing ({paths} paths, {kw} terms)"
+    return False, f"{paths} paths, image {img_cover:.0%}, {kw} terms, {words} words"
+
+
 def sheets_of(pdf_bytes):
     import pymupdf as fitz
     doc = fitz.open(stream=pdf_bytes, filetype="pdf")
     found = []
     for i, page in enumerate(doc):
         w, h = page.rect.width, page.rect.height
-        if max(w, h) >= MIN_LONG_SIDE:
-            ok, why = is_drawing(page)
-            if os.environ.get("PLAN_DEBUG"):
-                print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
-            if ok:
-                found.append((i, w, h) + rank(page) + (page.get_text()[:6000],))
+        ok, why = is_drawing(page) if max(w, h) >= MIN_LONG_SIDE else is_reduced_plan(page)
+        if os.environ.get("PLAN_DEBUG"):
+            print(f"    p{i + 1} {round(w)}x{round(h)} {'KEEP' if ok else 'skip'}: {why}")
+        if ok:
+            found.append((i, w, h) + rank(page) + (page.get_text()[:6000],))
     best = sorted(found, key=lambda f: (-f[3], f[0]))[:MAX_SHEETS]
     out = []
     for i, w, h, score, label, text in sorted(best, key=lambda f: f[0]):
         page = doc[i]
-        zoom = WIDTH_PX / max(w, h)
+        zoom = min(WIDTH_PX / max(w, h), 2.5)
         pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False)
         out.append((i + 1, w, h, pix.tobytes("jpeg", jpg_quality=72), score, label, text))
     return len(doc), len(found), out
@@ -253,7 +284,7 @@ def main():
         reset(conn)
     if "--assign-only" in sys.argv:
         assign(conn); return
-    todo = conn.execute(CANDIDATES, (MAX_DOCS,)).fetchall()
+    todo = conn.execute(CANDIDATES, (DETECTOR, MAX_DOCS)).fetchall()
     print(f"{len(todo)} PDFs to check this run")
     stats = {"checked": 0, "with_plans": 0, "sheets": 0, "skipped": 0, "errors": 0}
     last_host = {}
@@ -280,6 +311,11 @@ def main():
                     status = "not pdf"
                 else:
                     pages, total, imgs = sheets_of(body)
+                    old = [x for (x,) in conn.execute("select path from plan_sheets where document_id = %s", (doc_id,)).fetchall()]
+                    conn.execute("delete from plan_sheets where document_id = %s", (doc_id,))
+                    if old:
+                        requests.delete(f"{SB_URL}/storage/v1/object/{BUCKET}", json={"prefixes": old}, timeout=60,
+                                        headers={"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY})
                     for pno, w, h, jpg, score, label, text in imgs:
                         path = f"{safe(doc_id)}/p{pno}.jpg"
                         upload(path, jpg)
@@ -292,10 +328,10 @@ def main():
         except Exception as ex:
             status, note = "error", str(ex)[:200]
             stats["errors"] += 1
-        conn.execute("""insert into plan_docs (document_id, status, pages, sheets, note) values (%s,%s,%s,%s,%s)
+        conn.execute("""insert into plan_docs (document_id, status, pages, sheets, note, detector) values (%s,%s,%s,%s,%s,%s)
                         on conflict (document_id) do update set checked_at = now(), status = excluded.status,
-                          pages = excluded.pages, sheets = excluded.sheets, note = excluded.note""",
-                     (doc_id, status, pages, n, note))
+                          pages = excluded.pages, sheets = excluded.sheets, note = excluded.note, detector = excluded.detector""",
+                     (doc_id, status, pages, n, note, DETECTOR))
         conn.commit()
         stats["checked"] += 1
         if status != "ok":
@@ -305,7 +341,8 @@ def main():
             print(f"  plans: {doc_id} ({n} sheets{', project' if linked else ''})", flush=True)
     left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
-                             and not exists (select 1 from plan_docs x where x.document_id = d.id)""").fetchone()[0]
+                             and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)""",
+                          (DETECTOR,)).fetchone()[0]
     assign(conn)
     print(f"checked {stats['checked']} PDFs: {stats['with_plans']} had plan sheets ({stats['sheets']} previews saved); "
           f"{stats['skipped']} skipped (robots/blocked/not PDF), {stats['errors']} errors; {left} PDFs left to check")
