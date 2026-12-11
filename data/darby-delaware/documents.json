@@ -149,6 +149,21 @@
   "title": "August 19, 2026",
   "url": "https://darbyborough.com/wp-content/uploads/2026/08/August-Agenda.pdf"
  },
+ "agendadf7041abce80": {
+  "board": "Township Meetings",
+  "chars": 5591,
+  "collected_at": "2026-12-11T03:42:53+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Darby Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://darbyborough.com/government/agendas-and-meetings/",
+  "title": "December 16, 2026",
+  "url": "https://darbyborough.com/wp-content/uploads/2026/12/December-Agenda.pdf"
+ },
  "agendae8f7370e668b": {
   "board": "Township Meetings",
   "chars": 1871,
@@ -208,6 +223,21 @@
   "source_page": "https://darbyborough.com/government/minutes/",
   "title": "Paid Bills List \u2013 August 2025",
   "url": "https://darbyborough.com/wp-content/uploads/2025/08/Paid-Bills-August-2025.pdf"
+ },
+ "minutes13ffaccd6429": {
+  "board": "Borough Council",
+  "chars": 13571,
+  "collected_at": "2026-12-11T03:42:19+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Darby Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 14,
+  "source_page": "https://darbyborough.com/government/minutes/",
+  "title": "Council Minutes \u2013 November 18, 2026",
+  "url": "https://darbyborough.com/wp-content/uploads/2026/12/November-Council-Minutes.pdf"
  },
  "minutes15c483dffddb": {
   "board": "Borough Council",
@@ -343,6 +373,21 @@
   "source_page": "https://darbyborough.com/government/minutes/",
   "title": "Paid Bills List \u2013 May 2026",
   "url": "https://darbyborough.com/wp-content/uploads/2026/05/May-Paid-Bills.pdf"
+ },
+ "minutes39551d3590e4": {
+  "board": "Borough Council",
+  "chars": 2151,
+  "collected_at": "2026-12-11T03:42:50+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "Darby Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://darbyborough.com/government/minutes/",
+  "title": "Paid Bills List \u2013 December 2026",
+  "url": "https://darbyborough.com/wp-content/uploads/2026/12/Paid-Bills-December.pdf"
  },
  "minutes3ab5028781af": {
   "board": "Borough Council",
@@ -718,6 +763,21 @@
   "source_page": "https://darbyborough.com/government/minutes/",
   "title": "Paid Bills List \u2013 January 2026",
   "url": "https://darbyborough.com/wp-content/uploads/2026/01/Paid-Bills.pdf"
+ },
+ "minutesb6ac915aa3a9": {
+  "board": "Borough Council",
+  "chars": 5972,
+  "collected_at": "2026-12-11T03:42:41+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Darby Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 11,
+  "source_page": "https://darbyborough.com/government/minutes/",
+  "title": "Council Minutes \u2013 November 18, 2026 Committee",
+  "url": "https://darbyborough.com/wp-content/uploads/2026/12/November-Committee-Minutes.pdf"
  },
  "minutesb73007a757c4": {
   "board": "Borough Council",

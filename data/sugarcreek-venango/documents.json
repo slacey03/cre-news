@@ -74,6 +74,21 @@
   "title": "December 3, 2025",
   "url": "https://www.sugarcreekborough.us/documents/12-3-25.pdf"
  },
+ "minutes3933074fad83": {
+  "board": "Borough Council",
+  "chars": 18007,
+  "collected_at": "2026-12-11T03:50:01+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Sugarcreek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://sugarcreekborough.us/main/council/past-minutes/",
+  "title": "December 2, 2026",
+  "url": "https://www.sugarcreekborough.us/documents/12-2-26.pdf"
+ },
  "minutes427a1ea85ff6": {
   "board": "Borough Council",
   "chars": 9231,
@@ -209,6 +224,21 @@
   "title": "February 5, 2025",
   "url": "https://www.sugarcreekborough.us/documents/2-5-25.pdf"
  },
+ "minutesaf5920459d60": {
+  "board": "Borough Council",
+  "chars": 18635,
+  "collected_at": "2026-12-11T03:49:47+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Sugarcreek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://sugarcreekborough.us/main/council/past-minutes/",
+  "title": "November 4, 2026",
+  "url": "https://www.sugarcreekborough.us/documents/11-4-26.pdf"
+ },
  "minutesb3fde74d7673": {
   "board": "Borough Council",
   "chars": 17127,
@@ -238,6 +268,21 @@
   "source_page": "https://sugarcreekborough.us/main/council/past-minutes/",
   "title": "May 6, 2026 Hearing",
   "url": "https://www.sugarcreekborough.us/documents/5-6-26ph.pdf"
+ },
+ "minutesbbb2555f2dd0": {
+  "board": "Borough Council",
+  "chars": 23474,
+  "collected_at": "2026-12-11T03:50:01+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "Sugarcreek Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://sugarcreekborough.us/main/council/past-minutes/",
+  "title": "November 19, 2026 (Special Meeting)",
+  "url": "https://www.sugarcreekborough.us/documents/11-19-26.pdf"
  },
  "minutesc311a426236e": {
   "board": "Borough Council",

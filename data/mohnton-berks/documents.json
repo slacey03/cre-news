@@ -194,6 +194,21 @@
   "title": "March 28, 2025 SPEC MTG",
   "url": "https://mohntonboro.org/wp-content/uploads/2025/04/SPEC-MTG-MIN-3-28-2025-FINAL.pdf"
  },
+ "minutes7cf806507999": {
+  "board": "Borough Council",
+  "chars": 7700,
+  "collected_at": "2026-12-11T03:36:58+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "Mohnton Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://mohntonboro.org/agenda-minutes/",
+  "title": "November 11 2026",
+  "url": "https://mohntonboro.org/wp-content/uploads/2026/12/GEN-MTG-MIN-NOV-11-2026-final.pdf"
+ },
  "minutes8135c4200986": {
   "board": "Borough Council",
   "chars": 7354,

@@ -1499,6 +1499,21 @@
   "title": "February 11, 2026",
   "url": "http://londongrove.org/wp-content/uploads/2026/03/February-11-2026-UPDATED.pdf"
  },
+ "minutes6666b5412e16": {
+  "board": "Township Meetings",
+  "chars": 10197,
+  "collected_at": "2026-12-11T03:46:37+00:00",
+  "county": "Chester",
+  "kind": "minutes",
+  "meeting_date": "2026-12-09",
+  "municipality": "London Grove Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://londongrove.org/minutes/",
+  "title": "December 9, 2026",
+  "url": "http://londongrove.org/wp-content/uploads/2026/12/December-9-2026-DRAFT.pdf"
+ },
  "minutes6baaecd97faa": {
   "board": "Township Meetings",
   "chars": 4385,
