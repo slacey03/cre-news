@@ -68,5 +68,12 @@
 "found": 143,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-11T03:53:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://northcodorustwp.org/board-of-supervisors-3/: 500 Server Error: Internal Server Error for url: https://northcodorustwp.org/board-of-supervisors-3/; https://northcodorustwp.org/planning-commission-2/: 500 Server Error: Internal Server Error for url: https://northcodorustwp.org/planning-commiss"
 }
 ]

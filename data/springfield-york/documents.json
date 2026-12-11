@@ -1124,6 +1124,21 @@
   "title": "March 9, 2026",
   "url": "https://springfieldyork.org/wp-content/uploads/2026/04/BOS-Minutes-3.9.26-04142026071844.pdf"
  },
+ "minutes938bdb2d7b22": {
+  "board": "Board of Supervisors",
+  "chars": 16411,
+  "collected_at": "2026-12-11T04:03:03+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Springfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://springfieldyork.org/meeting-minutes/",
+  "title": "November 9, 2026",
+  "url": "https://springfieldyork.org/wp-content/uploads/2026/12/BOS-Minutes-11.9.26-12102026125244.pdf"
+ },
  "minutesa5ae12f7aff4": {
   "board": "Board of Supervisors",
   "chars": 12143,

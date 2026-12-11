@@ -104,6 +104,21 @@
   "title": "View Agenda",
   "url": "https://penntwplanco.org/wp-content/uploads/2026/10/10-26-26-BOS-Agenda.pdf"
  },
+ "agenda8f54e29a08ba": {
+  "board": "Board of Supervisors",
+  "chars": 1117,
+  "collected_at": "2026-12-11T03:47:48+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwplanco.org/agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://penntwplanco.org/wp-content/uploads/2026/12/12-15-26-NWLCA-Agenda.pdf"
+ },
  "agenda9f043e7b9ba7": {
   "board": "Board of Supervisors",
   "chars": 1021,
@@ -238,6 +253,21 @@
   "source_page": "https://penntwplanco.org/agendas-minutes/",
   "title": "View Agenda",
   "url": "https://penntwplanco.org/wp-content/uploads/2026/10/10-14-2026-ZHB-Agenda.pdf"
+ },
+ "agendaed2c2249813b": {
+  "board": "Board of Supervisors",
+  "chars": 1692,
+  "collected_at": "2026-12-11T03:47:43+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwplanco.org/agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://penntwplanco.org/wp-content/uploads/2026/12/12-14-26-BOS-Agenda.pdf"
  },
  "agendaf9ab2dcfbd61": {
   "board": "Board of Supervisors",

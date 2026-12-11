@@ -61,5 +61,12 @@
 "found": 140,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-11T04:07:23+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://uniontwp.com/board-of-supervisors-meeting-docs/: 500 Server Error: Internal Server Error for url: https://uniontwp.com/board-of-supervisors-meeting-docs/"
 }
 ]

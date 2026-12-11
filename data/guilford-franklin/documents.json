@@ -869,6 +869,21 @@
   "title": "September 17, 2026",
   "url": "https://www.guilfordtwp.us/media/Minutes/091726minutes.pdf"
  },
+ "minutes6aca4959f32a": {
+  "board": "Board of Supervisors",
+  "chars": 3019,
+  "collected_at": "2026-12-11T03:43:55+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Guilford Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.guilfordtwp.us/departments/supervisors/2026minutes",
+  "title": "November 5, 2026",
+  "url": "https://www.guilfordtwp.us/media/Minutes/November%205%202026%202.pdf"
+ },
  "minutes7a4c1fdb6af0": {
   "board": "Board of Supervisors",
   "chars": 6793,

@@ -599,6 +599,21 @@
   "title": "Workshop Meeting Minutes 06/04/25",
   "url": "https://kiskitownship-pa.gov/wp-content/uploads/2025/07/06.04.2025-Work-Session-Minutes.pdf"
  },
+ "minutes276227d4cb19": {
+  "board": "Zoning Hearing Board",
+  "chars": 3256,
+  "collected_at": "2026-12-11T03:44:47+00:00",
+  "county": "Armstrong",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "Kiskiminetas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2026/",
+  "title": "November Regular Meeting Minutes 11/11/26",
+  "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/12/11.11.26-Minutes.pdf"
+ },
  "minutes2ac9d3b7b6d7": {
   "board": "Township Meetings",
   "chars": 3152,
@@ -868,6 +883,21 @@
   "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2025/",
   "title": "Workshop Meeting Minutes 04/02/25",
   "url": "https://kiskitownship-pa.gov/wp-content/uploads/2025/04/04.02.2025-Work-Session-meeting-minutes.pdf"
+ },
+ "minutes8fad1ee4b3b6": {
+  "board": "Zoning Hearing Board",
+  "chars": 1337,
+  "collected_at": "2026-12-11T03:44:52+00:00",
+  "county": "Armstrong",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Kiskiminetas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://kiskitownship-pa.gov/meeting-agendas-2026/",
+  "title": "November Workshop Meeting Minutes 11/18/26",
+  "url": "https://kiskitownship-pa.gov/wp-content/uploads/2026/12/11.18.2026-Worksession-Minutes.pdf"
  },
  "minutes971243882fde": {
   "board": "Township Meetings",

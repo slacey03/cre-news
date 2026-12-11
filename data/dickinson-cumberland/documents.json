@@ -464,6 +464,21 @@
   "title": "Agenda",
   "url": "https://dickinsontownship.org/wp-content/uploads/2025/12/12-3-2025-BOS-DRAFT-AGENDA.pdf"
  },
+ "agenda82350245d762": {
+  "board": "Planning Commission",
+  "chars": 2929,
+  "collected_at": "2026-12-11T03:39:21+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
+  "title": "Agenda",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/Agenda-12-09-26.pdf"
+ },
  "agenda8b30e5cc1143": {
   "board": "Planning Commission",
   "chars": 2003,
@@ -1258,6 +1273,21 @@
   "source_page": "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
   "title": "Draft Minutes",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/November-12-2026-Draft-PC-Mins.pdf"
+ },
+ "minutes609b67de7069": {
+  "board": "Planning Commission",
+  "chars": 24828,
+  "collected_at": "2026-12-11T03:39:00+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Dickinson Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
+  "title": "Minutes",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/November-12-2026-Approved-Minutes.pdf"
  },
  "minutes64f1e707c0df": {
   "board": "Planning Commission",

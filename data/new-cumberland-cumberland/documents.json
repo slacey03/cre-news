@@ -1079,6 +1079,21 @@
   "title": "April 15, 2026",
   "url": "https://newcumberlandborough.com/wp-content/uploads/2026/06/PC-Minutes-04-15-2026.pdf"
  },
+ "minutes6cb4acda1024": {
+  "board": "Borough Council",
+  "chars": 8519,
+  "collected_at": "2026-12-11T03:47:03+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "New Cumberland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-minutes/",
+  "title": "November 10, 2026",
+  "url": "https://newcumberlandborough.com/wp-content/uploads/2026/12/2026-11-10-FINAL-Council-Minutes.pdf"
+ },
  "minutes6fa6e7403879": {
   "board": "Borough Council",
   "chars": 7739,

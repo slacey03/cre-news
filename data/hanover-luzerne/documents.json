@@ -1409,6 +1409,21 @@
   "title": "September",
   "url": "https://www.hanovertownship.org/pdf/minutes/2025/September 2025 Meeting Minutes.pdf"
  },
+ "minutes7027dfb0b74b": {
+  "board": "Board of Commissioners",
+  "chars": 12645,
+  "collected_at": "2026-12-11T03:44:16+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.hanovertownship.org/minutes.html",
+  "title": "November",
+  "url": "https://www.hanovertownship.org/pdf/minutes/2026/November 2026 Meeting Minutes.pdf"
+ },
  "minutes7377780bd2b4": {
   "board": "Board of Commissioners",
   "chars": 9621,
@@ -1438,6 +1453,21 @@
   "source_page": "https://www.hanovertownship.org/minutes.html",
   "title": "June",
   "url": "https://www.hanovertownship.org/pdf/minutes/2026/JUNE 2026 Meeting Minutes.pdf"
+ },
+ "minutes8f813ec73c89": {
+  "board": "Board of Commissioners",
+  "chars": 3219,
+  "collected_at": "2026-12-11T03:44:22+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.hanovertownship.org/minutes.html",
+  "title": "November Special Meeting",
+  "url": "https://www.hanovertownship.org/pdf/minutes/2026/November 2026 SPECIAL Meeting Minutes.pdf"
  },
  "minutes93c8729c4576": {
   "board": "Board of Commissioners",
