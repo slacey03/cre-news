@@ -22,6 +22,26 @@ rows = c.execute("""select d.id, d.url from documents d join plan_docs p on p.do
    where p.status = 'ok' and coalesce(p.sheets,0) = 0 and d.pages >= 8 order by random() limit 15""").fetchall()
 for i, u in rows: srcs.append(("Ours:" + i.split("/")[0], u))
 kept_imgs = []
+SW = set("the of and to a in is for with that on as be by this will are or from at it an which have has was were shall not".split())
+def feats(page):
+    import numpy as np
+    t = page.get_text().split(); n = max(1, len(t))
+    sw = sum(1 for w in t if w.lower() in SW) / n
+    dig = sum(1 for w in t if any(c.isdigit() for c in w)) / n
+    z = 1000 / max(page.rect.width, page.rect.height)
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(z, z), colorspace=pymupdf.csGRAY, alpha=False)
+    a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width) < 128
+    rows = a.mean(1); blank_rows = (rows < 0.003).mean()
+    def runs(m, L):
+        c = 0
+        for line in m:
+            r = 0
+            for v in line:
+                r = r + 1 if v else 0
+                if r == L: c += 1
+        return c
+    vlong = runs(a.T[::4], 60); hlong = runs(a[::4], 120)
+    return f"sw={sw:.2f} dig={dig:.2f} blank_rows={blank_rows:.2f} vlong={vlong} hlong={hlong} words={n}"
 for name, u in srcs:
     t = time.time()
     try:
@@ -34,7 +54,7 @@ for name, u in srcs:
             if max(w, h) >= ps.MIN_LONG_SIDE: ok, why = ps.is_drawing(page)
             else: ok, why = ps.is_reduced_plan(page)
             if ok: keep.append((i, why))
-            elif name in ("LVPC", "Lancaster") and (i + 1) in (20, 62, 64, 5, 10, 15, 25, 30, 35, 40): print("WHY", name, i + 1, why)
+            if ok or (name == "LVPC" and (i + 1) in (20, 62, 64)): print("FEAT", name, i + 1, ok, why[:60], feats(page))
         print("SRC", name, "pages", len(doc), "kept", len(keep), "secs", round(time.time() - t), "|", [f"p{i+1}:{w[:28]}" for i, w in keep[:6]])
         for i, why in keep[:3]:
             pg = doc[i]; z = 420 / max(pg.rect.width, pg.rect.height)
