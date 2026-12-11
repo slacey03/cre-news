@@ -4140,8 +4140,18 @@
   "population": "7348",
   "pages": [
    [
-    "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2025/",
+    "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-{y}/",
     "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://smithfieldtownship.com/boards-and-commissions/planning-commission-{y}/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://smithfieldtownship.com/boards-and-commissions/zoning-hearing-board-{y}/",
+    "Zoning Hearing Board",
     {}
    ]
   ]
@@ -4501,27 +4511,7 @@
   "population": "4521",
   "pages": [
    [
-    "https://tarentumboro.com/resources/meetings/2026-02-10-regular-council-meeting",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://tarentumboro.com/resources/meetings/2025-07-08-regular-council-meeting",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://tarentumboro.com/resources/meetings/2026-03-10-regular-council-meeting",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://tarentumboro.com/resources/meetings/2026-04-14-regular-council-meeting",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://tarentumboro.com/resources/meetings/2025-03-11-regular-council-meeting",
+    "https://tarentumboro.com/resources/meetings",
     "Borough Council",
     {}
    ]
@@ -4590,8 +4580,18 @@
   "population": "8531",
   "pages": [
    [
-    "https://tobyhannatownshippa.gov/board-of-supervisors-2025/ ",
+    "https://tobyhannatownshippa.gov/board-of-supervisors-{y}/",
     "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://tobyhannatownshippa.gov/planning-commission-{y}/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://tobyhannatownshippa.gov/zoning-hearing-board-{y}/",
+    "Zoning Hearing Board",
     {}
    ]
   ]
@@ -4625,9 +4625,25 @@
   "population": "29457",
   "pages": [
    [
-    "https://www.tredyffrin.gov/Boards-Commissions/Arts-Commission",
-    "Township Meetings",
-    {}
+    "https://www.tredyffrin.gov/Boards-Commissions/Board-of-Supervisors/Board-of-Supervisors-Meetings",
+    "Board of Supervisors",
+    {
+     "follow": "/Minutes-and-agenda/20\\d\\d-Board-of-Supervisors/"
+    }
+   ],
+   [
+    "https://www.tredyffrin.gov/Boards-Commissions/Planning-Commission/Planning-Commission-Meetings",
+    "Planning Commission",
+    {
+     "follow": "/Minutes-and-agenda/20\\d\\d-Planning-Commission/"
+    }
+   ],
+   [
+    "https://www.tredyffrin.gov/Boards-Commissions/Zoning-Hearing-Board/Zoning-Hearing-Board-Meetings",
+    "Zoning Hearing Board",
+    {
+     "follow": "/Minutes-and-agenda/20\\d\\d-Zoning-Hearing-Board/"
+    }
    ]
   ]
  },

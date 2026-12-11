@@ -56,9 +56,7 @@ SITES = [
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-agendas/", "Planning Commission", {"match": r"/wp-content/uploads/"}),
         ("https://westreadingborough.com/zoning-hearing-board/zoning-appeal-hearing/", "Zoning Hearing Board", {"match": r"/wp-content/uploads/"})]),
-    # Robeson (Dec 2026): one page lists every board's agendas and minutes, files on the site builder's CDN
-    ("robeson-berks", "Robeson Township", "Berks", [
-        ("https://www.robesontownship.com/meeting-minutes-agendas", None, {"doc": r"cdn-website\.com/.*\.pdf", "default": "Board of Supervisors"})]),
+    # Robeson: its files sit on a site-builder CDN whose robots.txt disallows collectors; not collected
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("fleetwood-berks", "Fleetwood Borough", "Berks", [
@@ -225,6 +223,9 @@ def parse_date(*texts):
         m = re.search(r"(?<!\d)(20\d\d)-(\d{1,2})-(\d{1,2})(?!\d)", t)
         if m and (d := _d(m.group(1), m.group(2), m.group(3))):
             return d
+        m = re.search(r"(?<!\d)(20\d\d)\.(\d{1,2})\.(\d{1,2})(?!\d)", t)   # 2025.1.6-Regular-Meeting-Agenda
+        if m and (d := _d(m.group(1), m.group(2), m.group(3))):
+            return d
         m = re.search(r"(?<![\d.])(\d{1,2})[/.\-](\d{1,2})[/.\-](20\d\d|\d\d)(?![\d])", t)
         if m and (d := _d(m.group(3), m.group(1), m.group(2))):
             return d
@@ -353,6 +354,17 @@ def collect(site):
                     done.add(u); expanded.append((u, board, opts))
         else:
             expanded.append((page_url, board, opts))
+    # Towns that make a new page each year ('board-of-supervisors-2025/'): when only last year's page is configured,
+    # also try this year's. A guessed page that doesn't exist is skipped quietly.
+    this_y, last_y = str(date.today().year), str(date.today().year - 1)
+    have = {u for u, _, _ in expanded}
+    for u, board, opts in list(expanded):
+        if re.search(rf"(?<!\d){last_y}(?!\d)", u) and not re.search(r"wp-content|\.pdf|\.docx?$", u, re.I):
+            guess = re.sub(rf"(?<!\d){last_y}(?!\d)", this_y, u)
+            if guess not in have and not any(this_y in h and urlparse(h).netloc == urlparse(u).netloc and
+                                             os.path.dirname(urlparse(h).path.rstrip("/")) == os.path.dirname(urlparse(u).path.rstrip("/"))
+                                             for h in have):
+                have.add(guess); expanded.append((guess, board, dict(opts or {}, guess=True)))
 
     def follow(resp, page_url, board, opts):
         """A calendar page that links to one page per meeting: read each recent meeting page. Files that sit on the
@@ -385,6 +397,8 @@ def collect(site):
                 print(f"  ? {page_url}: no dated documents (HTTP {resp.status_code}, {len(resp.text)} bytes, "
                       f"title {(title.group(1).strip()[:60] if title else '-')!r}, {resp.text.lower().count('.pdf')} '.pdf' mentions)")
         except Exception as e:   # one page down shouldn't stop the others
+            if (opts or {}).get("guess"):
+                continue
             errors.append(f"{page_url}: {e}")
             print(f"  ! {page_url}: {str(e)[:150]}")
     if errors and not listing:

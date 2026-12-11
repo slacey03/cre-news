@@ -234,7 +234,10 @@ def parse_agenda_center(html, base):
 
     docs = []
     for table in soup.select("table[id^=table]"):
-        board = boards.get(table["id"].replace("table", ""), "Unknown")
+        board = boards.get(table["id"].replace("table", ""))
+        if not board:   # some sites' panels lack aria-controls: take the category heading just above the table
+            h = table.find_previous("h2")
+            board = h.get_text(" ", strip=True) if h else "Unknown"
         for row in table.select("tr.catAgendaRow"):
             strong = row.select_one("strong[aria-label]")
             m = re.search(r"for (.+)$", strong["aria-label"]) if strong else None
