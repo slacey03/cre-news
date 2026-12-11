@@ -239,6 +239,21 @@
   "title": "View/Download",
   "url": "https://www.springfielddelco.org/wp-content/uploads/2026/08/Zoning-hearing-Board-Agenda-January-222026.pdf"
  },
+ "agendaae7d46ecb470": {
+  "board": "Board of Commissioners",
+  "chars": 957,
+  "collected_at": "2026-12-11T03:46:43+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Springfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.springfielddelco.org/meeting-agenda-minutes/",
+  "title": "Download",
+  "url": "https://www.springfielddelco.org/wp-content/uploads/2026/12/12.8.2026-Regular-Meeting-Agenda-Amended.pdf"
+ },
  "agendabb9515d1850f": {
   "board": "Zoning Hearing Board",
   "chars": 875,

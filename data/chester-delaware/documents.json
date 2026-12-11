@@ -2954,6 +2954,21 @@
   "title": "Attachment",
   "url": "https://www.chestercity.com/wp-content/uploads/2025/08/04.01.25-City-Council-Special-Meeting-Attachment-City-of-Chester-PA.pdf"
  },
+ "agendaf8b67c5be3b7": {
+  "board": "Borough Council",
+  "chars": 69999,
+  "collected_at": "2026-12-11T03:38:58+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 31,
+  "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
+  "title": "Agenda",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/12.09.26-City-Council-Meeting-Agenda-City-of-Chester-PA.pdf"
+ },
  "agendaf90290903c24": {
   "board": "Borough Council",
   "chars": 5339,

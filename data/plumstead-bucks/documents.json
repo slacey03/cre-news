@@ -269,6 +269,21 @@
   "title": "July 8, 2026",
   "url": "https://www.plumstead.org/minutes/8jul26.pdf"
  },
+ "minutesad32910155e2": {
+  "board": "Board of Supervisors",
+  "chars": 8624,
+  "collected_at": "2026-12-11T03:44:54+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Plumstead Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.plumstead.org/bos-minutes.html",
+  "title": "November 9, 2026",
+  "url": "https://www.plumstead.org/minutes/9nov26.pdf"
+ },
  "minutesb05e8e49d5c6": {
   "board": "Board of Supervisors",
   "chars": 10274,
@@ -373,6 +388,21 @@
   "source_page": "https://www.plumstead.org/bos-minutes.html",
   "title": "August 26, 2026",
   "url": "https://www.plumstead.org/minutes/26aug26.pdf"
+ },
+ "minuteseb9a71ef8e89": {
+  "board": "Board of Supervisors",
+  "chars": 13013,
+  "collected_at": "2026-12-11T03:44:59+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "Plumstead Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.plumstead.org/bos-minutes.html",
+  "title": "November 11, 2026",
+  "url": "https://www.plumstead.org/minutes/11nov26.pdf"
  },
  "minutesfb116c04b67d": {
   "board": "Board of Supervisors",

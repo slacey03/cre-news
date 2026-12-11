@@ -284,6 +284,21 @@
   "title": "View",
   "url": "https://mtlebanon.org/wp-content/uploads/2025/05/IDA-051325A.pdf"
  },
+ "minutesbada7a0b7e38": {
+  "board": "Planning Commission",
+  "chars": 2350,
+  "collected_at": "2026-12-11T03:51:28+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-16",
+  "municipality": "Mt. Lebanon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://mtlebanon.org/about/agendas-minutes/",
+  "title": "View",
+  "url": "https://mtlebanon.org/wp-content/uploads/2026/12/RESILIENCY-12162026A.pdf"
+ },
  "minutesc3d17c38192c": {
   "board": "Planning Commission",
   "chars": 1401,
@@ -298,6 +313,21 @@
   "source_page": "https://mtlebanon.org/about/agendas-minutes/",
   "title": "View",
   "url": "https://mtlebanon.org/wp-content/uploads/2026/11/DS-11242026A.pdf"
+ },
+ "minutesdf61bd7eeefb": {
+  "board": "Planning Commission",
+  "chars": 2033,
+  "collected_at": "2026-12-11T03:41:28+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-16",
+  "municipality": "Mt. Lebanon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://mtlebanon.org/about/agendas-minutes/",
+  "title": "View",
+  "url": "https://mtlebanon.org/wp-content/uploads/2026/12/PRB-12162026A.pdf"
  },
  "minutese9d7abe6bdc8": {
   "board": "Planning Commission",

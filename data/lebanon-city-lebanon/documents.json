@@ -359,6 +359,21 @@
   "title": "August 24, 2026 (opens in a new window)",
   "url": "https://lebanonpa.org/getmedia/9de58bac-f947-45df-9daf-1bf2457281c7/2026_08_24.pdf"
  },
+ "agenda7cf21dafa800": {
+  "board": "Borough Council",
+  "chars": 1014,
+  "collected_at": "2026-12-11T03:41:06+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Lebanon",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://lebanonpa.org/government/city-council/meeting-agendas",
+  "title": "December 14, 2026 (opens in a new window)",
+  "url": "https://lebanonpa.org/getmedia/d930c8c1-78c8-4948-9e4e-198c10b9c7f3/2026_12_14.pdf"
+ },
  "agenda7e571d38c35b": {
   "board": "Borough Council",
   "chars": 147,
