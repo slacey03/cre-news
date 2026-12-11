@@ -1,9 +1,10 @@
-import sys, json
-sys.path.insert(0, "tools")
-from db import connect
-c = connect()
-print("PHLPIPE", c.execute("""select count(*), count(*) filter (where last_seen >= current_date - 365), count(lat), count(*) filter (where category='residential minor'),
-  count(*) filter (where status='approved') from pipeline where county='Philadelphia'""").fetchone())
-print("PHLCAT", c.execute("select category, count(*) from pipeline where county='Philadelphia' and last_seen >= current_date - 365 group by 1 order by 2 desc limit 12").fetchall())
-for r in c.execute("""select name, category, status, left(request, 140), mentions from pipeline where county='Philadelphia' and coalesce(category,'') <> 'residential minor'
-   and last_seen >= current_date - 120 order by random() limit 8""").fetchall(): print("SAMPLE", r)
+import requests, json, time
+S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack (+https://zoningtrack.com; hello@zoningtrack.com)"
+B = "https://data.wprdc.org/api/3/action/"
+r = S.get("https://data.wprdc.org/robots.txt", timeout=30); print("ROBOTS", r.status_code, r.text[:400].replace("\n", " | "))
+for q in ["zoning", "permits pittsburgh", "planning commission", "development review"]:
+    j = S.get(B + "package_search", params={"q": q, "rows": 12}, timeout=60).json()
+    for p in j["result"]["results"]:
+        res = [(x.get("name") or "")[:40] + " [" + (x.get("format") or "") + "] " + x["id"] + (" DS" if x.get("datastore_active") else "") for x in p["resources"]][:4]
+        print("PKG", q, "|", p["name"], "|", p.get("organization", {}).get("title"), "|", p.get("metadata_modified", "")[:10], "|", res)
+    time.sleep(2)
