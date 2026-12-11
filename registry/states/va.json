@@ -1,0 +1,4773 @@
+[
+ {
+  "key": "fairfax-county-fairfax-va",
+  "name": "Fairfax County",
+  "county": "Fairfax",
+  "type": "county",
+  "population": 1167873,
+  "urls": [
+   "https://www.fairfaxcounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fairfax_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "prince-william-county-prince-william-va",
+  "name": "Prince William County",
+  "county": "Prince William",
+  "type": "county",
+  "population": 502966,
+  "urls": [
+   "https://pwcgov.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Prince_William_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "virginia-beach-independent-city-virginia-beach-va",
+  "name": "City of Virginia Beach",
+  "county": "Virginia Beach",
+  "type": "independent city",
+  "population": 453737,
+  "urls": [
+   "https://virginiabeach.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Virginia_Beach,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "loudoun-county-loudoun-va",
+  "name": "Loudoun County",
+  "county": "Loudoun",
+  "type": "county",
+  "population": 449749,
+  "urls": [
+   "https://www.loudoun.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Loudoun_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chesterfield-county-chesterfield-va",
+  "name": "Chesterfield County",
+  "county": "Chesterfield",
+  "type": "county",
+  "population": 397148,
+  "urls": [
+   "https://www.chesterfield.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chesterfield_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "henrico-county-henrico-va",
+  "name": "Henrico County",
+  "county": "Henrico",
+  "type": "county",
+  "population": 342775,
+  "urls": [
+   "https://henrico.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Henrico_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chesapeake-independent-city-chesapeake-va",
+  "name": "City of Chesapeake",
+  "county": "Chesapeake",
+  "type": "independent city",
+  "population": 255332,
+  "urls": [
+   "https://www.cityofchesapeake.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chesapeake,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "arlington-county-arlington-va",
+  "name": "Arlington County",
+  "county": "Arlington",
+  "type": "county",
+  "population": 243931,
+  "urls": [
+   "https://www.arlingtonva.us/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Arlington_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "richmond-independent-city-richmond-va",
+  "name": "City of Richmond",
+  "county": "Richmond",
+  "type": "independent city",
+  "population": 237257,
+  "urls": [
+   "https://rva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Richmond,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "norfolk-independent-city-norfolk-va",
+  "name": "City of Norfolk",
+  "county": "Norfolk",
+  "type": "independent city",
+  "population": 231013,
+  "urls": [
+   "https://www.norfolk.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Norfolk,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "newport-news-independent-city-newport-news-va",
+  "name": "City of Newport News",
+  "county": "Newport News",
+  "type": "independent city",
+  "population": 183230,
+  "urls": [
+   "https://www.nnva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newport_News,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "stafford-county-stafford-va",
+  "name": "Stafford County",
+  "county": "Stafford",
+  "type": "county",
+  "population": 170803,
+  "urls": [
+   "https://staffordcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stafford_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "alexandria-independent-city-alexandria-va",
+  "name": "City of Alexandria",
+  "county": "Alexandria",
+  "type": "independent city",
+  "population": 160662,
+  "urls": [
+   "http://alexandriava.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Alexandria,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "spotsylvania-county-spotsylvania-va",
+  "name": "Spotsylvania County",
+  "county": "Spotsylvania",
+  "type": "county",
+  "population": 155388,
+  "urls": [
+   "https://www.spotsylvania.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Spotsylvania_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hampton-independent-city-hampton-va",
+  "name": "City of Hampton",
+  "county": "Hampton",
+  "type": "independent city",
+  "population": 137315,
+  "urls": [
+   "https://www.hampton.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hampton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "albemarle-county-albemarle-va",
+  "name": "Albemarle County",
+  "county": "Albemarle",
+  "type": "county",
+  "population": 118356,
+  "urls": [
+   "https://www.albemarle.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Albemarle_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hanover-county-hanover-va",
+  "name": "Hanover County",
+  "county": "Hanover",
+  "type": "county",
+  "population": 116423,
+  "urls": [
+   "https://www.hanovercounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hanover_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "suffolk-independent-city-suffolk-va",
+  "name": "City of Suffolk",
+  "county": "Suffolk",
+  "type": "independent city",
+  "population": 104699,
+  "urls": [
+   "http://www.suffolkva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Suffolk,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "frederick-county-frederick-va",
+  "name": "Frederick County",
+  "county": "Frederick",
+  "type": "county",
+  "population": 99955,
+  "urls": [
+   "https://www.fcva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Frederick_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "roanoke-independent-city-roanoke-va",
+  "name": "City of Roanoke",
+  "county": "Roanoke",
+  "type": "independent city",
+  "population": 99111,
+  "urls": [
+   "https://www.roanokeva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Roanoke,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "montgomery-county-montgomery-va",
+  "name": "Montgomery County",
+  "county": "Montgomery",
+  "type": "county",
+  "population": 98434,
+  "urls": [
+   "https://www.montva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Montgomery_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "roanoke-county-roanoke-va",
+  "name": "Roanoke County",
+  "county": "Roanoke",
+  "type": "county",
+  "population": 97150,
+  "urls": [
+   "https://www.roanokecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Roanoke_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "portsmouth-independent-city-portsmouth-va",
+  "name": "City of Portsmouth",
+  "county": "Portsmouth",
+  "type": "independent city",
+  "population": 96777,
+  "urls": [
+   "https://www.portsmouthva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Portsmouth,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "rockingham-county-rockingham-va",
+  "name": "Rockingham County",
+  "county": "Rockingham",
+  "type": "county",
+  "population": 89316,
+  "urls": [
+   "https://www.rockinghamcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rockingham_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "james-city-county-james-city-va",
+  "name": "James City County",
+  "county": "James City",
+  "type": "county",
+  "population": 83326,
+  "urls": [
+   "https://www.jamescitycountyva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/James_City_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bedford-county-bedford-va",
+  "name": "Bedford County",
+  "county": "Bedford",
+  "type": "county",
+  "population": 83059,
+  "urls": [
+   "https://www.bedfordcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bedford_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lynchburg-independent-city-lynchburg-va",
+  "name": "City of Lynchburg",
+  "county": "Lynchburg",
+  "type": "independent city",
+  "population": 81347,
+  "urls": [
+   "https://www.lynchburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lynchburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "augusta-county-augusta-va",
+  "name": "Augusta County",
+  "county": "Augusta",
+  "type": "county",
+  "population": 78940,
+  "urls": [
+   "https://www.co.augusta.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Augusta_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fauquier-county-fauquier-va",
+  "name": "Fauquier County",
+  "county": "Fauquier",
+  "type": "county",
+  "population": 76503,
+  "urls": [
+   "http://www.fauquiercounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fauquier_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "york-county-york-va",
+  "name": "York County",
+  "county": "York",
+  "type": "county",
+  "population": 71374,
+  "urls": [
+   "https://www.yorkcounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/York_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pittsylvania-county-pittsylvania-va",
+  "name": "Pittsylvania County",
+  "county": "Pittsylvania",
+  "type": "county",
+  "population": 59490,
+  "urls": [
+   "https://www.pittsylvaniacountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pittsylvania_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "culpeper-county-culpeper-va",
+  "name": "Culpeper County",
+  "county": "Culpeper",
+  "type": "county",
+  "population": 57666,
+  "urls": [
+   "http://www.culpepercounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Culpeper_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "campbell-county-campbell-va",
+  "name": "Campbell County",
+  "county": "Campbell",
+  "type": "county",
+  "population": 55629,
+  "urls": [
+   "https://www.co.campbell.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Campbell_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "franklin-county-franklin-va",
+  "name": "Franklin County",
+  "county": "Franklin",
+  "type": "county",
+  "population": 55526,
+  "urls": [
+   "https://www.franklincountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Franklin_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "washington-county-washington-va",
+  "name": "Washington County",
+  "county": "Washington",
+  "type": "county",
+  "population": 53898,
+  "urls": [
+   "https://washcova.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Washington_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harrisonburg-independent-city-harrisonburg-va",
+  "name": "City of Harrisonburg",
+  "county": "Harrisonburg",
+  "type": "independent city",
+  "population": 50839,
+  "urls": [
+   "https://www.harrisonburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harrisonburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "henry-county-henry-va",
+  "name": "Henry County",
+  "county": "Henry",
+  "type": "county",
+  "population": 49242,
+  "urls": [
+   "https://www.henrycountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Henry_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "leesburg-town-loudoun-va",
+  "name": "Leesburg Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 48250,
+  "urls": [
+   "https://www.leesburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Leesburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "shenandoah-county-shenandoah-va",
+  "name": "Shenandoah County",
+  "county": "Shenandoah",
+  "type": "county",
+  "population": 45839,
+  "urls": [
+   "https://www.shenandoahcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Shenandoah_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "blacksburg-town-montgomery-va",
+  "name": "Blacksburg Town",
+  "county": "Montgomery",
+  "type": "town",
+  "population": 44826,
+  "urls": [
+   "https://www.blacksburg.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Blacksburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charlottesville-independent-city-charlottesville-va",
+  "name": "City of Charlottesville",
+  "county": "Charlottesville",
+  "type": "independent city",
+  "population": 44388,
+  "urls": [
+   "https://www.charlottesville.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charlottesville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "manassas-independent-city-manassas-va",
+  "name": "City of Manassas",
+  "county": "Manassas",
+  "type": "independent city",
+  "population": 44332,
+  "urls": [
+   "https://www.manassasva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Manassas,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "prince-george-county-prince-george-va",
+  "name": "Prince George County",
+  "county": "Prince George",
+  "type": "county",
+  "population": 43936,
+  "urls": [
+   "https://www.princegeorgecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Prince_George_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "louisa-county-louisa-va",
+  "name": "Louisa County",
+  "county": "Louisa",
+  "type": "county",
+  "population": 42924,
+  "urls": [
+   "https://www.louisacounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Louisa_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "warren-county-warren-va",
+  "name": "Warren County",
+  "county": "Warren",
+  "type": "county",
+  "population": 42740,
+  "urls": [
+   "https://www.warrencountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Warren_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "danville-independent-city-danville-va",
+  "name": "City of Danville",
+  "county": "Danville",
+  "type": "independent city",
+  "population": 41647,
+  "urls": [
+   "https://www.danvilleva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Danville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "isle-of-wight-county-isle-of-wight-va",
+  "name": "Isle of Wight County",
+  "county": "Isle of Wight",
+  "type": "county",
+  "population": 41321,
+  "urls": [
+   "https://www.isleofwight.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Isle_of_Wight_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gloucester-county-gloucester-va",
+  "name": "Gloucester County",
+  "county": "Gloucester",
+  "type": "county",
+  "population": 40097,
+  "urls": [
+   "https://ghs.gc.k12.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gloucester_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "orange-county-orange-va",
+  "name": "Orange County",
+  "county": "Orange",
+  "type": "county",
+  "population": 40083,
+  "urls": [
+   "https://orangecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Orange_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tazewell-county-tazewell-va",
+  "name": "Tazewell County",
+  "county": "Tazewell",
+  "type": "county",
+  "population": 38635,
+  "urls": [
+   "http://tazewellcountyva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tazewell_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wise-county-wise-va",
+  "name": "Wise County",
+  "county": "Wise",
+  "type": "county",
+  "population": 34824,
+  "urls": [
+   "https://www.wisecounty.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wise_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "caroline-county-caroline-va",
+  "name": "Caroline County",
+  "county": "Caroline",
+  "type": "county",
+  "population": 34413,
+  "urls": [
+   "https://co.caroline.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Caroline_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "botetourt-county-botetourt-va",
+  "name": "Botetourt County",
+  "county": "Botetourt",
+  "type": "county",
+  "population": 34144,
+  "urls": [
+   "https://www.botetourtva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Botetourt_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "accomack-county-accomack-va",
+  "name": "Accomack County",
+  "county": "Accomack",
+  "type": "county",
+  "population": 33859,
+  "urls": [
+   "https://www.accomack.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Accomack_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "petersburg-independent-city-petersburg-va",
+  "name": "City of Petersburg",
+  "county": "Petersburg",
+  "type": "independent city",
+  "population": 33734,
+  "urls": [
+   "http://www.petersburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Petersburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "pulaski-county-pulaski-va",
+  "name": "Pulaski County",
+  "county": "Pulaski",
+  "type": "county",
+  "population": 33586,
+  "urls": [
+   "https://www.pulaskicounty.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pulaski_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "halifax-county-halifax-va",
+  "name": "Halifax County",
+  "county": "Halifax",
+  "type": "county",
+  "population": 33447,
+  "urls": [
+   "https://www.halifaxcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Halifax_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "powhatan-county-powhatan-va",
+  "name": "Powhatan County",
+  "county": "Powhatan",
+  "type": "county",
+  "population": 32591,
+  "urls": [
+   "https://www.powhatanva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Powhatan_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "amherst-county-amherst-va",
+  "name": "Amherst County",
+  "county": "Amherst",
+  "type": "county",
+  "population": 31962,
+  "urls": [
+   "https://www.amherstcountyva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Amherst_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mecklenburg-county-mecklenburg-va",
+  "name": "Mecklenburg County",
+  "county": "Mecklenburg",
+  "type": "county",
+  "population": 30747,
+  "urls": [
+   "https://mecklenburgva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mecklenburg_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fredericksburg-independent-city-fredericksburg-va",
+  "name": "City of Fredericksburg",
+  "county": "Fredericksburg",
+  "type": "independent city",
+  "population": 30393,
+  "urls": [
+   "https://www.fredericksburgva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fredericksburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "king-george-county-king-george-va",
+  "name": "King George County",
+  "county": "King George",
+  "type": "county",
+  "population": 29646,
+  "urls": [
+   "https://www.kinggeorgecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/King_George_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "carroll-county-carroll-va",
+  "name": "Carroll County",
+  "county": "Carroll",
+  "type": "county",
+  "population": 29299,
+  "urls": [
+   "https://carrollcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Carroll_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "goochland-county-goochland-va",
+  "name": "Goochland County",
+  "county": "Goochland",
+  "type": "county",
+  "population": 29187,
+  "urls": [
+   "https://www.goochlandva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Goochland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fluvanna-county-fluvanna-va",
+  "name": "Fluvanna County",
+  "county": "Fluvanna",
+  "type": "county",
+  "population": 28975,
+  "urls": [
+   "https://www.fluvanna.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fluvanna_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dinwiddie-county-dinwiddie-va",
+  "name": "Dinwiddie County",
+  "county": "Dinwiddie",
+  "type": "county",
+  "population": 28896,
+  "urls": [
+   "http://www.dinwiddieva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dinwiddie_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "smyth-county-smyth-va",
+  "name": "Smyth County",
+  "county": "Smyth",
+  "type": "county",
+  "population": 28882,
+  "urls": [
+   "https://www.smythcounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Smyth_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "winchester-independent-city-winchester-va",
+  "name": "City of Winchester",
+  "county": "Winchester",
+  "type": "independent city",
+  "population": 28272,
+  "urls": [
+   "https://www.winchesterva.gov/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Winchester,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "new-kent-county-new-kent-va",
+  "name": "New Kent County",
+  "county": "New Kent",
+  "type": "county",
+  "population": 28022,
+  "urls": [
+   "https://www.newkent-va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Kent_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wythe-county-wythe-va",
+  "name": "Wythe County",
+  "county": "Wythe",
+  "type": "county",
+  "population": 27983,
+  "urls": [
+   "https://www.wytheco.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wythe_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "staunton-independent-city-staunton-va",
+  "name": "City of Staunton",
+  "county": "Staunton",
+  "type": "independent city",
+  "population": 26801,
+  "urls": [
+   "https://www.ci.staunton.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Staunton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "fairfax-independent-city-fairfax-va",
+  "name": "City of Fairfax",
+  "county": "Fairfax",
+  "type": "independent city",
+  "population": 26772,
+  "urls": [
+   "https://www.fairfaxva.gov/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fairfax,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "salem-independent-city-salem-va",
+  "name": "City of Salem",
+  "county": "Salem",
+  "type": "independent city",
+  "population": 25816,
+  "urls": [
+   "https://www.salemva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Salem,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "russell-county-russell-va",
+  "name": "Russell County",
+  "county": "Russell",
+  "type": "county",
+  "population": 25332,
+  "urls": [
+   "https://www.russellcountyva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Russell_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "herndon-town-fairfax-va",
+  "name": "Herndon Town",
+  "county": "Fairfax",
+  "type": "town",
+  "population": 24655,
+  "urls": [
+   "https://www.herndon-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Herndon,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "waynesboro-independent-city-waynesboro-va",
+  "name": "City of Waynesboro",
+  "county": "Waynesboro",
+  "type": "independent city",
+  "population": 23951,
+  "urls": [
+   "https://www.waynesboro.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Waynesboro,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "page-county-page-va",
+  "name": "Page County",
+  "county": "Page",
+  "type": "county",
+  "population": 23762,
+  "urls": [
+   "http://www.pagecounty.virginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Page_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "christiansburg-town-montgomery-va",
+  "name": "Christiansburg Town",
+  "county": "Montgomery",
+  "type": "town",
+  "population": 23348,
+  "urls": [
+   "https://www.christiansburg.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Christiansburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hopewell-independent-city-hopewell-va",
+  "name": "City of Hopewell",
+  "county": "Hopewell",
+  "type": "independent city",
+  "population": 23261,
+  "urls": [
+   "https://www.hopewellva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hopewell,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "rockbridge-county-rockbridge-va",
+  "name": "Rockbridge County",
+  "county": "Rockbridge",
+  "type": "county",
+  "population": 22663,
+  "urls": [
+   "https://www.co.rockbridge.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rockbridge_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "prince-edward-county-prince-edward-va",
+  "name": "Prince Edward County",
+  "county": "Prince Edward",
+  "type": "county",
+  "population": 22391,
+  "urls": [
+   "https://www.co.prince-edward.va.us/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Prince_Edward_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "greene-county-greene-va",
+  "name": "Greene County",
+  "county": "Greene",
+  "type": "county",
+  "population": 21958,
+  "urls": [
+   "https://www.greenecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Greene_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lee-county-lee-va",
+  "name": "Lee County",
+  "county": "Lee",
+  "type": "county",
+  "population": 21642,
+  "urls": [
+   "https://www.leecova.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lee_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "scott-county-scott-va",
+  "name": "Scott County",
+  "county": "Scott",
+  "type": "county",
+  "population": 21200,
+  "urls": [
+   "https://www.scottcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Scott_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "culpeper-town-culpeper-va",
+  "name": "Culpeper Town",
+  "county": "Culpeper",
+  "type": "town",
+  "population": 20062,
+  "urls": [
+   "https://www.culpeperva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Culpeper,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "westmoreland-county-westmoreland-va",
+  "name": "Westmoreland County",
+  "county": "Westmoreland",
+  "type": "county",
+  "population": 19715,
+  "urls": [
+   "https://www.westmoreland-county.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Westmoreland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "king-william-county-king-william-va",
+  "name": "King William County",
+  "county": "King William",
+  "type": "county",
+  "population": 19617,
+  "urls": [
+   "https://www.kwc.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/King_William_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "colonial-heights-independent-city-colonial-heights-va",
+  "name": "City of Colonial Heights",
+  "county": "Colonial Heights",
+  "type": "independent city",
+  "population": 18738,
+  "urls": [
+   "http://www.colonialheightsva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Colonial_Heights,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "buchanan-county-buchanan-va",
+  "name": "Buchanan County",
+  "county": "Buchanan",
+  "type": "county",
+  "population": 18492,
+  "urls": [
+   "https://buchanancountyvirginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buchanan_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "southampton-county-southampton-va",
+  "name": "Southampton County",
+  "county": "Southampton",
+  "type": "county",
+  "population": 18110,
+  "urls": [
+   "https://www.southamptoncounty.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Southampton_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "patrick-county-patrick-va",
+  "name": "Patrick County",
+  "county": "Patrick",
+  "type": "county",
+  "population": 17424,
+  "urls": [
+   "https://www.co.patrick.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Patrick_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "radford-independent-city-radford-va",
+  "name": "City of Radford",
+  "county": "Radford",
+  "type": "independent city",
+  "population": 17243,
+  "urls": [
+   "https://www.radfordva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Radford,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "appomattox-county-appomattox-va",
+  "name": "Appomattox County",
+  "county": "Appomattox",
+  "type": "county",
+  "population": 17172,
+  "urls": [
+   "https://www.appomattoxcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Appomattox_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "buckingham-county-buckingham-va",
+  "name": "Buckingham County",
+  "county": "Buckingham",
+  "type": "county",
+  "population": 17137,
+  "urls": [
+   "https://www.buckinghamcountyva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buckingham_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "giles-county-giles-va",
+  "name": "Giles County",
+  "county": "Giles",
+  "type": "county",
+  "population": 16564,
+  "urls": [
+   "https://virginiasmtnplayground.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Giles_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "manassas-park-independent-city-manassas-park-va",
+  "name": "City of Manassas Park",
+  "county": "Manassas Park",
+  "type": "independent city",
+  "population": 16560,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Manassas_Park,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "vienna-town-fairfax-va",
+  "name": "Vienna Town",
+  "county": "Fairfax",
+  "type": "town",
+  "population": 16473,
+  "urls": [
+   "https://www.viennava.gov/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Vienna,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bristol-independent-city-bristol-va",
+  "name": "City of Bristol",
+  "county": "Bristol",
+  "type": "independent city",
+  "population": 16418,
+  "urls": [
+   "https://www.bristolva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bristol,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "williamsburg-independent-city-williamsburg-va",
+  "name": "City of Williamsburg",
+  "county": "Williamsburg",
+  "type": "independent city",
+  "population": 15861,
+  "urls": [
+   "https://williamsburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Williamsburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "nottoway-county-nottoway-va",
+  "name": "Nottoway County",
+  "county": "Nottoway",
+  "type": "county",
+  "population": 15796,
+  "urls": [
+   "https://www.nottoway.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nottoway_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "floyd-county-floyd-va",
+  "name": "Floyd County",
+  "county": "Floyd",
+  "type": "county",
+  "population": 15789,
+  "urls": [
+   "https://www.floydcova.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Floyd_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "brunswick-county-brunswick-va",
+  "name": "Brunswick County",
+  "county": "Brunswick",
+  "type": "county",
+  "population": 15727,
+  "urls": [
+   "https://www.brunswickco.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Brunswick_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clarke-county-clarke-va",
+  "name": "Clarke County",
+  "county": "Clarke",
+  "type": "county",
+  "population": 15609,
+  "urls": [
+   "https://www.clarkecounty.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clarke_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grayson-county-grayson-va",
+  "name": "Grayson County",
+  "county": "Grayson",
+  "type": "county",
+  "population": 15230,
+  "urls": [
+   "https://www.graysoncountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grayson_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "falls-church-independent-city-falls-church-va",
+  "name": "City of Falls Church",
+  "county": "Falls Church",
+  "type": "independent city",
+  "population": 15159,
+  "urls": [
+   "https://fallschurchva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Falls_Church,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "front-royal-town-warren-va",
+  "name": "Front Royal Town",
+  "county": "Warren",
+  "type": "town",
+  "population": 15011,
+  "urls": [
+   "https://www.frontroyalva.com/714/Portal---2022"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Front_Royal,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nelson-county-nelson-va",
+  "name": "Nelson County",
+  "county": "Nelson",
+  "type": "county",
+  "population": 14920,
+  "urls": [
+   "https://www.nelsoncounty-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nelson_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "alleghany-county-alleghany-va",
+  "name": "Alleghany County",
+  "county": "Alleghany",
+  "type": "county",
+  "population": 14546,
+  "urls": [
+   "https://visitalleghanyhighlands.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Alleghany_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "madison-county-madison-va",
+  "name": "Madison County",
+  "county": "Madison",
+  "type": "county",
+  "population": 14237,
+  "urls": [
+   "https://www.madisonco.virginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Madison_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "martinsville-independent-city-martinsville-va",
+  "name": "City of Martinsville",
+  "county": "Martinsville",
+  "type": "independent city",
+  "population": 13849,
+  "urls": [
+   "https://www.martinsville-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Martinsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "amelia-county-amelia-va",
+  "name": "Amelia County",
+  "county": "Amelia",
+  "type": "county",
+  "population": 13632,
+  "urls": [
+   "http://va-ameliacounty.civicplus.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Amelia_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "poquoson-independent-city-poquoson-va",
+  "name": "City of Poquoson",
+  "county": "Poquoson",
+  "type": "independent city",
+  "population": 13292,
+  "urls": [
+   "https://www.poquoson-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Poquoson,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "dickenson-county-dickenson-va",
+  "name": "Dickenson County",
+  "county": "Dickenson",
+  "type": "county",
+  "population": 13236,
+  "urls": [
+   "https://www.dickensonva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dickenson_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "northumberland-county-northumberland-va",
+  "name": "Northumberland County",
+  "county": "Northumberland",
+  "type": "county",
+  "population": 12557,
+  "urls": [
+   "https://www.co.northumberland.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Northumberland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lunenburg-county-lunenburg-va",
+  "name": "Lunenburg County",
+  "county": "Lunenburg",
+  "type": "county",
+  "population": 12058,
+  "urls": [
+   "https://www.lunenburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lunenburg_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "northampton-county-northampton-va",
+  "name": "Northampton County",
+  "county": "Northampton",
+  "type": "county",
+  "population": 11879,
+  "urls": [
+   "https://www.co.northampton.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Northampton_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charlotte-county-charlotte-va",
+  "name": "Charlotte County",
+  "county": "Charlotte",
+  "type": "county",
+  "population": 11401,
+  "urls": [
+   "https://www.charlottecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charlotte_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "greensville-county-greensville-va",
+  "name": "Greensville County",
+  "county": "Greensville",
+  "type": "county",
+  "population": 11181,
+  "urls": [
+   "https://www.greensvillecountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Greensville_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lancaster-county-lancaster-va",
+  "name": "Lancaster County",
+  "county": "Lancaster",
+  "type": "county",
+  "population": 10995,
+  "urls": [
+   "https://www.lancova.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lancaster_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "middlesex-county-middlesex-va",
+  "name": "Middlesex County",
+  "county": "Middlesex",
+  "type": "county",
+  "population": 10841,
+  "urls": [
+   "https://www.co.middlesex.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middlesex_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sussex-county-sussex-va",
+  "name": "Sussex County",
+  "county": "Sussex",
+  "type": "county",
+  "population": 10755,
+  "urls": [
+   "http://www.sussexcountyva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sussex_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "essex-county-essex-va",
+  "name": "Essex County",
+  "county": "Essex",
+  "type": "county",
+  "population": 10654,
+  "urls": [
+   "https://www.essexva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Essex_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cumberland-county-cumberland-va",
+  "name": "Cumberland County",
+  "county": "Cumberland",
+  "type": "county",
+  "population": 10352,
+  "urls": [
+   "https://www.cumberlandcounty.virginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cumberland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "warrenton-town-fauquier-va",
+  "name": "Warrenton Town",
+  "county": "Fauquier",
+  "type": "town",
+  "population": 10057,
+  "urls": [
+   "https://www.warrentonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Warrenton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "richmond-county-richmond-va",
+  "name": "Richmond County",
+  "county": "Richmond",
+  "type": "county",
+  "population": 9294,
+  "urls": [
+   "https://co.richmond.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Richmond_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pulaski-town-pulaski-va",
+  "name": "Pulaski Town",
+  "county": "Pulaski",
+  "type": "town",
+  "population": 8985,
+  "urls": [
+   "https://www.pulaskitown.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pulaski,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "purcellville-town-loudoun-va",
+  "name": "Purcellville Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 8929,
+  "urls": [
+   "https://www.purcellvilleva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Purcellville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "smithfield-town-isle-of-wight-va",
+  "name": "Smithfield Town",
+  "county": "Isle of Wight",
+  "type": "town",
+  "population": 8533,
+  "urls": [
+   "https://www.smithfieldva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Smithfield,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mathews-county-mathews-va",
+  "name": "Mathews County",
+  "county": "Mathews",
+  "type": "county",
+  "population": 8529,
+  "urls": [
+   "https://www.mathewscountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mathews_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "franklin-independent-city-franklin-va",
+  "name": "City of Franklin",
+  "county": "Franklin",
+  "type": "independent city",
+  "population": 8478,
+  "urls": [
+   "https://www.franklinva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Franklin,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "abingdon-town-washington-va",
+  "name": "Abingdon Town",
+  "county": "Washington",
+  "type": "town",
+  "population": 8376,
+  "urls": [
+   "https://www.abingdon-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Abingdon,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wytheville-town-wythe-va",
+  "name": "Wytheville Town",
+  "county": "Wythe",
+  "type": "town",
+  "population": 8265,
+  "urls": [
+   "https://www.wytheville.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wytheville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "vinton-town-roanoke-va",
+  "name": "Vinton Town",
+  "county": "Roanoke",
+  "type": "town",
+  "population": 8059,
+  "urls": [
+   "https://www.vintonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Vinton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "south-boston-town-halifax-va",
+  "name": "South Boston Town",
+  "county": "Halifax",
+  "type": "town",
+  "population": 7966,
+  "urls": [
+   "https://www.southboston.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/South_Boston,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "farmville-town-cumberland-va",
+  "name": "Farmville Town",
+  "county": "Cumberland",
+  "type": "town",
+  "population": 7846,
+  "urls": [
+   "http://www.farmvilleva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Farmville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lexington-independent-city-lexington-va",
+  "name": "City of Lexington",
+  "county": "Lexington",
+  "type": "independent city",
+  "population": 7769,
+  "urls": [
+   "https://www.lexingtonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lexington,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "ashland-town-hanover-va",
+  "name": "Ashland Town",
+  "county": "Hanover",
+  "type": "town",
+  "population": 7565,
+  "urls": [
+   "https://ashlandva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ashland,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rappahannock-county-rappahannock-va",
+  "name": "Rappahannock County",
+  "county": "Rappahannock",
+  "type": "county",
+  "population": 7439,
+  "urls": [
+   "http://rappahannockcountyva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rappahannock_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "strasburg-town-shenandoah-va",
+  "name": "Strasburg Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 7083,
+  "urls": [
+   "https://strasburgva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Strasburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "king-and-queen-county-king-and-queen-va",
+  "name": "King and Queen County",
+  "county": "King and Queen",
+  "type": "county",
+  "population": 6743,
+  "urls": [
+   "https://kingandqueenco.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/King_and_Queen_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "buena-vista-independent-city-buena-vista-va",
+  "name": "City of Buena Vista",
+  "county": "Buena Vista",
+  "type": "independent city",
+  "population": 6672,
+  "urls": [
+   "https://buenavistava.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buena_Vista,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "galax-independent-city-galax-va",
+  "name": "City of Galax",
+  "county": "Galax",
+  "type": "independent city",
+  "population": 6670,
+  "urls": [
+   "https://galaxva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Galax,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "bedford-town-bedford-va",
+  "name": "Bedford Town",
+  "county": "Bedford",
+  "type": "town",
+  "population": 6657,
+  "urls": [
+   "https://www.bedfordva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bedford,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charles-city-county-charles-city-va",
+  "name": "Charles City County",
+  "county": "Charles City",
+  "type": "county",
+  "population": 6623,
+  "urls": [
+   "https://www.charlescityva.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charles_City_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "surry-county-surry-va",
+  "name": "Surry County",
+  "county": "Surry",
+  "type": "county",
+  "population": 6603,
+  "urls": [
+   "https://www.surrycountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Surry_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bridgewater-town-rockingham-va",
+  "name": "Bridgewater Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 6596,
+  "urls": [
+   "http://bridgewater.town/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bridgewater,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bland-county-bland-va",
+  "name": "Bland County",
+  "county": "Bland",
+  "type": "county",
+  "population": 6151,
+  "urls": [
+   "https://www.blandcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "woodstock-town-shenandoah-va",
+  "name": "Woodstock Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 5807,
+  "urls": [
+   "https://woodstockva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Woodstock,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "marion-town-smyth-va",
+  "name": "Marion Town",
+  "county": "Smyth",
+  "type": "town",
+  "population": 5751,
+  "urls": [
+   "https://www.marionva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Marion,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "covington-independent-city-covington-va",
+  "name": "City of Covington",
+  "county": "Covington",
+  "type": "independent city",
+  "population": 5680,
+  "urls": [
+   "https://covington.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Covington,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "dumfries-town-prince-william-va",
+  "name": "Dumfries Town",
+  "county": "Prince William",
+  "type": "town",
+  "population": 5679,
+  "urls": [
+   "https://dumfriesva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dumfries,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "emporia-independent-city-emporia-va",
+  "name": "City of Emporia",
+  "county": "Emporia",
+  "type": "independent city",
+  "population": 5447,
+  "urls": [
+   "https://www.ci.emporia.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Emporia,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "richlands-town-tazewell-va",
+  "name": "Richlands Town",
+  "county": "Tazewell",
+  "type": "town",
+  "population": 5261,
+  "urls": [
+   "http://town.richlands.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Richlands,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "big-stone-gap-town-wise-va",
+  "name": "Big Stone Gap Town",
+  "county": "Wise",
+  "type": "town",
+  "population": 5254,
+  "urls": [
+   "https://www.bigstonegap.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Big_Stone_Gap,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bluefield-town-tazewell-va",
+  "name": "Bluefield Town",
+  "county": "Tazewell",
+  "type": "town",
+  "population": 5096,
+  "urls": [
+   "https://www.bluefieldva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bluefield,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rocky-mount-town-franklin-va",
+  "name": "Rocky Mount Town",
+  "county": "Franklin",
+  "type": "town",
+  "population": 4903,
+  "urls": [
+   "https://rockymountva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rocky_Mount,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "orange-town-orange-va",
+  "name": "Orange Town",
+  "county": "Orange",
+  "type": "town",
+  "population": 4880,
+  "urls": [
+   "https://www.townoforangeva.gov/31/Community"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Orange,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "luray-town-page-va",
+  "name": "Luray Town",
+  "county": "Page",
+  "type": "town",
+  "population": 4831,
+  "urls": [
+   "https://www.townofluray.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Luray,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "craig-county-craig-va",
+  "name": "Craig County",
+  "county": "Craig",
+  "type": "county",
+  "population": 4800,
+  "urls": [
+   "https://www.craigcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Craig_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "south-hill-town-mecklenburg-va",
+  "name": "South Hill Town",
+  "county": "Mecklenburg",
+  "type": "town",
+  "population": 4690,
+  "urls": [
+   "https://www.southhillva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/South_Hill,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "berryville-town-clarke-va",
+  "name": "Berryville Town",
+  "county": "Clarke",
+  "type": "town",
+  "population": 4574,
+  "urls": [
+   "https://www.berryvilleva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Berryville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tazewell-town-tazewell-va",
+  "name": "Tazewell Town",
+  "county": "Tazewell",
+  "type": "town",
+  "population": 4486,
+  "urls": [
+   "https://www.townoftazewell.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tazewell,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "broadway-town-rockingham-va",
+  "name": "Broadway Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 4170,
+  "urls": [
+   "https://broadwayva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Broadway,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bath-county-bath-va",
+  "name": "Bath County",
+  "county": "Bath",
+  "type": "county",
+  "population": 4076,
+  "urls": [
+   "https://www.bathcountyva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bath_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "colonial-beach-town-westmoreland-va",
+  "name": "Colonial Beach Town",
+  "county": "Westmoreland",
+  "type": "town",
+  "population": 3908,
+  "urls": [
+   "https://www.colonialbeachva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Colonial_Beach,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clifton-forge-town-alleghany-va",
+  "name": "Clifton Forge Town",
+  "county": "Alleghany",
+  "type": "town",
+  "population": 3555,
+  "urls": [
+   "https://www.cliftonforgeva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clifton_Forge,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "norton-independent-city-norton-va",
+  "name": "City of Norton",
+  "county": "Norton",
+  "type": "independent city",
+  "population": 3477,
+  "urls": [
+   "https://www.nortonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Norton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": true,
+  "staged": true
+ },
+ {
+  "key": "west-point-town-king-william-va",
+  "name": "West Point Town",
+  "county": "King William",
+  "type": "town",
+  "population": 3414,
+  "urls": [
+   "https://www.west-point.va.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/West_Point,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "altavista-town-campbell-va",
+  "name": "Altavista Town",
+  "county": "Campbell",
+  "type": "town",
+  "population": 3378,
+  "urls": [
+   "https://www.altavistava.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Altavista,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "blackstone-town-nottoway-va",
+  "name": "Blackstone Town",
+  "county": "Nottoway",
+  "type": "town",
+  "population": 3352,
+  "urls": [
+   "https://www.townofblackstoneva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Blackstone,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chincoteague-town-accomack-va",
+  "name": "Chincoteague Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 3344,
+  "urls": [
+   "https://www.chincoteague-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chincoteague,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lebanon-town-russell-va",
+  "name": "Lebanon Town",
+  "county": "Russell",
+  "type": "town",
+  "population": 3159,
+  "urls": [
+   "https://lebanonva.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lebanon,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wise-town-wise-va",
+  "name": "Wise Town",
+  "county": "Wise",
+  "type": "town",
+  "population": 2971,
+  "urls": [
+   "https://www.townofwise.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wise,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "timberville-town-rockingham-va",
+  "name": "Timberville Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 2963,
+  "urls": [
+   "https://www.townoftimberville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Timberville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "elkton-town-rockingham-va",
+  "name": "Elkton Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 2941,
+  "urls": [
+   "https://elktonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elkton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pearisburg-town-giles-va",
+  "name": "Pearisburg Town",
+  "county": "Giles",
+  "type": "town",
+  "population": 2909,
+  "urls": [
+   "https://www.pearisburg.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pearisburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grottoes-town-augusta-va",
+  "name": "Grottoes Town",
+  "county": "Augusta",
+  "type": "town",
+  "population": 2899,
+  "urls": [
+   "https://townofgrottoes.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grottoes,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hillsville-town-carroll-va",
+  "name": "Hillsville Town",
+  "county": "Carroll",
+  "type": "town",
+  "population": 2884,
+  "urls": [
+   "https://www.townofhillsville.com"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hillsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "windsor-town-isle-of-wight-va",
+  "name": "Windsor Town",
+  "county": "Isle of Wight",
+  "type": "town",
+  "population": 2746,
+  "urls": [
+   "https://www.windsor-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Windsor,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lovettsville-town-loudoun-va",
+  "name": "Lovettsville Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 2694,
+  "urls": [
+   "https://www.lovettsvilleva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lovettsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dublin-town-pulaski-va",
+  "name": "Dublin Town",
+  "county": "Pulaski",
+  "type": "town",
+  "population": 2682,
+  "urls": [
+   "https://www.dublintown.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dublin,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "shenandoah-town-page-va",
+  "name": "Shenandoah Town",
+  "county": "Page",
+  "type": "town",
+  "population": 2486,
+  "urls": [
+   "https://www.townofshenandoah.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Shenandoah,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "highland-county-highland-va",
+  "name": "Highland County",
+  "county": "Highland",
+  "type": "county",
+  "population": 2318,
+  "urls": [
+   "https://www.highlandcova.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Highland_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "crewe-town-nottoway-va",
+  "name": "Crewe Town",
+  "county": "Nottoway",
+  "type": "town",
+  "population": 2262,
+  "urls": [
+   "https://www.townofcrewe.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Crewe,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tappahannock-town-essex-va",
+  "name": "Tappahannock Town",
+  "county": "Essex",
+  "type": "town",
+  "population": 2193,
+  "urls": [
+   "https://www.tappahannock-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tappahannock,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-market-town-shenandoah-va",
+  "name": "New Market Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 2155,
+  "urls": [
+   "https://www.newmarketvirginia.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Market,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "amherst-town-amherst-va",
+  "name": "Amherst Town",
+  "county": "Amherst",
+  "type": "town",
+  "population": 2110,
+  "urls": [
+   "https://amherstva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Amherst,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "narrows-town-giles-va",
+  "name": "Narrows Town",
+  "county": "Giles",
+  "type": "town",
+  "population": 2093,
+  "urls": [
+   "https://townofnarrows.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Narrows,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chase-city-town-mecklenburg-va",
+  "name": "Chase City Town",
+  "county": "Mecklenburg",
+  "type": "town",
+  "population": 2053,
+  "urls": [
+   "http://www.chasecity.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chase_City,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gate-city-town-scott-va",
+  "name": "Gate City Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 2043,
+  "urls": [
+   "https://mygatecity.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gate_City,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stephens-city-town-frederick-va",
+  "name": "Stephens City Town",
+  "county": "Frederick",
+  "type": "town",
+  "population": 2016,
+  "urls": [
+   "https://www.stephenscity.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stephens_City,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "louisa-town-louisa-va",
+  "name": "Louisa Town",
+  "county": "Louisa",
+  "type": "town",
+  "population": 1987,
+  "urls": [
+   "https://louisava.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Louisa,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mount-jackson-town-shenandoah-va",
+  "name": "Mount Jackson Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 1961,
+  "urls": [
+   "https://mountjackson.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mount_Jackson,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "waverly-town-sussex-va",
+  "name": "Waverly Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 1955,
+  "urls": [
+   "https://waverlyva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Waverly,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "appomattox-town-appomattox-va",
+  "name": "Appomattox Town",
+  "county": "Appomattox",
+  "type": "town",
+  "population": 1919,
+  "urls": [
+   "https://www.townofappomattox.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Appomattox,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "saltville-town-smyth-va",
+  "name": "Saltville Town",
+  "county": "Smyth",
+  "type": "town",
+  "population": 1824,
+  "urls": [
+   "https://saltville.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Saltville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "victoria-town-lunenburg-va",
+  "name": "Victoria Town",
+  "county": "Lunenburg",
+  "type": "town",
+  "population": 1734,
+  "urls": [
+   "https://www.victoriava.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Victoria,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stanley-town-page-va",
+  "name": "Stanley Town",
+  "county": "Page",
+  "type": "town",
+  "population": 1703,
+  "urls": [
+   "https://www.townofstanley.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stanley,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dayton-town-rockingham-va",
+  "name": "Dayton Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 1688,
+  "urls": [
+   "https://www.daytonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dayton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chilhowie-town-smyth-va",
+  "name": "Chilhowie Town",
+  "county": "Smyth",
+  "type": "town",
+  "population": 1654,
+  "urls": [
+   "https://chilhowie.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chilhowie,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "warsaw-town-richmond-va",
+  "name": "Warsaw Town",
+  "county": "Richmond",
+  "type": "town",
+  "population": 1637,
+  "urls": [
+   "https://www.townofwarsaw.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Warsaw,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pennington-gap-town-lee-va",
+  "name": "Pennington Gap Town",
+  "county": "Lee",
+  "type": "town",
+  "population": 1624,
+  "urls": [
+   "https://www.townofpenningtonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pennington_Gap,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "coeburn-town-wise-va",
+  "name": "Coeburn Town",
+  "county": "Wise",
+  "type": "town",
+  "population": 1598,
+  "urls": [
+   "https://www.coeburnva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Coeburn,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rural-retreat-town-wythe-va",
+  "name": "Rural Retreat Town",
+  "county": "Wythe",
+  "type": "town",
+  "population": 1546,
+  "urls": [
+   "https://www.townofruralretreat.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rural_Retreat,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "haymarket-town-prince-william-va",
+  "name": "Haymarket Town",
+  "county": "Prince William",
+  "type": "town",
+  "population": 1545,
+  "urls": [
+   "https://www.townofhaymarket.org"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Haymarket,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "exmore-town-northampton-va",
+  "name": "Exmore Town",
+  "county": "Northampton",
+  "type": "town",
+  "population": 1473,
+  "urls": [
+   "https://www.exmore.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Exmore,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kilmarnock-town-lancaster-va",
+  "name": "Kilmarnock Town",
+  "county": "Lancaster",
+  "type": "town",
+  "population": 1445,
+  "urls": [
+   "https://www.kilmarnockva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kilmarnock,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "appalachia-town-wise-va",
+  "name": "Appalachia Town",
+  "county": "Wise",
+  "type": "town",
+  "population": 1432,
+  "urls": [
+   "https://www.townofappalachiava.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Appalachia,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stuart-town-patrick-va",
+  "name": "Stuart Town",
+  "county": "Patrick",
+  "type": "town",
+  "population": 1431,
+  "urls": [
+   "https://stuartva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stuart,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gordonsville-town-orange-va",
+  "name": "Gordonsville Town",
+  "county": "Orange",
+  "type": "town",
+  "population": 1402,
+  "urls": [
+   "https://www.townofgordonsville.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gordonsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clintwood-town-dickenson-va",
+  "name": "Clintwood Town",
+  "county": "Dickenson",
+  "type": "town",
+  "population": 1377,
+  "urls": [
+   "https://townofclintwood.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clintwood,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "glade-spring-town-washington-va",
+  "name": "Glade Spring Town",
+  "county": "Washington",
+  "type": "town",
+  "population": 1367,
+  "urls": [
+   "https://gladespringva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Glade_Spring,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "middletown-town-frederick-va",
+  "name": "Middletown Town",
+  "county": "Frederick",
+  "type": "town",
+  "population": 1355,
+  "urls": [
+   "https://www.middletownva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middletown,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "gretna-town-pittsylvania-va",
+  "name": "Gretna Town",
+  "county": "Pittsylvania",
+  "type": "town",
+  "population": 1310,
+  "urls": [
+   "http://www.townofgretna.org"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Gretna,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clarksville-town-mecklenburg-va",
+  "name": "Clarksville Town",
+  "county": "Mecklenburg",
+  "type": "town",
+  "population": 1300,
+  "urls": [
+   "https://clarksvilleva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clarksville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "courtland-town-southampton-va",
+  "name": "Courtland Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 1295,
+  "urls": [
+   "https://www.southamptoncounty.org/i_want_to/town_of_courtland_information.php"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Courtland,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hurt-town-pittsylvania-va",
+  "name": "Hurt Town",
+  "county": "Pittsylvania",
+  "type": "town",
+  "population": 1267,
+  "urls": [
+   "https://www.townofhurtva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hurt,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "weber-city-town-scott-va",
+  "name": "Weber City Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 1250,
+  "urls": [
+   "https://webercityva.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Weber_City,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "chatham-town-pittsylvania-va",
+  "name": "Chatham Town",
+  "county": "Pittsylvania",
+  "type": "town",
+  "population": 1232,
+  "urls": [
+   "https://www.chatham-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Chatham,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "honaker-town-russell-va",
+  "name": "Honaker Town",
+  "county": "Russell",
+  "type": "town",
+  "population": 1217,
+  "urls": [
+   "https://web.archive.org/web/20080617134055/http://www.honakerva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Honaker,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "buchanan-town-botetourt-va",
+  "name": "Buchanan Town",
+  "county": "Botetourt",
+  "type": "town",
+  "population": 1196,
+  "urls": [
+   "https://www.buchanan-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Buchanan,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cape-charles-town-northampton-va",
+  "name": "Cape Charles Town",
+  "county": "Northampton",
+  "type": "town",
+  "population": 1178,
+  "urls": [
+   "https://www.capecharles.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cape_Charles,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "edinburg-town-shenandoah-va",
+  "name": "Edinburg Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 1178,
+  "urls": [
+   "https://townofedinburg.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Edinburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "onancock-town-accomack-va",
+  "name": "Onancock Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 1169,
+  "urls": [
+   "https://onancock.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Onancock,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bowling-green-town-caroline-va",
+  "name": "Bowling Green Town",
+  "county": "Caroline",
+  "type": "town",
+  "population": 1168,
+  "urls": [
+   "https://www.townofbowlinggreenva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bowling_Green,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pembroke-town-giles-va",
+  "name": "Pembroke Town",
+  "county": "Giles",
+  "type": "town",
+  "population": 1152,
+  "urls": [
+   "http://pembrokeva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pembroke,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "halifax-town-halifax-va",
+  "name": "Halifax Town",
+  "county": "Halifax",
+  "type": "town",
+  "population": 1118,
+  "urls": [
+   "https://townofhalifax.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Halifax,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kenbridge-town-lunenburg-va",
+  "name": "Kenbridge Town",
+  "county": "Lunenburg",
+  "type": "town",
+  "population": 1112,
+  "urls": [
+   "https://kenbridgeva.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kenbridge,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "brookneal-town-campbell-va",
+  "name": "Brookneal Town",
+  "county": "Campbell",
+  "type": "town",
+  "population": 1090,
+  "urls": [
+   "https://townofbrookneal.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Brookneal,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cedar-bluff-town-tazewell-va",
+  "name": "Cedar Bluff Town",
+  "county": "Tazewell",
+  "type": "town",
+  "population": 1069,
+  "urls": [
+   "https://www.townofcedarbluff.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cedar_Bluff,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "glasgow-town-rockbridge-va",
+  "name": "Glasgow Town",
+  "county": "Rockbridge",
+  "type": "town",
+  "population": 1052,
+  "urls": [
+   "https://glasgowva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Glasgow,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "occoquan-town-prince-william-va",
+  "name": "Occoquan Town",
+  "county": "Prince William",
+  "type": "town",
+  "population": 1035,
+  "urls": [
+   "https://occoquanva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Occoquan,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lawrenceville-town-brunswick-va",
+  "name": "Lawrenceville Town",
+  "county": "Brunswick",
+  "type": "town",
+  "population": 1014,
+  "urls": [
+   "https://lawrencevilleweb.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lawrenceville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "independence-town-grayson-va",
+  "name": "Independence Town",
+  "county": "Grayson",
+  "type": "town",
+  "population": 1011,
+  "urls": [
+   "https://www.independenceva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Independence,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "craigsville-town-augusta-va",
+  "name": "Craigsville Town",
+  "county": "Augusta",
+  "type": "town",
+  "population": 899,
+  "urls": [
+   "https://www.craigsville.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Craigsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pound-town-wise-va",
+  "name": "Pound Town",
+  "county": "Wise",
+  "type": "town",
+  "population": 877,
+  "urls": [
+   "https://poundva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pound,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "grundy-town-buchanan-va",
+  "name": "Grundy Town",
+  "county": "Buchanan",
+  "type": "town",
+  "population": 875,
+  "urls": [
+   "https://www.townofgrundy.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Grundy,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "jonesville-town-lee-va",
+  "name": "Jonesville Town",
+  "county": "Lee",
+  "type": "town",
+  "population": 872,
+  "urls": [
+   "https://www.jonesvillevirginia.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Jonesville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "st-paul-town-russell-va",
+  "name": "St. Paul Town",
+  "county": "Russell",
+  "type": "town",
+  "population": 866,
+  "urls": [
+   "https://www.stpaulva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/St._Paul,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "parksley-town-accomack-va",
+  "name": "Parksley Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 816,
+  "urls": [
+   "https://www.parksley.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Parksley,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "keysville-town-charlotte-va",
+  "name": "Keysville Town",
+  "county": "Charlotte",
+  "type": "town",
+  "population": 807,
+  "urls": [
+   "https://townofkeysvilleva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Keysville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "damascus-town-washington-va",
+  "name": "Damascus Town",
+  "county": "Washington",
+  "type": "town",
+  "population": 788,
+  "urls": [
+   "https://www.damascus.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Damascus,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wakefield-town-sussex-va",
+  "name": "Wakefield Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 759,
+  "urls": [
+   "https://wakefieldva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wakefield,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fincastle-town-botetourt-va",
+  "name": "Fincastle Town",
+  "county": "Botetourt",
+  "type": "town",
+  "population": 755,
+  "urls": [
+   "https://www.townoffincastle.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fincastle,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ridgeway-town-henry-va",
+  "name": "Ridgeway Town",
+  "county": "Henry",
+  "type": "town",
+  "population": 752,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ridgeway,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "boyce-town-clarke-va",
+  "name": "Boyce Town",
+  "county": "Clarke",
+  "type": "town",
+  "population": 749,
+  "urls": [
+   "http://boyceva.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Boyce,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rich-creek-town-giles-va",
+  "name": "Rich Creek Town",
+  "county": "Giles",
+  "type": "town",
+  "population": 749,
+  "urls": [
+   "http://www.richcreek.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rich_Creek,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "round-hill-town-loudoun-va",
+  "name": "Round Hill Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 693,
+  "urls": [
+   "https://www.roundhillva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Round_Hill,_Loudoun_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "middleburg-town-loudoun-va",
+  "name": "Middleburg Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 669,
+  "urls": [
+   "https://www.middleburgva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middleburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "remington-town-fauquier-va",
+  "name": "Remington Town",
+  "county": "Fauquier",
+  "type": "town",
+  "population": 667,
+  "urls": [
+   "https://www.remington-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Remington,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "jarratt-town-greensville-va",
+  "name": "Jarratt Town",
+  "county": "Greensville",
+  "type": "town",
+  "population": 652,
+  "urls": [
+   "https://jarrattva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Jarratt,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hamilton-town-loudoun-va",
+  "name": "Hamilton Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 619,
+  "urls": [
+   "https://hamiltonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hamilton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "la-crosse-town-mecklenburg-va",
+  "name": "La Crosse Town",
+  "county": "Mecklenburg",
+  "type": "town",
+  "population": 614,
+  "urls": [
+   "https://web.archive.org/web/20010518054943/http://www.lacrosseva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/La_Crosse,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "quantico-town-prince-william-va",
+  "name": "Quantico Town",
+  "county": "Prince William",
+  "type": "town",
+  "population": 578,
+  "urls": [
+   "https://www.townofquantico.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Quantico,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "belle-haven-town-accomack-va",
+  "name": "Belle Haven Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 543,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Belle_Haven,_Accomack_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "drakes-branch-town-charlotte-va",
+  "name": "Drakes Branch Town",
+  "county": "Charlotte",
+  "type": "town",
+  "population": 533,
+  "urls": [
+   "https://drakesbranch.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Drakes_Branch,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nassawadox-town-northampton-va",
+  "name": "Nassawadox Town",
+  "county": "Northampton",
+  "type": "town",
+  "population": 533,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nassawadox,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "onley-town-accomack-va",
+  "name": "Onley Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 532,
+  "urls": [
+   "https://townofonley.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Onley,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "scottsville-town-albemarle-va",
+  "name": "Scottsville Town",
+  "county": "Albemarle",
+  "type": "town",
+  "population": 524,
+  "urls": [
+   "https://www.scottsvilleva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Scottsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "accomac-town-accomack-va",
+  "name": "Accomac Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 519,
+  "urls": [
+   "https://www.accomac.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Accomac,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "boykins-town-southampton-va",
+  "name": "Boykins Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 516,
+  "urls": [
+   "https://townofboykinsva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Boykins,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "charlotte-court-house-town-charlotte-va",
+  "name": "Charlotte Court House Town",
+  "county": "Charlotte",
+  "type": "town",
+  "population": 505,
+  "urls": [
+   "https://www.towncch.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Charlotte_Court_House,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "urbanna-town-middlesex-va",
+  "name": "Urbanna Town",
+  "county": "Middlesex",
+  "type": "town",
+  "population": 492,
+  "urls": [
+   "https://www.urbannava.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Urbanna,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cheriton-town-northampton-va",
+  "name": "Cheriton Town",
+  "county": "Northampton",
+  "type": "town",
+  "population": 486,
+  "urls": [
+   "https://townofcheriton.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cheriton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "haysi-town-dickenson-va",
+  "name": "Haysi Town",
+  "county": "Dickenson",
+  "type": "town",
+  "population": 484,
+  "urls": [
+   "https://www.haysivirginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Haysi,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "irvington-town-lancaster-va",
+  "name": "Irvington Town",
+  "county": "Lancaster",
+  "type": "town",
+  "population": 474,
+  "urls": [
+   "https://irvingtonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Irvington,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mineral-town-louisa-va",
+  "name": "Mineral Town",
+  "county": "Louisa",
+  "type": "town",
+  "population": 470,
+  "urls": [
+   "https://www.townofmineral.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mineral,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "troutville-town-botetourt-va",
+  "name": "Troutville Town",
+  "county": "Botetourt",
+  "type": "town",
+  "population": 458,
+  "urls": [
+   "https://townoftroutville-va.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Troutville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mckenney-town-dinwiddie-va",
+  "name": "McKenney Town",
+  "county": "Dinwiddie",
+  "type": "town",
+  "population": 457,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/McKenney,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fries-town-grayson-va",
+  "name": "Fries Town",
+  "county": "Grayson",
+  "type": "town",
+  "population": 450,
+  "urls": [
+   "https://friesva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fries,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "floyd-town-floyd-va",
+  "name": "Floyd Town",
+  "county": "Floyd",
+  "type": "town",
+  "population": 448,
+  "urls": [
+   "https://www.floydcova.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Floyd,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "mount-crawford-town-rockingham-va",
+  "name": "Mount Crawford Town",
+  "county": "Rockingham",
+  "type": "town",
+  "population": 439,
+  "urls": [
+   "https://mountcrawford.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Mount_Crawford,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dillwyn-town-buckingham-va",
+  "name": "Dillwyn Town",
+  "county": "Buckingham",
+  "type": "town",
+  "population": 436,
+  "urls": [
+   "https://dillwynva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dillwyn,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "tangier-town-accomack-va",
+  "name": "Tangier Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 436,
+  "urls": [
+   "https://tangiervirginia.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Tangier,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "burkeville-town-nottoway-va",
+  "name": "Burkeville Town",
+  "county": "Nottoway",
+  "type": "town",
+  "population": 417,
+  "urls": [
+   "https://www.townofburkeville.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Burkeville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "melfa-town-accomack-va",
+  "name": "Melfa Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 396,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Melfa,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bloxom-town-accomack-va",
+  "name": "Bloxom Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 387,
+  "urls": [
+   "https://www.bloxom.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bloxom,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "white-stone-town-lancaster-va",
+  "name": "White Stone Town",
+  "county": "Lancaster",
+  "type": "town",
+  "population": 380,
+  "urls": [
+   "https://townofwhitestone.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/White_Stone,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "nickelsville-town-scott-va",
+  "name": "Nickelsville Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 378,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Nickelsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stanardsville-town-greene-va",
+  "name": "Stanardsville Town",
+  "county": "Greene",
+  "type": "town",
+  "population": 349,
+  "urls": [
+   "https://www.stanardsville.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stanardsville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "goshen-town-rockbridge-va",
+  "name": "Goshen Town",
+  "county": "Rockbridge",
+  "type": "town",
+  "population": 338,
+  "urls": [
+   "https://goshenvirginia.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Goshen,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "montross-town-westmoreland-va",
+  "name": "Montross Town",
+  "county": "Westmoreland",
+  "type": "town",
+  "population": 333,
+  "urls": [
+   "https://townofmontross.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Montross,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "iron-gate-town-alleghany-va",
+  "name": "Iron Gate Town",
+  "county": "Alleghany",
+  "type": "town",
+  "population": 324,
+  "urls": [
+   "https://irongateva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Iron_Gate,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ivor-town-southampton-va",
+  "name": "Ivor Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 312,
+  "urls": [
+   "http://www.townofivor.com/home.html"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ivor,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "claremont-town-surry-va",
+  "name": "Claremont Town",
+  "county": "Surry",
+  "type": "town",
+  "population": 305,
+  "urls": [
+   "https://claremontva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Claremont,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "alberta-town-brunswick-va",
+  "name": "Alberta Town",
+  "county": "Brunswick",
+  "type": "town",
+  "population": 302,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Alberta,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "boydton-town-mecklenburg-va",
+  "name": "Boydton Town",
+  "county": "Mecklenburg",
+  "type": "town",
+  "population": 302,
+  "urls": [
+   "https://www.boydton.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Boydton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "eastville-town-northampton-va",
+  "name": "Eastville Town",
+  "county": "Northampton",
+  "type": "town",
+  "population": 300,
+  "urls": [
+   "https://www.townofeastville.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Eastville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "newsoms-town-southampton-va",
+  "name": "Newsoms Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 286,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newsoms,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "brodnax-town-brunswick-va",
+  "name": "Brodnax Town",
+  "county": "Brunswick",
+  "type": "town",
+  "population": 283,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Brodnax,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "toms-brook-town-shenandoah-va",
+  "name": "Toms Brook Town",
+  "county": "Shenandoah",
+  "type": "town",
+  "population": 276,
+  "urls": [
+   "https://tomsbrookva.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Toms_Brook,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "painter-town-accomack-va",
+  "name": "Painter Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 272,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Painter,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pocahontas-town-tazewell-va",
+  "name": "Pocahontas Town",
+  "county": "Tazewell",
+  "type": "town",
+  "population": 268,
+  "urls": [
+   "http://pocahontasva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pocahontas,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "boones-mill-town-franklin-va",
+  "name": "Boones Mill Town",
+  "county": "Franklin",
+  "type": "town",
+  "population": 259,
+  "urls": [
+   "https://www.townofboonesmill.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Boones_Mill,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dungannon-town-scott-va",
+  "name": "Dungannon Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 257,
+  "urls": [
+   "http://www.townofdungannon.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dungannon,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wachapreague-town-accomack-va",
+  "name": "Wachapreague Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 257,
+  "urls": [
+   "https://www.wachapreague.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wachapreague,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dendron-town-surry-va",
+  "name": "Dendron Town",
+  "county": "Surry",
+  "type": "town",
+  "population": 251,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dendron,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "the-plains-town-fauquier-va",
+  "name": "The Plains Town",
+  "county": "Fauquier",
+  "type": "town",
+  "population": 245,
+  "urls": [
+   "https://www.townoftheplainsvirginia.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/The_Plains,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clinchco-town-dickenson-va",
+  "name": "Clinchco Town",
+  "county": "Dickenson",
+  "type": "town",
+  "population": 244,
+  "urls": [
+   "https://clinchcova.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clinchco,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clifton-town-fairfax-va",
+  "name": "Clifton Town",
+  "county": "Fairfax",
+  "type": "town",
+  "population": 243,
+  "urls": [
+   "https://cliftonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clifton,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "phenix-town-charlotte-va",
+  "name": "Phenix Town",
+  "county": "Charlotte",
+  "type": "town",
+  "population": 232,
+  "urls": [
+   "https://phenixva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Phenix,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "stony-creek-town-sussex-va",
+  "name": "Stony Creek Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 209,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Stony_Creek,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "surry-town-surry-va",
+  "name": "Surry Town",
+  "county": "Surry",
+  "type": "town",
+  "population": 208,
+  "urls": [
+   "https://surryva.town/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Surry,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "madison-town-madison-va",
+  "name": "Madison Town",
+  "county": "Madison",
+  "type": "town",
+  "population": 205,
+  "urls": [
+   "https://www.townofmadisonva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Madison,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hallwood-town-accomack-va",
+  "name": "Hallwood Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 202,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hallwood,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "port-royal-town-caroline-va",
+  "name": "Port Royal Town",
+  "county": "Caroline",
+  "type": "town",
+  "population": 196,
+  "urls": [
+   "https://www.portroyalva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Port_Royal,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "saxis-town-accomack-va",
+  "name": "Saxis Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 172,
+  "urls": [
+   "https://saxis.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Saxis,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "monterey-town-highland-va",
+  "name": "Monterey Town",
+  "county": "Highland",
+  "type": "town",
+  "population": 165,
+  "urls": [
+   "https://www.townofmonterey.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Monterey,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "troutdale-town-grayson-va",
+  "name": "Troutdale Town",
+  "county": "Grayson",
+  "type": "town",
+  "population": 145,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Troutdale,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "keller-town-accomack-va",
+  "name": "Keller Town",
+  "county": "Accomack",
+  "type": "town",
+  "population": 144,
+  "urls": [
+   "https://www.kellerva.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Keller,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "capron-town-southampton-va",
+  "name": "Capron Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 141,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Capron,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "pamplin-city-town-appomattox-va",
+  "name": "Pamplin City Town",
+  "county": "Appomattox",
+  "type": "town",
+  "population": 138,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Pamplin_City,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cleveland-town-russell-va",
+  "name": "Cleveland Town",
+  "county": "Russell",
+  "type": "town",
+  "population": 136,
+  "urls": [
+   "https://www.clevelandva.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cleveland,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "scottsburg-town-halifax-va",
+  "name": "Scottsburg Town",
+  "county": "Halifax",
+  "type": "town",
+  "population": 127,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Scottsburg,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "virgilina-town-halifax-va",
+  "name": "Virgilina Town",
+  "county": "Halifax",
+  "type": "town",
+  "population": 126,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Virgilina,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-castle-town-craig-va",
+  "name": "New Castle Town",
+  "county": "Craig",
+  "type": "town",
+  "population": 125,
+  "urls": [
+   "https://www.craigcountyva.gov/167/Town-of-New-Castle"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Castle,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "branchville-town-southampton-va",
+  "name": "Branchville Town",
+  "county": "Southampton",
+  "type": "town",
+  "population": 118,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Branchville,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hillsboro-town-loudoun-va",
+  "name": "Hillsboro Town",
+  "county": "Loudoun",
+  "type": "town",
+  "population": 114,
+  "urls": [
+   "https://www.hillsborova.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hillsboro,_Loudoun_County,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "washington-town-rappahannock-va",
+  "name": "Washington Town",
+  "county": "Rappahannock",
+  "type": "town",
+  "population": 86,
+  "urls": [
+   "https://washingtonva.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Washington,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "duffield-town-scott-va",
+  "name": "Duffield Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 73,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Duffield,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clinchport-town-scott-va",
+  "name": "Clinchport Town",
+  "county": "Scott",
+  "type": "town",
+  "population": 64,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clinchport,_Virginia",
+  "state": "VA",
+  "state_name": "Virginia",
+  "independent": false,
+  "staged": true
+ }
+]
