@@ -51,6 +51,9 @@ def search_hit(hay, q):
     return q in hay
 
 
+PLAN_IDS = set()   # projects with plan sheets matched to them (plan_links); filled in load()
+
+
 def matches(r, f):
     rg = f.get("range", "all")
     if rg not in (None, "", "all") and (not r["last_seen"] or r["last_seen"] < TODAY - timedelta(days=int(rg))): return False
@@ -58,6 +61,7 @@ def matches(r, f):
     if f.get("hide_minor", True) and r["category"] in ("residential minor", "property maintenance"): return False
     if f.get("township", "all") != "all" and r["municipality"] != f["township"]: return False
     if f.get("dep_only") and "PA DEP" not in (r["boards"] or []): return False
+    if f.get("plans_only") and str(r["id"]) not in PLAN_IDS: return False
     st = f.get("status", "all")
     if st == "dead":
         if r["status"] not in DEAD: return False
@@ -92,6 +96,10 @@ def load(conn):
     found = dict(conn.execute("select id, found_at from project_found").fetchall())
     for r in rows:
         r["found_at"] = found.get(r["id"])
+    try:
+        PLAN_IDS.update(str(x) for (x,) in conn.execute("select distinct project_id from plan_links").fetchall())
+    except Exception:
+        conn.rollback()
     return rows
 
 
