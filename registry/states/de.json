@@ -1,0 +1,896 @@
+[
+ {
+  "key": "new-castle-county-new-castle-de",
+  "name": "New Castle County",
+  "county": "New Castle",
+  "type": "county",
+  "population": 588026,
+  "urls": [
+   "https://www.newcastlede.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Castle_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "sussex-county-sussex-de",
+  "name": "Sussex County",
+  "county": "Sussex",
+  "type": "county",
+  "population": 277140,
+  "urls": [
+   "https://sussexcountyde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sussex_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kent-county-kent-de",
+  "name": "Kent County",
+  "county": "Kent",
+  "type": "county",
+  "population": 194786,
+  "urls": [
+   "https://www.kentcountyde.gov/Home"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kent_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wilmington-city-new-castle-de",
+  "name": "City of Wilmington",
+  "county": "New Castle",
+  "type": "city",
+  "population": 70898,
+  "urls": [
+   "https://www.wilmingtonde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dover-city-kent-de",
+  "name": "City of Dover",
+  "county": "Kent",
+  "type": "city",
+  "population": 39403,
+  "urls": [
+   "https://www.cityofdover.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dover,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "newark-city-new-castle-de",
+  "name": "City of Newark",
+  "county": "New Castle",
+  "type": "city",
+  "population": 30601,
+  "urls": [
+   "https://www.newarkde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newark,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "middletown-town-new-castle-de",
+  "name": "Middletown Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 23192,
+  "urls": [
+   "https://www.middletown.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middletown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "smyrna-town-kent-new-castle-de",
+  "name": "Smyrna Town",
+  "county": "Kent New Castle",
+  "type": "town",
+  "population": 12883,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Smyrna,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "milford-city-sussex-kent-de",
+  "name": "City of Milford",
+  "county": "Sussex Kent",
+  "type": "city",
+  "population": 11190,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Milford,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "seaford-city-sussex-de",
+  "name": "City of Seaford",
+  "county": "Sussex",
+  "type": "city",
+  "population": 7957,
+  "urls": [
+   "https://www.seafordde.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Seaford,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "georgetown-town-sussex-de",
+  "name": "Georgetown Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 7134,
+  "urls": [
+   "https://www.georgetowndel.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Georgetown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "millsboro-town-sussex-de",
+  "name": "Millsboro Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 6863,
+  "urls": [
+   "https://www.millsboro.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Millsboro,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "elsmere-town-new-castle-de",
+  "name": "Elsmere Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 6229,
+  "urls": [
+   "https://townofelsmere.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elsmere,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "new-castle-city-new-castle-de",
+  "name": "City of New Castle",
+  "county": "New Castle",
+  "type": "city",
+  "population": 5551,
+  "urls": [
+   "https://newcastlecity.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Castle,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "clayton-town-kent-new-castle-de",
+  "name": "Clayton Town",
+  "county": "Kent New Castle",
+  "type": "town",
+  "population": 3961,
+  "urls": [],
+  "wiki_href": "https://en.wikipedia.org/wiki/Clayton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "laurel-town-sussex-de",
+  "name": "Laurel Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 3865,
+  "urls": [
+   "https://www.townoflaurel.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Laurel,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "harrington-city-kent-de",
+  "name": "City of Harrington",
+  "county": "Kent",
+  "type": "city",
+  "population": 3774,
+  "urls": [
+   "https://harringtondelaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harrington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "camden-town-kent-de",
+  "name": "Camden Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 3715,
+  "urls": [
+   "https://camden.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Camden,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "lewes-city-sussex-de",
+  "name": "City of Lewes",
+  "county": "Sussex",
+  "type": "city",
+  "population": 3303,
+  "urls": [
+   "https://www.ci.lewes.de.us/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "milton-town-sussex-de",
+  "name": "Milton Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 3291,
+  "urls": [
+   "https://www.milton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Milton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "selbyville-town-sussex-de",
+  "name": "Selbyville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2878,
+  "urls": [
+   "https://selbyville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Selbyville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "townsend-town-new-castle-de",
+  "name": "Townsend Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 2717,
+  "urls": [
+   "https://townsend.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Townsend,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ocean-view-town-sussex-de",
+  "name": "Ocean View Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2636,
+  "urls": [
+   "https://www.oceanviewde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ocean_View,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bridgeville-town-sussex-de",
+  "name": "Bridgeville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2568,
+  "urls": [
+   "https://bridgeville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bridgeville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "delmar-town-sussex-de",
+  "name": "Delmar Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2027,
+  "urls": [
+   "https://www.townofdelmar.us/index.cfm"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Delmar,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "cheswold-town-kent-de",
+  "name": "Cheswold Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1923,
+  "urls": [
+   "https://cheswold.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cheswold,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "delaware-city-new-castle-de",
+  "name": "City of Delaware",
+  "county": "New Castle",
+  "type": "city",
+  "population": 1885,
+  "urls": [
+   "http://www.delawarecity.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Delaware_City,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "millville-town-sussex-de",
+  "name": "Millville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 1825,
+  "urls": [
+   "https://millville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Millville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "wyoming-town-kent-de",
+  "name": "Wyoming Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1680,
+  "urls": [
+   "https://wyoming.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wyoming,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "felton-town-kent-de",
+  "name": "Felton Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1316,
+  "urls": [
+   "https://felton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Felton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bellefonte-town-new-castle-de",
+  "name": "Bellefonte Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 1225,
+  "urls": [
+   "https://www.townofbellefonte.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bellefonte,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "blades-town-sussex-de",
+  "name": "Blades Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 1179,
+  "urls": [
+   "https://blades.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Blades,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "rehoboth-beach-city-sussex-de",
+  "name": "City of Rehoboth Beach",
+  "county": "Sussex",
+  "type": "city",
+  "population": 1108,
+  "urls": [
+   "https://www.rehobothbeachde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rehoboth_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "frederica-town-kent-de",
+  "name": "Frederica Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1073,
+  "urls": [
+   "https://frederica.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Frederica,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "greenwood-town-sussex-de",
+  "name": "Greenwood Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 990,
+  "urls": [
+   "https://greenwood.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Greenwood,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bethany-beach-town-sussex-de",
+  "name": "Bethany Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 954,
+  "urls": [
+   "http://www.townofbethanybeach.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethany_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "newport-town-new-castle-de",
+  "name": "Newport Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 910,
+  "urls": [
+   "https://newport.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newport,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dagsboro-town-sussex-de",
+  "name": "Dagsboro Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 870,
+  "urls": [
+   "https://dagsboro.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dagsboro,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "frankford-town-sussex-de",
+  "name": "Frankford Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 790,
+  "urls": [
+   "https://frankford.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Frankford,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ellendale-town-sussex-de",
+  "name": "Ellendale Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 487,
+  "urls": [
+   "https://ellendale.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ellendale,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "south-bethany-town-sussex-de",
+  "name": "South Bethany Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 451,
+  "urls": [
+   "https://southbethany.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/South_Bethany,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "arden-village-new-castle-de",
+  "name": "Arden Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 430,
+  "urls": [
+   "https://arden.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Arden,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "houston-town-kent-de",
+  "name": "Houston Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 381,
+  "urls": [
+   "https://houston.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Houston,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "odessa-town-new-castle-de",
+  "name": "Odessa Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 366,
+  "urls": [
+   "https://odessa.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Odessa,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "dewey-beach-town-sussex-de",
+  "name": "Dewey Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 353,
+  "urls": [
+   "https://www.townofdeweybeach.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dewey_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "fenwick-island-town-sussex-de",
+  "name": "Fenwick Island Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 343,
+  "urls": [
+   "https://fenwickisland.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fenwick_Island,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bowers-town-kent-de",
+  "name": "Bowers Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 278,
+  "urls": [
+   "https://bowersbeach.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bowers,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "magnolia-town-kent-de",
+  "name": "Magnolia Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 277,
+  "urls": [
+   "https://magnolia.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Magnolia,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ardentown-village-new-castle-de",
+  "name": "Ardentown Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 255,
+  "urls": [
+   "https://ardentown.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ardentown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "bethel-town-sussex-de",
+  "name": "Bethel Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 239,
+  "urls": [
+   "https://bethel.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethel,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "ardencroft-village-new-castle-de",
+  "name": "Ardencroft Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 226,
+  "urls": [
+   "https://ardencroft.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ardencroft,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "slaughter-beach-town-sussex-de",
+  "name": "Slaughter Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 218,
+  "urls": [
+   "https://slaughterbeach.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Slaughter_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "kenton-town-kent-de",
+  "name": "Kenton Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 215,
+  "urls": [
+   "https://kenton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kenton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "little-creek-town-kent-de",
+  "name": "Little Creek Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 195,
+  "urls": [
+   "https://littlecreek.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Little_Creek,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "woodside-town-kent-de",
+  "name": "Woodside Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 190,
+  "urls": [
+   "https://woodside.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Woodside,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "leipsic-town-kent-de",
+  "name": "Leipsic Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 178,
+  "urls": [
+   "https://leipsic.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Leipsic,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "viola-town-kent-de",
+  "name": "Viola Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 140,
+  "urls": [
+   "https://viola.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Viola,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "henlopen-acres-town-sussex-de",
+  "name": "Henlopen Acres Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 139,
+  "urls": [
+   "https://henlopenacres.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Henlopen_Acres,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "farmington-town-kent-de",
+  "name": "Farmington Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 92,
+  "urls": [
+   "https://www.farmingtondelaware.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Farmington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ },
+ {
+  "key": "hartly-town-kent-de",
+  "name": "Hartly Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 73,
+  "urls": [
+   "https://hartly.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hartly,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true
+ }
+]

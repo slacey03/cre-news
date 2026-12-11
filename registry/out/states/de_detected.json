@@ -1,0 +1,3009 @@
+[
+ {
+  "key": "new-castle-county-new-castle-de",
+  "name": "New Castle County",
+  "county": "New Castle",
+  "type": "county",
+  "population": 588026,
+  "urls": [
+   "https://www.newcastlede.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Castle_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": false,
+  "final_url": "https://www.newcastlede.gov/",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [
+   "https://www.newcastlede.gov: HTTP 403 (bot protection)",
+   "http://www.newcastlede.gov: HTTP 403 (bot protection)",
+   "https://newcastlede.gov: HTTP 403 (bot protection)"
+  ]
+ },
+ {
+  "key": "selbyville-town-sussex-de",
+  "name": "Selbyville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2878,
+  "urls": [
+   "https://selbyville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Selbyville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://selbyville.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://selbyville.delaware.gov/",
+    "https://selbyville.delaware.gov/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://selbyville.delaware.gov/events/",
+    "https://selbyville.delaware.gov/",
+    "https://selbyville.delaware.gov/meeting-minutes/"
+   ],
+   "planning": [
+    "https://selbyville.delaware.gov/planning-zoning-commission/"
+   ],
+   "zoning": [
+    "https://selbyville.delaware.gov/zoning-map/",
+    "https://selbyville.delaware.gov/planning-zoning-commission/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Meeting Minutes",
+   "url": "https://selbyville.delaware.gov/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "south-bethany-town-sussex-de",
+  "name": "South Bethany Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 451,
+  "urls": [
+   "https://southbethany.delaware.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/South_Bethany,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://southbethany.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://southbethany.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://southbethany.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://southbethany.delaware.gov/meeting-events-calendar/",
+    "https://southbethany.delaware.gov/past-meeting-minutes-agendas/",
+    "https://southbethany.delaware.gov/events-subscription/",
+    "https://southbethany.delaware.gov/events/planning-commission-meeting-35/",
+    "https://southbethany.delaware.gov/events/resiliency-committee-meeting-34/"
+   ],
+   "planning": [
+    "https://southbethany.delaware.gov/planning-commission/",
+    "https://southbethany.delaware.gov/events/planning-commission-meeting-35/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://southbethany.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 1,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "sussex-county-sussex-de",
+  "name": "Sussex County",
+  "county": "Sussex",
+  "type": "county",
+  "population": 277140,
+  "urls": [
+   "https://sussexcountyde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Sussex_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://sussexcountyde.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "Drupal"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://sussexcountyde.gov/meeting-calendar"
+   ],
+   "meetings": [
+    "https://sussexcountyde.gov/meeting-calendar",
+    "https://sussexcountyde.gov/board-adjustment-meeting-648",
+    "https://sussexcountyde.gov/county-council-meeting-1204",
+    "https://sussexcountyde.gov/library-advisory-board-meeting-114",
+    "https://sussexcountyde.gov/planning-zoning-meeting-767",
+    "https://sussexcountyde.gov/county-council-meeting-1205"
+   ],
+   "planning": [
+    "https://sussexcountyde.gov/planning-zoning-commission",
+    "https://sussexcountyde.gov/planning-zoning-initiatives",
+    "https://sussexcountyde.gov/planning-zoning",
+    "https://sussexcountyde.gov/utility-planning",
+    "https://sussexcountyde.gov/planning-zoning-meeting-767"
+   ],
+   "zoning": [
+    "https://sussexcountyde.gov/planning-zoning-commission",
+    "https://sussexcountyde.gov/planning-zoning-initiatives",
+    "https://sussexcountyde.gov/planning-zoning",
+    "https://sussexcountyde.gov/planning-zoning-meeting-767"
+   ],
+   "notices": [
+    "https://sussexcountyde.gov/legal-notices"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Meetings, Minutes & More",
+   "url": "https://sussexcountyde.gov/meeting-calendar"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Drupal 7 (http://drupal.org)",
+  "credit": ""
+ },
+ {
+  "key": "townsend-town-new-castle-de",
+  "name": "Townsend Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 2717,
+  "urls": [
+   "https://townsend.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Townsend,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://townsend.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://townsend.delaware.gov/past-meetings-minutes/"
+   ],
+   "meetings": [
+    "https://townsend.delaware.gov/events/",
+    "https://townsend.delaware.gov/past-meetings-minutes/",
+    "https://townsend.delaware.gov/meeting-events-calendar/"
+   ],
+   "zoning": [
+    "https://townsendde.municipalcodeonline.com/book?type=ordinances"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Past Meetings Minutes",
+   "url": "https://townsend.delaware.gov/past-meetings-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "arden-village-new-castle-de",
+  "name": "Arden Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 430,
+  "urls": [
+   "https://arden.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Arden,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://arden.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://arden.delaware.gov/wp-content/uploads/2026/01/Agenda-2026.pdf"
+   ],
+   "minutes": [
+    "https://arden.delaware.gov/town-meeting-minutes/"
+   ],
+   "meetings": [
+    "https://ardenbuzz.com/events/",
+    "https://arden.delaware.gov/next-town-assembly/",
+    "https://arden.delaware.gov/town-meeting-minutes/",
+    "https://arden.delaware.gov/wp-content/uploads/2026/09/Playground-Report-Town-Meeting-2026-2.doc",
+    "https://arden.delaware.gov/wp-content/uploads/2026/09/Safety-notes-for-town-meeting-September-28th-2026.pdf",
+    "https://arden.delaware.gov/wp-content/uploads/2026/06/Civic-2026-ORPT-June-Town-Meeting-Motion.pdf"
+   ],
+   "planning": [
+    "https://arden.delaware.gov/committees/community-planning/memorial-garden/",
+    "https://arden.delaware.gov/wp-content/uploads/2026/03/CPC-Report-to-TA-March-2026.pdf",
+    "https://arden.delaware.gov/committees/community-planning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Town Meeting Minutes & Motions",
+   "url": "https://arden.delaware.gov/town-meeting-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 386,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "kent-county-kent-de",
+  "name": "Kent County",
+  "county": "Kent",
+  "type": "county",
+  "population": 194786,
+  "urls": [
+   "https://www.kentcountyde.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kent_County,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.kentcountyde.gov/Home",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "Granicus govAccess"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@kentcountylevycourt4182"
+   ],
+   "Granicus (meetings)": [
+    "kentcountyde.granicus.com"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://www.kentcountyde.gov/My-Government/Meeting-Agendas",
+    "https://www.kentcountyde.gov/Minutes-and-agenda/Levy-Court-Boards-Commission-Meetings"
+   ],
+   "minutes": [
+    "https://www.kentcountyde.gov/Minutes-and-agenda/Levy-Court-Boards-Commission-Meetings"
+   ],
+   "meetings": [
+    "https://www.kentcountyde.gov/My-Government/Meeting-Agendas",
+    "https://www.kentcountyde.gov/Contact-Us/Holiday-Calendar",
+    "https://www.kentcountyde.gov/Minutes-and-agenda/Levy-Court-Boards-Commission-Meetings",
+    "https://www.kentcountyde.gov/Events-directory"
+   ],
+   "planning": [
+    "https://www.kentcountyde.gov/My-Government/Boards-and-Committees/Regional-Planning-Commission",
+    "https://www.kentcountyde.gov/My-Government/Departments/Planning",
+    "https://www.kentcountyde.gov/My-Government/Departments/Deeds-Office/Transfer-on-Death-Deeds/Transfer-on-Death-Deeds-In-the-News/LegalZoom-Estate-Planning-Basics-Online",
+    "https://www.kentcountyde.gov/My-Government/Departments/Planning/Stormwater-Maintenance-District-SWMD",
+    "https://www.kentcountyde.gov/My-Government/Departments/Planning/Community-Development",
+    "https://www.kentcountyde.gov/My-Government/Departments/Public-Safety/Emergency-Management/LEPC"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas & Schedules",
+   "url": "https://www.kentcountyde.gov/Minutes-and-agenda/Levy-Court-Boards-Commission-Meetings"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "OpenCities - https://granicus.com/product/opencities",
+  "credit": "Granicus"
+ },
+ {
+  "key": "ocean-view-town-sussex-de",
+  "name": "Ocean View Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2636,
+  "urls": [
+   "https://www.oceanviewde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ocean_View,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.oceanviewde.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://www.oceanviewde.gov/calendar",
+    "https://www.oceanviewde.gov/meetingdashboard"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "All Events",
+   "url": "https://www.oceanviewde.gov/calendar"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "EvoGov - www.evogov.com",
+  "credit": "EvoGov"
+ },
+ {
+  "key": "houston-town-kent-de",
+  "name": "Houston Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 381,
+  "urls": [
+   "https://houston.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Houston,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://houston.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "Squarespace"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://houston.delaware.gov/meeting-minutes",
+    "https://houston.delaware.gov/archive-minutes"
+   ],
+   "meetings": [
+    "https://houston.delaware.gov/meeting-minutes",
+    "https://houston.delaware.gov/archive-minutes"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Meeting Minutes",
+   "url": "https://houston.delaware.gov/meeting-minutes"
+  },
+  "doc_page_profile": {
+   "pdf_links": 182,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "wilmington-city-new-castle-de",
+  "name": "City of Wilmington",
+  "county": "New Castle",
+  "type": "city",
+  "population": 70898,
+  "urls": [
+   "http://wilmingtonde.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": false,
+  "final_url": "https://www.wilmingtonde.gov/",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "no robots.txt",
+  "notes": [
+   "http://wilmingtonde.gov: HTTP 403 (bot protection)",
+   "https://www.wilmingtonde.gov: HTTP 403 (bot protection)"
+  ]
+ },
+ {
+  "key": "bridgeville-town-sussex-de",
+  "name": "Bridgeville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2568,
+  "urls": [
+   "https://bridgeville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bridgeville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://bridgeville.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://bridgeville.delaware.gov/past-meeting-minutes/",
+    "https://bridgeville.delaware.gov/",
+    "https://bridgeville.delaware.gov/minutes-2/board-of-adjustment/",
+    "https://bridgeville.delaware.gov/minutes-2/commission-meeting-minutes/",
+    "https://bridgeville.delaware.gov/minutes-2/commission-workshop-minutes/",
+    "https://bridgeville.delaware.gov/minutes-2/economic-development-minutes/"
+   ],
+   "meetings": [
+    "https://bridgeville.delaware.gov/events/",
+    "https://bridgeville.delaware.gov/past-meeting-minutes/",
+    "https://bridgeville.delaware.gov/",
+    "https://bridgeville.delaware.gov/minutes-2/commission-meeting-minutes/",
+    "https://bridgeville.delaware.gov/events/commission-meeting-159/",
+    "https://bridgeville.delaware.gov/events/planning-and-zoning-meeting-40/"
+   ],
+   "planning": [
+    "https://bridgeville.delaware.gov/minutes-2/planning-and-zoning/",
+    "https://bridgeville.delaware.gov/events/planning-and-zoning-meeting-40/"
+   ],
+   "zoning": [
+    "https://bridgeville.delaware.gov/minutes-2/planning-and-zoning/",
+    "https://bridgeville.delaware.gov/events/planning-and-zoning-meeting-40/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Past Meetings",
+   "url": "https://bridgeville.delaware.gov/past-meeting-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "odessa-town-new-castle-de",
+  "name": "Odessa Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 366,
+  "urls": [
+   "https://odessa.delaware.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Odessa,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://odessa.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://odessa.delaware.gov/past-meeting-agendas-minutes/"
+   ],
+   "minutes": [
+    "https://odessa.delaware.gov/past-meeting-agendas-minutes/"
+   ],
+   "meetings": [
+    "https://odessa.delaware.gov/past-meeting-agendas-minutes/"
+   ],
+   "planning": [
+    "https://odessa.delaware.gov/planning-commission/",
+    "https://odessa.delaware.gov/events/planning-commission-62/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Agendas & Minutes",
+   "url": "https://odessa.delaware.gov/past-meeting-agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "dover-city-kent-de",
+  "name": "City of Dover",
+  "county": "Kent",
+  "type": "city",
+  "population": 39403,
+  "urls": [
+   "http://cityofdover.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dover,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.cityofdover.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.cityofdover.gov/commissions-and-boards-minutes",
+    "https://www.cityofdover.gov/meetingdashboard"
+   ],
+   "minutes": [
+    "https://www.cityofdover.gov/commissions-and-boards-minutes"
+   ],
+   "meetings": [
+    "https://www.cityofdover.gov/commissions-and-boards-minutes",
+    "https://www.cityofdover.gov/meetingdashboard",
+    "https://www.cityofdover.gov/assessment-calendar",
+    "https://www.cityofdover.gov/community-calendar",
+    "https://www.cityofdover.gov/meetings",
+    "https://www.cityofdover.gov/calendar"
+   ],
+   "planning": [
+    "https://www.cityofdover.gov/planning-and-inspections",
+    "https://www.cityofdover.gov/planning-faq/",
+    "https://www.cityofdover.gov/planning-contact",
+    "https://www.cityofdover.gov/departments/Planning/dovers-downtown-development-district-210248"
+   ],
+   "zoning": [
+    "https://www.cityofdover.gov/comprehensiverezoning2021project"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Current Meeting Agendas and Minutes",
+   "url": "https://www.cityofdover.gov/commissions-and-boards-minutes"
+  },
+  "doc_page_profile": {
+   "pdf_links": 12,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "EvoGov - www.evogov.com",
+  "credit": ""
+ },
+ {
+  "key": "delmar-town-sussex-de",
+  "name": "Delmar Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 2027,
+  "urls": [
+   "http://www.townofdelmar.us/index.cfm"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Delmar,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.townofdelmar.us/index.cfm",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.townofdelmar.us/meeting-minutes-and-agendas.htm"
+   ],
+   "minutes": [
+    "https://www.townofdelmar.us/meeting-minutes-and-agendas.htm"
+   ],
+   "meetings": [
+    "https://www.townofdelmar.us/calendar.htm",
+    "https://www.townofdelmar.us/meeting-minutes-and-agendas.htm"
+   ],
+   "planning": [
+    "https://www.townofdelmar.us/departments/planning-zoning.htm"
+   ],
+   "zoning": [
+    "https://www.townofdelmar.us/departments/planning-zoning.htm"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Minutes & Agendas",
+   "url": "https://www.townofdelmar.us/meeting-minutes-and-agendas.htm"
+  },
+  "doc_page_profile": {
+   "pdf_links": 39,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "dewey-beach-town-sussex-de",
+  "name": "Dewey Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 353,
+  "urls": [
+   "https://www.townofdeweybeach.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dewey_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.townofdeweybeach.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://www.townofdeweybeach.gov/meetings"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "more meetings",
+   "url": "https://www.townofdeweybeach.gov/meetings"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "EvoGov - www.evogov.com",
+  "credit": "EvoGov"
+ },
+ {
+  "key": "newark-city-new-castle-de",
+  "name": "City of Newark",
+  "county": "New Castle",
+  "type": "city",
+  "population": 30601,
+  "urls": [
+   "https://www.newarkde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newark,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.newarkde.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://www.newarkde.gov/1288/Public-Meetings",
+    "https://www.newarkde.gov/",
+    "https://www.newarkde.gov/calendar.aspx?view=list&year=2026&month=12&day=11&CID=14,21,20",
+    "https://www.newarkde.gov/calendar.aspx?view=list&year=2026&month=12&day=12&CID=14,21,20",
+    "https://www.newarkde.gov/calendar.aspx?view=list&year=2026&month=12&day=14&CID=14,21,20",
+    "https://www.newarkde.gov/calendar.aspx?view=list&year=2026&month=12&day=15&CID=14,21,20"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.newarkde.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "https://www.newarkde.gov/AgendaCenter"
+ },
+ {
+  "key": "cheswold-town-kent-de",
+  "name": "Cheswold Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1923,
+  "urls": [
+   "https://cheswold.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Cheswold,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://cheswold.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://cheswold.delaware.gov/past-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://cheswold.delaware.gov/past-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://cheswold.delaware.gov/events/",
+    "https://cheswold.delaware.gov/past-minutes-agendas/",
+    "https://cheswold.delaware.gov/events/town-council-meeting-47/",
+    "https://cheswold.delaware.gov/events/town-council-meeting-34/",
+    "https://cheswold.delaware.gov/events/planning-commission-meeting-30/",
+    "https://cheswold.delaware.gov/events/town-council-meeting-35/"
+   ],
+   "planning": [
+    "https://cheswold.delaware.gov/events/planning-commission-meeting-30/",
+    "https://cheswold.delaware.gov/events/planning-commission-meeting-31/"
+   ],
+   "zoning": [
+    "https://cheswold.delaware.gov/files/2026/08/Land-Use-Ordinance-2025-1-1.pdf"
+   ],
+   "notices": [
+    "https://cheswold.delaware.gov/public-notices/",
+    "https://cheswold.delaware.gov/public-hearings/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Minutes & Agendas",
+   "url": "https://cheswold.delaware.gov/past-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 3,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "fenwick-island-town-sussex-de",
+  "name": "Fenwick Island Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 343,
+  "urls": [
+   "https://www.fenwickisland.delaware.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Fenwick_Island,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://fenwickisland.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://fenwickisland.delaware.gov/meeting-minutes/"
+   ],
+   "minutes": [
+    "https://fenwickisland.delaware.gov/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://fenwickisland.delaware.gov/meeting-minutes/",
+    "https://fenwickisland.delaware.gov/events/beach-committee-meeting-51/",
+    "https://fenwickisland.delaware.gov/events"
+   ],
+   "planning": [
+    "https://fenwickisland.delaware.gov/planning-commission-overview/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas & Minutes",
+   "url": "https://fenwickisland.delaware.gov/meeting-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "middletown-town-new-castle-de",
+  "name": "Middletown Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 23192,
+  "urls": [
+   "https://www.middletown.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Middletown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.middletown.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "www.evogov.com",
+  "credit": "EvoGov"
+ },
+ {
+  "key": "delaware-city-new-castle-de",
+  "name": "City of Delaware",
+  "county": "New Castle",
+  "type": "city",
+  "population": 1885,
+  "urls": [
+   "https://www.delawarecity.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Delaware_City,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": false,
+  "final_url": "http://www.delawarecity.org/",
+  "status": 403,
+  "blocked": true,
+  "cms": [],
+  "vendors": {},
+  "links": {},
+  "doc_page": null,
+  "doc_page_profile": null,
+  "robots": "robots.txt present",
+  "notes": [
+   "https://www.delawarecity.org/: HTTP 403 (bot protection)",
+   "http://www.delawarecity.org/: HTTP 403 (bot protection)",
+   "https://delawarecity.org: SSLError"
+  ]
+ },
+ {
+  "key": "bowers-town-kent-de",
+  "name": "Bowers Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 278,
+  "urls": [
+   "https://bowersbeach.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bowers,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://bowersbeach.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://bowersbeach.delaware.gov/past-meetings-agendas-minutes/"
+   ],
+   "minutes": [
+    "https://bowersbeach.delaware.gov/past-meetings-agendas-minutes/"
+   ],
+   "meetings": [
+    "https://bowersbeach.delaware.gov/events/",
+    "https://bowersbeach.delaware.gov/past-meetings-agendas-minutes/"
+   ],
+   "notices": [
+    "https://bowersbeach.delaware.gov/public-hearings/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meetings Agenda & Minutes",
+   "url": "https://bowersbeach.delaware.gov/past-meetings-agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "millville-town-sussex-de",
+  "name": "Millville Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 1825,
+  "urls": [
+   "https://millville.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Millville,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://millville.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://millville.delaware.gov/meetings-notices/"
+   ],
+   "minutes": [
+    "https://millville.delaware.gov/meetings-notices/forms-applications/"
+   ],
+   "meetings": [
+    "https://millville.delaware.gov/events",
+    "https://millville.delaware.gov/meetings-notices/town-projects/",
+    "https://millville.delaware.gov/meetings-notices/",
+    "https://millville.delaware.gov/events/category/town-council-meetings/",
+    "https://millville.delaware.gov/meetings-notices/forms-applications/",
+    "https://millville.delaware.gov/events/category/planning-zoning-meeting/"
+   ],
+   "planning": [
+    "https://millville.delaware.gov/events/category/planning-zoning-meeting/",
+    "https://millville.delaware.gov/event/park-planning-committee-meeting/"
+   ],
+   "zoning": [
+    "https://millville.delaware.gov/events/category/planning-zoning-meeting/",
+    "https://millville.delaware.gov/series/plan-zoning-meeting/",
+    "https://millville.delaware.gov/event/plan-zoning-meeting-12/"
+   ],
+   "notices": [
+    "https://millville.delaware.gov/meetings-notices/public-notices/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas & Notices",
+   "url": "https://millville.delaware.gov/meetings-notices/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 12,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 6.2.2",
+  "credit": ""
+ },
+ {
+  "key": "magnolia-town-kent-de",
+  "name": "Magnolia Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 277,
+  "urls": [
+   "https://magnolia.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Magnolia,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://magnolia.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://magnolia.delaware.gov/town-council-archived-minutes/"
+   ],
+   "meetings": [
+    "https://magnolia.delaware.gov/events/",
+    "https://magnolia.delaware.gov/town-council-archived-minutes/",
+    "https://magnolia.delaware.gov/events/magnolia-town-council-meeting-59/",
+    "https://magnolia.delaware.gov/events/magnolia-town-council-meeting-60/",
+    "https://magnolia.delaware.gov/events/magnolia-town-council-meeting-61/",
+    "https://magnolia.delaware.gov/events/magnolia-town-council-meeting-62/"
+   ],
+   "planning": [
+    "https://magnolia.delaware.gov/town-subdivision-regulations/"
+   ],
+   "zoning": [
+    "https://magnolia.delaware.gov/town-zoning-code/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Town Council Minutes",
+   "url": "https://magnolia.delaware.gov/town-council-archived-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "wyoming-town-kent-de",
+  "name": "Wyoming Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1680,
+  "urls": [
+   "https://wyoming.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Wyoming,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://wyoming.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://wyoming.delaware.gov/past-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://wyoming.delaware.gov/past-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://wyoming.delaware.gov/meetings-events-calendar/",
+    "https://wyoming.delaware.gov/park-reservations/",
+    "https://wyoming.delaware.gov/events/town-council-meeting-74/",
+    "https://wyoming.delaware.gov/events/cwswa-quarterly-meeting-9/"
+   ],
+   "planning": [
+    "https://wyoming.delaware.gov/planning-zoning/",
+    "https://wyoming.delaware.gov/events/planning-and-zoning-49/"
+   ],
+   "zoning": [
+    "https://wyoming.delaware.gov/planning-zoning/",
+    "https://wyoming.delaware.gov/events/planning-and-zoning-49/"
+   ],
+   "notices": [
+    "https://wyoming.delaware.gov/public-notice/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Minutes & Agendas",
+   "url": "https://wyoming.delaware.gov/past-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "ardentown-village-new-castle-de",
+  "name": "Ardentown Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 255,
+  "urls": [
+   "https://ardentown.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ardentown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://ardentown.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://ardentown.delaware.gov/meeting-minutes/"
+   ],
+   "minutes": [
+    "https://ardentown.delaware.gov/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://ardentown.delaware.gov/meeting-minutes/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas & Minutes",
+   "url": "https://ardentown.delaware.gov/meeting-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 35,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "seaford-city-sussex-de",
+  "name": "City of Seaford",
+  "county": "Sussex",
+  "type": "city",
+  "population": 7957,
+  "urls": [
+   "https://www.seafordde.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Seaford,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.seafordde.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicLive"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.seafordde.com/government/mayor_council/council_agendas_minutes",
+    "https://www.seafordde.com/how_do_i_/find/city_council_minutes___agendas"
+   ],
+   "minutes": [
+    "https://www.seafordde.com/government/mayor_council/council_agendas_minutes",
+    "https://www.seafordde.com/how_do_i_/find/city_council_minutes___agendas"
+   ],
+   "meetings": [
+    "https://www.seafordde.com/government/boards_committees_commissions/special_meetings",
+    "https://www.seafordde.com/government/mayor_council/meeting_live_stream",
+    "https://www.seafordde.com/experience_seaford/calendar",
+    "https://www.seafordde.com/how_do_i_/sign-_up_for/PublicCommentSignUp",
+    "https://www.seafordde.com/how_do_i_/submit/request_meeting_with_mayor",
+    "https://www.seafordde.com/how_do_i_/watch/past_meetings___videos"
+   ],
+   "planning": [
+    "https://www.seafordde.com/government/boards_committees_commissions/planning_zoning_commission",
+    "https://www.seafordde.com/how_do_i_/submit/planning___zoning_application"
+   ],
+   "zoning": [
+    "https://www.seafordde.com/government/boards_committees_commissions/planning_zoning_commission",
+    "https://www.seafordde.com/how_do_i_/submit/planning___zoning_application"
+   ],
+   "notices": [
+    "https://www.seafordde.com/how_do_i_/find/public_hearing_schedule"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Council Agendas & Minutes",
+   "url": "https://www.seafordde.com/government/mayor_council/council_agendas_minutes"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Civiclive ."
+ },
+ {
+  "key": "felton-town-kent-de",
+  "name": "Felton Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1316,
+  "urls": [
+   "https://felton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Felton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://felton.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://felton.delaware.gov/past-meetings/"
+   ],
+   "meetings": [
+    "https://felton.delaware.gov/events/",
+    "https://felton.delaware.gov/past-meetings/",
+    "https://felton.delaware.gov/events/town-council-meeting-82/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Meeting Minutes",
+   "url": "https://felton.delaware.gov/past-meetings/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "bethel-town-sussex-de",
+  "name": "Bethel Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 239,
+  "urls": [
+   "https://bethel.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethel,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://bethel.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://bethel.delaware.gov/agendas-minutes/",
+    "https://bethel.delaware.gov/events/",
+    "https://bethel.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://bethel.delaware.gov/agendas-minutes/",
+    "https://bethel.delaware.gov/events/",
+    "https://bethel.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://bethel.delaware.gov/past-meeting-minutes-agendas/",
+    "https://bethel.delaware.gov/tc-meeting-recording/",
+    "https://bethel.delaware.gov/events/bethel-monthly-town-council-meeting-2/",
+    "https://bethel.delaware.gov/events/bethel-monthly-town-council-meeting-3/",
+    "https://bethel.delaware.gov/events/bethel-monthly-town-council-meeting-4/"
+   ],
+   "planning": [
+    "https://bethel.delaware.gov/information/planning-zoning-committee/"
+   ],
+   "zoning": [
+    "https://bethel.delaware.gov/information/planning-zoning-committee/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas/Minutes",
+   "url": "https://bethel.delaware.gov/agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 55,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "WordPress  Original design and concept by"
+ },
+ {
+  "key": "georgetown-town-sussex-de",
+  "name": "Georgetown Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 7134,
+  "urls": [
+   "http://www.georgetowndel.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Georgetown,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.georgetowndel.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {
+   "iCompass/CivicWeb": [
+    "georgetowndel.civicweb.net"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://georgetowndel.civicweb.net/Portal/"
+   ],
+   "minutes": [
+    "https://www.georgetowndel.com/minutes.htm"
+   ],
+   "meetings": [
+    "https://www.georgetowndel.com/trash-recycle-calendar.htm",
+    "https://www.georgetowndel.com/",
+    "https://www.georgetowndel.com/upcoming-events2/Town-Council-Meeting-122.htm"
+   ],
+   "planning": [
+    "https://www.georgetowndel.com/planning-department.htm",
+    "https://www.georgetowndel.com/planning-commission.htm"
+   ],
+   "zoning": [
+    "https://www.georgetowndel.com/pdfs/Georgetown_Zoning_7-7-2026.pdf"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas",
+   "url": "https://georgetowndel.civicweb.net/Portal/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "bellefonte-town-new-castle-de",
+  "name": "Bellefonte Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 1225,
+  "urls": [
+   "http://www.townofbellefonte.com"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bellefonte,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.townofbellefonte.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://www.townofbellefonte.com/commission-meeting-minutes-2026/",
+    "https://www.townofbellefonte.com/old-commission-meeting-minutes/"
+   ],
+   "meetings": [
+    "https://www.townofbellefonte.com/bellefonte-town-commission-meeting-07-13-26/",
+    "https://www.townofbellefonte.com/meeting-schedule/",
+    "https://www.townofbellefonte.com/commission-meeting-minutes-2026/",
+    "https://www.townofbellefonte.com/old-commission-meeting-minutes/"
+   ],
+   "planning": [
+    "https://www.townofbellefonte.com/planning-commission/"
+   ],
+   "zoning": [
+    "https://www.townofbellefonte.com/planning-commission/"
+   ],
+   "notices": [
+    "https://www.townofbellefonte.com/public-notice-budget-tax-rate-set/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Current Commission Meeting Minutes",
+   "url": "https://www.townofbellefonte.com/commission-meeting-minutes-2026/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 12,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.0.9",
+  "credit": "WordPress"
+ },
+ {
+  "key": "ardencroft-village-new-castle-de",
+  "name": "Ardencroft Village",
+  "county": "New Castle",
+  "type": "village",
+  "population": 226,
+  "urls": [
+   "https://ardencroft.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ardencroft,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://ardencroft.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@ardencroftchair?si=zg_fzllgwnrkgrff"
+   ]
+  },
+  "links": {
+   "minutes": [
+    "https://ardencroft.delaware.gov/events/list/?eventDisplay=past"
+   ],
+   "meetings": [
+    "https://ardencroft.delaware.gov/events/list/?eventDisplay=past",
+    "https://ardencroft.delaware.gov/events/",
+    "https://ardencroft.delaware.gov/event/safety-committee-meeting-8/",
+    "https://ardencroft.delaware.gov/event/environment-committee-meeting-9/",
+    "https://ardencroft.delaware.gov/event/public-works-meeting-4/",
+    "https://ardencroft.delaware.gov/event/coordinating-committee-meeting-13/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Past Meeting Minutes",
+   "url": "https://ardencroft.delaware.gov/events/list/?eventDisplay=past"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Redux 4.4.4",
+  "credit": ""
+ },
+ {
+  "key": "millsboro-town-sussex-de",
+  "name": "Millsboro Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 6863,
+  "urls": [
+   "http://www.millsboro.org/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Millsboro,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.millsboro.org/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "Revize"
+  ],
+  "vendors": {
+   "YouTube (video)": [
+    "youtube.com/@townofmillsboromeetings",
+    "youtube.com/@townofmillsboromeetings/streams"
+   ]
+  },
+  "links": {
+   "meetings": [
+    "https://www.youtube.com/@TownofMillsboroMeetings",
+    "https://www.millsboro.org/calendar.php",
+    "https://www.youtube.com/@TownofMillsboroMeetings/streams",
+    "https://www.millsboro.org/new_page.php",
+    "https://www.millsboro.org/./calendar.php"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "Events",
+   "url": "https://www.millsboro.org/calendar.php"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": "revize."
+ },
+ {
+  "key": "blades-town-sussex-de",
+  "name": "Blades Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 1179,
+  "urls": [
+   "https://blades.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Blades,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://blades.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://blades.delaware.gov/meeting-agendas-minutes/"
+   ],
+   "minutes": [
+    "https://blades.delaware.gov/meeting-agendas-minutes/",
+    "https://blades.delaware.gov/bedco-meeting-minutes/"
+   ],
+   "meetings": [
+    "https://blades.delaware.gov/meeting-agendas-minutes/",
+    "https://blades.delaware.gov/bedco-meeting-minutes/",
+    "https://blades.delaware.gov/events/budget-workshop-7/",
+    "https://blades.delaware.gov/events/town-council-meeting-102/",
+    "https://blades.delaware.gov/events/town-council-meeting-103/"
+   ],
+   "planning": [
+    "https://blades.delaware.gov/planning-zoning/"
+   ],
+   "zoning": [
+    "https://blades.delaware.gov/planning-zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Agendas & Minutes",
+   "url": "https://blades.delaware.gov/meeting-agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "slaughter-beach-town-sussex-de",
+  "name": "Slaughter Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 218,
+  "urls": [
+   "https://slaughterbeach.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Slaughter_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://slaughterbeach.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://slaughterbeach.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://slaughterbeach.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://slaughterbeach.delaware.gov/events/",
+    "https://slaughterbeach.delaware.gov/past-meeting-minutes-agendas/",
+    "https://slaughterbeach.delaware.gov/events/town-council-meeting-95/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://slaughterbeach.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "elsmere-town-new-castle-de",
+  "name": "Elsmere Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 6229,
+  "urls": [
+   "https://www.townofelsmere.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Elsmere,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://townofelsmere.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress",
+   "GoDaddy Builder"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://townofelsmere.com/government/meetings-events/"
+   ],
+   "minutes": [
+    "https://townofelsmere.com/government/meeting-minutes/"
+   ],
+   "meetings": [
+    "https://townofelsmere.com/government/meetings-events/",
+    "https://townofelsmere.com/government/meeting-minutes/"
+   ],
+   "planning": [
+    "https://townofelsmere.com/government/planning-commission/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Agendas & Events",
+   "url": "https://townofelsmere.com/government/meetings-events/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": 2027,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "WordPress"
+ },
+ {
+  "key": "rehoboth-beach-city-sussex-de",
+  "name": "City of Rehoboth Beach",
+  "county": "Sussex",
+  "type": "city",
+  "population": 1108,
+  "urls": [
+   "https://www.rehobothbeachde.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Rehoboth_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.rehobothbeachde.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://www.rehobothbeachde.gov/270/Agendas-Boards-Documents"
+   ],
+   "meetings": [
+    "https://www.rehobothbeachde.gov/270/Agendas-Boards-Documents",
+    "https://www.rehobothbeachde.gov/calendar.aspx",
+    "https://www.rehobothbeachde.gov/CivicAlerts.aspx?AID=105",
+    "https://www.rehobothbeachde.gov/",
+    "https://www.rehobothbeachde.gov/calendar.aspx?view=list&year=2026&month=12&day=11&CID=23,28,29",
+    "https://www.rehobothbeachde.gov/calendar.aspx?view=list&year=2026&month=12&day=18&CID=23,28,29"
+   ],
+   "planning": [
+    "https://www.rehobothbeachde.gov/204/Master-Planning-Initiative",
+    "https://www.rehobothbeachde.gov/CivicAlerts.aspx?AID=28",
+    "https://www.rehobothbeachde.gov/Calendar.aspx?EID=751"
+   ],
+   "zoning": [
+    "https://www.rehobothbeachde.gov/CivicAlerts.aspx?AID=28"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "https://www.rehobothbeachde.gov/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "the Rehoboth Beach-Dewey Beach Chamber of",
+  "agenda_center": "https://www.rehobothbeachde.gov/AgendaCenter"
+ },
+ {
+  "key": "kenton-town-kent-de",
+  "name": "Kenton Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 215,
+  "urls": [
+   "https://kenton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Kenton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://kenton.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://kenton.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://kenton.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://kenton.delaware.gov/events/",
+    "https://kenton.delaware.gov/past-meeting-minutes-agendas/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://kenton.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2025,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "new-castle-city-new-castle-de",
+  "name": "City of New Castle",
+  "county": "New Castle",
+  "type": "city",
+  "population": 5551,
+  "urls": [
+   "http://newcastlecity.delaware.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/New_Castle,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://newcastlecity.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://newcastlecity.delaware.gov/past-meetings-minutes/"
+   ],
+   "meetings": [
+    "https://newcastlecity.delaware.gov/past-meetings-minutes/",
+    "https://newcastlecity.delaware.gov/events/",
+    "https://newcastlecity.delaware.gov/events/planning-commission-meeting-157/",
+    "https://newcastlecity.delaware.gov/events/tree-advisory-committee-meeting-59/",
+    "https://newcastlecity.delaware.gov/events/city-council-meeting-124/"
+   ],
+   "planning": [
+    "https://newcastlecity.delaware.gov/planning-commission/",
+    "https://newcastlecity.delaware.gov/events/planning-commission-meeting-157/"
+   ],
+   "zoning": [
+    "https://newcastlecity.delaware.gov/city-projects/",
+    "https://newcastlecity.delaware.gov/building-zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Past Meetings & Minutes",
+   "url": "https://newcastlecity.delaware.gov/past-meetings-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 1,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "frederica-town-kent-de",
+  "name": "Frederica Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 1073,
+  "urls": [
+   "https://frederica.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Frederica,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://frederica.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://frederica.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://frederica.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://frederica.delaware.gov/events/",
+    "https://frederica.delaware.gov/past-meeting-minutes-agendas/",
+    "https://frederica.delaware.gov/events/town-council-meeting-cancelled-3/"
+   ],
+   "planning": [
+    "https://frederica.delaware.gov/planning-zoning/"
+   ],
+   "zoning": [
+    "https://frederica.delaware.gov/planning-zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://frederica.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "little-creek-town-kent-de",
+  "name": "Little Creek Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 195,
+  "urls": [
+   "https://littlecreek.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Little_Creek,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://littlecreek.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://littlecreek.delaware.gov/past-meetings-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://littlecreek.delaware.gov/past-meetings-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://littlecreek.delaware.gov/events/",
+    "https://littlecreek.delaware.gov/past-meetings-minutes-agendas/",
+    "https://littlecreek.delaware.gov/events/town-council-meeting-126/",
+    "https://littlecreek.delaware.gov/events/town-council-meeting-127/",
+    "https://littlecreek.delaware.gov/events/town-council-meeting-128/",
+    "https://littlecreek.delaware.gov/events/town-council-meeting-129/"
+   ],
+   "planning": [
+    "https://littlecreek.delaware.gov/planning-commission/",
+    "https://littlecreek.delaware.gov/emergency-planning/"
+   ],
+   "notices": [
+    "https://littlecreek.delaware.gov/events/public-hearing-comprehensive-plan-2/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meetings Minutes & Agendas",
+   "url": "https://littlecreek.delaware.gov/past-meetings-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "greenwood-town-sussex-de",
+  "name": "Greenwood Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 990,
+  "urls": [
+   "https://greenwood.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Greenwood,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://greenwood.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://greenwood.delaware.gov/meeting-minutes-and-agenda/"
+   ],
+   "minutes": [
+    "https://greenwood.delaware.gov/meeting-minutes-and-agenda/"
+   ],
+   "meetings": [
+    "https://greenwood.delaware.gov/meeting-minutes-and-agenda/"
+   ],
+   "notices": [
+    "https://greenwood.delaware.gov/2026/01/08/board-of-adjustments-public-hearing/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Meeting Minutes and Agendas",
+   "url": "https://greenwood.delaware.gov/meeting-minutes-and-agenda/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 154,
+   "newest_year": 2027,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "woodside-town-kent-de",
+  "name": "Woodside Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 190,
+  "urls": [
+   "https://woodside.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Woodside,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://woodside.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "minutes": [
+    "https://woodside.delaware.gov/past-woodside-meeting-minutes-events/",
+    "https://woodside.delaware.gov/past-meetings-events/"
+   ],
+   "meetings": [
+    "https://woodside.delaware.gov/events/",
+    "https://woodside.delaware.gov/past-woodside-meeting-minutes-events/",
+    "https://woodside.delaware.gov/past-meetings-events/"
+   ],
+   "zoning": [
+    "https://woodside.delaware.gov/town-ordinances-zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "minutes",
+   "text": "Past Woodside Meeting Minutes & Events",
+   "url": "https://woodside.delaware.gov/past-woodside-meeting-minutes-events/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 2,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "laurel-town-sussex-de",
+  "name": "Laurel Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 3865,
+  "urls": [
+   "https://www.townoflaurel.net/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Laurel,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.townoflaurel.net/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://www.townoflaurel.net/mayor_and_council_meetings.htm"
+   ],
+   "planning": [
+    "https://www.townoflaurel.net/planning_and_code_enforcement.htm",
+    "https://www.townoflaurel.net/zoning_and_subdivision.htm"
+   ],
+   "zoning": [
+    "https://www.townoflaurel.net/zoning_and_subdivision.htm"
+   ]
+  },
+  "doc_page": {
+   "kind": "planning",
+   "text": "Planning & Code Enforcement",
+   "url": "https://www.townoflaurel.net/planning_and_code_enforcement.htm"
+  },
+  "doc_page_profile": {
+   "pdf_links": 73,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "bethany-beach-town-sussex-de",
+  "name": "Bethany Beach Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 954,
+  "urls": [
+   "http://www.townofbethanybeach.com"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Bethany_Beach,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "http://www.townofbethanybeach.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "http://www.townofbethanybeach.com/calendar.aspx?CID=14"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda Center",
+   "url": "http://www.townofbethanybeach.com/AgendaCenter"
+  },
+  "doc_page_profile": {
+   "pdf_links": 261,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": "",
+  "agenda_center": "http://www.townofbethanybeach.com/AgendaCenter"
+ },
+ {
+  "key": "leipsic-town-kent-de",
+  "name": "Leipsic Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 178,
+  "urls": [
+   "https://leipsic.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Leipsic,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://leipsic.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://leipsic.delaware.gov/events/list/?eventDisplay=past"
+   ],
+   "minutes": [
+    "https://leipsic.delaware.gov/events/list/?eventDisplay=past"
+   ],
+   "meetings": [
+    "https://leipsic.delaware.gov/events/",
+    "https://leipsic.delaware.gov/events/list/?eventDisplay=past",
+    "https://leipsic.delaware.gov/events/town-council-meeting-27/"
+   ],
+   "planning": [
+    "https://leipsic.delaware.gov/planning-commission/"
+   ],
+   "notices": [
+    "https://leipsic.delaware.gov/2026/08/02/public-notice-tax-bills/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://leipsic.delaware.gov/events/list/?eventDisplay=past"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "Redux 4.4.4",
+  "credit": ""
+ },
+ {
+  "key": "harrington-city-kent-de",
+  "name": "City of Harrington",
+  "county": "Kent",
+  "type": "city",
+  "population": 3774,
+  "urls": [
+   "https://harrington.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Harrington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://harringtondelaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {
+   "iCompass/CivicWeb": [
+    "cityofharrington.civicweb.net"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://harringtondelaware.gov/agenda-minutes/"
+   ],
+   "minutes": [
+    "https://harringtondelaware.gov/agenda-minutes/"
+   ],
+   "meetings": [
+    "https://harringtondelaware.gov/",
+    "https://harringtondelaware.gov/events/city-council-meeting/"
+   ],
+   "planning": [
+    "https://harringtondelaware.gov/building-inspections/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agenda & Minutes",
+   "url": "https://harringtondelaware.gov/agenda-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "WordPress 7.2",
+  "credit": ""
+ },
+ {
+  "key": "newport-town-new-castle-de",
+  "name": "Newport Town",
+  "county": "New Castle",
+  "type": "town",
+  "population": 910,
+  "urls": [
+   "https://newport.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Newport,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://newport.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://newport.delaware.gov/agendas/"
+   ],
+   "minutes": [
+    "https://newport.delaware.gov/past-meetingsminutes/"
+   ],
+   "meetings": [
+    "https://newport.delaware.gov/events/",
+    "https://newport.delaware.gov/past-meetingsminutes/"
+   ],
+   "zoning": [
+    "https://newport.delaware.gov/zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas",
+   "url": "https://newport.delaware.gov/agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 40,
+   "newest_year": 2025,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "viola-town-kent-de",
+  "name": "Viola Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 140,
+  "urls": [
+   "https://viola.delaware.gov"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Viola,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://viola.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "https://viola.delaware.gov/",
+    "https://viola.delaware.gov/past-meetings/",
+    "https://viola.delaware.gov/events/town-of-viola-board-of-commissioners-town-meeting-21/",
+    "https://viola.delaware.gov/events/town-of-viola-board-of-commissioners-town-meeting-22/",
+    "https://viola.delaware.gov/events/town-of-viola-board-of-commissioners-town-meeting-23/"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "Meetings & Events",
+   "url": "https://viola.delaware.gov/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2027,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": "VCF Ruritan Club"
+ },
+ {
+  "key": "camden-town-kent-de",
+  "name": "Camden Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 3715,
+  "urls": [
+   "https://camden.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Camden,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://camden.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://camden.delaware.gov/past-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://camden.delaware.gov/past-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://camden.delaware.gov/past-minutes-agendas/",
+    "https://camden.delaware.gov/events/town-council-meeting-76/",
+    "https://camden.delaware.gov/events/town-council-meeting-88/",
+    "https://camden.delaware.gov/events/town-council-meeting-77/",
+    "https://camden.delaware.gov/events/town-council-meeting-78/",
+    "https://camden.delaware.gov/events/town-council-meeting-79/"
+   ],
+   "planning": [
+    "https://camden.delaware.gov/planning-commission/"
+   ],
+   "zoning": [
+    "https://camden.delaware.gov/land-use-zoning-ordinance/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Minutes & Agendas",
+   "url": "https://camden.delaware.gov/past-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "dagsboro-town-sussex-de",
+  "name": "Dagsboro Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 870,
+  "urls": [
+   "https://dagsboro.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Dagsboro,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://dagsboro.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "http://dagsboro.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "http://dagsboro.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "http://dagsboro.delaware.gov/past-meeting-minutes-agendas/",
+    "https://dagsboro.delaware.gov/events/dagsboro-charter-revision-committee-meeting-3/",
+    "https://dagsboro.delaware.gov/events/town-council-meeting-50/"
+   ],
+   "planning": [
+    "https://dagsboro.delaware.gov/planning-zoning/"
+   ],
+   "zoning": [
+    "https://dagsboro.delaware.gov/planning-zoning/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Minutes",
+   "url": "https://dagsboro.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "henlopen-acres-town-sussex-de",
+  "name": "Henlopen Acres Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 139,
+  "urls": [
+   "https://henlopenacres.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Henlopen_Acres,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://henlopenacres.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://henlopenacres.delaware.gov/past-meeting-agendas-minutes/"
+   ],
+   "minutes": [
+    "https://henlopenacres.delaware.gov/past-meeting-agendas-minutes/"
+   ],
+   "meetings": [
+    "https://henlopenacres.delaware.gov/events-4/",
+    "https://henlopenacres.delaware.gov/past-meeting-agendas-minutes/",
+    "https://henlopenacres.delaware.gov/2026/12/09/meeting-notice-tree-committee-meeting-wednesday-december-16-2026-300-p-m/ ",
+    "https://henlopenacres.delaware.gov/2026/12/10/meeting-notice-environmental-approval-committee-meeting-thursday-december-17-2026-1000-a-m/",
+    "https://henlopenacres.delaware.gov/2026/12/09/meeting-notice-tree-committee-meeting-wednesday-december-16-2026-300-p-m/",
+    "https://henlopenacres.delaware.gov/2026/12/04/meeting-notice-investment-committee-meeting-friday-december-11-2026-900a-m/"
+   ],
+   "planning": [
+    "https://henlopenacres.delaware.gov/planning-commission/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Agendas & Minutes",
+   "url": "https://henlopenacres.delaware.gov/past-meeting-agendas-minutes/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "lewes-city-sussex-de",
+  "name": "City of Lewes",
+  "county": "Sussex",
+  "type": "city",
+  "population": 3303,
+  "urls": [
+   "http://ci.lewes.de.us"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.ci.lewes.de.us/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "CivicPlus"
+  ],
+  "vendors": {
+   "iCompass/CivicWeb": [
+    "lewes.civicweb.net"
+   ],
+   "YouTube (video)": [
+    "youtube.com/channel/ucepryr-wld-enlxusmxs6rw"
+   ]
+  },
+  "links": {
+   "meetings": [
+    "https://lewes.civicweb.net/Portal/MeetingSchedule.aspx",
+    "https://www.ci.lewes.de.us/calendar.aspx?CID=25,14",
+    "https://www.ci.lewes.de.us/calendar.aspx?view=list&year=2026&month=12&day=11&CID=25,14",
+    "https://www.ci.lewes.de.us/calendar.aspx?view=list&year=2026&month=12&day=17&CID=25,14",
+    "https://www.ci.lewes.de.us/calendar.aspx?view=list&year=2026&month=12&day=21&CID=25,14",
+    "https://www.ci.lewes.de.us/calendar.aspx?view=list&year=2026&month=12&day=24&CID=25,14"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "Meeting Calendar",
+   "url": "https://lewes.civicweb.net/Portal/MeetingSchedule.aspx"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "robots.txt present; blocks AI crawlers",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "frankford-town-sussex-de",
+  "name": "Frankford Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 790,
+  "urls": [
+   "https://frankford.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Frankford,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://frankford.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://frankford.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://frankford.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://frankford.delaware.gov/events/",
+    "https://frankford.delaware.gov/past-meeting-minutes-agendas/",
+    "https://frankford.delaware.gov/2025/05/13/planning-and-zoning-meeting-5-20-2025-at-600pm/",
+    "https://frankford.delaware.gov/2025/04/29/town-council-meeting-may-62025-at-700pm/",
+    "https://frankford.delaware.gov/2025/04/08/budget-workshop-meeting-4-16-2025-at-600pm/",
+    "https://frankford.delaware.gov/2025/03/31/town-council-meeting-4-7-2025-at-7pm/"
+   ],
+   "planning": [
+    "https://frankford.delaware.gov/2025/05/13/planning-and-zoning-meeting-5-20-2025-at-600pm/"
+   ],
+   "zoning": [
+    "https://frankford.delaware.gov/zoning-map/",
+    "https://frankford.delaware.gov/2025/05/13/planning-and-zoning-meeting-5-20-2025-at-600pm/"
+   ],
+   "notices": [
+    "https://frankford.delaware.gov/2025/04/29/public-hearing-may-62025-at-600pm/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://frankford.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "farmington-town-kent-de",
+  "name": "Farmington Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 92,
+  "urls": [
+   "https://www.farmingtondelaware.com/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Farmington,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.farmingtondelaware.com/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {},
+  "links": {
+   "meetings": [
+    "http://www.farmingtondelaware.com/meetings.htm"
+   ]
+  },
+  "doc_page": {
+   "kind": "meetings",
+   "text": "Mayor & Council Meetings",
+   "url": "https://www.farmingtondelaware.com/meetings.htm"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": null,
+   "has_2026": false
+  },
+  "robots": "no robots.txt",
+  "notes": [],
+  "generator": "",
+  "credit": ""
+ },
+ {
+  "key": "milton-town-sussex-de",
+  "name": "Milton Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 3291,
+  "urls": [
+   "https://milton.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Milton,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://www.milton.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [],
+  "vendors": {
+   "iCompass/CivicWeb": [
+    "i.civicweb.net",
+    "miltondelaware.civicweb.net"
+   ]
+  },
+  "links": {
+   "agendas": [
+    "https://miltondelaware.civicweb.net/Portal/"
+   ],
+   "minutes": [
+    "https://www.milton.delaware.gov/page/past-meetings-minutes"
+   ],
+   "meetings": [
+    "https://www.milton.delaware.gov/page/past-meetings-minutes",
+    "https://miltondelaware.civicweb.net/Portal/"
+   ],
+   "planning": [
+    "https://www.milton.delaware.gov/page/planning-and-code-enforcement"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Agendas & Meetings",
+   "url": "https://miltondelaware.civicweb.net/Portal/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2021,
+   "has_2026": false
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "",
+  "credit": "Apptegy  Visit us to learn more"
+ },
+ {
+  "key": "ellendale-town-sussex-de",
+  "name": "Ellendale Town",
+  "county": "Sussex",
+  "type": "town",
+  "population": 487,
+  "urls": [
+   "https://ellendale.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Ellendale,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://ellendale.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://ellendale.delaware.gov/minutes-agendas/"
+   ],
+   "minutes": [
+    "https://ellendale.delaware.gov/minutes-agendas/"
+   ],
+   "meetings": [
+    "https://ellendale.delaware.gov/events/planning-zoning-meeting-61/"
+   ],
+   "planning": [
+    "https://ellendale.delaware.gov/planning-commission/",
+    "https://ellendale.delaware.gov/events/planning-zoning-meeting-61/"
+   ],
+   "zoning": [
+    "https://ellendale.delaware.gov/events/planning-zoning-meeting-61/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Minutes & Agendas",
+   "url": "https://ellendale.delaware.gov/minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ },
+ {
+  "key": "hartly-town-kent-de",
+  "name": "Hartly Town",
+  "county": "Kent",
+  "type": "town",
+  "population": 73,
+  "urls": [
+   "https://hartly.delaware.gov/"
+  ],
+  "wiki_href": "https://en.wikipedia.org/wiki/Hartly,_Delaware",
+  "state": "DE",
+  "state_name": "Delaware",
+  "independent": false,
+  "staged": true,
+  "reachable": true,
+  "final_url": "https://hartly.delaware.gov/",
+  "status": 200,
+  "blocked": false,
+  "cms": [
+   "WordPress"
+  ],
+  "vendors": {},
+  "links": {
+   "agendas": [
+    "https://hartly.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "minutes": [
+    "https://hartly.delaware.gov/past-meeting-minutes-agendas/"
+   ],
+   "meetings": [
+    "https://hartly.delaware.gov/events/",
+    "https://hartly.delaware.gov/past-meeting-minutes-agendas/",
+    "https://hartly.delaware.gov/2026/08/20/public-meeting-october-8-2026/ ",
+    "https://hartly.delaware.gov/2026/08/20/public-meeting-october-8-2026/",
+    "https://hartly.delaware.gov/2026/08/06/public-meeting-august-13-2026/",
+    "https://hartly.delaware.gov/2026/06/09/change-in-junes-public-meeting-date/"
+   ]
+  },
+  "doc_page": {
+   "kind": "agendas",
+   "text": "Past Meeting Minutes & Agendas",
+   "url": "https://hartly.delaware.gov/past-meeting-minutes-agendas/"
+  },
+  "doc_page_profile": {
+   "pdf_links": 0,
+   "newest_year": 2026,
+   "has_2026": true
+  },
+  "robots": "robots.txt present",
+  "notes": [],
+  "generator": "WordPress 7.1.5",
+  "credit": ""
+ }
+]
