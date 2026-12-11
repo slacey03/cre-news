@@ -19,7 +19,7 @@ srcs.append(("Chester", "https://www.chescoplanning.org/AboutUs/BoardPackets/202
 c = connect()
 random.seed(21)
 rows = c.execute("""select d.id, d.url from documents d join plan_docs p on p.document_id = d.id
-   where p.status = 'ok' and coalesce(p.sheets,0) = 0 and d.pages >= 8 order by random() limit 15""").fetchall()
+   where p.status = 'ok' and coalesce(p.sheets,0) = 0 and d.pages >= 8 order by random() limit 45""").fetchall()
 for i, u in rows: srcs.append(("Ours:" + i.split("/")[0], u))
 kept_imgs = []
 SW = set("the of and to a in is for with that on as be by this will are or from at it an which have has was were shall not".split())
@@ -54,7 +54,7 @@ for name, u in srcs:
             if max(w, h) >= ps.MIN_LONG_SIDE: ok, why = ps.is_drawing(page)
             else: ok, why = ps.is_reduced_plan(page)
             if ok: keep.append((i, why))
-            if ok or (name == "LVPC" and (i + 1) in (20, 62, 64)): print("FEAT", name, i + 1, ok, why[:60], feats(page))
+            if ok: print("FEAT", name, i + 1, ok, why[:60], feats(page))
         print("SRC", name, "pages", len(doc), "kept", len(keep), "secs", round(time.time() - t), "|", [f"p{i+1}:{w[:28]}" for i, w in keep[:6]])
         for i, why in keep[:3]:
             pg = doc[i]; z = 420 / max(pg.rect.width, pg.rect.height)
