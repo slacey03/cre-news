@@ -53,7 +53,12 @@ SITES = [
     ("west-reading-berks", "West Reading Borough", "Berks", [
         ("https://westreadingborough.com/borough-council/borough-council-meeting-agendas/", "Borough Council", {"match": r"/wp-content/uploads/"}),
         ("https://westreadingborough.com/borough-council/borough-council-meeting-minutes/", "Borough Council", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
-        ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
+        ("https://westreadingborough.com/planning-commission/planning-commission-meeting-minutes/", "Planning Commission", {"match": r"/wp-content/uploads/", "kind": "minutes"}),
+        ("https://westreadingborough.com/planning-commission/planning-commission-meeting-agendas/", "Planning Commission", {"match": r"/wp-content/uploads/"}),
+        ("https://westreadingborough.com/zoning-hearing-board/zoning-appeal-hearing/", "Zoning Hearing Board", {"match": r"/wp-content/uploads/"})]),
+    # Robeson (Dec 2026): one page lists every board's agendas and minutes, files on the site builder's CDN
+    ("robeson-berks", "Robeson Township", "Berks", [
+        ("https://www.robesontownship.com/meeting-minutes-agendas", None, {"doc": r"cdn-website\.com/.*\.pdf", "default": "Board of Supervisors"})]),
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("fleetwood-berks", "Fleetwood Borough", "Berks", [
@@ -278,9 +283,17 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     doc_rx = re.compile(opts["doc"], re.I) if opts.get("doc") else DOC
     match_rx = re.compile(opts["match"], re.I) if opts.get("match") else None
     soup = BeautifulSoup(html, "html.parser")
+    # some site builders (Revize) set <base href>: relative links resolve against it, not the page's own folder.
+    # Use it only where it changes the path, so links on other sites keep the same URL (and the same doc_id).
+    base_tag = soup.find("base", href=True)
+    base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
     best = {}
     for a in soup.find_all("a", href=True):
         url = urljoin(page_url, a["href"].strip()).split("#")[0]
+        if base:
+            via_base = urljoin(base, a["href"].strip()).split("#")[0]
+            if urlparse(via_base).path != urlparse(url).path:
+                url = via_base
         if not doc_rx.search(url):
             continue
         text = " ".join(a.get_text(" ", strip=True).replace("\xa0", " ").split())

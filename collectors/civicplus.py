@@ -29,6 +29,8 @@ MUNICIPALITIES = [
     {"key": "easton", "name": "City of Easton", "county": "Northampton", "base": "https://www.easton-pa.com"},
     {"key": "emmaus", "name": "Emmaus Borough", "county": "Lehigh", "base": "https://www.emmauspa.gov"},
     {"key": "catasauqua", "name": "Catasauqua Borough", "county": "Lehigh", "base": "https://www.catasauqua.org"},
+    # Lower Macungie: lowermac.org stopped answering; the township's CivicPlus site is lowermac.com
+    {"key": "lower-macungie", "name": "Lower Macungie Township", "county": "Lehigh", "base": "https://www.lowermac.com"},
     {"key": "slatington", "name": "Slatington Borough", "county": "Lehigh", "base": "https://www.slatington.org"},
     # Berks County (Nov 2026)
     {"key": "boyertown-berks", "name": "Boyertown Borough", "county": "Berks", "base": "https://www.boyertownborough.org"},
