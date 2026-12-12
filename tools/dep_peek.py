@@ -1,25 +1,16 @@
-"""Probe: check the Market Pulse views (aggregates only)."""
-import os, sys, json, time
+"""Probe: how much CRE news does NewsTracker find in each part of PA? (counts only)"""
+import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
 conn = connect()
-t = time.time()
-rows = conn.execute("select grp, sum(projects), sum(sqft)::bigint, sum(sqft_n), sum(units)::bigint, sum(units_n) from project_pulse_state group by 1 order by 2 desc").fetchall()
-print(f"T statewide 12 months ({time.time()-t:.2f}s):"); [print("T  ", r) for r in rows]
-for r in conn.execute("select month, sum(projects) from project_pulse_state group by 1 order by 1"): print("T month:", r)
-for r in conn.execute("select grp, units, units_n from pulse_mv where units is not null order by units desc limit 4"): print("T big units:", r)
-print("T mv rows:", conn.execute("select count(*) from pulse_mv").fetchone())
-def as_role(role, claims, q):
-    conn.execute("begin"); conn.execute(f"set local role {role}")
-    conn.execute("select set_config('request.jwt.claims', %s, true)", (json.dumps(claims),))
-    try: n = conn.execute(q).fetchone()
-    except Exception as e: n = "refused: " + str(e)[:80]
-    conn.execute("rollback"); return n
-owner = conn.execute("""select u.id, u.email from auth.users u join members m on m.email_hash = encode(sha256(convert_to(lower(u.email),'UTF8')),'hex')
-                        where m.note ilike '%(owner)%' limit 1""").fetchone()
-mem = {"sub": str(owner[0]), "role": "authenticated", "email": owner[1]}
-print("T member Lehigh:", as_role("authenticated", mem, "select sum(projects), sum(units)::int, sum(sqft)::bigint from project_pulse_county where county='Lehigh'"))
-print("T public county view:", as_role("anon", {"role": "anon"}, "select count(*) from project_pulse_county"))
-print("T public statewide view:", as_role("anon", {"role": "anon"}, "select count(*) from project_pulse_state"))
-print("T public raw table:", as_role("anon", {"role": "anon"}, "select count(*) from pulse_mv"))
-print("T non-member county view:", as_role("authenticated", {"sub": "00000000-0000-0000-0000-000000000000", "role": "authenticated", "email": "x@example.com"}, "select count(*) from project_pulse_county"))
+print("T keys:", conn.execute("select data from news_articles order by published_ts desc limit 1").fetchone()[0].keys())
+tot = conn.execute("select count(*), min(published_ts), max(published_ts) from news_articles").fetchone(); print("T total:", tot)
+for r in conn.execute("""select coalesce(reg, '(none)'), count(*) filter (where published_ts > now() - interval '30 days'), count(*) filter (where published_ts > now() - interval '90 days')
+     from news_articles, lateral (select jsonb_array_elements_text(case when jsonb_typeof(data->'regions')='array' then data->'regions' else '[]' end) reg) x
+     group by 1 order by 3 desc"""): print("T region:", r)
+for r in conn.execute("""select c, count(*) filter (where published_ts > now() - interval '90 days') n90
+     from news_articles, lateral (select jsonb_array_elements_text(case when jsonb_typeof(data->'counties')='array' then data->'counties' else '[]' end) c) x
+     group by 1 order by 2 desc"""): print("T county:", r)
+print("T no county 90d:", conn.execute("""select count(*) from news_articles where published_ts > now() - interval '90 days'
+     and (data->'counties' is null or jsonb_typeof(data->'counties') <> 'array' or jsonb_array_length(data->'counties') = 0)""").fetchone())
+for r in conn.execute("""select data->>'source', count(*) from news_articles where published_ts > now() - interval '90 days' group by 1 order by 2 desc limit 40"""): print("T source:", r)
