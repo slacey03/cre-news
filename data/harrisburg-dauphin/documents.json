@@ -884,6 +884,21 @@
   "title": "Agenda",
   "url": "https://harrisburgpa.gov/ZHB Agenda (05.18.2026) RESULTS.pdf?t=202605262130130"
  },
+ "agenda81815b91713d": {
+  "board": "Planning Commission",
+  "chars": 609987,
+  "collected_at": "2026-12-12T13:11:04+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-08-05",
+  "municipality": "City of Harrisburg",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 300,
+  "source_page": "https://harrisburgpa.gov/government/boards_commissions/planning_commission.php",
+  "title": "Packet",
+  "url": "https://harrisburgpa.gov/HPC Website Packet (08.05.2026).pdf?t=202608041518140"
+ },
  "agenda8270b3bdfaf4": {
   "board": "Zoning Hearing Board",
   "chars": 79888,

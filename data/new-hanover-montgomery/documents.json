@@ -1,0 +1,47 @@
+{
+ "agenda00f2e222a04e": {
+  "board": "Planning Commission",
+  "chars": 265,
+  "collected_at": "2026-12-12T13:09:25+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-06-24",
+  "municipality": "New Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://newhanoverpa.gov/departments/planning/active_plans.php",
+  "title": "Revised Sketch Plan (06-24-26)",
+  "url": "https://newhanoverpa.gov/Images/Departments/Planning/Active Plans/ALT Sketch Plan PRM-NHT-01.pdf?t=202607091231250"
+ },
+ "agenda2585d5adf090": {
+  "board": "Planning Commission",
+  "chars": 22143,
+  "collected_at": "2026-12-12T13:09:32+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-07-10",
+  "municipality": "New Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://newhanoverpa.gov/departments/planning/active_plans.php",
+  "title": "Updated Waiver List",
+  "url": "https://newhanoverpa.gov/Documents/Departments/Planning/Active Plans/6_2026-07-10 - NHT Township Waiver Letter_Revision 4.pdf?t=202607131244360"
+ },
+ "agenda7d3dd3197555": {
+  "board": "Planning Commission",
+  "chars": 1228,
+  "collected_at": "2026-12-12T13:09:36+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-12",
+  "municipality": "New Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://newhanoverpa.gov/departments/planning/active_plans.php",
+  "title": "Authorization to Post Full Plan Set on Township Website",
+  "url": "https://newhanoverpa.gov/Documents/Departments/Planning/Active Plans/Trotter's Gait Authorization.pdf?t=202606171529290"
+ }
+}
