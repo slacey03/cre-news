@@ -1173,6 +1173,7 @@ async function loadData() {
       ok = !!(await SB.rpc('has_news')).data;
       const nl = document.getElementById('nav-login');
       if (nl) { nl.textContent = 'Log out'; nl.href = '#'; nl.onclick = e => { e.preventDefault(); SB.auth.signOut().then(() => location.reload()); }; }
+      document.querySelector('.brand-nav a[href="/dashboard"]')?.insertAdjacentHTML('afterend', '<a href="/watchlist">My Watchlist</a><a href="/property-watch">Property Watch</a>');   // members' own pages
     }
     if (!ok) return showTeaser(!!session);
     let rows = [];

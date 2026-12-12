@@ -495,6 +495,7 @@ const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb
 sb.auth.getSession().then(({ data }) => {
   const nl = document.getElementById('nav-login');
   if (data.session && nl) { nl.textContent = 'Log out'; nl.onclick = e => { e.preventDefault(); sb.auth.signOut().then(() => location.reload()); }; }
+  if (data.session) document.querySelector('.brand-nav a[href="/dashboard"]')?.insertAdjacentHTML('afterend', '<a href="/watchlist">My Watchlist</a><a href="/property-watch">Property Watch</a>');   // members' own pages
 });
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const num = n => n == null ? '–' : Number(n).toLocaleString('en-US');
