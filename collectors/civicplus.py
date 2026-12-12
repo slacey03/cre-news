@@ -69,7 +69,7 @@ MUNICIPALITIES = [
     {"key": "upper-moreland-montgomery", "name": "Upper Moreland Township", "county": "Montgomery", "base": "https://www.uppermoreland.org"},
     {"key": "marple-delaware", "name": "Marple Township", "county": "Delaware", "base": "https://www.marpletwp.com"},
     {"key": "west-goshen-chester", "name": "West Goshen Township", "county": "Chester", "base": "https://www.westgoshen.org"},
-    {"key": "peters-washington", "name": "Peters Township", "county": "Washington", "base": "https://www.peterstownship.com"},
+    # peters-washington moved to the page watcher (Plans Under Review page, Dec 2026): its Agenda Center is empty
     {"key": "west-mifflin-allegheny", "name": "West Mifflin Borough", "county": "Allegheny", "base": "https://www.westmifflin.gov"},
     {"key": "murrysville-westmoreland", "name": "Murrysville Borough", "county": "Westmoreland", "base": "https://www.murrysville.com"},
     {"key": "baldwin-allegheny", "name": "Baldwin Borough", "county": "Allegheny", "base": "https://www.baldwinborough.org"},
