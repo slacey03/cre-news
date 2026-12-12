@@ -1,17 +1,46 @@
-"""Probe: why does a complimentary member see 'expired'? Emails are masked."""
-import os, sys
-sys.path.insert(0, os.path.dirname(__file__))
+"""Probe: plan coverage, plan spot-check, problem towns. Emails never printed."""
+import os, sys, re, subprocess
+sys.path.insert(0, os.path.dirname(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
 from db import connect
 conn = connect()
-H = '5d06a7b7b0020c7e86741b981839ce6b4d920b7a6674d67c9d79121f5fd87c7a'
-mask = lambda e: (e[0] + '***@' + e.split('@')[1]) if e and '@' in e else e
-print("member row:", conn.execute("select note, expires_at, expires_at > now() from members where email_hash=%s", (H,)).fetchone())
-u = conn.execute("""select email, created_at, last_sign_in_at, email_confirmed_at from auth.users
-                    where encode(sha256(convert_to(lower(email),'UTF8')),'hex')=%s""", (H,)).fetchone()
-print("sign-in account with that email:", (mask(u[0]), u[1], u[2], u[3]) if u else None)
-for e, c, l in conn.execute("""select email, created_at, last_sign_in_at from auth.users
-     where email ilike '%skyline%' or email ilike '%sunny%' order by created_at"""):
-    h = __import__('hashlib').sha256(e.strip().lower().encode()).hexdigest()
-    m = conn.execute("select note, expires_at from members where email_hash=%s", (h,)).fetchone()
-    t = conn.execute("select * from trials where email_hash=%s", (h,)).fetchone() if conn.execute("select to_regclass('public.trials')").fetchone()[0] else None
-    print("account:", mask(e), "created", c, "last sign-in", l, "| member:", m, "| trial:", t[1:] if t else None)
+q = lambda s, *a: conn.execute(s, a).fetchall()
+print("COVERAGE", q("select count(*), count(distinct project_id) from plan_links"))
+print("SHEETS", q("select count(*), count(distinct document_id) from plan_sheets"))
+print("DOCS checked", q("select count(*), sum((status='ok')::int) from plan_docs"))
+print("by status", q("select status, count(*) from plan_docs group by 1 order by 2 desc limit 8"))
+print("LEFT", q("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)') and coalesce(d.kind,'') <> 'minutes'
+   and d.url like 'http%%' and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector,1) >= 2)"""))
+print("links by day", q("select s.created_at::date, count(*) from plan_links l join plan_sheets s using (document_id, page) group by 1 order by 1 desc limit 6"))
+print("\nSPOT CHECK (newest links)")
+for r in q("""select l.project_id, p.name, l.document_id, l.page, round(l.score::numeric,2), l.label, l.how, left(regexp_replace(coalesce(s.text,''),'\\s+',' ','g'),220), d.title
+              from plan_links l join plan_sheets s using (document_id, page) left join projects p on p.id = l.project_id left join documents d on d.id = l.document_id
+              order by s.created_at desc limit 25"""):
+    print(" ", r)
+print("\nLOW SCORE links", q("select count(*) from plan_links where score < 0.5"))
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
+os.environ["LOOKBACK_DAYS"] = "190"
+print("\nPAGEWATCH TEST")
+out = subprocess.run([sys.executable, "-u", "collectors/pagewatch.py", "tobyhanna-monroe", "benner-centre", "north-heidelberg-berks"], capture_output=True, text=True, timeout=1500)
+print(EMAIL.sub("[email]", (out.stdout + out.stderr)[-5000:]))
+from civicplus import PoliteSession
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+for base, paths in [("https://northheidelbergtwp.org", ["/", "/sitemap.xml", "/wp-sitemap.xml"]),
+                    ("https://tobyhannatownshippa.gov", ["/", "/board-of-supervisors-2026/", "/planning-commission-2026/"]),
+                    ("https://bennertownship.org", ["/planning-zoning/planning-commission/"])]:
+    s = PoliteSession(base)
+    for p in paths:
+        try:
+            r = s.get(base + p)
+            print(f"\n== {base+p} {r.status_code} {len(r.text)}")
+            if "xml" in p:
+                print("\n".join(x for x in re.findall(r"<loc>([^<]+)</loc>", r.text) if re.search(r"agenda|minute|meeting|supervisor|planning|zoning|sitemap", x, re.I))[:3000]); continue
+            soup = BeautifulSoup(r.text, "html.parser")
+            seen = set()
+            for a in soup.find_all("a", href=True):
+                h = urljoin(base + p, a["href"]); t = a.get_text(" ", strip=True)[:60]
+                if h in seen or not re.search(r"agenda|minute|meeting|supervisor|planning|zoning|\.pdf", h + " " + t, re.I): continue
+                seen.add(h); print("  ", t, "|", h[:160])
+                if len(seen) > 45: break
+        except Exception as e:
+            print("!", base + p, str(e)[:150])

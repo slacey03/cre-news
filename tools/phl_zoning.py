@@ -49,7 +49,7 @@ where permitdescription ilike '%%zoning%%' and permitissuedate >= '{SINCE}'
   and typeofwork in ('New construction, addition, GFA change', 'Combined Lot Line Relocation and New Development', 'Change of Use')
   -- commercial work, or residential that is multifamily / mixed use (single-family rowhome builds would bury the rest)
   and (commercialorresidential ilike 'commercial%%'
-       or approvedscopeofwork ~* '(multi[- ]?family|mixed[- ]use|apartment|\m([3-9]|[1-9][0-9]+)\M[ -]*(dwelling |residential )?units)')
+       or approvedscopeofwork ~* '(multi[- ]?family|mixed[- ]use|apartment|\\m([3-9]|[1-9][0-9]+)\\M[ -]*(dwelling |residential )?units)')
 """
 
 
