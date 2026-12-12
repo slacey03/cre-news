@@ -539,6 +539,21 @@
   "title": "November 18",
   "url": "https://www.akron-pa.com/wp-content/uploads/2025/11/agenda-council-meeting-2025-11-18.pdf"
  },
+ "agendadef8ccc50ab2": {
+  "board": "Borough Council",
+  "chars": 1039,
+  "collected_at": "2026-12-12T00:28:40+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Akron Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.akron-pa.com/communications/meeting-minutes",
+  "title": "December 14",
+  "url": "https://www.akron-pa.com/wp-content/uploads/2026/12/1.-agenda-council-meeting-2026.12.14.pdf"
+ },
  "agendae016910be9e7": {
   "board": "Borough Council",
   "chars": 889,
@@ -1034,6 +1049,21 @@
   "title": "Revenue Expense",
   "url": "https://www.akron-pa.com/wp-content/uploads/2025/02/07-Jan-2025-Rev-Exp-Summary-corrected.pdf"
  },
+ "minutes550c08c6e6d0": {
+  "board": "Borough Council",
+  "chars": 1025,
+  "collected_at": "2026-12-12T00:28:36+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Akron Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.akron-pa.com/communications/meeting-minutes",
+  "title": "Revenue Expense",
+  "url": "https://www.akron-pa.com/wp-content/uploads/2026/12/Nov-2026-Rev-Exp-Summary.pdf"
+ },
  "minutes57144d4d7d98": {
   "board": "Borough Council",
   "chars": 997,
@@ -1303,6 +1333,21 @@
   "source_page": "https://www.akron-pa.com/communications/meeting-minutes",
   "title": "Cash Balance",
   "url": "https://www.akron-pa.com/wp-content/uploads/2026/07/June-2026-Cash-Balances.pdf"
+ },
+ "minutes8437d5f966cd": {
+  "board": "Borough Council",
+  "chars": 1507,
+  "collected_at": "2026-12-12T00:28:30+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Akron Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.akron-pa.com/communications/meeting-minutes",
+  "title": "Cash Balance",
+  "url": "https://www.akron-pa.com/wp-content/uploads/2026/12/Nov-2026-Cash-Sheet.pdf"
  },
  "minutes85faefdf2f84": {
   "board": "Borough Council",

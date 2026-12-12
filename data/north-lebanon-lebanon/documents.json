@@ -149,6 +149,21 @@
   "title": "ZHB Case #1-2025",
   "url": "https://northlebanontwppa.gov/wp-content/uploads/2025/02/Agenda-2-25-2025-for-ZHB-Case-1-2025.pdf"
  },
+ "agenda8a0ad8021bc7": {
+  "board": "Planning Commission",
+  "chars": 2342,
+  "collected_at": "2026-12-12T00:33:10+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "North Lebanon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://northlebanontwppa.gov/planning-commission/",
+  "title": "December 14 Agenda",
+  "url": "https://northlebanontwppa.gov/wp-content/uploads/2026/12/12.14.26-PC-Agenda.pdf"
+ },
  "agenda92b40ea4d54e": {
   "board": "Planning Commission",
   "chars": 21320,
@@ -733,6 +748,21 @@
   "source_page": "https://northlebanontwppa.gov/board-of-supervisors/",
   "title": "March 16 Minutes",
   "url": "https://northlebanontwppa.gov/wp-content/uploads/2026/05/3-16-2026-BOS-Meeting.pdf"
+ },
+ "minutesb276532aa568": {
+  "board": "Board of Supervisors",
+  "chars": 6551,
+  "collected_at": "2026-12-12T00:33:05+00:00",
+  "county": "Lebanon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "North Lebanon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://northlebanontwppa.gov/board-of-supervisors/",
+  "title": "November 12 Joint Meeting Minutes",
+  "url": "https://northlebanontwppa.gov/wp-content/uploads/2026/12/11-12-26-Joint-Minutes.pdf"
  },
  "minutesb4612906a248": {
   "board": "Planning Commission",

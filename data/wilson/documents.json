@@ -764,6 +764,21 @@
   "title": "Augus 10, 2026",
   "url": "https://www.wilsonborough.org/wp-content/uploads/2026/08/2026-0810.pdf"
  },
+ "agendac7dbc93049ef": {
+  "board": "Borough Council",
+  "chars": 989,
+  "collected_at": "2026-12-12T00:28:23+00:00",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Wilson Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.wilsonborough.org/boards-and-commissions/council/council-meeting-agendas/",
+  "title": "December 14, 2026",
+  "url": "https://www.wilsonborough.org/wp-content/uploads/2026/12/2026-12-14.pdf"
+ },
  "agendad0d2d2580656": {
   "board": "Planning Commission",
   "chars": 849,
