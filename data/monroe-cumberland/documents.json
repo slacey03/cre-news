@@ -419,6 +419,36 @@
   "title": "June 4, 2025 - Regular Meeting",
   "url": "https://monroetwp.net/2025 PC Agendas/PCAGENDA-June 2025.pdf?t=202505230814420"
  },
+ "agenda34e17473dac8": {
+  "board": "Planning Commission",
+  "chars": 5886,
+  "collected_at": "2026-12-12T01:07:35+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-11-02",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "Engineer's Comments",
+  "url": "https://monroetwp.net/Pending Subdivision comments/2026-11-2 - Kuhn Road - Final Subdivision Plan Review.pdf?t=202611021418370"
+ },
+ "agenda373c33e147c3": {
+  "board": "Planning Commission",
+  "chars": 1926,
+  "collected_at": "2026-12-12T01:07:31+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-10-27",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "Zoning Comments",
+  "url": "https://monroetwp.net/Pending Subdivision comments/2026.10.27 - Zoning Review - Kuhn Road Subdivision - Romano.pdf?t=202610281450420"
+ },
  "agenda39239026441a": {
   "board": "Board of Supervisors",
   "chars": 1428,
@@ -644,6 +674,21 @@
   "title": "September 14, 2026 - Regular Meeting",
   "url": "https://monroetwp.net/2026 Rec Board Agenda/2026-09 agenda.pdf?t=202609101506180"
  },
+ "agenda5ccd7e41dcdd": {
+  "board": "Planning Commission",
+  "chars": 4428,
+  "collected_at": "2026-12-12T01:07:24+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-10-20",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "County Comments",
+  "url": "https://monroetwp.net/Pending Subdivision comments/Kuhn Road-Final-SD-Review Report-2026-10-20.pdf?t=202611041202370"
+ },
  "agenda5e2d44eae55c": {
   "board": "Board of Supervisors",
   "chars": 1773,
@@ -703,6 +748,21 @@
   "source_page": "https://monroetwp.net/rec_board_meeting_minutes.php",
   "title": "August 10, 2026 - Regular Meeting",
   "url": "https://monroetwp.net/2026 Rec Board Agenda/2026-08 agenda.pdf?t=202608061215150"
+ },
+ "agenda622f89a62d16": {
+  "board": "Planning Commission",
+  "chars": 24752,
+  "collected_at": "2026-12-12T01:08:02+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-12",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "Revised Plan",
+  "url": "https://monroetwp.net/Pending Subdivision comments/SD Plans.pdf?t=202612041307110"
  },
  "agenda650c0a5eb031": {
   "board": "Board of Supervisors",
@@ -793,6 +853,21 @@
   "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
   "title": "December 10, 2026 - Regular Meeting",
   "url": "https://monroetwp.net/2026 BOS Agendas/BOS Draft Agenda - 12-10-2026 -1.pdf?t=202612091050550"
+ },
+ "agenda6f35c4cab44f": {
+  "board": "Planning Commission",
+  "chars": 20283,
+  "collected_at": "2026-12-12T01:07:46+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-12",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "Kuhn Road Final Subdivision (Romano)",
+  "url": "https://monroetwp.net/Pending Subdivision comments/Kuhn Road for website.pdf?t=202610271013070"
  },
  "agenda7081da184af5": {
   "board": "Township Meetings",
@@ -1138,6 +1213,21 @@
   "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
   "title": "December 12, 2024 - Regular meeting (revised)",
   "url": "https://monroetwp.net/2024 BOS Agendas/Agenda2 - 12-12-24-2.pdf?t=202412111113210"
+ },
+ "agendaabf25d345976": {
+  "board": "Planning Commission",
+  "chars": 3772,
+  "collected_at": "2026-12-12T01:07:41+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-04",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://monroetwp.net/departments/planning_commission/pending_subdivision.php",
+  "title": "- Engineer's Comments",
+  "url": "https://monroetwp.net/Pending Subdivision comments/2026-12-4 - Kuhn Road - Final Subdivision Plan Review.pdf?t=202612041307460"
  },
  "agendaae184313e4e8": {
   "board": "Planning Commission",
