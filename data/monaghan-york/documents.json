@@ -194,6 +194,21 @@
   "title": "Board of Supervisors",
   "url": "https://www.monaghantownship.com/AgendaCenter/ViewFile/Agenda/_11092026-48"
  },
+ "agenda_12142026-50": {
+  "board": "Board of Supervisors",
+  "chars": 1139,
+  "collected_at": "2026-12-12T00:31:30+00:00",
+  "county": "York",
+  "doc_id": "agenda_12142026-50",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Monaghan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "December Board of Supervisors Meeting",
+  "url": "https://www.monaghantownship.com/AgendaCenter/ViewFile/Agenda/_12142026-50"
+ },
  "agenda_12152026-49": {
   "board": "Planning Commission",
   "chars": 298,

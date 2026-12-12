@@ -1214,6 +1214,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_10072026-921"
  },
+ "minutes_10132026-923": {
+  "board": "Planning Commission",
+  "chars": 2962,
+  "collected_at": "2026-12-12T00:31:33+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10132026-923",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Kennett Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_10132026-923"
+ },
  "minutes_10212026-924": {
   "board": "Board of Supervisors",
   "chars": 11441,
@@ -1243,6 +1258,21 @@
   "pages": 4,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_11042026-927"
+ },
+ "minutes_11102026-929": {
+  "board": "Planning Commission",
+  "chars": 1946,
+  "collected_at": "2026-12-12T00:31:23+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-929",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Kennett Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_11102026-929"
  },
  "minutes_11182026-930": {
   "board": "Board of Supervisors",
