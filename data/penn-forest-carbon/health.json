@@ -110,5 +110,12 @@
 "found": 358,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T03:37:46+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://pennforesttownship.org/supervisor-minutes/: HTTPSConnectionPool(host='pennforesttownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='pennforesttownship.org', port=443) at 0x7b048c3965d0>, 'Connection to pennforesttownship."
 }
 ]
