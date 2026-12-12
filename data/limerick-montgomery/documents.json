@@ -224,6 +224,36 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_06112026-630"
  },
+ "agenda_06162026-631": {
+  "board": "Board of Supervisors",
+  "chars": 40589,
+  "collected_at": "2026-12-12T13:22:12+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_06162026-631",
+  "kind": "agenda",
+  "meeting_date": "2026-06-16",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 45,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_06162026-631"
+ },
+ "agenda_06232026-632": {
+  "board": "Board of Supervisors",
+  "chars": 217775,
+  "collected_at": "2026-12-12T13:21:12+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_06232026-632",
+  "kind": "agenda",
+  "meeting_date": "2026-06-23",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 123,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_06232026-632"
+ },
  "agenda_07072026-634": {
   "board": "Board of Supervisors",
   "chars": 63198,
@@ -268,6 +298,36 @@
   "pages": 1,
   "title": "BOS Agenda",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_07132026-635"
+ },
+ "agenda_07212026-636": {
+  "board": "Board of Supervisors",
+  "chars": 40657,
+  "collected_at": "2026-12-12T13:20:30+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_07212026-636",
+  "kind": "agenda",
+  "meeting_date": "2026-07-21",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 59,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_07212026-636"
+ },
+ "agenda_07282026-637": {
+  "board": "Board of Supervisors",
+  "chars": 214717,
+  "collected_at": "2026-12-12T13:19:30+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_07282026-637",
+  "kind": "agenda",
+  "meeting_date": "2026-07-28",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 81,
+  "title": "BOS Agenda & packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_07282026-637"
  },
  "agenda_08032026-639": {
   "board": "Planning Commission",
@@ -314,6 +374,21 @@
   "title": "Planning Commission - CANCELLED",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_08132026-640"
  },
+ "agenda_08182026-641": {
+  "board": "Board of Supervisors",
+  "chars": 516918,
+  "collected_at": "2026-12-12T13:18:20+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_08182026-641",
+  "kind": "agenda",
+  "meeting_date": "2026-08-18",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_08182026-641"
+ },
  "agenda_08192026-642": {
   "board": "Board of Supervisors",
   "chars": 91041,
@@ -343,6 +418,21 @@
   "pages": 47,
   "title": "BOS Agenda & Packet",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_09012026-643"
+ },
+ "agenda_09082026-645": {
+  "board": "Board of Supervisors",
+  "chars": 516994,
+  "collected_at": "2026-12-12T13:17:04+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_09082026-645",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_09082026-645"
  },
  "agenda_09102026-644": {
   "board": "Planning Commission",
@@ -404,6 +494,36 @@
   "title": "BOS Meeting - Budget Presentation",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_09222026-648"
  },
+ "agenda_10012026-649": {
+  "board": "Board of Supervisors",
+  "chars": 516918,
+  "collected_at": "2026-12-12T13:15:47+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_10012026-649",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_10012026-649"
+ },
+ "agenda_10062026-651": {
+  "board": "Board of Supervisors",
+  "chars": 35587,
+  "collected_at": "2026-12-12T13:15:40+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_10062026-651",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 83,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_10062026-651"
+ },
  "agenda_10082026-650": {
   "board": "Planning Commission",
   "chars": 1898,
@@ -433,6 +553,36 @@
   "pages": 1,
   "title": "BOS Agenda",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_10132026-652"
+ },
+ "agenda_10202026-653": {
+  "board": "Board of Supervisors",
+  "chars": 211061,
+  "collected_at": "2026-12-12T13:13:26+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_10202026-653",
+  "kind": "agenda",
+  "meeting_date": "2026-10-20",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 86,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_10202026-653"
+ },
+ "agenda_10272026-654": {
+  "board": "Board of Supervisors",
+  "chars": 516922,
+  "collected_at": "2026-12-12T13:12:02+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_10272026-654",
+  "kind": "agenda",
+  "meeting_date": "2026-10-27",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_10272026-654"
  },
  "agenda_10302026-655": {
   "board": "Board of Supervisors",
@@ -524,6 +674,21 @@
   "title": "BOS Agenda & Packet",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_11172026-660"
  },
+ "agenda_11242026-661": {
+  "board": "Board of Supervisors",
+  "chars": 516922,
+  "collected_at": "2026-12-12T13:09:55+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_11242026-661",
+  "kind": "agenda",
+  "meeting_date": "2026-11-24",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_11242026-661"
+ },
  "agenda_12012026-662": {
   "board": "Board of Supervisors",
   "chars": 4383,
@@ -538,6 +703,21 @@
   "pages": 55,
   "title": "BOS Agenda & Packet",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_12012026-662"
+ },
+ "agenda_12082026-664": {
+  "board": "Board of Supervisors",
+  "chars": 516922,
+  "collected_at": "2026-12-12T13:08:52+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12082026-664",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 483,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_12082026-664"
  },
  "agenda_12102026-663": {
   "board": "Planning Commission",
