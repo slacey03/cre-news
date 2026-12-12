@@ -325,3 +325,38 @@ alter table email_prefs add column if not exists watch_seen_at timestamptz;
 drop policy if exists members_read_list on storage.objects;
 create policy members_read_list on storage.objects for select to authenticated
   using (bucket_id = 'members' and (select public.has_zoning()));
+
+-- Market Pulse from ZoningTrack's own projects (Dec 2026): development projects proposed per month, by type, for the
+-- last 12 months. Statewide totals are public (homepage); county totals are members-only (dashboard county filter).
+-- Leaves out ordinance amendments, small home projects, property maintenance and historic reviews.
+-- Square feet and housing units count only where the filing listed them (sqft_n / units_n say how many did).
+create or replace function public.pulse_group(cat text) returns text language sql immutable as $$
+  select case
+    when cat = 'industrial/warehouse' then 'Industrial & warehouse'
+    when cat in ('retail', 'restaurant', 'entertainment/restaurant', 'commercial', 'hotel/hospitality', 'commercial recreation') then 'Retail, restaurant & hotel'
+    when cat in ('residential subdivision', 'multifamily', 'residential') then 'Housing'
+    when cat = 'mixed-use' then 'Mixed use'
+    when cat in ('office', 'medical') then 'Office & medical'
+    when cat in ('institutional', 'infrastructure/utility', 'agricultural', 'recreational', 'redevelopment property', 'other', 'military/infrastructure') then 'Other development'
+  end $$;
+
+create or replace view pulse_projects as
+  select date_trunc('month', first_seen)::date as month, county, public.pulse_group(category) as grp,
+    case when square_feet between 1 and 5000000 and public.pulse_group(category) <> 'Housing' then square_feet end as sqft,
+    case when public.pulse_group(category) in ('Housing', 'Mixed use')
+         then least(nullif(replace((regexp_match(size, '(\d[\d,]*)\s*(?:[a-z-]+\s+){0,2}units?\M', 'i'))[1], ',', ''), '')::numeric, 5000) end as units
+  from pipeline
+  where first_seen >= (date_trunc('month', current_date) - interval '11 months')::date and first_seen <= current_date
+    and public.pulse_group(category) is not null;
+revoke all on pulse_projects from anon, authenticated;
+
+create or replace view project_pulse_state as
+  select month, grp, count(*)::int as projects, sum(sqft) as sqft, count(sqft)::int as sqft_n, sum(units) as units, count(units)::int as units_n
+  from pulse_projects group by 1, 2;
+grant select on project_pulse_state to anon, authenticated;
+
+create or replace view project_pulse_county as
+  select month, county, grp, count(*)::int as projects, sum(sqft) as sqft, count(sqft)::int as sqft_n, sum(units) as units, count(units)::int as units_n
+  from pulse_projects where (select public.has_zoning()) group by 1, 2, 3;
+revoke all on project_pulse_county from anon;
+grant select on project_pulse_county to authenticated;
