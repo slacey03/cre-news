@@ -1,4 +1,19 @@
 {
+ "minutes02d509679185": {
+  "board": "Township Meetings",
+  "chars": 1391,
+  "collected_at": "2026-12-12T00:28:08+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-07-01",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+  "title": "Minutes \u2013 July 2026 CVCGA minutes",
+  "url": "https://cranberrytwp.org/wp-content/uploads/2026/12/July-2026-CVCGA-minutes.pdf"
+ },
  "minutes09e986fe7b09": {
   "board": "Board of Supervisors",
   "chars": 3208,
@@ -344,6 +359,21 @@
   "title": "Minutes \u2013 July 24, 2025 Supervisors Meeting",
   "url": "https://cranberrytwp.org/wp-content/uploads/2025/09/7-24-2025-Minutes.docx"
  },
+ "minutes6ce05a42a0ba": {
+  "board": "Township Meetings",
+  "chars": 1673,
+  "collected_at": "2026-12-12T00:28:23+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+  "title": "Minutes \u2013 October 2026 CVCGA minutes",
+  "url": "https://cranberrytwp.org/wp-content/uploads/2026/12/October-2026-CVCGA-minutes.pdf"
+ },
  "minutes705a25ec31de": {
   "board": "Township Meetings",
   "chars": 2260,
@@ -403,6 +433,21 @@
   "source_page": "https://cranberrytwp.org/boards/supervisors-meeting-minutes/",
   "title": "Minutes \u2013 July 10, 2025 Supervisors Meeting",
   "url": "https://cranberrytwp.org/wp-content/uploads/2025/09/7-10-2025-Minutes.docx"
+ },
+ "minutes7ad54f2491dd": {
+  "board": "Township Meetings",
+  "chars": 2236,
+  "collected_at": "2026-12-12T00:28:18+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-09-01",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+  "title": "Minutes \u2013 September 2026 CVCGA minutes",
+  "url": "https://cranberrytwp.org/wp-content/uploads/2026/12/September-2026-CVCGA-minutes.pdf"
  },
  "minutes7e0db9fafa47": {
   "board": "Board of Supervisors",
@@ -508,6 +553,21 @@
   "source_page": "https://cranberrytwp.org/boards/supervisors-meeting-minutes/",
   "title": "Minutes \u2013 June 12, 2025 Supervisors Meeting",
   "url": "https://cranberrytwp.org/wp-content/uploads/2025/09/6-12-2025-Minutes.pdf"
+ },
+ "minutesa468554b4913": {
+  "board": "Township Meetings",
+  "chars": 3480,
+  "collected_at": "2026-12-12T00:28:28+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+  "title": "Minutes \u2013 November 2026 CVCGA minutes",
+  "url": "https://cranberrytwp.org/wp-content/uploads/2026/12/November-2026-CVCGA-minutes.pdf"
  },
  "minutesabfc6025679e": {
   "board": "Township Meetings",
@@ -628,6 +688,21 @@
   "source_page": "https://cranberrytwp.org/boards/supervisors-meeting-minutes/",
   "title": "Minutes 12 23 2025 Supervisors Meeting",
   "url": "https://cranberrytwp.org/wp-content/uploads/2026/01/12-23-2025-Minutes.docx"
+ },
+ "minutesdba64b7e64e2": {
+  "board": "Township Meetings",
+  "chars": 1876,
+  "collected_at": "2026-12-12T00:28:13+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-08-01",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cranberrytwp.org/boards/ga-meeting-minutes/",
+  "title": "Minutes \u2013 August 2026 CVCGA minutes",
+  "url": "https://cranberrytwp.org/wp-content/uploads/2026/12/August-2026-CVCGA-minutes.pdf"
  },
  "minutese77a76d2a2cb": {
   "board": "Board of Supervisors",

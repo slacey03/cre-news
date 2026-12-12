@@ -494,6 +494,21 @@
   "title": "(Click here to read the meeting agenda.)",
   "url": "https://www.hazletownship.com/images/Planning_Dept_Agenda_September_15_2026_1.pdf"
  },
+ "agendadeb88a1f0b89": {
+  "board": "Planning Commission",
+  "chars": 3940,
+  "collected_at": "2026-12-12T00:28:42+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Hazle Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://www.hazletownship.com/municipal-government/cass-township-public-meeting-dates",
+  "title": "(Click here to read the meeting agenda.)",
+  "url": "https://www.hazletownship.com/images/Supervisors_Agenda_12.14.26.pdf"
+ },
  "agendae399fbde1507": {
   "board": "Planning Commission",
   "chars": 1583,

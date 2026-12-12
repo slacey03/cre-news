@@ -1664,6 +1664,21 @@
   "title": "March 3, 2026",
   "url": "https://carrolltwp.org/wp-content/uploads/2026/04/03032026-PC-Meeting-Minutes.pdf"
  },
+ "minutes92a71e574c18": {
+  "board": "Board of Supervisors",
+  "chars": 10422,
+  "collected_at": "2026-12-12T00:31:12+00:00",
+  "county": "Perry",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Carroll Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://carrolltwp.org/agendas/",
+  "title": "November 10, 2026",
+  "url": "https://carrolltwp.org/wp-content/uploads/2026/12/11102026-BOS-Meeting-Minutes.pdf"
+ },
  "minutes940b3732fb4f": {
   "board": "Board of Supervisors",
   "chars": 12909,

@@ -869,6 +869,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/08-19-26 BOC Agenda.pdf?t=202608171109410"
  },
+ "agenda64e87d93b916": {
+  "board": "Board of Commissioners",
+  "chars": 3308,
+  "collected_at": "2026-12-12T00:31:19+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
+  "title": "Agenda",
+  "url": "https://www.uatwp.org/12-16-2026 BOC Agenda.pdf?t=202612111600070"
+ },
  "agenda65dc07f163fd": {
   "board": "Board of Commissioners",
   "chars": 415,
