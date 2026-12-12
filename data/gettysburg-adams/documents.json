@@ -494,6 +494,21 @@
   "title": "Historic Architectural Review Board Meeting Agenda (PDF)",
   "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_07152026-188"
  },
+ "agenda_07202026-189": {
+  "board": "Planning Commission",
+  "chars": 952535,
+  "collected_at": "2026-12-12T13:10:04+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_07202026-189",
+  "kind": "agenda",
+  "meeting_date": "2026-07-20",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 517,
+  "title": "Planning Commission Regular Meeting Agenda (PDF)",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_07202026-189"
+ },
  "agenda_07272026-196": {
   "board": "Borough Council",
   "chars": 5558,
@@ -658,6 +673,21 @@
   "pages": 4,
   "title": "Borough Council Work Session Agenda",
   "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_09282026-213"
+ },
+ "agenda_09302026-212": {
+  "board": "Planning Commission",
+  "chars": 1975395,
+  "collected_at": "2026-12-12T13:08:49+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_09302026-212",
+  "kind": "agenda",
+  "meeting_date": "2026-09-30",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1177,
+  "title": "Planning Commission Regular Meeting Agenda (PDF)",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_09302026-212"
  },
  "agenda_10132026-215": {
   "board": "Borough Council",
