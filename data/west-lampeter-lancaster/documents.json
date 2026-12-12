@@ -749,6 +749,21 @@
   "title": "Zoning Hearing Board Agenda",
   "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_12082026-653"
  },
+ "agenda_12142026-654": {
+  "board": "Board of Supervisors",
+  "chars": 3781,
+  "collected_at": "2026-12-12T00:28:25+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12142026-654",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "West Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Budget Open House and Public Meeting Agenda",
+  "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_12142026-654"
+ },
  "minutes_01052026-587": {
   "board": "Board of Supervisors",
   "chars": 21577,
@@ -1288,5 +1303,20 @@
   "pages": 5,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Minutes/_11092026-647"
+ },
+ "minutes_11102026-646": {
+  "board": "Zoning Hearing Board",
+  "chars": 7976,
+  "collected_at": "2026-12-12T00:28:35+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_11102026-646",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "West Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Minutes/_11102026-646"
  }
 }
