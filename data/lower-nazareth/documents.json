@@ -1427,6 +1427,23 @@
   "text": "Minutes",
   "url": "https://lowernazareth.com/ZHB- 10-27-26.pdf?t=202612011248580"
  },
+ "packet_governing-body_2026-12-23_db891fda8a": {
+  "board": "Governing Body",
+  "chars": 1744,
+  "collected_at": "2026-12-12T00:30:14+00:00",
+  "context": "12/23/26 Conditional Use Hearing - Nazareth Nest Phase II Packet Video",
+  "county": "Northampton",
+  "kind": "packet",
+  "meeting_date": "2026-12-23",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "db891fda8a8629ae07749f80dbc4c430c44924f88d98d90a91f802436d3b0309",
+  "source_page": "https://lowernazareth.com/boards_commissions/agendas___minutes.php",
+  "text": "Packet",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Board of Supervisors/Agenda and Minutes/2026/CU2026-01 Nazareth Nest Appeal Notice.pdf?t=202612111333260"
+ },
  "packet_zoning-hearing-board_2026-04-28_36ecbf3ae6": {
   "board": "Zoning Hearing Board",
   "chars": 1899,
