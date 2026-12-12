@@ -224,6 +224,21 @@
   "title": "Board of Supervisors Regular Meeting Agenda (PDF)",
   "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Agenda/_06172026-252"
  },
+ "agenda_07062026-254": {
+  "board": "Planning Commission",
+  "chars": 122890,
+  "collected_at": "2026-12-12T13:09:20+00:00",
+  "county": "Centre",
+  "doc_id": "agenda_07062026-254",
+  "kind": "agenda",
+  "meeting_date": "2026-07-06",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 165,
+  "title": "Planning Commission Regular Meeting Agenda (PDF)",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Agenda/_07062026-254"
+ },
  "agenda_07082026-253": {
   "board": "Board of Supervisors",
   "chars": 32271,
@@ -584,6 +599,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_06022026-250"
  },
+ "minutes_06172026-252": {
+  "board": "Board of Supervisors",
+  "chars": 24902,
+  "collected_at": "2026-12-12T13:09:09+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_06172026-252",
+  "kind": "minutes",
+  "meeting_date": "2026-06-17",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_06172026-252"
+ },
  "minutes_07062026-254": {
   "board": "Planning Commission",
   "chars": 6682,
@@ -658,6 +688,21 @@
   "pages": 10,
   "title": "Board of Supervisors Minutes",
   "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_09092026-259"
+ },
+ "minutes_09232026-261": {
+  "board": "Board of Supervisors",
+  "chars": 14076,
+  "collected_at": "2026-12-12T13:08:59+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_09232026-261",
+  "kind": "minutes",
+  "meeting_date": "2026-09-23",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Minutes/_09232026-261"
  },
  "minutes_10142026-263": {
   "board": "Board of Supervisors",

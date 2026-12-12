@@ -104,6 +104,51 @@
   "title": "Planning Commission Meeting Agenda",
   "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_06022025-18"
  },
+ "agenda_06082026-22": {
+  "board": "Borough Council",
+  "chars": 2225,
+  "collected_at": "2026-12-12T13:10:20+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_06082026-22",
+  "kind": "agenda",
+  "meeting_date": "2026-06-08",
+  "municipality": "Seven Fields Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Regular Meeting Minutes",
+  "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_06082026-22"
+ },
+ "agenda_07132026-21": {
+  "board": "Borough Council",
+  "chars": 2239,
+  "collected_at": "2026-12-12T13:09:59+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_07132026-21",
+  "kind": "agenda",
+  "meeting_date": "2026-07-13",
+  "municipality": "Seven Fields Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Regular Meeting Agenda",
+  "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_07132026-21"
+ },
+ "agenda_08102026-28": {
+  "board": "Borough Council",
+  "chars": 4949,
+  "collected_at": "2026-12-12T13:09:48+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_08102026-28",
+  "kind": "agenda",
+  "meeting_date": "2026-08-10",
+  "municipality": "Seven Fields Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Regular Meeting Agenda",
+  "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_08102026-28"
+ },
  "agenda_09142026-29": {
   "board": "Borough Council",
   "chars": 2654,
@@ -148,6 +193,21 @@
   "pages": 1,
   "title": "Borough Council Amended Meeting Agenda (updated 10/26/2026)",
   "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_10262026-31"
+ },
+ "agenda_11092026-32": {
+  "board": "Borough Council",
+  "chars": 2380,
+  "collected_at": "2026-12-12T13:09:37+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_11092026-32",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "Seven Fields Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "November 9th Borough Council Regular Meeting Agenda",
+  "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Agenda/_11092026-32"
  },
  "agenda_12142026-33": {
   "board": "Borough Council",
@@ -268,6 +328,21 @@
   "pages": 4,
   "title": "Borough Council Minutes",
   "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Minutes/_06082026-22"
+ },
+ "minutes_07132026-21": {
+  "board": "Borough Council",
+  "chars": 4421,
+  "collected_at": "2026-12-12T13:10:09+00:00",
+  "county": "Butler",
+  "doc_id": "minutes_07132026-21",
+  "kind": "minutes",
+  "meeting_date": "2026-07-13",
+  "municipality": "Seven Fields Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Minutes",
+  "url": "https://www.sevenfields.org/AgendaCenter/ViewFile/Minutes/_07132026-21"
  },
  "minutes_08102026-28": {
   "board": "Borough Council",
