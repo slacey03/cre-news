@@ -89,5 +89,12 @@
 "found": 111,
 "new": 2,
 "error": null
+},
+{
+"run_at": "2026-12-12T01:10:52+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.franklinparkborough.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.franklinparkborough.us', port=443) at 0x7cedeccc74a0>, 'Connection to www.franklinparkborough.us timed out. (connect timeout=60)'))"
 }
 ]

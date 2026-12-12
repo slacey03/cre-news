@@ -89,5 +89,12 @@
 "found": 198,
 "new": 1,
 "error": null
+},
+{
+"run_at": "2026-12-12T01:14:51+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='ephrataboro.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ephrataboro.org', port=443) at 0x7cede8466ba0>, 'Connection to ephrataboro.org timed out. (connect timeout=60)'))"
 }
 ]

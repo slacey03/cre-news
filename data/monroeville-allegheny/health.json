@@ -89,5 +89,12 @@
 "found": 79,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T01:06:52+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.monroeville.pa.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.monroeville.pa.us', port=443) at 0x7cedeccc31d0>, 'Connection to www.monroeville.pa.us timed out. (connect timeout=60)'))"
 }
 ]
