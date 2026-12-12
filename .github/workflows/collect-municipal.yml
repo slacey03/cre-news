@@ -57,7 +57,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils
         if: env.RUN_IT == 'true'
-      - run: pip install requests beautifulsoup4 "pypdf[crypto]" pdf2image pytesseract python-docx
+      - run: pip install requests beautifulsoup4 "pypdf[crypto]" pdf2image pytesseract python-docx pymupdf
         if: env.RUN_IT == 'true'
       - run: python -u collectors/${{ matrix.collector }}.py ${{ inputs.keys }}
         if: env.RUN_IT == 'true'

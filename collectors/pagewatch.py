@@ -172,7 +172,18 @@ SITES = [
     ("jefferson-berks", "Jefferson Township", "Berks", [
         ("https://jeffersontwpbc.com/meet-dates/", None, {"default": "Board of Supervisors"})]),
     ("north-heidelberg-berks", "North Heidelberg Township", "Berks", [
-        ("https://northheidelbergtwp.org/board-of-supervisors-agenda/", None, {"default": "Board of Supervisors"})]),
+        ("https://northheidelbergtwp.org/board-of-supervisors-meetings/", None, {"default": "Board of Supervisors"}),   # old agenda page 404s (Dec 2026)
+        ("https://northheidelbergtwp.org/planning-commission/", PC),
+        ("https://northheidelbergtwp.org/zoning-hearing-board/", ZHB)]),
+    # Plans-under-review pages that post full plan sets (Dec 2026). Their files carry no dates: first-seen date.
+    ("peters-washington", "Peters Township", "Washington", [
+        ("https://peterstownship.com/525/Plans-Under-Review", PC,
+         {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*Municipal.Planning.Code).*(plan|narrative|dwg|drawing|subdivision|site|set)"})]),
+    ("new-hanover-montgomery", "New Hanover Township", "Montgomery", [
+        ("https://newhanoverpa.gov/departments/planning/active_plans.php", PC,
+         {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"})]),
+    ("bethel-delaware", "Bethel Township", "Delaware", [
+        ("https://www.betheltwp.com/currentpcprojects", PC, {"undated": True})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),

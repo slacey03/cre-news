@@ -69,7 +69,7 @@ MUNICIPALITIES = [
     {"key": "upper-moreland-montgomery", "name": "Upper Moreland Township", "county": "Montgomery", "base": "https://www.uppermoreland.org"},
     {"key": "marple-delaware", "name": "Marple Township", "county": "Delaware", "base": "https://www.marpletwp.com"},
     {"key": "west-goshen-chester", "name": "West Goshen Township", "county": "Chester", "base": "https://www.westgoshen.org"},
-    {"key": "peters-washington", "name": "Peters Township", "county": "Washington", "base": "https://www.peterstownship.com"},
+    # peters-washington moved to the page watcher (Plans Under Review page, Dec 2026): its Agenda Center is empty
     {"key": "west-mifflin-allegheny", "name": "West Mifflin Borough", "county": "Allegheny", "base": "https://www.westmifflin.gov"},
     {"key": "murrysville-westmoreland", "name": "Murrysville Borough", "county": "Westmoreland", "base": "https://www.murrysville.com"},
     {"key": "baldwin-allegheny", "name": "Baldwin Borough", "county": "Allegheny", "base": "https://www.baldwinborough.org"},
@@ -270,8 +270,31 @@ def parse_agenda_center(html, base):
 
 
 def pdf_text(content):
-    reader = PdfReader(io.BytesIO(content))
-    return "\n\n".join((p.extract_text() or "") for p in reader.pages), len(reader.pages)
+    """Text of each page. Big engineering plan sets can trip pypdf ("maximum number of tokens per stream"); those
+    pages (or the whole file) are read with PyMuPDF instead, so the plan set is kept rather than skipped."""
+    texts = []
+    try:
+        for page in PdfReader(io.BytesIO(content)).pages:
+            try:
+                texts.append(page.extract_text() or "")
+            except Exception:
+                texts.append(None)
+    except Exception:
+        texts = None
+    if texts is None or None in texts:
+        try:
+            try:
+                import pymupdf as fitz
+            except ImportError:
+                import fitz
+            doc = fitz.open(stream=content, filetype="pdf")
+            mu = [pg.get_text() for pg in doc]
+            texts = mu if texts is None or len(texts) != len(mu) else [t if t is not None else mu[i] for i, t in enumerate(texts)]
+        except Exception:
+            if texts is None:
+                raise
+            texts = [t or "" for t in texts]
+    return "\n\n".join(texts), len(texts)
 
 
 import threading
