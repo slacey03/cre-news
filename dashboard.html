@@ -517,6 +517,7 @@ async function loadStats() {
     'Live · Updated ' + new Date(data.updated_at).toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 }
 
+async function retryLoad() { const { data } = await sb.auth.getSession(); if (data.session) { data.session._tries = 0; loadData(data.session); } }
 function renderAuth(session) {
   const bar = document.getElementById('auth-bar');
   const nl = document.getElementById('nav-login');
@@ -527,6 +528,10 @@ function renderAuth(session) {
   } else if (!member && trial && trial.status === 'member' && trial.plan === 'news') {
     bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Your plan includes <a href="/newstracker">NewsTracker</a>. Add ZoningTrack to see every tracked project, the map and alerts.</span>
       <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">Add ZoningTrack</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
+  } else if (!member && (!trial || ['member', 'trial'].includes(trial.status))) {
+    // access is valid (or couldn't be checked) but the projects didn't load: never tell a member their access ended
+    bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. We couldn't load the projects just now. Your access is fine; please try again in a moment.</span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" onclick="retryLoad()">Try again</button><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
   } else if (!member) {
     bar.innerHTML = `<span>Signed in as <strong>${esc(session.user.email)}</strong>. Your free trial has ended. Subscribe to keep full access to every project in Pennsylvania.</span>
       <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn primary" href="/pricing">See plans</a><button class="btn" onclick="sb.auth.signOut()">Sign out</button></span>`;
@@ -623,7 +628,7 @@ async function loadData(session) {
     }
     if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = paid = true; loadPlanIds(); ZTW.load(sb).then(ok => { if (ok) { renderFeed(); renderDetail(); } }); }
     // a busy database is not a lost membership: try again a few times before showing the public view
-    if (error && (session._tries = (session._tries || 0) + 1) <= 3) { await new Promise(r => setTimeout(r, 4000)); return loadData(session); }
+    if (error && (session._tries = (session._tries || 0) + 1) <= 5) { await new Promise(r => setTimeout(r, 3000 * session._tries)); return loadData(session); }
   }
   if (!member) {
     const { data } = await sb.from('pipeline_teaser').select('*');
