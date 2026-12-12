@@ -65,6 +65,15 @@ SITES = [
          {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/ZBA-Agendas/"}),
         ("https://www.pittsburghpa.gov/sitemap.xml", "Planning Commission",
          {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/Planning-Commission"})]),
+    # Philadelphia (Dec 2026): City Planning Commission public-meetings page. Civic Design Review packets (the developer's
+    # full design submission for large projects, "<address>_1st review <date>") stay up only for the current month, so
+    # they must be caught each month; findings letters and PCPC agendas stay up longer. Zoning board cases and permits
+    # come from City open data (tools/phl_zoning.py).
+    ("philadelphia-city-philadelphia", "City of Philadelphia", "Philadelphia", [
+        ("https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/", "Civic Design Review",
+         {"match": r"review|CDR|Findings"}),
+        ("https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/", "Planning Commission",
+         {"match": r"PCPC-Agenda|Planning-Commission-Agenda"})]),
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("fleetwood-berks", "Fleetwood Borough", "Berks", [
