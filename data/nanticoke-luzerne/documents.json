@@ -194,6 +194,21 @@
   "title": "11/24/2026 Nanticoke ZHB Notice",
   "url": "https://www.nanticokecity.com/_files/ugd/160730_bbe3aa806f0f47608bcd35d1778e86a5.pdf"
  },
+ "agenda97dde389841e": {
+  "board": "Township Meetings",
+  "chars": 4285,
+  "collected_at": "2026-12-12T00:31:00+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Nanticoke",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.nanticokecity.com/agpage",
+  "title": "12/14/2026 Agenda",
+  "url": "https://www.nanticokecity.com/_files/ugd/160730_ad4205edc1884667b5a5c9f759baaaa1.pdf"
+ },
  "agendaa4338c079ead": {
   "board": "Planning Commission",
   "chars": 1556,
@@ -824,6 +839,21 @@
   "title": "7/2/2025",
   "url": "https://www.nanticokecity.com/_files/ugd/160730_7d695cb5f47b48bbb8b9306e5848770d.pdf"
  },
+ "minutes67ec55984e31": {
+  "board": "Township Meetings",
+  "chars": 4287,
+  "collected_at": "2026-12-12T00:30:55+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "City of Nanticoke",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.nanticokecity.com/agpage",
+  "title": "12/2/2026",
+  "url": "https://www.nanticokecity.com/_files/ugd/160730_e66a6ee971a340f9810dcb8e7267eb67.pdf"
+ },
  "minutes6b0efb14c185": {
   "board": "Township Meetings",
   "chars": 3068,
@@ -973,6 +1003,21 @@
   "source_page": "https://www.nanticokecity.com/agpage",
   "title": "11/5/2025",
   "url": "https://www.nanticokecity.com/_files/ugd/160730_3da937e576504d6aa6f9b44a257a8719.pdf"
+ },
+ "minutes865cc10d6062": {
+  "board": "Township Meetings",
+  "chars": 11347,
+  "collected_at": "2026-12-12T00:30:44+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "City of Nanticoke",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.nanticokecity.com/agpage",
+  "title": "11/18/2026",
+  "url": "https://www.nanticokecity.com/_files/ugd/160730_af88a9d880d44d6289293451f017d0fc.pdf"
  },
  "minutes88280c417028": {
   "board": "Township Meetings",
@@ -1573,6 +1618,21 @@
   "source_page": "https://www.nanticokecity.com/agpage",
   "title": "10/7/2026",
   "url": "https://www.nanticokecity.com/_files/ugd/160730_c21a8335f08444d28e3449d909ee7492.pdf"
+ },
+ "minutesece5c884affb": {
+  "board": "Township Meetings",
+  "chars": 6401,
+  "collected_at": "2026-12-12T00:30:50+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "City of Nanticoke",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.nanticokecity.com/agpage",
+  "title": "12/2/2026 Draft Minutes \u200b",
+  "url": "https://www.nanticokecity.com/_files/ugd/160730_6b9cd2a17630436dac71e353d3f821c0.pdf"
  },
  "minuteseef843b12c5a": {
   "board": "Township Meetings",

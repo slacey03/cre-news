@@ -96,5 +96,12 @@
 "found": 182,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T00:32:33+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://chippewa-twp.org/meeting-agendas-minutes/: HTTPSConnectionPool(host='chippewa-twp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='chippewa-twp.org', port=443) at 0x74c28281c110>, 'Connection to chippewa-twp.org timed out. (con"
 }
 ]
