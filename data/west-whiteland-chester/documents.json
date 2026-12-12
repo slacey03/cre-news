@@ -1139,6 +1139,36 @@
   "title": "2026-12-09 Meeting Packet",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_12092026-1684"
  },
+ "agenda_12142026-1687": {
+  "board": "Historical Commission",
+  "chars": 1567,
+  "collected_at": "2026-12-12T00:37:20+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12142026-1687",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "HC Packet 12/14/2026",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_12142026-1687"
+ },
+ "agenda_12172026-1686": {
+  "board": "Zoning Hearing Board",
+  "chars": 84286,
+  "collected_at": "2026-12-12T00:41:15+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12172026-1686",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 63,
+  "title": "ZHB Agenda - 12/17/26",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_12172026-1686"
+ },
  "minutes_01052026-1552": {
   "board": "Board of Supervisors",
   "chars": 14025,
