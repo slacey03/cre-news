@@ -809,6 +809,36 @@
   "title": "Borough Council Work Session Agenda",
   "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_11232026-226"
  },
+ "agenda_12142026-228": {
+  "board": "Borough Council",
+  "chars": 27885,
+  "collected_at": "2026-12-12T00:31:15+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_12142026-228",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 12,
+  "title": "Monthly Borough Council Business Meeting; Adoption of 5-Year Capital Improvement Plan and 2027 Budget.",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_12142026-228"
+ },
+ "agenda_12162026-227": {
+  "board": "Historic Architectural Review Board",
+  "chars": 21889,
+  "collected_at": "2026-12-12T00:31:25+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_12162026-227",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 106,
+  "title": "Historic Architectural Review Board Meeting Agenda (PDF)",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Agenda/_12162026-227"
+ },
  "minutes_01052026-117": {
   "board": "Borough Council",
   "chars": 13734,

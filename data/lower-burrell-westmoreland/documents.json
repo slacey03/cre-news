@@ -614,6 +614,21 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.cityoflowerburrell.com/AgendaCenter/ViewFile/Agenda/_11182026-426"
  },
+ "agenda_12142026-427": {
+  "board": "City Council",
+  "chars": 5086,
+  "collected_at": "2026-12-12T00:31:03+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_12142026-427",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Lower Burrell",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Lower Burrell Agenda/Council Meeting",
+  "url": "https://www.cityoflowerburrell.com/AgendaCenter/ViewFile/Agenda/_12142026-427"
+ },
  "minutes_01052026-385": {
   "board": "City Council",
   "chars": 9186,

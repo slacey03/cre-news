@@ -959,6 +959,36 @@
   "title": "Borough Council Regular Meeting Agenda",
   "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Agenda/_12162026-860"
  },
+ "agenda_12162026-863": {
+  "board": "Borough Council",
+  "chars": 672,
+  "collected_at": "2026-12-12T00:30:53+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12162026-863",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Franklin Park Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Borough Council Pre/Post Meeting Agenda",
+  "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Agenda/_12162026-863"
+ },
+ "agenda_12162026-864": {
+  "board": "Borough Council",
+  "chars": 290,
+  "collected_at": "2026-12-12T00:31:03+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12162026-864",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Franklin Park Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Borough Council Committee Meeting Agenda",
+  "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Agenda/_12162026-864"
+ },
  "minutes_01052026-786": {
   "board": "Borough Council",
   "chars": 1420,
