@@ -612,23 +612,24 @@ async function loadData(session) {
     // first sign-in starts the 3-day trial; later it reports trial / member / ended
     const { data: t } = await sb.rpc('start_trial');
     trial = t || null;
-    // The database returns at most 1,000 rows per request: page through until every project is loaded
-    // Pages are fetched 6 at a time (not one after another), which matters most on phones.
-    const PAGE = 1000, WAVE = 6; let data = [], error = null;
-    const page = from => sb.from('pipeline').select(SLIM).order('last_seen', { ascending: false, nullsFirst: false })
-      .order('id', { ascending: true }).range(from, from + PAGE - 1);
-    for (let start = 0, done = false; !done && !error; start += PAGE * WAVE) {
-      // the list needs everything but each project's meeting history; that loads when a project is opened
-      const res = await Promise.all(Array.from({ length: WAVE }, (_, i) => page(start + i * PAGE)));
-      for (const r of res) {
-        if (r.error) { error = r.error; break; }
-        data = data.concat(r.data || []);
-        if (!r.data || r.data.length < PAGE) { done = true; break; }
+    // One private file holds the whole list (refreshed after every data update): one download, almost no database work.
+    // If it can't be read, page through the table instead (at most 1,000 rows per request, 3 at a time, by id).
+    let data = await ztSnapshot(sb), error = null;
+    if (!data) {
+      const PAGE = 1000, WAVE = 3; data = [];
+      const page = from => sb.from('pipeline').select(SLIM).order('id', { ascending: true }).range(from, from + PAGE - 1);
+      for (let start = 0, done = false; !done && !error; start += PAGE * WAVE) {
+        const res = await Promise.all(Array.from({ length: WAVE }, (_, i) => page(start + i * PAGE)));
+        for (const r of res) {
+          if (r.error) { error = r.error; break; }
+          data = data.concat(r.data || []);
+          if (!r.data || r.data.length < PAGE) { done = true; break; }
+        }
       }
     }
     if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = paid = true; loadPlanIds(); ZTW.load(sb).then(ok => { if (ok) { renderFeed(); renderDetail(); } }); }
     // a busy database is not a lost membership: try again a few times before showing the public view
-    if (error && (session._tries = (session._tries || 0) + 1) <= 5) { await new Promise(r => setTimeout(r, 3000 * session._tries)); return loadData(session); }
+    if (error && (session._tries = (session._tries || 0) + 1) <= 2) { await new Promise(r => setTimeout(r, 5000 * session._tries)); return loadData(session); }
   }
   if (!member) {
     const { data } = await sb.from('pipeline_teaser').select('*');

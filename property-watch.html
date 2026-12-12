@@ -164,9 +164,8 @@ async function start() {
   map.on('zoomend moveend', drawContext);
   renderSave(); renderResults();
   try {
-    const [placed, unplaced] = await Promise.all([
-      ztLoadProjects(sb, 'id,name,municipality,municipality_key,county,category,stage,status,first_seen,last_seen,lat,lon', q => q.not('lat', 'is', null)),
-      ztLoadProjects(sb, 'municipality_key,municipality', q => q.is('lat', null))]);
+    const all = await ztSnapshot(sb) || await ztLoadProjects(sb, 'id,name,municipality,municipality_key,county,category,stage,status,first_seen,last_seen,lat,lon');
+    const placed = all.filter(r => r.lat != null && r.lon != null), unplaced = all.filter(r => r.lat == null || r.lon == null);
     P = placed.map(r => ({ ...r, lat: +r.lat, lon: +r.lon }));
     unplaced.forEach(r => { const u = UNPLACED[r.municipality_key] = UNPLACED[r.municipality_key] || { name: r.municipality, n: 0 }; u.n++; });
   } catch (e) { document.getElementById('results').innerHTML = '<div class="empty">Could not load projects. Please reload the page.</div>'; return; }

@@ -319,3 +319,9 @@ alter table email_prefs drop constraint if exists email_prefs_watch_freq;
 alter table email_prefs add constraint email_prefs_watch_freq check (watch_freq in ('daily', 'weekly', 'off'));
 alter table email_prefs add column if not exists watch_kinds text[] not null default '{date,decision,plans}';
 alter table email_prefs add column if not exists watch_seen_at timestamptz;
+
+-- The members' project list as one private file (tools/list_snapshot.py), so the dashboard loads in one download.
+-- Same rule as the pipeline table: only signed-in members with ZoningTrack access can read it.
+drop policy if exists members_read_list on storage.objects;
+create policy members_read_list on storage.objects for select to authenticated
+  using (bucket_id = 'members' and (select public.has_zoning()));

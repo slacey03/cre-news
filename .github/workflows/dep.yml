@@ -38,3 +38,11 @@ jobs:
         run: python tools/geocode.py
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      - name: Refresh the members' project list file
+        if: ${{ !cancelled() }}
+        continue-on-error: true   # the dashboard falls back to reading the table if this file is missing
+        run: pip install -q requests && python tools/list_snapshot.py
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}

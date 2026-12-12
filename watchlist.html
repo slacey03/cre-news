@@ -274,7 +274,7 @@ function render() {
 }
 
 async function loadPins() {
-  try { S.pins = (await ztLoadProjects(sb, 'id,lat,lon', q => q.not('lat', 'is', null))).map(r => ({ lat: +r.lat, lon: +r.lon })); } catch (e) { S.pins = []; }
+  try { S.pins = (await ztSnapshot(sb) || await ztLoadProjects(sb, 'id,lat,lon', q => q.not('lat', 'is', null))).filter(r => r.lat != null).map(r => ({ lat: +r.lat, lon: +r.lon })); } catch (e) { S.pins = []; }
   if (S.tab === 'areas') render();
 }
 function setTab(t) { S.tab = t; history.replaceState(null, '', t === 'areas' ? '?tab=areas' : location.pathname); render(); }

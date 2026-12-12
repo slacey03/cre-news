@@ -57,6 +57,23 @@ const ZTW = {
   },
 };
 
+// The members' project list as one private compressed file (tools/list_snapshot.py): one download instead of dozens of
+// database requests. Returns null if it can't be read (not a member, file missing, old browser); callers fall back.
+let _ztSnap = null;
+async function ztSnapshot(sb) {
+  if (_ztSnap) return _ztSnap;
+  try {
+    const { data, error } = await sb.storage.from('members').download('pipeline.json.gz');
+    if (error || !data) return null;
+    let text;
+    try { text = await new Response(data.stream().pipeThrough(new DecompressionStream('gzip'))).text(); }
+    catch (e) { text = await data.text(); }          // already decompressed on the way in
+    const rows = JSON.parse(text);
+    if (Array.isArray(rows) && rows.length) return (_ztSnap = rows);
+  } catch (e) {}
+  return null;
+}
+
 // Loads every project the member can see (the database returns at most 1,000 rows per request).
 async function ztLoadProjects(sb, cols, filter) {
   const PAGE = 1000, WAVE = 6; let rows = [];
