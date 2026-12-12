@@ -312,6 +312,8 @@
   .pulse-strip .ps { font-size: 13px; color: var(--ink-soft); }
   .pulse-strip .pf { display: flex; gap: 22px; flex-wrap: wrap; font-size: 13px; color: var(--ink-soft); } .pulse-strip .pf b { color: var(--ink); }
   .pulse-strip svg { width: 180px; height: 40px; }
+  .pulse-strip .fn { color: var(--ink-faded); font-size: 11px; }
+  .pulse-strip .lv { flex-basis: 100%; border-top: 1px solid var(--rule); padding-top: 8px; margin-top: 2px; }
   @media (max-width: 768px) { .pulse-strip { grid-template-columns: 1fr; gap: 10px; } .pulse-strip svg { width: 100%; } }
 
   /* navy palette: white base, black text, green = brand, navy = action/navigation, cool gray panels, no gold */
@@ -636,6 +638,7 @@ async function loadData(session) {
     ROWS = data || [];
   }
   document.body.classList.toggle('is-member', member);
+  renderPulse();
   document.getElementById('controls').style.display = member ? '' : 'none';
   document.getElementById('controls').classList.toggle('member', member);
   if (member) {
@@ -786,17 +789,29 @@ async function renderActivity() {
   el.style.display = '';
 }
 
+// Market Pulse: statewide from ZoningTrack's own projects, or the county picked in the filter (members).
+// Lehigh and Northampton also show the Lehigh Valley Planning Commission's BuildLV figures.
+let pulseFor = null;
 async function renderPulse() {
-  const P = window.loadPulse ? await loadPulse(sb) : null;
+  const sel = document.getElementById('county'), county = member && sel ? sel.value : 'all';
+  if (pulseFor === county) return;
+  pulseFor = county;
+  const [P, LV] = await Promise.all([
+    window.loadProjectPulse ? loadProjectPulse(sb, county) : null,
+    ['Lehigh', 'Northampton'].includes(county) && window.loadPulse ? loadPulse(sb) : null]);
+  if (pulseFor !== county) return;          // the filter changed while loading
   const el = document.getElementById('pulse');
-  if (!P) return;
-  const L = P.latest, F = pulseFmt;
-  el.innerHTML = `<div><div class="pk">Market pulse · LVPC BuildLV</div><div class="pv">${F.sqft(P.sqft)} sq ft</div>
-    <div class="ps">non-residential proposed, ${esc(P.range)}${P.sqftPct != null ? ` · <b style="color:var(--primary)">${F.arrow(P.sqftPct)}</b>` : ''}</div></div>
-    <div class="pf"><span><b>${esc(P.series[P.series.length - 1].m)}:</b> ${num(L.plans)} plans · ${F.sqft(Number(L.nonres_sqft_total) || 0)} sq ft · ${num(L.units_total || 0)} units</span>
-      ${P.industrial ? `<span><b>Industrial YTD:</b> ${F.sqft(P.industrial)} sq ft</span>` : ''}
-      <span><b>Housing YTD:</b> ${num(P.units)} units${P.unitsPct != null ? ' (' + F.pct(P.unitsPct) + ')' : ''}</span></div>
-    ${pulseChart(P, 180, 40)}`;
+  if (!P || !P.total) { el.style.display = 'none'; return; }
+  const F = pulseFmt, where = P.county ? `${esc(P.county)} County` : 'Pennsylvania';
+  const lv = LV ? `<div class="lv"><b>Lehigh Valley (LVPC BuildLV):</b> ${F.sqft(LV.sqft)} sq ft non-residential proposed, ${esc(LV.range)}${LV.sqftPct != null ? ` <b style="color:var(--primary)">${F.arrow(LV.sqftPct)}</b>` : ''} · ${num(LV.units)} housing units · ${num(LV.plans)} plans reviewed</div>` : '';
+  el.innerHTML = `<div><div class="pk">Market pulse · ${where}</div><div class="pv">${num(P.total)} projects</div>
+    <div class="ps">development proposed, ${esc(P.range)}</div></div>
+    <div class="pf">${P.industrial.projects ? `<span><b>Industrial:</b> ${num(P.industrial.projects)}${P.industrial.sqft ? ` · ${F.sqft(P.industrial.sqft)} sq ft*` : ''}</span>` : ''}
+      ${P.housing.projects ? `<span><b>Housing:</b> ${num(P.housing.projects)}${P.units ? ` · ${num(P.units)} units*` : ''}</span>` : ''}
+      ${P.retail.projects ? `<span><b>Retail &amp; restaurant:</b> ${num(P.retail.projects)}</span>` : ''}
+      ${P.office.projects ? `<span><b>Office &amp; medical:</b> ${num(P.office.projects)}</span>` : ''}
+      <span class="fn">*where the filing listed it</span>${lv}</div>
+    ${projectPulseChart(P, 180, 40)}`;
   el.style.display = '';
 }
 
@@ -956,7 +971,7 @@ document.getElementById('filter-group').addEventListener('click', e => {
   b.classList.add('active'); activeFilter = b.dataset.filter; renderFeed();
 });
 ['search', 'county', 'township', 'status', 'range', 'hide-minor', 'dep-only', 'plans-only'].forEach(id =>
-  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => { if (id === 'county') fillTownships(); renderFeed(); }));
+  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => { if (id === 'county') { fillTownships(); renderPulse(); } renderFeed(); }));
 
 // Breadcrumb: back to the whole list, or to this municipality's projects
 function crumbTo(town) {
@@ -1062,7 +1077,7 @@ function currentFilters() {
 }
 function applyFilters(f) {
   document.getElementById('search').value = f.q || '';
-  document.getElementById('county').value = f.county || 'all'; fillTownships();
+  document.getElementById('county').value = f.county || 'all'; fillTownships(); renderPulse();
   document.getElementById('township').value = f.township || 'all';
   document.getElementById('status').value = f.status || 'all';
   document.getElementById('range').value = f.range || 'all';

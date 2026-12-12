@@ -409,18 +409,18 @@
   </section>
 
   <section class="block pulse" id="s2">
-    <div class="block-kicker">Market pulse · Lehigh Valley</div>
+    <div class="block-kicker">Market pulse · Pennsylvania</div>
     <div class="pulse-grid">
       <div>
         <div class="big" id="p-big">—</div>
-        <div class="big-sub" id="p-sub">of non-residential development proposed</div>
+        <div class="big-sub" id="p-sub">development projects proposed</div>
         <div class="delta" id="p-delta" style="display:none"></div>
         <ul class="facts" id="p-facts"></ul>
       </div>
       <div class="chart-wrap">
         <div class="legend" id="p-legend"></div>
         <div id="p-chart"></div>
-        <div class="src">Source: Lehigh Valley Planning Commission, BuildLV monthly reports</div>
+        <div class="src" id="p-src">Source: ZoningTrack project data, all 67 counties. Square feet and housing units count only where the filing listed them.</div>
       </div>
     </div>
   </section>
@@ -542,22 +542,22 @@ sb.from('pipeline_teaser').select('*').then(({ data }) => {
   numberChapters();
 })();
 
-// Market Pulse from LVPC BuildLV (public figures); the section stays hidden if they can't be loaded
+// Market Pulse from ZoningTrack's own projects, statewide (public totals); the section stays hidden if they can't be loaded
 (async function(){
   const sec=document.getElementById('s2');
   try {
-    const P=await loadPulse(sb); if(!P) throw 0;
+    const P=await loadProjectPulse(sb); if(!P||!P.total) throw 0;
     const F=pulseFmt, n=x=>Number(x).toLocaleString('en-US');
-    document.getElementById('p-big').innerHTML=F.sqft(P.sqft).replace(/([MK])$/,'$1')+' <span>sq ft</span>';
-    document.getElementById('p-sub').textContent='of non-residential development proposed, '+P.range;
-    if(P.sqftPct!=null){ const d=document.getElementById('p-delta'); d.textContent=F.arrow(P.sqftPct)+' vs. the same months of '+(P.year-1); d.style.display=''; }
+    document.getElementById('p-big').innerHTML=n(P.total)+' <span>projects</span>';
+    document.getElementById('p-sub').textContent='of development proposed across Pennsylvania, '+P.range;
     const facts=[];
-    if(P.industrial) facts.push(`<li><b>${F.sqft(P.industrial)} sq ft</b> of it industrial</li>`);
-    facts.push(`<li><b>${n(P.units)}</b> housing units proposed${P.unitsPct!=null?` <em>(${F.pct(P.unitsPct)})</em>`:''}</li>`);
-    facts.push(`<li><b>${n(P.plans)}</b> plans reviewed${P.plansPct!=null?` <em>(${F.pct(P.plansPct)})</em>`:''}</li>`);
+    if(P.industrial.projects) facts.push(`<li><b>${n(P.industrial.projects)}</b> industrial &amp; warehouse${P.industrial.sqft?` · <b>${F.sqft(P.industrial.sqft)} sq ft</b> <em>where size was listed</em>`:''}</li>`);
+    if(P.housing.projects) facts.push(`<li><b>${n(P.housing.projects)}</b> housing${P.units?` · <b>${n(P.units)} units</b> <em>where listed</em>`:''}</li>`);
+    if(P.retail.projects) facts.push(`<li><b>${n(P.retail.projects)}</b> retail, restaurant &amp; hotel</li>`);
+    if(P.office.projects) facts.push(`<li><b>${n(P.office.projects)}</b> office &amp; medical${P.mixed.projects?` · <b>${n(P.mixed.projects)}</b> mixed use`:''}</li>`);
     document.getElementById('p-facts').innerHTML=facts.join('');
-    document.getElementById('p-legend').innerHTML=(P.hasPrev?`<span class="k k25"></span>${P.year-1} `:'')+`<span class="k k26"></span>${P.year} <span class="unit">sq ft proposed / month</span>`;
-    document.getElementById('p-chart').innerHTML=pulseChart(P,560,220,{axis:true,cls:'chart'});
+    document.getElementById('p-legend').innerHTML=`<span class="k k26"></span>Projects proposed per month <span class="unit">(${P.series[11].m} so far)</span>`;
+    document.getElementById('p-chart').innerHTML=projectPulseChart(P,560,220,{axis:true,cls:'chart'});
   } catch(e) { sec.style.display='none'; window.numberChapters && numberChapters(); }
 })();
 </script><script>
