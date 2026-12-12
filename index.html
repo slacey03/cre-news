@@ -344,6 +344,7 @@
   }
   @media (max-width: 360px) { .brand-nav { gap: 9px !important; font-size: 9px !important; letter-spacing: 0.03em !important; } .brand-nav a.nav-login, .brand-nav a.nav-signup { padding: 6px 7px 5px !important; } }
 </style>
+<script src="/menu.js" defer></script>
 </head>
 <body>
 
@@ -364,7 +365,6 @@
     </a>
     <nav class="brand-nav">
       <a href="/dashboard">Dashboard</a>
-      <a href="/newstracker">NewsTracker</a>
       <a href="/about">About</a>
       <a href="/login" class="nav-login" id="nav-login">Log in</a>
       <a href="/signup" class="nav-signup">Sign up</a>
@@ -495,7 +495,6 @@ const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb
 sb.auth.getSession().then(({ data }) => {
   const nl = document.getElementById('nav-login');
   if (data.session && nl) { nl.textContent = 'Log out'; nl.onclick = e => { e.preventDefault(); sb.auth.signOut().then(() => location.reload()); }; }
-  if (data.session) document.querySelector('.brand-nav a[href="/dashboard"]')?.insertAdjacentHTML('afterend', '<a href="/watchlist">My Watchlist</a><a href="/property-watch">Property Watch</a>');   // members' own pages
 });
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const num = n => n == null ? '–' : Number(n).toLocaleString('en-US');

@@ -654,6 +654,7 @@
   .nt-town { background: rgba(17,20,23,.72); color: #fff; font: 500 11px 'DM Sans', sans-serif; padding: 3px 8px; border-radius: 3px; white-space: nowrap; transform: translate(-50%, -50%); width: auto !important; height: auto !important; }
   @media (max-width: 700px) { #news-map { height: 300px; } }
 </style>
+<script src="/menu.js" defer></script>
 </head>
 <body>
 
@@ -675,7 +676,6 @@
     </a>
     <nav class="brand-nav">
       <a href="/dashboard">Dashboard</a>
-      <a href="/newstracker" class="active">NewsTracker</a>
       <a href="/about">About</a>
       <a href="/login" class="nav-login" id="nav-login">Log in</a>
       <a href="/signup" class="nav-signup">Sign up</a>
@@ -1173,7 +1173,6 @@ async function loadData() {
       ok = !!(await SB.rpc('has_news')).data;
       const nl = document.getElementById('nav-login');
       if (nl) { nl.textContent = 'Log out'; nl.href = '#'; nl.onclick = e => { e.preventDefault(); SB.auth.signOut().then(() => location.reload()); }; }
-      document.querySelector('.brand-nav a[href="/dashboard"]')?.insertAdjacentHTML('afterend', '<a href="/watchlist">My Watchlist</a><a href="/property-watch">Property Watch</a>');   // members' own pages
     }
     if (!ok) return showTeaser(!!session);
     let rows = [];
