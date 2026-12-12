@@ -209,6 +209,21 @@
   "title": "Borough Council Regular Meeting of June 16, 2026",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_06162026-399"
  },
+ "agenda_07132026-400": {
+  "board": "Planning Commission",
+  "chars": 468,
+  "collected_at": "2026-12-12T13:09:56+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_07132026-400",
+  "kind": "agenda",
+  "meeting_date": "2026-07-13",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting of July 13, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_07132026-400"
+ },
  "agenda_07142026-401": {
   "board": "Borough Council",
   "chars": 1775,
@@ -238,6 +253,21 @@
   "pages": 2,
   "title": "Borough Council Regular Meeting of July 21, 2026",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_07212026-402"
+ },
+ "agenda_08102026-403": {
+  "board": "Planning Commission",
+  "chars": 556,
+  "collected_at": "2026-12-12T13:09:35+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_08102026-403",
+  "kind": "agenda",
+  "meeting_date": "2026-08-10",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting of August 10, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_08102026-403"
  },
  "agenda_08112026-404": {
   "board": "Borough Council",
@@ -284,6 +314,21 @@
   "title": "Borough Council Agenda Meeting of September 8, 2026",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_09082026-407"
  },
+ "agenda_09142026-406": {
+  "board": "Planning Commission",
+  "chars": 611,
+  "collected_at": "2026-12-12T13:09:15+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_09142026-406",
+  "kind": "agenda",
+  "meeting_date": "2026-09-14",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting of September 14, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_09142026-406"
+ },
  "agenda_09152026-408": {
   "board": "Borough Council",
   "chars": 2896,
@@ -328,6 +373,36 @@
   "pages": 2,
   "title": "Borough Council Regular Meeting of October 20, 2026",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_10202026-411"
+ },
+ "agenda_10292026-412": {
+  "board": "Zoning Hearing Board",
+  "chars": 675,
+  "collected_at": "2026-12-12T13:10:06+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_10292026-412",
+  "kind": "agenda",
+  "meeting_date": "2026-10-29",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Zoning Hearing Board Meeting of October 29, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_10292026-412"
+ },
+ "agenda_11092026-413": {
+  "board": "Planning Commission",
+  "chars": 410,
+  "collected_at": "2026-12-12T13:08:45+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_11092026-413",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting of November 9, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_11092026-413"
  },
  "agenda_11102026-414": {
   "board": "Borough Council",
@@ -599,6 +674,21 @@
   "title": "Borough Council Minutes",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_07212026-402"
  },
+ "minutes_08102026-403": {
+  "board": "Planning Commission",
+  "chars": 1256,
+  "collected_at": "2026-12-12T13:09:46+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_08102026-403",
+  "kind": "minutes",
+  "meeting_date": "2026-08-10",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_08102026-403"
+ },
  "minutes_08112026-404": {
   "board": "Borough Council",
   "chars": 7997,
@@ -643,6 +733,21 @@
   "pages": 2,
   "title": "Borough Council Minutes",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_09082026-407"
+ },
+ "minutes_09142026-406": {
+  "board": "Planning Commission",
+  "chars": 2135,
+  "collected_at": "2026-12-12T13:09:25+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_09142026-406",
+  "kind": "minutes",
+  "meeting_date": "2026-09-14",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_09142026-406"
  },
  "minutes_09152026-408": {
   "board": "Borough Council",

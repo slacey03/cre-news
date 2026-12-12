@@ -224,6 +224,21 @@
   "title": "MUNICIPAL AUTHORITY GENERAL BUSINESS MEETING",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_06042026-503"
  },
+ "agenda_06172026-495": {
+  "board": "Zoning Hearing Board",
+  "chars": 1763,
+  "collected_at": "2026-12-12T13:09:23+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_06172026-495",
+  "kind": "agenda",
+  "meeting_date": "2026-06-17",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "1. MOUNTZ    2. DOLINSKY   3. CARNEY",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_06172026-495"
+ },
  "agenda_06232026-504": {
   "board": "Board of Supervisors",
   "chars": 3689,
@@ -284,6 +299,21 @@
   "title": "Board of Supervisors General Business Meeting",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_07282026-509"
  },
+ "agenda_07302026-508": {
+  "board": "Zoning Hearing Board",
+  "chars": 627,
+  "collected_at": "2026-12-12T13:09:13+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_07302026-508",
+  "kind": "agenda",
+  "meeting_date": "2026-07-30",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "MOTUS - 4730 Penn Ave Parking",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_07302026-508"
+ },
  "agenda_08042026-491": {
   "board": "Planning Commission",
   "chars": 0,
@@ -313,6 +343,21 @@
   "pages": 1,
   "title": "MUNICIPAL AUTHORITY GENERAL BUSINESS MEETING",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_08062026-510"
+ },
+ "agenda_08182026-511": {
+  "board": "Board of Supervisors",
+  "chars": 1092,
+  "collected_at": "2026-12-12T13:08:43+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_08182026-511",
+  "kind": "agenda",
+  "meeting_date": "2026-08-18",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Workshop & General Business Meeting (PDF)",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_08182026-511"
  },
  "agenda_08252026-512": {
   "board": "Board of Supervisors",
@@ -373,6 +418,21 @@
   "pages": 1,
   "title": "Board of Supervisors Workshop & General Business Meeting (PDF)",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_09152026-515"
+ },
+ "agenda_09162026-513": {
+  "board": "Zoning Hearing Board",
+  "chars": 1591,
+  "collected_at": "2026-12-12T13:09:03+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_09162026-513",
+  "kind": "agenda",
+  "meeting_date": "2026-09-16",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "158 TEXTER MTN RD - COUNTINUANCE SCHEDULED FOR 10/21/2026",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_09162026-513"
  },
  "agenda_09222026-517": {
   "board": "Board of Supervisors",
@@ -538,6 +598,21 @@
   "pages": 1,
   "title": "MUNICIPAL AUTHORITY GENERAL BUSINESS MEETING",
   "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_12032026-525"
+ },
+ "agenda_12072026-526": {
+  "board": "Zoning Hearing Board",
+  "chars": 598,
+  "collected_at": "2026-12-12T13:08:53+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12072026-526",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "TAIT-WEIDENHAMMER -21 BENSING ROAD -INCREASE PARKING",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_12072026-526"
  },
  "minutes_01052026-480": {
   "board": "Board of Supervisors",
