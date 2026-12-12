@@ -269,6 +269,21 @@
   "title": "PC agenda 3.26.2026",
   "url": "https://lowerwindsor.com/wp-content/uploads/PC-agenda-3.26.26.pdf"
  },
+ "agenda9e5fd747b592": {
+  "board": "Planning Commission",
+  "chars": 531,
+  "collected_at": "2026-12-12T00:32:19+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Lower Windsor Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://lowerwindsor.com/planning-commission/",
+  "title": "PC agenda 12.16.26",
+  "url": "https://lowerwindsor.com/wp-content/uploads/PC-agenda-12.16.26.pdf"
+ },
  "agendaac4c847973de": {
   "board": "Planning Commission",
   "chars": 595,
