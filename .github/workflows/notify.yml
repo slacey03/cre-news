@@ -5,7 +5,7 @@ on:
     - cron: "43 11 * * 1"      # weekly digest, Mondays ~6:43am Eastern
   workflow_dispatch:
     inputs:
-      mode: { description: "alerts, digest, preview or test-digest (owner only)", default: "preview" }
+      mode: { description: "alerts, digest, preview, test-digest (owner only), watch or watch-preview", default: "preview" }
 concurrency: { group: notify, cancel-in-progress: false }
 jobs:
   send:
@@ -17,6 +17,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install "psycopg[binary]"
       - name: Send
+        if: "!startsWith(github.event.inputs.mode, 'watch')"
         run: |
           MODE="${{ github.event.inputs.mode }}"
           if [ -z "$MODE" ]; then [ "${{ github.event.schedule }}" = "43 11 * * 1" ] && MODE=digest || MODE=alerts; fi
@@ -24,6 +25,16 @@ jobs:
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      - name: Watchlist (starred projects and watched areas)
+        if: github.event.schedule == '17 12 * * *' || github.event.inputs.mode == 'alerts' || startsWith(github.event.inputs.mode, 'watch')
+        run: python tools/watch.py ${{ github.event.inputs.mode == 'watch-preview' && 'preview' || '' }}
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      - name: Keep the watchlist preview for one day (members-only data; deleted after review)
+        if: github.event.inputs.mode == 'watch-preview'
+        uses: actions/upload-artifact@v4
+        with: { name: watch-preview, path: out/watch_preview.html, retention-days: 1, if-no-files-found: ignore }
       - name: Keep the preview for one day (project data is members-only; deleted after review)
         if: github.event.inputs.mode == 'preview'
         uses: actions/upload-artifact@v4

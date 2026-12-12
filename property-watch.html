@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Watch — ZoningTrack</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  :root { --bg: #ffffff; --bg-alt: #F3F5F8; --ink: #111417; --ink-soft: #2B2F35; --ink-faded: #646B74; --rule: #E1E5EB;
+          --primary: #2d5a3d; --primary-dark: #1f3f2a; --accent: #4a8c61; --third: #1F3A5F; --third-soft: #E8EEF6; --new: #B4541A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'DM Sans', -apple-system, sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: var(--primary); }
+  .container { max-width: 1320px; margin: 0 auto; padding: 0 32px; }
+  .brand-bar { border-bottom: 1px solid var(--rule); padding: 18px 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .brand-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand-logo svg { width: 38px; height: 38px; flex-shrink: 0; }
+  .brand-logo .wordmark { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: var(--primary); }
+  .brand-nav { display: flex; gap: 26px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; align-items: center; }
+  .brand-nav a { color: var(--ink-faded); text-decoration: none; padding-bottom: 3px; }
+  .brand-nav a:hover { color: var(--ink); }
+  .brand-nav a.active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+  .head { padding: 32px 0 18px; }
+  .kicker { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faded); }
+  h1 { margin: 8px 0 0; font-family: 'Playfair Display', serif; font-size: clamp(34px, 4vw, 46px); line-height: 1.1; letter-spacing: -0.02em; }
+  h1 span { color: var(--primary); }
+  .lede { margin: 10px 0 0; color: var(--ink-soft); font-size: 16px; max-width: 680px; line-height: 1.5; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 12px; margin-bottom: 16px; }
+  .search { flex: 1 1 280px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--rule); border-radius: 8px; padding: 0 6px 0 12px; height: 44px; }
+  .search input { flex: 1; min-width: 0; border: 0; outline: none; font: inherit; font-size: 15px; color: var(--ink); }
+  .search button { font: 700 13px 'DM Sans', sans-serif; border: 0; background: var(--bg-alt); color: var(--ink-soft); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+  .tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-left: auto; }
+  .tools .lbl { font-size: 14px; color: var(--ink-soft); margin-right: 2px; }
+  .b { font: 14px 'DM Sans', sans-serif; height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid var(--rule); background: #fff; color: var(--ink-soft); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .b:hover { border-color: var(--primary); }
+  .b.on { background: var(--primary); border-color: var(--primary); color: #fff; font-weight: 700; }
+  .b.main { border-color: var(--primary); color: var(--primary); font-weight: 700; }
+  .b.main.on { color: #fff; }
+  .layout { display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; padding-bottom: 56px; }
+  .mapbox { flex: 999 1 560px; min-width: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; position: relative; }
+  #map { height: 640px; background: #dfe3e8; }
+  .hint { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); z-index: 600; background: rgba(17,20,23,.86); color: #fff; font-size: 14px; padding: 10px 14px; border-radius: 8px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; max-width: calc(100% - 24px); }
+  .hint button { font: 700 13px 'DM Sans', sans-serif; border: 0; border-radius: 6px; padding: 8px 12px; cursor: pointer; background: #fff; color: var(--ink); }
+  .hint button.go { background: #4a8c61; color: #fff; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 10px 14px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-soft); background: #fff; }
+  .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; border: 1.5px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.2); }
+  aside { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+  .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; background: var(--bg-alt); }
+  .panel h2 { margin: 0 0 6px; font-size: 16px; }
+  .panel .sub { font-size: 13px; color: var(--ink-faded); margin: 0 0 12px; line-height: 1.45; }
+  .panel input[type=text] { width: 100%; height: 44px; border: 1px solid var(--rule); border-radius: 8px; padding: 0 12px; font: inherit; font-size: 15px; margin-bottom: 10px; }
+  .panel label.chk { display: flex; gap: 10px; align-items: center; font-size: 14px; margin-bottom: 12px; cursor: pointer; }
+  .panel label.chk input { width: 18px; height: 18px; accent-color: var(--primary); }
+  .save { width: 100%; height: 46px; border: 0; border-radius: 8px; background: var(--primary); color: #fff; font: 700 15px 'DM Sans', sans-serif; cursor: pointer; }
+  .save:disabled { background: #9AA1AA; cursor: default; }
+  .msg { font-size: 13px; margin-top: 8px; color: var(--primary); min-height: 18px; }
+  .list { border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: #fff; }
+  .list-h { padding: 14px 18px; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+  .list-h b { font-size: 16px; }
+  .list-h span { font-size: 13px; color: var(--ink-faded); }
+  .items { max-height: 520px; overflow-y: auto; }
+  .it { display: flex; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); }
+  .it:hover { background: var(--bg-alt); }
+  .dot { flex-shrink: 0; width: 12px; height: 12px; border-radius: 50%; margin-top: 5px; }
+  .it .t { font-weight: 700; font-size: 14px; line-height: 1.35; }
+  .it .m { font-size: 13px; color: var(--ink-faded); margin-top: 2px; }
+  .it .w { margin-left: auto; font-size: 13px; color: var(--ink-faded); white-space: nowrap; padding-left: 8px; }
+  .unplaced { padding: 12px 18px; font-size: 13px; color: #6B4304; background: #FFF6E5; line-height: 1.45; }
+  .empty { padding: 22px 18px; font-size: 14px; color: var(--ink-soft); line-height: 1.55; }
+  .gate { border: 1px dashed var(--rule); border-radius: 12px; padding: 28px; text-align: center; color: var(--ink-soft); line-height: 1.55; margin: 40px 0 80px; }
+  .btn { display: inline-block; font: 700 14px 'DM Sans', sans-serif; padding: 12px 18px; border-radius: 8px; border: 1px solid var(--primary); background: var(--primary); color: #fff; text-decoration: none; }
+  .btn.ghost { background: #fff; color: var(--primary); }
+  .vtx { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid #2d5a3d; box-shadow: 0 1px 3px rgba(0,0,0,.4); }
+  .vtx.first { border-color: #E0A21B; }
+  .pinc { width: 22px; height: 22px; border-radius: 50% 50% 50% 0; background: #111417; border: 3px solid #fff; transform: rotate(-45deg); box-shadow: 0 2px 6px rgba(0,0,0,.45); }
+  .leaflet-popup-content { font-family: 'DM Sans', sans-serif; margin: 12px 14px; }
+  @media (max-width: 600px) {
+    .container { padding: 0 16px; }
+    .brand-nav { width: 100%; overflow-x: auto; gap: 14px; font-size: 10px; letter-spacing: .06em; padding-bottom: 8px; }
+    .brand-nav a { flex: 0 0 auto; white-space: nowrap; }
+    #map { height: 460px; }
+    .tools { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="brand-bar">
+    <a href="/" class="brand-logo">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="3" y="3" width="58" height="58" rx="10" ry="10" fill="none" stroke="#2d5a3d" stroke-width="3"/>
+        <path d="M 14 18 L 26 18 M 30 18 L 50 18 M 14 26 L 22 26 M 42 26 L 50 26 M 14 38 L 22 38 M 42 38 L 50 38 M 14 50 L 26 50 M 38 50 L 50 50 M 22 14 L 22 22 M 50 14 L 50 30 M 14 30 L 26 30 M 14 42 L 22 42 M 38 42 L 50 42 M 26 46 L 26 54 M 42 46 L 42 54" stroke="#2d5a3d" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M 32 18 C 27 18, 24 22, 24 27 C 24 33, 32 44, 32 44 C 32 44, 40 33, 40 27 C 40 22, 37 18, 32 18 Z" fill="#4a8c61"/>
+        <circle cx="32" cy="27" r="3.5" fill="#ffffff"/>
+      </svg>
+      <span class="wordmark">ZoningTrack</span>
+    </a>
+    <nav class="brand-nav">
+      <a href="/dashboard">Dashboard</a>
+      <a href="/watchlist">My Watchlist</a>
+      <a href="/property-watch" class="active">Property Watch</a>
+      <a href="/newstracker">NewsTracker</a>
+    </nav>
+  </div>
+  <div id="app"><div class="gate">Loading the map…</div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="/watch.js"></script>
+<script>
+// Public project URL and publishable key (safe in a web page): projects and watched areas are members-only in the database.
+const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+const SENDER = 'ZoningTrack <alerts@zoningtrack.com>';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = d => { if (!d) return ''; const x = new Date(String(d).slice(0, 10) + 'T12:00:00'); return isNaN(x) ? '' : x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); };
+const COLORS = { new: '#B4541A', review: '#1F3A5F', approved: '#2d5a3d', closed: '#7A828C' };
+const NEW_SINCE = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+const colorOf = r => r.first_seen && r.first_seen >= NEW_SINCE ? 'new' : r.status === 'approved' ? 'approved' : ['denied', 'withdrawn'].includes(r.status) ? 'closed' : 'review';
+
+let map, P = [], UNPLACED = {}, shape = null, mode = null, editId = null, areaName = '', alertOn = true;
+let draft = [], draftLayer = null, shapeLayer = null, handles = null, pinLayer = null, allLayer = null, circleCenter = null, circleMiles = 1;
+
+async function start() {
+  const { data: { session } } = await sb.auth.getSession();
+  const app = document.getElementById('app');
+  if (!session) {
+    app.innerHTML = `<div class="gate"><h1>Property <span>Watch</span></h1><p class="lede" style="margin:12px auto 20px">Draw any area on the satellite map, or drop a pin for a circle, and see every project proposed inside it. Log in to use it.</p>
+      <a class="btn" href="/login">Log in</a> <a class="btn ghost" href="/signup">Start free trial</a></div>`;
+    return;
+  }
+  const { data: ok } = await sb.rpc('has_zoning');
+  if (!ok) { app.innerHTML = `<div class="gate"><h1>Property <span>Watch</span></h1><p class="lede" style="margin:12px auto 20px">Property Watch is part of a ZoningTrack membership.</p><a class="btn" href="/pricing">See plans</a></div>`; return; }
+  app.innerHTML = `
+    <div class="head"><div class="kicker">Your profile</div><h1>Property <span>Watch</span></h1>
+      <p class="lede">Draw any area on the map, like a corridor, a downtown or one side of a river, or drop a pin for a quick circle. You'll see every project proposed inside it, and get an email when a new one appears.</p></div>
+    <div class="bar">
+      <form class="search" onsubmit="findPlace(event)"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#646B74" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="text" aria-label="Search an address or town" placeholder="Search an address or town"><button type="submit">Go</button></form>
+      <div class="tools"><span class="lbl">Watch</span>
+        <button class="b main" id="t-draw" onclick="startDraw()"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 7l6-3 10 5-3 11-11-2z"/></svg>Draw an area</button>
+        ${[0.5, 1, 3, 5].map(m => `<button class="b" data-mi="${m}" onclick="startCircle(${m})">${m === 0.5 ? 'Circle: ½ mi' : m + ' mi'}</button>`).join('')}
+      </div>
+    </div>
+    <div class="layout">
+      <div class="mapbox"><div id="map"></div><div class="hint" id="hint" style="display:none"></div>
+        <div class="legend"><span><i style="background:${COLORS.new}"></i>New in last 30 days</span><span><i style="background:${COLORS.review}"></i>Under review</span><span><i style="background:${COLORS.approved}"></i>Approved</span><span><i style="background:${COLORS.closed}"></i>Denied / withdrawn</span></div></div>
+      <aside>
+        <div class="panel" id="savebox"></div>
+        <div class="list" id="results"><div class="empty">Loading projects…</div></div>
+      </aside>
+    </div>`;
+  map = ztMap('map', { preferCanvas: true });
+  pinLayer = L.layerGroup().addTo(map); allLayer = L.layerGroup().addTo(map);
+  map.on('click', onMapClick);
+  map.on('zoomend moveend', drawContext);
+  renderSave(); renderResults();
+  try {
+    const [placed, unplaced] = await Promise.all([
+      ztLoadProjects(sb, 'id,name,municipality,municipality_key,county,category,stage,status,first_seen,last_seen,lat,lon', q => q.not('lat', 'is', null)),
+      ztLoadProjects(sb, 'municipality_key,municipality', q => q.is('lat', null))]);
+    P = placed.map(r => ({ ...r, lat: +r.lat, lon: +r.lon }));
+    unplaced.forEach(r => { const u = UNPLACED[r.municipality_key] = UNPLACED[r.municipality_key] || { name: r.municipality, n: 0 }; u.n++; });
+  } catch (e) { document.getElementById('results').innerHTML = '<div class="empty">Could not load projects. Please reload the page.</div>'; return; }
+  const want = new URLSearchParams(location.search).get('area');
+  if (want) await openArea(+want); else { renderResults(); drawContext(); }
+}
+
+// ---- other projects for context: small grey dots once zoomed in ----
+function drawContext() {
+  allLayer.clearLayers();
+  if (!map || map.getZoom() < 12) return;
+  const b = map.getBounds().pad(0.2);
+  P.forEach(r => { if (b.contains([r.lat, r.lon]) && !(shape && ZTW.inside(shape, r.lat, r.lon)))
+    allLayer.addLayer(L.circleMarker([r.lat, r.lon], { radius: 4, color: '#fff', weight: 1, fillColor: '#9AA1AA', fillOpacity: .9 }).bindPopup(popup(r))); });
+}
+function popup(r) { return `<b>${esc(r.name)}</b><br><span style="color:#646B74">${esc(r.municipality)} · ${esc(r.category || '')}${r.stage ? ' · ' + esc(r.stage) : ''}</span><br><a href="/dashboard?p=${encodeURIComponent(r.id)}">View project →</a>`; }
+
+// ---- search ----
+async function findPlace(e) {
+  e.preventDefault();
+  const q = document.getElementById('q').value.trim(); if (!q) return;
+  try {
+    const u = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=us&q=' + encodeURIComponent(q);
+    const res = await (await fetch(u, { headers: { 'Accept-Language': 'en' } })).json();
+    if (!res.length) { hint('No match for that address. Try adding the town, or zoom the map yourself.', 4000); return; }
+    const ll = [+res[0].lat, +res[0].lon];
+    map.setView(ll, 16);
+    if (mode === 'circle') setCircle(ll);
+  } catch (err) { hint('Search is not available right now. Zoom the map yourself.', 4000); }
+}
+
+// ---- drawing a shape: click to add corners, click the first corner or Finish to close ----
+function setTool(id) { document.querySelectorAll('.tools .b').forEach(b => b.classList.toggle('on', b.id === id || b.dataset.mi === id)); }
+function newArea() { editId = null; areaName = ''; alertOn = true; history.replaceState(null, '', location.pathname); }
+function startDraw() {
+  newArea(); clearShape(); mode = 'draw'; draft = []; setTool('t-draw');
+  map.getContainer().style.cursor = 'crosshair';
+  hintDraw();
+}
+function hintDraw() {
+  const n = draft.length;
+  hint(`${n < 3 ? 'Click the map to add corners of your area' + (n ? ` (${n} so far)` : '') : 'Keep adding corners, or finish'}.
+    ${n ? '<button onclick="undoPoint()">Undo</button>' : ''}${n >= 3 ? '<button class="go" onclick="finishDraw()">Finish</button>' : ''}<button onclick="cancelDraw()">Cancel</button>`);
+}
+function onMapClick(e) {
+  if (mode === 'draw') {
+    if (draft.length >= 3 && map.latLngToContainerPoint(e.latlng).distanceTo(map.latLngToContainerPoint(draft[0])) < 14) return finishDraw();
+    draft.push([e.latlng.lat, e.latlng.lng]); redrawDraft(); hintDraw();
+  } else if (mode === 'circle-pick') { setCircle([e.latlng.lat, e.latlng.lng]); }
+}
+function redrawDraft() {
+  if (draftLayer) map.removeLayer(draftLayer);
+  draftLayer = L.layerGroup([L.polyline(draft, { color: '#ffffff', weight: 3, dashArray: '6 6' }),
+    ...draft.map((p, i) => L.marker(p, { icon: L.divIcon({ className: '', html: `<div class="vtx ${i === 0 ? 'first' : ''}"></div>`, iconSize: [14, 14] }), interactive: i === 0 })
+      .on('click', () => { if (draft.length >= 3) finishDraw(); }))]).addTo(map);
+}
+function undoPoint() { draft.pop(); redrawDraft(); hintDraw(); }
+function cancelDraw() { mode = null; draft = []; if (draftLayer) map.removeLayer(draftLayer); draftLayer = null; map.getContainer().style.cursor = ''; hint(''); setTool(null); }
+function finishDraw() {
+  if (draft.length < 3) return;
+  const pts = draft.slice(); cancelDraw(); setTool('t-draw');
+  setShape({ type: 'polygon', points: pts.map(p => [+p[0].toFixed(6), +p[1].toFixed(6)]) });
+  hint('Drag any corner to adjust the area.', 3500);
+}
+
+// ---- circle: drop a pin, pick a radius ----
+function startCircle(mi) {
+  circleMiles = mi; setTool(String(mi));
+  if (shape && shape.type === 'circle') { setCircle(shape.center); return; }
+  newArea(); clearShape(); mode = 'circle-pick'; map.getContainer().style.cursor = 'crosshair';
+  hint(`Click the map to drop a pin, or search an address above. <button onclick="cancelDraw()">Cancel</button>`);
+}
+function setCircle(ll) {
+  mode = null; map.getContainer().style.cursor = ''; hint('');
+  setShape({ type: 'circle', center: [+ll[0].toFixed(6), +ll[1].toFixed(6)], miles: circleMiles });
+}
+
+// ---- the shape on the map ----
+function clearShape() { shape = null; [shapeLayer, handles].forEach(l => l && map.removeLayer(l)); shapeLayer = handles = null; renderResults(); renderSave(); }
+function setShape(s, fit = true) {
+  [shapeLayer, handles].forEach(l => l && map.removeLayer(l));
+  shape = s;
+  const style = { color: '#ffffff', weight: 3, dashArray: '8 6', fillColor: '#4a8c61', fillOpacity: .18 };
+  if (s.type === 'circle') {
+    shapeLayer = L.circle(s.center, Object.assign({ radius: s.miles * 1609.344, interactive: false }, style)).addTo(map);
+    handles = L.layerGroup([L.marker(s.center, { draggable: true, icon: L.divIcon({ className: '', html: '<div class="pinc"></div>', iconSize: [22, 22], iconAnchor: [11, 22] }) })
+      .on('drag', e => { shapeLayer.setLatLng(e.latlng); }).on('dragend', e => { const p = e.target.getLatLng(); setShape({ type: 'circle', center: [+p.lat.toFixed(6), +p.lng.toFixed(6)], miles: s.miles }, false); })]).addTo(map);
+    setTool(String(s.miles)); circleMiles = s.miles;
+  } else {
+    shapeLayer = L.polygon(s.points, Object.assign({ interactive: false }, style)).addTo(map);
+    handles = L.layerGroup(s.points.map((p, i) => L.marker(p, { draggable: true, icon: L.divIcon({ className: '', html: '<div class="vtx"></div>', iconSize: [14, 14] }) })
+      .on('drag', e => { const pts = shapeLayer.getLatLngs()[0]; pts[i] = e.latlng; shapeLayer.setLatLngs(pts); })
+      .on('dragend', e => { const q = e.target.getLatLng(); const pts = s.points.slice(); pts[i] = [+q.lat.toFixed(6), +q.lng.toFixed(6)]; setShape({ type: 'polygon', points: pts }, false); }))).addTo(map);
+    setTool('t-draw');
+  }
+  if (fit) map.fitBounds(shapeLayer.getBounds(), { padding: [30, 30] });
+  renderResults(); renderSave(); drawContext();
+}
+
+// ---- results inside the shape ----
+function renderResults() {
+  const el = document.getElementById('results'); if (!el) return;
+  pinLayer.clearLayers();
+  if (!shape) { el.innerHTML = `<div class="empty"><b>Draw an area or drop a pin</b> to see every project inside it.<br>Tip: search an address or town first, then use <b>Draw an area</b> to trace a corridor on the satellite view.</div>`; return; }
+  const inside = P.filter(r => ZTW.inside(shape, r.lat, r.lon)).sort((a, b) => String(b.first_seen || '').localeCompare(String(a.first_seen || '')));
+  inside.forEach(r => pinLayer.addLayer(L.circleMarker([r.lat, r.lon], { radius: 7, color: '#fff', weight: 2, fillColor: COLORS[colorOf(r)], fillOpacity: 1 }).bindPopup(popup(r))));
+  const towns = {}; inside.forEach(r => towns[r.municipality_key] = 1);
+  const miss = Object.keys(towns).map(k => UNPLACED[k]).filter(Boolean);
+  const nMiss = miss.reduce((a, u) => a + u.n, 0);
+  const missText = nMiss ? `<div class="unplaced"><b>${nMiss.toLocaleString()} more project${nMiss === 1 ? '' : 's'}</b> in ${esc(miss.map(u => u.name).slice(0, 4).join(', '))}${miss.length > 4 ? ' and others' : ''} couldn't be placed on the map (no exact street address), so ${nMiss === 1 ? "it isn't" : "they aren't"} counted here. <a href="/dashboard">Find them on the dashboard</a>.</div>` : '';
+  el.innerHTML = `<div class="list-h"><b>${inside.length.toLocaleString()} project${inside.length === 1 ? '' : 's'} in this area</b><span>Newest first</span></div>${missText}
+    <div class="items">${inside.length ? inside.slice(0, 300).map(r => `<a class="it" href="/dashboard?p=${encodeURIComponent(r.id)}"><span class="dot" style="background:${COLORS[colorOf(r)]}"></span>
+      <div><div class="t">${esc(r.name)}</div><div class="m">${esc([r.category, r.stage, r.first_seen ? 'first seen ' + fmt(r.first_seen) : ''].filter(Boolean).join(' · '))}</div></div><span class="w">${esc(r.municipality || '')}</span></a>`).join('')
+      + (inside.length > 300 ? `<div class="empty">Showing the newest 300 of ${inside.length.toLocaleString()}.</div>` : '')
+      : '<div class="empty">No projects on the map inside this area yet. Save it and we\'ll email you when one appears.</div>'}</div>`;
+}
+
+// ---- save / update the watched area ----
+function renderSave() {
+  const el = document.getElementById('savebox'); if (!el) return;
+  el.innerHTML = `<h2>${editId ? 'Your watched area' : 'Watch this area'}</h2>
+    <p class="sub">${shape ? 'Get an email from ' + esc(SENDER) + ' when a new project appears inside it.' : 'Draw an area or drop a pin first.'}</p>
+    <input type="text" id="aname" maxlength="120" placeholder="Name it, e.g. Route 222 corridor" value="${esc(areaName)}" oninput="areaName=this.value" ${shape ? '' : 'disabled'}>
+    <label class="chk"><input type="checkbox" id="aalert" ${alertOn ? 'checked' : ''} onchange="alertOn=this.checked" ${shape ? '' : 'disabled'}> Email me about new projects here</label>
+    <button class="save" onclick="saveArea()" ${shape ? '' : 'disabled'}>${editId ? 'Save changes' : 'Save to My Watchlist'}</button>
+    <div class="msg" id="amsg"></div>`;
+}
+async function saveArea() {
+  if (!shape) return;
+  const name = (areaName || '').trim() || (shape.type === 'circle' ? `${shape.miles}-mile circle` : 'My area');
+  const row = { name: name.slice(0, 120), shape, alert: alertOn };
+  const res = editId ? await sb.from('watch_areas').update(row).eq('id', editId).select('id').single()
+                     : await sb.from('watch_areas').insert(row).select('id').single();
+  const m = document.getElementById('amsg');
+  if (res.error) { m.style.color = '#9B2C2C'; m.textContent = 'Could not save. Please try again.'; return; }
+  editId = res.data.id; areaName = name; history.replaceState(null, '', '?area=' + editId);
+  renderSave(); const m2 = document.getElementById('amsg');
+  m2.innerHTML = `Saved. <a href="/watchlist?tab=areas">See it in My Watchlist →</a>`;
+}
+async function openArea(id) {
+  const { data, error } = await sb.from('watch_areas').select('id,name,shape,alert').eq('id', id).maybeSingle();
+  if (error || !data) { hint("That watched area wasn't found.", 4000); renderResults(); return; }
+  editId = data.id; areaName = data.name; alertOn = data.alert;
+  setShape(data.shape);
+}
+
+let hintTimer = null;
+function hint(html, ms) {
+  const h = document.getElementById('hint'); if (!h) return;
+  clearTimeout(hintTimer);
+  h.innerHTML = html; h.style.display = html ? '' : 'none';
+  if (ms) hintTimer = setTimeout(() => { h.style.display = 'none'; }, ms);
+}
+start();
+</script>
+</body>
+</html>
