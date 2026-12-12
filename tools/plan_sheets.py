@@ -52,7 +52,7 @@ alter table plan_links enable row level security;
 CANDIDATES = """
 select d.id, d.url, exists (select 1 from projects p where p.document_id = d.id) as linked
   from documents d
- where d.meeting_date >= current_date - 730 and d.pages >= 3 and coalesce(d.kind, '') <> 'minutes'
+ where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)') and coalesce(d.kind, '') <> 'minutes'
    and d.url like 'http%%'
    and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)
  order by linked desc, d.meeting_date desc
@@ -341,7 +341,7 @@ def main():
         if n:
             stats["with_plans"] += 1; stats["sheets"] += n
             print(f"  plans: {doc_id} ({n} sheets{', project' if linked else ''})", flush=True)
-    left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and d.pages >= 3
+    left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)')
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
                              and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)""",
                           (DETECTOR,)).fetchone()[0]
