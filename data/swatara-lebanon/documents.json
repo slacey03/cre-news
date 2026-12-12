@@ -89,6 +89,21 @@
   "title": "View the document for Workshop, May 28, 2025",
   "url": "https://swataratownshiplebanon.org/wp-content/uploads/2025/06/5.28.2025-Workshop.pdf"
  },
+ "agenda2508e7b61633": {
+  "board": "Planning Commission",
+  "chars": 8770,
+  "collected_at": "2026-12-12T03:29:32+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-11-12",
+  "municipality": "Swatara Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://swataratownshiplebanon.org/meetings/",
+  "title": "View the document for Township Meeting, November 12, 2026",
+  "url": "https://swataratownshiplebanon.org/wp-content/uploads/2026/12/11.12.2026-Township-Meeting.pdf"
+ },
  "agenda258ff1b05767": {
   "board": "Planning Commission",
   "chars": 9547,
@@ -538,6 +553,21 @@
   "source_page": "https://swataratownshiplebanon.org/meetings/2025/",
   "title": "View the document for Planning Commission, September 4, 2025",
   "url": "https://swataratownshiplebanon.org/wp-content/uploads/2025/10/9.4.2025-PC-Minutes.pdf"
+ },
+ "minutes2d8f6e008d33": {
+  "board": "Planning Commission",
+  "chars": 2361,
+  "collected_at": "2026-12-12T03:29:27+00:00",
+  "county": "Lebanon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Swatara Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://swataratownshiplebanon.org/meetings/",
+  "title": "View the document for Planning Commission, November 5, 2026",
+  "url": "https://swataratownshiplebanon.org/wp-content/uploads/2026/12/11.5.2026-PC-Minutes.pdf"
  },
  "minutes3391a3bef0fd": {
   "board": "Planning Commission",
