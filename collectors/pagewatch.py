@@ -410,7 +410,10 @@ def collect(site):
     for page_url, board, opts in expanded:
         try:
             resp = session_for(page_url).get(page_url)
-            found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else find_docs(resp.text, page_url, board, opts)
+            # "undated": plan postings (pending-plans pages) often carry no date; they take the day we first see them
+            first_seen = date.today() if (opts or {}).get("undated") else None
+            found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
+                find_docs(resp.text, page_url, board, {k: v for k, v in (opts or {}).items() if k != "undated"}, fallback_date=first_seen)
             for d in found:
                 listing.setdefault(d["doc_id"], d)
             if not found:   # say what came back, so an empty page can be told from a block or a redesign
