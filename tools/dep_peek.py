@@ -4,6 +4,13 @@ sys.path.insert(0, os.path.dirname(__file__)); sys.path.insert(0, os.path.join(o
 from db import connect
 conn = connect()
 q = lambda s, *a: conn.execute(s, a).fetchall()
+from pagewatch import find_docs
+from civicplus import PoliteSession as PS
+for u in ["https://peterstownship.com/525/Plans-Under-Review", "https://newhanoverpa.gov/departments/planning/active_plans.php"]:
+    try:
+        r = PS(u.split("/",3)[0]+"//"+u.split("/")[2]).get(u); docs = find_docs(r.text, u, "Planning Commission", fallback_date=__import__("datetime").date.today())
+        print("FIND", u, r.status_code, len(docs)); [print("   ", d["meeting_date"], d["kind"], d["title"][:70], d["url"][-70:]) for d in docs[:45]]
+    except Exception as e: print("FIND ERR", u, e)
 print("COVERAGE", q("select count(*), count(distinct project_id) from plan_links"))
 print("SHEETS", q("select count(*), count(distinct document_id) from plan_sheets"))
 print("DOCS checked", q("select count(*), sum((status='ok')::int) from plan_docs"))
@@ -13,7 +20,7 @@ print("LEFT", q("""select count(*) from documents d where d.meeting_date >= curr
 print("links by day", q("select s.created_at::date, count(*) from plan_links l join plan_sheets s using (document_id, page) group by 1 order by 1 desc limit 6"))
 print("\nSPOT CHECK (newest links)")
 for r in q("""select l.project_id, p.name, l.document_id, l.page, round(l.score::numeric,2), l.label, l.how, left(regexp_replace(coalesce(s.text,''),'\\s+',' ','g'),220), d.title
-              from plan_links l join plan_sheets s using (document_id, page) left join projects p on p.id = l.project_id left join documents d on d.id = l.document_id
+              from plan_links l join plan_sheets s using (document_id, page) left join projects p on p.id::text = l.project_id left join documents d on d.id = l.document_id
               order by s.created_at desc limit 25"""):
     print(" ", r)
 print("\nLOW SCORE links", q("select count(*) from plan_links where score < 0.5"))
