@@ -103,5 +103,12 @@
 "found": 105,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T01:24:32+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tinicumtownship.org', port=443) at 0x7d01f81e1730>, 'Connection t"
 }
 ]
