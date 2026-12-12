@@ -569,6 +569,21 @@
   "title": "Board of Supervisors Meeting Agenda (PDF)",
   "url": "https://www.warwicktownship.org/AgendaCenter/ViewFile/Agenda/_12022026-105"
  },
+ "agenda_12162026-108": {
+  "board": "Board of Supervisors",
+  "chars": 2530,
+  "collected_at": "2026-12-12T00:28:54+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12162026-108",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Warwick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Meeting Agenda (PDF)",
+  "url": "https://www.warwicktownship.org/AgendaCenter/ViewFile/Agenda/_12162026-108"
+ },
  "minutes_01052026-55": {
   "board": "Board of Supervisors",
   "chars": 10777,

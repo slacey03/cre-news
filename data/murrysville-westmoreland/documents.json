@@ -449,6 +449,21 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.murrysville.com/AgendaCenter/ViewFile/Agenda/_12082026-404"
  },
+ "agenda_12152026-405": {
+  "board": "Council of the Municipality of Murrysville",
+  "chars": 1406,
+  "collected_at": "2026-12-12T00:28:45+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_12152026-405",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Murrysville Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Council of the Municipality of Murrysville Regular Voting Meeting",
+  "url": "https://www.murrysville.com/AgendaCenter/ViewFile/Agenda/_12152026-405"
+ },
  "minutes_01052026-369": {
   "board": "Council of the Municipality of Murrysville",
   "chars": 14095,
