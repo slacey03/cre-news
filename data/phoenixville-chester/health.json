@@ -96,5 +96,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.phoenixville.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.phoenixville.org', port=443) at 0x7cede8483110>, 'Connection to www.phoenixville.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-12T03:28:37+00:00",
+"status": "ok",
+"found": 57,
+"new": 0,
+"error": null
 }
 ]

@@ -96,5 +96,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.middlesmithfieldtownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.middlesmithfieldtownship.com', port=443) at 0x7cedecc7b200>, 'Connection to www.middlesmithfieldtownship.com timed out. (connec"
+},
+{
+"run_at": "2026-12-12T03:28:37+00:00",
+"status": "ok",
+"found": 160,
+"new": 0,
+"error": null
 }
 ]
