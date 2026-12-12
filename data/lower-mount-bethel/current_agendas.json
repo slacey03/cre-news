@@ -5,7 +5,7 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/pcagenda.pdf",
   "status": "collected",
-  "checked_at": "2026-12-12T01:04:15+00:00",
+  "checked_at": "2026-12-12T03:29:01+00:00",
   "sha256": "4a3b5489ca4e6d4d62efe0afcd710378fe6481aa10fdf360750800bd6e61860c"
  },
  {
@@ -14,7 +14,7 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/bosagenda.pdf",
   "status": "collected",
-  "checked_at": "2026-12-12T01:04:15+00:00",
+  "checked_at": "2026-12-12T03:29:01+00:00",
   "sha256": "ead7cc873c41ee355e7737a9216711a8f333605816819668a1d7aea12fa8b447"
  },
  {
@@ -23,7 +23,7 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/forms/lvpc-review.pdf",
   "status": "collected",
-  "checked_at": "2026-12-12T01:04:15+00:00",
+  "checked_at": "2026-12-12T03:29:01+00:00",
   "sha256": "e4ba66207bcbe06e41bf5ea603a4493d4e962160a83493fd2d625301b95eb6d2"
  },
  {
@@ -32,7 +32,7 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/datacenterordinance.pdf",
   "status": "collected",
-  "checked_at": "2026-12-12T01:04:15+00:00",
+  "checked_at": "2026-12-12T03:29:01+00:00",
   "sha256": "32875eab3f045dd4bdccba65937b6b3acaab60a0f7c3942947c11ecf2a540965"
  }
 ]
