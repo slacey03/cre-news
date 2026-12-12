@@ -1,4 +1,19 @@
 {
+ "agenda038078a54127": {
+  "board": "Board of Commissioners",
+  "chars": 4404,
+  "collected_at": "2026-12-12T00:29:10+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Collier Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Agenda",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/BOC-Meeting-Agenda-12-14-2026.pdf"
+ },
  "agenda043014ff3dc6": {
   "board": "Board of Commissioners",
   "chars": 1837,

@@ -149,6 +149,21 @@
   "title": "April 15, 2025 \u2013 Agenda",
   "url": "https://www.yorkcity.org/wp-content/uploads/2025/04/4-15-25-Council-Agenda-1.pdf"
  },
+ "agenda183be964d8ea": {
+  "board": "City Council",
+  "chars": 8287,
+  "collected_at": "2026-12-12T00:28:04+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of York",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.yorkcity.org/government/city-council/agendas/",
+  "title": "December 15, 2026 \u2013 Agenda",
+  "url": "https://www.yorkcity.org/wp-content/uploads/2026/12/12-15-26-Council-Agenda-1.pdf"
+ },
  "agenda1913ff63b447": {
   "board": "Planning Commission",
   "chars": 4284,

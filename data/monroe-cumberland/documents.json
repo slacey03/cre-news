@@ -1424,6 +1424,21 @@
   "title": "January 5, 2026 - Regular Meeting",
   "url": "https://monroetwp.net/BOS Agendas/Agenda Overviews/Agenda2 - 1-5-26 overview.pdf?t=202601071252110"
  },
+ "agendad5fa9793a5b9": {
+  "board": "Board of Supervisors",
+  "chars": 2255,
+  "collected_at": "2026-12-12T00:32:11+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
+  "title": "December 10, 2026 - Regular Meeting",
+  "url": "https://monroetwp.net/BOS Agendas/Agenda Overviews/Agenda - 12-10-2026 overview.pdf?t=202612111614570"
+ },
  "agendadbed637f4afb": {
   "board": "Board of Supervisors",
   "chars": 1324,
@@ -2548,6 +2563,21 @@
   "source_page": "https://monroetwp.net/government/board_of_supervisors/meeting_minutes.php",
   "title": "July 10, 2025 - Regular Meeting",
   "url": "https://monroetwp.net/2025 BOS Minutes/supervisors 7-10-25.pdf?t=202508151122210"
+ },
+ "minutesbe8327486a72": {
+  "board": "Board of Supervisors",
+  "chars": 17503,
+  "collected_at": "2026-12-12T00:32:06+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://monroetwp.net/government/board_of_supervisors/meeting_minutes.php",
+  "title": "November 12, 2026 - Regular Meeting",
+  "url": "https://monroetwp.net/2026 BOS Minutes/supervisors 11-12-26.pdf?t=202612111616390"
  },
  "minutesc3cbf7a038ec": {
   "board": "Township Meetings",
