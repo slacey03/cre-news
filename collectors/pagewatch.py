@@ -57,14 +57,6 @@ SITES = [
         ("https://westreadingborough.com/planning-commission/planning-commission-meeting-agendas/", "Planning Commission", {"match": r"/wp-content/uploads/"}),
         ("https://westreadingborough.com/zoning-hearing-board/zoning-appeal-hearing/", "Zoning Hearing Board", {"match": r"/wp-content/uploads/"})]),
     # Robeson: its files sit on a site-builder CDN whose robots.txt disallows collectors; not collected
-    # Pittsburgh (Dec 2026): the meeting calendar is built with JavaScript and the Granicus portal's robots.txt bars
-    # collectors, so meetings are found through the City's sitemap: one page per ZBA hearing / Planning Commission
-    # meeting, plus one page per ZBA decision, each linking its PDF. Agendas list the permit (BDA-...) each case concerns.
-    ("pittsburgh-allegheny", "City of Pittsburgh", "Allegheny", [
-        ("https://www.pittsburghpa.gov/sitemap.xml", "Zoning Board of Adjustment",
-         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/ZBA-Agendas/"}),
-        ("https://www.pittsburghpa.gov/sitemap.xml", "Planning Commission",
-         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/Planning-Commission"})]),
     ("ontelaunee-berks", "Ontelaunee Township", "Berks", [
         ("https://ontelauneetwp.net/blog/township-minutes/meeting-minutes-{y}/", "Board of Supervisors", {"match": r"/wp-content/uploads/", "kind": "minutes"})]),
     ("fleetwood-berks", "Fleetwood Borough", "Berks", [
@@ -377,22 +369,18 @@ def collect(site):
     def follow(resp, page_url, board, opts):
         """A calendar page that links to one page per meeting: read each recent meeting page. Files that sit on the
         calendar page itself (menus, sidebars) are left out, and a file with no date takes the meeting's date."""
+        soup = BeautifulSoup(resp.text, "html.parser")
         rx = re.compile(opts["follow"], re.I)
-        if opts.get("sitemap"):   # sites that build their meeting lists with JavaScript still list every page in sitemap.xml
-            links, site_files = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", resp.text), set()
-        else:
-            soup = BeautifulSoup(resp.text, "html.parser")
-            site_files = {urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)}
-            links = [urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)]
+        site_files = {urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)}
         out = []
-        for link in dict.fromkeys(links):
+        for link in dict.fromkeys(urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)):
             if not rx.search(link) or link in seen_meetings:
                 continue
             seen_meetings.add(link)
             when = parse_date(link)
             if not when or when.isoformat() < cutoff or when > date.today() + timedelta(days=21):
                 continue
-            inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap")}
+            inner = {k: v for k, v in opts.items() if k != "follow"}
             out += find_docs(session_for(link).get(link).text, link, board, inner, fallback_date=when, skip_urls=site_files)
         return out
 

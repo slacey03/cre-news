@@ -1,9 +1,21 @@
-import subprocess, sys, json, glob, os
-r = subprocess.run([sys.executable, "-u", "collectors/pagewatch.py", "pittsburgh-allegheny"], capture_output=True, text=True, timeout=3000)
-print("OUT", r.stdout[-3000:], r.stderr[-1500:])
-f = "data/pittsburgh-allegheny/documents.json"
-if os.path.exists(f):
-    d = json.load(open(f)); print("DOCS", len(d))
-    from collections import Counter
-    print("BOARDS", Counter(v.get("board") for v in d.values()), "KINDS", Counter(v.get("kind") for v in d.values()))
-    for v in sorted(d.values(), key=lambda v: v.get("meeting_date") or "")[-6:]: print("  ", v.get("meeting_date"), v.get("board"), v.get("title", "")[:60], v.get("pages"))
+import sys, re, collections
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession
+import pagewatch
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+s = PoliteSession("https://www.phila.gov")
+for u in ["https://www.phila.gov/documents/philadelphia-city-planning-commission-meeting-agendas-and-minutes/",
+          "https://www.phila.gov/documents/civic-design-review-cdr-meeting-materials/"]:
+    try:
+        r = s.get(u); soup = BeautifulSoup(r.text, "html.parser")
+        pdfs = [(urljoin(r.url, a["href"]), " ".join(a.get_text(" ", strip=True).split())[:90]) for a in soup.find_all("a", href=True) if re.search(r"\.pdf", a["href"], re.I)]
+        docs = pagewatch.find_docs(r.text, r.url, "Planning Commission", {})
+        print("PAGE", u, "->", r.url, r.status_code, len(r.text), "pdfs", len(pdfs), "dated", len(docs))
+        kinds = collections.Counter(re.sub(r"\d.*", "", t)[:30] for _, t in pdfs); print("   KINDS", kinds.most_common(12))
+        for l in pdfs[:25]: print("    ", l[0][-90:], "|", l[1])
+        rows = soup.select("tr")
+        print("   ROWS", len(rows)); 
+        for tr in rows[:12]: print("    ROW", " | ".join(" ".join(td.get_text(" ", strip=True).split())[:70] for td in tr.find_all(["td", "th"])))
+    except Exception as e:
+        print("PAGE", u, "ERR", e)
