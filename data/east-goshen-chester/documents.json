@@ -614,6 +614,21 @@
   "title": "Agendas 10/27/2026 (PDF)",
   "url": "https://eastgoshen.org/wp-content/uploads/2026/10/Planning-Commission-Meeting-Agenda-Packet-October-27-2026-REVISED-002.pdf"
  },
+ "agenda7f1e65676807": {
+  "board": "Planning Commission",
+  "chars": 67239,
+  "collected_at": "2026-12-12T13:10:59+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-06-23",
+  "municipality": "East Goshen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 39,
+  "source_page": "https://eastgoshen.org/boards/planning-commission/",
+  "title": "Agendas 6/23/2026 (PDF)",
+  "url": "https://eastgoshen.org/wp-content/uploads/2026/06/REVISED-Planning-Commission-Meeting-Agenda-Packet-June-23-2026.pdf"
+ },
  "agenda82b8c0f0a6d7": {
   "board": "Board of Supervisors",
   "chars": 1196,
