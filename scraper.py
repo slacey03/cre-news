@@ -32,6 +32,7 @@ RSS_FEEDS = [
     ("Philadelphia Inquirer - Business", "https://www.inquirer.com/arc/outboundfeeds/rss/category/business/?outputType=xml"),
     ("Philadelphia Business Journal", "https://www.bizjournals.com/philadelphia/news/rss.xml"),
     ("Billy Penn", "https://billypenn.com/feed/"),
+    ("Philadelphia YIMBY", "https://phillyyimby.com/feed/"),
 
     # Statewide / Harrisburg / Lancaster / Reading / Berks
     ("PennLive", "https://www.pennlive.com/arc/outboundfeeds/rss/?outputType=xml"),
@@ -713,7 +714,19 @@ STATEWIDE_OUTLETS = ["post-gazette.com", "triblive.com", "bizjournals.com/pittsb
                      "observer-reporter.com", "heraldstandard.com", "indianagazette.com", "meadvilletribune.com",
                      "sharonherald.com", "ncnewsonline.com", "publicopiniononline.com", "gettysburgtimes.com",
                      "eveningsun.com", "centredaily.com", "statecollege.com", "pghcitypaper.com", "poconorecord.com",
-                     "timesleader.com", "thetimes-tribune.com", "republicanherald.com"]
+                     "timesleader.com", "thetimes-tribune.com", "republicanherald.com",
+                     # Dec 2026: Philadelphia, Pittsburgh and central PA depth (tested: each added new stories)
+                     "phillyyimby.com", "bizjournals.com/philadelphia", "phillymag.com", "hiddencityphila.org", "6abc.com",
+                     "nbcphiladelphia.com", "inquirer.com", "whyy.org", "pittsburghmagazine.com", "wpxi.com", "wtae.com",
+                     "readingeagle.com", "pennlive.com", "lehighvalleylive.com", "lancasteronline.com", "erienewsnow.com",
+                     "abc27.com", "wjactv.com", "wgal.com", "fox43.com", "wnep.com", "dailylocal.com", "timesherald.com",
+                     "pottsmerc.com", "ydr.com", "delcotimes.com", "patch.com"]
+# Most big-city stories never say "County": search the cities and business centers by name too.
+CITY_SEARCH = ["Philadelphia", "Pittsburgh", "Harrisburg", "Scranton", "Wilkes-Barre", "Hazleton", "Reading", "Lancaster", "York",
+               "Erie", "State College", "Altoona", "Johnstown", "Williamsport", "King of Prussia", "Exton", "West Chester",
+               "Doylestown", "Norristown", "Stroudsburg", "Pottsville", "Chambersburg", "Gettysburg", "Cranberry Township",
+               "Monroeville", "Greensburg", "Mechanicsburg", "Hershey", "Lebanon", "Butler", "Bensalem"]
+CITY_DEV = '(developer OR "mixed-use" OR "plans filed" OR zoning OR "breaks ground" OR apartments OR warehouse OR "shopping center" OR "coming soon" OR "new location")'
 ROTATING_QUERIES = (
     [f'("{c} County" PA) {EARLY}' for c in ALL_COUNTIES]
     + [f'"{c} County" PA (opens OR "new location" OR "now open" OR closes OR closing)' for c in ALL_COUNTIES]
@@ -723,8 +736,9 @@ ROTATING_QUERIES = (
     + ['Pittsburgh (commercial real estate OR developer OR "mixed-use" OR warehouse OR "office building")',
        '"Western Pennsylvania" (development OR warehouse OR "data center" OR retail OR groundbreaking)',
        'Erie PA (development OR developer OR zoning OR retail OR warehouse)',
-       '"Central Pennsylvania" (development OR warehouse OR retail OR groundbreaking)'])
-ROTATION_SLICES = 6
+       '"Central Pennsylvania" (development OR warehouse OR retail OR groundbreaking)']
+    + [f'"{c}" PA {CITY_DEV}' for c in CITY_SEARCH])
+ROTATION_SLICES = 8
 
 
 def rotating_queries(now=None):
