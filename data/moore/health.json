@@ -390,5 +390,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='mooretownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='mooretownship.org', port=443) at 0x777710bbad20>, 'Connection to mooretownship.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-12T01:05:20+00:00",
+"status": "ok",
+"found": 13,
+"new": 0,
+"error": null
 }
 ]

@@ -390,5 +390,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.bethlehemtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bethlehemtownship.org', port=443) at 0x777714fb27e0>, 'Connection to www.bethlehemtownship.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-12T01:04:09+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
 }
 ]
