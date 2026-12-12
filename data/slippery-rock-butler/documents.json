@@ -269,6 +269,21 @@
   "title": "1-12-2026 SRPC Regular Meeting",
   "url": "https://srtwp.com/wp-content/uploads/2026/01/1-12-2026-SRPC-Regular-Meeting.pdf"
  },
+ "agenda429fd7af5e6d": {
+  "board": "Board of Supervisors",
+  "chars": 1115,
+  "collected_at": "2026-12-12T00:40:09+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Slippery Rock Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://srtwp.com/bos-agendas/",
+  "title": "12-14-2026 Supervisors Meeting",
+  "url": "https://srtwp.com/wp-content/uploads/2026/12/12-14-2026-Supervisors-Meeting.pdf"
+ },
  "agenda44fb86abecb2": {
   "board": "Board of Supervisors",
   "chars": 817,
@@ -823,6 +838,21 @@
   "source_page": "https://srtwp.com/bos-agendas/",
   "title": "5-26-2026 Supervisors Meeting",
   "url": "https://srtwp.com/wp-content/uploads/2026/05/5-26-2026-Supervisors-Meeting.pdf"
+ },
+ "agendabf35f48e4c28": {
+  "board": "Planning Commission",
+  "chars": 449,
+  "collected_at": "2026-12-12T00:40:10+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Slippery Rock Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://srtwp.com/pc-agendas/",
+  "title": "12-14-2026 SRPC Regular Meeting",
+  "url": "https://srtwp.com/wp-content/uploads/2026/12/12-14-2026-SRPC-Regular-Meeting.pdf"
  },
  "agendac28f4219a439": {
   "board": "Board of Supervisors",

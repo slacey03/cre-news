@@ -1169,6 +1169,21 @@
   "title": "January 5, 2026 Supervisor Minutes-Reorganization",
   "url": "https://athenstownship.org/wp-content/uploads/2026/01/1-5-2026-reorg-minutes.pdf"
  },
+ "minutes127f54bde038": {
+  "board": "Board of Supervisors",
+  "chars": 14095,
+  "collected_at": "2026-12-12T00:33:52+00:00",
+  "county": "Bradford",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "Athens Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://athenstownship.org/minutes/",
+  "title": "Athens Township Supervisors Regular Meeting Minutes",
+  "url": "https://athenstownship.org/wp-content/uploads/2026/12/2026-10-28-meeting-minutes.pdf"
+ },
  "minutes1525fc306005": {
   "board": "Board of Supervisors",
   "chars": 2299,
@@ -1288,6 +1303,21 @@
   "source_page": "https://athenstownship.org/minutes/",
   "title": "January 6, 2025 Supervisor Minutes-Reorganization",
   "url": "https://athenstownship.org/wp-content/uploads/2025/12/2025-01-06supervisorminutes.pdf"
+ },
+ "minutes2efd6e899a7a": {
+  "board": "Board of Supervisors",
+  "chars": 8942,
+  "collected_at": "2026-12-12T00:33:57+00:00",
+  "county": "Bradford",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Athens Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://athenstownship.org/minutes/",
+  "title": "November 5, 2026 Budget Workshop & Special Meeting Minutes",
+  "url": "https://athenstownship.org/wp-content/uploads/2026/12/2026-11-5-budget-wksp.spec-mtg-minutes.pdf"
  },
  "minutes310a9db9ba59": {
   "board": "Board of Supervisors",
