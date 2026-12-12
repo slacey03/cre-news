@@ -20,7 +20,7 @@
     css.textContent = `
       .zt-more { position: relative; display: inline-flex; flex: 0 0 auto; align-self: center; margin-left: 22px; font-family: 'DM Mono', monospace; }
       @media (min-width: 769px) { .brand-nav { margin-left: auto; } }
-      @media (max-width: 768px) { .zt-more { order: 1; margin-left: auto; } .brand-nav { order: 2; } }
+      @media (max-width: 768px) { .zt-more { position: absolute; top: 14px; right: 0; margin: 0; } .zt-more > button { padding: 9px; } }
       .zt-more > button { display: inline-flex; align-items: center; gap: 7px; font: inherit; letter-spacing: inherit; text-transform: inherit;
         color: inherit; background: none; border: 1px solid transparent; border-radius: 4px; padding: 6px 8px; margin: 0; cursor: pointer; }
       .zt-more > button:hover, .zt-more > button[aria-expanded="true"] { border-color: #E1E5EB; background: #F3F5F8; color: #111417; }
@@ -45,7 +45,8 @@
     menu.className = 'zt-menu'; menu.id = 'zt-menu'; menu.setAttribute('role', 'menu');
     menu.innerHTML = ITEMS.map(([h, t, d]) => `<a role="menuitem" href="${h}" class="${h === path ? 'on' : ''}"><b>${t}</b><span>${d}</span></a>`).join('');
     document.body.appendChild(menu);
-    nav.after(wrap);   // right after the menu links: the top-right corner (on phones, the logo row)
+    nav.after(wrap);
+    if (getComputedStyle(nav.parentElement).position === 'static') nav.parentElement.style.position = 'relative';   // right after the menu links: the top-right corner (on phones, the logo row)
     const btn = wrap.querySelector('button');
     const place = () => {
       const r = btn.getBoundingClientRect(), w = Math.max(270, menu.offsetWidth);
