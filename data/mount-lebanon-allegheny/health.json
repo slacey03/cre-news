@@ -103,5 +103,12 @@
 "found": null,
 "new": null,
 "error": "https://mtlebanon.org/about/agendas-minutes/: HTTPSConnectionPool(host='mtlebanon.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='mtlebanon.org', port=443) at 0x74fb5b4e64b0>, 'Connection to mtlebanon.org timed out. (connect timeout=6"
+},
+{
+"run_at": "2026-12-12T01:05:55+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
 }
 ]
