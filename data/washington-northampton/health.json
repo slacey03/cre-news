@@ -383,5 +383,12 @@
 "found": 20,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T00:36:12+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='washington-township.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='washington-township.com', port=443) at 0x777714fb2540>, 'Connection to washington-township.com timed out. (connect timeout=60)'))"
 }
 ]

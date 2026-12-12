@@ -383,5 +383,12 @@
 "found": 19,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-12T00:35:55+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.lowermtbethel.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lowermtbethel.org', port=443) at 0x777714f98e60>, 'Connection to www.lowermtbethel.org timed out. (connect timeout=60)'))"
 }
 ]
