@@ -222,6 +222,11 @@
   .tag.stage { color: var(--warn); border-color: #D3DBE6; }
   .more-link { display: inline-block; margin-top: 18px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); text-decoration: none; }
   .more-link:hover { text-decoration: underline; }
+  .trial-strip { margin-top: 28px; padding: 22px 26px; border: 1px solid var(--rule); border-left: 3px solid var(--primary); border-radius: 4px; background: var(--bg-alt);
+    display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .trial-strip b { display: block; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 22px; line-height: 1.2; color: var(--ink); }
+  .trial-strip span { display: block; margin-top: 6px; font-size: 15px; color: var(--ink-soft); max-width: 620px; line-height: 1.5; }
+  .trial-strip .cta { flex: 0 0 auto; }
 
   .audience { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
   .aud { padding: 22px 20px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
@@ -404,8 +409,13 @@
   <section class="block" id="s1">
     <div class="block-kicker">Moving through the boards right now</div>
     <h2>Recent projects from the <span class="green">live feed.</span></h2>
-    <div class="teaser" id="teaser"><div class="tz"><div class="tz-name">Loading…</div>
+    <div class="teaser" id="teaser"><div class="tz"><div class="tz-name">Loading…</div></div></div>
     <a class="more-link" href="/dashboard">Open the dashboard →</a>
+    <div class="trial-strip">
+      <div><b>See every project, not just the latest few.</b>
+        <span>Full access for 3 days: the map, plan sheets, timelines, alerts and NewsTracker. No card needed.</span></div>
+      <a class="cta primary" href="/signup">Start free trial</a>
+    </div>
   </section>
 
   <section class="block pulse" id="s2">
@@ -470,8 +480,8 @@
 
   <section class="closing">
     <div>
-      <h2>Be first in line when ZoningTrack opens.</h2>
-      <p>Full access free for 3 days. No card needed.</p>
+      <h2>Try ZoningTrack free for 3 days.</h2>
+      <p>Every project, map pin, plan sheet and alert across Pennsylvania. No card needed.</p>
     </div>
     <a class="cta" href="/signup">Start free trial</a>
   </section>
