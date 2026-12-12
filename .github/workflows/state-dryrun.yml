@@ -5,8 +5,10 @@ on:
   workflow_dispatch:
     inputs:
       state: { description: "de, nj, ny, oh, va or wv", required: true }
+      resume_run: { description: "optional: earlier dry-run run id whose discovered pages to reuse", required: false, default: "" }
 permissions:
   contents: write
+  actions: read
 concurrency: { group: "state-dryrun-${{ inputs.state }}", cancel-in-progress: false }
 jobs:
   discover:   # find each custom-site town's real meeting pages (same step Pennsylvania's towns went through)
@@ -20,9 +22,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install requests beautifulsoup4 lxml pypdf pymupdf
+      - uses: actions/download-artifact@v4
+        if: inputs.resume_run != ''
+        continue-on-error: true
+        with: { name: "pages-${{ inputs.state }}-${{ matrix.shard }}", path: "registry/out/states/pages/${{ inputs.state }}/", run-id: "${{ inputs.resume_run }}", github-token: "${{ github.token }}" }
       - run: python -u tools/auto_pages.py discover states/${{ inputs.state }}
         timeout-minutes: 280
-        env: { SHARD: "${{ matrix.shard }}/10", TOP: "100000" }
+        env: { SHARD: "${{ matrix.shard }}/10", TOP: "100000", BUDGET_MINUTES: "240", TOWN_MINUTES: "15" }
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "pages-${{ inputs.state }}-${{ matrix.shard }}", path: "registry/out/states/pages/${{ inputs.state }}/" }
@@ -42,6 +48,7 @@ jobs:
         with: { name: "auto-${{ inputs.state }}", path: "registry/out/states/${{ inputs.state }}_auto_sites.json" }
   run:
     needs: build
+    if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:

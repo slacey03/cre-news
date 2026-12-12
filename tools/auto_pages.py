@@ -10,6 +10,7 @@ newsletter / ordinance page. Each kept page gets a board (planning commission, z
 from its address, title and links. After review, the candidate file is copied to collectors/auto_sites.json, which
 collectors/pagewatch.py loads alongside its hand-made entries.
 """
+import time
 import csv, glob, json, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
@@ -64,14 +65,30 @@ def discover_all(region):
         i, n = map(int, s.split("/")); rows = rows[i::n]
     pdir = pages_dir(region)
     os.makedirs(pdir, exist_ok=True)
+    done = {f[:-5] for f in os.listdir(pdir) if f.endswith(".json")}   # resumed from an earlier run's results
+    if done:
+        print(f"{len(done)} towns already discovered; skipping them")
+        rows = [r for r in rows if r["key"] not in done]
+    budget = float(os.environ.get("BUDGET_MINUTES", "0")) * 60
+    start = time.monotonic()
     def one(r):
+        if budget and time.monotonic() - start > budget:
+            print(f"[{r['key']}] skipped: time budget used up"); return
         lines = []
         found = discover(r, log=lines.append)
         json.dump(dict(key=r["key"], name=r["name"], county=r["county"], population=r.get("population"),
                        website=r["website"], pages=found), open(os.path.join(pdir, r["key"] + ".json"), "w"))
         print(f"[{r['key']}] {len(found)} document pages")
-    with ThreadPoolExecutor(max_workers=6) as ex:   # different sites in parallel; each site stays paced
-        list(ex.map(one, rows))
+    ex = ThreadPoolExecutor(max_workers=6)   # different sites in parallel; each site stays paced
+    futs = [ex.submit(one, r) for r in rows]
+    for f in futs:
+        left = (budget + 15 * 60 - (time.monotonic() - start)) if budget else None
+        try:
+            f.result(timeout=max(left, 1) if left is not None else None)
+        except TimeoutError:
+            print("stopping: time budget used up; keeping what was saved"); sys.stdout.flush(); os._exit(0)
+        except Exception as e:
+            print(f"  ! {type(e).__name__}: {str(e)[:80]}")
 
 
 def board_of(page):

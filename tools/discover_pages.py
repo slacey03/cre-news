@@ -5,7 +5,7 @@ same site whose text or address looks like meetings/agendas/minutes/boards, two 
 links to documents (PDF, Word, Google Drive) with a sample of those links. Robots-aware and paced (PoliteSession).
 Usage: python tools/discover_pages.py berks reading cumru-berks ...
 """
-import csv, os, re, sys
+import csv, os, re, sys, time
 from collections import deque
 from urllib.parse import urljoin, urlparse, unquote
 
@@ -20,8 +20,12 @@ SKIP = re.compile(r"\.(jpe?g|png|gif|zip|mp4|mp3)(\?|$)|mailto:|tel:|facebook|tw
 MAX_PAGES = 40
 
 
+TOWN_MINUTES = float(os.environ.get("TOWN_MINUTES", "15"))   # slow or dead sites stop here instead of eating the whole job
+
+
 def discover(r, log=print):
     """Pages on one town's site that link to documents: [{url, docs: [[text, href], ...], years: [...]}]."""
+    deadline = time.monotonic() + TOWN_MINUTES * 60
     starts = [u for u in (r["website"], r.get("documents_page"), r.get("planning_link"), r.get("zoning_link")) if u and u.startswith("http")]
     host = urlparse(r["website"]).netloc.replace("www.", "")
     found = []
@@ -32,6 +36,8 @@ def discover(r, log=print):
     sess.delay = min(sess.delay, 5)
     seen, queue, n = set(), deque((u, 0) for u in starts), 0
     while queue and n < MAX_PAGES:
+        if time.monotonic() > deadline:
+            log(f"  ! stopped after {TOWN_MINUTES:g} minutes ({n} pages read)"); break
         url, depth = queue.popleft()
         url = url.split("#")[0]
         if url in seen or host not in urlparse(url).netloc.replace("www.", ""):
