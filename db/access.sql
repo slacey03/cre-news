@@ -263,3 +263,59 @@ create table if not exists plan_links (project_id text not null, document_id tex
 alter table plan_links enable row level security;
 drop policy if exists members_read_plan_links on plan_links;
 create policy members_read_plan_links on plan_links for select to authenticated using ((select public.has_zoning()));
+
+-- Watchlist (Dec 2026): starred projects with private notes, and watched areas (a drawn shape or a circle around a pin).
+-- Each member sees and changes only their own. The public key sees none of it.
+create table if not exists watch_stars (
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  pipeline_id text not null,
+  name text, municipality text,               -- what the project was called when starred, shown if its record later changes
+  note text check (char_length(note) <= 4000),
+  created_at timestamptz default now(),
+  primary key (user_id, pipeline_id));
+alter table watch_stars enable row level security;
+drop policy if exists own_stars on watch_stars;
+create policy own_stars on watch_stars for all to authenticated
+  using (user_id = (select auth.uid()) and (select public.has_zoning())) with check (user_id = (select auth.uid()) and (select public.has_zoning()));
+grant select, insert, update, delete on watch_stars to authenticated;
+
+create table if not exists watch_areas (
+  id bigserial primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  name text not null check (char_length(name) between 1 and 120),
+  shape jsonb not null,                       -- {"type":"polygon","points":[[lat,lon],...]} or {"type":"circle","center":[lat,lon],"miles":1}
+  alert boolean not null default true,
+  created_at timestamptz default now());
+alter table watch_areas enable row level security;
+drop policy if exists own_areas on watch_areas;
+create policy own_areas on watch_areas for all to authenticated
+  using (user_id = (select auth.uid()) and (select public.has_zoning())) with check (user_id = (select auth.uid()) and (select public.has_zoning()));
+grant select, insert, update, delete on watch_areas to authenticated;
+grant usage on sequence watch_areas_id_seq to authenticated;
+
+-- What changed on starred projects (tools/watch.py, nightly): a new hearing date, a decision, new plans, a new meeting, news.
+-- A member can read the changes only for projects they starred.
+create table if not exists watch_events (
+  id bigserial primary key, pipeline_id text not null, kind text not null, detail text, on_date date,
+  created_at timestamptz default now());
+create index if not exists watch_events_pid on watch_events (pipeline_id, created_at desc);
+alter table watch_events enable row level security;
+drop policy if exists starred_events on watch_events;
+create policy starred_events on watch_events for select to authenticated
+  using ((select public.has_zoning()) and exists (select 1 from watch_stars s where s.user_id = (select auth.uid()) and s.pipeline_id = watch_events.pipeline_id));
+grant select on watch_events to authenticated;
+
+-- Server bookkeeping for the watchlist (no policies: the site can't read these).
+create table if not exists watch_state (pipeline_id text primary key, stage text, status text, mentions int, next_date date,
+  plan_sheets int, news int, updated_at timestamptz default now());
+alter table watch_state enable row level security;
+create table if not exists watch_sent (user_id uuid not null references auth.users(id) on delete cascade, ref text not null,
+  item text not null, sent_at timestamptz default now(), primary key (user_id, ref, item));   -- ref 'star' (item = event id) or 'area:<id>' (item = project id)
+alter table watch_sent enable row level security;
+
+-- Watchlist email settings, on the member's own preferences row.
+alter table email_prefs add column if not exists watch_freq text not null default 'daily';
+alter table email_prefs drop constraint if exists email_prefs_watch_freq;
+alter table email_prefs add constraint email_prefs_watch_freq check (watch_freq in ('daily', 'weekly', 'off'));
+alter table email_prefs add column if not exists watch_kinds text[] not null default '{date,decision,plans}';
+alter table email_prefs add column if not exists watch_seen_at timestamptz;
