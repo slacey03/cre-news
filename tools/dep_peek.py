@@ -1,4 +1,5 @@
 """Probe: try candidate NewsTracker searches and feeds; count stories that pass the filters and are new (nothing saved)."""
+import subprocess, sys as _s; subprocess.run([_s.executable, "-m", "pip", "install", "-q", "feedparser", "python-dateutil", "requests"], check=False)
 import os, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.dirname(__file__))
