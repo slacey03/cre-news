@@ -1,0 +1,1580 @@
+[
+ {
+  "key": "accomac-town-accomack-va",
+  "name": "Accomac Town",
+  "county": "Accomack",
+  "population": "519",
+  "pages": [
+   [
+    "https://www.accomac.org/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.accomac.org/planning-commission",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.accomac.org/board-of-zoning-appeals",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.accomac.org/upcoming-meetings-and-events",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "alexandria-independent-city-alexandria-va",
+  "name": "City of Alexandria",
+  "county": "Alexandria",
+  "population": "160662",
+  "pages": [
+   [
+    "https://www.alexandriava.gov/HousingPlan",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.alexandriava.gov/ALXSportsandEvents",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "amherst-town-amherst-va",
+  "name": "Amherst Town",
+  "county": "Amherst",
+  "population": "2110",
+  "pages": [
+   [
+    "https://amherstva.gov/government/public-hearings/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://amherstva.gov/government/planning-commission/planning-comission-agendas/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "arlington-county-arlington-va",
+  "name": "Arlington County",
+  "county": "Arlington",
+  "population": "243931",
+  "pages": [
+   [
+    "https://www.arlingtonva.us/Government/Commissions-and-Advisory-Groups/LGBTQIA-Advisory-Committee",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.arlingtonva.us/Government/County-Board/County-Board-Members",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "big-stone-gap-town-wise-va",
+  "name": "Big Stone Gap Town",
+  "county": "Wise",
+  "population": "5254",
+  "pages": [
+   [
+    "https://www.bigstonegap.org/2026-town-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.bigstonegap.org/2025-town-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blackstone-town-nottoway-va",
+  "name": "Blackstone Town",
+  "county": "Nottoway",
+  "population": "3352",
+  "pages": [
+   [
+    "https://www.townofblackstoneva.com/2025",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofblackstoneva.com/special-called-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofblackstoneva.com/2026",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofblackstoneva.com/continued-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofblackstoneva.com/planning-commission",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bland-county-bland-va",
+  "name": "Bland County",
+  "county": "Bland",
+  "population": "6151",
+  "pages": [
+   [
+    "https://www.blandcountyva.gov/government/board_of_supervisors/agendas_and_minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.blandcountyva.gov/departments/voter_registration_elections_office/agendas_and_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.blandcountyva.gov/boards_and_commissions/planning_commission/agenda_and_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "boyce-town-clarke-va",
+  "name": "Boyce Town",
+  "county": "Clarke",
+  "population": "749",
+  "pages": [
+   [
+    "http://boyceva.net/minutes-agendas.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "boydton-town-mecklenburg-va",
+  "name": "Boydton Town",
+  "county": "Mecklenburg",
+  "population": "302",
+  "pages": [
+   [
+    "https://www.boydton.org/monthly-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bridgewater-town-rockingham-va",
+  "name": "Bridgewater Town",
+  "county": "Rockingham",
+  "population": "6596",
+  "pages": [
+   [
+    "http://bridgewater.town/town_hall/town_council/meetings.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://bridgewater.town/town_hall/town_council/minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "broadway-town-rockingham-va",
+  "name": "Broadway Town",
+  "county": "Rockingham",
+  "population": "4170",
+  "pages": [
+   [
+    "https://broadwayva.gov/town-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://broadwayva.gov/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buchanan-county-buchanan-va",
+  "name": "Buchanan County",
+  "county": "Buchanan",
+  "population": "18492",
+  "pages": [
+   [
+    "https://buchanancountyvirginia.gov/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buckingham-county-buckingham-va",
+  "name": "Buckingham County",
+  "county": "Buckingham",
+  "population": "17137",
+  "pages": [
+   [
+    "https://www.buckinghamcountyva.org/administration/boards___commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buena-vista-independent-city-buena-vista-va",
+  "name": "City of Buena Vista",
+  "county": "Buena Vista",
+  "population": "6672",
+  "pages": [
+   [
+    "https://buenavistava.gov/government/city-council/agenda-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "burkeville-town-nottoway-va",
+  "name": "Burkeville Town",
+  "county": "Nottoway",
+  "population": "417",
+  "pages": [
+   [
+    "https://www.townofburkeville.gov/minutes-and-agendas",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.townofburkeville.gov/minutes-agendas",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carroll-county-carroll-va",
+  "name": "Carroll County",
+  "county": "Carroll",
+  "population": "29299",
+  "pages": [
+   [
+    "https://carrollcountyva.gov/government/board_of_supervisors/meeting_documentation.php",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://carrollcountyva.gov/government/election_voter_registration/electoral_board_agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://carrollcountyva.gov/government/building_official/construction_guides.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://carrollcountyva.gov/government/building_official/erosion___sediment/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://carrollcountyva.gov/government/commissioner_of_the_revenue/reassessment.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "claremont-town-surry-va",
+  "name": "Claremont Town",
+  "county": "Surry",
+  "population": "305",
+  "pages": [
+   [
+    "https://claremontva.gov/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clarksville-town-mecklenburg-va",
+  "name": "Clarksville Town",
+  "county": "Mecklenburg",
+  "population": "1300",
+  "pages": [
+   [
+    "https://clarksvilleva.org/government/mayor-town-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clifton-town-fairfax-va",
+  "name": "Clifton Town",
+  "county": "Fairfax",
+  "population": "243",
+  "pages": [
+   [
+    "https://cliftonva.gov/town_administration/town_council/council_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://cliftonva.gov/town_administration/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://cliftonva.gov/town_administration/arb.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clintwood-town-dickenson-va",
+  "name": "Clintwood Town",
+  "county": "Dickenson",
+  "population": "1377",
+  "pages": [
+   [
+    "https://townofclintwood.com/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofclintwood.com/council-agendas",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "covington-independent-city-covington-va",
+  "name": "City of Covington",
+  "county": "Covington",
+  "population": "5680",
+  "pages": [
+   [
+    "https://covington.va.us/about-covington/agenda-and-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "damascus-town-washington-va",
+  "name": "Damascus Town",
+  "county": "Washington",
+  "population": "788",
+  "pages": [
+   [
+    "https://www.damascus.org/town-council.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dublin-town-pulaski-va",
+  "name": "Dublin Town",
+  "county": "Pulaski",
+  "population": "2682",
+  "pages": [
+   [
+    "https://www.dublintown.org/information/council_minutes/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "edinburg-town-shenandoah-va",
+  "name": "Edinburg Town",
+  "county": "Shenandoah",
+  "population": "1178",
+  "pages": [
+   [
+    "https://townofedinburg.com/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elkton-town-rockingham-va",
+  "name": "Elkton Town",
+  "county": "Rockingham",
+  "population": "2941",
+  "pages": [
+   [
+    "https://elktonva.gov/government/council/agendas,_meetings,_and_minutes/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://elktonva.gov/departments/planning_and_community_development/planning_commission.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "exmore-town-northampton-va",
+  "name": "Exmore Town",
+  "county": "Northampton",
+  "population": "1473",
+  "pages": [
+   [
+    "https://www.exmore.org/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "fairfax-county-fairfax-va",
+  "name": "Fairfax County",
+  "county": "Fairfax",
+  "population": "1167873",
+  "pages": [
+   [
+    "https://www.fairfaxcounty.gov/boardofsupervisors/board-meeting-summaries",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.fairfaxcounty.gov/boardofsupervisors/board-supervisors-legislative-committee-meeting-jan-30-2026",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.fairfaxcounty.gov/boardofsupervisors/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "fincastle-town-botetourt-va",
+  "name": "Fincastle Town",
+  "county": "Botetourt",
+  "population": "755",
+  "pages": [
+   [
+    "https://www.townoffincastle.org/agenda-minutes-packets.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "fluvanna-county-fluvanna-va",
+  "name": "Fluvanna County",
+  "county": "Fluvanna",
+  "population": "28975",
+  "pages": [
+   [
+    "https://www.fluvanna.gov/meetings",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.fluvanna.gov/bos",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.fluvanna.gov/bos/page/bos-nov-21-2026-830am-special-meeting",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.fluvanna.gov/bos/page/bos-nov-13-2026-830am-special-meeting",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "galax-independent-city-galax-va",
+  "name": "City of Galax",
+  "county": "Galax",
+  "population": "6670",
+  "pages": [
+   [
+    "https://galaxva.com/2025-galax-city-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://galaxva.com/2026-galax-city-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://galaxva.com/2025-city-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://galaxva.com/2026-city-council-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "gate-city-town-scott-va",
+  "name": "Gate City Town",
+  "county": "Scott",
+  "population": "2043",
+  "pages": [
+   [
+    "https://mygatecity.com/mayor-and-town-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mygatecity.com/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "gordonsville-town-orange-va",
+  "name": "Gordonsville Town",
+  "county": "Orange",
+  "population": "1402",
+  "pages": [
+   [
+    "https://www.townofgordonsville.org/government/mayor_and_town_council/agendas_and_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "grottoes-town-augusta-va",
+  "name": "Grottoes Town",
+  "county": "Augusta",
+  "population": "2899",
+  "pages": [
+   [
+    "https://townofgrottoes.com/council-staff/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "haysi-town-dickenson-va",
+  "name": "Haysi Town",
+  "county": "Dickenson",
+  "population": "484",
+  "pages": [
+   [
+    "https://www.haysivirginia.gov/haysi-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "henrico-county-henrico-va",
+  "name": "Henrico County",
+  "county": "Henrico",
+  "population": "342775",
+  "pages": [
+   [
+    "https://henrico.gov/supervisors/supervisors-agenda-o-gram/archives/2025-supervisor-meeting-archives/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://henrico.gov/supervisors/supervisors-agenda-o-gram/",
+    "Board of Supervisors",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hurt-town-pittsylvania-va",
+  "name": "Hurt Town",
+  "county": "Pittsylvania",
+  "population": "1267",
+  "pages": [
+   [
+    "https://www.townofhurtva.gov/government/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "independence-town-grayson-va",
+  "name": "Independence Town",
+  "county": "Grayson",
+  "population": "1011",
+  "pages": [
+   [
+    "https://www.independenceva.com/government/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.independenceva.com/government/council-committee-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "irvington-town-lancaster-va",
+  "name": "Irvington Town",
+  "county": "Lancaster",
+  "population": "474",
+  "pages": [
+   [
+    "https://irvingtonva.gov/2026/11/06/2026-11-12-town-council-regular-called-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://irvingtonva.gov/2026/10/14/2026-11-03-planning-commission-regular-called-meeting-time-change/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://irvingtonva.gov/2026/10/02/2026-10-08-town-council-regular-called-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://irvingtonva.gov/2026/12/04/2026-12-10-town-council-regular-called-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://irvingtonva.gov/2026/04/30/2026-05-05-budget-finance-committee-meeting/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "king-and-queen-county-king-and-queen-va",
+  "name": "King and Queen County",
+  "county": "King and Queen",
+  "population": "6743",
+  "pages": [
+   [
+    "https://kingandqueenco.net/board-of-supervisors-meetings/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://kingandqueenco.net/electoral-board-meetings/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://kingandqueenco.net/planning-commission-meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lawrenceville-town-brunswick-va",
+  "name": "Lawrenceville Town",
+  "county": "Brunswick",
+  "population": "1014",
+  "pages": [
+   [
+    "https://lawrencevilleweb.us/town-minutes-and-agenda",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lebanon-town-russell-va",
+  "name": "Lebanon Town",
+  "county": "Russell",
+  "population": "3159",
+  "pages": [
+   [
+    "https://lebanonva.net/government/council/agenda-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "louisa-town-louisa-va",
+  "name": "Louisa Town",
+  "county": "Louisa",
+  "population": "1987",
+  "pages": [
+   [
+    "https://louisava.gov/government/town-board/committee-dates/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lunenburg-county-lunenburg-va",
+  "name": "Lunenburg County",
+  "county": "Lunenburg",
+  "population": "12058",
+  "pages": [
+   [
+    "https://www.lunenburgva.gov/government/board_of_supervisors/agendas___minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lunenburgva.gov/government/planning_commission/agendas___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "luray-town-page-va",
+  "name": "Luray Town",
+  "county": "Page",
+  "population": "4831",
+  "pages": [
+   [
+    "https://www.townofluray.com/government/town-council-meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townofluray.com/government/planning-commission-meetings",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "madison-town-madison-va",
+  "name": "Madison Town",
+  "county": "Madison",
+  "population": "205",
+  "pages": [
+   [
+    "https://www.townofmadisonva.com/meetings-archive",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofmadisonva.com/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middletown-town-frederick-va",
+  "name": "Middletown Town",
+  "county": "Frederick",
+  "population": "1355",
+  "pages": [
+   [
+    "https://www.middletownva.gov/agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "montgomery-county-montgomery-va",
+  "name": "Montgomery County",
+  "county": "Montgomery",
+  "population": "98434",
+  "pages": [
+   [
+    "https://www.montva.com/1/departments-services/planning/planning-news/2026/07/07/7-7-2026-rez-2026-4-a-request-by-stateson-homes-(agent-westwood)-to-rezone-276.66-total-acres-owned-by-fotheringay-llc-from-agricultural-(a-1)-to-planned-unit-development-residential-(pud-res)-with-proffered-conditions",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "nelson-county-nelson-va",
+  "name": "Nelson County",
+  "county": "Nelson",
+  "population": "14920",
+  "pages": [
+   [
+    "https://www.nelsoncounty-va.gov/government/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://www.nelsoncounty-va.gov/departments-offices/planning-zoning/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.nelsoncounty-va.gov/government/voterregistration/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "northampton-county-northampton-va",
+  "name": "Northampton County",
+  "county": "Northampton",
+  "population": "11879",
+  "pages": [
+   [
+    "https://www.co.northampton.va.us/government/open_government/payment_registers",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.co.northampton.va.us/government/departments_elected_offices/social_services",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "nottoway-county-nottoway-va",
+  "name": "Nottoway County",
+  "county": "Nottoway",
+  "population": "15796",
+  "pages": [
+   [
+    "https://nottoway.org/administration/boards___commissions/board_of_supervisors_(bos)/board_agendas_minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.nottoway.org/services/voter_registrar/electoral_board/electoral_board_agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "occoquan-town-prince-william-va",
+  "name": "Occoquan Town",
+  "county": "Prince William",
+  "population": "1035",
+  "pages": [
+   [
+    "https://occoquanva.gov/government/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://occoquanva.gov/government/boards-and-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://occoquanva.gov/architectural-review-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://occoquanva.gov/government/town-resident-communications/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://occoquanva.gov/government/boards-and-commissions/board-of-zoning-appeals/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "onancock-town-accomack-va",
+  "name": "Onancock Town",
+  "county": "Accomack",
+  "population": "1169",
+  "pages": [
+   [
+    "https://onancock.com/meetings/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://onancock.com/stay-connected/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "onley-town-accomack-va",
+  "name": "Onley Town",
+  "county": "Accomack",
+  "population": "532",
+  "pages": [
+   [
+    "https://townofonley.org/town-meeting-minutes-archive/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "parksley-town-accomack-va",
+  "name": "Parksley Town",
+  "county": "Accomack",
+  "population": "816",
+  "pages": [
+   [
+    "https://www.parksley.org/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "prince-edward-county-prince-edward-va",
+  "name": "Prince Edward County",
+  "county": "Prince Edward",
+  "population": "22391",
+  "pages": [
+   [
+    "https://www.co.prince-edward.va.us/Government/Board-of-Supervisors/Board-Meeting-Agendas-and-Meeting-Minutes",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.co.prince-edward.va.us/Departments/Community-Development/Planning-Zoning/Planning-Commission-Meetings",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.co.prince-edward.va.us/Departments/Childrens-Services-Act/CPMT-Meeting-Agendas-Minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.co.prince-edward.va.us/Government/Meetings-Public-Notices",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.co.prince-edward.va.us/Departments/Voter-Registrar/Electoral-Board-Meeting-Minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "prince-george-county-prince-george-va",
+  "name": "Prince George County",
+  "county": "Prince George",
+  "population": "43936",
+  "pages": [
+   [
+    "https://www.princegeorgecountyva.gov/planning_and_zoning/2045_compplan.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "remington-town-fauquier-va",
+  "name": "Remington Town",
+  "county": "Fauquier",
+  "population": "667",
+  "pages": [
+   [
+    "https://www.remington-va.gov/government/agendas",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "richmond-county-richmond-va",
+  "name": "Richmond County",
+  "county": "Richmond",
+  "population": "9294",
+  "pages": [
+   [
+    "https://co.richmond.va.us/government/local-boards-and-commissions/planning-commission",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://co.richmond.va.us/government/local-boards-and-commissions/planning-commission/planning-commission-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://co.richmond.va.us/government/local-boards-and-commissions/electoral-board/electoral-board-members",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "rural-retreat-town-wythe-va",
+  "name": "Rural Retreat Town",
+  "county": "Wythe",
+  "population": "1546",
+  "pages": [
+   [
+    "https://www.townofruralretreat.com/government/minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "saltville-town-smyth-va",
+  "name": "Saltville Town",
+  "county": "Smyth",
+  "population": "1824",
+  "pages": [
+   [
+    "https://saltville.org/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "saxis-town-accomack-va",
+  "name": "Saxis Town",
+  "county": "Accomack",
+  "population": "172",
+  "pages": [
+   [
+    "https://saxis.org/agendas",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://saxis.org/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shenandoah-town-page-va",
+  "name": "Shenandoah Town",
+  "county": "Page",
+  "population": "2486",
+  "pages": [
+   [
+    "https://www.townofshenandoah.com/meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townofshenandoah.com/community/page/joint-public-hearing-1",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofshenandoah.com/community/page/public-hearing-proposed-zoning-ordinance-additions",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofshenandoah.com/community/page/public-hearing-adopt-town-code-changes",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "smyth-county-smyth-va",
+  "name": "Smyth County",
+  "county": "Smyth",
+  "population": "28882",
+  "pages": [
+   [
+    "https://www.smythcounty.gov/government/agendas___minutes_/board_of_supervisors_agendas___minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.smythcounty.gov/government/agendas___minutes_/archives.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.smythcounty.gov/government/agendas___minutes_/planning_commission_agendas___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.smythcounty.gov/government/agendas___minutes_/building___zoning_agendas___minutes.php",
+    "Board of Supervisors",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.smythcounty.gov/government/agendas___minutes_/board_of_building_code_of_appeals_agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-boston-town-halifax-va",
+  "name": "South Boston Town",
+  "county": "Halifax",
+  "population": "7966",
+  "pages": [
+   [
+    "https://www.southboston.com/departments/council/council_minutes_of_meetings.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-hill-town-mecklenburg-va",
+  "name": "South Hill Town",
+  "county": "Mecklenburg",
+  "population": "4690",
+  "pages": [
+   [
+    "https://www.southhillva.gov/agendas_and_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "stanardsville-town-greene-va",
+  "name": "Stanardsville Town",
+  "county": "Greene",
+  "population": "349",
+  "pages": [
+   [
+    "https://www.stanardsville.org/government/council-meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "stephens-city-town-frederick-va",
+  "name": "Stephens City Town",
+  "county": "Frederick",
+  "population": "2016",
+  "pages": [
+   [
+    "https://www.stephenscity.org/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "stuart-town-patrick-va",
+  "name": "Stuart Town",
+  "county": "Patrick",
+  "population": "1431",
+  "pages": [
+   [
+    "https://stuartva.org/town-council-meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tazewell-county-tazewell-va",
+  "name": "Tazewell County",
+  "county": "Tazewell",
+  "population": "38635",
+  "pages": [
+   [
+    "https://tazewellcountyva.org/government/boards-and-commissions/community-policy-management-team/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://tazewellcountyva.org/government/boards-and-commissions/board-of-supervisors/",
+    "Board of Supervisors",
+    {}
+   ],
+   [
+    "https://tazewellcountyva.org/government/boards-and-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tazewell-town-tazewell-va",
+  "name": "Tazewell Town",
+  "county": "Tazewell",
+  "population": "4486",
+  "pages": [
+   [
+    "https://townoftazewell.org/documents",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townoftazewell.org/category/town-council/town-council-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townoftazewell.org/town-council-meeting-february-10-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townoftazewell.org/town-council-meeting-january-13-2026/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "timberville-town-rockingham-va",
+  "name": "Timberville Town",
+  "county": "Rockingham",
+  "population": "2963",
+  "pages": [
+   [
+    "https://www.townoftimberville.com/publications/town_council_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "urbanna-town-middlesex-va",
+  "name": "Urbanna Town",
+  "county": "Middlesex",
+  "population": "492",
+  "pages": [
+   [
+    "https://urbannava.gov/pages/agenda-minutes-archive.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "victoria-town-lunenburg-va",
+  "name": "Victoria Town",
+  "county": "Lunenburg",
+  "population": "1734",
+  "pages": [
+   [
+    "https://www.victoriava.net/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.victoriava.net/agendas",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "virginia-beach-independent-city-virginia-beach-va",
+  "name": "City of Virginia Beach",
+  "county": "Virginia Beach",
+  "population": "453737",
+  "pages": [
+   [
+    "https://planning.virginiabeach.gov/boards-commissions/board-of-zoning-appeals",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wachapreague-town-accomack-va",
+  "name": "Wachapreague Town",
+  "county": "Accomack",
+  "population": "257",
+  "pages": [
+   [
+    "https://www.wachapreague.org/council-meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.wachapreague.org/commission-meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "washington-town-rappahannock-va",
+  "name": "Washington Town",
+  "county": "Rappahannock",
+  "population": "86",
+  "pages": [
+   [
+    "https://washingtonva.gov/government/town-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://washingtonva.gov/government/architectural-review-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://washingtonva.gov/government/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "waverly-town-sussex-va",
+  "name": "Waverly Town",
+  "county": "Sussex",
+  "population": "1955",
+  "pages": [
+   [
+    "https://waverlyva.org/mayor_council_town_government/waverly_town_council_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://waverlyva.org/mayor_council_town_government/town_council_meeting_minutes_2026-2030.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "weber-city-town-scott-va",
+  "name": "Weber City Town",
+  "county": "Scott",
+  "population": "1250",
+  "pages": [
+   [
+    "https://webercityva.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-point-town-king-william-va",
+  "name": "West Point Town",
+  "county": "King William",
+  "population": "3414",
+  "pages": [
+   [
+    "https://www.west-point.va.us/government/town_council/town_council_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.west-point.va.us/government/town_council/west_point_subcommittee_meetings/first_subcommittee_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.west-point.va.us/government/public_hearingstowp.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.west-point.va.us/government/boards_and_commissions/planning_commission_2.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.west-point.va.us/government/town_council/west_point_subcommittee_meetings/second_subcommittee_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wytheville-town-wythe-va",
+  "name": "Wytheville Town",
+  "county": "Wythe",
+  "population": "8265",
+  "pages": [
+   [
+    "https://www.wytheville.org/agendas-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.wytheville.org/document-central",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ }
+]
