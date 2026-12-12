@@ -7,8 +7,8 @@ t = time.time()
 rows = conn.execute("select grp, sum(projects), sum(sqft)::bigint, sum(sqft_n), sum(units)::bigint, sum(units_n) from project_pulse_state group by 1 order by 2 desc").fetchall()
 print(f"T statewide 12 months ({time.time()-t:.2f}s):"); [print("T  ", r) for r in rows]
 for r in conn.execute("select month, sum(projects) from project_pulse_state group by 1 order by 1"): print("T month:", r)
-for r in conn.execute("select grp, units from pulse_projects where units is not null order by units desc limit 6"): print("T big units:", r)
-for r in conn.execute("select grp, sqft from pulse_projects where sqft is not null order by sqft desc limit 6"): print("T big sqft:", r)
+for r in conn.execute("select grp, units, units_n from pulse_mv where units is not null order by units desc limit 4"): print("T big units:", r)
+print("T mv rows:", conn.execute("select count(*) from pulse_mv").fetchone())
 def as_role(role, claims, q):
     conn.execute("begin"); conn.execute(f"set local role {role}")
     conn.execute("select set_config('request.jwt.claims', %s, true)", (json.dumps(claims),))
@@ -21,5 +21,5 @@ mem = {"sub": str(owner[0]), "role": "authenticated", "email": owner[1]}
 print("T member Lehigh:", as_role("authenticated", mem, "select sum(projects), sum(units)::int, sum(sqft)::bigint from project_pulse_county where county='Lehigh'"))
 print("T public county view:", as_role("anon", {"role": "anon"}, "select count(*) from project_pulse_county"))
 print("T public statewide view:", as_role("anon", {"role": "anon"}, "select count(*) from project_pulse_state"))
-print("T public raw view:", as_role("anon", {"role": "anon"}, "select count(*) from pulse_projects"))
+print("T public raw table:", as_role("anon", {"role": "anon"}, "select count(*) from pulse_mv"))
 print("T non-member county view:", as_role("authenticated", {"sub": "00000000-0000-0000-0000-000000000000", "role": "authenticated", "email": "x@example.com"}, "select count(*) from project_pulse_county"))
