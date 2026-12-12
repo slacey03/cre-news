@@ -340,23 +340,34 @@ create or replace function public.pulse_group(cat text) returns text language sq
     when cat in ('institutional', 'infrastructure/utility', 'agricultural', 'recreational', 'redevelopment property', 'other', 'military/infrastructure') then 'Other development'
   end $$;
 
-create or replace view pulse_projects as
-  select date_trunc('month', first_seen)::date as month, county, public.pulse_group(category) as grp,
-    case when square_feet between 1 and 5000000 and public.pulse_group(category) <> 'Housing' then square_feet end as sqft,
-    case when public.pulse_group(category) in ('Housing', 'Mixed use')
-         then least(nullif(replace((regexp_match(size, '(\d[\d,]*)\s*(?:[a-z-]+\s+){0,2}units?\M', 'i'))[1], ',', ''), '')::numeric, 5000) end as units
-  from pipeline
-  where first_seen >= (date_trunc('month', current_date) - interval '11 months')::date and first_seen <= current_date
-    and public.pulse_group(category) is not null;
-revoke all on pulse_projects from anon, authenticated;
+drop view if exists project_pulse_state, project_pulse_county, pulse_projects;
+-- Precomputed after every data update (tools/list_snapshot.py refreshes it), so pages read a small table.
+-- A large project (500,000+ sq ft) listed more than once in the same county counts once.
+create materialized view if not exists pulse_mv as
+  with p as (
+    select date_trunc('month', first_seen)::date as month, county, public.pulse_group(category) as grp,
+      case when square_feet between 1 and 5000000 and public.pulse_group(category) <> 'Housing' then square_feet end as sqft,
+      (regexp_match(size, '(\d[\d,]*)\s*(?:[a-z-]+\s+){0,2}units?\M', 'i'))[1] as units_txt
+    from pipeline
+    where first_seen >= (date_trunc('month', current_date) - interval '11 months')::date and first_seen <= current_date
+      and public.pulse_group(category) is not null),
+  q as (
+    select month, county, grp,
+      case when sqft >= 500000 and row_number() over (partition by county, sqft order by month) > 1 then null else sqft end as sqft,
+      case when grp in ('Housing', 'Mixed use') and units_txt is not null
+           then least(nullif(replace(units_txt, ',', ''), '')::numeric, 2000) end as units
+    from p)
+  select month, county, grp, count(*)::int as projects, sum(sqft) as sqft, count(sqft)::int as sqft_n,
+         sum(units) as units, count(units)::int as units_n
+  from q group by 1, 2, 3;
+revoke all on pulse_mv from anon, authenticated;
 
 create or replace view project_pulse_state as
-  select month, grp, count(*)::int as projects, sum(sqft) as sqft, count(sqft)::int as sqft_n, sum(units) as units, count(units)::int as units_n
-  from pulse_projects group by 1, 2;
+  select month, grp, sum(projects)::int as projects, sum(sqft) as sqft, sum(sqft_n)::int as sqft_n, sum(units) as units, sum(units_n)::int as units_n
+  from pulse_mv group by 1, 2;
 grant select on project_pulse_state to anon, authenticated;
 
 create or replace view project_pulse_county as
-  select month, county, grp, count(*)::int as projects, sum(sqft) as sqft, count(sqft)::int as sqft_n, sum(units) as units, count(units)::int as units_n
-  from pulse_projects where (select public.has_zoning()) group by 1, 2, 3;
+  select month, county, grp, projects, sqft, sqft_n, units, units_n from pulse_mv where (select public.has_zoning());
 revoke all on project_pulse_county from anon;
 grant select on project_pulse_county to authenticated;

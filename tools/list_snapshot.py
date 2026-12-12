@@ -28,6 +28,10 @@ def main():
     body = conn.execute(f"select coalesce(json_agg(x order by x.last_seen desc nulls last, x.id), '[]')::text "
                         f"from (select {SLIM} from pipeline) x").fetchone()[0]
     data = gzip.compress(body.encode(), 6)
+    try:   # Market Pulse totals (db/access.sql pulse_mv) follow the same updates
+        conn.execute("refresh materialized view pulse_mv"); conn.commit()
+    except Exception as e:
+        conn.rollback(); print(f"pulse refresh skipped: {str(e)[:120]}")
     h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
     if requests.get(f"{SB_URL}/storage/v1/bucket/{BUCKET}", headers=h, timeout=30).status_code != 200:
         r = requests.post(f"{SB_URL}/storage/v1/bucket", headers=h, timeout=30,
