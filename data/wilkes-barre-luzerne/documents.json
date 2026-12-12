@@ -674,6 +674,21 @@
   "title": "12/3/26 Combined Session",
   "url": "https://www.wilkes-barre.city/AgendaCenter/ViewFile/Agenda/_12032026-119"
  },
+ "agenda_12152026-124": {
+  "board": "City Council",
+  "chars": 33623,
+  "collected_at": "2026-12-12T00:27:57+00:00",
+  "county": "Luzerne",
+  "doc_id": "agenda_12152026-124",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Wilkes-Barre",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 18,
+  "title": "12/15/26 Work Session",
+  "url": "https://www.wilkes-barre.city/AgendaCenter/ViewFile/Agenda/_12152026-124"
+ },
  "agenda_12162026-120": {
   "board": "Zoning Hearing Board",
   "chars": 8548,
