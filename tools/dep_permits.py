@@ -60,7 +60,11 @@ def get(url):
 
 
 def csv_rows(report):
-    t = get(ROOT + "/Public/DEP/CW/SSRS/" + report + "&rs:Format=CSV").content.decode("utf-8-sig", "ignore")
+    try:
+        t = get(ROOT + "/Public/DEP/CW/SSRS/" + report + "&rs:Format=CSV").content.decode("utf-8-sig", "ignore")
+    except requests.RequestException as e:   # the state's report server has bad hours; the other report and the next run still go
+        print(f"! {report} unavailable today: {str(e)[:120]}")
+        return []
     return list(csv.DictReader(io.StringIO(t)))
 
 
