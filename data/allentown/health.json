@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "robots.txt disallows https://webapi.legistar.com/v1/allentownpa/events?%24filter=EventDate+ge+datetime%272026-06-04%27&%24orderby=EventDate+desc&%24top=1000"
+},
+{
+"run_at": "2026-12-12T00:30:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "robots.txt disallows https://webapi.legistar.com/v1/allentownpa/events?%24filter=EventDate+ge+datetime%272026-06-05%27&%24orderby=EventDate+desc&%24top=1000"
 }
 ]
