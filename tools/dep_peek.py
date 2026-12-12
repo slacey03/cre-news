@@ -1,34 +1,17 @@
-"""Probe: dry-run the watchlist job inside a transaction that is rolled back (nothing is kept, nothing is sent)."""
-import os, sys, json
+"""Probe: why does a complimentary member see 'expired'? Emails are masked."""
+import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
-import notify as N, watch as W
 conn = connect()
-owner = conn.execute("""select u.id from auth.users u join members m on m.email_hash = encode(sha256(convert_to(lower(u.email),'UTF8')),'hex')
-                        where m.note ilike '%(owner)%' limit 1""").fetchone()[0]
-print("owner found:", bool(owner))
-# a starred project with an upcoming date and plan sheets, and a project found recently with a pin
-pid, name = conn.execute("""select p.id, p.name from pipeline p where exists (select 1 from plan_links l where l.project_id = p.id)
-   and exists (select 1 from jsonb_array_elements(p.timeline) t where t->>'date' >= current_date::text) limit 1""").fetchone() or (None, None)
-print("test project:", name)
-conn.execute("insert into watch_stars (user_id, pipeline_id, name, created_at) values (%s, %s, %s, now() - interval '2 days')", (owner, pid, name))
-conn.execute("insert into watch_state (pipeline_id, stage, status, mentions, next_date, plan_sheets, news) values (%s, 'x', 'active', 0, null, 0, 0) on conflict (pipeline_id) do update set mentions = 0, next_date = null, plan_sheets = 0, news = 0", (pid,))
-lat, lon = conn.execute("select lat, lon from pipeline p join project_found f on f.id = p.id where lat is not null order by f.found_at desc limit 1").fetchone()
-conn.execute("""insert into watch_areas (user_id, name, shape, created_at) values (%s, 'Probe circle', %s, now() - interval '30 days')""",
-             (owner, json.dumps({"type": "circle", "center": [float(lat), float(lon)], "miles": 2})))
-# record_changes commits; run its body without committing by swapping commit out
-conn.commit = lambda: None
-W.record_changes(conn)
-for k, d in conn.execute("select kind, detail from watch_events where pipeline_id = %s order by id desc limit 5", (pid,)):
-    print("event:", k, "|", d)
-cols = W.CARD_COLS.replace(" ", "").split(",")
-rows = {r[0]: dict(zip(cols, r)) for r in conn.execute(f"select {W.CARD_COLS} from pipeline").fetchall()}
-got = W.build(conn, owner, rows, {"date", "decision", "plans", "news"})
-if got:
-    subj, body, eids, areas, intro = got
-    print("subject:", subj); print("intro:", intro); print("star events:", len(eids), "area hits:", {k: len(v) for k, v in areas.items()})
-    print("html size:", len(body))
-else:
-    print("nothing to send")
-conn.rollback()
-print("rolled back; watch_stars rows now:", conn.execute("select count(*) from watch_stars").fetchone()[0])
+H = '5d06a7b7b0020c7e86741b981839ce6b4d920b7a6674d67c9d79121f5fd87c7a'
+mask = lambda e: (e[0] + '***@' + e.split('@')[1]) if e and '@' in e else e
+print("member row:", conn.execute("select note, expires_at, expires_at > now() from members where email_hash=%s", (H,)).fetchone())
+u = conn.execute("""select email, created_at, last_sign_in_at, email_confirmed_at from auth.users
+                    where encode(sha256(convert_to(lower(email),'UTF8')),'hex')=%s""", (H,)).fetchone()
+print("sign-in account with that email:", (mask(u[0]), u[1], u[2], u[3]) if u else None)
+for e, c, l in conn.execute("""select email, created_at, last_sign_in_at from auth.users
+     where email ilike '%skyline%' or email ilike '%sunny%' order by created_at"""):
+    h = __import__('hashlib').sha256(e.strip().lower().encode()).hexdigest()
+    m = conn.execute("select note, expires_at from members where email_hash=%s", (h,)).fetchone()
+    t = conn.execute("select * from trials where email_hash=%s", (h,)).fetchone() if conn.execute("select to_regclass('public.trials')").fetchone()[0] else None
+    print("account:", mask(e), "created", c, "last sign-in", l, "| member:", m, "| trial:", t[1:] if t else None)
