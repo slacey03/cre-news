@@ -899,6 +899,21 @@
   "title": "Download PDF (44KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/dcp-lot-2025-00173-60-s-17th-zba-2026-08-06.pdf"
  },
+ "agenda4b7ce23be384": {
+  "board": "Zoning Board of Adjustment",
+  "chars": 6184,
+  "collected_at": "2026-12-12T13:29:05+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-07-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-July-9-2026",
+  "title": "Download PDF (3MB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-03152_mary-street_zba-2026-7-9.pdf"
+ },
  "agenda4de67cfa304f": {
   "board": "Zoning Board of Adjustment",
   "chars": 4096,
@@ -1738,6 +1753,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-June-11-2026",
   "title": "Download PDF (3MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2025-12731_2515-banksville-rd_zba-2026-6-11.pdf"
+ },
+ "agendab294a1af6f1f": {
+  "board": "Zoning Board of Adjustment",
+  "chars": 1346,
+  "collected_at": "2026-12-12T13:29:15+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-12",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-November-12-2026",
+  "title": "Download PDF (3MB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-08082-2201-groveland-street-zba-2026-11-12.pdf"
  },
  "agendab9f1c9586e42": {
   "board": "Zoning Board of Adjustment",

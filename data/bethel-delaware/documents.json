@@ -1,0 +1,32 @@
+{
+ "agenda00658062324e": {
+  "board": "Planning Commission",
+  "chars": 54751,
+  "collected_at": "2026-12-12T13:09:28+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-12",
+  "municipality": "Bethel Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.betheltwp.com/currentpcprojects",
+  "title": "See Preliminary Plan",
+  "url": "https://www.betheltwp.com/media/DRAFT%20DOCUMENTS-%20NOT%20LIVE/PC%20Plans/Conchester%20Daycare%20Preliminary%20Plan-%201062025.pdf"
+ },
+ "agendaacf631002290": {
+  "board": "Planning Commission",
+  "chars": 17177,
+  "collected_at": "2026-12-12T13:08:59+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-12",
+  "municipality": "Bethel Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "https://www.betheltwp.com/currentpcprojects",
+  "title": "See Preliminary Plan",
+  "url": "https://www.betheltwp.com/media/DRAFT%20DOCUMENTS-%20NOT%20LIVE/PC%20Plans/Mushroom%20Farm%20Preliminary%20Plan%20-%20PC%208526.pdf"
+ }
+}
