@@ -29,6 +29,36 @@
   "title": "CDR L&I Findings Letter_November 4, 2026 PDF",
   "url": "https://www.phila.gov/media/20261117101907/CDR-LI-Findings-Letter_November-4-2026.pdf"
  },
+ "agenda58c2cef9b67b": {
+  "board": "Civic Design Review",
+  "chars": 36585,
+  "collected_at": "2026-12-12T13:08:47+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 29,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "12345 Roosevelt Boulevard_1st review December 1, 2026 PDF",
+  "url": "https://www.phila.gov/media/20261117101718/12345-Roosevelt-Boulevard_1st-review-December-1-2026.pdf"
+ },
+ "agenda707c7e38f6e3": {
+  "board": "Civic Design Review",
+  "chars": 80237,
+  "collected_at": "2026-12-12T13:09:03+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 40,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "5140 Lancaster Avenue_1st review December 1, 2026 PDF",
+  "url": "https://www.phila.gov/media/20261117101725/5140-Lancaster-Avenue_1st-review-December-1-2026.pdf"
+ },
  "agenda90206880edc2": {
   "board": "Civic Design Review",
   "chars": 8892,
@@ -58,6 +88,21 @@
   "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
   "title": "CDR Agenda_December 2026 PDF",
   "url": "https://www.phila.gov/media/20261117101649/CDR-Agenda_December-2026.pdf"
+ },
+ "agendaa200a48656f4": {
+  "board": "Civic Design Review",
+  "chars": 75888,
+  "collected_at": "2026-12-12T13:09:25+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 44,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "1401 and 1401R S Christopher Columbus Boulevard_ 1st review December 1, 2026 PDF",
+  "url": "https://www.phila.gov/media/20261117101750/1401-and-1401R-S-Christopher-Columbus-Boulevard_-1st-review-December-1-2026.pdf"
  },
  "agendaa531ad86b330": {
   "board": "Civic Design Review",
