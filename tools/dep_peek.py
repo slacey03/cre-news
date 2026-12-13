@@ -1,12 +1,18 @@
-"""Probe: find the eCode360 public-documents list endpoint in its page script (read-only)."""
-import re, sys, requests
+"""Probe: read eCode360's embedded document data for Erie (read-only)."""
+import re, sys, html, json, requests, collections
 sys.path.insert(0, "collectors")
 from civicplus import UA
-js = requests.get("https://ecode360.com/static/index-BfmGV3wo.js", headers={"User-Agent": UA}, timeout=60).text
-print("T js size", len(js))
-hits = set()
-for m in re.finditer(r"[\"'`](/[A-Za-z0-9_\-/\$\{\}\.]*(?:document|pubdoc|public)[A-Za-z0-9_\-/\$\{\}\.?=&]*)[\"'`]", js, re.I):
-    hits.add(m.group(1))
-for h in sorted(hits)[:60]: print("T path:", h)
-for kw in ["pubDocs", "publicDocuments", "documentTypes", "/documents/"]:
-    i = js.find(kw); print("T ctx", kw, re.sub(r"\s+", " ", js[max(0,i-150):i+250]) if i > 0 else "none")
+for typ in ["Agendas", "Minutes"]:
+    h = html.unescape(requests.get(f"https://ecode360.com/ER3969/documents/{typ}", headers={"User-Agent": UA}, timeout=40).text)
+    objs = re.findall(r'\{[^{}]*"origExtension"[^{}]*\}', h)
+    print(f"T {typ}: {len(objs)} documents")
+    if objs: print("T  example:", objs[0][:400])
+    cats = dict(re.findall(r'"id":(\d+),[^{}]*?"title":"([^"]+)"[^{}]*?"typeId"', h))
+    docs = [json.loads(o) for o in objs if o.count('"') % 2 == 0][:5000]
+    by = collections.Counter()
+    zoning = []
+    for d in docs:
+        c = str(d.get("categoryId")); by[cats.get(c, c)] += 1
+        if "Zoning" in cats.get(c, ""): zoning.append(d)
+    print("T  by category:", by.most_common(12))
+    for d in sorted(zoning, key=lambda d: str(d.get("date") or d.get("documentDate") or ""), reverse=True)[:6]: print("T  zoning:", {k: d[k] for k in list(d)[:10]})
