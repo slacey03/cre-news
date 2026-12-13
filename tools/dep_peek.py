@@ -1,43 +1,56 @@
-"""Probe: plan coverage counts + link dump for towns that went to 0 (robots.txt checked). Read-only."""
-import os, re, sys, urllib.robotparser, requests
+"""Probe: candidate plans-under-review pages (robots.txt checked). Read-only."""
+import re, sys, urllib.robotparser, requests
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
-import psycopg
 sys.path.insert(0, "collectors")
 from civicplus import UA
-
-with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    print("PLAN links/projects:", c.execute("select count(*), count(distinct project_id) from plan_links").fetchone())
-    print("PLAN sheets/docs:", c.execute("select (select count(*) from plan_sheets), (select count(*) from plan_docs), (select count(*) from plan_docs where sheets>0)").fetchone())
-    print("PLAN left:", c.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)')
-          and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%' and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector,1) >= 2)""").fetchone())
-    print("PLAN newest links:")
-    for r in c.execute("""select l.project_id, l.document_id, l.page, l.score, l.label, l.how, s.checked_at from plan_links l
-                          left join plan_docs s on s.document_id = l.document_id order by s.checked_at desc nulls last limit 15""").fetchall():
-        print("  ", r)
 
 _rp = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
     if h not in _rp:
         rp = urllib.robotparser.RobotFileParser()
-        try: rp.parse(requests.get(h + "/robots.txt", headers={"User-Agent": UA}, timeout=30).text.splitlines())
-        except Exception as e: print("robots err", h, e)
+        try:
+            r = requests.get(h + "/robots.txt", headers={"User-Agent": UA}, timeout=30)
+            rp.parse(r.text.splitlines() if r.status_code == 200 else [])
+        except Exception as e: print("robots err", h, e); rp.parse([])
         _rp[h] = rp
     return _rp[h].can_fetch(UA, u)
 
-for u in ["https://northheidelbergtwp.org/board-of-supervisors-meetings/", "https://northheidelbergtwp.org/planning-commission/",
-          "https://northheidelbergtwp.org/", "https://bennertownship.org/planning-zoning/planning-commission/", "https://bennertownship.org/",
-          "https://tobyhannatownshippa.gov/board-of-supervisors-2026/", "https://tobyhannatownshippa.gov/planning-commission-2026/", "https://tobyhannatownshippa.gov/"]:
-    if not allowed(u): print("BLOCKED by robots:", u); continue
-    try:
-        r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
-    except Exception as e:
-        print("ERR", u, e); continue
-    print("\n###", r.status_code, u, "->", r.url, len(r.text))
+DOC = re.compile(r"\.pdf($|\?)|DocumentCenter/View|Archive\.aspx\?ADID|/media/\d+/|/files/|drive\.google|dropbox|ShowDocument|download", re.I)
+def dump(u, depth=0, maxdocs=30):
+    if not allowed(u): print("BLOCKED by robots:", u); return []
+    try: r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
+    except Exception as e: print("ERR", u, str(e)[:120]); return []
+    print(("  " * depth) + f"### {r.status_code} {u} -> {r.url} len={len(r.text)}")
+    if r.status_code != 200: return []
     soup = BeautifulSoup(r.text, "html.parser")
-    for a in soup.find_all("a", href=True):
-        h = urljoin(r.url, a["href"].strip())
-        t = " ".join(a.get_text(" ").split())[:70]
-        if re.search(r"\.pdf|\.docx?|agenda|minute|meeting|planning|zoning|supervisor|wp-content|download|drive\.google|dropbox", h + " " + t, re.I):
-            print("  ", t, "|", h[:160])
+    main = soup.find("main") or soup.find(id=re.compile("content|main", re.I)) or soup
+    docs, subs = [], []
+    for a in main.find_all("a", href=True):
+        h = urljoin(r.url, a["href"].strip()).split("#")[0]; t = " ".join(a.get_text(" ").split())[:80]
+        if DOC.search(h): docs.append((t, h))
+        elif urlparse(h).netloc == urlparse(r.url).netloc and h != r.url: subs.append((t, h))
+    docs = list(dict.fromkeys(docs))
+    print(("  " * depth) + f"  docs={len(docs)}")
+    for t, h in docs[:maxdocs]: print(("  " * depth) + "   D", t, "|", h[:150])
+    return list(dict.fromkeys(subs))
+
+PAGES = ["https://www.manheimtownship.org/1547/Proposed-Development-Projects-Under-Revi",
+         "https://www.cranberrytownship.org/610",
+         "https://buckinghampa.org/information/proposed-development/",
+         "https://www.plumstead.org/plan-development.html",
+         "https://www.middletownbucks.org/Businesses/General-Info/Land-Development",
+         "https://lmt.org/departments/community-development/",
+         "https://www.lowerprovidence.org/node/394",
+         "https://www.uppergwynedd.org/node/18721",
+         "https://franconiatownship.org/details/land-development",
+         "https://eastcoventry-pa.gov/planning-zoning"]
+for u in PAGES:
+    subs = dump(u)
+    # project sub-pages (one page per project): show a few
+    proj = [(t, h) for t, h in subs if re.search(r"plan|develop|subdiv|project|site|apartment|warehouse|center|commons|phase", t + " " + h, re.I)
+            and not re.search(r"comprehensive|ordinance|zoning map|calendar|contact|login|facebook|twitter", t + h, re.I)]
+    print("  subpages(project-ish):", len(proj))
+    for t, h in proj[:40]: print("   S", t, "|", h[:140])
+    for t, h in proj[:3]: dump(h, 1, 8)
