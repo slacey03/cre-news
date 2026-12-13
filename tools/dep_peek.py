@@ -4,10 +4,13 @@ from urllib.parse import urljoin, urlparse
 sys.path.insert(0, "collectors")
 from civicplus import UA
 print("T UA:", UA)
-URLS = ["https://scrantonpa.gov/your-government/bca/city-planning-commission/", "https://scrantonpa.gov/your-government/bca/zoning-board/",
-        "https://scrantonpa.gov/your-government/bca/historical-architecture-review-board/", "https://scrantonpa.gov/your-government/oecd/planning/land-development-and-subdivision/",
-        "https://www.erie.pa.us/government/authorities,_boards_and_commissions/index.php",
-        "https://www.yorkcity.org/decd/bureau-of-planning-and-zoning/", "https://www.catasauqua.org/165/Agendas-Minutes"]
+URLS = ["https://www.erie.pa.us/government/authorities,_boards_and_commissions/city_planning_commission.php",
+        "https://www.erie.pa.us/government/authorities,_boards_and_commissions/zoning_hearing_board.php",
+        "https://www.yorkcity.org/government/authorities-boards-and-commissions/zoning-hearing-board/",
+        "https://www.yorkcity.org/government/authorities-boards-and-commissions/planning-commission-board/",
+        "https://catasauqua.community.diligentoneplatform.com/Portal/",
+        "https://catasauqua.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-01-01&to=2026-12-31&loadall=false",
+        "https://www.lackawannacounty.org/government/departments/planning.php"]
 rps = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
