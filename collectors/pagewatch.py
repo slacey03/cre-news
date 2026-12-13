@@ -186,6 +186,17 @@ SITES = [
          {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"})]),
     ("bethel-delaware", "Bethel Township", "Delaware", [
         ("https://www.betheltwp.com/currentpcprojects", PC, {"undated": True})]),
+    # Middletown Township, Bucks (Dec 2026): Kentico site; agenda links are file pages that serve the PDF (no .pdf in the URL).
+    # The Land Developments page posts full plan sets for current projects (undated: first-seen date).
+    ("middletown-bucks", "Middletown Township", "Bucks", [
+        ("https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes", "Board of Supervisors",
+         {"doc": r"getattachment/Community/News-Events/Calendar/20\d\d/.*\.pdf"}),
+        ("https://www.middletownbucks.org/Departments/Building-Zoning/Planning-Commission.aspx", PC,
+         {"doc": r"/Planning-Commission/Agendas/[^/?#]+$"}),
+        ("https://www.middletownbucks.org/Government/Boards-Commissions/Zoning-Hearing-Board", ZHB,
+         {"doc": r"/Zoning-Hearing-Board-Meeting-Agendas/[^/?#]+$"}),
+        ("https://www.middletownbucks.org/Community/Township-Info/Land-Developments", PC,
+         {"undated": True, "doc": r"getattachment/.*\.pdf", "match": r"view the plans"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),

@@ -1,31 +1,11 @@
-"""Probe: Middletown Township (Bucks) - what the PC agenda / plan links serve, ZHB page (no robots.txt). Read-only."""
-import re, sys, requests
-from urllib.parse import urljoin
-from bs4 import BeautifulSoup
-sys.path.insert(0, "collectors")
-from civicplus import UA
-import pagewatch as pw
-
-H = "https://www.middletownbucks.org"
-for u in [H + "/Government/Boards-Commissions/Planning-Commission/Agendas/12-2-2026-PC-AGENDA",
-          H + "/Government/Boards-Commissions/Planning-Commission/Agendas/11-4-2026-PC-AGENDA-Revised",
-          "https://www.middletownbucks.org/getattachment/b5e5f829-987e-4218-82b8-db4c1e99f05d/06-SMMC_MRI_Expansion_LD-Set.pdf?lang=en-US"]:
-    r = requests.get(u, headers={"User-Agent": UA}, timeout=60, stream=True)
-    head = next(r.iter_content(2048), b"")
-    print("GET", r.status_code, r.headers.get("content-type"), r.headers.get("content-length"), r.url[-90:], head[:8])
-    r.close()
-
-for u in [H + "/Government/Boards-Commissions/Zoning-Hearing-Board", H + "/Government/Boards-Commissions/Planning-Commission",
-          H + "/Community/Township-Info/Land-Developments"]:
-    r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
-    print(f"\n### {r.status_code} {u} len={len(r.text)}")
-    soup = BeautifulSoup(r.text, "html.parser")
-    for a in soup.find_all("a", href=True):
-        h = urljoin(r.url, a["href"].strip()); t = " ".join(a.get_text(" ").split())[:90]
-        if re.search(r"getattachment|\.pdf|/Agendas/|/Minutes/|Decision|Hearing-Board/|Land-Developments/", h, re.I) and not re.search(r"Calendar/20(2[0-4])|Board-of-Supervisors-Meeting", h):
-            print("   L", t, "|", h[:200])
-    # project text blocks on the Land Developments page
-    if "Land-Developments" in u:
-        main = soup.find("main") or soup
-        txt = " ".join(main.get_text(" ").split())
-        print("TEXT:", txt[:3000])
+"""Probe: run the real pagewatch collector for Middletown Township (Bucks) only. Read-only (nothing committed)."""
+import json, os, subprocess, sys
+r = subprocess.run([sys.executable, "-u", "collectors/pagewatch.py", "middletown-bucks"], env=dict(os.environ, SHARD="", SHARDS=""), capture_output=True, text=True)
+print(r.stdout[-6000:]); print("ERR", r.stderr[-3000:])
+p = "data/middletown-bucks/documents.json"
+if os.path.exists(p):
+    d = json.load(open(p)); v = list(d.values()) if isinstance(d, dict) else d
+    print("saved", len(v))
+    for x in sorted(v, key=lambda x: x.get("meeting_date") or ""):
+        print(" ", x.get("meeting_date"), x.get("board"), x.get("kind"), x.get("pages"), (x.get("title") or "")[:50], x.get("url", "")[-70:])
+print(open("data/middletown-bucks/health.json").read()[-300:] if os.path.exists("data/middletown-bucks/health.json") else "no health")
