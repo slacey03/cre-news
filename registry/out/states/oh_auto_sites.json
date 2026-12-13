@@ -1,0 +1,8439 @@
+[
+ {
+  "key": "akron-city-summit-oh",
+  "name": "City of Akron",
+  "county": "Summit",
+  "population": "190469",
+  "pages": [
+   [
+    "https://www.akronohio.gov/city_hall/boards_commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.akronohio.gov/city_hall/boards_commissions/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.akronohio.gov/departments/planning_urban_development/made_in_akron_housing.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "allen-county-allen-oh",
+  "name": "Allen County",
+  "county": "Allen",
+  "population": "100881",
+  "pages": [
+   [
+    "https://commissioners.allencountyohio.com/meeting-agendas-2026/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://commissioners.allencountyohio.com/meeting-minutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "allen-township-hancock-oh",
+  "name": "Allen Township",
+  "county": "Hancock",
+  "population": "0",
+  "pages": [
+   [
+    "https://allentwphancockoh.gov/trustees/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://allentwphancockoh.gov/zoning-commission/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://allentwphancockoh.gov/board-of-zoning-appeals/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "american-township-allen-oh",
+  "name": "American Township",
+  "county": "Allen",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.amertwp.us/trustee-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "anderson-township-hamilton-oh",
+  "name": "Anderson Township",
+  "county": "Hamilton",
+  "population": "0",
+  "pages": [
+   [
+    "https://andersontownshipoh.gov/government/departments/elected-officials",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://andersontownshipoh.gov/government/departments/administration",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "andover-township-ashtabula-oh",
+  "name": "Andover Township",
+  "county": "Ashtabula",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.andovervillage.com/council",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "andover-village-ashtabula-oh",
+  "name": "Andover Village",
+  "county": "Ashtabula",
+  "population": "972",
+  "pages": [
+   [
+    "https://www.andovervillage.com/council",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "anna-village-shelby-oh",
+  "name": "Anna Village",
+  "county": "Shelby",
+  "population": "1470",
+  "pages": [
+   [
+    "https://villageofannaoh.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "arcadia-village-hancock-oh",
+  "name": "Arcadia Village",
+  "county": "Hancock",
+  "population": "564",
+  "pages": [
+   [
+    "https://villageofarcadia.com/Documents/Minutes/2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "arcanum-village-darke-oh",
+  "name": "Arcanum Village",
+  "county": "Darke",
+  "population": "2347",
+  "pages": [
+   [
+    "https://villageofarcanum.com/village-information/meeting-minutes/2026-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofarcanum.com/village-information/meeting-minutes/2025-council-meeting-minutes-2",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "archbold-village-fulton-oh",
+  "name": "Archbold Village",
+  "county": "Fulton",
+  "population": "4516",
+  "pages": [
+   [
+    "https://www.archbold.com/government/council_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "athens-county-athens-oh",
+  "name": "Athens County",
+  "county": "Athens",
+  "population": "63197",
+  "pages": [
+   [
+    "https://www.co.athensoh.org/government/commissioners/agendas_minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "auburn-township-geauga-oh",
+  "name": "Auburn Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://auburntownship.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://auburntownship.com/departments/zoning-department/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "austinburg-township-ashtabula-oh",
+  "name": "Austinburg Township",
+  "county": "Ashtabula",
+  "population": "0",
+  "pages": [
+   [
+    "https://austinburg.org/team/2025-trustee-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://austinburg.org/team/2026-trustee-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "austintown-township-mahoning-oh",
+  "name": "Austintown Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.austintowntwp.com/trustee-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bainbridge-township-geauga-oh",
+  "name": "Bainbridge Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://bainbridgetwp.com/document/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://bainbridgetwp.com/departments/zoning/zoning-resolution/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "batavia-township-clermont-oh",
+  "name": "Batavia Township",
+  "county": "Clermont",
+  "population": "0",
+  "pages": [
+   [
+    "https://bataviatownship.org/media-center/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bath-township-allen-oh",
+  "name": "Bath Township",
+  "county": "Allen",
+  "population": "0",
+  "pages": [
+   [
+    "https://bathtwp.com/meeting-minutes-2025-archives/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bathtwp.com/meeting-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bath-township-summit-oh",
+  "name": "Bath Township",
+  "county": "Summit",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.bathtownship.org/government/board_of_trustees/agendas_and_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "baughman-township-wayne-oh",
+  "name": "Baughman Township",
+  "county": "Wayne",
+  "population": "0",
+  "pages": [
+   [
+    "http://www.baughmantownship.com/minutes-2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.baughmantownship.com/minutes-2026",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bay-view-village-erie-oh",
+  "name": "Bay View Village",
+  "county": "Erie",
+  "population": "608",
+  "pages": [
+   [
+    "https://villageofbayview.com/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "beaverdam-village-allen-oh",
+  "name": "Beaverdam Village",
+  "county": "Allen",
+  "population": "319",
+  "pages": [
+   [
+    "https://www.beaverdamoh.com/government/minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.beaverdamoh.com/government/resolutions/previous_years.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bedford-heights-city-cuyahoga-oh",
+  "name": "City of Bedford Heights",
+  "county": "Cuyahoga",
+  "population": "11020",
+  "pages": [
+   [
+    "https://www.bedfordheights.gov/council/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "belpre-city-washington-oh",
+  "name": "City of Belpre",
+  "county": "Washington",
+  "population": "6728",
+  "pages": [
+   [
+    "https://cityofbelpre.com/documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "belpre-township-washington-oh",
+  "name": "Belpre Township",
+  "county": "Washington",
+  "population": "0",
+  "pages": [
+   [
+    "https://cityofbelpre.com/documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bentleyville-village-cuyahoga-oh",
+  "name": "Bentleyville Village",
+  "county": "Cuyahoga",
+  "population": "897",
+  "pages": [
+   [
+    "https://villageofbentleyville.com/committees/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://villageofbentleyville.com/village-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "berkshire-township-delaware-oh",
+  "name": "Berkshire Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://berkshiretwp.org/zoning",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "berlin-township-delaware-oh",
+  "name": "Berlin Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.berlintwp.us/agenda_and_meetings/trustee_meeting_agenda___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.berlintwp.us/agenda_and_meetings/zoning_commission_agenda___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.berlintwp.us/agenda_and_meetings/zoning_appeals_agenda___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.berlintwp.us/agenda_and_meetings/parks___trails_agenda___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.berlintwp.us/agenda_and_meetings/architectural_review_board.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bethel-township-clark-oh",
+  "name": "Bethel Township",
+  "county": "Clark",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.betheltownshipclark.org/about/council-meetings",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bethesda-village-belmont-oh",
+  "name": "Bethesda Village",
+  "county": "Belmont",
+  "population": "1211",
+  "pages": [
+   [
+    "https://bethesdaohio.org/government/documents/meeting-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bethlehem-township-stark-oh",
+  "name": "Bethlehem Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "https://bethtwp.com/BethlehemTownshipInformation.php?Meeting-Minutes-4",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "beverly-village-washington-oh",
+  "name": "Beverly Village",
+  "county": "Washington",
+  "population": "1233",
+  "pages": [
+   [
+    "https://www.beverly-oh.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blanchester-village-clinton-oh",
+  "name": "Blanchester Village",
+  "county": "Clinton",
+  "population": "4224",
+  "pages": [
+   [
+    "https://www.blanvillage.com/2025-documents",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.blanvillage.com/copy-of-2025-documents-1",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.blanvillage.com/copy-of-bpa-meeting-minutes-2023",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.blanvillage.com/copy-of-bpa-meeting-minutes-2024-2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blendon-township-franklin-oh",
+  "name": "Blendon Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://blendontwp.org/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bloom-township-fairfield-oh",
+  "name": "Bloom Township",
+  "county": "Fairfield",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.bloomtwp.org/Bloom-Township-Meeting-Actions.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bluffton-village-allen-oh",
+  "name": "Bluffton Village",
+  "county": "Allen",
+  "population": "3967",
+  "pages": [
+   [
+    "https://www.bluffton-ohio.com/council",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "boardman-township-mahoning-oh",
+  "name": "Boardman Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.boardmantwp.com/fiscal-office/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bolivar-village-tuscarawas-oh",
+  "name": "Bolivar Village",
+  "county": "Tuscarawas",
+  "population": "1000",
+  "pages": [
+   [
+    "https://villageofbolivar.com/minutes-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofbolivar.com/minutes-2026/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "boston-heights-village-summit-oh",
+  "name": "Boston Heights Village",
+  "county": "Summit",
+  "population": "1402",
+  "pages": [
+   [
+    "https://www.villageofbostonheights.com/agendas-and-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.villageofbostonheights.com/planning-commission",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.villageofbostonheights.com/board-of-zoning-appeals",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "botkins-village-shelby-oh",
+  "name": "Botkins Village",
+  "county": "Shelby",
+  "population": "1155",
+  "pages": [
+   [
+    "https://www.botkinsohio.com/minutes/legislation",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.botkinsohio.com/minutes/joint-ambulance-district",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bowerston-village-harrison-oh",
+  "name": "Bowerston Village",
+  "county": "Harrison",
+  "population": "356",
+  "pages": [
+   [
+    "https://villageofbowerston.org/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bowling-green-township-licking-oh",
+  "name": "Bowling Green Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://bowlinggreentwp.org/home/index.php/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bowling-green-township-marion-oh",
+  "name": "Bowling Green Township",
+  "county": "Marion",
+  "population": "0",
+  "pages": [
+   [
+    "https://bgtownship.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bradner-village-wood-oh",
+  "name": "Bradner Village",
+  "county": "Wood",
+  "population": "971",
+  "pages": [
+   [
+    "https://bradnerohio.org/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bremen-village-fairfield-oh",
+  "name": "Bremen Village",
+  "county": "Fairfield",
+  "population": "1479",
+  "pages": [
+   [
+    "https://bremenvillage.com/index.php/council-information/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "brimfield-township-portage-oh",
+  "name": "Brimfield Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://brimfieldohio.gov/government/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "brown-township-franklin-oh",
+  "name": "Brown Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://browntwp.org/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brunswick-hills-township-medina-oh",
+  "name": "Brunswick Hills Township",
+  "county": "Medina",
+  "population": "0",
+  "pages": [
+   [
+    "https://brunswickhillstwp.org/2026-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brunswickhillstwp.org/2025-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brunswickhillstwp.org/2026-zoning-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brunswickhillstwp.org/2025-zoning-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brunswickhillstwp.org/zoning-department/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bryan-city-williams-oh",
+  "name": "City of Bryan",
+  "county": "Williams",
+  "population": "8729",
+  "pages": [
+   [
+    "https://www.cityofbryan.com/city-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buckeye-lake-village-licking-oh",
+  "name": "Buckeye Lake Village",
+  "county": "Licking",
+  "population": "2520",
+  "pages": [
+   [
+    "https://buckeyelakevillage.com/council-meeting-agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://buckeyelakevillage.com/council-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://buckeyelakevillage.com/planning-and-zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "burbank-village-wayne-oh",
+  "name": "Burbank Village",
+  "county": "Wayne",
+  "population": "296",
+  "pages": [
+   [
+    "https://villageofburbankohio.com/documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "burton-township-geauga-oh",
+  "name": "Burton Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://burtontownship.org/elected-officials/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "burton-village-geauga-oh",
+  "name": "Burton Village",
+  "county": "Geauga",
+  "population": "1407",
+  "pages": [
+   [
+    "https://villageofburton.org/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofburton.org/zoning/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "camden-village-preble-oh",
+  "name": "Camden Village",
+  "county": "Preble",
+  "population": "1989",
+  "pages": [
+   [
+    "https://camdenohio.org/government/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "canfield-township-mahoning-oh",
+  "name": "Canfield Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "https://canfieldtownship.org/documents/2025-Meeting-Minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://canfieldtownship.org/documents/2026-Meeting-Minutes-1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "canton-township-stark-oh",
+  "name": "Canton Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.cantontwp-oh.gov/previous-mtg-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cantontwp-oh.gov/prev-mtg-highlights",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.cantontwp-oh.gov/meetingminutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cantontwp-oh.gov/meetinghighlights",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cardington-township-morrow-oh",
+  "name": "Cardington Township",
+  "county": "Morrow",
+  "population": "0",
+  "pages": [
+   [
+    "https://cardingtontownshipohio.gov/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cardington-village-morrow-oh",
+  "name": "Cardington Village",
+  "county": "Morrow",
+  "population": "2079",
+  "pages": [
+   [
+    "https://www.cardington.org/minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carlisle-city-warren-oh",
+  "name": "City of Carlisle",
+  "county": "Warren",
+  "population": "5501",
+  "pages": [
+   [
+    "https://www.carlisleoh.org/government/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.carlisleoh.org/pc_agendas/index.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.carlisleoh.org/board_of_zoning_appeals_agendas/index.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "carroll-village-fairfield-oh",
+  "name": "Carroll Village",
+  "county": "Fairfield",
+  "population": "501",
+  "pages": [
+   [
+    "https://ci.carroll.oh.us/council-meeting-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "castalia-village-erie-oh",
+  "name": "Castalia Village",
+  "county": "Erie",
+  "population": "774",
+  "pages": [
+   [
+    "https://www.villageofcastalia.com/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "celina-city-mercer-oh",
+  "name": "City of Celina",
+  "county": "Mercer",
+  "population": "10935",
+  "pages": [
+   [
+    "https://celinaohio.org/city-government/city-council-2/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chagrin-falls-township-cuyahoga-oh",
+  "name": "Chagrin Falls Township",
+  "county": "Cuyahoga",
+  "population": "0",
+  "pages": [
+   [
+    "https://chagrinfallstownship.org/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chardon-township-geauga-oh",
+  "name": "Chardon Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://chardontownship.gov/government/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chauncey-village-athens-oh",
+  "name": "Chauncey Village",
+  "county": "Athens",
+  "population": "959",
+  "pages": [
+   [
+    "https://villageofchauncey.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chester-township-geauga-oh",
+  "name": "Chester Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://chestertwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "chesterville-village-morrow-oh",
+  "name": "Chesterville Village",
+  "county": "Morrow",
+  "population": "191",
+  "pages": [
+   [
+    "https://www.thevillageofchesterville.com/meeting-information.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chillicothe-city-ross-oh",
+  "name": "City of Chillicothe",
+  "county": "Ross",
+  "population": "22059",
+  "pages": [
+   [
+    "https://www.chillicotheoh.gov/government/test/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chippewa-township-wayne-oh",
+  "name": "Chippewa Township",
+  "county": "Wayne",
+  "population": "0",
+  "pages": [
+   [
+    "https://chippewatwp.com/departments/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://chippewatwp.com/proposed_jedd_documents/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "claridon-township-geauga-oh",
+  "name": "Claridon Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://claridontownship.com/local-zoning/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clearcreek-township-warren-oh",
+  "name": "Clearcreek Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.clearcreektownship.com/trustee-meetings/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.clearcreektownship.com/calendar-events/date/2026/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clermont-county-clermont-oh",
+  "name": "Clermont County",
+  "county": "Clermont",
+  "population": "216977",
+  "pages": [
+   [
+    "https://bcc.clermontcountyohio.gov/2026-board-of-county-commissioners-minutes",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bcc.clermontcountyohio.gov/2025-board-of-county-commissioners-minutes",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://boe.clermontcountyohio.gov/board_of_elections/minutes_document_center.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.clermontcountyohio.gov/planning/planning-commission-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://www.clermontcountyohio.gov/planning/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clinton-township-fulton-oh",
+  "name": "Clinton Township",
+  "county": "Fulton",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.clintontownshipfultoncounty.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.clintontownshipfultoncounty.com/board-of-appeals",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clinton-township-knox-oh",
+  "name": "Clinton Township",
+  "county": "Knox",
+  "population": "0",
+  "pages": [
+   [
+    "https://clintonoh.gov/council-minutes-legislation/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clinton-township-seneca-oh",
+  "name": "Clinton Township",
+  "county": "Seneca",
+  "population": "0",
+  "pages": [
+   [
+    "https://clintontwpsenecacounty.com/index.php/township-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clinton-village-summit-oh",
+  "name": "Clinton Village",
+  "county": "Summit",
+  "population": "1197",
+  "pages": [
+   [
+    "https://clintonoh.gov/council-minutes-legislation/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "college-corner-village-preble-oh",
+  "name": "College Corner Village",
+  "county": "Preble",
+  "population": "387",
+  "pages": [
+   [
+    "https://villageofcollegecorner.org/government/agenda-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "columbiana-city-columbiana-oh",
+  "name": "City of Columbiana",
+  "county": "Columbiana",
+  "population": "6559",
+  "pages": [
+   [
+    "https://columbianaohio.gov/about/city-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://columbianaohio.gov/planning-zoning/planning-commission-agendas-and-meetings/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://columbianaohio.gov/planning-zoning/board-of-zoning-appeals-agendas-and-meetings/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "columbus-city-franklin-oh",
+  "name": "City of Columbus",
+  "county": "Franklin",
+  "population": "905748",
+  "pages": [
+   [
+    "https://www.columbus.gov/Government/City-Council/City-Bulletins",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "concord-township-delaware-oh",
+  "name": "Concord Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.concordtwp.org/township/trustee_meeting_minutes.html?year=2026",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.concordtwp.org/township/trustee_meeting_minutes.html?year=2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "concord-township-lake-oh",
+  "name": "Concord Township",
+  "county": "Lake",
+  "population": "0",
+  "pages": [
+   [
+    "https://concordtwp.com/meeting-archive/?archive_year=2025&archive_cat=all",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://concordtwp.com/meeting-archive/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "concord-township-miami-oh",
+  "name": "Concord Township",
+  "county": "Miami",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.concord-township.com/minutes_concord_township_2025.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.concord-township.com/minutes_concord_township.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "conneaut-city-ashtabula-oh",
+  "name": "City of Conneaut",
+  "county": "Ashtabula",
+  "population": "12318",
+  "pages": [
+   [
+    "https://www.conneautohio.gov/departments/city_council/council_meetings/index.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.conneautohio.gov/departments/city_council/advanced_manufacturing_ad_hoc_committee/index.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.conneautohio.gov/departments/city_council/special_meetings.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.conneautohio.gov/departments/planning_and_zoning/agenda___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.conneautohio.gov/departments/health_department/board.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cortland-city-trumbull-oh",
+  "name": "City of Cortland",
+  "county": "Trumbull",
+  "population": "7105",
+  "pages": [
+   [
+    "https://www.cortlandoh.gov/government/2025-agendas-minutes-legislation/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cortlandoh.gov/government/2026-agendas-minutes-legislation/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cortlandoh.gov/boards-commissions/planning-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "coshocton-city-coshocton-oh",
+  "name": "City of Coshocton",
+  "county": "Coshocton",
+  "population": "11050",
+  "pages": [
+   [
+    "https://www.cityofcoshocton.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "covington-village-miami-oh",
+  "name": "Covington Village",
+  "county": "Miami",
+  "population": "2548",
+  "pages": [
+   [
+    "https://villageofcovington.com/village-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "crane-township-paulding-oh",
+  "name": "Crane Township",
+  "county": "Paulding",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.cranetwppcohio.gov/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cridersville-village-auglaize-oh",
+  "name": "Cridersville Village",
+  "county": "Auglaize",
+  "population": "1791",
+  "pages": [
+   [
+    "https://www.villageofcridersville.com/public-notices---minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "crooksville-village-perry-oh",
+  "name": "Crooksville Village",
+  "county": "Perry",
+  "population": "2418",
+  "pages": [
+   [
+    "https://crooksville.com/2025-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://crooksville.com/2026-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cuyahoga-county-cuyahoga-oh",
+  "name": "Cuyahoga County",
+  "county": "Cuyahoga",
+  "population": "1232925",
+  "pages": [
+   [
+    "https://cuyahogacounty.gov/council/council-meeting",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cuyahoga-falls-city-summit-oh",
+  "name": "City of Cuyahoga Falls",
+  "county": "Summit",
+  "population": "51114",
+  "pages": [
+   [
+    "https://www.cityofcf.com/files/city-council-meeting-minutes-2026-10-05",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofcf.com/files/city-council-schedules-agendas-legislation-2026-10-05",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.cityofcf.com/files/city-council-meeting-minutes-2026-10-26",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofcf.com/files/city-council-schedules-agendas-legislation-2026-10-19",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.cityofcf.com/files/city-council-schedules-agendas-legislation-2026-11-02",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cuyahoga-heights-village-cuyahoga-oh",
+  "name": "Cuyahoga Heights Village",
+  "county": "Cuyahoga",
+  "population": "573",
+  "pages": [
+   [
+    "https://www.cuyahogaheights.gov/from-the-mayor/council-agendaminutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "danbury-township-ottawa-oh",
+  "name": "Danbury Township",
+  "county": "Ottawa",
+  "population": "0",
+  "pages": [
+   [
+    "https://danburytownship.com/board-of-zoning-appeals/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://danburytownship.com/zoning-resolution-map/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "danville-village-knox-oh",
+  "name": "Danville Village",
+  "county": "Knox",
+  "population": "1019",
+  "pages": [
+   [
+    "http://danvilleohio.org/village-council-news/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "darby-township-pickaway-oh",
+  "name": "Darby Township",
+  "county": "Pickaway",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.darbytownship.us/about",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "darby-township-union-oh",
+  "name": "Darby Township",
+  "county": "Union",
+  "population": "0",
+  "pages": [
+   [
+    "https://unioncountydarbytwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://unioncountydarbytwp.com/zoning-appeals/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "deer-park-city-hamilton-oh",
+  "name": "City of Deer Park",
+  "county": "Hamilton",
+  "population": "5432",
+  "pages": [
+   [
+    "https://www.deerpark-oh.gov/government/city-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "delaware-township-delaware-oh",
+  "name": "Delaware Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.delawaretownshipohio.org/home/trustee-meeting-notes",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "deshler-village-henry-oh",
+  "name": "Deshler Village",
+  "county": "Henry",
+  "population": "1588",
+  "pages": [
+   [
+    "https://villageofdeshler.com/government",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dublin-city-franklin-oh",
+  "name": "City of Dublin",
+  "county": "Franklin",
+  "population": "49328",
+  "pages": [
+   [
+    "https://dublinohiousa.gov/boards-commissions/planning-zoning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-palestine-village-columbiana-oh",
+  "name": "East Palestine Village",
+  "county": "Columbiana",
+  "population": "4761",
+  "pages": [
+   [
+    "https://eastpalestine-oh.gov/east-palestine-government-structure/east-palestine-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "eastlake-city-lake-oh",
+  "name": "City of Eastlake",
+  "county": "Lake",
+  "population": "17670",
+  "pages": [
+   [
+    "https://eastlakeohio.com/document-category/council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://eastlakeohio.com/documents/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://eastlakeohio.com/document-category/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "eden-township-licking-oh",
+  "name": "Eden Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://edentwplicking.com/meetings-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "edison-village-morrow-oh",
+  "name": "Edison Village",
+  "county": "Morrow",
+  "population": "422",
+  "pages": [
+   [
+    "https://edisonoh.net/village-government.htm",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "elida-village-allen-oh",
+  "name": "Elida Village",
+  "county": "Allen",
+  "population": "1923",
+  "pages": [
+   [
+    "https://voelida.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elkrun-township-columbiana-oh",
+  "name": "Elkrun Township",
+  "county": "Columbiana",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.elkruntownship.org/minutes-and-resolutions",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elmore-village-ottawa-oh",
+  "name": "Elmore Village",
+  "county": "Ottawa",
+  "population": "1370",
+  "pages": [
+   [
+    "https://village.elmore.oh.us/village_of_elmore/village_council/council_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "empire-village-jefferson-oh",
+  "name": "Empire Village",
+  "county": "Jefferson",
+  "population": "232",
+  "pages": [
+   [
+    "https://villageofempire.org/records/meeting-minutes-and-financials/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "enon-village-clark-oh",
+  "name": "Enon Village",
+  "county": "Clark",
+  "population": "2449",
+  "pages": [
+   [
+    "https://www.enon-oh.gov/government/council-meetings",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "erie-county-erie-oh",
+  "name": "Erie County",
+  "county": "Erie",
+  "population": "73296",
+  "pages": [
+   [
+    "https://www.eriecounty.oh.gov/CommissionMeetingMinutes1.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eriecounty.oh.gov/CommissionMeetingAgendas.aspx",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.eriecounty.oh.gov/CommissionMeetings.aspx",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.eriecounty.oh.gov/CommissionMeetingMinutes.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.eriecounty.oh.gov/Agenda.aspx",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "fairfield-county-fairfield-oh",
+  "name": "Fairfield County",
+  "county": "Fairfield",
+  "population": "169752",
+  "pages": [
+   [
+    "https://www.co.fairfield.oh.us/rpc/FC-Commission-Meeting-Minutes.html",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "fairfield-township-butler-oh",
+  "name": "Fairfield Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.fairfieldtwp.org/meetings-and-minutes/trustee-board-meeting-agendas/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.fairfieldtwp.org/meetings-and-minutes/trustee-board-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.fairfieldtwp.org/departments/monthly-department-reports/zoning-department/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.fairfieldtwp.org/meetings-and-minutes/meeting-information-and-notices/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.fairfieldtwp.org/meetings-and-minutes/cic-meeting-agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "farmersville-village-montgomery-oh",
+  "name": "Farmersville Village",
+  "county": "Montgomery",
+  "population": "975",
+  "pages": [
+   [
+    "https://www.farmersville.us/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "florence-township-erie-oh",
+  "name": "Florence Township",
+  "county": "Erie",
+  "population": "0",
+  "pages": [
+   [
+    "https://florencetwperieoh.gov/goverment/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://florencetwperieoh.gov/zoning-building/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "fort-recovery-village-mercer-oh",
+  "name": "Fort Recovery Village",
+  "county": "Mercer",
+  "population": "1501",
+  "pages": [
+   [
+    "https://www.fortrecoveryohio.gov/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-franklin-oh",
+  "name": "Franklin Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://franklin-townshipohio.gov/government/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-licking-oh",
+  "name": "Franklin Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "http://franklintwp-lickingco.com/index.php/information/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-morrow-oh",
+  "name": "Franklin Township",
+  "county": "Morrow",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.franklin-township.net/2025-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-portage-oh",
+  "name": "Franklin Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.franklintownshipohio.org/general-5",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "fredericksburg-village-wayne-oh",
+  "name": "Fredericksburg Village",
+  "county": "Wayne",
+  "population": "409",
+  "pages": [
+   [
+    "https://fredericksburgohio.org/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://fredericksburgohio.org/council-meeting-minutes/?e-page-708a505=2",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://fredericksburgohio.org/council-meeting-minutes/?e-page-708a505=3",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://fredericksburgohio.org/council-meeting-minutes/?e-page-708a505=4",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "fredericktown-village-knox-oh",
+  "name": "Fredericktown Village",
+  "county": "Knox",
+  "population": "2648",
+  "pages": [
+   [
+    "https://fredericktownohio.net/2025-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://fredericktownohio.net/2025-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://fredericktownohio.net/2026-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://fredericktownohio.net/2026-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "galena-village-delaware-oh",
+  "name": "Galena Village",
+  "county": "Delaware",
+  "population": "924",
+  "pages": [
+   [
+    "https://galenaohio.gov/council-meetings/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://galenaohio.gov/council-meetings-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://galenaohio.gov/planning-zoning-meeting-documents/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://galenaohio.gov/planning-zoning-meeting-documents-2026/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "gallia-county-gallia-oh",
+  "name": "Gallia County",
+  "county": "Gallia",
+  "population": "29072",
+  "pages": [
+   [
+    "https://galliacountyoh.gov/commissioners/minutes/year-2025/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://galliacountyoh.gov/commissioners/minutes/year-2026/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gallipolis-township-gallia-oh",
+  "name": "Gallipolis Township",
+  "county": "Gallia",
+  "population": "0",
+  "pages": [
+   [
+    "https://cityofgallipolis.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gallipolis-village-gallia-oh",
+  "name": "Gallipolis Village",
+  "county": "Gallia",
+  "population": "3313",
+  "pages": [
+   [
+    "https://cityofgallipolis.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gates-mills-village-cuyahoga-oh",
+  "name": "Gates Mills Village",
+  "county": "Cuyahoga",
+  "population": "2264",
+  "pages": [
+   [
+    "https://www.gatesmillsvillage.com/council/agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.gatesmillsvillage.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.gatesmillsvillage.com/tree-canopy/tree-canopy-committee-meeting-minutes-2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "geauga-county-geauga-oh",
+  "name": "Geauga County",
+  "county": "Geauga",
+  "population": "95676",
+  "pages": [
+   [
+    "https://bocc.geauga.oh.gov/announcements/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://bocc.geauga.oh.gov/meeting-minutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bocc.geauga.oh.gov/departments/planning-commission/meeting-information/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "geneva-city-ashtabula-oh",
+  "name": "City of Geneva",
+  "county": "Ashtabula",
+  "population": "5924",
+  "pages": [
+   [
+    "https://genevaohio.gov/city-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "genoa-township-delaware-oh",
+  "name": "Genoa Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.genoatwp.com/government/board_of_trustees/meeting_agendas_minutes_and_audio.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.genoatwp.com/departments/development_and_zoning/agendas_public_notices_and_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.genoatwp.com/departments/development_and_zoning/agendas_and_public_notices.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.genoatwp.com/departments/fiscal/documents.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.genoatwp.com/departments/parks/meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "genoa-village-ottawa-oh",
+  "name": "Genoa Village",
+  "county": "Ottawa",
+  "population": "2232",
+  "pages": [
+   [
+    "https://genoaohio.org/government/minutes/minutes-for-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://genoaohio.org/government/minutes/minutes-for-2026/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "german-township-montgomery-oh",
+  "name": "German Township",
+  "county": "Montgomery",
+  "population": "0",
+  "pages": [
+   [
+    "https://german-township.org/archives-2020-%2B",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://german-township.org/board-of-trustees",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "germantown-city-montgomery-oh",
+  "name": "City of Germantown",
+  "county": "Montgomery",
+  "population": "5796",
+  "pages": [
+   [
+    "https://www.germantown.oh.us/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gettysburg-village-darke-oh",
+  "name": "Gettysburg Village",
+  "county": "Darke",
+  "population": "463",
+  "pages": [
+   [
+    "https://villageofgettysburgohio.org/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gilead-township-morrow-oh",
+  "name": "Gilead Township",
+  "county": "Morrow",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.gileadtwp.org/meetingminutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "glandorf-village-putnam-oh",
+  "name": "Glandorf Village",
+  "county": "Putnam",
+  "population": "969",
+  "pages": [
+   [
+    "https://villageofglandorf.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "glendale-village-hamilton-oh",
+  "name": "Glendale Village",
+  "county": "Hamilton",
+  "population": "2298",
+  "pages": [
+   [
+    "https://www.glendaleohio.org/government/village_council/council_agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.glendaleohio.org/government/village_council/council_legislation.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.glendaleohio.org/government/glendale_urban_forestry_board.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "glenwillow-village-cuyahoga-oh",
+  "name": "Glenwillow Village",
+  "county": "Cuyahoga",
+  "population": "994",
+  "pages": [
+   [
+    "https://glenwillow-oh.gov/village-council/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://glenwillow-oh.gov/boards-and-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://glenwillow-oh.gov/boards-and-commissions/board-architectural-review",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "golf-manor-village-hamilton-oh",
+  "name": "Golf Manor Village",
+  "county": "Hamilton",
+  "population": "3814",
+  "pages": [
+   [
+    "https://www.golfmanoroh.gov/2026-council-packets/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "grafton-village-lorain-oh",
+  "name": "Grafton Village",
+  "county": "Lorain",
+  "population": "5895",
+  "pages": [
+   [
+    "https://villageofgrafton.org/our-government/village-council/agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "granville-village-licking-oh",
+  "name": "Granville Village",
+  "county": "Licking",
+  "population": "5946",
+  "pages": [
+   [
+    "https://www.granville.oh.us/2024-council-minutes-1-1",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.granville.oh.us/2026-gpc-bzba-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gratis-township-preble-oh",
+  "name": "Gratis Township",
+  "county": "Preble",
+  "population": "0",
+  "pages": [
+   [
+    "https://villageofgratis.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gratis-village-preble-oh",
+  "name": "Gratis Village",
+  "county": "Preble",
+  "population": "842",
+  "pages": [
+   [
+    "https://villageofgratis.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "green-township-mahoning-oh",
+  "name": "Green Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "http://www.greentownship.us/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "greenfield-township-fairfield-oh",
+  "name": "Greenfield Township",
+  "county": "Fairfield",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.greenfieldtwp.org/Greenfield-Township-Trustees.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.greenfieldtwp.org/Greenfield-Township-Zoning.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "greenfield-village-highland-oh",
+  "name": "Greenfield Village",
+  "county": "Highland",
+  "population": "4339",
+  "pages": [
+   [
+    "https://www.greenfieldohio.net/officials_contact_us/village_council.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greenfieldohio.net/officials_contact_us/2025mma.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "guilford-township-medina-oh",
+  "name": "Guilford Township",
+  "county": "Medina",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.guilfordtownship.us/public-records.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.guilfordtownship.us/public-record-archives.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hambden-township-geauga-oh",
+  "name": "Hambden Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://hambdentownship.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hamilton-township-warren-oh",
+  "name": "Hamilton Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.hamilton-township.org/governance/township-meetings/township-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hanover-township-butler-oh",
+  "name": "Hanover Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://hanovertownshipohio.org/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hanovertownshipohio.org/2025minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hanover-village-licking-oh",
+  "name": "Hanover Village",
+  "county": "Licking",
+  "population": "1270",
+  "pages": [
+   [
+    "https://hanoverohio.net/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hanoverohio.net/planning-and-zoning/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hardin-county-hardin-oh",
+  "name": "Hardin County",
+  "county": "Hardin",
+  "population": "30072",
+  "pages": [
+   [
+    "https://hardincountyohio.gov/commissioners/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harlem-township-delaware-oh",
+  "name": "Harlem Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.harlemtwp.com/government/trustees/trustees_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.harlemtwp.com/government/fiscal_office/fiscal_reporting.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.harlemtwp.com/departments/zoning/zoning_agendas___minutes.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.harlemtwp.com/departments/zoning/index.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harpersfield-township-ashtabula-oh",
+  "name": "Harpersfield Township",
+  "county": "Ashtabula",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.harpersfield.us/zoning.html",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harris-township-ottawa-oh",
+  "name": "Harris Township",
+  "county": "Ottawa",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.harristownshipohio.com/ova_doc/minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "harrison-township-montgomery-oh",
+  "name": "Harrison Township",
+  "county": "Montgomery",
+  "population": "0",
+  "pages": [
+   [
+    "https://harrisontownship.org/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "harrison-township-pickaway-oh",
+  "name": "Harrison Township",
+  "county": "Pickaway",
+  "population": "0",
+  "pages": [
+   [
+    "https://harrisonpickaway.com/2025-trustee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://harrisonpickaway.com/2026-trustee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://harrisonpickaway.com/rural-zoning-commission-3/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harveysburg-village-warren-oh",
+  "name": "Harveysburg Village",
+  "county": "Warren",
+  "population": "554",
+  "pages": [
+   [
+    "http://www.villageofharveysburg.org/council-meetings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.villageofharveysburg.org/new-page-1",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.villageofharveysburg.org/street-department-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "heath-city-licking-oh",
+  "name": "City of Heath",
+  "county": "Licking",
+  "population": "10412",
+  "pages": [
+   [
+    "https://www.heathohio.gov/city-council",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hebron-village-licking-oh",
+  "name": "Hebron Village",
+  "county": "Licking",
+  "population": "2326",
+  "pages": [
+   [
+    "https://www.hebronvillage.org/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hicksville-township-defiance-oh",
+  "name": "Hicksville Township",
+  "county": "Defiance",
+  "population": "0",
+  "pages": [
+   [
+    "https://villageofhicksville.com/mayor-and-council/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "higginsport-village-brown-oh",
+  "name": "Higginsport Village",
+  "county": "Brown",
+  "population": "213",
+  "pages": [
+   [
+    "https://higginsport-ohio.org/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "highland-hills-village-cuyahoga-oh",
+  "name": "Highland Hills Village",
+  "county": "Cuyahoga",
+  "population": "662",
+  "pages": [
+   [
+    "http://www.vhhohio.org/CouncilNoticesandAgendas2025/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://www.vhhohio.org/CouncilNoticesandAgendas2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://www.vhhohio.org/CouncilNotices2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://www.vhhohio.org/ArchivedNews",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://www.vhhohio.org/CouncilNotices2025/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hiram-township-portage-oh",
+  "name": "Hiram Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://hiramtownship.org/docs",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://hiramtownship.org/docs/?purpose=minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hiram-village-portage-oh",
+  "name": "Hiram Village",
+  "county": "Portage",
+  "population": "996",
+  "pages": [
+   [
+    "https://hiramohio.org/government/village_council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hiramohio.org/government/committees_commissions/planning_zoning.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://hiramohio.org/government/village_council/legislations.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://hiramohio.org/government/committees_commissions/beautification_commission.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://hiramohio.org/government/committees_commissions/records_retention.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hocking-county-hocking-oh",
+  "name": "Hocking County",
+  "county": "Hocking",
+  "population": "27512",
+  "pages": [
+   [
+    "https://www.co.hocking.oh.us/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.co.hocking.oh.us/minutes/index.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.co.hocking.oh.us/minutes/?dir=PlanningMeetings",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "holgate-village-henry-oh",
+  "name": "Holgate Village",
+  "county": "Henry",
+  "population": "1061",
+  "pages": [
+   [
+    "https://www.holgateohio.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hubbard-city-trumbull-oh",
+  "name": "City of Hubbard",
+  "county": "Trumbull",
+  "population": "7636",
+  "pages": [
+   [
+    "http://cityofhubbard-oh.gov/city-council/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://cityofhubbard-oh.gov/city-council/agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hubbard-township-trumbull-oh",
+  "name": "Hubbard Township",
+  "county": "Trumbull",
+  "population": "0",
+  "pages": [
+   [
+    "http://cityofhubbard-oh.gov/city-council/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://cityofhubbard-oh.gov/city-council/agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "huntington-township-ross-oh",
+  "name": "Huntington Township",
+  "county": "Ross",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.huntingtontownshipohio.com/meetings.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "huron-county-huron-oh",
+  "name": "Huron County",
+  "county": "Huron",
+  "population": "58250",
+  "pages": [
+   [
+    "https://www.huroncounty-oh.gov/departments/commissioners/agendas_minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.huroncounty-oh.gov/departments/commissioners/fair_housing.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "huron-township-erie-oh",
+  "name": "Huron Township",
+  "county": "Erie",
+  "population": "0",
+  "pages": [
+   [
+    "https://hurontwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "island-creek-township-jefferson-oh",
+  "name": "Island Creek Township",
+  "county": "Jefferson",
+  "population": "0",
+  "pages": [
+   [
+    "https://islandcreektwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "jackson-city-jackson-oh",
+  "name": "City of Jackson",
+  "county": "Jackson",
+  "population": "6252",
+  "pages": [
+   [
+    "https://www.jacksonohio.us/city_council/agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/board_of_zoning_appeals1.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/resolutions.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/planning_commission1.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-county-jackson-oh",
+  "name": "Jackson County",
+  "county": "Jackson",
+  "population": "32817",
+  "pages": [
+   [
+    "https://www.jacksoncountyohio.us/elected-officials/commissioners/meetingminutes/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-ashland-oh",
+  "name": "Jackson Township",
+  "county": "Ashland",
+  "population": "0",
+  "pages": [
+   [
+    "https://jacksontwpohio.com/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-franklin-oh",
+  "name": "Jackson Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://jacksontwpfranklinoh.gov/government/board-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-jackson-oh",
+  "name": "Jackson Township",
+  "county": "Jackson",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.jacksonohio.us/city_council/agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/board_of_zoning_appeals1.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/resolutions.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/planning_commission1.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-montgomery-oh",
+  "name": "Jackson Township",
+  "county": "Montgomery",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.jtwpmc.com/jackson-twp-trustees/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-pike-oh",
+  "name": "Jackson Township",
+  "county": "Pike",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.jacksonohio.us/city_council/agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/board_of_zoning_appeals1.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/resolutions.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.jacksonohio.us/city_council/planning_commission1.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jackson-township-stark-oh",
+  "name": "Jackson Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "https://jacksontwp.com/board-of-zoning-appeals-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://jacksontwp.com/zoning-commission-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://jacksontwp.com/board-of-trustees-meeting-minutes/page/3/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://jacksontwp.com/board-of-trustees-meeting-minutes/page/2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://jacksontwp.com/board-of-trustees-meeting-minutes/paged-2/2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "jacksonville-village-athens-oh",
+  "name": "Jacksonville Village",
+  "county": "Athens",
+  "population": "400",
+  "pages": [
+   [
+    "https://jacksonvilleoh.com/documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jamestown-village-greene-oh",
+  "name": "Jamestown Village",
+  "county": "Greene",
+  "population": "2052",
+  "pages": [
+   [
+    "https://jamestownohio.us/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://jamestownohio.us/agenda/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jefferson-township-montgomery-oh",
+  "name": "Jefferson Township",
+  "county": "Montgomery",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.jeffersontwp.net/2026-meeting-agendas",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.jeffersontwp.net/2025-meeting-agendas",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.jeffersontwp.net/2025-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jeffersontwp.net/2026-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jeffersontwp.net/2026-bza-meeting-agendas",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jefferson-township-scioto-oh",
+  "name": "Jefferson Township",
+  "county": "Scioto",
+  "population": "0",
+  "pages": [
+   [
+    "https://sites.google.com/view/jeffersontownshipscioto/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "jefferson-village-ashtabula-oh",
+  "name": "Jefferson Village",
+  "county": "Ashtabula",
+  "population": "3226",
+  "pages": [
+   [
+    "https://jeffersonohio.gov/council-meetings/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://jeffersonohio.gov/committee-meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jersey-township-licking-oh",
+  "name": "Jersey Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.jerseytownship.us/trustee-minutes-resolutions.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "jerusalem-township-lucas-oh",
+  "name": "Jerusalem Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://twp.jerusalem.oh.us/zoning/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kelleys-island-village-erie-oh",
+  "name": "Kelleys Island Village",
+  "county": "Erie",
+  "population": "256",
+  "pages": [
+   [
+    "https://kelleysisland.us/meetings-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "kingston-township-delaware-oh",
+  "name": "Kingston Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.kingstontwp.org/government_/boards_committees_commission/all_meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.kingstontwp.org/departments/communications/legal_notices.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kirkersville-village-licking-oh",
+  "name": "Kirkersville Village",
+  "county": "Licking",
+  "population": "471",
+  "pages": [
+   [
+    "https://kirkersvilleohio.net/agendas-meetings/ordinances-resolutions/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://kirkersvilleohio.net/agendas-meetings/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://kirkersvilleohio.net/agendas-meetings/village-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://kirkersvilleohio.net/agendas-meetings/board-of-public-affairs-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "kirtland-city-lake-oh",
+  "name": "City of Kirtland",
+  "county": "Lake",
+  "population": "6937",
+  "pages": [
+   [
+    "https://kirtlandohio.com/documents/city_council/agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kirtland-hills-village-lake-oh",
+  "name": "Kirtland Hills Village",
+  "county": "Lake",
+  "population": "692",
+  "pages": [
+   [
+    "https://www.kirtlandhills.org/departments/village-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lake-county-lake-oh",
+  "name": "Lake County",
+  "county": "Lake",
+  "population": "232217",
+  "pages": [
+   [
+    "https://www.lakecountyohio.gov/commissioners-office/agendas-minutes-and-resolutions-2025/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lakecountyohio.gov/commissioners-office/agendas-minutes-and-resolutions-2026/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lakecountyohio.gov/commissioners-office/911-review-committee/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.lakecountyohio.gov/commissioners-office/records-commission/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.lakecountyohio.gov/commissioners-office/public-meeting-schedule/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lakeview-village-logan-oh",
+  "name": "Lakeview Village",
+  "county": "Logan",
+  "population": "1184",
+  "pages": [
+   [
+    "https://www.lakeviewohio.org/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lakewood-city-cuyahoga-oh",
+  "name": "City of Lakewood",
+  "county": "Cuyahoga",
+  "population": "50942",
+  "pages": [
+   [
+    "https://www.lakewoodoh.gov/boards-and-commissions/board-of-control/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.lakewoodoh.gov/boards-and-commissions/bbs-abr-srb/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.lakewoodoh.gov/boards-and-commissions/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.lakewoodoh.gov/boards-and-commissions/animal-safety-and-welfare-advisory-board/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "larue-village-marion-oh",
+  "name": "LaRue Village",
+  "county": "Marion",
+  "population": "676",
+  "pages": [
+   [
+    "http://www.laruevillage.com/meeting-minutes/village-council-meeting-minutes-2/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.laruevillage.com/meeting-minutes/board-of-public-affairs-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lawrence-township-tuscarawas-oh",
+  "name": "Lawrence Township",
+  "county": "Tuscarawas",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.lawrencetownship.org/news/minutes/minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lawrencetownship.org/minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lawrencetownship.org/zoning/zoning-minutes/zoning-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lebanon-city-warren-oh",
+  "name": "City of Lebanon",
+  "county": "Warren",
+  "population": "20841",
+  "pages": [
+   [
+    "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lebanonohio.gov/government/boards_commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.lebanonohio.gov/government/boards_commissions/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "leipsic-village-putnam-oh",
+  "name": "Leipsic Village",
+  "county": "Putnam",
+  "population": "2177",
+  "pages": [
+   [
+    "https://www.villageofleipsic.com/council-reports",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.villageofleipsic.com/2025-council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.villageofleipsic.com/2025-council-reports",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.villageofleipsic.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lemon-township-butler-oh",
+  "name": "Lemon Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.lemon-township.org/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "leroy-township-lake-oh",
+  "name": "LeRoy Township",
+  "county": "Lake",
+  "population": "0",
+  "pages": [
+   [
+    "https://leroyohio.com/trustees-fiscal-officer/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://leroyohio.com/departments/zoning-department/zoning-mtg-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lewisburg-village-preble-oh",
+  "name": "Lewisburg Village",
+  "county": "Preble",
+  "population": "1745",
+  "pages": [
+   [
+    "https://www.lewisburg.net/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lexington-village-richland-oh",
+  "name": "Lexington Village",
+  "county": "Richland",
+  "population": "4848",
+  "pages": [
+   [
+    "https://lexingtonohio.us/meetings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "liberty-township-licking-oh",
+  "name": "Liberty Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://libertytwplickingco.com/meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "liberty-township-trumbull-oh",
+  "name": "Liberty Township",
+  "county": "Trumbull",
+  "population": "0",
+  "pages": [
+   [
+    "https://libertytwp.com/2026-meeting-minutes",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://libertytwp.com/2025-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "licking-township-licking-oh",
+  "name": "Licking Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.lickingtwplc.gov/trusteesmeetings.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lickingtwplc.gov/zoning-commission-meetings.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lickingtwplc.gov/zoning-appeals-meetings.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lincoln-heights-village-hamilton-oh",
+  "name": "Lincoln Heights Village",
+  "county": "Hamilton",
+  "population": "3144",
+  "pages": [
+   [
+    "https://www.vlho.org/government/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lisbon-village-columbiana-oh",
+  "name": "Lisbon Village",
+  "county": "Columbiana",
+  "population": "2597",
+  "pages": [
+   [
+    "https://www.lisbonvillage.org/minutes-and-agendas",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.lisbonvillage.org/bpa-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lithopolis-village-fairfield-oh",
+  "name": "Lithopolis Village",
+  "county": "Fairfield",
+  "population": "2134",
+  "pages": [
+   [
+    "https://www.lithopolis.org/the-village/public-records/?_resource_types=meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lockland-village-hamilton-oh",
+  "name": "Lockland Village",
+  "county": "Hamilton",
+  "population": "3514",
+  "pages": [
+   [
+    "https://www.locklandoh.org/government-2/minutes-resolutions-and-ordinances/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "logan-county-logan-oh",
+  "name": "Logan County",
+  "county": "Logan",
+  "population": "46302",
+  "pages": [
+   [
+    "https://www.logancountyohio.gov/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.logancountyohio.gov/agendas.html",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.logancountyohio.gov/board-agenda--minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lowellville-village-mahoning-oh",
+  "name": "Lowellville Village",
+  "county": "Mahoning",
+  "population": "996",
+  "pages": [
+   [
+    "https://villageoflowellvilleoh.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lynchburg-village-highland-oh",
+  "name": "Lynchburg Village",
+  "county": "Highland",
+  "population": "1510",
+  "pages": [
+   [
+    "https://www.lynchburgohio.org/minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lyons-village-fulton-oh",
+  "name": "Lyons Village",
+  "county": "Fulton",
+  "population": "602",
+  "pages": [
+   [
+    "https://www.lyons-ohio.com/council-meetings--minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mad-river-township-champaign-oh",
+  "name": "Mad River Township",
+  "county": "Champaign",
+  "population": "0",
+  "pages": [
+   [
+    "http://madrivertwp.org/meeting-minutes-2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mad-river-township-clark-oh",
+  "name": "Mad River Township",
+  "county": "Clark",
+  "population": "0",
+  "pages": [
+   [
+    "https://madrivertownship.org/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "madeira-city-hamilton-oh",
+  "name": "City of Madeira",
+  "county": "Hamilton",
+  "population": "9487",
+  "pages": [
+   [
+    "http://www.madeiracity.com/government/city_council/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "madison-county-madison-oh",
+  "name": "Madison County",
+  "county": "Madison",
+  "population": "46985",
+  "pages": [
+   [
+    "http://www.co.madison.oh.us/departments/county_officials/county_commissioners/index.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "madison-township-butler-oh",
+  "name": "Madison Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://madisontwpbutleroh.gov/documents/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "madison-township-lake-oh",
+  "name": "Madison Township",
+  "county": "Lake",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.madisontownship.net/elected-officials",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.madisontownship.net/commission-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "madison-village-lake-oh",
+  "name": "Madison Village",
+  "county": "Lake",
+  "population": "3435",
+  "pages": [
+   [
+    "https://madisonvillage.org/agendas-council-packets-1",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://madisonvillage.org/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "magnetic-springs-village-union-oh",
+  "name": "Magnetic Springs Village",
+  "county": "Union",
+  "population": "267",
+  "pages": [
+   [
+    "https://magneticspringsoh.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "magnolia-village-stark-oh",
+  "name": "Magnolia Village",
+  "county": "Stark",
+  "population": "1013",
+  "pages": [
+   [
+    "https://villageofmagnolia.com/meeting-minutes-2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "malta-township-morgan-oh",
+  "name": "Malta Township",
+  "county": "Morgan",
+  "population": "0",
+  "pages": [
+   [
+    "https://maltavillage.com/council_minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "malta-village-morgan-oh",
+  "name": "Malta Village",
+  "county": "Morgan",
+  "population": "559",
+  "pages": [
+   [
+    "https://maltavillage.com/council_minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "malvern-village-carroll-oh",
+  "name": "Malvern Village",
+  "county": "Carroll",
+  "population": "1110",
+  "pages": [
+   [
+    "https://villageofmalvern.net/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mantua-township-portage-oh",
+  "name": "Mantua Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://mantuatownshipohio.gov/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mantua-village-portage-oh",
+  "name": "Mantua Village",
+  "county": "Portage",
+  "population": "1001",
+  "pages": [
+   [
+    "https://mantuavillage.com/mayor-and-council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mantuavillage.com/planning-commission-1",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "margaretta-township-erie-oh",
+  "name": "Margaretta Township",
+  "county": "Erie",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.margarettatwp.org/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "marietta-city-washington-oh",
+  "name": "City of Marietta",
+  "county": "Washington",
+  "population": "13385",
+  "pages": [
+   [
+    "https://www.mariettaohio.gov/government/city_council/agendas_and_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mariettaohio.gov/government/treasurer/treasurer_reports.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "marietta-township-washington-oh",
+  "name": "Marietta Township",
+  "county": "Washington",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.mariettaohio.gov/government/city_council/agendas_and_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mariettaohio.gov/government/treasurer/treasurer_reports.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "marion-county-marion-oh",
+  "name": "Marion County",
+  "county": "Marion",
+  "population": "65115",
+  "pages": [
+   [
+    "https://www.co.marion.oh.us/elected_offices/commissioners_agenda.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "marion-township-marion-oh",
+  "name": "Marion Township",
+  "county": "Marion",
+  "population": "0",
+  "pages": [
+   [
+    "https://mariontwp.org/meetings-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "marshallville-village-wayne-oh",
+  "name": "Marshallville Village",
+  "county": "Wayne",
+  "population": "789",
+  "pages": [
+   [
+    "http://www.villageofmarshallville.org/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.villageofmarshallville.org/council-news",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "massie-township-warren-oh",
+  "name": "Massie Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.massietwp-oh.gov/township-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "massillon-city-stark-oh",
+  "name": "City of Massillon",
+  "county": "Stark",
+  "population": "32146",
+  "pages": [
+   [
+    "https://massillonohio.gov/government/city-council/city-council-meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://massillonohio.gov/government/city-council/city-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://massillonohio.gov/government/mayor-administration/mayors-monthly-reports/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mayfield-village-cuyahoga-oh",
+  "name": "Mayfield Village",
+  "county": "Cuyahoga",
+  "population": "3356",
+  "pages": [
+   [
+    "https://mayfieldvillage.com/2026/12/10/proposed-rezoning-at-520-som-center-road/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mcclure-village-henry-oh",
+  "name": "McClure Village",
+  "county": "Henry",
+  "population": "700",
+  "pages": [
+   [
+    "https://mcclureoh.org/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mechanicsburg-village-champaign-oh",
+  "name": "Mechanicsburg Village",
+  "county": "Champaign",
+  "population": "1681",
+  "pages": [
+   [
+    "https://www.mechanicsburgvillage.com/council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "medina-city-medina-oh",
+  "name": "City of Medina",
+  "county": "Medina",
+  "population": "26094",
+  "pages": [
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2026-council-finance-packets/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-council-finance-packets/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-finance-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2026-finance-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "medina-township-medina-oh",
+  "name": "Medina Township",
+  "county": "Medina",
+  "population": "0",
+  "pages": [
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2026-council-finance-packets/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-council-finance-packets/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-finance-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2025-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://medinaoh.org/city-hall/city-council/clerk-of-council/2026-finance-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mendon-village-mercer-oh",
+  "name": "Mendon Village",
+  "county": "Mercer",
+  "population": "628",
+  "pages": [
+   [
+    "http://www.villageofmendon.com/council.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mentor-on-the-lake-city-lake-oh",
+  "name": "City of Mentor-on-the-Lake",
+  "county": "Lake",
+  "population": "7131",
+  "pages": [
+   [
+    "https://mentoronthelake.gov/government/boards_commissions/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mentoronthelake.gov/government/city_council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "miami-county-miami-oh",
+  "name": "Miami County",
+  "county": "Miami",
+  "population": "112634",
+  "pages": [
+   [
+    "https://www.miamicountyohio.gov/commissioners-public-notice/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.miamicountyohio.gov/public-hearings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "miami-township-greene-oh",
+  "name": "Miami Township",
+  "county": "Greene",
+  "population": "0",
+  "pages": [
+   [
+    "https://miamitownshipgcoh.gov/meeting-minutes-page/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "miamisburg-city-montgomery-oh",
+  "name": "City of Miamisburg",
+  "county": "Montgomery",
+  "population": "19923",
+  "pages": [
+   [
+    "https://cityofmiamisburg.com/documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middleburg-heights-city-cuyahoga-oh",
+  "name": "City of Middleburg Heights",
+  "county": "Cuyahoga",
+  "population": "16004",
+  "pages": [
+   [
+    "https://middleburgheights.com/city-council/regular-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middleburgheights.com/planning-commission-2/planning-commission-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://middleburgheights.com/city-council/regular-council-meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://middleburgheights.com/printable-calendar-month-view/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "middlefield-village-geauga-oh",
+  "name": "Middlefield Village",
+  "county": "Geauga",
+  "population": "2748",
+  "pages": [
+   [
+    "https://www.middlefieldohio.com/government/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "middleton-township-wood-oh",
+  "name": "Middleton Township",
+  "county": "Wood",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.middletontownship.com/minutes-archive-2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.middletontownship.com/meeting_minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "milford-city-clermont-oh",
+  "name": "City of Milford",
+  "county": "Clermont",
+  "population": "6582",
+  "pages": [
+   [
+    "http://www.milfordohio.org/departments/city_council/minutes_and_agendas.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://www.milfordohio.org/departments/planning_and_zoning/schedules_and_deadlines.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://www.milfordohio.org/departments/planning_and_zoning/agendas.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "http://www.milfordohio.org/agenda_details_T11_R1112.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://www.milfordohio.org/agenda_details_T11_R1106.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "milford-township-butler-oh",
+  "name": "Milford Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.milfordtownshipohio.org/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "millbury-village-wood-oh",
+  "name": "Millbury Village",
+  "county": "Wood",
+  "population": "1193",
+  "pages": [
+   [
+    "https://www.villageofmillbury.us/Past-Meeting-Minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "millersburg-village-holmes-oh",
+  "name": "Millersburg Village",
+  "county": "Holmes",
+  "population": "3151",
+  "pages": [
+   [
+    "https://www.millersburgohio.com/meetings-and-public-records/meeting-minutes-and-packets",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mineral-city-village-tuscarawas-oh",
+  "name": "Mineral City Village",
+  "county": "Tuscarawas",
+  "population": "652",
+  "pages": [
+   [
+    "https://www.mineralcityoh.org/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "minerva-village-stark-oh",
+  "name": "Minerva Village",
+  "county": "Stark",
+  "population": "3684",
+  "pages": [
+   [
+    "https://minerva.oh.us/vcm/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "minster-village-auglaize-oh",
+  "name": "Minster Village",
+  "county": "Auglaize",
+  "population": "3046",
+  "pages": [
+   [
+    "https://www.minsteroh.com/2025-public-notices---meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.minsteroh.com/2026-public-notices---meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mogadore-village-summit-oh",
+  "name": "Mogadore Village",
+  "county": "Summit",
+  "population": "3811",
+  "pages": [
+   [
+    "https://mogadorevillage.org/agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mogadorevillage.org/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mogadorevillage.org/2025-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "monclova-township-lucas-oh",
+  "name": "Monclova Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://monclovatwp.org/2025-board-of-trustees/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://monclovatwp.org/board-of-trustees-agenda-2/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://monclovatwp.org/zoning-board-zoning-appeals/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://monclovatwp.org/bot-10-19-2026/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "monroe-township-clermont-oh",
+  "name": "Monroe Township",
+  "county": "Clermont",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.monroetwp-oh.gov/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.monroetwp-oh.gov/bza.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.monroetwp-oh.gov/zoning.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "monroeville-village-huron-oh",
+  "name": "Monroeville Village",
+  "county": "Huron",
+  "population": "1300",
+  "pages": [
+   [
+    "http://www.monroevilleohio.com/agendas-and-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "morrow-village-warren-oh",
+  "name": "Morrow Village",
+  "county": "Warren",
+  "population": "2049",
+  "pages": [
+   [
+    "https://www.morrowoh.com/administration/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mount-orab-village-brown-oh",
+  "name": "Mount Orab Village",
+  "county": "Brown",
+  "population": "4347",
+  "pages": [
+   [
+    "https://www.mtoraboh.us/index.php/council-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "muhlenberg-township-pickaway-oh",
+  "name": "Muhlenberg Township",
+  "county": "Pickaway",
+  "population": "0",
+  "pages": [
+   [
+    "https://muhlenbergtownshipoh.gov/minutes-agendas/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "muskingum-county-muskingum-oh",
+  "name": "Muskingum County",
+  "county": "Muskingum",
+  "population": "87014",
+  "pages": [
+   [
+    "https://www.muskingumcountyoh.gov/Offices/Commissioners/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-albany-city-franklin-oh",
+  "name": "City of New Albany",
+  "county": "Franklin",
+  "population": "10825",
+  "pages": [
+   [
+    "https://newalbanyohio.org/boards-commissions/city-council-business/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://newalbanyohio.org/boards-commissions/cemetery-restoration-advisory-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://newalbanyohio.org/boards-commissions/sustainability-advisory-board/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-bremen-village-auglaize-oh",
+  "name": "New Bremen Village",
+  "county": "Auglaize",
+  "population": "3034",
+  "pages": [
+   [
+    "https://newbremen.com/council-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-carlisle-city-clark-oh",
+  "name": "City of New Carlisle",
+  "county": "Clark",
+  "population": "5559",
+  "pages": [
+   [
+    "https://newcarlisleohio.gov/document-category/general/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-concord-village-muskingum-oh",
+  "name": "New Concord Village",
+  "county": "Muskingum",
+  "population": "2361",
+  "pages": [
+   [
+    "https://newconcord-oh.gov/council-meeting-minutes-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newconcord-oh.gov/council-meeting-minutes-2026/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newconcord-oh.gov/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-holland-village-pickaway-oh",
+  "name": "New Holland Village",
+  "county": "Pickaway",
+  "population": "804",
+  "pages": [
+   [
+    "https://villageofnewholland-oh.gov/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-lebanon-village-montgomery-oh",
+  "name": "New Lebanon Village",
+  "county": "Montgomery",
+  "population": "3796",
+  "pages": [
+   [
+    "https://www.newlebanonoh.gov/government/council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.newlebanonoh.gov/government/resolutions.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.newlebanonoh.gov/agenda_detail_T4_R23.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.newlebanonoh.gov/agenda_detail_T4_R176.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.newlebanonoh.gov/agenda_detail_T4_R169.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-london-township-huron-oh",
+  "name": "New London Township",
+  "county": "Huron",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.newlondonoh.com/village_council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-london-village-huron-oh",
+  "name": "New London Village",
+  "county": "Huron",
+  "population": "2416",
+  "pages": [
+   [
+    "https://www.newlondonoh.com/village_council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-madison-village-darke-oh",
+  "name": "New Madison Village",
+  "county": "Darke",
+  "population": "840",
+  "pages": [
+   [
+    "https://villageofnewmadison.com/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "new-russia-township-lorain-oh",
+  "name": "New Russia Township",
+  "county": "Lorain",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.newrussiatownship-oh.gov/board-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.newrussiatownship-oh.gov/zoning-department/board-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "newton-falls-village-trumbull-oh",
+  "name": "Newton Falls Village",
+  "county": "Trumbull",
+  "population": "4557",
+  "pages": [
+   [
+    "https://ci.newtonfalls.oh.us/mayor-and-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "newtown-village-hamilton-oh",
+  "name": "Newtown Village",
+  "county": "Hamilton",
+  "population": "2702",
+  "pages": [
+   [
+    "https://newtownohio.gov/government-2/mayor-council/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "niles-city-trumbull-oh",
+  "name": "City of Niles",
+  "county": "Trumbull",
+  "population": "18443",
+  "pages": [
+   [
+    "https://thecityofniles.com/councildocs/documents.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-fairfield-village-huron-oh",
+  "name": "North Fairfield Village",
+  "county": "Huron",
+  "population": "465",
+  "pages": [
+   [
+    "https://northfairfieldv.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-lewisburg-village-champaign-oh",
+  "name": "North Lewisburg Village",
+  "county": "Champaign",
+  "population": "1636",
+  "pages": [
+   [
+    "https://www.northlewisburg.com/council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-olmsted-city-cuyahoga-oh",
+  "name": "City of North Olmsted",
+  "county": "Cuyahoga",
+  "population": "32442",
+  "pages": [
+   [
+    "https://www.north-olmsted.com/government/city_council/council_and_committee_meetings/test_for_comt_agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.north-olmsted.com/government/boards_and_commissions/planning_design_commission/agenda.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.north-olmsted.com/government/boards_and_commissions/building___zoning_board_of_appeals/meeting_agendas.php",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-perry-village-lake-oh",
+  "name": "North Perry Village",
+  "county": "Lake",
+  "population": "915",
+  "pages": [
+   [
+    "https://www.northperry.org/government/council/resolutions.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.northperry.org/government/council/council_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-royalton-city-cuyahoga-oh",
+  "name": "City of North Royalton",
+  "county": "Cuyahoga",
+  "population": "31322",
+  "pages": [
+   [
+    "https://northroyalton.gov/government/council_office/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://northroyalton.gov/government/posting_notices/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "oakwood-city-montgomery-oh",
+  "name": "City of Oakwood",
+  "county": "Montgomery",
+  "population": "9572",
+  "pages": [
+   [
+    "https://oakwoodohio.gov/documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "oakwood-village-cuyahoga-oh",
+  "name": "Oakwood Village",
+  "county": "Cuyahoga",
+  "population": "3572",
+  "pages": [
+   [
+    "https://www.oakwoodvillageoh.com/government/agenda/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.oakwoodvillageoh.com/departments/building-department/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.oakwoodvillageoh.com/government/legislation/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "obetz-city-franklin-oh",
+  "name": "City of Obetz",
+  "county": "Franklin",
+  "population": "5489",
+  "pages": [
+   [
+    "https://obetz.gov/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ontario-city-richland-oh",
+  "name": "City of Ontario",
+  "county": "Richland",
+  "population": "6656",
+  "pages": [
+   [
+    "https://ontarioohio.org/city-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://ontarioohio.org/development/planning-commission-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "orange-township-delaware-oh",
+  "name": "Orange Township",
+  "county": "Delaware",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.orangetwp.org/meeting-center/?jsf=jet-engine:meeting-feed&pagenum=3",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.orangetwp.org/meeting-center/?jsf=jet-engine:meeting-feed&pagenum=2",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.orangetwp.org/meeting-center/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.orangetwp.org/zoning/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "orange-village-cuyahoga-oh",
+  "name": "Orange Village",
+  "county": "Cuyahoga",
+  "population": "3421",
+  "pages": [
+   [
+    "https://www.orangevillage.com/council-agenda-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.orangevillage.com/planning-zoning/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.orangevillage.com/council/charter-review-commission-2026/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "oregon-city-lucas-oh",
+  "name": "City of Oregon",
+  "county": "Lucas",
+  "population": "19950",
+  "pages": [
+   [
+    "https://oregonohio.org/government/city-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "orrville-city-wayne-oh",
+  "name": "City of Orrville",
+  "county": "Wayne",
+  "population": "8452",
+  "pages": [
+   [
+    "https://www.orrvilleoh.gov/meetings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ostrander-village-delaware-oh",
+  "name": "Ostrander Village",
+  "county": "Delaware",
+  "population": "1094",
+  "pages": [
+   [
+    "https://ostranderohio.gov/planning-zoning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://ostranderohio.gov/board-of-public-affairs/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ottoville-village-putnam-oh",
+  "name": "Ottoville Village",
+  "county": "Putnam",
+  "population": "966",
+  "pages": [
+   [
+    "https://www.villageofottoville.org/village-government/council-minutes/43-2025",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "owensville-village-clermont-oh",
+  "name": "Owensville Village",
+  "county": "Clermont",
+  "population": "786",
+  "pages": [
+   [
+    "https://www.owensvilleoh.gov/meetings-and-notes/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "painesville-city-lake-oh",
+  "name": "City of Painesville",
+  "county": "Lake",
+  "population": "20312",
+  "pages": [
+   [
+    "https://www.painesville.com/index.asp?SEC=A17B4498-CDB0-47A4-A566-BF7C08077DB8",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.painesville.com/index.asp?SEC=C0E33545-8971-48DE-AD22-48633D56599F&DE=32BA4634-3A14-4E84-8528-B159B81AD50D&Type=B_BASIC",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "painesville-township-lake-oh",
+  "name": "Painesville Township",
+  "county": "Lake",
+  "population": "0",
+  "pages": [
+   [
+    "https://painesvilletwp.com/trustee-meeting-minutes-pdf/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://painesvilletwp.com/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://painesvilletwp.com/board-of-zoning-appeals-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://painesvilletwp.com/zoning-commission-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "pandora-village-putnam-oh",
+  "name": "Pandora Village",
+  "county": "Putnam",
+  "population": "1204",
+  "pages": [
+   [
+    "https://www.villageofpandora.com/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.villageofpandora.com/2026-council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "paris-township-portage-oh",
+  "name": "Paris Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://paris-township.com/WP2019/trustee-meetings/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://paris-township.com/WP2019/zoning-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "paris-township-stark-oh",
+  "name": "Paris Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "http://paristwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "parma-heights-city-cuyahoga-oh",
+  "name": "City of Parma Heights",
+  "county": "Cuyahoga",
+  "population": "20863",
+  "pages": [
+   [
+    "https://parmaheightsoh.gov/council-meetings/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://parmaheightsoh.gov/city-council-committee-assignments",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pemberville-village-wood-oh",
+  "name": "Pemberville Village",
+  "county": "Wood",
+  "population": "1326",
+  "pages": [
+   [
+    "https://www.pemberville.org/board-of-public-affairs/bpa-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.pemberville.org/village-services-and-government/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.pemberville.org/village-services-and-government/2026-committee-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "peninsula-village-summit-oh",
+  "name": "Peninsula Village",
+  "county": "Summit",
+  "population": "536",
+  "pages": [
+   [
+    "https://villageofpeninsula.gov/council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://villageofpeninsula.gov/council/2025-archives",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://villageofpeninsula.gov/planning-commission/2025-archives/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://villageofpeninsula.gov/planning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://villageofpeninsula.gov/zoning/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perkins-township-erie-oh",
+  "name": "Perkins Township",
+  "county": "Erie",
+  "population": "0",
+  "pages": [
+   [
+    "https://perkinstownship.com/about-administration/meetings-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://perkinstownship.com/zoning/board-of-zoning-appeals-2-2/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://perkinstownship.com/zoning/board-of-zoning-appeals-2/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perry-county-perry-oh",
+  "name": "Perry County",
+  "county": "Perry",
+  "population": "35918",
+  "pages": [
+   [
+    "https://perrycountyohio.gov/organizer/perry-county-commissioners/?eventDisplay=past",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perry-township-allen-oh",
+  "name": "Perry Township",
+  "county": "Allen",
+  "population": "0",
+  "pages": [
+   [
+    "https://perryallenohio.com/administration-trustees/meeting-archives/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perry-township-licking-oh",
+  "name": "Perry Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.perry-township.com/index.php/information/minutes/14-2025-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.perry-township.com/index.php/information/minutes/15-2026-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "perry-township-montgomery-oh",
+  "name": "Perry Township",
+  "county": "Montgomery",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.perrytownship-mcoh.org/copy-of-2025-regular-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrytownship-mcoh.org/empty-page",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrytownship-mcoh.org/2026-regular-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrytownship-mcoh.org/2026-special-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrytownship-mcoh.org/2025-zoning-commission",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perry-township-stark-oh",
+  "name": "Perry Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.perrytwp.com/government/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.perrytwp.com/government/public_notices.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrytwp.com/departments/zoning/board_of_zoning_appeals.php",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perry-village-lake-oh",
+  "name": "Perry Village",
+  "county": "Lake",
+  "population": "1602",
+  "pages": [
+   [
+    "https://perryvillageohio.com/council-meeting-agenda/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://perryvillageohio.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://perryvillageohio.com/zoning-2026/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://perryvillageohio.com/zoning-2025/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "perrysburg-township-wood-oh",
+  "name": "Perrysburg Township",
+  "county": "Wood",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.perrysburgtownship.us/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrysburgtownship.us/resources/meeting-minutes/board-of-trustees/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.perrysburgtownship.us/resources/meeting-agendas/board-of-zoning-appeals/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrysburgtownship.us/resources/meeting-agendas/zoning-commission/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.perrysburgtownship.us/resources/meeting-minutes/board-of-zoning-appeals/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "peru-township-morrow-oh",
+  "name": "Peru Township",
+  "county": "Morrow",
+  "population": "0",
+  "pages": [
+   [
+    "https://perutownshipohio.org/zoning/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://perutownshipohio.org/zoning/page/2/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://perutownshipohio.org/zoning/page/3/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pickaway-county-pickaway-oh",
+  "name": "Pickaway County",
+  "county": "Pickaway",
+  "population": "62978",
+  "pages": [
+   [
+    "https://pickawaycountyohio.gov/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "pickerington-city-fairfield-oh",
+  "name": "City of Pickerington",
+  "county": "Fairfield",
+  "population": "23094",
+  "pages": [
+   [
+    "https://www.ci.pickerington.oh.us/government/city-council/legislation/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.ci.pickerington.oh.us/government/city-council/meeting-minutes-agendas-legal-notices-new/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "plain-city-village-madison-oh",
+  "name": "Plain City Village",
+  "county": "Madison",
+  "population": "4065",
+  "pages": [
+   [
+    "https://www.plaincityohio.gov/government/boards_committees/board_agendas_minutes/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plaincityohio.gov/government/administration.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.plaincityohio.gov/government/council_mayor/council_agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plaincityohio.gov/government/legislation.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "plain-township-franklin-oh",
+  "name": "Plain Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://plaintownship.org/agendas-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://plaintownship.org/township-govt/minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://plaintownship.org/zoning-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://plaintownship.org/zoning/agendas-and-hearings/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "plain-township-stark-oh",
+  "name": "Plain Township",
+  "county": "Stark",
+  "population": "0",
+  "pages": [
+   [
+    "https://plaintownshipstarkoh.gov/government/board_of_trustees/minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "pleasant-hill-village-miami-oh",
+  "name": "Pleasant Hill Village",
+  "county": "Miami",
+  "population": "1241",
+  "pages": [
+   [
+    "https://www.pleasanthillohio.com/government/all-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "pleasant-township-van-wert-oh",
+  "name": "Pleasant Township",
+  "county": "Van Wert",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.pleasanttownshipvw.com/other-documents/3-2025",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pleasantville-village-fairfield-oh",
+  "name": "Pleasantville Village",
+  "county": "Fairfield",
+  "population": "934",
+  "pages": [
+   [
+    "https://www.villageofpleasantville.com/Village-Meeting-Minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "plymouth-township-richland-oh",
+  "name": "Plymouth Township",
+  "county": "Richland",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.plymouthoh.org/index.asp?SEC=34CC01BD-A5AF-4C47-970F-BF74D88F3286&DE=62945613-2E2B-44B0-9D4C-0CA203419811",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plymouthoh.org/index.asp?SEC=34CC01BD-A5AF-4C47-970F-BF74D88F3286&DE=B1CAA620-3840-43B2-B898-F59EC32FECED",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "plymouth-village-richland-oh",
+  "name": "Plymouth Village",
+  "county": "Richland",
+  "population": "1707",
+  "pages": [
+   [
+    "https://www.plymouthoh.org/index.asp?SEC=34CC01BD-A5AF-4C47-970F-BF74D88F3286&DE=62945613-2E2B-44B0-9D4C-0CA203419811",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.plymouthoh.org/index.asp?SEC=34CC01BD-A5AF-4C47-970F-BF74D88F3286&DE=B1CAA620-3840-43B2-B898-F59EC32FECED",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "poland-township-mahoning-oh",
+  "name": "Poland Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "https://polandtownship.gov/government/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://polandtownship.gov/government/meeting-agendas/category/2025-agendas",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "poland-village-mahoning-oh",
+  "name": "Poland Village",
+  "county": "Mahoning",
+  "population": "2463",
+  "pages": [
+   [
+    "https://polandvillage.org/home/council/2025-documents",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://polandvillage.org/home/council/2026-documents",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "polk-township-crawford-oh",
+  "name": "Polk Township",
+  "county": "Crawford",
+  "population": "0",
+  "pages": [
+   [
+    "https://polktwp.net/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "port-clinton-city-ottawa-oh",
+  "name": "City of Port Clinton",
+  "county": "Ottawa",
+  "population": "6025",
+  "pages": [
+   [
+    "http://www.portclinton.com/document_center/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "port-washington-village-tuscarawas-oh",
+  "name": "Port Washington Village",
+  "county": "Tuscarawas",
+  "population": "548",
+  "pages": [
+   [
+    "https://www.portwashingtonohio.org/copy-of-minutes-ordinances",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "portage-township-wood-oh",
+  "name": "Portage Township",
+  "county": "Wood",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.voportage.org/local-government",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "portage-village-wood-oh",
+  "name": "Portage Village",
+  "county": "Wood",
+  "population": "398",
+  "pages": [
+   [
+    "https://www.voportage.org/local-government",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "put-in-bay-township-ottawa-oh",
+  "name": "Put-in-Bay Township",
+  "county": "Ottawa",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.pibtownship.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "put-in-bay-village-ottawa-oh",
+  "name": "Put-in-Bay Village",
+  "county": "Ottawa",
+  "population": "154",
+  "pages": [
+   [
+    "https://www.villageofpib.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "putnam-county-putnam-oh",
+  "name": "Putnam County",
+  "county": "Putnam",
+  "population": "34380",
+  "pages": [
+   [
+    "https://putnamcountyohio.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ravenna-city-portage-oh",
+  "name": "City of Ravenna",
+  "county": "Portage",
+  "population": "11323",
+  "pages": [
+   [
+    "https://www.ravennaoh.gov/departments/city-council/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.ravennaoh.gov/departments/building/zoning/board-of-zoning-appeals-bza/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.ravennaoh.gov/departments/building/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "reading-city-hamilton-oh",
+  "name": "City of Reading",
+  "county": "Hamilton",
+  "population": "10600",
+  "pages": [
+   [
+    "http://www.readingohio.org/council-minutes.aspx",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "reily-township-butler-oh",
+  "name": "Reily Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.reilytownship.org/2025-meeting-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.reilytownship.org/2026-meeting-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "richfield-township-lucas-oh",
+  "name": "Richfield Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://richfieldtwp.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://richfieldtwp.com/zoning/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "richfield-township-summit-oh",
+  "name": "Richfield Township",
+  "county": "Summit",
+  "population": "0",
+  "pages": [
+   [
+    "https://richfield-twp.org/government/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://richfield-twp.org/government/boards_and_commissions/zoning_commission.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://richfield-twp.org/government/boards_and_commissions/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://richfield-twp.org/departments/zoning_department/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "riley-township-sandusky-oh",
+  "name": "Riley Township",
+  "county": "Sandusky",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.rileytownship.org/resource-center/meetings/2025-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.rileytownship.org/resource-center/meetings/2026-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "risingsun-village-wood-oh",
+  "name": "Risingsun Village",
+  "county": "Wood",
+  "population": "541",
+  "pages": [
+   [
+    "https://villageofrisingsun.org/administration/council/council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "riverside-city-montgomery-oh",
+  "name": "City of Riverside",
+  "county": "Montgomery",
+  "population": "24474",
+  "pages": [
+   [
+    "https://www.riversideoh.gov/government/city_council/council_documents.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.riversideoh.gov/government/departments/community_development/planning_zoning_boards/planning_commission.php",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.riversideoh.gov/government/departments/community_development/planning_zoning_boards/board_of_zoning_appeals.php",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "rocky-river-city-cuyahoga-oh",
+  "name": "City of Rocky River",
+  "county": "Cuyahoga",
+  "population": "21755",
+  "pages": [
+   [
+    "https://www.rockyriverohio.gov/rec-meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "rossford-city-wood-oh",
+  "name": "City of Rossford",
+  "county": "Wood",
+  "population": "6299",
+  "pages": [
+   [
+    "https://www.rossfordohio.com/government/city_council/city_council_meetings.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.rossfordohio.com/government/standing_committees/publicsafety___health.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.rossfordohio.com/departments/zoning/commissions_boards/../commissions___boards/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.rossfordohio.com/government/standing_committees/public_works.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.rossfordohio.com/government/standing_committees/zoning_regulations_technology.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "rush-creek-township-fairfield-oh",
+  "name": "Rush Creek Township",
+  "county": "Fairfield",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.rushcreektwp.org/Board-Agenda-Minutes-Rushcreek-TWP.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.rushcreektwp.org/Zoning-Department-Rushcreek-TWP.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "russell-township-geauga-oh",
+  "name": "Russell Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://russelltownship.us/departments/administration/meeting-minutes-2022",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://russelltownship.us/departments/zoning/board-of-zoning-appeals",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://russelltownship.us/departments/zoning/zoning-commission",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "russells-point-village-logan-oh",
+  "name": "Russells Point Village",
+  "county": "Logan",
+  "population": "1320",
+  "pages": [
+   [
+    "https://www.russellspoint-oh.gov/council-minutes-agendas",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "russia-village-shelby-oh",
+  "name": "Russia Village",
+  "county": "Shelby",
+  "population": "712",
+  "pages": [
+   [
+    "https://russiaoh.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sagamore-hills-township-summit-oh",
+  "name": "Sagamore Hills Township",
+  "county": "Summit",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.mysagamorehills.com/township_officials/trustee_meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mysagamorehills.com/departments/zoning_department/zoning_commission/zoning_commission_meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mysagamorehills.com/departments/zoning_department/board_of_zoning_appeal/board_of_zoning_appeal_meeting_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mysagamorehills.com/departments/zoning_department/zoning_resolution.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "salem-city-columbiana-oh",
+  "name": "City of Salem",
+  "county": "Columbiana",
+  "population": "11915",
+  "pages": [
+   [
+    "https://cityofsalemohio.org/legislative/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "salem-township-columbiana-oh",
+  "name": "Salem Township",
+  "county": "Columbiana",
+  "population": "0",
+  "pages": [
+   [
+    "https://cityofsalemohio.org/legislative/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "salem-township-warren-oh",
+  "name": "Salem Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.salemtownship-warrencounty.com/meeting-minutes/2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.salemtownship-warrencounty.com/meeting-minutes/2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sandusky-city-erie-oh",
+  "name": "City of Sandusky",
+  "county": "Erie",
+  "population": "25095",
+  "pages": [
+   [
+    "https://cityofsandusky.com/city_commission/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://cityofsandusky.com/government/city_publications.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/bayfront_corridor.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "sandusky-county-sandusky-oh",
+  "name": "Sandusky County",
+  "county": "Sandusky",
+  "population": "58655",
+  "pages": [
+   [
+    "https://sanduskycountyoh.gov/index.php?page=2026-minutes",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://sanduskycountyoh.gov/index.php?page=2025-minutes",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://sanduskycountyoh.gov/index.php?page=board-of-elections",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://sanduskycountyoh.gov/index.php?page=commissioner-s-office",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "sandusky-township-sandusky-oh",
+  "name": "Sandusky Township",
+  "county": "Sandusky",
+  "population": "0",
+  "pages": [
+   [
+    "https://cityofsandusky.com/city_commission/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://cityofsandusky.com/government/city_publications.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/board_of_zoning_appeals.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://cityofsandusky.com/government/boards___commissions/bayfront_corridor.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "saybrook-township-ashtabula-oh",
+  "name": "Saybrook Township",
+  "county": "Ashtabula",
+  "population": "0",
+  "pages": [
+   [
+    "https://saybrooktownshipoh.gov/zoning-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "seneca-county-seneca-oh",
+  "name": "Seneca County",
+  "county": "Seneca",
+  "population": "54522",
+  "pages": [
+   [
+    "https://senecacountyohio.gov/pastmeetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "seville-village-medina-oh",
+  "name": "Seville Village",
+  "county": "Medina",
+  "population": "2335",
+  "pages": [
+   [
+    "https://villageofseville.org/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shawnee-hills-village-delaware-oh",
+  "name": "Shawnee Hills Village",
+  "county": "Delaware",
+  "population": "835",
+  "pages": [
+   [
+    "http://www.shawneehillsoh.org/government/city_council/meeting_minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shawnee-township-allen-oh",
+  "name": "Shawnee Township",
+  "county": "Allen",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.shawneetownshipohio.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sheffield-lake-city-lorain-oh",
+  "name": "City of Sheffield Lake",
+  "county": "Lorain",
+  "population": "8957",
+  "pages": [
+   [
+    "https://www.sheffieldlake.net/2025-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.sheffieldlake.net/2026-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.sheffieldlake.net/2026-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.sheffieldlake.net/2025-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "shelby-city-richland-oh",
+  "name": "City of Shelby",
+  "county": "Richland",
+  "population": "9282",
+  "pages": [
+   [
+    "https://shelbycity.oh.gov/city-council/council-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "sherrodsville-village-carroll-oh",
+  "name": "Sherrodsville Village",
+  "county": "Carroll",
+  "population": "222",
+  "pages": [
+   [
+    "https://sherrodsville.municipalimpact.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "sherwood-village-defiance-oh",
+  "name": "Sherwood Village",
+  "county": "Defiance",
+  "population": "802",
+  "pages": [
+   [
+    "https://sherwoodohio.gov/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "silver-lake-village-summit-oh",
+  "name": "Silver Lake Village",
+  "county": "Summit",
+  "population": "2516",
+  "pages": [
+   [
+    "https://villageofsilverlake.com/government/public-officials/planning-and-zoning-department/planning-and-zoning-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofsilverlake.com/government/council/council-meetings-and-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://villageofsilverlake.com/government/council/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofsilverlake.com/government/public-officials/board-of-zoning-appeals/bza-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofsilverlake.com/government/public-officials/watershed-commission/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "silverton-village-hamilton-oh",
+  "name": "Silverton Village",
+  "county": "Hamilton",
+  "population": "4908",
+  "pages": [
+   [
+    "https://silvertonohio.us/documents/meeting_agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://silvertonohio.us/documents/Meeting%20Minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://silvertonohio.us/documents/Legislation/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "smith-township-mahoning-oh",
+  "name": "Smith Township",
+  "county": "Mahoning",
+  "population": "0",
+  "pages": [
+   [
+    "https://smithtownship.net/meeting-minutes-1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-bloomfield-village-pickaway-oh",
+  "name": "South Bloomfield Village",
+  "county": "Pickaway",
+  "population": "2143",
+  "pages": [
+   [
+    "https://www.southbloomfieldoh.com/government/village_council/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southbloomfieldoh.com/government/boards___committees/planning_commission_/index.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-charleston-village-clark-oh",
+  "name": "South Charleston Village",
+  "county": "Clark",
+  "population": "1706",
+  "pages": [
+   [
+    "https://villageofsouthcharleston.org/commission",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-lebanon-city-warren-oh",
+  "name": "City of South Lebanon",
+  "county": "Warren",
+  "population": "6384",
+  "pages": [
+   [
+    "https://southlebanonohio.org/village-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://southlebanonohio.org/documents/legislation/2025_resolutions/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://southlebanonohio.org/documents/legislation/2026_resolutions/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://southlebanonohio.org/charter-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-point-village-lawrence-oh",
+  "name": "South Point Village",
+  "county": "Lawrence",
+  "population": "3836",
+  "pages": [
+   [
+    "https://villageofsouthpoint.com/city-council-meeting-minutes-archive/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-russell-village-geauga-oh",
+  "name": "South Russell Village",
+  "county": "Geauga",
+  "population": "3972",
+  "pages": [
+   [
+    "https://southrussell.com/government/boards-committees/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://southrussell.com/government/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-zanesville-village-muskingum-oh",
+  "name": "South Zanesville Village",
+  "county": "Muskingum",
+  "population": "1894",
+  "pages": [
+   [
+    "https://www.villageofsouthzanesville.com/council-meetings-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "spencer-township-lucas-oh",
+  "name": "Spencer Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://spencertownship.org/meeting-info/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "springdale-city-hamilton-oh",
+  "name": "City of Springdale",
+  "county": "Hamilton",
+  "population": "11007",
+  "pages": [
+   [
+    "https://springdaleohio.gov/government/agendas_and_minutes/city_council.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://springdaleohio.gov/government/city_council/legislative_summary_reports.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://springdaleohio.gov/government/agendas_and_minutes/board_of_health.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://springdaleohio.gov/government/agendas_and_minutes/planning_commission.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://springdaleohio.gov/government/agendas_and_minutes/board_of_zoning_appeals.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "springfield-township-lucas-oh",
+  "name": "Springfield Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://springfieldtownship.net/meeting-documents/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "st-albans-township-licking-oh",
+  "name": "St. Albans Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.stalbanstwp.org/zoning/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.stalbanstwp.org/elected/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "st-clair-township-butler-oh",
+  "name": "St. Clair Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.stclairtownshipohio.org/general-5-1",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "st-paris-village-champaign-oh",
+  "name": "St. Paris Village",
+  "county": "Champaign",
+  "population": "1882",
+  "pages": [
+   [
+    "https://www.stparisohio.org/archived-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.stparisohio.org/village-government",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "stark-county-stark-oh",
+  "name": "Stark County",
+  "county": "Stark",
+  "population": "373771",
+  "pages": [
+   [
+    "https://www.starkcountyohio.gov/government/agendas_minutes/commissioners.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.starkcountyohio.gov/government/offices/stark_county_health_department/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "sterling-township-brown-oh",
+  "name": "Sterling Township",
+  "county": "Brown",
+  "population": "0",
+  "pages": [
+   [
+    "https://sterlingtownship.us/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "strasburg-village-tuscarawas-oh",
+  "name": "Strasburg Village",
+  "county": "Tuscarawas",
+  "population": "2735",
+  "pages": [
+   [
+    "https://www.villageofstrasburg.org/village_council_/village_council/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "streetsboro-city-portage-oh",
+  "name": "City of Streetsboro",
+  "county": "Portage",
+  "population": "17260",
+  "pages": [
+   [
+    "https://www.cityofstreetsboro.com/documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "struthers-city-mahoning-oh",
+  "name": "City of Struthers",
+  "county": "Mahoning",
+  "population": "10063",
+  "pages": [
+   [
+    "https://www.cityofstruthers.com/city_council.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "swan-creek-township-fulton-oh",
+  "name": "Swan Creek Township",
+  "county": "Fulton",
+  "population": "0",
+  "pages": [
+   [
+    "https://swancreektwp.org/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "swanton-township-lucas-oh",
+  "name": "Swanton Township",
+  "county": "Lucas",
+  "population": "0",
+  "pages": [
+   [
+    "https://swantontownshipoh.gov/meetings/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://swantontownshipoh.gov/minutes-archive",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tate-township-clermont-oh",
+  "name": "Tate Township",
+  "county": "Clermont",
+  "population": "0",
+  "pages": [
+   [
+    "https://tatetownship.org/trustees-and-clerk/meeting-minutes/2026-trustee-meeting-agendas-minutes-videos/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tatetownship.org/trustees-and-clerk/meeting-minutes/2025-trustee-meeting-minutes-videos/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tatetownship.org/planning-and-zoning/zoning-update/joint-working-group-on-zoning-meeting-details/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "terrace-park-village-hamilton-oh",
+  "name": "Terrace Park Village",
+  "county": "Hamilton",
+  "population": "2355",
+  "pages": [
+   [
+    "https://www.terracepark.org/council-minutes-archive",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "thorn-township-perry-oh",
+  "name": "Thorn Township",
+  "county": "Perry",
+  "population": "0",
+  "pages": [
+   [
+    "https://thorntownship.com/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://thorntownship.com/zoning.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "thornville-village-perry-oh",
+  "name": "Thornville Village",
+  "county": "Perry",
+  "population": "1087",
+  "pages": [
+   [
+    "https://thornville.gov/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://thornville.gov/committee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://thornville.gov/council-minutes-prior-to-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tiffin-city-seneca-oh",
+  "name": "City of Tiffin",
+  "county": "Seneca",
+  "population": "17953",
+  "pages": [
+   [
+    "https://www.tiffinohio.gov/departments/city-council/meeting-agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.tiffinohio.gov/departments/city-council/past-meetings",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "troy-city-miami-oh",
+  "name": "City of Troy",
+  "county": "Miami",
+  "population": "26305",
+  "pages": [
+   [
+    "https://www.troyohio.gov/government/city_council_agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.troyohio.gov/government/city_council_committees_agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.troyohio.gov/government/planning_commission.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.troyohio.gov/government/human_relations_commission.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "troy-township-geauga-oh",
+  "name": "Troy Township",
+  "county": "Geauga",
+  "population": "0",
+  "pages": [
+   [
+    "https://troytwpgeaugaoh.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "troy-township-wood-oh",
+  "name": "Troy Township",
+  "county": "Wood",
+  "population": "0",
+  "pages": [
+   [
+    "https://troytwpwoodoh.gov/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "trumbull-county-trumbull-oh",
+  "name": "Trumbull County",
+  "county": "Trumbull",
+  "population": "198972",
+  "pages": [
+   [
+    "https://www.co.trumbull.oh.us/planning/pc_landuseplan.html",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tuscarawas-county-tuscarawas-oh",
+  "name": "Tuscarawas County",
+  "county": "Tuscarawas",
+  "population": "92373",
+  "pages": [
+   [
+    "https://www.co.tuscarawas.oh.us/government/commissioners/agenda_minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tuscarawas-village-tuscarawas-oh",
+  "name": "Tuscarawas Village",
+  "county": "Tuscarawas",
+  "population": "1035",
+  "pages": [
+   [
+    "https://www.tuscvg.org/village-council-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "twin-township-ross-oh",
+  "name": "Twin Township",
+  "county": "Ross",
+  "population": "0",
+  "pages": [
+   [
+    "http://www.twintownship.org/agenda/index.htm",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "upper-sandusky-city-wyandot-oh",
+  "name": "City of Upper Sandusky",
+  "county": "Wyandot",
+  "population": "6698",
+  "pages": [
+   [
+    "https://www.uppersanduskyoh.com/government/city_council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "urbana-city-champaign-oh",
+  "name": "City of Urbana",
+  "county": "Champaign",
+  "population": "11115",
+  "pages": [
+   [
+    "https://www.urbanaohio.com/city-council-agenda-packet.html",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.urbanaohio.com/city-council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.urbanaohio.com/boards--commissions-agenda-packets.html",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.urbanaohio.com/building--zoning-board-of-appeals.html",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.urbanaohio.com/zoning.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "urbana-township-champaign-oh",
+  "name": "Urbana Township",
+  "county": "Champaign",
+  "population": "0",
+  "pages": [
+   [
+    "https://urbanatownship.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "valley-view-village-cuyahoga-oh",
+  "name": "Valley View Village",
+  "county": "Cuyahoga",
+  "population": "1897",
+  "pages": [
+   [
+    "https://www.valleyview.net/government/agendas___minutes/council_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.valleyview.net/government/agendas___minutes/planning_commission_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "van-wert-city-van-wert-oh",
+  "name": "City of Van Wert",
+  "county": "Van Wert",
+  "population": "11092",
+  "pages": [
+   [
+    "https://vanwert.org/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "van-wert-county-van-wert-oh",
+  "name": "Van Wert County",
+  "county": "Van Wert",
+  "population": "29013",
+  "pages": [
+   [
+    "https://www.vanwertcountyohio.gov/government/county_commissioners/index.php",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "vanlue-village-hancock-oh",
+  "name": "Vanlue Village",
+  "county": "Hancock",
+  "population": "341",
+  "pages": [
+   [
+    "https://villageofvanlue.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "vermilion-township-erie-oh",
+  "name": "Vermilion Township",
+  "county": "Erie",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.vermiliontownship.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "versailles-village-darke-oh",
+  "name": "Versailles Village",
+  "county": "Darke",
+  "population": "2692",
+  "pages": [
+   [
+    "https://www.versaillesoh.com/agendas---minutes3f30698c",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "vienna-township-trumbull-oh",
+  "name": "Vienna Township",
+  "county": "Trumbull",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.viennatownship.com/township-information/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "vinton-county-vinton-oh",
+  "name": "Vinton County",
+  "county": "Vinton",
+  "population": "12645",
+  "pages": [
+   [
+    "https://vintoncounty.com/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "waite-hill-village-lake-oh",
+  "name": "Waite Hill Village",
+  "county": "Lake",
+  "population": "543",
+  "pages": [
+   [
+    "http://www.waitehilloh.gov/council.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.waitehilloh.gov/news.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "walton-hills-village-cuyahoga-oh",
+  "name": "Walton Hills Village",
+  "county": "Cuyahoga",
+  "population": "2033",
+  "pages": [
+   [
+    "http://www.waltonhillsohio.gov/government/village_council.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "warren-city-trumbull-oh",
+  "name": "City of Warren",
+  "county": "Trumbull",
+  "population": "39201",
+  "pages": [
+   [
+    "https://warren.org/government/city_council/meeting_minutes___legislation.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "warren-county-warren-oh",
+  "name": "Warren County",
+  "county": "Warren",
+  "population": "257181",
+  "pages": [
+   [
+    "https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://vote.warrencountyohio.gov/GenInfo/Minutes/Index",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.warrencountyohio.gov/BldgInsp/ZonInfo/BZA/Index",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.warrencountyohio.gov/BldgInsp/ZonInfo/RZC/Index",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-franklin-oh",
+  "name": "Washington Township",
+  "county": "Franklin",
+  "population": "0",
+  "pages": [
+   [
+    "https://wtwpdublinoh.gov/government/meetings-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wtwpdublinoh.gov/zoning/zoning-commission-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-licking-oh",
+  "name": "Washington Township",
+  "county": "Licking",
+  "population": "0",
+  "pages": [
+   [
+    "https://washingtontwplicking.com/meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-pickaway-oh",
+  "name": "Washington Township",
+  "county": "Pickaway",
+  "population": "0",
+  "pages": [
+   [
+    "https://washingtontownship.net/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-richland-oh",
+  "name": "Washington Township",
+  "county": "Richland",
+  "population": "0",
+  "pages": [
+   [
+    "https://washingtontwp.us/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-warren-oh",
+  "name": "Washington Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://washington-township.org/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "waterville-city-lucas-oh",
+  "name": "City of Waterville",
+  "county": "Lucas",
+  "population": "6003",
+  "pages": [
+   [
+    "https://waterville.org/meetings-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://waterville.org/2025-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wayne-county-wayne-oh",
+  "name": "Wayne County",
+  "county": "Wayne",
+  "population": "116758",
+  "pages": [
+   [
+    "https://www.wayneohio.org/agendas-and-resolutions/?eeFolder=2026-Resolutions&eeListID=3&ee=1",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.wayneohio.org/agendas-and-resolutions/?eeFolder=2025-Resolutions&eeListID=3&ee=1",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.wayneohio.org/wayne-county-planning-department-agendas-and-minutes/?eeFolder=Planning-Commission/2026-Planning-Commission-Agendas-and-Meetings&eeFront=1&eeListID=2&ee=1",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.wayneohio.org/correctionsboard/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.wayneohio.org/tag/agenda/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wayne-lakes-village-darke-oh",
+  "name": "Wayne Lakes Village",
+  "county": "Darke",
+  "population": "693",
+  "pages": [
+   [
+    "https://villageofwaynelakes.dreamhosters.com/2025-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofwaynelakes.dreamhosters.com/2026-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://villageofwaynelakes.dreamhosters.com/tree-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wayne-township-butler-oh",
+  "name": "Wayne Township",
+  "county": "Butler",
+  "population": "0",
+  "pages": [
+   [
+    "https://waynetownship.net/meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wayne-township-clermont-oh",
+  "name": "Wayne Township",
+  "county": "Clermont",
+  "population": "0",
+  "pages": [
+   [
+    "https://wayne-township.org/2025-meeting-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://wayne-township.org/zoning-commission-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wayne-township.org/board-of-trustees-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wayne-township-warren-oh",
+  "name": "Wayne Township",
+  "county": "Warren",
+  "population": "0",
+  "pages": [
+   [
+    "https://waynetwpwarrencooh.gov/board-of-trustees/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://waynetwpwarrencooh.gov/board-of-zoning-appeals/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://waynetwpwarrencooh.gov/zoning-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wayne-township-wayne-oh",
+  "name": "Wayne Township",
+  "county": "Wayne",
+  "population": "0",
+  "pages": [
+   [
+    "https://wayneohio.us/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wayneohio.us/park-board-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wayne-village-wood-oh",
+  "name": "Wayne Village",
+  "county": "Wood",
+  "population": "841",
+  "pages": [
+   [
+    "https://wayneohio.us/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wayneohio.us/park-board-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "waynesfield-village-auglaize-oh",
+  "name": "Waynesfield Village",
+  "county": "Auglaize",
+  "population": "749",
+  "pages": [
+   [
+    "https://waynesfieldohio.com/government/mayorcouncil/council-minutes/2026-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://waynesfieldohio.com/government/mayorcouncil/council-minutes/2025-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "waynesville-village-warren-oh",
+  "name": "Waynesville Village",
+  "county": "Warren",
+  "population": "2669",
+  "pages": [
+   [
+    "https://www.villageofwaynesville.org/meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "weathersfield-township-trumbull-oh",
+  "name": "Weathersfield Township",
+  "county": "Trumbull",
+  "population": "0",
+  "pages": [
+   [
+    "https://weathersfieldtwp.org/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wells-township-jefferson-oh",
+  "name": "Wells Township",
+  "county": "Jefferson",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.wellstownshipohio.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wellston-city-jackson-oh",
+  "name": "City of Wellston",
+  "county": "Jackson",
+  "population": "5412",
+  "pages": [
+   [
+    "https://cityofwellston.org/city-council/2026-2/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://cityofwellston.org/city-council/2025-2/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "west-lafayette-village-coshocton-oh",
+  "name": "West Lafayette Village",
+  "county": "Coshocton",
+  "population": "2417",
+  "pages": [
+   [
+    "https://www.westlafayettevillage.com/agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westlafayettevillage.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-liberty-village-logan-oh",
+  "name": "West Liberty Village",
+  "county": "Logan",
+  "population": "1770",
+  "pages": [
+   [
+    "https://www.mywestliberty.com/village-council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-milton-village-miami-oh",
+  "name": "West Milton Village",
+  "county": "Miami",
+  "population": "4697",
+  "pages": [
+   [
+    "https://www.westmiltonohio.gov/meetings/village-council-workshop-november-24-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westmiltonohio.gov/meetings/village-council-regular-meeting-november-10-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westmiltonohio.gov/meetings/village-council-workshop-october-27-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westmiltonohio.gov/meetings/village-council-regular-meeting-october-13-2026/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westmiltonohio.gov/meetings/village-council-workshop-september-22-2026/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "whitehouse-village-lucas-oh",
+  "name": "Whitehouse Village",
+  "county": "Lucas",
+  "population": "4990",
+  "pages": [
+   [
+    "https://whitehouseoh.gov/government/2026-minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "willard-city-huron-oh",
+  "name": "City of Willard",
+  "county": "Huron",
+  "population": "6197",
+  "pages": [
+   [
+    "https://www.willardohio.gov/legislation.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "williamsburg-township-clermont-oh",
+  "name": "Williamsburg Township",
+  "county": "Clermont",
+  "population": "0",
+  "pages": [
+   [
+    "https://williamsburgtownship.org/2026-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://williamsburgtownship.org/2025-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "williamsburg-village-clermont-oh",
+  "name": "Williamsburg Village",
+  "county": "Clermont",
+  "population": "2570",
+  "pages": [
+   [
+    "https://williamsburgohio.org/index.php/government/mayor-village-council/agenda-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "willowick-city-lake-oh",
+  "name": "City of Willowick",
+  "county": "Lake",
+  "population": "14204",
+  "pages": [
+   [
+    "https://www.cityofwillowick.com/meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "windham-township-portage-oh",
+  "name": "Windham Township",
+  "county": "Portage",
+  "population": "0",
+  "pages": [
+   [
+    "https://windhamtownship.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "woodlawn-village-hamilton-oh",
+  "name": "Woodlawn Village",
+  "county": "Hamilton",
+  "population": "3916",
+  "pages": [
+   [
+    "https://www.beautifulwoodlawn.us/government/legislation_.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "woodmere-village-cuyahoga-oh",
+  "name": "Woodmere Village",
+  "county": "Cuyahoga",
+  "population": "641",
+  "pages": [
+   [
+    "https://www.woodmerevillage.com/village_council/council_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "woodville-township-sandusky-oh",
+  "name": "Woodville Township",
+  "county": "Sandusky",
+  "population": "0",
+  "pages": [
+   [
+    "https://www.villageofwoodville.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "woodville-village-sandusky-oh",
+  "name": "Woodville Village",
+  "county": "Sandusky",
+  "population": "2006",
+  "pages": [
+   [
+    "https://www.villageofwoodville.com/meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "xenia-township-greene-oh",
+  "name": "Xenia Township",
+  "county": "Greene",
+  "population": "0",
+  "pages": [
+   [
+    "https://xeniatownshipoh.gov/zoning-department/zoning-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://xeniatownshipoh.gov/meeting-minutes-downloads/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://xeniatownshipoh.gov/zoning-department/land-use-plan/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "yellow-springs-village-greene-oh",
+  "name": "Yellow Springs Village",
+  "county": "Greene",
+  "population": "3697",
+  "pages": [
+   [
+    "https://yellowsprings.gov/government/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://yellowsprings.gov/government/recent_legislation/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "zoar-village-tuscarawas-oh",
+  "name": "Zoar Village",
+  "county": "Tuscarawas",
+  "population": "172",
+  "pages": [
+   [
+    "https://www.zoarohio.net/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ }
+]
