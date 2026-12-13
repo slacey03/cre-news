@@ -124,5 +124,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.baldwinborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.baldwinborough.org', port=443) at 0x77f019bdc410>, 'Connection to www.baldwinborough.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-13T13:08:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.baldwinborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.baldwinborough.org', port=443) at 0x72ffa81a6c60>, 'Connection to www.baldwinborough.org timed out. (connect timeout=60)'))"
 }
 ]
