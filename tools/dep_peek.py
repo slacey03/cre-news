@@ -7,10 +7,7 @@ print("T UA:", UA)
 URLS = ["https://www.erie.pa.us/government/authorities,_boards_and_commissions/city_planning_commission.php",
         "https://www.erie.pa.us/government/authorities,_boards_and_commissions/zoning_hearing_board.php",
         "https://www.yorkcity.org/government/authorities-boards-and-commissions/zoning-hearing-board/",
-        "https://www.yorkcity.org/government/authorities-boards-and-commissions/planning-commission-board/",
-        "https://catasauqua.community.diligentoneplatform.com/Portal/",
-        "https://catasauqua.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-01-01&to=2026-12-31&loadall=false",
-        "https://www.lackawannacounty.org/government/departments/planning.php"]
+        "https://www.lackawannacounty.org/planning.php", "https://www.lackawannacounty.org/government/departments/planning.php"]
 rps = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
@@ -35,7 +32,7 @@ for u in URLS:
     for href, txt in links:
         t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
         full = urljoin(u, href)
-        if re.search(r"zoning|planning|agenda|minutes|hearing|diligent|\.pdf|meeting|docs\.google|drive|AgendaCenter|Archive", full + " " + t, re.I) and not re.search(r"translate|#|wp-admin|xmlrpc", full):
+        if re.search(r"\.pdf|docs\.google|drive\.google|sharepoint|/Documents/", full, re.I) and not re.search(r"Transition|Transportation|Calendar|Sidewalk|Boards-Application", full):
             print(f"T   {t[:60]!r:64s} {full[:150]}"); seen += 1
-            if seen >= 30: break
+            if seen >= 25: break
     time.sleep(1)
