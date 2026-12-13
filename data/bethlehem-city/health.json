@@ -229,5 +229,12 @@
 "found": 152,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-13T14:04:01+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.bethlehem-pa.gov/calendar-planning-zoning/?y=2026&m=12: HTTPSConnectionPool(host='www.bethlehem-pa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bethlehem-pa.gov', port=443) at 0x756dda5b7080>, 'Connection to www.bet"
 }
 ]

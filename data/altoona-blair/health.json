@@ -138,5 +138,12 @@
 "found": 24,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-13T13:03:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.altoonapa.gov/government/city-council/meeting-minutes: HTTPSConnectionPool(host='www.altoonapa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.altoonapa.gov', port=443) at 0x756dda5b7530>, 'Connection to www.altoonapa."
 }
 ]
