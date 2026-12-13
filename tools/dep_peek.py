@@ -4,11 +4,10 @@ from urllib.parse import urljoin, urlparse
 sys.path.insert(0, "collectors")
 from civicplus import UA
 print("T UA:", UA)
-URLS = ["https://scrantonpa.granicus.com/ViewPublisher.php?view_id=2", "https://scrantonpa.gov/your-government/oecd/planning/",
-        "https://www.erie.pa.us/departments/economic_development/planning_and_neighborhood_resources/index.php",
-        "https://www.erie.pa.us/government/city_council/agendas_minutes.php",
-        "https://www.yorkcity.org/government/authorities-boards-and-commissions/",
-        "https://www.catasauqua.org/"]
+URLS = ["https://scrantonpa.gov/your-government/bca/city-planning-commission/", "https://scrantonpa.gov/your-government/bca/zoning-board/",
+        "https://scrantonpa.gov/your-government/bca/historical-architecture-review-board/", "https://scrantonpa.gov/your-government/oecd/planning/land-development-and-subdivision/",
+        "https://www.erie.pa.us/government/authorities,_boards_and_commissions/index.php",
+        "https://www.yorkcity.org/decd/bureau-of-planning-and-zoning/", "https://www.catasauqua.org/165/Agendas-Minutes"]
 rps = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
@@ -27,13 +26,13 @@ for u in URLS:
     if not ok: continue
     try: r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
     except Exception as e: print("T   error", e); continue
-    print("T   status", r.status_code, len(r.text))
+    print("T   status", r.status_code, len(r.text), "| pdf links:", len(re.findall(r"\\.pdf", r.text, re.I)))
     links = re.findall(r'href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.S | re.I)
     seen = 0
     for href, txt in links:
         t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
         full = urljoin(u, href)
-        if re.search(r"zoning|planning|agenda|minutes|hearing|board|commission|diligent|\.pdf|meeting", full + " " + t, re.I):
+        if re.search(r"zoning|planning|agenda|minutes|hearing|diligent|\.pdf|meeting|docs\.google|drive|AgendaCenter|Archive", full + " " + t, re.I) and not re.search(r"translate|#|wp-admin|xmlrpc", full):
             print(f"T   {t[:60]!r:64s} {full[:150]}"); seen += 1
-            if seen >= 35: break
+            if seen >= 30: break
     time.sleep(1)
