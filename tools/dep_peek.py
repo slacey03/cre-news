@@ -13,9 +13,13 @@ rps = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
     if h not in rps:
-        rp = urllib.robotparser.RobotFileParser(h + "/robots.txt")
-        try: rp.read()
-        except Exception: rp.parse([])
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            rr = requests.get(h + "/robots.txt", headers={"User-Agent": UA}, timeout=30)
+            print(f"T   robots {h}: {rr.status_code}", " | ".join(l for l in rr.text.splitlines() if l.lower().startswith(("user-agent", "disallow")))[:300] if rr.status_code == 200 else "")
+            rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+        except Exception as e:
+            print("T   robots error", e); rp.parse(["User-agent: *", "Disallow: /"])
         rps[h] = rp
     return rps[h].can_fetch(UA, u)
 for u in URLS:
