@@ -95,7 +95,9 @@ SITES = [
         ("https://bensalempa.gov/zoning-hearing-board-agenda-archives/", "Zoning Hearing Board", {"match": r"agenda|minutes"})]),
     ("york-city-york", "City of York", "York", [
         ("https://www.yorkcity.org/government/city-council/agendas/", "City Council", {"match": r"agenda"}),
-        ("https://www.yorkcity.org/government/authorities-boards-and-commissions/planning-commission-board/", "Planning Commission", {"match": r"agenda|minutes"})]),
+        ("https://www.yorkcity.org/government/authorities-boards-and-commissions/planning-commission-board/", "Planning Commission", {"match": r"agenda|minutes"}),
+        # monthly agendas titled "December 2026 AGENDA_" (dated the 1st; the agenda text has the hearing date); skip Spanish copies
+        ("https://www.yorkcity.org/government/authorities-boards-and-commissions/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"^(?!.*spanish)(?=.*agenda)"})]),
     ("west-manchester-york", "West Manchester Township", "York", [
         ("https://westmanchestertownship.com/boards-committees/board-of-supervisors/", "Board of Supervisors", {"match": r"agenda|minutes"}),
         ("https://westmanchestertownship.com/boards-committees/planning-commission/", "Planning Commission", {"match": r"agenda|minutes"}),
