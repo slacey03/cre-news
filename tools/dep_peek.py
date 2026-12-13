@@ -4,10 +4,9 @@ from urllib.parse import urljoin, urlparse
 sys.path.insert(0, "collectors")
 from civicplus import UA
 print("T UA:", UA)
-URLS = ["https://www.erie.pa.us/government/authorities,_boards_and_commissions/city_planning_commission.php",
-        "https://www.erie.pa.us/government/authorities,_boards_and_commissions/zoning_hearing_board.php",
-        "https://www.yorkcity.org/government/authorities-boards-and-commissions/zoning-hearing-board/",
-        "https://www.lackawannacounty.org/planning.php", "https://www.lackawannacounty.org/government/departments/planning.php"]
+URLS = ["https://ecode360.com/ER3969/documents/Agendas?category=Zoning%20(Planning%20Commission)",
+        "https://ecode360.com/documents/pub/ER3969/Agendas/?subCategory=Zoning+(Hearing+Board)",
+        "https://cityoferiegov-my.sharepoint.com/:b:/g/personal/comoore_erie_pa_us/IQBBj0PFDprXTJRTXF7hrJULAUY8llrvh7A82mZmKGL_zIg?e=aOa69q"]
 rps = {}
 def allowed(u):
     h = urlparse(u).scheme + "://" + urlparse(u).netloc
@@ -32,7 +31,7 @@ for u in URLS:
     for href, txt in links:
         t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
         full = urljoin(u, href)
-        if re.search(r"\.pdf|docs\.google|drive\.google|sharepoint|/Documents/", full, re.I) and not re.search(r"Transition|Transportation|Calendar|Sidewalk|Boards-Application", full):
+        if re.search(r"\.pdf|/documents/|download|ER3969/", full, re.I):
             print(f"T   {t[:60]!r:64s} {full[:150]}"); seen += 1
             if seen >= 25: break
     time.sleep(1)
