@@ -1,10 +1,11 @@
-"""Probe: find how eCode360's script loads the document list (read-only)."""
-import re, sys, requests
+"""Probe: try likely eCode360 document-list endpoints for Erie (robots.txt checked). Read-only."""
+import re, sys, json, urllib.robotparser, requests
 sys.path.insert(0, "collectors")
 from civicplus import UA
-js = requests.get("https://ecode360.com/static/index-BfmGV3wo.js", headers={"User-Agent": UA}, timeout=60).text
-for kw in ["origExtension", "fetch(`/${", "/api/", "PublicDocument", "documentsByType", "pub-doc"]:
-    for m in list(re.finditer(re.escape(kw), js))[:3]:
-        i = m.start(); print("T", kw, "::", re.sub(r"\s+", " ", js[max(0,i-300):i+200]))
-h = requests.get("https://ecode360.com/ER3969/documents/Agendas", headers={"User-Agent": UA}, timeout=40).text
-for m in re.finditer(r'data-[a-z-]+="[^"]{0,120}"', h): print("T attr:", m.group(0)[:160])
+rp = urllib.robotparser.RobotFileParser(); rp.parse(requests.get("https://ecode360.com/robots.txt", headers={"User-Agent": UA}).text.splitlines())
+for u in ["https://ecode360.com/api/ER3969/pub-doc/2918", "https://ecode360.com/api/ER3969/pub-docs/2918", "https://ecode360.com/api/ER3969/pub-doc-type/2918",
+          "https://ecode360.com/api/ER3969/pub-doc/2918/documents", "https://ecode360.com/api/customer/ER3969/pub-doc/2918", "https://ecode360.com/api/ER3969/documents/2918"]:
+    ok = rp.can_fetch(UA, u)
+    if not ok: print("T blocked by robots:", u); continue
+    r = requests.get(u, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=30)
+    print("T", r.status_code, r.headers.get("content-type", "")[:30], u, "::", r.text[:300].replace("\n", " "))
