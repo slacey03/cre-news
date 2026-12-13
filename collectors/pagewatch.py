@@ -186,6 +186,17 @@ SITES = [
          {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"})]),
     ("bethel-delaware", "Bethel Township", "Delaware", [
         ("https://www.betheltwp.com/currentpcprojects", PC, {"undated": True})]),
+    # Middletown Township, Bucks (Dec 2026): Kentico site; agenda links are file pages that serve the PDF (no .pdf in the URL).
+    # The Land Developments page posts full plan sets for current projects (undated: first-seen date).
+    ("middletown-bucks", "Middletown Township", "Bucks", [
+        ("https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes", "Board of Supervisors",
+         {"doc": r"getattachment/Community/News-Events/Calendar/20\d\d/.*\.pdf"}),
+        ("https://www.middletownbucks.org/Departments/Building-Zoning/Planning-Commission.aspx", PC,
+         {"doc": r"/Planning-Commission/Agendas/[^/?#]+$"}),
+        ("https://www.middletownbucks.org/Government/Boards-Commissions/Zoning-Hearing-Board", ZHB,
+         {"doc": r"/Zoning-Hearing-Board-Meeting-Agendas/[^/?#]+$"}),
+        ("https://www.middletownbucks.org/Community/Township-Info/Land-Developments", PC,
+         {"undated": True, "doc": r"getattachment/.*\.pdf", "match": r"view the plans"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),
@@ -308,6 +319,10 @@ def kind_of(text, fname):
     return None
 
 
+# link text that says nothing ("Click here to view the plans."): the file name is the better title
+GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?", re.I)
+
+
 def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_urls=()):
     """One record per dated development-board document linked from a page (duplicate links merged)."""
     opts = opts or {}
@@ -351,7 +366,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
             continue
         kind = kind_of(text, fname) or (opts or {}).get("kind") or "agenda"
         docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
-                     "board": board, "kind": kind, "title": text or fname,
+                     "board": board, "kind": kind, "title": (fname if GENERIC_LINK.fullmatch(text) else text) or fname,
                      "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
     return docs
 
