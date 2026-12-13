@@ -1,47 +1,35 @@
-"""Probe: compare Boardwalk's public place files (PA, NJ) with ZoningTrack's own counts. robots.txt respected, ~1 req/sec. Read-only."""
-import os, sys, re, json, time, collections, urllib.robotparser, requests
-from urllib.parse import urlparse
-sys.path.insert(0, os.path.dirname(__file__))
-from db import connect
-UA = "ZoningTrackBot/1.0 (+https://zoningtrack.com)"
-rp = urllib.robotparser.RobotFileParser("https://boardwalkai.com/robots.txt"); rp.read()
-def g(u):
-    if not rp.can_fetch(UA, u): return None
-    time.sleep(0.7); return requests.get(u, headers={"User-Agent": UA}, timeout=60)
-conn = connect()
-ours_c = dict(conn.execute("select county, count(*) from pipeline where last_seen >= current_date - 365 and category not in ('residential minor','property maintenance') group by 1").fetchall())
-ours_m = collections.Counter()
-for m, c, n in conn.execute("select lower(municipality), county, count(*) from pipeline where last_seen >= current_date - 365 and category not in ('residential minor','property maintenance') group by 1,2"):
-    base = re.sub(r"^(city|borough|township|town) of |\s+(township|borough|city|town)$", "", m or "").strip()
-    ours_m[base] += n
-def total(d):
-    for k in d.get("keyNumbers") or []:
-        if re.search(r"project", k.get("label", ""), re.I): return k.get("value")
-    return sum(t.get("projects", 0) for t in d.get("byType") or [])
-for st in ["pennsylvania", "new-jersey"]:
-    page = g(f"https://boardwalkai.com/development/{st}/").text
-    places = sorted(set(re.findall(rf'href="/development/{st}/([^"/]+)/"', page)))
-    rows, src = [], collections.Counter()
-    for p in places:
-        r = g(f"https://boardwalkai.com/data/places/{st}/{p}.json")
-        if r is None or r.status_code != 200: continue
-        d = r.json(); pl = d.get("place", {})
-        for s in d.get("samples") or []:
-            if s.get("source"): src[urlparse(s["source"]).netloc.replace("www.", "")] += 1
-        rows.append((pl.get("kind"), pl.get("name"), total(d), d.get("keyNumbers")))
-    kinds = collections.Counter(k for k, *_ in rows)
-    print(f"T == {st}: {len(rows)} places ({dict(kinds)}); keyNumbers example: {rows[0][3]}")
-    print("T  top sources in their samples:", src.most_common(15))
-    if st == "pennsylvania":
-        cnt = [(n, t) for k, n, t, _ in rows if k == "county"]
-        cnt.sort(key=lambda x: -(x[1] or 0))
-        print("T  counties (theirs vs ours, 12 mo):")
-        for n, t in cnt:
-            c = n.replace(" County", ""); print(f"T    {c:15s} them {t:>6} | us {ours_c.get(c, 0):>6}")
-        cities = sorted([(n, t) for k, n, t, _ in rows if k != "county"], key=lambda x: -(x[1] or 0))
-        print(f"T  cities/towns they have pages for: {len(cities)}")
-        for n, t in cities[:40]:
-            print(f"T    {n:25s} them {t:>5} | us {ours_m.get(n.lower(), 0):>5}")
-    else:
-        tot = sum(t or 0 for k, n, t, _ in rows if k == "county"); print("T  NJ county totals sum:", tot)
-        for k, n, t, _ in sorted(rows, key=lambda x: -(x[2] or 0))[:25]: print(f"T    {k:6s} {n:28s} {t}")
+"""Probe: explore city meeting pages (robots.txt checked with the collector's identity). Read-only."""
+import re, sys, time, urllib.robotparser, requests
+from urllib.parse import urljoin, urlparse
+sys.path.insert(0, "collectors")
+from civicplus import UA
+print("T UA:", UA)
+URLS = ["https://scrantonpa.granicus.com/ViewPublisher.php?view_id=2", "https://scrantonpa.gov/your-government/oecd/planning/",
+        "https://www.erie.pa.us/departments/economic_development/planning_and_neighborhood_resources/index.php",
+        "https://www.erie.pa.us/government/city_council/agendas_minutes.php",
+        "https://www.yorkcity.org/government/authorities-boards-and-commissions/",
+        "https://www.catasauqua.org/"]
+rps = {}
+def allowed(u):
+    h = urlparse(u).scheme + "://" + urlparse(u).netloc
+    if h not in rps:
+        rp = urllib.robotparser.RobotFileParser(h + "/robots.txt")
+        try: rp.read()
+        except Exception: rp.parse([])
+        rps[h] = rp
+    return rps[h].can_fetch(UA, u)
+for u in URLS:
+    ok = allowed(u); print(f"T == {u} robots-allowed={ok}")
+    if not ok: continue
+    try: r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
+    except Exception as e: print("T   error", e); continue
+    print("T   status", r.status_code, len(r.text))
+    links = re.findall(r'href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.S | re.I)
+    seen = 0
+    for href, txt in links:
+        t = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
+        full = urljoin(u, href)
+        if re.search(r"zoning|planning|agenda|minutes|hearing|board|commission|diligent|\.pdf|meeting", full + " " + t, re.I):
+            print(f"T   {t[:60]!r:64s} {full[:150]}"); seen += 1
+            if seen >= 35: break
+    time.sleep(1)
