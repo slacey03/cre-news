@@ -374,6 +374,21 @@
   "title": "Regular monthly meeting",
   "url": "https://www.carrollvalley.gov/AgendaCenter/ViewFile/Agenda/_12072026-98"
  },
+ "agenda_12152026-100": {
+  "board": "Borough Council",
+  "chars": 157092,
+  "collected_at": "2026-12-13T02:05:00+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_12152026-100",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Carroll Valley Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 96,
+  "title": "Borough Council Regular Meeting",
+  "url": "https://www.carrollvalley.gov/AgendaCenter/ViewFile/Agenda/_12152026-100"
+ },
  "minutes_01052026-2": {
   "board": "Borough Council",
   "chars": 7953,
