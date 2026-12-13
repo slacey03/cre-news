@@ -66,12 +66,16 @@ def run(d):
                 for x in pagewatch.find_docs(r.text, u, board, opts):
                     if x["url"] not in seen:
                         seen.add(x["url"]); docs.append(x)
-        elif d.get("agenda_center"):
-            out["route"] = "CivicPlus"
-            r = sess.get(d["agenda_center"]); out["pages_read"] += 1
-            docs = [x for x in parse_agenda_center(r.text, base)]
-            if not docs:
-                out["error"] = f"agenda center HTTP {r.status_code}, {r.text.count('catAgendaRow')} rows, {len(r.text)} bytes"
+        else:
+            if d.get("agenda_center"):
+                out["route"] = "CivicPlus"
+                r = sess.get(d["agenda_center"]); out["pages_read"] += 1
+                docs = [x for x in parse_agenda_center(r.text, base)]
+                if not docs:   # an empty Agenda Center (no categories): the town posts elsewhere, so keep looking below
+                    out["error"] = f"agenda center empty (HTTP {r.status_code})"
+                    out["route"] = ""
+        if out["route"] or docs:
+            pass
         elif vendors:
             out["route"] = f"vendor: {vendors[0]}"   # needs that vendor's connector; not read in the dry run
             return out
