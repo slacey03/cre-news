@@ -319,6 +319,10 @@ def kind_of(text, fname):
     return None
 
 
+# link text that says nothing ("Click here to view the plans."): the file name is the better title
+GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?", re.I)
+
+
 def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_urls=()):
     """One record per dated development-board document linked from a page (duplicate links merged)."""
     opts = opts or {}
@@ -362,7 +366,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
             continue
         kind = kind_of(text, fname) or (opts or {}).get("kind") or "agenda"
         docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
-                     "board": board, "kind": kind, "title": text or fname,
+                     "board": board, "kind": kind, "title": (fname if GENERIC_LINK.fullmatch(text) else text) or fname,
                      "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
     return docs
 
