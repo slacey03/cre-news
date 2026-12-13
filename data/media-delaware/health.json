@@ -117,5 +117,12 @@
 "found": 57,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-13T02:46:04+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.mediaborough.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mediaborough.com', port=443) at 0x77f019bdf260>, 'Connection to www.mediaborough.com timed out. (connect timeout=60)'))"
 }
 ]

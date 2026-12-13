@@ -117,5 +117,12 @@
 "found": 59,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-13T02:42:03+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.murrysville.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.murrysville.com', port=443) at 0x77f019b9ff50>, 'Connection to www.murrysville.com timed out. (connect timeout=60)'))"
 }
 ]

@@ -54,5 +54,12 @@
 "found": 93,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-13T02:38:03+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.lowermac.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lowermac.com', port=443) at 0x77f020602450>, 'Connection to www.lowermac.com timed out. (connect timeout=60)'))"
 }
 ]
