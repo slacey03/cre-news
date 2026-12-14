@@ -215,5 +215,12 @@
 "found": 112,
 "new": 2,
 "error": null
+},
+{
+"run_at": "2026-12-14T12:58:37+00:00",
+"status": "error",
+"found": 112,
+"new": null,
+"error": "2 new documents listed but none could be saved"
 }
 ]
