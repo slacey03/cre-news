@@ -32,6 +32,7 @@ RSS_FEEDS = [
     ("Philadelphia Inquirer - Business", "https://www.inquirer.com/arc/outboundfeeds/rss/category/business/?outputType=xml"),
     ("Philadelphia Business Journal", "https://www.bizjournals.com/philadelphia/news/rss.xml"),
     ("Billy Penn", "https://billypenn.com/feed/"),
+    ("Philadelphia YIMBY", "https://phillyyimby.com/feed/"),
 
     # Statewide / Harrisburg / Lancaster / Reading / Berks
     ("PennLive", "https://www.pennlive.com/arc/outboundfeeds/rss/?outputType=xml"),
@@ -297,7 +298,7 @@ CRE_TERMS = {
     # Property classes
     "retail": 2, "warehouse": 2, "industrial": 2, "office space": 2,
     "hotel": 2, "boutique hotel": 2, "event venue": 2, "banquet hall": 2,
-    "apartment complex": 2, "apartment building": 2, "multifamily": 2,
+    "apartment complex": 2, "apartment building": 2, "apartments": 2, "multifamily": 2,
     "townhomes": 2, "condominiums": 2, "condos": 2,
     "assisted living": 2, "senior living": 2, "memory care": 2,
     "urgent care": 2, "medical office": 2, "outpatient": 2, "clinic": 2,
@@ -408,7 +409,30 @@ EXCLUDE_TERMS = [
     # Generic non-CRE news that often mentions geography
     "school district", "school board", "superintendent",
     "vaccination clinic", "health screening",
+    # Dec 2026: weather, traffic and police news
+    "weather", "forecast", "how much rain", "how much snow", "inches of snow", "snowfall", "flood watch", "flood warning",
+    "crash", "tractor-trailer", "traffic alert", "lanes closed", "lane closures", "state police", "police say",
+    "killed in", "fatal", "missing person", "house fire",
 ]
+
+# Terms that never make a story real-estate news on their own (see article_score).
+CONTEXT_ONLY_TERMS = {
+    # actions and events
+    "coming to", "could be coming", "may be coming", "set to launch", "take over", "took over", "taking over", "eyeing",
+    "plans for a", "plans to", "will open", "to open in", "set to open", "expected to open", "plans to open", "open in",
+    "opening", "opens", "opened", "closing", "closes", "closed", "shutting down", "shuts down", "out of business",
+    "going out of business", "closing its doors", "closes for good", "permanently closed", "debuts", "debuted",
+    "launches", "launched", "moves to", "moved to", "moving to", "relocating", "relocate", "relocates", "relocated",
+    "files for", "filed for", "applies for", "applied for", "broke down", "expansion", "expanding", "expanded",
+    "acquisition", "acquired", "acquires", "purchased", "purchases",
+    "inks deal", "inked a deal", "proposed", "proposal", "pitched", "proposing", "renovation", "renovating",
+    "renovated", "demolished", "demolition", "groundwork", "now open", "coming soon", "seeks approval",
+    "seeking approval", "seek approval", "former site of", "former space", "long-vacant",
+    # everyday words, and names that are also ordinary words or town names
+    "building", "site", "property", "facility", "owner", "investor", "township", "borough", "supervisors",
+    "construction", "target", "courtyard", "fairfield", "spa", "deli", "ups ", "amazon", "taco", "burger", "hot dog",
+    "ice cream", "smoothie",
+}
 
 # ===== STATE-EXCLUSION LOGIC (v7) =====
 # Some city names (Reading, Lancaster, York, Bethlehem) exist in other states.
@@ -713,7 +737,19 @@ STATEWIDE_OUTLETS = ["post-gazette.com", "triblive.com", "bizjournals.com/pittsb
                      "observer-reporter.com", "heraldstandard.com", "indianagazette.com", "meadvilletribune.com",
                      "sharonherald.com", "ncnewsonline.com", "publicopiniononline.com", "gettysburgtimes.com",
                      "eveningsun.com", "centredaily.com", "statecollege.com", "pghcitypaper.com", "poconorecord.com",
-                     "timesleader.com", "thetimes-tribune.com", "republicanherald.com"]
+                     "timesleader.com", "thetimes-tribune.com", "republicanherald.com",
+                     # Dec 2026: Philadelphia, Pittsburgh and central PA depth (tested: each added new stories)
+                     "phillyyimby.com", "bizjournals.com/philadelphia", "phillymag.com", "hiddencityphila.org", "6abc.com",
+                     "nbcphiladelphia.com", "inquirer.com", "whyy.org", "pittsburghmagazine.com", "wpxi.com", "wtae.com",
+                     "readingeagle.com", "pennlive.com", "lehighvalleylive.com", "lancasteronline.com", "erienewsnow.com",
+                     "abc27.com", "wjactv.com", "wgal.com", "fox43.com", "wnep.com", "dailylocal.com", "timesherald.com",
+                     "pottsmerc.com", "ydr.com", "delcotimes.com", "patch.com"]
+# Most big-city stories never say "County": search the cities and business centers by name too.
+CITY_SEARCH = ["Philadelphia", "Pittsburgh", "Harrisburg", "Scranton", "Wilkes-Barre", "Hazleton", "Reading", "Lancaster", "York",
+               "Erie", "State College", "Altoona", "Johnstown", "Williamsport", "King of Prussia", "Exton", "West Chester",
+               "Doylestown", "Norristown", "Stroudsburg", "Pottsville", "Chambersburg", "Gettysburg", "Cranberry Township",
+               "Monroeville", "Greensburg", "Mechanicsburg", "Hershey", "Lebanon", "Butler", "Bensalem"]
+CITY_DEV = '(developer OR "mixed-use" OR "plans filed" OR zoning OR "breaks ground" OR apartments OR warehouse OR "shopping center" OR "coming soon" OR "new location")'
 ROTATING_QUERIES = (
     [f'("{c} County" PA) {EARLY}' for c in ALL_COUNTIES]
     + [f'"{c} County" PA (opens OR "new location" OR "now open" OR closes OR closing)' for c in ALL_COUNTIES]
@@ -723,8 +759,9 @@ ROTATING_QUERIES = (
     + ['Pittsburgh (commercial real estate OR developer OR "mixed-use" OR warehouse OR "office building")',
        '"Western Pennsylvania" (development OR warehouse OR "data center" OR retail OR groundbreaking)',
        'Erie PA (development OR developer OR zoning OR retail OR warehouse)',
-       '"Central Pennsylvania" (development OR warehouse OR retail OR groundbreaking)'])
-ROTATION_SLICES = 6
+       '"Central Pennsylvania" (development OR warehouse OR retail OR groundbreaking)']
+    + [f'"{c}" PA {CITY_DEV}' for c in CITY_SEARCH])
+ROTATION_SLICES = 8
 
 
 def rotating_queries(now=None):
@@ -778,6 +815,13 @@ def article_score(title, summary):
         if term in text:
             topic_score += weight
             matched_terms.append(term)
+
+    # Dec 2026: action phrases ("coming to", "shuts down", "opens") and everyday words ("building", "site",
+    # "target") only count when the story also names something real-estate (a store, a warehouse, zoning,
+    # a brand...). Without that anchor, "Rain coming to the Lehigh Valley" or "crash shuts down the Turnpike"
+    # scored as real-estate news.
+    if not any(t not in CONTEXT_ONLY_TERMS for t in matched_terms):
+        topic_score = 0
 
     return geo_hit, topic_score, matched_terms[:8]
 

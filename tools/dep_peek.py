@@ -1,18 +1,11 @@
-"""Probe: Manheim Township development projects page via the page watcher. Read-only."""
-import re, sys, json, requests
-sys.path.insert(0, "collectors")
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-def mask(s): return re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "<email>", str(s))
-H = {"User-Agent": "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"}
-u = "https://www.manheimtownship.org/1547/Proposed-Development-Projects-Under-Revi"
-r = requests.get(u, headers=H, timeout=40); s = BeautifulSoup(r.text, "html.parser")
-print("PAGE", r.status_code, len(r.text))
-for a in s.find_all("a", href=True):
-    h = urljoin(u, a["href"])
-    if "DocumentCenter" in h: print("   ", mask(a.get_text(" ", strip=True)[:80]), "|", h[:150])
-import pagewatch
-site = next(x for x in pagewatch.SITES if x[0] == "manheim-lancaster")
-print("SAVED", pagewatch.collect(site))
-for v in json.load(open("data/manheim-lancaster/documents.json")).values():
-    print("   ", v["meeting_date"], v["kind"], v["title"][:60], v.get("pages"), v.get("chars"))
+"""Probe: back-test the new NewsTracker filter on the last 90 days (read-only; nothing changed)."""
+import subprocess, sys as _s; subprocess.run([_s.executable, "-m", "pip", "install", "-q", "feedparser", "python-dateutil"], check=False)
+import os, sys, random
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.dirname(__file__))
+import scraper as S
+from db import connect
+rows = connect().execute("select id, data->>'title', coalesce(data->>'summary',''), data->>'source' from news_articles where published_ts > extract(epoch from now() - interval '90 days')").fetchall()
+drop = [(t, src) for i, t, sm, src in rows if not (lambda g: g[0] and g[1] >= 3)(S.article_score(t or "", sm or ""))]
+print(f"T stories 90d: {len(rows)} | would drop: {len(drop)} ({len(drop)/max(1,len(rows)):.0%})")
+random.seed(3)
+for t, src in random.sample(drop, min(70, len(drop))): print("T DROP:", (src or "")[:22], "|", (t or "")[:120])
