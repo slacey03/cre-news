@@ -298,7 +298,11 @@ CRE_TERMS = {
     # Property classes
     "retail": 2, "warehouse": 2, "industrial": 2, "office space": 2,
     "hotel": 2, "boutique hotel": 2, "event venue": 2, "banquet hall": 2,
-    "apartment complex": 2, "apartment building": 2, "multifamily": 2,
+    "apartment complex": 2, "apartment building": 2, "apartments": 2, "multifamily": 2,
+    # Dec 2026: anchors that were missing
+    "data center": 3, "square-foot": 2, "square feet": 2, "-unit": 2, "housing": 2, "headquarters": 2,
+    "campus": 1, "plant": 1, "manufacturer": 1, "chain": 1, "branch": 1, "grocer": 1, "motel": 1,
+    "mall": 2, "mixed use": 2, "shops": 1, "chicken": 1, "bakery cafe": 1,
     "townhomes": 2, "condominiums": 2, "condos": 2,
     "assisted living": 2, "senior living": 2, "memory care": 2,
     "urgent care": 2, "medical office": 2, "outpatient": 2, "clinic": 2,
@@ -409,7 +413,28 @@ EXCLUDE_TERMS = [
     # Generic non-CRE news that often mentions geography
     "school district", "school board", "superintendent",
     "vaccination clinic", "health screening",
+    # Dec 2026: weather, traffic and police news
+    "weather", "forecast", "how much rain", "how much snow", "inches of snow", "snowfall", "flood watch", "flood warning",
+    "crash", "tractor-trailer", "traffic alert", "lanes closed", "lane closures", "state police", "police say",
+    "killed in", "fatal", "missing person", "house fire",
 ]
+
+# Terms that never make a story real-estate news on their own (see article_score).
+CONTEXT_ONLY_TERMS = {
+    # actions and events
+    "coming to", "could be coming", "may be coming", "set to launch", "take over", "took over", "taking over", "eyeing",
+    "plans for a", "plans to", "will open", "to open in", "set to open", "expected to open", "plans to open", "open in",
+    "opening", "opens", "opened", "closing", "closes", "closed", "shutting down", "shuts down", "out of business",
+    "going out of business", "closing its doors", "closes for good", "permanently closed", "debuts", "debuted",
+    "launches", "launched", "moves to", "moved to", "moving to", "relocating", "relocate", "relocates", "relocated",
+    "files for", "filed for", "applies for", "applied for", "broke down", "expansion", "expanding", "expanded",
+    "acquisition", "acquired", "acquires", "purchased", "purchases",
+    "inks deal", "inked a deal", "proposed", "proposal", "pitched", "proposing", "renovation", "renovating",
+    "renovated", "demolished", "demolition", "groundwork", "now open", "coming soon", "seeks approval",
+    "seeking approval", "seek approval", "former site of", "former space", "long-vacant",
+    # government words, and brand names that are also ordinary words or town names
+    "township", "borough", "supervisors", "owner", "investor", "target", "courtyard", "fairfield", "ups ", "spa",
+}
 
 # ===== STATE-EXCLUSION LOGIC (v7) =====
 # Some city names (Reading, Lancaster, York, Bethlehem) exist in other states.
@@ -792,6 +817,13 @@ def article_score(title, summary):
         if term in text:
             topic_score += weight
             matched_terms.append(term)
+
+    # Dec 2026: action phrases ("coming to", "shuts down", "opens") and everyday words ("building", "site",
+    # "target") only count when the story also names something real-estate (a store, a warehouse, zoning,
+    # a brand...). Without that anchor, "Rain coming to the Lehigh Valley" or "crash shuts down the Turnpike"
+    # scored as real-estate news.
+    if not any(t not in CONTEXT_ONLY_TERMS for t in matched_terms):
+        topic_score = 0
 
     return geo_hit, topic_score, matched_terms[:8]
 
