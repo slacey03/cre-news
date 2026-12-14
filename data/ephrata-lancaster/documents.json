@@ -914,6 +914,21 @@
   "title": "Borough Council Minutes",
   "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Minutes/_07132026-1557"
  },
+ "minutes_07152026-1552": {
+  "board": "Zoning Hearing Board",
+  "chars": 6043,
+  "collected_at": "2026-12-14T02:00:21+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_07152026-1552",
+  "kind": "minutes",
+  "meeting_date": "2026-07-15",
+  "municipality": "Ephrata Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Minutes/_07152026-1552"
+ },
  "minutes_07202026-1558": {
   "board": "Borough Council",
   "chars": 3809,
@@ -1333,6 +1348,21 @@
   "pages": 2,
   "title": "Borough Council Minutes",
   "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Minutes/_10192026-1595"
+ },
+ "minutes_10212026-1587": {
+  "board": "Zoning Hearing Board",
+  "chars": 5311,
+  "collected_at": "2026-12-14T02:00:11+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_10212026-1587",
+  "kind": "minutes",
+  "meeting_date": "2026-10-21",
+  "municipality": "Ephrata Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Minutes/_10212026-1587"
  },
  "minutes_10262026-1597": {
   "board": "Borough Council",
