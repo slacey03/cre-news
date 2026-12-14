@@ -221,16 +221,16 @@ if os.path.exists(_AUTO):
 # Not yet: Maidencreek (files on Dropbox, no year in links), West Reading (nothing posted since late 2025),
 # Sinking Spring, Shoemakersville, Bernville, Bethel and Penn (no recent agendas/minutes online).
 # Not collected: Robeson and Brecknock townships post their files on a host whose robots.txt disallows automated access
+# (irp.cdn-website.com). Needs the township's permission or another source.
 # Checked Dec 14, 2026 (0 found every run, nothing to fix on our side): arnold-westmoreland posts each agenda as a Google
 # Drive file and Drive's robots.txt disallows downloads; tobyhanna-monroe has not posted any 2026 files yet (2025 ones
 # are collected); north-heidelberg-berks, benner-centre pages carry no current agendas or minutes.
-# (irp.cdn-website.com). Needs the township's permission or another source.
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
 # boards that aren't about development: never collected, whatever page they sit on
 OFF_BOARD = re.compile(r"\beac\b|environmental|park|recreation|library|pension|police|fire|civil service|audit|emergency|"
                        r"shade tree|tree commission|veteran|youth|senior|arts?\b|human relations|blight|code.{0,12}appeal|"
-                       r"building.{0,12}appeal|ag(ricultural)? security|redevelopment authority|water authority", re.I)
+                       r"building.{0,12}appeal|ag(ricultural)? security|redevelopment authority|water authority|board of health", re.I)
 # non-meeting files that sit on the same pages
 NOT_MEETING = re.compile(r"application|checklist|fee|schedule|calendar|manual|specification|ordinance section|map\b|"
                          r"newsletter|budget|form\b|instructions|guide|policy", re.I)
