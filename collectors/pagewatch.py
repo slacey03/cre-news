@@ -223,11 +223,25 @@ if os.path.exists(_AUTO):
 # Not collected: Robeson and Brecknock townships post their files on a host whose robots.txt disallows automated access
 # (irp.cdn-website.com). Needs the township's permission or another source.
 
-DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
+DOC = re.compile(r"\.(pdf|docx)(\?|$)|drive\.google\.com/file/d/[\w-]{20,}", re.I)
+DRIVE = re.compile(r"drive\.google\.com/file/d/([\w-]{20,})")   # towns that post each agenda as a shared Google Drive file
+
+
+def drive_get(session_for, url):
+    """Download a shared Google Drive file through Drive's public download links (robots rules apply as everywhere)."""
+    fid = DRIVE.search(url).group(1)
+    refused = []
+    for dl in (f"https://drive.google.com/uc?export=download&id={fid}",
+               f"https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t"):
+        try:
+            return session_for(dl).get(dl)
+        except PermissionError as e:
+            refused.append(str(e))
+    raise PermissionError("; ".join(refused))
 # boards that aren't about development: never collected, whatever page they sit on
 OFF_BOARD = re.compile(r"\beac\b|environmental|park|recreation|library|pension|police|fire|civil service|audit|emergency|"
                        r"shade tree|tree commission|veteran|youth|senior|arts?\b|human relations|blight|code.{0,12}appeal|"
-                       r"building.{0,12}appeal|ag(ricultural)? security|redevelopment authority|water authority", re.I)
+                       r"building.{0,12}appeal|ag(ricultural)? security|redevelopment authority|water authority|board of health", re.I)
 # non-meeting files that sit on the same pages
 NOT_MEETING = re.compile(r"application|checklist|fee|schedule|calendar|manual|specification|ordinance section|map\b|"
                          r"newsletter|budget|form\b|instructions|guide|policy", re.I)
@@ -342,6 +356,8 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
                 url = via_base
         if not doc_rx.search(url):
             continue
+        if (dm := DRIVE.search(url)):   # one id, one URL (drop ?usp=sharing / drive_link variants)
+            url = f"https://drive.google.com/file/d/{dm.group(1)}/view"
         text = " ".join(a.get_text(" ", strip=True).replace("\xa0", " ").split())
         if url not in best or len(text) > len(best[url]):
             best[url] = text
@@ -463,7 +479,7 @@ def collect(site):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         rec.pop("doc_id")
         try:
-            r = session_for(d["url"]).get(d["url"])
+            r = drive_get(session_for, d["url"]) if DRIVE.search(d["url"]) else session_for(d["url"]).get(d["url"])
             if r.content.startswith(b"PK"):          # Word (.docx)
                 text, pages_n, needs_ocr = docx_text(r.content), 1, False
             elif r.content.startswith(b"%PDF"):

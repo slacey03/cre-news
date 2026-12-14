@@ -294,6 +294,8 @@ def main():
         if time.time() > DEADLINE:
             print("time box reached; the rest continue next run"); break
         status, pages, n, note = "ok", None, 0, None
+        if (dm := re.search(r"drive\.google\.com/file/d/([\w-]{20,})", url)):   # shared Google Drive file
+            url = f"https://drive.google.com/uc?export=download&id={dm.group(1)}"
         try:
             if not allowed(url):
                 status = "robots"
