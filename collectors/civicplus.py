@@ -59,7 +59,6 @@ MUNICIPALITIES = [
     {"key": "lower-paxton-dauphin", "name": "Lower Paxton Township", "county": "Dauphin", "base": "https://www.lowerpaxton-pa.gov"},
     {"key": "hempfield-westmoreland", "name": "Hempfield Township", "county": "Westmoreland", "base": "https://www.hempfieldtwp.com"},
     {"key": "wilkes-barre-luzerne", "name": "City of Wilkes-Barre", "county": "Luzerne", "base": "https://www.wilkes-barre.city"},
-    {"key": "manheim-lancaster", "name": "Manheim Township", "county": "Lancaster", "base": "https://www.manheimtownship.org"},
     {"key": "north-huntingdon-westmoreland", "name": "North Huntingdon Township", "county": "Westmoreland", "base": "https://www.township.north-huntingdon.pa.us"},
     {"key": "shaler-allegheny", "name": "Shaler Township", "county": "Allegheny", "base": "https://www.shaler.org"},
     {"key": "mccandless-allegheny", "name": "McCandless Township", "county": "Allegheny", "base": "https://www.townofmccandless.org"},

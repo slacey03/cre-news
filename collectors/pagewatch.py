@@ -181,6 +181,11 @@ SITES = [
     ("peters-washington", "Peters Township", "Washington", [
         ("https://peterstownship.com/525/Plans-Under-Review", PC,
          {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*Municipal.Planning.Code).*(plan|narrative|dwg|drawing|subdivision|site|set)"})]),
+    # Manheim Township, Lancaster (Dec 14, 2026): moved from the CivicPlus collector (its Agenda Center is empty); the
+    # Proposed Development Projects page attaches each project's plan documents.
+    ("manheim-lancaster", "Manheim Township", "Lancaster", [
+        ("https://www.manheimtownship.org/1547/Proposed-Development-Projects-Under-Revi", PC,
+         {"undated": True, "doc": r"/DocumentCenter/View/\d+"})]),
     ("new-hanover-montgomery", "New Hanover Township", "Montgomery", [
         ("https://newhanoverpa.gov/departments/planning/active_plans.php", PC,
          {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"})]),
