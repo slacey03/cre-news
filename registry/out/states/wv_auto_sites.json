@@ -1,0 +1,919 @@
+[
+ {
+  "key": "ansted-town-fayette-wv",
+  "name": "Ansted Town",
+  "county": "Fayette",
+  "population": "1288",
+  "pages": [
+   [
+    "https://www.townofansted.com/minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "athens-town-mercer-wv",
+  "name": "Athens Town",
+  "county": "Mercer",
+  "population": "1178",
+  "pages": [
+   [
+    "https://www.townofathens.com/government/council_meetings/agendas___meetings.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "barbour-county-barbour-wv",
+  "name": "Barbour County",
+  "county": "Barbour",
+  "population": "15414",
+  "pages": [
+   [
+    "https://barbourcountywv.gov/meeting-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://barbourcountywv.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "beckley-city-raleigh-wv",
+  "name": "City of Beckley",
+  "county": "Raleigh",
+  "population": "16515",
+  "pages": [
+   [
+    "https://beckley.gov/council-meetings-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "belington-town-barbour-wv",
+  "name": "Belington Town",
+  "county": "Barbour",
+  "population": "1795",
+  "pages": [
+   [
+    "https://cityofbelington.gov/government/city-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "benwood-city-marshall-wv",
+  "name": "City of Benwood",
+  "county": "Marshall",
+  "population": "1204",
+  "pages": [
+   [
+    "https://benwoodwv.gov/agendas-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "berkeley-springs-bath-town-morgan-wv",
+  "name": "Berkeley Springs (Bath) Town",
+  "county": "Morgan",
+  "population": "752",
+  "pages": [
+   [
+    "https://townofbathwv.gov/minutes-agendas/archive-fy-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofbathwv.gov/minutes-and-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofbathwv.gov/committees/tree-board-committee/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://townofbathwv.gov/committees/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "beverly-town-randolph-wv",
+  "name": "Beverly Town",
+  "county": "Randolph",
+  "population": "574",
+  "pages": [
+   [
+    "https://townofbeverly.com/government/meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://townofbeverly.com/government/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofbeverly.com/utilities/water-board-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofbeverly.com/utilities/water-board-meeting-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://townofbeverly.com/utilities/sewer-board-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bridgeport-city-harrison-wv",
+  "name": "City of Bridgeport",
+  "county": "Harrison",
+  "population": "9397",
+  "pages": [
+   [
+    "https://www.bridgeportwv.gov/document-center",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brooke-county-brooke-wv",
+  "name": "Brooke County",
+  "county": "Brooke",
+  "population": "21142",
+  "pages": [
+   [
+    "https://www.brookecountywv.gov/government/commission.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buckhannon-city-upshur-wv",
+  "name": "City of Buckhannon",
+  "county": "Upshur",
+  "population": "5049",
+  "pages": [
+   [
+    "https://buckhannonwv.org/about-the-city/board-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://buckhannonwv.org/about-the-city/city-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cabell-county-cabell-wv",
+  "name": "Cabell County",
+  "county": "Cabell",
+  "population": "91183",
+  "pages": [
+   [
+    "https://www.cabellcounty.org/government/county_commission/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cameron-city-marshall-wv",
+  "name": "City of Cameron",
+  "county": "Marshall",
+  "population": "818",
+  "pages": [
+   [
+    "https://cameronwv.com/citycouncil.htm",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "clarksburg-city-harrison-wv",
+  "name": "City of Clarksburg",
+  "county": "Harrison",
+  "population": "15262",
+  "pages": [
+   [
+    "https://www.clarksburgwv.gov/government-departments/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.clarksburgwv.gov/government-departments/city-manager/city-manager-reports/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "danville-town-boone-wv",
+  "name": "Danville Town",
+  "county": "Boone",
+  "population": "636",
+  "pages": [
+   [
+    "https://danvillewv.org/town-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "glen-dale-city-marshall-wv",
+  "name": "City of Glen Dale",
+  "county": "Marshall",
+  "population": "1413",
+  "pages": [
+   [
+    "https://glendalewv.gov/agendas-minutes-2026/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://glendalewv.gov/agendas-minutes-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hampshire-county-hampshire-wv",
+  "name": "Hampshire County",
+  "county": "Hampshire",
+  "population": "24105",
+  "pages": [
+   [
+    "http://www.hampshirewv.com/CommAgenda.html",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hardy-county-hardy-wv",
+  "name": "Hardy County",
+  "county": "Hardy",
+  "population": "14337",
+  "pages": [
+   [
+    "http://hardycounty.com/public-meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harpers-ferry-town-jefferson-wv",
+  "name": "Harpers Ferry Town",
+  "county": "Jefferson",
+  "population": "263",
+  "pages": [
+   [
+    "https://www.harpersferrywv.us/meetings.html",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.harpersferrywv.us/meetings-2025.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hundred-town-wetzel-wv",
+  "name": "Hundred Town",
+  "county": "Wetzel",
+  "population": "242",
+  "pages": [
+   [
+    "https://www.townofhundred.org/town-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hurricane-city-putnam-wv",
+  "name": "City of Hurricane",
+  "county": "Putnam",
+  "population": "6813",
+  "pages": [
+   [
+    "https://hurricanewv.com/city-council/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lewisburg-city-greenbrier-wv",
+  "name": "City of Lewisburg",
+  "county": "Greenbrier",
+  "population": "3765",
+  "pages": [
+   [
+    "https://lewisburg-wv.org/city-government/planning-and-zoning/permits-papers-applications/council-minutes/2025-2/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://lewisburg-wv.org/city-government/planning-and-zoning/permits-papers-applications/council-minutes/2026-2/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://lewisburg-wv.org/planning-commission/2026-2/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://lewisburg-wv.org/planning-commission/2025-2/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lumberport-town-harrison-wv",
+  "name": "Lumberport Town",
+  "county": "Harrison",
+  "population": "692",
+  "pages": [
+   [
+    "https://wvlumberport.com/agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://wvlumberport.com/minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "marion-county-marion-wv",
+  "name": "Marion County",
+  "county": "Marion",
+  "population": "55584",
+  "pages": [
+   [
+    "https://www.marioncountywv.com/departments/county_commission/agendas/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "marlinton-town-pocahontas-wv",
+  "name": "Marlinton Town",
+  "county": "Pocahontas",
+  "population": "954",
+  "pages": [
+   [
+    "https://townofmarlintonwv.com/government/agenda-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mason-county-mason-wv",
+  "name": "Mason County",
+  "county": "Mason",
+  "population": "24707",
+  "pages": [
+   [
+    "https://masoncountywv.gov/minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://masoncountywv.gov/agenda/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mason-town-mason-wv",
+  "name": "Mason Town",
+  "county": "Mason",
+  "population": "834",
+  "pages": [
+   [
+    "https://townofmason.com/council-meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mineral-county-mineral-wv",
+  "name": "Mineral County",
+  "county": "Mineral",
+  "population": "26792",
+  "pages": [
+   [
+    "https://www.mineralwv.gov/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "monongalia-county-monongalia-wv",
+  "name": "Monongalia County",
+  "county": "Monongalia",
+  "population": "107991",
+  "pages": [
+   [
+    "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.monongaliacounty.gov/moncpc/agendas.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.monongaliacounty.gov/moncpc/minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "morgan-county-morgan-wv",
+  "name": "Morgan County",
+  "county": "Morgan",
+  "population": "18027",
+  "pages": [
+   [
+    "https://morgancountywv.gov/county-commission/commission-meetings-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://morgancountywv.gov/planning-commission/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-hills-town-wood-wv",
+  "name": "North Hills Town",
+  "county": "Wood",
+  "population": "812",
+  "pages": [
+   [
+    "https://www.northhillswv.com/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.northhillswv.com/meeting-agendas",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "nutter-fort-town-harrison-wv",
+  "name": "Nutter Fort Town",
+  "county": "Harrison",
+  "population": "1450",
+  "pages": [
+   [
+    "https://townofnutterfort.gov/council-agendas",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://townofnutterfort.gov/council-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://townofnutterfort.gov/sanitary-board",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "oak-hill-city-fayette-wv",
+  "name": "City of Oak Hill",
+  "county": "Fayette",
+  "population": "7732",
+  "pages": [
+   [
+    "https://oakhillwv.gov/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "parkersburg-city-wood-wv",
+  "name": "City of Parkersburg",
+  "county": "Wood",
+  "population": "28834",
+  "pages": [
+   [
+    "https://parkersburgwv.gov/government/city_council/city_council_meetings.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://parkersburgwv.gov/government/boards_commissions/building_enforcement_agency.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://parkersburgwv.gov/government/boards_commissions/municipal_planning.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pendleton-county-pendleton-wv",
+  "name": "Pendleton County",
+  "county": "Pendleton",
+  "population": "5826",
+  "pages": [
+   [
+    "https://pencowv.com/county-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "putnam-county-putnam-wv",
+  "name": "Putnam County",
+  "county": "Putnam",
+  "population": "56885",
+  "pages": [
+   [
+    "https://putnamcountywv.gov/commission/meeting-minutes/2025-minutes-archive/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "raleigh-county-raleigh-wv",
+  "name": "Raleigh County",
+  "county": "Raleigh",
+  "population": "71775",
+  "pages": [
+   [
+    "https://raleighcounty.gov/meeting-agenda-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://raleighcounty.gov/planning-and-zoning-documents/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "randolph-county-randolph-wv",
+  "name": "Randolph County",
+  "county": "Randolph",
+  "population": "26882",
+  "pages": [
+   [
+    "https://randolphctywv.gov/document-center/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://randolphctywv.gov/agendas/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "reedsville-town-preston-wv",
+  "name": "Reedsville Town",
+  "county": "Preston",
+  "population": "527",
+  "pages": [
+   [
+    "https://reedsvillewv.gov/calendar/a79ks7b3pwyyhrr-4yd46-285f6-84f6c-n7th5-rr8zm-hy5m2-zbawp-bhcmt-t5pj2-pd35d-ecxdg-z7sbk-jk6ld-th7rc-jfjna-ahbjt",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://reedsvillewv.gov/calendar/a79ks7b3pwyyhrr-4yd46-285f6-84f6c-n7th5-rr8zm-hy5m2-zbawp-bhcmt-t5pj2-pd35d-ecxdg-z7sbk-jk6ld-th7rc-jfjna",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://reedsvillewv.gov/calendar/a79ks7b3pwyyhrr-4yd46-285f6-84f6c-n7th5-rr8zm-hy5m2-zbawp-bhcmt-t5pj2-pd35d",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://reedsvillewv.gov/calendar/a79ks7b3pwyyhrr-4yd46-285f6-84f6c-n7th5-rr8zm-hy5m2",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://reedsvillewv.gov/calendar/a79ks7b3pwyyhrr-4yd46-285f6-84f6c-n7th5-rr8zm",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ripley-city-jackson-wv",
+  "name": "City of Ripley",
+  "county": "Jackson",
+  "population": "3067",
+  "pages": [
+   [
+    "https://www.cityofripley.org/city-council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofripley.org/city-council-agendas.html",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ronceverte-city-greenbrier-wv",
+  "name": "City of Ronceverte",
+  "county": "Greenbrier",
+  "population": "1510",
+  "pages": [
+   [
+    "https://cityofroncevertewv.gov/government/meeting_agendas___minutes/agendas.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://cityofroncevertewv.gov/government/meeting_agendas___minutes/minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-charleston-city-kanawha-wv",
+  "name": "City of South Charleston",
+  "county": "Kanawha",
+  "population": "13177",
+  "pages": [
+   [
+    "https://cityofsouthcharleston.com/government/online-council-meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "st-albans-city-kanawha-wv",
+  "name": "City of St. Albans",
+  "county": "Kanawha",
+  "population": "10301",
+  "pages": [
+   [
+    "https://stalbanswv.com/documents/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "star-city-town-monongalia-wv",
+  "name": "Star City Town",
+  "county": "Monongalia",
+  "population": "1803",
+  "pages": [
+   [
+    "https://www.starcitywv.com/minutes/2024-2025-council-meeting-minutes-2/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.starcitywv.com/minutes/2024-2025-council-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.starcitywv.com/minutes/2024-2025-council-meeting-minutes-2-2/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "summersville-city-nicholas-wv",
+  "name": "City of Summersville",
+  "county": "Nicholas",
+  "population": "3326",
+  "pages": [
+   [
+    "https://www.summersvillewv.org/meetings-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "tucker-county-tucker-wv",
+  "name": "Tucker County",
+  "county": "Tucker",
+  "population": "6540",
+  "pages": [
+   [
+    "https://tuckercountycommission.com/agendas",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://tuckercountycommission.com/planning-commission",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "upshur-county-upshur-wv",
+  "name": "Upshur County",
+  "county": "Upshur",
+  "population": "23758",
+  "pages": [
+   [
+    "https://www.upshurcounty.org/agenda_and_minutes/index.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "white-hall-town-marion-wv",
+  "name": "White Hall Town",
+  "county": "Marion",
+  "population": "704",
+  "pages": [
+   [
+    "https://www.townofwhitehallwv.org/council-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.townofwhitehallwv.org/agendas",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "winfield-town-putnam-wv",
+  "name": "Winfield Town",
+  "county": "Putnam",
+  "population": "2428",
+  "pages": [
+   [
+    "https://www.cityofwinfield.net/city-council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.cityofwinfield.net/sanitary-board",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.cityofwinfield.net/planning-commission",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.cityofwinfield.net/board-of-zoning-and-appeals",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ }
+]
