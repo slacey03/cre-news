@@ -138,5 +138,12 @@
 "found": null,
 "new": null,
 "error": "https://westreadingborough.com/borough-council/borough-council-meeting-agendas/: HTTPSConnectionPool(host='westreadingborough.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='westreadingborough.com', port=443) at 0x7f9a735eafc0>, 'Conn"
+},
+{
+"run_at": "2026-12-14T12:49:30+00:00",
+"status": "ok",
+"found": 571,
+"new": 0,
+"error": null
 }
 ]
