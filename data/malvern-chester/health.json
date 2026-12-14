@@ -131,5 +131,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.malvern.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.malvern.org', port=443) at 0x72ffa81a6270>, 'Connection to www.malvern.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-14T02:00:08+00:00",
+"status": "ok",
+"found": 117,
+"new": 0,
+"error": null
 }
 ]
