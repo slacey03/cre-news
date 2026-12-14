@@ -269,6 +269,21 @@
   "title": "22 September 2025 Council Agenda",
   "url": "https://dunmorepa.gov/wp-content/uploads/2025/09/22-September-2025-Council-Agenda.pdf"
  },
+ "agenda72b0f4ec88ee": {
+  "board": "Borough Council",
+  "chars": 1133,
+  "collected_at": "2026-12-14T02:00:54+00:00",
+  "county": "Lackawanna",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Dunmore Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://dunmorepa.gov/meeting-minutes/",
+  "title": "14 December 2026 Council Agenda",
+  "url": "https://dunmorepa.gov/wp-content/uploads/2026/12/14-December-2026-Council-Agenda.pdf"
+ },
  "agenda73a4255a41c3": {
   "board": "Borough Council",
   "chars": 198,
@@ -733,6 +748,21 @@
   "source_page": "https://dunmorepa.gov/meeting-minutes/",
   "title": "13 July 2026 Council Minutes",
   "url": "https://dunmorepa.gov/wp-content/uploads/2026/08/13-July-2026-Council-Minutes.pdf"
+ },
+ "minutes07b5912196af": {
+  "board": "Borough Council",
+  "chars": 9080,
+  "collected_at": "2026-12-14T02:01:00+00:00",
+  "county": "Lackawanna",
+  "kind": "minutes",
+  "meeting_date": "2026-12-10",
+  "municipality": "Dunmore Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://dunmorepa.gov/meeting-minutes/",
+  "title": "Unpaid Bills 12-10-26",
+  "url": "https://dunmorepa.gov/wp-content/uploads/2026/12/Unpaid-Bills-12-10-26.pdf"
  },
  "minutes089c92e50171": {
   "board": "Borough Council",
@@ -1708,6 +1738,21 @@
   "source_page": "https://dunmorepa.gov/meeting-minutes/",
   "title": "Treasurer\u2019s Report April 2026",
   "url": "https://dunmorepa.gov/wp-content/uploads/2026/05/Treasurers-Report-April-2026.pdf"
+ },
+ "minutesf515e196e22f": {
+  "board": "Borough Council",
+  "chars": 2453,
+  "collected_at": "2026-12-14T02:00:49+00:00",
+  "county": "Lackawanna",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Dunmore Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://dunmorepa.gov/meeting-minutes/",
+  "title": "Treasurer\u2019s Report November 2026",
+  "url": "https://dunmorepa.gov/wp-content/uploads/2026/12/Treasurers-Report-November-2026.pdf"
  },
  "minutesfe4906c1e8d9": {
   "board": "Borough Council",
