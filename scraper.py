@@ -299,6 +299,9 @@ CRE_TERMS = {
     "retail": 2, "warehouse": 2, "industrial": 2, "office space": 2,
     "hotel": 2, "boutique hotel": 2, "event venue": 2, "banquet hall": 2,
     "apartment complex": 2, "apartment building": 2, "apartments": 2, "multifamily": 2,
+    # Dec 2026: anchors that were missing
+    "data center": 3, "square-foot": 2, "square feet": 2, "-unit": 2, "housing": 2, "headquarters": 2,
+    "campus": 1, "plant": 1, "manufacturer": 1, "chain": 1, "branch": 1, "grocer": 1, "motel": 1,
     "townhomes": 2, "condominiums": 2, "condos": 2,
     "assisted living": 2, "senior living": 2, "memory care": 2,
     "urgent care": 2, "medical office": 2, "outpatient": 2, "clinic": 2,
@@ -428,10 +431,8 @@ CONTEXT_ONLY_TERMS = {
     "inks deal", "inked a deal", "proposed", "proposal", "pitched", "proposing", "renovation", "renovating",
     "renovated", "demolished", "demolition", "groundwork", "now open", "coming soon", "seeks approval",
     "seeking approval", "seek approval", "former site of", "former space", "long-vacant",
-    # everyday words, and names that are also ordinary words or town names
-    "building", "site", "property", "facility", "owner", "investor", "township", "borough", "supervisors",
-    "construction", "target", "courtyard", "fairfield", "spa", "deli", "ups ", "amazon", "taco", "burger", "hot dog",
-    "ice cream", "smoothie",
+    # government words, and brand names that are also ordinary words or town names
+    "township", "borough", "supervisors", "owner", "investor", "target", "courtyard", "fairfield", "ups ", "spa",
 }
 
 # ===== STATE-EXCLUSION LOGIC (v7) =====
