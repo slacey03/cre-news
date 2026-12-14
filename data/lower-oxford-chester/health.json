@@ -152,5 +152,12 @@
 "found": 123,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-14T12:51:28+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
 }
 ]
