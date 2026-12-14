@@ -1259,15 +1259,35 @@
   "pages": [
    [
     "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=1&Itemid=1087",
-    "Planning Commission",
+    null,
     {
-     "kind": "minutes"
+     "doc": "option=com_edocman&task=document\\.download&id=\\d+",
+     "default": "Board of Supervisors"
+    }
+   ],
+   [
+    "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=1&Itemid=1087&limitstart=5",
+    null,
+    {
+     "doc": "option=com_edocman&task=document\\.download&id=\\d+",
+     "default": "Board of Supervisors"
     }
    ],
    [
     "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=2&Itemid=1087",
-    "Planning Commission",
-    {}
+    null,
+    {
+     "doc": "option=com_edocman&task=document\\.download&id=\\d+",
+     "default": "Board of Supervisors"
+    }
+   ],
+   [
+    "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=2&Itemid=1087&limitstart=5",
+    null,
+    {
+     "doc": "option=com_edocman&task=document\\.download&id=\\d+",
+     "default": "Board of Supervisors"
+    }
    ]
   ]
  },
@@ -4200,12 +4220,16 @@
    [
     "http://twp.south-lebanon.pa.us/1033/Board-of-Supervisors",
     "Board of Supervisors",
-    {}
+    {
+     "doc": "/DocumentCenter/View/\\d+"
+    }
    ],
    [
     "http://twp.south-lebanon.pa.us/1025/Boards-Commissions",
     "Township Meetings",
-    {}
+    {
+     "doc": "/DocumentCenter/View/\\d+"
+    }
    ]
   ]
  },
