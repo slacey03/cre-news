@@ -221,6 +221,9 @@ if os.path.exists(_AUTO):
 # Not yet: Maidencreek (files on Dropbox, no year in links), West Reading (nothing posted since late 2025),
 # Sinking Spring, Shoemakersville, Bernville, Bethel and Penn (no recent agendas/minutes online).
 # Not collected: Robeson and Brecknock townships post their files on a host whose robots.txt disallows automated access
+# Checked Dec 14, 2026 (0 found every run, nothing to fix on our side): arnold-westmoreland posts each agenda as a Google
+# Drive file and Drive's robots.txt disallows downloads; tobyhanna-monroe has not posted any 2026 files yet (2025 ones
+# are collected); north-heidelberg-berks, benner-centre pages carry no current agendas or minutes.
 # (irp.cdn-website.com). Needs the township's permission or another source.
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
@@ -458,6 +461,7 @@ def collect(site):
     todo = [d for d in listing.values() if d["meeting_date"] >= cutoff and d["doc_id"] not in index]
     FOUND[key] = len(listing)
     print(f"[{key}] {len(listing)} dated documents listed, {len(todo)} new within {LOOKBACK_DAYS} days")
+    saved = 0
 
     for d in sorted(todo, key=lambda x: x["meeting_date"]):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
@@ -479,10 +483,13 @@ def collect(site):
             print(f"  ! {d['doc_id']} {d['url']}: {str(e)[:120]}")
             continue
         index[d["doc_id"]] = rec
+        saved += 1
         print(f"  + {d['meeting_date']} {d['board']} {d['kind']} ({rec['pages']}p, {rec['chars']} chars) {d['title'][:60]}")
         json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
     json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
-    return len(todo)
+    if todo and not saved:   # every new file failed to download: say so in health instead of reporting them as new
+        raise RuntimeError(f"{len(todo)} new documents listed but none could be saved")
+    return saved
 
 
 if __name__ == "__main__":
