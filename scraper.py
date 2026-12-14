@@ -1023,8 +1023,9 @@ def keep_history(articles, path="articles.json"):
     for a in old:
         if a.get("id") in seen_ids or norm(a) in seen_titles:
             continue
-        if any(t in normalize_text((a.get("title") or "") + " " + (a.get("summary") or "")) for t in EXCLUDE_TERMS):
-            continue   # filters added later also clean what's already saved
+        geo, topic, _ = article_score(a.get("title") or "", a.get("summary") or "")
+        if not geo or topic < 3:
+            continue   # the same rule new stories get, so filters added later also clean what's already saved
         age_days = (now_ts - a["published_ts"]) / 86400 if a.get("published_ts") else 999
         a["rank_score"] = round(a.get("topic_score", 0) * 2 + max(0, 30 - age_days) / 30 * 10, 2)
         articles.append(a); seen_ids.add(a.get("id")); seen_titles.add(norm(a)); kept += 1
