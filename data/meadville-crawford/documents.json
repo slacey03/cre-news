@@ -824,6 +824,21 @@
   "title": "Agenda",
   "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2025/12.16.25/December 16, 2025 Regular Meeting Agenda.pdf?t=202512121120430"
  },
+ "agendac16ad931554b": {
+  "board": "Borough Council",
+  "chars": 370,
+  "collected_at": "2026-12-14T02:01:50+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Agenda",
+  "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2026/12.15.26/12.15.2026 Public Hearing Agenda - 2027 Budget Ordinance.pdf?t=202612131007060"
+ },
  "agendac3e7d9ab23b9": {
   "board": "Borough Council",
   "chars": 1046,
@@ -1018,6 +1033,21 @@
   "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
   "title": "Agenda",
   "url": "https://www.cityofmeadville.org/12.17.2024 Public Hearing Agenda - Liquor License RAN Investments.docx?t=202412131306550"
+ },
+ "agendaeb7fa2b532ea": {
+  "board": "Borough Council",
+  "chars": 1521,
+  "collected_at": "2026-12-14T02:01:55+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Agenda",
+  "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2026/12.15.26/12.15.2026 Regular Meeting Agenda.pdf?t=202612131037210"
  },
  "agendaf2a82ada2d24": {
   "board": "Borough Council",
