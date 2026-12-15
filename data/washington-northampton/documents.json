@@ -71,6 +71,24 @@
   "text": "Planning Commission",
   "url": "https://washington-township.com/agendas/planagenda.pdf"
  },
+ "agenda_planning-commission_2026-12-15_246fd60a50": {
+  "board": "Planning Commission",
+  "chars": 604,
+  "collected_at": "2026-12-15T02:10:09+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "246fd60a5036acf95908aaf9b0b22ff6079c18ab9cea51392a2f8e9f1869d128",
+  "source_page": "https://washington-township.com/",
+  "text": "Planning Commission",
+  "url": "https://washington-township.com/agendas/planagenda.pdf"
+ },
  "agenda_zoning-hearing-board_2026-12-07_5656dbf7fd": {
   "board": "Zoning Hearing Board",
   "chars": 123,
