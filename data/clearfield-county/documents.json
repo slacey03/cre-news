@@ -1,0 +1,47 @@
+{
+ "agenda_08262026-440": {
+  "board": "Planning",
+  "chars": 12964,
+  "collected_at": "2026-12-15T07:46:08+00:00",
+  "county": "Clearfield",
+  "doc_id": "agenda_08262026-440",
+  "kind": "agenda",
+  "meeting_date": "2026-08-26",
+  "municipality": "Clearfield County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "title": "Planning Regular Meeting Agenda (PDF)",
+  "url": "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_08262026-440"
+ },
+ "agenda_10282026-454": {
+  "board": "Planning",
+  "chars": 15542,
+  "collected_at": "2026-12-15T07:45:58+00:00",
+  "county": "Clearfield",
+  "doc_id": "agenda_10282026-454",
+  "kind": "agenda",
+  "meeting_date": "2026-10-28",
+  "municipality": "Clearfield County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Planning Regular Meeting Agenda (PDF)",
+  "url": "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_10282026-454"
+ },
+ "agenda_11182026-459": {
+  "board": "Planning",
+  "chars": 11600,
+  "collected_at": "2026-12-15T07:45:47+00:00",
+  "county": "Clearfield",
+  "doc_id": "agenda_11182026-459",
+  "kind": "agenda",
+  "meeting_date": "2026-11-18",
+  "municipality": "Clearfield County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Planning Regular Meeting Agenda (PDF)",
+  "url": "https://clearfieldcountypa.gov/AgendaCenter/ViewFile/Agenda/_11182026-459"
+ }
+}
