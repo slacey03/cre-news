@@ -27,7 +27,8 @@ NEWS_RETAIL = re.compile(
     r"tractor supply|five below|tj ?maxx|ross|burlington|hobby lobby|trader joe|whole foods|planet fitness|pizza|"
     r"brewery|cafe|coffee|bakery|eatery|diner|steakhouse|burger|chicken)\b", re.I)
 NEWS_SKIP = re.compile(r"real estate transactions|property transfers|deeds recorded|obituar|police|crash|arrest|"
-                       r"lottery|recipe|review:|best .* in pa|weather", re.I)
+                       r"lottery|recipe|review:|best .* in pa|weather|attorney|law (firm|office)|insurance agency|"
+                       r"parking garage|\bgarage\b|apartments?\b|school|hospital", re.I)
 
 OPEN_STAGES = re.compile(r"open|clos|construction|coming soon|hiring", re.I)
 APPROVED = re.compile(r"approv|granted", re.I)
@@ -51,7 +52,10 @@ def size_of(r):
 def link_of(r):
     tl = [t for t in (r.get("timeline") or []) if isinstance(t, dict) and t.get("url")]
     tl.sort(key=lambda t: str(t.get("date") or ""), reverse=True)
-    return tl[0]["url"] if tl else None
+    if not tl:
+        return None
+    t = tl[0]
+    return t.get("source_page") if "webapi." in t["url"] and t.get("source_page") else t["url"]
 
 
 def next_meeting(r):
@@ -144,19 +148,37 @@ def main():
     cur.execute("select data from news_articles where published_ts > extract(epoch from now() - %s::interval) "
                 "order by (data->>'rank_score')::float desc nulls last", (f"{DAYS} days",))
     news = [r[0] for r in cur.fetchall()]
-    lv_news, pa_news, titles = [], [], set()
+    lv_news, pa_news, titles, word_sets = [], [], set(), []
+    STOP = set("the a an and of in to for at on with new is its this pa pa. pennsylvania county lehigh valley".split())
+    words = lambda x: {w for w in re.findall(r"[a-z0-9']+", x.lower()) if w not in STOP and len(w) > 2}
+    listed = [words(r["name"] or "") for r in proposed + approved + storefront]
+    GENERIC = {"convenience", "store", "restaurant", "retail", "subdivision", "land", "development", "proposed", "shopping",
+               "center", "plaza", "personal", "vehicle", "food", "fuel", "with", "former"}
+    keys = set()
+    for r in proposed + approved + storefront:
+        for w in re.findall(r"[a-z0-9']+", (r["name"] or "").lower()):
+            if len(w) >= 4 and w not in GENERIC and w not in STOP and not w.isdigit():
+                keys.add(w); break
+    listed_text = [f"{r['name']} {r['request'] or ''}".lower() for r in proposed + approved + storefront]
     for n in news:
         t = (n.get("title") or "").split(" - ")[0].strip()
         blob = f"{t} {n.get('summary') or ''}"
         key = re.sub(r"\W+", "", t.lower())[:50]
         if not t or key in titles or NEWS_SKIP.search(blob) or not NEWS_RETAIL.search(blob):
             continue
-        titles.add(key)
+        ws = words(t)
+        if any(len(ws & o) >= max(3, 0.5 * min(len(ws), len(o))) for o in word_sets):
+            continue
+        titles.add(key); word_sets.append(ws)
         src = n.get("outlet") or n.get("source") or n.get("domain") or ""
         src = src.replace("Google News: ", "").split(" \"")[0]
         place = n.get("place") or ", ".join(n.get("counties") or [])
         entry = (t, place, src, n.get("link"))
         if any(cty in LV for cty in (n.get("counties") or [])):
+            low = blob.lower()
+            if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in keys) or \
+               any(len(words(blob) & words(lt)) >= 5 for lt in listed_text):
+                continue   # already in the project sections above
             lv_news.append(entry)
         else:
             pa_news.append(entry)
@@ -175,7 +197,7 @@ def main():
         section("Lehigh Valley retail in the news", news_rows(lv_news, 6)),
         section("Around Pennsylvania", news_rows(pa_news, 6)),
     ])
-    week = SINCE + dt.timedelta(days=1)
+    week = TODAY - dt.timedelta(days=TODAY.weekday())   # this Monday
     title = f"Lehigh Valley Retail Update — Week of {week.strftime('%B')} {week.day}, {week.year}"
     doc = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><title>{esc(title)}</title></head>
 <body style="margin:0;background:#ffffff">
