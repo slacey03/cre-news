@@ -21,11 +21,16 @@ PAGES = {
  "beaver-county": "http://www.beavercountypa.gov/departments/planning-commission/planning-commission",
  "lawrence-county": "https://lawrencecountypa.gov/departments/planning-community-development/",
 }
-s = PoliteSession() if callable(PoliteSession) else requests.Session()
+import urllib.robotparser
+from urllib.parse import urlparse
 for k, u in PAGES.items():
     try:
-        r = s.get(u) if hasattr(s, "get") else requests.get(u, headers={"User-Agent": UA}, timeout=30)
-        html = r.text if r is not None and getattr(r, "status_code", 0) == 200 else None
+        h = urlparse(u).scheme + "://" + urlparse(u).netloc
+        rp = urllib.robotparser.RobotFileParser(); rr = requests.get(h + "/robots.txt", headers={"User-Agent": UA}, timeout=20)
+        rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
+        if not rp.can_fetch(UA, u): print("T", k, "robots disallows"); continue
+        r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
+        html = r.text if r.status_code == 200 else None
     except Exception as e:
         html = None; print("T", k, "error", str(e)[:80]); continue
     if not html: print("T", k, "no page (blocked or error)", getattr(r, "status_code", None)); continue
