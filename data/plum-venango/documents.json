@@ -584,6 +584,36 @@
   "title": "Voting Meeting Agenda",
   "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Agenda/_12142026-89"
  },
+ "agenda_12152026-90": {
+  "board": "Zoning Hearing Board",
+  "chars": 687,
+  "collected_at": "2026-12-15T02:09:28+00:00",
+  "county": "Venango",
+  "doc_id": "agenda_12152026-90",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Plum Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "ZHB Agenda",
+  "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Agenda/_12152026-90"
+ },
+ "agenda_12212026-91": {
+  "board": "Planning Commission",
+  "chars": 1581,
+  "collected_at": "2026-12-15T02:09:17+00:00",
+  "county": "Venango",
+  "doc_id": "agenda_12212026-91",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Plum Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Agenda",
+  "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Agenda/_12212026-91"
+ },
  "minutes_01052026-42": {
   "board": "Borough Council",
   "chars": 2426,

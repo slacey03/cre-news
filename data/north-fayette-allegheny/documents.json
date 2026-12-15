@@ -539,6 +539,21 @@
   "title": "Planning Commission Meeting",
   "url": "https://www.northfayettepa.gov/AgendaCenter/ViewFile/Agenda/_12032026-1036"
  },
+ "agenda_12152026-1066": {
+  "board": "Board of Supervisors",
+  "chars": 56176,
+  "collected_at": "2026-12-15T02:09:07+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12152026-1066",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "North Fayette Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "6:00 P.M. Board of Supervisors Meeting",
+  "url": "https://www.northfayettepa.gov/AgendaCenter/ViewFile/Agenda/_12152026-1066"
+ },
  "agenda_12172026-1063": {
   "board": "Zoning Hearing Board",
   "chars": 3214,
