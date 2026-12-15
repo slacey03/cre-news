@@ -368,9 +368,12 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
     best = {}
     for a in soup.find_all("a", href=True):
-        url = urljoin(page_url, a["href"].strip()).split("#")[0]
+        # browsers read "\" as "/" in web links (Turtle Creek: images\pdfs\2026\...) and forgive a doubled
+        # scheme typo (East Franklin: "hhttps://"); do the same so those files download
+        href = re.sub(r"^h(https?://)", r"\1", a["href"].strip().replace("\\", "/"), flags=re.I)
+        url = urljoin(page_url, href).split("#")[0]
         if base:
-            via_base = urljoin(base, a["href"].strip()).split("#")[0]
+            via_base = urljoin(base, href).split("#")[0]
             if urlparse(via_base).path != urlparse(url).path:
                 url = via_base
         if not doc_rx.search(url):
@@ -491,7 +494,7 @@ def collect(site):
     todo = [d for d in listing.values() if d["meeting_date"] >= cutoff and d["doc_id"] not in index]
     FOUND[key] = len(listing)
     print(f"[{key}] {len(listing)} dated documents listed, {len(todo)} new within {LOOKBACK_DAYS} days")
-    saved = 0
+    saved = dead = 0
 
     for d in sorted(todo, key=lambda x: x["meeting_date"]):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
@@ -508,16 +511,20 @@ def collect(site):
             else:
                 raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
             rec.update(pages=pages_n, chars=len(text.strip()), needs_ocr=needs_ocr, ocr=needs_ocr)
+            # PDFs can carry broken characters (lone surrogates) that can't be written as UTF-8: replace them
+            text = text.encode("utf-8", "replace").decode("utf-8")
             open(os.path.join(text_dir, d["doc_id"] + ".txt"), "w").write(text)
         except Exception as e:
             print(f"  ! {d['doc_id']} {d['url']}: {str(e)[:120]}")
+            if re.search(r"\b(404|410) Client Error", str(e)):
+                dead += 1   # the town's own link points at a missing file: nothing we can fix
             continue
         index[d["doc_id"]] = rec
         saved += 1
         print(f"  + {d['meeting_date']} {d['board']} {d['kind']} ({rec['pages']}p, {rec['chars']} chars) {d['title'][:60]}")
         json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
     json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
-    if todo and not saved:   # every new file failed to download: say so in health instead of reporting them as new
+    if todo and not saved and dead < len(todo):   # every new file failed to download: say so in health instead of reporting them as new
         raise RuntimeError(f"{len(todo)} new documents listed but none could be saved")
     return saved
 
