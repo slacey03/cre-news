@@ -89,6 +89,21 @@
   "title": "Agenda",
   "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2025/01.06 Final & Board of Health/01.06.2025 Final Meeting of Council.pdf?t=202412310924580"
  },
+ "agenda17beb27b4ead": {
+  "board": "Borough Council",
+  "chars": 370,
+  "collected_at": "2026-12-15T12:46:01+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Agenda",
+  "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2026/12.15.26/12.15.2026 Public Hearing Agenda - 2027 Budget Ordinance.pdf?t=202612131039150"
+ },
  "agenda18e15f85aaf2": {
   "board": "Borough Council",
   "chars": 1144,
@@ -823,6 +838,21 @@
   "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
   "title": "Agenda",
   "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2025/12.16.25/December 16, 2025 Regular Meeting Agenda.pdf?t=202512121120430"
+ },
+ "agendac160963bb1a7": {
+  "board": "Borough Council",
+  "chars": 1507,
+  "collected_at": "2026-12-15T12:46:06+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Agenda",
+  "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2026/12.15.26/12.15.2026 Regular Meeting Agenda.pdf?t=202612150723280"
  },
  "agendac16ad931554b": {
   "board": "Borough Council",
