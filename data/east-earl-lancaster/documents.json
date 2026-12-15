@@ -164,6 +164,21 @@
   "title": "Board of Supervisor's Meeting Minutes - September 8, 2026",
   "url": "https://www.eastearltwp.org/index.php?option=com_edocman&task=document.download&id=414&Itemid=1087"
  },
+ "minutes528a6b3d096a": {
+  "board": "Governing Body",
+  "chars": 9676,
+  "collected_at": "2026-12-15T02:09:58+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "East Earl Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=1&Itemid=1087",
+  "title": "Board of Supervisors Meeting Minutes - November 10, 2026",
+  "url": "https://www.eastearltwp.org/index.php?option=com_edocman&task=document.download&id=424&Itemid=1087"
+ },
  "minutes5529b4924cdf": {
   "board": "Planning Commission",
   "chars": 4024,

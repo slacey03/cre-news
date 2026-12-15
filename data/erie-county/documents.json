@@ -1,0 +1,47 @@
+{
+ "agenda2e0e836a5a8d": {
+  "board": "County Planning Commission",
+  "chars": 3038,
+  "collected_at": "2026-12-15T02:08:49+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Erie County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+  "title": "Meeting Agenda",
+  "url": "https://eriecountypa.gov/wp-content/uploads/2026/12/December-10-2026-Meeting-Agenda.pdf"
+ },
+ "agenda3d28a41b8cd4": {
+  "board": "County Planning Commission",
+  "chars": 3214,
+  "collected_at": "2026-12-15T02:08:44+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-08-13",
+  "municipality": "Erie County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+  "title": "Meeting Agenda",
+  "url": "https://eriecountypa.gov/wp-content/uploads/2026/08/August-13-2026-AgendaCopy.pdf"
+ },
+ "agenda46227848207a": {
+  "board": "County Planning Commission",
+  "chars": 3145,
+  "collected_at": "2026-12-15T02:08:39+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-06-11",
+  "municipality": "Erie County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+  "title": "Meeting Agenda",
+  "url": "https://eriecountypa.gov/wp-content/uploads/2026/06/June-11-2026-Agenda-Planning.pdf"
+ }
+}
