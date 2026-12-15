@@ -1,64 +1,35 @@
-"""Probe: find each PA county planning commission's agenda/minutes pages (robots.txt respected). Read-only; writes nothing."""
-import re, sys, json, time, collections, urllib.robotparser, requests
-from urllib.parse import urljoin, urlparse
-from concurrent.futures import ThreadPoolExecutor
-from bs4 import BeautifulSoup
-UA = "ZoningTrackBot/1.0 (+https://zoningtrack.com; hello@zoningtrack.com)"
-H = {"User-Agent": UA}
-W = "https://en.wikipedia.org/wiki/"
-sys.path.insert(0, "tools")
-from pa_regions import COUNTY_REGION
-counties = [(c + " County", "/wiki/" + c.replace(" ", "_") + "_County,_Pennsylvania") for c in sorted(COUNTY_REGION)]
-print("T counties:", len(counties))
-def site(href):
-    s = BeautifulSoup(requests.get("https://en.wikipedia.org" + href, headers=H, timeout=30).text, "html.parser")
-    for tr in s.select("table.infobox tr"):
-        if tr.th and "Website" in tr.th.get_text():
-            a = tr.select_one("a[href^=http]")
-            return a["href"] if a else None
-robots = {}
-def ok(u):
-    h = urlparse(u).scheme + "://" + urlparse(u).netloc
-    if h not in robots:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            r = requests.get(h + "/robots.txt", headers=H, timeout=20); rp.parse(r.text.splitlines() if r.status_code == 200 else [])
-        except Exception: rp.parse([])
-        robots[h] = rp
-    return robots[h].can_fetch(UA, u)
-def get(u):
-    if not ok(u): return None
+"""Probe: test the collector's page reader on county planning commission pages (robots.txt respected). Read-only."""
+import sys, collections, requests
+sys.path.insert(0, "collectors")
+import pagewatch as P
+from civicplus import UA, PoliteSession
+PAGES = {
+ "carbon-county": "https://www.carboncountypa.gov/government/boards_authorities___commissions_/planning_commission.php",
+ "tioga-county": "http://www.tiogacountypa.us/departments/planning-commission/planning-commission-agenda",
+ "wyoming-county": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
+ "venango-county": "https://www.venangocountypa.gov/government/agendas/planning_commission_.php",
+ "erie-county": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
+ "crawford-county": "https://crawfordcountypa.net/government/planning/planning-commission/",
+ "montour-county": "https://www.montourcounty.gov/departments/planning-commission/meeting-agendas",
+ "monroe-county": "http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes",
+ "snyder-county": "http://www.snydercounty.org/departments/planning-commission/",
+ "susquehanna-county": "http://www.susqco.com/departments/planning-and-development/meetings-and-agendas",
+ "northumberland-county": "https://northumberlandcountypa.gov/public-meetings-and-agends/",
+ "elk-county": "https://countyofelkpa.gov/elk-county-offices/elk-county-planning-department/planning-dept-meeting-minutes-agendas/",
+ "forest-county": "https://www.co.forest.pa.us/departments/2023_meeting_information.php",
+ "fulton-county": "https://www.co.fulton.pa.us/planning-commission.php",
+ "beaver-county": "http://www.beavercountypa.gov/departments/planning-commission/planning-commission",
+ "lawrence-county": "https://lawrencecountypa.gov/departments/planning-community-development/",
+}
+s = PoliteSession() if callable(PoliteSession) else requests.Session()
+for k, u in PAGES.items():
     try:
-        r = requests.get(u, headers=H, timeout=25)
-        return r.text if r.status_code == 200 and "html" in r.headers.get("content-type", "") else None
-    except Exception: return None
-DOC = re.compile(r"\.pdf|ViewFile|showpublisheddocument|getmedia|DocumentCenter/View|/Document[_ ]Center/", re.I)
-PLAN = re.compile(r"planning", re.I)
-def scan(c):
-    name, href = c
-    try: home = site(href)
-    except Exception: home = None
-    if not home: return name, None, []
-    seen, found, queue = set(), [], [(home, 0)]
-    while queue and len(seen) < 25:
-        u, d = queue.pop(0)
-        if u in seen: continue
-        seen.add(u); html = get(u)
-        if not html: continue
-        for a in BeautifulSoup(html, "html.parser").find_all("a", href=True):
-            full = urljoin(u, a["href"]).split("#")[0]; txt = a.get_text(" ", strip=True)
-            blob = full + " " + txt
-            if DOC.search(full) and re.search(r"agenda|minutes|meeting", blob, re.I) and (PLAN.search(blob) or PLAN.search(u)):
-                found.append((u, txt[:60], full[:160]))
-            elif d < 2 and urlparse(full).netloc.endswith(urlparse(home).netloc.removeprefix("www.")) and (PLAN.search(blob) or (d == 1 and re.search(r"agenda|minutes|meeting", blob, re.I))):
-                queue.append((full, d + 1))
-        time.sleep(0.5)
-    return name, home, found
-res = list(ThreadPoolExecutor(8).map(scan, counties))
-good = 0
-for name, home, found in sorted(res):
-    yrs = collections.Counter(re.findall(r"20(2[4-6])", " ".join(f[1] + f[2] for f in found)))
-    pages = collections.Counter(f[0] for f in found)
-    if found: good += 1
-    print(f"T {name:22s} docs {len(found):3d} | 2026:{yrs.get('26',0)} 2025:{yrs.get('25',0)} | page {pages.most_common(1)[0][0][:110] if pages else '-'} | site {home}")
-print("T counties with planning docs found:", good)
+        r = s.get(u) if hasattr(s, "get") else requests.get(u, headers={"User-Agent": UA}, timeout=30)
+        html = r.text if r is not None and getattr(r, "status_code", 0) == 200 else None
+    except Exception as e:
+        html = None; print("T", k, "error", str(e)[:80]); continue
+    if not html: print("T", k, "no page (blocked or error)", getattr(r, "status_code", None)); continue
+    docs = P.find_docs(html, u, "Planning Commission", {})
+    yrs = collections.Counter(str(d.get("meeting_date") or "")[:4] for d in docs)
+    print(f"T {k:22s} {len(docs):3d} docs {dict(sorted(yrs.items(), reverse=True)[:3])}")
+    for d in sorted(docs, key=lambda d: str(d.get('meeting_date')), reverse=True)[:3]: print("T    ", d.get("meeting_date"), "|", (d.get("title") or "")[:70], "|", (d.get("url") or "")[-60:])
