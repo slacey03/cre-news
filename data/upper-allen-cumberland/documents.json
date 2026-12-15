@@ -1784,6 +1784,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/04-15-26 BOC Agenda.pdf?t=202604101438300"
  },
+ "agendae9f914ed219e": {
+  "board": "Township Meetings",
+  "chars": 1380,
+  "collected_at": "2026-12-15T02:11:10+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.uatwp.org/government/agendas_minutes/../agendas___minutes/public_improvements_stormwater_improvements_committee.php",
+  "title": "Agenda",
+  "url": "https://www.uatwp.org/12-15-2026 PI SI Agenda-Revised.pdf?t=202612140824000"
+ },
  "agendaec72459cbaab": {
   "board": "Township Meetings",
   "chars": 1526,
