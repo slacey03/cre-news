@@ -418,5 +418,35 @@
   "source_page": "https://northfranklin.org/2025-meeting-minutes/",
   "title": "05/13/2025",
   "url": "http://northfranklin.org/wp-content/uploads/2025/06/minutes-May-13-2025.pdf"
+ },
+ "minuteseb9ea9c68b9c": {
+  "board": "Township Meetings",
+  "chars": 5559,
+  "collected_at": "2026-12-15T02:11:17+00:00",
+  "county": "Washington",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "North Franklin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://northfranklin.org/2026-meeting-minutes/",
+  "title": "11/10/26",
+  "url": "http://northfranklin.org/wp-content/uploads/2026/12/minutes-November-10-2026.pdf"
+ },
+ "minutesf6124e5a2981": {
+  "board": "Township Meetings",
+  "chars": 5632,
+  "collected_at": "2026-12-15T02:11:15+00:00",
+  "county": "Washington",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "North Franklin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://northfranklin.org/2026-meeting-minutes/",
+  "title": "10/13/2026",
+  "url": "http://northfranklin.org/wp-content/uploads/2026/12/minutes-october-13-2026.pdf"
  }
 }

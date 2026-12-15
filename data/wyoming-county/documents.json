@@ -1,0 +1,62 @@
+{
+ "minutes382551893ec2": {
+  "board": "County Planning Commission",
+  "chars": 35772,
+  "collected_at": "2026-12-15T02:08:54+00:00",
+  "county": "Wyoming",
+  "kind": "minutes",
+  "meeting_date": "2026-09-01",
+  "municipality": "Wyoming County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
+  "title": "Meeting Minutes September 2026 FINAL",
+  "url": "https://wyomingcountypa.gov/wp-content/uploads/Meeting-Minutes-September-2026-FINAL.pdf"
+ },
+ "minutes3fbaff4faeb8": {
+  "board": "County Planning Commission",
+  "chars": 17181,
+  "collected_at": "2026-12-15T02:08:49+00:00",
+  "county": "Wyoming",
+  "kind": "minutes",
+  "meeting_date": "2026-08-01",
+  "municipality": "Wyoming County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
+  "title": "Meeting Minutes August 2026 FINAL",
+  "url": "https://wyomingcountypa.gov/wp-content/uploads/Meeting-Minutes-August-2026-FINAL.pdf"
+ },
+ "minutes6f1ef481a553": {
+  "board": "County Planning Commission",
+  "chars": 19152,
+  "collected_at": "2026-12-15T02:09:00+00:00",
+  "county": "Wyoming",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "Wyoming County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
+  "title": "Meeting Minutes October 2026 FINAL",
+  "url": "https://wyomingcountypa.gov/wp-content/uploads/Meeting-Minutes-October-2026-FINAL.pdf"
+ },
+ "minutesd89359d81298": {
+  "board": "County Planning Commission",
+  "chars": 56626,
+  "collected_at": "2026-12-15T02:08:41+00:00",
+  "county": "Wyoming",
+  "kind": "minutes",
+  "meeting_date": "2026-07-01",
+  "municipality": "Wyoming County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "source_page": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
+  "title": "Meeting Minutes July 2026 FINAL",
+  "url": "https://wyomingcountypa.gov/wp-content/uploads/Meeting-Minutes-July-2026-FINAL.pdf"
+ }
+}
