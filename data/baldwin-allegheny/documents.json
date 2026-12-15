@@ -449,6 +449,21 @@
   "title": "Borough Council Agenda Meeting of December 8, 2026",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_12082026-416"
  },
+ "agenda_12152026-417": {
+  "board": "Borough Council",
+  "chars": 1552,
+  "collected_at": "2026-12-15T02:08:54+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12152026-417",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Borough Council Regular Meeting of December 15, 2026",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Agenda/_12152026-417"
+ },
  "minutes_01052026-383": {
   "board": "Borough Council",
   "chars": 6439,

@@ -584,6 +584,36 @@
   "title": "December Workshop Agenda",
   "url": "https://www.mediaborough.com/AgendaCenter/ViewFile/Agenda/_12032026-484"
  },
+ "agenda_12172026-486": {
+  "board": "Borough Council",
+  "chars": 2508,
+  "collected_at": "2026-12-15T02:09:06+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_12172026-486",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Media Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "December Council Meeting",
+  "url": "https://www.mediaborough.com/AgendaCenter/ViewFile/Agenda/_12172026-486"
+ },
+ "agenda_12172026-487": {
+  "board": "Borough Council",
+  "chars": 254,
+  "collected_at": "2026-12-15T02:09:16+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_12172026-487",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Media Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Public Hearing Agenda",
+  "url": "https://www.mediaborough.com/AgendaCenter/ViewFile/Agenda/_12172026-487"
+ },
  "minutes_01052026-382": {
   "board": "Borough Council",
   "chars": 5816,

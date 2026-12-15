@@ -314,6 +314,21 @@
   "title": "December 1, 2026 Womelsdorf Borough Council Meeting Agenda",
   "url": "https://www.womelsdorfborough.org/AgendaCenter/ViewFile/Agenda/_12012026-69"
  },
+ "agenda_12152026-70": {
+  "board": "Borough Council",
+  "chars": 2682,
+  "collected_at": "2026-12-15T02:08:52+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_12152026-70",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Womelsdorf Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "December 15, 2026 Womelsdorf Borough Workshop Meeting Agenda",
+  "url": "https://www.womelsdorfborough.org/AgendaCenter/ViewFile/Agenda/_12152026-70"
+ },
  "minutes_01052026-11": {
   "board": "Borough Council",
   "chars": 7077,

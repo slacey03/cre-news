@@ -1019,6 +1019,21 @@
   "title": "Historical Commission Meeting Agenda (PDF)",
   "url": "https://www.malvern.org/AgendaCenter/ViewFile/Agenda/_12082026-418"
  },
+ "agenda_12152026-422": {
+  "board": "Borough Council",
+  "chars": 291881,
+  "collected_at": "2026-12-15T02:09:08+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_12152026-422",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Malvern Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 149,
+  "title": "Borough Council Meeting Agenda (PDF)",
+  "url": "https://www.malvern.org/AgendaCenter/ViewFile/Agenda/_12152026-422"
+ },
  "minutes_01052026-185": {
   "board": "Borough Council",
   "chars": 11546,
