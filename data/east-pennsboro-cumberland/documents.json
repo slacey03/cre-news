@@ -14,6 +14,21 @@
   "title": "here",
   "url": "http://www.eastpennsboro.net/Agendas - East Pennsboro Authority - 2026 - EPTA - November 19 2026.pdf?t=202611250836490"
  },
+ "agenda43ad1d035e4b": {
+  "board": "Board of Commissioners",
+  "chars": 976,
+  "collected_at": "2026-12-15T02:12:15+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "Wednesday, December 16",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 Workshop Agenda.pdf?t=202612140913580"
+ },
  "agenda67391a273424": {
   "board": "Board of Commissioners",
   "chars": 762,
@@ -58,6 +73,21 @@
   "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
   "title": "Monday, December 7",
   "url": "http://www.eastpennsboro.net/12-07-26 Rec Board Agenda.pdf?t=202611301019240"
+ },
+ "agendaccb393cb7967": {
+  "board": "Board of Commissioners",
+  "chars": 3035,
+  "collected_at": "2026-12-15T02:12:10+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "Wednesday, December 16",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 BoC Meeting Agenda.pdf?t=202612140915110"
  },
  "agendad1202e98262e": {
   "board": "Board of Commissioners",

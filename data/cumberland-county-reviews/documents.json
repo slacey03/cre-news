@@ -1124,6 +1124,21 @@
   "title": "Grange Ph 2 3 4-PF-SLD-Review Report-2026-11-19",
   "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/56237/Grange-Ph-2-3-4-PF-SLD-Review-Report-2026-11-19"
  },
+ "reviewc115379dc39b": {
+  "board": "County Planning Review",
+  "chars": 111753,
+  "collected_at": "2026-12-15T02:16:11+00:00",
+  "county": "Cumberland",
+  "kind": "review",
+  "meeting_date": "2026-12-02",
+  "municipality": "Cumberland County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 14,
+  "source_page": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
+  "title": "UPI Acquisition Corporation-PF-LD-Review Report 2026-12-2",
+  "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/56255/UPI-Acquisition-Corporation-PF-LD-Review-Report-2026-12-2"
+ },
  "reviewc3060bde2d8d": {
   "board": "County Planning Review",
   "chars": 7867,
@@ -1468,5 +1483,20 @@
   "source_page": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
   "title": "Randy W. and Barbara S. Cassell-Final-SD-Review Report-2026-07-01",
   "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/55489/Randy-W-and-Barbara-S-Cassell-Final-SD-Review-Report-2026-07-01"
+ },
+ "reviewff5be33f9542": {
+  "board": "County Planning Review",
+  "chars": 30375,
+  "collected_at": "2026-12-15T02:16:00+00:00",
+  "county": "Cumberland",
+  "kind": "review",
+  "meeting_date": "2026-12-01",
+  "municipality": "Cumberland County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 17,
+  "source_page": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla",
+  "title": "PASA Properties LLC-F-LD-Review Report 2026-12-1",
+  "url": "https://www.cumberlandcountypa.gov/DocumentCenter/View/56254/PASA-Properties-LLC-F-LD-Review-Report-2026-12-1"
  }
 }

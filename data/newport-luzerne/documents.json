@@ -44,6 +44,21 @@
   "title": "3/17/2026 Planning Committee Agenda",
   "url": "https://www.newporttownship.org/_files/ugd/160730_0c46bb6082d04d10a75f5b855bc1d435.pdf"
  },
+ "agendab4a2d4c1071f": {
+  "board": "Planning Commission",
+  "chars": 1735,
+  "collected_at": "2026-12-15T02:14:02+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Newport Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.newporttownship.org/zoning-planning",
+  "title": "12/15/2026 Planning Committee Agenda.",
+  "url": "https://www.newporttownship.org/_files/ugd/160730_2d0a41b63e994d6182dbf01150987da0.pdf"
+ },
  "agendabc9645b5bb40": {
   "board": "Planning Commission",
   "chars": 570,
@@ -58,6 +73,21 @@
   "source_page": "https://www.newporttownship.org/zoning-planning",
   "title": "2/17/2026 Planning Committee Agenda",
   "url": "https://www.newporttownship.org/_files/ugd/160730_72ed8b8be14b466fa1b7cf0f67eb4bb2.pdf"
+ },
+ "agendaf56166106936": {
+  "board": "Board of Commissioners",
+  "chars": 1050,
+  "collected_at": "2026-12-15T02:13:57+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Newport Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.newporttownship.org/agpage",
+  "title": "12/15/2026 Agenda \u200b",
+  "url": "https://www.newporttownship.org/_files/ugd/160730_f9c6fdc5e155425c9b350caf4cbda882.pdf"
  },
  "minutes052e13a2329b": {
   "board": "Board of Commissioners",

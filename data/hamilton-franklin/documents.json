@@ -1,4 +1,19 @@
 {
+ "agenda6c2174528925": {
+  "board": "Planning Commission",
+  "chars": 638,
+  "collected_at": "2026-12-15T02:12:30+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Hamilton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://twphamiltonfranklinpa.org/meetings/",
+  "title": "Planning Commission Agenda December 15, 2026",
+  "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/htpc-agenda-12.15.26.pdf"
+ },
  "minutes056230057baf": {
   "board": "Planning Commission",
   "chars": 2335,

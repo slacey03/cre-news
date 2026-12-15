@@ -1,0 +1,32 @@
+{
+ "agenda1f8d3e08ca55": {
+  "board": "County Planning Commission",
+  "chars": 14448,
+  "collected_at": "2026-12-15T02:09:05+00:00",
+  "county": "Susquehanna",
+  "kind": "agenda",
+  "meeting_date": "2026-10-27",
+  "municipality": "Susquehanna County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "http://www.susqco.com/departments/planning-and-development/meetings-and-agendas",
+  "title": "October 27 2026 Tentative Agenda (opens in a new window)",
+  "url": "http://www.susqco.com/getmedia/ffcdd55c-2e12-4671-95d4-a512546b8302/October-27-2026-Tentative-Agenda.pdf"
+ },
+ "agenda6389b1a0b119": {
+  "board": "County Planning Commission",
+  "chars": 24352,
+  "collected_at": "2026-12-15T02:09:11+00:00",
+  "county": "Susquehanna",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Susquehanna County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 14,
+  "source_page": "http://www.susqco.com/departments/planning-and-development/meetings-and-agendas",
+  "title": "December 15 2026 Tentative Agenda (opens in a new window)",
+  "url": "http://www.susqco.com/getmedia/ce07f0e9-a96b-4af1-964d-d25f0313ad8b/December-15-2026-Tentative-Agenda.pdf"
+ }
+}
