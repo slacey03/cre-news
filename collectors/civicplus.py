@@ -160,6 +160,8 @@ MUNICIPALITIES = [
     {"key": "luzerne-county", "name": "Luzerne County Planning", "county": "Luzerne", "base": "https://www.luzernecounty.org", "boards": r"^planning commission"},
     {"key": "centre-county", "name": "Centre County Planning", "county": "Centre", "base": "https://www.centrecountypa.gov", "boards": r"^planning commission"},
     {"key": "butler-county", "name": "Butler County Planning", "county": "Butler", "base": "https://www.butlercountypa.gov", "boards": r"^planning( commission)?$"},
+    {"key": "clearfield-county", "name": "Clearfield County Planning", "county": "Clearfield", "base": "https://clearfieldcountypa.gov", "boards": r"planning"},
+    {"key": "juniata-county", "name": "Juniata County Planning", "county": "Juniata", "base": "https://www.juniataco.org", "boards": r"planning"},
 ]
 # Boards worth reading for development activity; parks, library, pension, police etc. are skipped
 KEEP_BOARD = re.compile(r"planning|zoning|council|supervisors|commissioners|redevelop|historic|harb|land develop|subdivision|"
