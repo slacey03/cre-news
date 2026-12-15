@@ -74,6 +74,36 @@
   "title": "February 2025 Meeting Agenda (Click Here)",
   "url": "https://www.turtlecreekborough.us/images/pdfs/2025/agenda/Agenda_2_3_2025.pdf"
  },
+ "agenda3fb7e9e91c0d": {
+  "board": "Township Meetings",
+  "chars": 570,
+  "collected_at": "2026-12-15T12:48:08+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-08-01",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
+  "title": "August 2026 Meeting Agenda (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/agenda/Aug_Agenda_20260731122120.pdf"
+ },
+ "agenda450b16d779d5": {
+  "board": "Township Meetings",
+  "chars": 899,
+  "collected_at": "2026-12-15T12:48:22+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-01",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
+  "title": "September 2026 Meeting Agenda (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/agenda/doc04095720260911090759.pdf"
+ },
  "agenda492c8315ddb4": {
   "board": "Township Meetings",
   "chars": 780,
@@ -163,6 +193,36 @@
   "source_page": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
   "title": "March 2026 Meeting Agenda (Click Here)",
   "url": "https://www.turtlecreekborough.us/images/pdfs/2026/agenda/doc03875320260227100010.pdf"
+ },
+ "agenda73cd97ed78a2": {
+  "board": "Township Meetings",
+  "chars": 560,
+  "collected_at": "2026-12-15T12:48:08+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-07-13",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
+  "title": "July 2026 Meeting Agenda (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/agenda/July_13_2026_Agenda.pdf"
+ },
+ "agenda84c743b060fc": {
+  "board": "Township Meetings",
+  "chars": 566,
+  "collected_at": "2026-12-15T12:48:24+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas",
+  "title": "October 2026 Meeting Agenda (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/agenda/OCT_Agenda_doc04119620261002103405.pdf"
  },
  "agenda974bb45a4d55": {
   "board": "Township Meetings",
@@ -314,6 +374,21 @@
   "title": "September 2026 Minutes (Click Here)",
   "url": "https://www.turtlecreekborough.us/images/pdfs/2026/meeting_minutes/Sept_Minutes_doc04151220261030084611.pdf"
  },
+ "minutes360a98a61804": {
+  "board": "Borough Council",
+  "chars": 3962,
+  "collected_at": "2026-12-15T12:48:14+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-08-01",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/minutes",
+  "title": "August 2026 Minutes (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/meeting_minutes/AUG_Minutes_doc04119720261002103648.pdf"
+ },
  "minutes369838f03613": {
   "board": "Borough Council",
   "chars": 4828,
@@ -418,6 +493,21 @@
   "source_page": "https://www.turtlecreekborough.us/index.php/government/minutes",
   "title": "November 2025 Minutes (Click Here)",
   "url": "https://www.turtlecreekborough.us/images/pdfs/2026/meeting_minutes/Nov_Minutes_2025.pdf"
+ },
+ "minutes91dc06e75615": {
+  "board": "Borough Council",
+  "chars": 6695,
+  "collected_at": "2026-12-15T12:47:57+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-07-01",
+  "municipality": "Turtle Creek Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.turtlecreekborough.us/index.php/government/minutes",
+  "title": "July 2026 Minutes (Click Here)",
+  "url": "https://www.turtlecreekborough.us/images/pdfs/2026/meeting_minutes/doc04072020260820140639.pdf"
  },
  "minutesade5730a99a0": {
   "board": "Borough Council",
