@@ -159,6 +159,10 @@ def main():
         for w in re.findall(r"[a-z0-9']+", (r["name"] or "").lower()):
             if len(w) >= 4 and w not in GENERIC and w not in STOP and not w.isdigit():
                 keys.add(w); break
+    listed_urls = {t.get("url") for r in proposed + approved + storefront for t in (r.get("timeline") or [])
+                   if isinstance(t, dict) and t.get("url")}
+    listed_ids = {str(t.get("document_id"))[5:] for r in proposed + approved + storefront for t in (r.get("timeline") or [])
+                  if isinstance(t, dict) and str(t.get("document_id") or "").startswith("news:")}
     listed_text = [f"{r['name']} {r['request'] or ''}".lower() for r in proposed + approved + storefront]
     for n in news:
         t = (n.get("title") or "").split(" - ")[0].strip()
@@ -176,6 +180,8 @@ def main():
         entry = (t, place, src, n.get("link"))
         if any(cty in LV for cty in (n.get("counties") or [])):
             low = blob.lower()
+            if n.get("link") in listed_urls or n.get("id") in listed_ids:
+                continue
             if any(re.search(r"\b" + re.escape(k) + r"\b", low) for k in keys) or \
                any(len(words(blob) & words(lt)) >= 5 for lt in listed_text):
                 continue   # already in the project sections above
