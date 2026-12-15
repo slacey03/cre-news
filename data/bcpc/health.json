@@ -432,5 +432,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.berkspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.berkspa.gov', port=443) at 0x756ca649e930>, 'Connection to www.berkspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-15T12:45:57+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
 }
 ]
