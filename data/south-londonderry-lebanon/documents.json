@@ -1394,6 +1394,21 @@
   "title": "Minutes",
   "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/may_13_2025_bos_minutes.pdf"
  },
+ "minutes4d65c7ca5d9b": {
+  "board": "Township Meetings",
+  "chars": 4142,
+  "collected_at": "2026-12-15T12:49:26+00:00",
+  "county": "Lebanon",
+  "kind": "minutes",
+  "meeting_date": "2026-12-08",
+  "municipality": "South Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.southlondonderry.org/agendas--minutes.html",
+  "title": "Minutes",
+  "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/dec_8_2026_bos_minutes.pdf"
+ },
  "minutes50c8c400db8b": {
   "board": "Township Meetings",
   "chars": 14656,
