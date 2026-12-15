@@ -6,12 +6,9 @@ from bs4 import BeautifulSoup
 UA = "ZoningTrackBot/1.0 (+https://zoningtrack.com; hello@zoningtrack.com)"
 H = {"User-Agent": UA}
 W = "https://en.wikipedia.org/wiki/"
-soup = BeautifulSoup(requests.get(W + "List_of_counties_in_Pennsylvania", headers=H, timeout=30).text, "html.parser")
-counties = []
-for a in soup.select("table.wikitable tbody tr th a, table.wikitable tbody tr td a"):
-    t = a.get_text(strip=True)
-    if t.endswith(" County") and a.get("href", "").startswith("/wiki/") and t not in [c[0] for c in counties]:
-        counties.append((t, a["href"]))
+sys.path.insert(0, "tools")
+from pa_regions import COUNTY_REGION
+counties = [(c + " County", "/wiki/" + c.replace(" ", "_") + "_County,_Pennsylvania") for c in sorted(COUNTY_REGION)]
 print("T counties:", len(counties))
 def site(href):
     s = BeautifulSoup(requests.get("https://en.wikipedia.org" + href, headers=H, timeout=30).text, "html.parser")
