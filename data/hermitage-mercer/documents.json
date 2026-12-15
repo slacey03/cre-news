@@ -764,6 +764,36 @@
   "title": "Board of Commissioners' Work Session, December 10, 2026",
   "url": "https://www.hermitage.net/AgendaCenter/ViewFile/Agenda/_12102026-566"
  },
+ "agenda_12172026-572": {
+  "board": "Board of Commissioners",
+  "chars": 644,
+  "collected_at": "2026-12-15T02:08:47+00:00",
+  "county": "Mercer",
+  "doc_id": "agenda_12172026-572",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Hermitage city (comb.) Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Board of Commissioners' Work Session, December 17, 2026",
+  "url": "https://www.hermitage.net/AgendaCenter/ViewFile/Agenda/_12172026-572"
+ },
+ "agenda_12172026-573": {
+  "board": "Board of Commissioners",
+  "chars": 168591,
+  "collected_at": "2026-12-15T02:08:59+00:00",
+  "county": "Mercer",
+  "doc_id": "agenda_12172026-573",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Hermitage city (comb.) Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 132,
+  "title": "Board of Commissioners' Regular Meeting, December 17, 2026",
+  "url": "https://www.hermitage.net/AgendaCenter/ViewFile/Agenda/_12172026-573"
+ },
  "minutes_01282026-507": {
   "board": "Board of Commissioners",
   "chars": 8495,

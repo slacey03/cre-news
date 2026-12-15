@@ -733,5 +733,20 @@
   "pages": 2,
   "title": "Planning Commission Minutes",
   "url": "https://southfayettepa.com/AgendaCenter/ViewFile/Minutes/_10222026-955"
+ },
+ "minutes_11112026-960": {
+  "board": "Board of Commissioners",
+  "chars": 14232,
+  "collected_at": "2026-12-15T02:08:48+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11112026-960",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "South Fayette Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://southfayettepa.com/AgendaCenter/ViewFile/Minutes/_11112026-960"
  }
 }

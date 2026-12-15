@@ -479,6 +479,21 @@
   "title": "December 2026 Council Caucus Meeting (PDF)",
   "url": "https://www.westmifflin.gov/AgendaCenter/ViewFile/Agenda/_12092026-336"
  },
+ "agenda_12152026-337": {
+  "board": "Borough Council",
+  "chars": 2870,
+  "collected_at": "2026-12-15T02:08:45+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_12152026-337",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "West Mifflin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "December 2026 Legislative Council Meeting (PDF)",
+  "url": "https://www.westmifflin.gov/AgendaCenter/ViewFile/Agenda/_12152026-337"
+ },
  "minutes_01202026-307": {
   "board": "Borough Council",
   "chars": 9311,
