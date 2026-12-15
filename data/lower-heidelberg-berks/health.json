@@ -313,5 +313,12 @@
 "found": 71,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-15T02:34:00+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://lowerheidelbergtownship.org/meeting-minutes/: HTTPSConnectionPool(host='lowerheidelbergtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='lowerheidelbergtownship.org', port=443) at 0x76604190a3f0>, 'Connection to lowerhe"
 }
 ]
