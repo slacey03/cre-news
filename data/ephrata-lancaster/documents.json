@@ -794,6 +794,21 @@
   "title": "Borough Council Voting Session",
   "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Agenda/_12142026-1613"
  },
+ "agenda_12152026-1614": {
+  "board": "Planning Commission",
+  "chars": 491,
+  "collected_at": "2026-12-15T02:08:42+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12152026-1614",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Ephrata Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting",
+  "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Agenda/_12152026-1614"
+ },
  "minutes_06082026-1545": {
   "board": "Borough Council",
   "chars": 62964,
