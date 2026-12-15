@@ -59,6 +59,7 @@ MUNICIPALITIES = [
     {"key": "lower-paxton-dauphin", "name": "Lower Paxton Township", "county": "Dauphin", "base": "https://www.lowerpaxton-pa.gov"},
     {"key": "hempfield-westmoreland", "name": "Hempfield Township", "county": "Westmoreland", "base": "https://www.hempfieldtwp.com"},
     {"key": "wilkes-barre-luzerne", "name": "City of Wilkes-Barre", "county": "Luzerne", "base": "https://www.wilkes-barre.city"},
+    {"key": "manheim-lancaster", "name": "Manheim Township", "county": "Lancaster", "base": "https://www.manheimtownship.org"},
     {"key": "north-huntingdon-westmoreland", "name": "North Huntingdon Township", "county": "Westmoreland", "base": "https://www.township.north-huntingdon.pa.us"},
     {"key": "shaler-allegheny", "name": "Shaler Township", "county": "Allegheny", "base": "https://www.shaler.org"},
     {"key": "mccandless-allegheny", "name": "McCandless Township", "county": "Allegheny", "base": "https://www.townofmccandless.org"},
@@ -159,6 +160,8 @@ MUNICIPALITIES = [
     {"key": "luzerne-county", "name": "Luzerne County Planning", "county": "Luzerne", "base": "https://www.luzernecounty.org", "boards": r"^planning commission"},
     {"key": "centre-county", "name": "Centre County Planning", "county": "Centre", "base": "https://www.centrecountypa.gov", "boards": r"^planning commission"},
     {"key": "butler-county", "name": "Butler County Planning", "county": "Butler", "base": "https://www.butlercountypa.gov", "boards": r"^planning( commission)?$"},
+    {"key": "clearfield-county", "name": "Clearfield County Planning", "county": "Clearfield", "base": "https://clearfieldcountypa.gov", "boards": r"planning"},
+    {"key": "juniata-county", "name": "Juniata County Planning", "county": "Juniata", "base": "https://www.juniataco.org", "boards": r"planning"},
 ]
 # Boards worth reading for development activity; parks, library, pension, police etc. are skipped
 KEEP_BOARD = re.compile(r"planning|zoning|council|supervisors|commissioners|redevelop|historic|harb|land develop|subdivision|"

@@ -125,6 +125,36 @@ SITES = [
     ("delaware-county", "Delaware County Planning", "Delaware", [
         ("https://delcopa.gov/planning/dev/agendas", "County Planning Commission",
          {"match": r"Agenda20\d{4}", "ym": r"(?i)agenda(20\d\d)(0[1-9]|1[0-2])", "kind": "agenda"})]),
+    # County planning commissions (Dec 2026): each monthly agenda/minutes lists every subdivision and land development
+    # plan the county reviews, including towns with no website. Projects are filed under their own town (link_projects).
+    ("carbon-county", "Carbon County Planning", "Carbon", [
+        ("https://www.carboncountypa.gov/government/boards_authorities___commissions_/planning_commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("tioga-county", "Tioga County Planning", "Tioga", [
+        ("http://www.tiogacountypa.us/departments/planning-commission/planning-commission-agenda", "County Planning Commission", {"match": r"agenda"})]),
+    ("wyoming-county", "Wyoming County Planning", "Wyoming", [
+        ("https://wyomingcountypa.gov/documents/community-planning-minutes/", "County Planning Commission", {"match": r"minutes", "kind": "minutes"})]),
+    ("venango-county", "Venango County Planning", "Venango", [
+        ("https://www.venangocountypa.gov/government/agendas/planning_commission_.php", "County Planning Commission", {"match": r"planning"})]),
+    ("erie-county", "Erie County Planning", "Erie", [
+        ("https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("crawford-county", "Crawford County Planning", "Crawford", [
+        ("https://crawfordcountypa.net/government/planning/planning-commission/", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("montour-county", "Montour County Planning", "Montour", [
+        ("https://www.montourcounty.gov/departments/planning-commission/meeting-agendas", "County Planning Commission", {"match": r"agenda"})]),
+    ("monroe-county", "Monroe County Planning", "Monroe", [
+        ("http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes", "County Planning Commission", {"match": r"planning"})]),
+    ("susquehanna-county", "Susquehanna County Planning", "Susquehanna", [
+        ("http://www.susqco.com/departments/planning-and-development/meetings-and-agendas", "County Planning Commission", {"match": r"agenda"})]),
+    ("northumberland-county", "Northumberland County Planning", "Northumberland", [
+        ("https://northumberlandcountypa.gov/public-meetings-and-agends/", "County Planning Commission", {"match": r"_planning_|planning.commission"})]),
+    ("elk-county", "Elk County Planning", "Elk", [
+        ("https://countyofelkpa.gov/elk-county-offices/elk-county-planning-department/planning-dept-meeting-minutes-agendas/", "County Planning Commission", {"match": r"planning"})]),
+    ("forest-county", "Forest County Planning", "Forest", [
+        ("https://www.co.forest.pa.us/departments/2023_meeting_information.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("fulton-county", "Fulton County Planning", "Fulton", [
+        ("https://www.co.fulton.pa.us/planning-commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("beaver-county", "Beaver County Planning", "Beaver", [
+        ("http://www.beavercountypa.gov/departments/planning-commission/planning-commission", "County Planning Commission", {"match": r"agenda"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
@@ -338,9 +368,12 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
     best = {}
     for a in soup.find_all("a", href=True):
-        url = urljoin(page_url, a["href"].strip()).split("#")[0]
+        # browsers read "\" as "/" in web links (Turtle Creek: images\pdfs\2026\...) and forgive a doubled
+        # scheme typo (East Franklin: "hhttps://"); do the same so those files download
+        href = re.sub(r"^h(https?://)", r"\1", a["href"].strip().replace("\\", "/"), flags=re.I)
+        url = urljoin(page_url, href).split("#")[0]
         if base:
-            via_base = urljoin(base, a["href"].strip()).split("#")[0]
+            via_base = urljoin(base, href).split("#")[0]
             if urlparse(via_base).path != urlparse(url).path:
                 url = via_base
         if not doc_rx.search(url):
@@ -461,7 +494,7 @@ def collect(site):
     todo = [d for d in listing.values() if d["meeting_date"] >= cutoff and d["doc_id"] not in index]
     FOUND[key] = len(listing)
     print(f"[{key}] {len(listing)} dated documents listed, {len(todo)} new within {LOOKBACK_DAYS} days")
-    saved = 0
+    saved = dead = 0
 
     for d in sorted(todo, key=lambda x: x["meeting_date"]):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
@@ -478,16 +511,20 @@ def collect(site):
             else:
                 raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
             rec.update(pages=pages_n, chars=len(text.strip()), needs_ocr=needs_ocr, ocr=needs_ocr)
+            # PDFs can carry broken characters (lone surrogates) that can't be written as UTF-8: replace them
+            text = text.encode("utf-8", "replace").decode("utf-8")
             open(os.path.join(text_dir, d["doc_id"] + ".txt"), "w").write(text)
         except Exception as e:
             print(f"  ! {d['doc_id']} {d['url']}: {str(e)[:120]}")
+            if re.search(r"\b(404|410) Client Error", str(e)):
+                dead += 1   # the town's own link points at a missing file: nothing we can fix
             continue
         index[d["doc_id"]] = rec
         saved += 1
         print(f"  + {d['meeting_date']} {d['board']} {d['kind']} ({rec['pages']}p, {rec['chars']} chars) {d['title'][:60]}")
         json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
     json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
-    if todo and not saved:   # every new file failed to download: say so in health instead of reporting them as new
+    if todo and not saved and dead < len(todo):   # every new file failed to download: say so in health instead of reporting them as new
         raise RuntimeError(f"{len(todo)} new documents listed but none could be saved")
     return saved
 

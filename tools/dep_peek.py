@@ -1,40 +1,22 @@
-"""Probe: test the collector's page reader on county planning commission pages (robots.txt respected). Read-only."""
-import sys, collections, requests
+"""Probe (read-only): plan coverage, recent plan sheets, Upper Uwchlan LD archive."""
+import os, sys, re, psycopg, requests
 sys.path.insert(0, "collectors")
-import pagewatch as P
-from civicplus import UA, PoliteSession
-PAGES = {
- "carbon-county": "https://www.carboncountypa.gov/government/boards_authorities___commissions_/planning_commission.php",
- "tioga-county": "http://www.tiogacountypa.us/departments/planning-commission/planning-commission-agenda",
- "wyoming-county": "https://wyomingcountypa.gov/documents/community-planning-minutes/",
- "venango-county": "https://www.venangocountypa.gov/government/agendas/planning_commission_.php",
- "erie-county": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/",
- "crawford-county": "https://crawfordcountypa.net/government/planning/planning-commission/",
- "montour-county": "https://www.montourcounty.gov/departments/planning-commission/meeting-agendas",
- "monroe-county": "http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes",
- "snyder-county": "http://www.snydercounty.org/departments/planning-commission/",
- "susquehanna-county": "http://www.susqco.com/departments/planning-and-development/meetings-and-agendas",
- "northumberland-county": "https://northumberlandcountypa.gov/public-meetings-and-agends/",
- "elk-county": "https://countyofelkpa.gov/elk-county-offices/elk-county-planning-department/planning-dept-meeting-minutes-agendas/",
- "forest-county": "https://www.co.forest.pa.us/departments/2023_meeting_information.php",
- "fulton-county": "https://www.co.fulton.pa.us/planning-commission.php",
- "beaver-county": "http://www.beavercountypa.gov/departments/planning-commission/planning-commission",
- "lawrence-county": "https://lawrencecountypa.gov/departments/planning-community-development/",
-}
-import urllib.robotparser
-from urllib.parse import urlparse
-for k, u in PAGES.items():
+from civicplus import UA
+c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
+q = lambda s, a=(): c.execute(s, a).fetchall()
+print("T links", q("select count(*), count(distinct project_id) from plan_links"))
+print("T before today", q("""select count(distinct l.project_id) from plan_links l join plan_sheets s using (document_id, page)
+   where s.created_at < '2026-12-15 03:00'"""))
+print("T projects total", q("select count(*) from projects"))
+print("T docs status", q("select status, count(*) from plan_docs group by 1 order by 2 desc limit 8"))
+for r in q("""select s.document_id, s.page, round(s.score::numeric,2), s.label, left(regexp_replace(coalesce(s.text,''),'\\s+',' ','g'),160), s.created_at::date,
+       (select count(*) from plan_links l where l.document_id=s.document_id and l.page=s.page), d.municipality
+     from plan_sheets s left join documents d on d.id=s.document_id where s.created_at > now() - interval '3 days' order by s.created_at desc limit 60"""):
+    print("S", r)
+u = "https://www.uwchlan.com"  # placeholder, real host found below
+for host in ["https://www.upperuwchlan-pa.gov", "https://www.upperuwchlan.org"]:
     try:
-        h = urlparse(u).scheme + "://" + urlparse(u).netloc
-        rp = urllib.robotparser.RobotFileParser(); rr = requests.get(h + "/robots.txt", headers={"User-Agent": UA}, timeout=20)
-        rp.parse(rr.text.splitlines() if rr.status_code == 200 else [])
-        if not rp.can_fetch(UA, u): print("T", k, "robots disallows"); continue
-        r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
-        html = r.text if r.status_code == 200 else None
+        r = requests.get(host + "/Archive.aspx?AMID=56", headers={"User-Agent": UA}, timeout=30)
+        print("U", host, r.status_code, len(r.text), re.findall(r'href="(Archive\.aspx\?ADID=\d+)"[^>]*>([^<]{0,80})', r.text)[:40])
     except Exception as e:
-        html = None; print("T", k, "error", str(e)[:80]); continue
-    if not html: print("T", k, "no page (blocked or error)", getattr(r, "status_code", None)); continue
-    docs = P.find_docs(html, u, "Planning Commission", {})
-    yrs = collections.Counter(str(d.get("meeting_date") or "")[:4] for d in docs)
-    print(f"T {k:22s} {len(docs):3d} docs {dict(sorted(yrs.items(), reverse=True)[:3])}")
-    for d in sorted(docs, key=lambda d: str(d.get('meeting_date')), reverse=True)[:3]: print("T    ", d.get("meeting_date"), "|", (d.get("title") or "")[:70], "|", (d.get("url") or "")[-60:])
+        print("U", host, "err", str(e)[:100])
