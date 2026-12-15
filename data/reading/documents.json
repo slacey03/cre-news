@@ -1139,6 +1139,21 @@
   "title": "Committee of the Whole Agenda 08/24/2026",
   "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_8-24-26.pdf"
  },
+ "agenda3c1c35b75eba": {
+  "board": "Planning Commission",
+  "chars": 1147,
+  "collected_at": "2026-12-15T02:30:06+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.readingpa.gov/planning-commission-1",
+  "title": "PC Agenda 12/15/26",
+  "url": "https://www.readingpa.gov/images/planningcomm/City_of_Reading_Planning_Commission_Agenda_-_December_15_2026.pdf?6b2010bf"
+ },
  "agenda3c8493fa548e": {
   "board": "City Council",
   "chars": 3983,

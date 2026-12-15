@@ -1,4 +1,19 @@
 {
+ "agenda02d104080166": {
+  "board": "Planning Commission",
+  "chars": 224568,
+  "collected_at": "2026-12-15T02:34:48+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Penn Hills Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 125,
+  "source_page": "https://pennhillspa.gov/bulletin-board/",
+  "title": "Agenda & Materials",
+  "url": "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf"
+ },
  "agenda10a73f4aa22b": {
   "board": "Planning Commission",
   "chars": 100857,

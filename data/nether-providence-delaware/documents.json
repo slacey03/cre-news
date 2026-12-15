@@ -44,6 +44,21 @@
   "title": "View Agenda",
   "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/09/Agenda-9.24.26.pdf"
  },
+ "agenda17b917672cad": {
+  "board": "Township Meetings",
+  "chars": 1443,
+  "collected_at": "2026-12-15T02:33:46+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Nether Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/12/Agenda-12.17.26.pdf"
+ },
  "agenda17e680678642": {
   "board": "Township Meetings",
   "chars": 1314,
