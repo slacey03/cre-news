@@ -869,6 +869,21 @@
   "title": "July 14, 2025",
   "url": "https://www.strasburgtownship.com/wp-content/uploads/2025/07/2025-07-14-PC-Agenda.pdf"
  },
+ "agendaea740124b30a": {
+  "board": "Planning Commission",
+  "chars": 299,
+  "collected_at": "2026-12-15T02:13:09+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Strasburg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.strasburgtownship.com/planning-commission/",
+  "title": "December 14, 2026",
+  "url": "https://www.strasburgtownship.com/wp-content/uploads/2026/12/2026-12-14-PC-Agenda.pdf"
+ },
  "agendaedb715715fda": {
   "board": "Planning Commission",
   "chars": 570,
@@ -1513,6 +1528,21 @@
   "source_page": "https://www.strasburgtownship.com/board-of-supervisors/",
   "title": "October 6, 2025",
   "url": "https://www.strasburgtownship.com/wp-content/uploads/2025/11/2025-10-06-BOS-Minutes.pdf"
+ },
+ "minutese24bed4756f9": {
+  "board": "Planning Commission",
+  "chars": 25272,
+  "collected_at": "2026-12-15T02:13:03+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-08-10",
+  "municipality": "Strasburg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "source_page": "https://www.strasburgtownship.com/planning-commission/",
+  "title": "August 10, 2026",
+  "url": "https://www.strasburgtownship.com/wp-content/uploads/2026/12/2026-08-10-PC-Minutes.pdf"
  },
  "minutese5760ceb5301": {
   "board": "Board of Supervisors",

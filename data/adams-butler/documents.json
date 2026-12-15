@@ -1094,6 +1094,21 @@
   "title": "3-23-2026 Agenda",
   "url": "https://adamstwp.org/wp-content/uploads/2026/03/BOS-Agenda-03-23-26.pdf"
  },
+ "agendab0530fd78ded": {
+  "board": "Board of Supervisors",
+  "chars": 1532,
+  "collected_at": "2026-12-15T02:09:54+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Adams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://adamstwp.org/township-meeting-minutes-and-agendas/",
+  "title": "12-14-2026 Agenda",
+  "url": "https://adamstwp.org/wp-content/uploads/2026/12/BOS-Agenda-12-14-26-2.pdf"
+ },
  "agendab432957e1077": {
   "board": "Board of Supervisors",
   "chars": 530,
@@ -1888,6 +1903,21 @@
   "source_page": "https://adamstwp.org/archived-agendas-and-meeting-minutes/",
   "title": "06-3-2025 Minutes",
   "url": "https://adamstwp.org/wp-content/uploads/2025/09/6-3-2025-Minutes.pdf"
+ },
+ "minutes345cef9837db": {
+  "board": "Board of Supervisors",
+  "chars": 8485,
+  "collected_at": "2026-12-15T02:09:43+00:00",
+  "county": "Butler",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Adams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://adamstwp.org/township-meeting-minutes-and-agendas/",
+  "title": "11-04-2026 Minutes",
+  "url": "https://adamstwp.org/wp-content/uploads/2026/12/Final-Meeting-Minutes-12-2-2026.pdf"
  },
  "minutes35b2450afb58": {
   "board": "Board of Supervisors",

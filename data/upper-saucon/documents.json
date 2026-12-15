@@ -209,6 +209,21 @@
   "title": "View Agenda",
   "url": "https://uppersaucon.org/wp-content/uploads/2026/01/BOS-Agenda-8-10-26-Meeting-Public.pdf"
  },
+ "agendaf9dc4460050b": {
+  "board": "Board of Supervisors",
+  "chars": 6031,
+  "collected_at": "2026-12-15T02:09:29+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Upper Saucon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past",
+  "title": "View Agenda",
+  "url": "https://uppersaucon.org/wp-content/uploads/2026/01/BOS-Agenda-12-14-26-Meeting-Public.pdf"
+ },
  "minutes2ed2a00bdf31": {
   "board": "Board of Supervisors",
   "chars": 10581,
