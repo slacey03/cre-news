@@ -125,6 +125,36 @@ SITES = [
     ("delaware-county", "Delaware County Planning", "Delaware", [
         ("https://delcopa.gov/planning/dev/agendas", "County Planning Commission",
          {"match": r"Agenda20\d{4}", "ym": r"(?i)agenda(20\d\d)(0[1-9]|1[0-2])", "kind": "agenda"})]),
+    # County planning commissions (Dec 2026): each monthly agenda/minutes lists every subdivision and land development
+    # plan the county reviews, including towns with no website. Projects are filed under their own town (link_projects).
+    ("carbon-county", "Carbon County Planning", "Carbon", [
+        ("https://www.carboncountypa.gov/government/boards_authorities___commissions_/planning_commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("tioga-county", "Tioga County Planning", "Tioga", [
+        ("http://www.tiogacountypa.us/departments/planning-commission/planning-commission-agenda", "County Planning Commission", {"match": r"agenda"})]),
+    ("wyoming-county", "Wyoming County Planning", "Wyoming", [
+        ("https://wyomingcountypa.gov/documents/community-planning-minutes/", "County Planning Commission", {"match": r"minutes", "kind": "minutes"})]),
+    ("venango-county", "Venango County Planning", "Venango", [
+        ("https://www.venangocountypa.gov/government/agendas/planning_commission_.php", "County Planning Commission", {"match": r"planning"})]),
+    ("erie-county", "Erie County Planning", "Erie", [
+        ("https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("crawford-county", "Crawford County Planning", "Crawford", [
+        ("https://crawfordcountypa.net/government/planning/planning-commission/", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("montour-county", "Montour County Planning", "Montour", [
+        ("https://www.montourcounty.gov/departments/planning-commission/meeting-agendas", "County Planning Commission", {"match": r"agenda"})]),
+    ("monroe-county", "Monroe County Planning", "Monroe", [
+        ("http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes", "County Planning Commission", {"match": r"planning"})]),
+    ("susquehanna-county", "Susquehanna County Planning", "Susquehanna", [
+        ("http://www.susqco.com/departments/planning-and-development/meetings-and-agendas", "County Planning Commission", {"match": r"agenda"})]),
+    ("northumberland-county", "Northumberland County Planning", "Northumberland", [
+        ("https://northumberlandcountypa.gov/public-meetings-and-agends/", "County Planning Commission", {"match": r"_planning_|planning.commission"})]),
+    ("elk-county", "Elk County Planning", "Elk", [
+        ("https://countyofelkpa.gov/elk-county-offices/elk-county-planning-department/planning-dept-meeting-minutes-agendas/", "County Planning Commission", {"match": r"planning"})]),
+    ("forest-county", "Forest County Planning", "Forest", [
+        ("https://www.co.forest.pa.us/departments/2023_meeting_information.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("fulton-county", "Fulton County Planning", "Fulton", [
+        ("https://www.co.fulton.pa.us/planning-commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
+    ("beaver-county", "Beaver County Planning", "Beaver", [
+        ("http://www.beavercountypa.gov/departments/planning-commission/planning-commission", "County Planning Commission", {"match": r"agenda"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
