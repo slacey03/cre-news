@@ -44,6 +44,21 @@
   "title": "BOS 2026 0707",
   "url": "https://www.dingmantownship.org/uploads/9/0/4/6/9046391/bos_2026_0707.pdf"
  },
+ "agenda0ecf772e74df": {
+  "board": "Board of Supervisors",
+  "chars": 976,
+  "collected_at": "2026-12-15T02:14:02+00:00",
+  "county": "Pike",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Dingman Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.dingmantownship.org/board-of-supervisors.html",
+  "title": "BOARD OF SUPERVISORS AGENDA",
+  "url": "https://www.dingmantownship.org/uploads/9/0/4/6/9046391/bos_2026_1215.pdf"
+ },
  "agenda184454a6db3d": {
   "board": "Planning Commission",
   "chars": 5678,

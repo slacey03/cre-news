@@ -1,0 +1,32 @@
+{
+ "agenda8d8567dd3171": {
+  "board": "County Planning Commission",
+  "chars": 4945,
+  "collected_at": "2026-12-15T02:09:25+00:00",
+  "county": "Northumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Northumberland County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://northumberlandcountypa.gov/public-meetings-and-agends/",
+  "title": "Planning Commission Agenda",
+  "url": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/planning/2026_12_15_planning_ada.pdf"
+ },
+ "minutes0e76a264c37c": {
+  "board": "County Planning Commission",
+  "chars": 5331,
+  "collected_at": "2026-12-15T02:09:24+00:00",
+  "county": "Northumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Northumberland County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://northumberlandcountypa.gov/public-meetings-and-agends/",
+  "title": "Prior Meeting Minutes",
+  "url": "https://www.northumberlandcountypa.gov/htdocs/wp-content/uploads/documents/planning/2026_11_17_planning_minutes_ada.pdf"
+ }
+}

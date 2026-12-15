@@ -539,6 +539,21 @@
   "title": "Announcement",
   "url": "https://milfordtownship.org/wp-content/uploads/2026/08/ZHB-Advertisement-Wehr-1601-Sleepy-Hollow-09-08-2026.pdf"
  },
+ "agendaa57eb49968aa": {
+  "board": "Board of Supervisors",
+  "chars": 880,
+  "collected_at": "2026-12-15T02:13:19+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Milford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://milfordtownship.org/board-of-supervisors-minutes/",
+  "title": "Agenda",
+  "url": "https://milfordtownship.org/wp-content/uploads/2026/12/BOS12152026Agenda.pdf"
+ },
  "agendaadea230347f0": {
   "board": "Board of Supervisors",
   "chars": 1421,

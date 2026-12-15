@@ -494,6 +494,21 @@
   "title": "Agenda",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/03/Agenda-3-11-26.pdf"
  },
+ "agenda8bc8683f4483": {
+  "board": "Board of Supervisors",
+  "chars": 4260,
+  "collected_at": "2026-12-15T02:10:46+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Draft Agenda",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/12-16-2026-BOS-DRAFT-AGENDA.pdf"
+ },
  "agenda8cb555ccf04b": {
   "board": "Borough Council",
   "chars": 2292,
