@@ -914,6 +914,21 @@
   "text": "Agenda",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13169,plainText=false)"
  },
+ "agenda_planning-commission-voting_2026-12-14_a27d63d2d6": {
+  "board": "Planning Commission- Voting",
+  "chars": 1654,
+  "collected_at": "2026-12-15T02:09:48+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 2,
+  "sha256": "a27d63d2d6613ed769f044e0425e41e7cd57b9079f91331d428434600318d2cb",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5755/files",
+  "text": "Agenda",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16267,plainText=false)"
+ },
  "agenda_planning-commission-work-session_2026-01-05_fe9ce90b7d": {
   "board": "Planning Commission- Work Session",
   "chars": 1159,
@@ -1723,6 +1738,21 @@
   "source_page": "https://westchesterpa.portal.civicclerk.com/event/5754/files",
   "text": "Agenda Packet",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13170,plainText=false)"
+ },
+ "packet_planning-commission-voting_2026-12-14_0029ca1675": {
+  "board": "Planning Commission- Voting",
+  "chars": 361269,
+  "collected_at": "2026-12-15T02:10:13+00:00",
+  "county": "Chester",
+  "kind": "packet",
+  "meeting_date": "2026-12-14",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 192,
+  "sha256": "0029ca167586b15fedadc7f56e8215fd0b22640f22858e49895ad7646229d513",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5755/files",
+  "text": "Agenda Packet",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16268,plainText=false)"
  },
  "packet_planning-commission-work-session_2026-10-05_6ba649025e": {
   "board": "Planning Commission- Work Session",
