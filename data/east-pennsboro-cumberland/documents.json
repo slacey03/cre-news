@@ -14,6 +14,21 @@
   "title": "here",
   "url": "http://www.eastpennsboro.net/Agendas - East Pennsboro Authority - 2026 - EPTA - November 19 2026.pdf?t=202611250836490"
  },
+ "agenda25913ba50cf6": {
+  "board": "Board of Commissioners",
+  "chars": 976,
+  "collected_at": "2026-12-16T20:00:50+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "Wednesday, December 16",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 Workshop Agenda.pdf?t=202612151558270"
+ },
  "agenda43ad1d035e4b": {
   "board": "Board of Commissioners",
   "chars": 976,
@@ -28,6 +43,21 @@
   "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
   "title": "Wednesday, December 16",
   "url": "http://www.eastpennsboro.net/December 16, 2026 Workshop Agenda.pdf?t=202612140913580"
+ },
+ "agenda51fd8b7047f8": {
+  "board": "Board of Commissioners",
+  "chars": 3035,
+  "collected_at": "2026-12-16T20:00:45+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "Wednesday, December 16",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 BoC Meeting Agenda.pdf?t=202612151558070"
  },
  "agenda67391a273424": {
   "board": "Board of Commissioners",
@@ -103,5 +133,20 @@
   "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
   "title": "here",
   "url": "http://www.eastpennsboro.net/Agendas - Board of Commissioners - 2026 - Agenda December 2, 2026.pdf?t=202612071232150"
+ },
+ "agendaf7498f592fca": {
+  "board": "Board of Commissioners",
+  "chars": 992,
+  "collected_at": "2026-12-16T20:00:40+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "here",
+  "url": "http://www.eastpennsboro.net/December 7, 2026 Special Budget Meeting Agenda.pdf?t=202612161450320"
  }
 }

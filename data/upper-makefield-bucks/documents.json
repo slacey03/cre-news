@@ -1709,6 +1709,21 @@
   "title": "Planning Commission Agenda \u2013 March 19, 2025",
   "url": "http://uppermakefield.org/wp-content/uploads/2025/03/March-19-2025-C-Agenda.pdf"
  },
+ "agendacf0ec584c377": {
+  "board": "Board of Supervisors",
+  "chars": 11857,
+  "collected_at": "2026-12-16T20:04:38+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Upper Makefield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 11,
+  "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
+  "title": "December 15, 2026 \u2013 Bills List",
+  "url": "http://uppermakefield.org/wp-content/uploads/2026/12/Bills-List-12-15-26.pdf"
+ },
  "agendad12f282505b6": {
   "board": "Zoning Hearing Board",
   "chars": 529,
@@ -2668,6 +2683,21 @@
   "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
   "title": "October 7, 2025 \u2013 Minutes",
   "url": "http://uppermakefield.org/wp-content/uploads/2025/11/10-7-BOS-Mtg-Mins.pdf"
+ },
+ "minutes80be9f0b6b06": {
+  "board": "Board of Supervisors",
+  "chars": 8426,
+  "collected_at": "2026-12-16T20:04:32+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Upper Makefield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
+  "title": "November 17, 2026 \u2013 Minutes",
+  "url": "http://uppermakefield.org/wp-content/uploads/2026/12/BOS-Mtg-Mins-11-17-26.pdf"
  },
  "minutes9051aad39d1c": {
   "board": "Zoning Hearing Board",
