@@ -166,6 +166,11 @@ SITES = [
         ("https://northcoventrytownship.com/meeting-minutes/?cp=2", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
         ("https://northcoventrytownship.com/meeting-minutes/", PC, {"doc": r"/download/pc-[a-z0-9-]+/?$", "kind": "minutes",
                                                                     "ym": r"/download/pc-(20\d\d)-(0[1-9]|1[0-2])"})]),
+    # State College left CivicClerk mid-2026; its board pages now link files on CivicPlus's content server (no .pdf ending)
+    ("state-college-centre", "State College Borough", "Centre", [
+        ("https://www.statecollegepa.us/531/Planning-Commission-Agendas-Minutes", PC, {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"}),
+        ("https://www.statecollegepa.us/519/Zoning-Hearing-Board-Agendas-Minutes", ZHB, {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"}),
+        ("https://www.statecollegepa.us/606/Borough-Council-Agendas-Minutes", "Borough Council", {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
@@ -269,8 +274,7 @@ if os.path.exists(_AUTO):
 # Checked Dec 16, 2026: delaware-pike (own site), pocono-monroe (irp.cdn-website.com), east-goshen-chester (w3cloudcrm.com),
 # punxsutawney-jefferson (website-files.com), new-hanover-montgomery (revize) list files on hosts whose robots.txt disallows
 # them; those files are skipped (not flagged as errors) and whatever else the town posts is still collected.
-# dickson-city-lackawanna posts its files on Google Drive (robots.txt disallows). state-college-centre: its CivicClerk portal
-# lists no meetings since June 2026 (the borough's own Agendas & Minutes page is the place to look next).
+# dickson-city-lackawanna posts its files on Google Drive (robots.txt disallows).
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
 # boards that aren't about development: never collected, whatever page they sit on
