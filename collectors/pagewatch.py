@@ -255,6 +255,9 @@ if os.path.exists(_AUTO):
 # Checked Dec 14, 2026 (0 found every run, nothing to fix on our side): arnold-westmoreland posts each agenda as a Google
 # Drive file and Drive's robots.txt disallows downloads; tobyhanna-monroe has not posted any 2026 files yet (2025 ones
 # are collected); north-heidelberg-berks, benner-centre pages carry no current agendas or minutes.
+# Checked Dec 16, 2026: delaware-pike (own site), pocono-monroe (irp.cdn-website.com), east-goshen-chester (w3cloudcrm.com),
+# punxsutawney-jefferson (website-files.com), new-hanover-montgomery (revize) list files on hosts whose robots.txt disallows
+# them; those files are skipped (not flagged as errors) and whatever else the town posts is still collected.
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
 # boards that aren't about development: never collected, whatever page they sit on
@@ -516,8 +519,8 @@ def collect(site):
             open(os.path.join(text_dir, d["doc_id"] + ".txt"), "w").write(text)
         except Exception as e:
             print(f"  ! {d['doc_id']} {d['url']}: {str(e)[:120]}")
-            if re.search(r"\b(404|410) Client Error", str(e)):
-                dead += 1   # the town's own link points at a missing file: nothing we can fix
+            if re.search(r"\b(404|410) Client Error|robots\.txt disallows", str(e)):
+                dead += 1   # a missing file, or one the file host's robots.txt keeps us from fetching: nothing to fix on our side
             continue
         index[d["doc_id"]] = rec
         saved += 1
