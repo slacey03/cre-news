@@ -155,6 +155,22 @@ SITES = [
         ("https://www.co.fulton.pa.us/planning-commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
     ("beaver-county", "Beaver County Planning", "Beaver", [
         ("http://www.beavercountypa.gov/departments/planning-commission/planning-commission", "County Planning Commission", {"match": r"agenda"})]),
+    # Adams County Planning Commission: monthly agendas, minutes and meeting packets (packets carry plan sheets)
+    ("adams-county", "Adams County Planning", "Adams", [
+        ("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", "County Planning Commission", {})]),
+    # Lock Haven and North Coventry link files without a .pdf ending (checked Dec 16, 2026)
+    ("lock-haven-clinton", "City of Lock Haven", "Clinton", [
+        ("https://www.lockhavenpa.gov/government/city-council/agenda-minutes", "Borough Council", {"doc": r"/public/download/files/\d+$"})]),
+    ("north-coventry-chester", "North Coventry Township", "Chester", [
+        ("https://northcoventrytownship.com/meeting-minutes/", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
+        ("https://northcoventrytownship.com/meeting-minutes/?cp=2", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
+        ("https://northcoventrytownship.com/meeting-minutes/", PC, {"doc": r"/download/pc-[a-z0-9-]+/?$", "kind": "minutes",
+                                                                    "ym": r"/download/pc-(20\d\d)-(0[1-9]|1[0-2])"})]),
+    # State College left CivicClerk mid-2026; its board pages now link files on CivicPlus's content server (no .pdf ending)
+    ("state-college-centre", "State College Borough", "Centre", [
+        ("https://www.statecollegepa.us/531/Planning-Commission-Agendas-Minutes", PC, {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"}),
+        ("https://www.statecollegepa.us/519/Zoning-Hearing-Board-Agendas-Minutes", ZHB, {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"}),
+        ("https://www.statecollegepa.us/606/Borough-Council-Agendas-Minutes", "Borough Council", {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
@@ -258,6 +274,7 @@ if os.path.exists(_AUTO):
 # Checked Dec 16, 2026: delaware-pike (own site), pocono-monroe (irp.cdn-website.com), east-goshen-chester (w3cloudcrm.com),
 # punxsutawney-jefferson (website-files.com), new-hanover-montgomery (revize) list files on hosts whose robots.txt disallows
 # them; those files are skipped (not flagged as errors) and whatever else the town posts is still collected.
+# dickson-city-lackawanna posts its files on Google Drive (robots.txt disallows).
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
 # boards that aren't about development: never collected, whatever page they sit on
@@ -504,6 +521,12 @@ def collect(site):
         rec.pop("doc_id")
         try:
             r = session_for(d["url"]).get(d["url"])
+            # WordPress Download Manager links open a small page whose Download button carries the file's address
+            m = None if r.content[:4] in (b"%PDF", b"PK\x03\x04") else \
+                re.search(rb'data-downloadurl=["\']([^"\']+wpdmdl=[^"\']+)', r.content)
+            if m:
+                real = htmllib.unescape(m.group(1).decode())
+                r = session_for(real).get(real)
             if r.content.startswith(b"PK"):          # Word (.docx)
                 text, pages_n, needs_ocr = docx_text(r.content), 1, False
             elif r.content.startswith(b"%PDF"):

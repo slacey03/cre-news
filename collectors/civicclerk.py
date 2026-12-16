@@ -19,7 +19,7 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 # key: (name, county, tenant)
 SITES = {
     "muhlenberg-berks": ("Muhlenberg Township", "Berks", "muhlenbergtwppa"),
-    "state-college-centre": ("State College Borough", "Centre", "statecollegepa"),
+    # state-college-centre moved to pagewatch.py (Dec 2026): its CivicClerk portal stopped listing meetings mid-2026
     "hampden-cumberland": ("Hampden Township", "Cumberland", "hampdentwppa"),
     "west-chester-chester": ("West Chester Borough", "Chester", "westchesterpa"),
     "fox-chapel-allegheny": ("Fox Chapel Borough", "Allegheny", "foxchapelpa"),
