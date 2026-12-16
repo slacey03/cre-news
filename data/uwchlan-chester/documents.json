@@ -1513,5 +1513,20 @@
   "pages": 2,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Minutes/_11052026-803"
+ },
+ "minutes_11092026-804": {
+  "board": "Board of Supervisors",
+  "chars": 19156,
+  "collected_at": "2026-12-16T04:47:17+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11092026-804",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Minutes/_11092026-804"
  }
 }
