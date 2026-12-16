@@ -194,5 +194,12 @@
 "found": 59,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-16T04:51:24+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://northbraddockborough.com/notices-base/council-meeting-audio/: HTTPSConnectionPool(host='northbraddockborough.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname misma"
 }
 ]

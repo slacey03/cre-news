@@ -1,4 +1,19 @@
 {
+ "agenda010bd33a19ab": {
+  "board": "Board of Commissioners",
+  "chars": 3011,
+  "collected_at": "2026-12-16T04:48:30+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Lawrence Park Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.lawrenceparktwp.org/board-meetings/",
+  "title": "12.16.26 \u2013 Board of Commissioners Agenda",
+  "url": "https://www.lawrenceparktwp.org/wp-content/uploads/2026/12/12-16-26-Agenda-Draft.pdf"
+ },
  "agenda2597a3e9d0dd": {
   "board": "Board of Commissioners",
   "chars": 3796,
