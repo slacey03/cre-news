@@ -314,6 +314,21 @@
   "text": "Agenda",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15262,plainText=false)"
  },
+ "agenda_borough-council_2026-12-16_4bb4ba4311": {
+  "board": "Borough Council",
+  "chars": 5855,
+  "collected_at": "2026-12-16T19:58:22+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 4,
+  "sha256": "4bb4ba4311b870a2b4aad73799505e897cf65d2f10c9b1e2741ea17ac981e1cf",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5874/files",
+  "text": "Agenda",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16274,plainText=false)"
+ },
  "agenda_general_2026-01-05_e41eea4582": {
   "board": "General",
   "chars": 2900,
@@ -433,6 +448,36 @@
   "source_page": "https://westchesterpa.portal.civicclerk.com/event/11101/files",
   "text": "Proposed 2027 Budget",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=13206,plainText=false)"
+ },
+ "agenda_general_2026-12-16_22b707fb23": {
+  "board": "General",
+  "chars": 17711,
+  "collected_at": "2026-12-16T19:58:38+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 7,
+  "sha256": "22b707fb23016ae9042e9e31bc63fb6c6a5d0d682cef73c02f84ab23b9b0835f",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/12112/files",
+  "text": "Ordinance",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15225,plainText=false)"
+ },
+ "agenda_general_2026-12-16_9d58c92482": {
+  "board": "General",
+  "chars": 60278,
+  "collected_at": "2026-12-16T19:58:33+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 21,
+  "sha256": "9d58c9248279ada5e001413ef861f88c72b1b255ee3e84c765805d52b8532541",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/12111/files",
+  "text": "Ordinance",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15224,plainText=false)"
  },
  "agenda_historical-architectural-review_2025-12-18_1b0325e9aa": {
   "board": "Historical & Architectural Review",
@@ -1603,6 +1648,21 @@
   "source_page": "https://westchesterpa.portal.civicclerk.com/event/5898/files",
   "text": "Agenda Packet",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16273,plainText=false)"
+ },
+ "packet_borough-council_2026-12-16_be4bd8f7b3": {
+  "board": "Borough Council",
+  "chars": 201425,
+  "collected_at": "2026-12-16T19:58:30+00:00",
+  "county": "Chester",
+  "kind": "packet",
+  "meeting_date": "2026-12-16",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 182,
+  "sha256": "be4bd8f7b350d09ceee020aec208d8a76554c84e333497d381ef350beda2f753",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5874/files",
+  "text": "Agenda Packet",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16275,plainText=false)"
  },
  "packet_general_2026-01-05_aac3b806d9": {
   "board": "General",

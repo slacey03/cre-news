@@ -464,6 +464,21 @@
   "text": "Planning Commission  7.20.26",
   "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5400,plainText=false)"
  },
+ "agenda_zoning-hearing_2026-12-16_ea8a7b24a7": {
+  "board": "Zoning Hearing",
+  "chars": 663,
+  "collected_at": "2026-12-16T19:57:26+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Fox Chapel Borough",
+  "ocr": false,
+  "pages": 1,
+  "sha256": "ea8a7b24a72f61832747f284ea1ce3b03bc661bf66a4ae1b513df59b063c32f6",
+  "source_page": "https://foxchapelpa.portal.civicclerk.com/event/1195/files",
+  "text": "Zoning Hearing Board December 16, 2026 Agenda",
+  "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9453,plainText=false)"
+ },
  "minutes_borough-council_2024-12-16_fb00db5213": {
   "board": "Borough Council",
   "chars": 13750,
