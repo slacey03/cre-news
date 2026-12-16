@@ -1,4 +1,19 @@
 {
+ "minutes056ac48dcaf9": {
+  "board": "Planning Commission",
+  "chars": 5490,
+  "collected_at": "2026-12-16T20:05:07+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-08-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://whitedeertownship.org/planning-com-minute",
+  "title": "August 2026 PC Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/3e4ebcea-6030-4239-85d3-9d543b9e62d3/August%202026%20PC%20Meeting%20Minutes.pdf?ver=1797449478062"
+ },
  "minutes09103c1ca950": {
   "board": "Planning Commission",
   "chars": 8778,
@@ -59,6 +74,21 @@
   "title": "October 2025 Supervisors Meeting Minutes Approved (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/9bdee5bb-8e10-4e25-ac94-035396d676d4/October%202025%20Supervisors%20Meeting%20Minutes%20Appro.pdf?ver=1796320242873"
  },
+ "minutes166317c71764": {
+  "board": "Board of Supervisors",
+  "chars": 4403,
+  "collected_at": "2026-12-16T20:04:56+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-07-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://whitedeertownship.org/supervisor-minutes",
+  "title": "July 2026 Supervisors Meeting Minutes (docx) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/05464ab6-cb0f-41dc-bcbb-57e70a1390e4/July%202026%20Supervisors%20Meeting%20Minutes.docx?ver=1797449477916"
+ },
  "minutes16ab41a36805": {
   "board": "Board of Supervisors",
   "chars": 4486,
@@ -104,6 +134,21 @@
   "title": "October 2026 PC Meeting Minutes (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/eeae4845-4cab-43f8-914a-e227410a6045/October%202026%20PC%20Meeting%20Minutes.pdf?ver=1796320243122"
  },
+ "minutes2f096241304f": {
+  "board": "Planning Commission",
+  "chars": 3216,
+  "collected_at": "2026-12-16T20:05:23+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://whitedeertownship.org/planning-com-minute",
+  "title": "October 2026 PC Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/eeae4845-4cab-43f8-914a-e227410a6045/October%202026%20PC%20Meeting%20Minutes.pdf?ver=1797449478062"
+ },
  "minutes313dcea2aed9": {
   "board": "Planning Commission",
   "chars": 3880,
@@ -148,6 +193,21 @@
   "source_page": "https://whitedeertownship.org/planning-com-minute",
   "title": "June 2026 PC Meeting Minutes (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/c0c2f919-86c1-4596-95eb-638618760ac0/June%202026%20PC%20Meeting%20Minutes.pdf?ver=1796320243122"
+ },
+ "minutes47c2764415fa": {
+  "board": "Board of Supervisors",
+  "chars": 5202,
+  "collected_at": "2026-12-16T20:05:17+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-10-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://whitedeertownship.org/supervisor-minutes",
+  "title": "October 2026 Supervisors Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/70f670ea-cd60-493f-a362-1daf223ce94f/October%202026%20Supervisors%20Meeting%20Minutes.pdf?ver=1797449477916"
  },
  "minutes4d1f6143c60d": {
   "board": "Board of Supervisors",
@@ -299,6 +359,21 @@
   "title": "May 2025 PC Meeting Minutes (docx) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/8c5dd72f-0a1e-4328-857d-1907e7c980fa/May%202025%20PC%20Meeting%20Minutes.docx?ver=1796320243122"
  },
+ "minutes777d1e71a58f": {
+  "board": "Board of Supervisors",
+  "chars": 6850,
+  "collected_at": "2026-12-16T20:05:28+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://whitedeertownship.org/supervisor-minutes",
+  "title": "November 2026 Supervisors Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/952d1985-276e-4c2c-af70-ede342cfbace/November%202026%20Supervisors%20Meeting%20Minutes.pdf?ver=1797449477916"
+ },
  "minutes822fae877323": {
   "board": "Planning Commission",
   "chars": 4630,
@@ -389,6 +464,21 @@
   "title": "August 2026 PC Meeting Minutes (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/3e4ebcea-6030-4239-85d3-9d543b9e62d3/August%202026%20PC%20Meeting%20Minutes.pdf?ver=1797278487798"
  },
+ "minutes9a53d0c4cbd8": {
+  "board": "Planning Commission",
+  "chars": 3880,
+  "collected_at": "2026-12-16T20:04:57+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-07-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://whitedeertownship.org/planning-com-minute",
+  "title": "July 2026 PC Meeting Minutes (docx) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/9c5b2389-6347-425f-aa9b-6a77be49a1a0/July%202026%20PC%20Meeting%20Minutes.docx?ver=1797449478062"
+ },
  "minutes9f704d7845da": {
   "board": "Board of Supervisors",
   "chars": 4403,
@@ -419,6 +509,36 @@
   "title": "November 2026 PC Meeting Minutes (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/b987d565-6064-4b17-b8f2-2c23d129aae7/November%202026%20PC%20Meeting%20Minutes.pdf?ver=1797278487797"
  },
+ "minutesc3e4d55bc4ed": {
+  "board": "Board of Supervisors",
+  "chars": 6369,
+  "collected_at": "2026-12-16T20:05:12+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-09-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://whitedeertownship.org/supervisor-minutes",
+  "title": "September 2026 Supervisors Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/1c3dda6b-58d3-48ee-9d17-85edbdca8211/September%202026%20Supervisors%20Meeting%20Minutes.pdf?ver=1797449477916"
+ },
+ "minutesc999d2692431": {
+  "board": "Planning Commission",
+  "chars": 4630,
+  "collected_at": "2026-12-16T20:05:33+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://whitedeertownship.org/planning-com-minute",
+  "title": "November 2026 PC Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/b987d565-6064-4b17-b8f2-2c23d129aae7/November%202026%20PC%20Meeting%20Minutes.pdf?ver=1797449478062"
+ },
  "minutescda9adb6f683": {
   "board": "Planning Commission",
   "chars": 1383,
@@ -433,6 +553,21 @@
   "source_page": "https://whitedeertownship.org/planning-com-minute",
   "title": "November 2025 PC Meeting Minutes (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/8ca02ea1-b543-4c2f-a593-7026e12062ff/November%202025%20PC%20Meeting%20Minutes.pdf?ver=1796320243122"
+ },
+ "minutescf91c71cf8f3": {
+  "board": "Board of Supervisors",
+  "chars": 4009,
+  "collected_at": "2026-12-16T20:05:02+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-08-01",
+  "municipality": "White Deer Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://whitedeertownship.org/supervisor-minutes",
+  "title": "August 2026 Supervisors Meeting Minutes (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/226b6edb-19d5-4bc9-80f5-2db4a67f23de/downloads/2ac4f16c-5af5-497b-ab86-fdec8363cd96/August%202026%20Supervisors%20Meeting%20Minutes.pdf?ver=1797449477916"
  },
  "minutesd73efa844685": {
   "board": "Board of Supervisors",

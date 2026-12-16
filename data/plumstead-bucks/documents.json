@@ -134,6 +134,36 @@
   "title": "DEP 9-4-26,",
   "url": "https://www.plumstead.org/geninfo/shull-geddesrun-9-4-26.pdf"
  },
+ "agenda9304ae31166f": {
+  "board": "Township Meetings",
+  "chars": 787,
+  "collected_at": "2026-12-16T20:04:00+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-20",
+  "municipality": "Plumstead Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plumstead.org/index.html?scrollto=agendas",
+  "title": "HERE",
+  "url": "https://www.plumstead.org/geninfo/zhb-20jan27.pdf"
+ },
+ "agendab774c4c1ebfc": {
+  "board": "Township Meetings",
+  "chars": 800,
+  "collected_at": "2026-12-16T20:04:05+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-02-17",
+  "municipality": "Plumstead Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plumstead.org/index.html?scrollto=agendas",
+  "title": "HERE",
+  "url": "https://www.plumstead.org/geninfo/zhb-17feb27.pdf"
+ },
  "agendabfea60d7ffe9": {
   "board": "Township Meetings",
   "chars": 1245,
