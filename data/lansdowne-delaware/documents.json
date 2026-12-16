@@ -1259,6 +1259,21 @@
   "title": "Borough Council Meeting",
   "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_12022026-854"
  },
+ "agenda_12162026-858": {
+  "board": "Borough Council Meetings",
+  "chars": 3080,
+  "collected_at": "2026-12-16T04:47:21+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_12162026-858",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Meeting",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_12162026-858"
+ },
  "minutes_01052026-684": {
   "board": "Borough Council Meetings",
   "chars": 4514,
