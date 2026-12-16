@@ -194,5 +194,12 @@
 "found": null,
 "new": null,
 "error": "https://luzernetownship.com/meetings/: HTTPSConnectionPool(host='luzernetownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='luzernetownship.com', port=443) at 0x71341f979730>, 'Connection to luzernetownship.com timed out. (connec"
+},
+{
+"run_at": "2026-12-16T04:48:36+00:00",
+"status": "ok",
+"found": 31,
+"new": 0,
+"error": null
 }
 ]

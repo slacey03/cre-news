@@ -1634,6 +1634,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/03-04-26 BOC Agenda.pdf?t=202602271027110"
  },
+ "agendab986b23b60bf": {
+  "board": "Township Meetings",
+  "chars": 1354,
+  "collected_at": "2026-12-16T04:51:00+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.uatwp.org/government/agendas___minutes/sewer_advisory_board.php",
+  "title": "Agenda",
+  "url": "https://www.uatwp.org/Departments/2026-12-17 SAB Agenda.docx?t=202612151322300"
+ },
  "agendabbeb715ac416": {
   "board": "Board of Commissioners",
   "chars": 4374,

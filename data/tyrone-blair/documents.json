@@ -569,6 +569,21 @@
   "title": "Minutes",
   "url": "https://tyroneboropa.com/wp-content/uploads/2026/08/2025-09-08-minutes.pdf"
  },
+ "minutes7d0aab9d9f6f": {
+  "board": "Township Meetings",
+  "chars": 12959,
+  "collected_at": "2026-12-16T04:50:35+00:00",
+  "county": "Blair",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Tyrone Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://tyroneboropa.com/agendas-minutes/",
+  "title": "Minutes",
+  "url": "https://tyroneboropa.com/wp-content/uploads/2026/12/2026-11-09-minutes.pdf"
+ },
  "minutes8106298f19ca": {
   "board": "Township Meetings",
   "chars": 25912,

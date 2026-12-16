@@ -104,6 +104,21 @@
   "title": "April 28, 2026",
   "url": "https://www.collegeville-pa.gov/wp-content/uploads/2026/04/CTJPW-agenda.pdf"
  },
+ "agenda1696af93ee90": {
+  "board": "Township Meetings",
+  "chars": 791,
+  "collected_at": "2026-12-16T04:47:42+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Collegeville Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.collegeville-pa.gov/meeting-dates-agendas-ctma-ctjpw/",
+  "title": "December 16, 2026",
+  "url": "https://www.collegeville-pa.gov/wp-content/uploads/2026/12/ctpw-agenda-12.16.26.pdf"
+ },
  "agenda1c89f891c3b8": {
   "board": "Township Meetings",
   "chars": 815,
@@ -988,6 +1003,21 @@
   "source_page": "https://www.collegeville-pa.gov/meeting-dates-agendas-ctma-ctjpw/",
   "title": "February 24, 2026",
   "url": "https://www.collegeville-pa.gov/wp-content/uploads/2026/02/ctma-agenda-3.pdf"
+ },
+ "agendaf7468ec15f58": {
+  "board": "Township Meetings",
+  "chars": 972,
+  "collected_at": "2026-12-16T04:47:35+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Collegeville Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.collegeville-pa.gov/meeting-dates-agendas-ctma-ctjpw/",
+  "title": "December 16, 2026",
+  "url": "https://www.collegeville-pa.gov/wp-content/uploads/2026/12/ctma-agenda-12.16.26.pdf"
  },
  "minutes05ce22b35fcf": {
   "board": "Borough Council",

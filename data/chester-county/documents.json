@@ -104,6 +104,21 @@
   "title": "March 2026",
   "url": "https://www.chescoplanning.org/PlanReview/reports/2026/03-SLDR.pdf"
  },
+ "review1e3c7ae924b9": {
+  "board": "County Planning Review",
+  "chars": 2626,
+  "collected_at": "2026-12-16T04:47:29+00:00",
+  "county": "Chester",
+  "kind": "review",
+  "meeting_date": "2026-11-01",
+  "municipality": "Chester County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
+  "title": "November 2026",
+  "url": "https://www.chescoplanning.org/PlanReview/reports/2026/11-Ordinances.pdf"
+ },
  "review1f16cec5d4b7": {
   "board": "County Planning Review",
   "chars": 4158,
@@ -148,6 +163,21 @@
   "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
   "title": "April 2026",
   "url": "https://www.chescoplanning.org/PlanReview/reports/2026/04-Ordinances.pdf"
+ },
+ "review5ba64a11ceb2": {
+  "board": "County Planning Review",
+  "chars": 4413,
+  "collected_at": "2026-12-16T04:46:59+00:00",
+  "county": "Chester",
+  "kind": "review",
+  "meeting_date": "2026-10-01",
+  "municipality": "Chester County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
+  "title": "October 2026",
+  "url": "https://www.chescoplanning.org/PlanReview/reports/2026/10-SLDR.pdf"
  },
  "review7d147274bd73": {
   "board": "County Planning Review",
@@ -224,6 +254,21 @@
   "title": "April 2026",
   "url": "https://www.chescoplanning.org/PlanReview/reports/2026/04-SLDR.pdf"
  },
+ "reviewb185632f0f6a": {
+  "board": "County Planning Review",
+  "chars": 3107,
+  "collected_at": "2026-12-16T04:47:09+00:00",
+  "county": "Chester",
+  "kind": "review",
+  "meeting_date": "2026-10-01",
+  "municipality": "Chester County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
+  "title": "October 2026",
+  "url": "https://www.chescoplanning.org/PlanReview/reports/2026/10-Ordinances.pdf"
+ },
  "reviewb43d89fe14a6": {
   "board": "County Planning Review",
   "chars": 5326,
@@ -253,5 +298,20 @@
   "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
   "title": "August 2026",
   "url": "https://www.chescoplanning.org/PlanReview/reports/2026/08-SLDR.pdf"
+ },
+ "reviewfdef06e4122b": {
+  "board": "County Planning Review",
+  "chars": 3199,
+  "collected_at": "2026-12-16T04:47:19+00:00",
+  "county": "Chester",
+  "kind": "review",
+  "meeting_date": "2026-11-01",
+  "municipality": "Chester County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.chescoplanning.org/PlanReview/Reports.cfm",
+  "title": "November 2026",
+  "url": "https://www.chescoplanning.org/PlanReview/reports/2026/11-SLDR.pdf"
  }
 }
