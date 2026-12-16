@@ -1229,6 +1229,21 @@
   "title": "Unpaid Bills 3-6-25",
   "url": "https://dunmorepa.gov/wp-content/uploads/2025/03/Unpaid-Bills-3-6-25.pdf"
  },
+ "minutes780c2a4f3058": {
+  "board": "Borough Council",
+  "chars": 37649,
+  "collected_at": "2026-12-16T04:48:03+00:00",
+  "county": "Lackawanna",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "Dunmore Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 38,
+  "source_page": "https://dunmorepa.gov/meeting-minutes/",
+  "title": "9 November 2026 Council Minutes",
+  "url": "https://dunmorepa.gov/wp-content/uploads/2026/12/9-November-2026-Council-Minutes.pdf"
+ },
  "minutes7c975ace63cf": {
   "board": "Borough Council",
   "chars": 56913,

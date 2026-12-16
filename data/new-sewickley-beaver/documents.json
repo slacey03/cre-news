@@ -434,6 +434,21 @@
   "title": "Agenda",
   "url": "https://newsewickley.com/wp-content/uploads/2026/02/Agenda-2-19-26.pdf"
  },
+ "agendaba16ca0ae4f3": {
+  "board": "Township Meetings",
+  "chars": 937,
+  "collected_at": "2026-12-16T04:49:31+00:00",
+  "county": "Beaver",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "New Sewickley Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://newsewickley.com/legislative-center/meeting-agendas/",
+  "title": "Agenda",
+  "url": "https://newsewickley.com/wp-content/uploads/2026/12/Agenda-12-17-26.pdf"
+ },
  "agendabe2d625b3e73": {
   "board": "Township Meetings",
   "chars": 3280,

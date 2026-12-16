@@ -2504,6 +2504,21 @@
   "title": "September 25, 2026",
   "url": "https://www.springtwpberks.org/wp-content/uploads/2026/10/9-25-26-Vision-Mtg-Minutes.pdf"
  },
+ "minuteseda27e3a396d": {
+  "board": "Board of Supervisors",
+  "chars": 14650,
+  "collected_at": "2026-12-16T04:47:17+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Spring Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://www.springtwpberks.org/board-of-supervisors",
+  "title": "November 23, 2026",
+  "url": "https://www.springtwpberks.org/wp-content/uploads/2026/12/11-23-26-minutes.pdf"
+ },
  "minutesf05d275ff4d1": {
   "board": "Board of Supervisors",
   "chars": 11717,
