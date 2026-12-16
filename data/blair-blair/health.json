@@ -215,5 +215,12 @@
 "found": 352,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-16T19:57:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://blairtownship-pa.org/planning-commission-agendas-minutes/: robots.txt disallows https://blairtownship-pa.org/planning-commission-agendas-minutes/"
 }
 ]
