@@ -1123,5 +1123,35 @@
   "pages": 4,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Minutes/_11042026-779"
+ },
+ "minutes_11172026-783": {
+  "board": "Board of Supervisors",
+  "chars": 14469,
+  "collected_at": "2026-12-16T19:57:34+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_11172026-783",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Whitpain Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Minutes/_11172026-783"
+ },
+ "minutes_12012026-785": {
+  "board": "Board of Supervisors",
+  "chars": 13419,
+  "collected_at": "2026-12-16T19:57:15+00:00",
+  "county": "Montgomery",
+  "doc_id": "minutes_12012026-785",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "Whitpain Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Minutes/_12012026-785"
  }
 }

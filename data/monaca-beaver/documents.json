@@ -853,5 +853,20 @@
   "pages": 1,
   "title": "Council Minutes",
   "url": "https://www.monacapa.net/AgendaCenter/ViewFile/Minutes/_11172026-61"
+ },
+ "minutes_11242026-62": {
+  "board": "Council",
+  "chars": 5207,
+  "collected_at": "2026-12-16T19:57:19+00:00",
+  "county": "Beaver",
+  "doc_id": "minutes_11242026-62",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Monaca Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Council Minutes",
+  "url": "https://www.monacapa.net/AgendaCenter/ViewFile/Minutes/_11242026-62"
  }
 }
