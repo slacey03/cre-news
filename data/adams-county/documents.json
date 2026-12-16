@@ -1,0 +1,17 @@
+{
+ "agenda48d5cd450502": {
+  "board": "County Planning Commission",
+  "chars": 735,
+  "collected_at": "2026-12-16T13:16:10+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Agenda",
+  "url": "https://www.adamscountypa.gov/getmedia/adba916c-27d6-41f4-8c05-552e63f86f36/ACPC-Agenda-October-2026.pdf"
+ }
+}
