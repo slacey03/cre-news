@@ -517,6 +517,12 @@ def collect(site):
         rec.pop("doc_id")
         try:
             r = session_for(d["url"]).get(d["url"])
+            # WordPress Download Manager links open a small page whose Download button carries the file's address
+            m = None if r.content[:4] in (b"%PDF", b"PK\x03\x04") else \
+                re.search(rb'data-downloadurl=["\']([^"\']+wpdmdl=[^"\']+)', r.content)
+            if m:
+                real = htmllib.unescape(m.group(1).decode())
+                r = session_for(real).get(real)
             if r.content.startswith(b"PK"):          # Word (.docx)
                 text, pages_n, needs_ocr = docx_text(r.content), 1, False
             elif r.content.startswith(b"%PDF"):
