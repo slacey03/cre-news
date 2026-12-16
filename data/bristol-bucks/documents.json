@@ -554,6 +554,21 @@
   "title": "Zoning Hearing Board Regular Meeting Agenda (PDF)",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_12142026-214"
  },
+ "agenda_12172026-215": {
+  "board": "Township Council",
+  "chars": 5004,
+  "collected_at": "2026-12-16T04:47:03+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_12172026-215",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Township Council Meeting Agenda (PDF)",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_12172026-215"
+ },
  "minutes_01052026-174": {
   "board": "Township Council",
   "chars": 2997,
@@ -884,6 +899,21 @@
   "title": "Zoning Hearing Board Minutes",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_09142026-205"
  },
+ "minutes_09172026-206": {
+  "board": "Township Council",
+  "chars": 18550,
+  "collected_at": "2026-12-16T04:47:23+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_09172026-206",
+  "kind": "minutes",
+  "meeting_date": "2026-09-17",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Township Council Minutes",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_09172026-206"
+ },
  "minutes_10122026-208": {
   "board": "Zoning Hearing Board",
   "chars": 3913,
@@ -899,6 +929,21 @@
   "title": "Zoning Hearing Board Minutes",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_10122026-208"
  },
+ "minutes_10152026-209": {
+  "board": "Township Council",
+  "chars": 32650,
+  "collected_at": "2026-12-16T04:47:13+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_10152026-209",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 33,
+  "title": "Township Council Minutes",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_10152026-209"
+ },
  "minutes_11092026-210": {
   "board": "Zoning Hearing Board",
   "chars": 2021,
@@ -913,5 +958,20 @@
   "pages": 1,
   "title": "Zoning Hearing Board Minutes",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_11092026-210"
+ },
+ "minutes_12142026-214": {
+  "board": "Zoning Hearing Board",
+  "chars": 5071,
+  "collected_at": "2026-12-16T04:47:34+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_12142026-214",
+  "kind": "minutes",
+  "meeting_date": "2026-12-14",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Minutes/_12142026-214"
  }
 }
