@@ -84,6 +84,23 @@
   "text": "plan-agenda.pdf",
   "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Planning Commission/2026/plan-agenda.pdf?t=202608251739090"
  },
+ "agenda_planning-commission_2026-12-15_2b1ae87614": {
+  "board": "Planning Commission",
+  "chars": 1905,
+  "collected_at": "2026-12-16T04:47:08+00:00",
+  "context": "",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "North Whitehall Township",
+  "ocr": false,
+  "pages": 2,
+  "rolling": true,
+  "sha256": "2b1ae87614df8406b6b3cdc4df95d4bbceeb123e5b978b3566f5d52a68d3313e",
+  "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes_.php",
+  "text": "VIEW CURRENT AGENDA - December 15, 2026",
+  "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Planning Commission/2026/Dec 2026 Agenda.pdf?t=202612151320530"
+ },
  "agenda_planning-commission_2026-12-15_9f5bdca7f3": {
   "board": "Planning Commission",
   "chars": 1907,
@@ -967,5 +984,22 @@
   "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes.php",
   "text": "11-2-26  minutes.pdf",
   "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Board of Supervisors/2026/11-2-26  minutes.pdf?t=202611100933150"
+ },
+ "minutes_governing-body_2026-11-09_99fcb78846": {
+  "board": "Governing Body",
+  "chars": 16705,
+  "collected_at": "2026-12-16T04:47:03+00:00",
+  "context": "9 November 2026",
+  "county": "Lehigh",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "North Whitehall Township",
+  "ocr": false,
+  "pages": 6,
+  "rolling": false,
+  "sha256": "99fcb788468a7c05c4d50cf6fdad3c5d70df4f260f712bcf231e8b3dd5412bd0",
+  "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes.php",
+  "text": "11-9-26 minutes.pdf",
+  "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Board of Supervisors/2026/11-9-26 minutes.pdf?t=202612151232260"
  }
 }

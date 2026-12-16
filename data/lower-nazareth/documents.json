@@ -730,6 +730,23 @@
   "text": "Agenda",
   "url": "https://lowernazareth.com/Documents/Boards and Commissions/Zoning Hearing Board/Agenda and Minutes/2026/ZHB Agenda 2026-11.pdf?t=202611050806370"
  },
+ "agenda_zoning-hearing-board_2026-12-22_57b1437f84": {
+  "board": "Zoning Hearing Board",
+  "chars": 939,
+  "collected_at": "2026-12-16T04:48:13+00:00",
+  "context": "12/22/26 Zoning Hearing Board Agenda",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "57b1437f8420458af20b76b11d8e5d4fc6cc5e5b7e5cd4663d266243a354199e",
+  "source_page": "https://lowernazareth.com/boards_commissions/zhb_agendas___minutes.php",
+  "text": "Agenda",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Zoning Hearing Board/ZHB Agenda 2026-12.pdf?t=202612150804420"
+ },
  "minutes_governing-body_2026-01-05_d7f7811798": {
   "board": "Governing Body",
   "chars": 14644,

@@ -118,6 +118,23 @@
   "text": "Current Agenda",
   "url": "https://www.lowersaucontownship.org/Documents/Government/Zoning Department/Agendas/ZHB - 26-11-23 - Packet revised 11-23-26.pdf"
  },
+ "agenda_zoning-hearing-board_2026-12-21_d8d8ec21b8": {
+  "board": "Zoning Hearing Board",
+  "chars": 20353,
+  "collected_at": "2026-12-16T04:47:08+00:00",
+  "context": "",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Lower Saucon Township",
+  "ocr": false,
+  "pages": 71,
+  "rolling": false,
+  "sha256": "d8d8ec21b8489b979cefade93027de397ccb7d9860e67e470a0891ec9b636cde",
+  "source_page": "https://www.lowersaucontownship.org/government/zoning_hearing_board.php",
+  "text": "Current Agenda",
+  "url": "https://www.lowersaucontownship.org/Documents/Government/Zoning Department/Agendas/ZHB - 26-12-21 - Packet.pdf"
+ },
  "meeting document_governing-body_2025-01-15_7a2eeac5f1": {
   "board": "Governing Body",
   "chars": 155802,
@@ -1103,5 +1120,22 @@
   "source_page": "https://www.lowersaucontownship.org/government/zoning_hearing_board.php",
   "text": "09/28/2026",
   "url": "https://www.lowersaucontownship.org/26-09-28 - ZHB Minutes.pdf?t=202610281007500"
+ },
+ "minutes_zoning-hearing-board_2026-10-26_178fd54d30": {
+  "board": "Zoning Hearing Board",
+  "chars": 2559,
+  "collected_at": "2026-12-16T04:47:13+00:00",
+  "context": "10/26/2026 document seq 0.00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-10-26",
+  "municipality": "Lower Saucon Township",
+  "ocr": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "178fd54d3061236a5340db6e0c7468b3e37f208ae26ad465b712def47dc71503",
+  "source_page": "https://www.lowersaucontownship.org/government/zoning_hearing_board.php",
+  "text": "10/26/2026",
+  "url": "https://www.lowersaucontownship.org/26-10-26 - ZHB Minutes.pdf?t=202612151045310"
  }
 }
