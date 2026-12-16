@@ -164,6 +164,21 @@
   "title": "November",
   "url": "https://carnegieborough.com/wp-content/uploads/2026/11/Nov-26_Pub-Mtg-Agnd_11-9-2026.pdf"
  },
+ "minutes4adfa49e043f": {
+  "board": "Borough Council",
+  "chars": 7051,
+  "collected_at": "2026-12-16T04:47:38+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-14",
+  "municipality": "Carnegie Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://carnegieborough.com/government/agendas-minutes/",
+  "title": "November",
+  "url": "https://carnegieborough.com/wp-content/uploads/2026/12/C_Carnegie-Borough_Nov-26-Pub-Mtg-Agnd-Min_11-9_12-14-2026.pdf"
+ },
  "minutes4d1aa824a47a": {
   "board": "Borough Council",
   "chars": 1520,

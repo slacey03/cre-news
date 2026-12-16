@@ -1319,6 +1319,21 @@
   "title": "Public Notice & Agenda (opens in a new tab) \u00e2\u0086\u0097",
   "url": "https://www.havtwp.org/Document_Library/Agendas_and_Minutes/Zoning_Hearing_Board/01_15_2026_ZHB_Public_Notice_&_Agenda_R12302025_1019_C12312025_0807.pdf"
  },
+ "agendae120587d24b7": {
+  "board": "Board of Commissioners",
+  "chars": 427,
+  "collected_at": "2026-12-16T04:52:12+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Haverford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.havtwp.org/Agendas_and_Minutes.html",
+  "title": "Agenda (opens in a new tab) \u00e2\u0086\u0097",
+  "url": "https://www.havtwp.org/Document_Library/Agendas_and_Minutes/Ice_Rink_Advisory_Board/12_15_2026_IRAB_Regular_Meeting_Agenda_R12082026_1501_C12142026_1145.pdf"
+ },
  "agendae19edf1aeaf1": {
   "board": "Board of Commissioners",
   "chars": 1264,
@@ -2158,6 +2173,21 @@
   "source_page": "https://www.havtwp.org/Agendas_and_Minutes.html",
   "title": "Minutes (opens in a new tab) \u00e2\u0086\u0097",
   "url": "https://www.havtwp.org/Document_Library/Agendas_and_Minutes/Planning_Commission/04_09_2026_Planning_Commission_Regular_Meeting_Minutes_R05212026_1133_C05262026_0929.pdf"
+ },
+ "minutesaac727d24421": {
+  "board": "Board of Commissioners",
+  "chars": 6602,
+  "collected_at": "2026-12-16T04:49:01+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "Haverford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.havtwp.org/Agendas_and_Minutes.html",
+  "title": "Minutes (opens in a new tab) \u00e2\u0086\u0097",
+  "url": "https://www.havtwp.org/Document_Library/Agendas_and_Minutes/Environmental_Advisory_Committee/10_07_2026_EAC_Regular_Meeting_Minutes_R11052026_0928_C12142026_1046.pdf"
  },
  "minutesb5ed86c31fd5": {
   "board": "Board of Commissioners",

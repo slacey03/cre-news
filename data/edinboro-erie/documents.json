@@ -614,6 +614,21 @@
   "title": "01-06-25 regular meeting minutes",
   "url": "https://www.edinboro.net/_files/ugd/b5ad2a_9962ab2705504b748abc63e83ed7f52a.pdf"
  },
+ "minutesa55c7287180a": {
+  "board": "Borough Council",
+  "chars": 997,
+  "collected_at": "2026-12-16T04:49:03+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Edinboro Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://www.edinboro.net/minutes",
+  "title": "11-09-2026 public hearing minutes",
+  "url": "https://www.edinboro.net/_files/ugd/07ffe4_8a50c4a5c3cd4b35b76dc4a48d880683.pdf"
+ },
  "minutesa5658469e390": {
   "board": "Borough Council",
   "chars": 28794,
@@ -673,6 +688,21 @@
   "source_page": "https://www.edinboro.net/minutes",
   "title": "11-10-25 regular meeting minutes",
   "url": "https://www.edinboro.net/_files/ugd/07ffe4_a8976cf01bda45f28c54b4fa0cb4d656.pdf"
+ },
+ "minutesd6f55be8b4f5": {
+  "board": "Borough Council",
+  "chars": 14656,
+  "collected_at": "2026-12-16T04:48:47+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Edinboro Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.edinboro.net/minutes",
+  "title": "11-09-2026 meeting minutes",
+  "url": "https://www.edinboro.net/_files/ugd/07ffe4_5824c42318564c0a996450dcd05bc4df.pdf"
  },
  "minutese105c9302356": {
   "board": "Borough Council",

@@ -59,6 +59,21 @@
   "title": "July 13, 2026",
   "url": "https://www.richmond-township.org/minutes/13jul26.pdf"
  },
+ "minutes59c8a5836fc3": {
+  "board": "Board of Supervisors",
+  "chars": 13760,
+  "collected_at": "2026-12-16T04:47:39+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Richmond Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "source_page": "https://www.richmond-township.org/bos-minutes.html",
+  "title": "November 9, 2026",
+  "url": "https://www.richmond-township.org/minutes/09nov26.pdf"
+ },
  "minutes733646301a3b": {
   "board": "Board of Supervisors",
   "chars": 8006,
@@ -88,6 +103,21 @@
   "source_page": "https://www.richmond-township.org/bos-minutes.html",
   "title": "February 9, 2026",
   "url": "https://www.richmond-township.org/minutes/09feb26.pdf"
+ },
+ "minutesbad945b2c2bc": {
+  "board": "Board of Supervisors",
+  "chars": 4658,
+  "collected_at": "2026-12-16T04:47:04+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-21",
+  "municipality": "Richmond Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.richmond-township.org/bos-minutes.html",
+  "title": "October 21, 2026",
+  "url": "https://www.richmond-township.org/minutes/21oct26.pdf"
  },
  "minutescc6a88fc07db": {
   "board": "Board of Supervisors",
