@@ -628,5 +628,20 @@
   "pages": 5,
   "title": "Borough Council Minutes",
   "url": "https://www.westmifflin.gov/AgendaCenter/ViewFile/Minutes/_10202026-332"
+ },
+ "minutes_11172026-335": {
+  "board": "Borough Council",
+  "chars": 6726,
+  "collected_at": "2026-12-16T19:57:23+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11172026-335",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "West Mifflin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Minutes",
+  "url": "https://www.westmifflin.gov/AgendaCenter/ViewFile/Minutes/_11172026-335"
  }
 }

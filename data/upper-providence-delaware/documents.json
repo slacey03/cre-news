@@ -793,5 +793,35 @@
   "pages": 2,
   "title": "Township Council Minutes",
   "url": "https://www.upperprovidence.org/AgendaCenter/ViewFile/Minutes/_09222026-983"
+ },
+ "minutes_11102026-993": {
+  "board": "Township Council",
+  "chars": 9636,
+  "collected_at": "2026-12-16T19:57:44+00:00",
+  "county": "Delaware",
+  "doc_id": "minutes_11102026-993",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Upper Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Township Council Minutes",
+  "url": "https://www.upperprovidence.org/AgendaCenter/ViewFile/Minutes/_11102026-993"
+ },
+ "minutes_11242026-996": {
+  "board": "Township Council",
+  "chars": 5902,
+  "collected_at": "2026-12-16T19:57:34+00:00",
+  "county": "Delaware",
+  "doc_id": "minutes_11242026-996",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Upper Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Township Council Minutes",
+  "url": "https://www.upperprovidence.org/AgendaCenter/ViewFile/Minutes/_11242026-996"
  }
 }
