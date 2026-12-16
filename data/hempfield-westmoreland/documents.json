@@ -644,6 +644,36 @@
   "title": "Planning Commission December Agenda",
   "url": "https://www.hempfieldtwp.com/AgendaCenter/ViewFile/Agenda/_12022026-520"
  },
+ "agenda_12162026-521": {
+  "board": "Board of Supervisors",
+  "chars": 755,
+  "collected_at": "2026-12-16T04:46:59+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_12162026-521",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Hempfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors - Hearing - Agenda",
+  "url": "https://www.hempfieldtwp.com/AgendaCenter/ViewFile/Agenda/_12162026-521"
+ },
+ "agenda_12162026-522": {
+  "board": "Board of Supervisors",
+  "chars": 17245,
+  "collected_at": "2026-12-16T04:47:09+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_12162026-522",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Hempfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "title": "Township Supervisors Combined Work Session and Public Meeting Agenda",
+  "url": "https://www.hempfieldtwp.com/AgendaCenter/ViewFile/Agenda/_12162026-522"
+ },
  "minutes_01052026-471": {
   "board": "Board of Supervisors",
   "chars": 28553,

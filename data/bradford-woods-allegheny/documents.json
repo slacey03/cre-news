@@ -388,5 +388,20 @@
   "pages": 5,
   "title": "Borough Council Minutes",
   "url": "https://www.bradfordwoodspa.org/AgendaCenter/ViewFile/Minutes/_10122026-41"
+ },
+ "minutes_11092026-42": {
+  "board": "Borough Council",
+  "chars": 12321,
+  "collected_at": "2026-12-16T04:47:21+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11092026-42",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Bradford Woods Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Borough Council Minutes",
+  "url": "https://www.bradfordwoodspa.org/AgendaCenter/ViewFile/Minutes/_11092026-42"
  }
 }

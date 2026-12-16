@@ -1424,6 +1424,21 @@
   "title": "Historical Commission Minutes",
   "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_11052026-524"
  },
+ "minutes_11092026-527": {
+  "board": "Board of Supervisors",
+  "chars": 10352,
+  "collected_at": "2026-12-16T04:47:14+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11092026-527",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Willistown Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Minutes/_11092026-527"
+ },
  "minutes_11182026-530": {
   "board": "Planning Commission",
   "chars": 3460,
