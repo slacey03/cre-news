@@ -779,6 +779,36 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_12172026-657"
  },
+ "agenda_12212026-658": {
+  "board": "Board of Supervisors",
+  "chars": 0,
+  "collected_at": "2026-12-16T19:57:20+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12212026-658",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "West Lampeter Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "There is no Board of supervisors meeting for Monday, December 21, 2026.",
+  "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_12212026-658"
+ },
+ "agenda_12282026-659": {
+  "board": "Board of Supervisors",
+  "chars": 0,
+  "collected_at": "2026-12-16T19:57:09+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12282026-659",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "West Lampeter Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "There is no Board of Supervisors meeting for Monday, December 28, 2026.",
+  "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_12282026-659"
+ },
  "minutes_01052026-587": {
   "board": "Board of Supervisors",
   "chars": 21577,

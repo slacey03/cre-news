@@ -313,5 +313,20 @@
   "pages": 24,
   "title": "Planning Commission Minutes",
   "url": "https://www.centrecountypa.gov/AgendaCenter/ViewFile/Minutes/_10202026-2426"
+ },
+ "minutes_11172026-2449": {
+  "board": "Planning Commission",
+  "chars": 43935,
+  "collected_at": "2026-12-16T19:57:12+00:00",
+  "county": "Centre",
+  "doc_id": "minutes_11172026-2449",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Centre County Planning",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 22,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.centrecountypa.gov/AgendaCenter/ViewFile/Minutes/_11172026-2449"
  }
 }
