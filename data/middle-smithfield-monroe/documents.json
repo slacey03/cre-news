@@ -1754,6 +1754,36 @@
   "title": "Planning Commission Meeting Agenda 12/16/2026 (PDF)",
   "url": "https://www.middlesmithfieldtownship.com/AgendaCenter/ViewFile/Agenda/_12162026-914"
  },
+ "agenda_12172026-916": {
+  "board": "Board of Supervisors - Regular Meetings",
+  "chars": 1576,
+  "collected_at": "2026-12-16T19:57:26+00:00",
+  "county": "Monroe",
+  "doc_id": "agenda_12172026-916",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Middle Smithfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Regular Meeting Agenda 12/17/2026 (PDF)",
+  "url": "https://www.middlesmithfieldtownship.com/AgendaCenter/ViewFile/Agenda/_12172026-916"
+ },
+ "agenda_12182026-917": {
+  "board": "Board of Supervisors - Weekly Work Sessions",
+  "chars": 2241,
+  "collected_at": "2026-12-16T19:57:36+00:00",
+  "county": "Monroe",
+  "doc_id": "agenda_12182026-917",
+  "kind": "agenda",
+  "meeting_date": "2026-12-18",
+  "municipality": "Middle Smithfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Work Session Agenda 12/18/2026 (PDF)",
+  "url": "https://www.middlesmithfieldtownship.com/AgendaCenter/ViewFile/Agenda/_12182026-917"
+ },
  "minutes_01052026-773": {
   "board": "Board of Supervisors - Regular Meetings",
   "chars": 19575,

@@ -1439,6 +1439,21 @@
   "title": "Borough Council Minutes",
   "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Minutes/_09142026-208"
  },
+ "minutes_09162026-207": {
+  "board": "Historic Architectural Review Board",
+  "chars": 13618,
+  "collected_at": "2026-12-16T19:57:41+00:00",
+  "county": "Adams",
+  "doc_id": "minutes_09162026-207",
+  "kind": "minutes",
+  "meeting_date": "2026-09-16",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Historic Architectural Review Board Minutes",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Minutes/_09162026-207"
+ },
  "minutes_09282026-213": {
   "board": "Borough Council",
   "chars": 43973,
@@ -1498,6 +1513,21 @@
   "pages": 4,
   "title": "Planning Commission Minutes",
   "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Minutes/_10192026-217"
+ },
+ "minutes_10212026-216": {
+  "board": "Historic Architectural Review Board",
+  "chars": 20237,
+  "collected_at": "2026-12-16T19:57:30+00:00",
+  "county": "Adams",
+  "doc_id": "minutes_10212026-216",
+  "kind": "minutes",
+  "meeting_date": "2026-10-21",
+  "municipality": "Gettysburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Historic Architectural Review Board Minutes",
+  "url": "https://www.gettysburgpa.gov/AgendaCenter/ViewFile/Minutes/_10212026-216"
  },
  "minutes_10262026-218": {
   "board": "Borough Council",
