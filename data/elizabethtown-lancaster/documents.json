@@ -629,6 +629,21 @@
   "title": "Borough Council Public Meeting Agenda",
   "url": "https://www.etownonline.com/AgendaCenter/ViewFile/Agenda/_12032026-78"
  },
+ "agenda_12172026-79": {
+  "board": "Council Mayor",
+  "chars": 2513,
+  "collected_at": "2026-12-16T19:57:20+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_12172026-79",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Elizabethtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Public Meeting Agenda",
+  "url": "https://www.etownonline.com/AgendaCenter/ViewFile/Agenda/_12172026-79"
+ },
  "minutes_01052026-37": {
   "board": "Council Mayor",
   "chars": 8827,

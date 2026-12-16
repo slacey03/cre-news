@@ -808,5 +808,35 @@
   "pages": 3,
   "title": "Borough Council Minutes",
   "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_10202026-411"
+ },
+ "minutes_11102026-414": {
+  "board": "Borough Council",
+  "chars": 5989,
+  "collected_at": "2026-12-16T19:57:29+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11102026-414",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Minutes",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_11102026-414"
+ },
+ "minutes_11172026-415": {
+  "board": "Borough Council",
+  "chars": 7696,
+  "collected_at": "2026-12-16T19:57:19+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11172026-415",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Baldwin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Minutes",
+  "url": "https://www.baldwinborough.org/AgendaCenter/ViewFile/Minutes/_11172026-415"
  }
 }

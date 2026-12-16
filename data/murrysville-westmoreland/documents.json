@@ -883,5 +883,20 @@
   "pages": 10,
   "title": "Council of the Municipality of Murrysville Minutes",
   "url": "https://www.murrysville.com/AgendaCenter/ViewFile/Minutes/_11172026-402"
+ },
+ "minutes_12022026-403": {
+  "board": "Council of the Municipality of Murrysville",
+  "chars": 19063,
+  "collected_at": "2026-12-16T19:57:19+00:00",
+  "county": "Westmoreland",
+  "doc_id": "minutes_12022026-403",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Murrysville Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "title": "Council of the Municipality of Murrysville Minutes",
+  "url": "https://www.murrysville.com/AgendaCenter/ViewFile/Minutes/_12022026-403"
  }
 }
