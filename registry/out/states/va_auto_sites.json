@@ -39,11 +39,6 @@
     "https://www.alexandriava.gov/HousingPlan",
     "Planning Commission",
     {}
-   ],
-   [
-    "https://www.alexandriava.gov/ALXSportsandEvents",
-    "Borough Council",
-    {}
    ]
   ]
  },
@@ -334,14 +329,31 @@
   ]
  },
  {
-  "key": "claremont-town-surry-va",
-  "name": "Claremont Town",
-  "county": "Surry",
-  "population": "305",
+  "key": "chilhowie-town-smyth-va",
+  "name": "Chilhowie Town",
+  "county": "Smyth",
+  "population": "1654",
   "pages": [
    [
-    "https://claremontva.gov/agendas-minutes/",
+    "https://chilhowie.org/calendar/council-meeting-schedule/meeting-minutes/council-meeting-minutes-archive/",
     "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://chilhowie.org/government/town-agenda/town-agenda-archive/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://chilhowie.org/calendar/council-meeting-schedule/town-managers-report/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://chilhowie.org/planning-commission-meeting-minutes/",
+    "Planning Commission",
     {
      "kind": "minutes"
     }
@@ -557,11 +569,6 @@
     "https://www.fluvanna.gov/bos/page/bos-nov-21-2026-830am-special-meeting",
     "Board of Supervisors",
     {}
-   ],
-   [
-    "https://www.fluvanna.gov/bos/page/bos-nov-13-2026-830am-special-meeting",
-    "Board of Supervisors",
-    {}
    ]
   ]
  },
@@ -720,6 +727,11 @@
   "population": "474",
   "pages": [
    [
+    "https://irvingtonva.gov/2026/12/04/2026-12-10-town-council-regular-called-meeting/",
+    "Borough Council",
+    {}
+   ],
+   [
     "https://irvingtonva.gov/2026/11/06/2026-11-12-town-council-regular-called-meeting/",
     "Borough Council",
     {}
@@ -732,16 +744,6 @@
    [
     "https://irvingtonva.gov/2026/10/02/2026-10-08-town-council-regular-called-meeting/",
     "Borough Council",
-    {}
-   ],
-   [
-    "https://irvingtonva.gov/2026/12/04/2026-12-10-town-council-regular-called-meeting/",
-    "Borough Council",
-    {}
-   ],
-   [
-    "https://irvingtonva.gov/2026/04/30/2026-05-05-budget-finance-committee-meeting/",
-    "Township Meetings",
     {}
    ]
   ]
@@ -800,19 +802,6 @@
   ]
  },
  {
-  "key": "louisa-town-louisa-va",
-  "name": "Louisa Town",
-  "county": "Louisa",
-  "population": "1987",
-  "pages": [
-   [
-    "https://louisava.gov/government/town-board/committee-dates/",
-    "Township Meetings",
-    {}
-   ]
-  ]
- },
- {
   "key": "lunenburg-county-lunenburg-va",
   "name": "Lunenburg County",
   "county": "Lunenburg",
@@ -841,13 +830,18 @@
   "population": "4831",
   "pages": [
    [
+    "https://www.townofluray.com/government/planning-commission-meetings",
+    "Planning Commission",
+    {}
+   ],
+   [
     "https://www.townofluray.com/government/town-council-meetings",
     "Borough Council",
     {}
    ],
    [
-    "https://www.townofluray.com/government/planning-commission-meetings",
-    "Planning Commission",
+    "https://www.townofluray.com/government/board-of-zoning-appeals-bza-meetings",
+    "Township Meetings",
     {}
    ]
   ]
@@ -882,19 +876,6 @@
     {
      "kind": "minutes"
     }
-   ]
-  ]
- },
- {
-  "key": "montgomery-county-montgomery-va",
-  "name": "Montgomery County",
-  "county": "Montgomery",
-  "population": "98434",
-  "pages": [
-   [
-    "https://www.montva.com/1/departments-services/planning/planning-news/2026/07/07/7-7-2026-rez-2026-4-a-request-by-stateson-homes-(agent-westwood)-to-rezone-276.66-total-acres-owned-by-fotheringay-llc-from-agricultural-(a-1)-to-planned-unit-development-residential-(pud-res)-with-proffered-conditions",
-    "Planning Commission",
-    {}
    ]
   ]
  },
@@ -1063,16 +1044,16 @@
     {}
    ],
    [
+    "https://www.co.prince-edward.va.us/Government/Meetings-Public-Notices",
+    "Borough Council",
+    {}
+   ],
+   [
     "https://www.co.prince-edward.va.us/Departments/Childrens-Services-Act/CPMT-Meeting-Agendas-Minutes",
     "Township Meetings",
     {
      "kind": "minutes"
     }
-   ],
-   [
-    "https://www.co.prince-edward.va.us/Government/Meetings-Public-Notices",
-    "Borough Council",
-    {}
    ],
    [
     "https://www.co.prince-edward.va.us/Departments/Voter-Registrar/Electoral-Board-Meeting-Minutes",
@@ -1158,26 +1139,6 @@
    [
     "https://saltville.org/council-minutes/",
     "Borough Council",
-    {
-     "kind": "minutes"
-    }
-   ]
-  ]
- },
- {
-  "key": "saxis-town-accomack-va",
-  "name": "Saxis Town",
-  "county": "Accomack",
-  "population": "172",
-  "pages": [
-   [
-    "https://saxis.org/agendas",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://saxis.org/minutes",
-    "Township Meetings",
     {
      "kind": "minutes"
     }
@@ -1286,19 +1247,6 @@
   ]
  },
  {
-  "key": "stanardsville-town-greene-va",
-  "name": "Stanardsville Town",
-  "county": "Greene",
-  "population": "349",
-  "pages": [
-   [
-    "https://www.stanardsville.org/government/council-meetings/",
-    "Borough Council",
-    {}
-   ]
-  ]
- },
- {
   "key": "stephens-city-town-frederick-va",
   "name": "Stephens City Town",
   "county": "Frederick",
@@ -1361,17 +1309,17 @@
     {}
    ],
    [
-    "https://www.townoftazewell.org/category/town-council/town-council-2026/",
+    "https://www.townoftazewell.org/category/town-council/",
     "Borough Council",
     {}
    ],
    [
-    "https://www.townoftazewell.org/town-council-meeting-february-10-2026/",
+    "https://www.townoftazewell.org/town-council-meeting-april-14-2026/",
     "Borough Council",
     {}
    ],
    [
-    "https://www.townoftazewell.org/town-council-meeting-january-13-2026/",
+    "https://www.townoftazewell.org/town-council-meeting-march-10-2026/",
     "Borough Council",
     {}
    ]
@@ -1408,26 +1356,6 @@
   ]
  },
  {
-  "key": "victoria-town-lunenburg-va",
-  "name": "Victoria Town",
-  "county": "Lunenburg",
-  "population": "1734",
-  "pages": [
-   [
-    "https://www.victoriava.net/minutes",
-    "Borough Council",
-    {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://www.victoriava.net/agendas",
-    "Borough Council",
-    {}
-   ]
-  ]
- },
- {
   "key": "virginia-beach-independent-city-virginia-beach-va",
   "name": "City of Virginia Beach",
   "county": "Virginia Beach",
@@ -1441,19 +1369,14 @@
   ]
  },
  {
-  "key": "wachapreague-town-accomack-va",
-  "name": "Wachapreague Town",
-  "county": "Accomack",
-  "population": "257",
+  "key": "wakefield-town-sussex-va",
+  "name": "Wakefield Town",
+  "county": "Sussex",
+  "population": "759",
   "pages": [
    [
-    "https://www.wachapreague.org/council-meetings",
+    "https://wakefieldva.org/foia/",
     "Borough Council",
-    {}
-   ],
-   [
-    "https://www.wachapreague.org/commission-meetings",
-    "Township Meetings",
     {}
    ]
   ]
