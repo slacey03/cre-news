@@ -155,6 +155,17 @@ SITES = [
         ("https://www.co.fulton.pa.us/planning-commission.php", "County Planning Commission", {"match": r"agenda|minutes"})]),
     ("beaver-county", "Beaver County Planning", "Beaver", [
         ("http://www.beavercountypa.gov/departments/planning-commission/planning-commission", "County Planning Commission", {"match": r"agenda"})]),
+    # Adams County Planning Commission: monthly agendas, minutes and meeting packets (packets carry plan sheets)
+    ("adams-county", "Adams County Planning", "Adams", [
+        ("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", "County Planning Commission", {})]),
+    # Lock Haven and North Coventry link files without a .pdf ending (checked Dec 16, 2026)
+    ("lock-haven-clinton", "City of Lock Haven", "Clinton", [
+        ("https://www.lockhavenpa.gov/government/city-council/agenda-minutes", "Borough Council", {"doc": r"/public/download/files/\d+$"})]),
+    ("north-coventry-chester", "North Coventry Township", "Chester", [
+        ("https://northcoventrytownship.com/meeting-minutes/", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
+        ("https://northcoventrytownship.com/meeting-minutes/?cp=2", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
+        ("https://northcoventrytownship.com/meeting-minutes/", PC, {"doc": r"/download/pc-[a-z0-9-]+/?$", "kind": "minutes",
+                                                                    "ym": r"/download/pc-(20\d\d)-(0[1-9]|1[0-2])"})]),
     # Cumberland County Planning posts each plan review report (one PDF per project)
     ("cumberland-county-reviews", "Cumberland County Planning", "Cumberland", [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
@@ -258,6 +269,8 @@ if os.path.exists(_AUTO):
 # Checked Dec 16, 2026: delaware-pike (own site), pocono-monroe (irp.cdn-website.com), east-goshen-chester (w3cloudcrm.com),
 # punxsutawney-jefferson (website-files.com), new-hanover-montgomery (revize) list files on hosts whose robots.txt disallows
 # them; those files are skipped (not flagged as errors) and whatever else the town posts is still collected.
+# dickson-city-lackawanna posts its files on Google Drive (robots.txt disallows). state-college-centre: its CivicClerk portal
+# lists no meetings since June 2026 (the borough's own Agendas & Minutes page is the place to look next).
 
 DOC = re.compile(r"\.(pdf|docx)(\?|$)", re.I)
 # boards that aren't about development: never collected, whatever page they sit on
