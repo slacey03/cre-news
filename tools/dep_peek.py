@@ -12,7 +12,8 @@ for u in ["https://northcoventrytownship.com/download/bos-2026-11-09/", "https:/
     for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
         h = urljoin(u, a["href"])
         if re.search(r"wpdm|download|\.pdf|uploads", h, re.I): print("NA", " ".join(a.get_text(" ", strip=True).split())[:50], "|", h[:200])
-    for m in set(re.findall(r'https?://[^"\'\s<>]+(?:\.pdf|wpdmdl=\d+[^"\'\s<>]*)', r.text))[:10]: print("NM", m[:200])
+    for m in list(set(re.findall(r'[^\s"\'<>]*(?:\.pdf|wpdmdl=\d+)[^\s"\'<>]*', r.text)))[:10]: print("NM", m[:200])
+    for m in re.findall(r'<a[^>]*>\s*Download\s*</a>', r.text)[:3]: print("NX", m[:400])
 for u in ["https://www.statecollegepa.us/535/Agendas-Minutes"]:
     r = s.get(u, timeout=60)
     print("SC", r.status_code, len(r.text))
