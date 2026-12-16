@@ -208,5 +208,12 @@
 "found": null,
 "new": null,
 "error": "https://www.derrytownship.com/meetingminutes.php: HTTPSConnectionPool(host='www.derrytownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.derrytownship.com', port=443) at 0x7bbfaff8fdd0>, 'Connection to www.derrytownship.com t"
+},
+{
+"run_at": "2026-12-16T13:16:05+00:00",
+"status": "ok",
+"found": 230,
+"new": 0,
+"error": null
 }
 ]
