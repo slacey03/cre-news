@@ -359,6 +359,21 @@
   "title": "Agenda",
   "url": "https://bensalempa.gov//wp-content/uploads/2025/10/ZHB-AGENDA-JULY-9-2025.pdf"
  },
+ "agenda88ada8220b32": {
+  "board": "Township Council",
+  "chars": 2751,
+  "collected_at": "2026-12-16T19:57:26+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Bensalem Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://bensalempa.gov/meeting-agendas-and-minutes/council/",
+  "title": "Agenda",
+  "url": "https://bensalempa.gov/wp-content/uploads/2026/12/Council-Agenda-121426-Update.pdf"
+ },
  "agenda8cf45e676d7b": {
   "board": "Township Council",
   "chars": 4190,
@@ -943,6 +958,21 @@
   "source_page": "https://bensalempa.gov/zoning-hearing-board-agenda-archives/",
   "title": "Minutes",
   "url": "https://bensalempa.gov//wp-content/uploads/2025/10/april_2025_zoning_hearing_board_minutes.pdf"
+ },
+ "minutese9bfc7b65724": {
+  "board": "Township Council",
+  "chars": 45823,
+  "collected_at": "2026-12-16T19:57:20+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Bensalem Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "source_page": "https://bensalempa.gov/meeting-agendas-and-minutes/council/",
+  "title": "Minutes",
+  "url": "https://bensalempa.gov/wp-content/uploads/2026/12/Council-Minutes-112326.pdf"
  },
  "minutesed118a3d4fad": {
   "board": "Township Council",

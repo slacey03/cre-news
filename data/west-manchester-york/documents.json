@@ -959,6 +959,21 @@
   "title": "Agenda",
   "url": "https://westmanchestertownship.com/wp-content/uploads/ZHB-Agenda-November-25-2025.pdf"
  },
+ "agendae38de0f96465": {
+  "board": "Board of Supervisors",
+  "chars": 5995,
+  "collected_at": "2026-12-16T19:57:25+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "West Manchester Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://westmanchestertownship.com/boards-committees/board-of-supervisors/",
+  "title": "December 2026 \u2013 Agenda",
+  "url": "https://westmanchestertownship.com/wp-content/uploads/December-2026-Agenda-1.pdf"
+ },
  "agendae71ddc63ccda": {
   "board": "Planning Commission",
   "chars": 2961,

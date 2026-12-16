@@ -29,6 +29,21 @@
   "title": "ZHB Agenda August 12, 2025",
   "url": "http://providencetownship.com/wp-content/uploads/2025/07/2025-08-12-ZHB-Agenda.pdf"
  },
+ "agenda1465f4c0164b": {
+  "board": "Zoning Hearing Board",
+  "chars": 1474,
+  "collected_at": "2026-12-16T20:02:43+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-13",
+  "municipality": "Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://providencetownship.com/meeting-agendas/",
+  "title": "ZHB January 13, 2027",
+  "url": "http://providencetownship.com/wp-content/uploads/2026/12/January-2027-Agenda.pdf"
+ },
  "agenda1b327f13c66a": {
   "board": "Planning Commission",
   "chars": 1636,
@@ -253,6 +268,21 @@
   "source_page": "https://providencetownship.com/agendas/",
   "title": "PC Agenda October 20, 2025",
   "url": "http://providencetownship.com/wp-content/uploads/2025/10/10-20-2025-PC-Agenda.pdf"
+ },
+ "agenda850e713a87eb": {
+  "board": "Planning Commission",
+  "chars": 490,
+  "collected_at": "2026-12-16T20:02:33+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-11-16",
+  "municipality": "Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://providencetownship.com/agendas/",
+  "title": "PC Agenda November 16, 2026",
+  "url": "http://providencetownship.com/wp-content/uploads/2026/11/November-2026-PC-Agenda.pdf"
  },
  "agenda87f3d1bb3cb4": {
   "board": "Planning Commission",
@@ -614,6 +644,21 @@
   "title": "ZHB Minutes \u2013 October 14, 2025",
   "url": "http://providencetownship.com/wp-content/uploads/2025/10/2025-10-14-ZHB-Minutes.pdf"
  },
+ "minutes54a23c7498e4": {
+  "board": "Planning Commission",
+  "chars": 1552,
+  "collected_at": "2026-12-16T20:02:33+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://providencetownship.com/meeting-minutes/",
+  "title": "PC Minutes \u2013 November 16, 2026",
+  "url": "http://providencetownship.com/wp-content/uploads/2026/12/November-16th-PC-Minutes-Draft.pdf"
+ },
  "minutes57ce0a01e413": {
   "board": "Planning Commission",
   "chars": 2173,
@@ -733,6 +778,21 @@
   "source_page": "https://providencetownship.com/meeting-minutes-2/",
   "title": "ZHB Minutes \u2013 June 9, 2026",
   "url": "http://providencetownship.com/wp-content/uploads/2026/06/June-ZHB-Draft-Minutes.pdf"
+ },
+ "minutesb8007d1950cd": {
+  "board": "Zoning Hearing Board",
+  "chars": 3441,
+  "collected_at": "2026-12-16T20:02:38+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-12-08",
+  "municipality": "Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://providencetownship.com/meeting-minutes-2/",
+  "title": "ZHB Minutes \u2013 December 8, 2026",
+  "url": "http://providencetownship.com/wp-content/uploads/2026/12/December-ZHB-Draft-Minutes.pdf"
  },
  "minutesc63054797ce3": {
   "board": "Zoning Hearing Board",

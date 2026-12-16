@@ -1124,6 +1124,21 @@
   "title": "Minutes",
   "url": "https://www.cityofmeadville.org/Document_Center/Council Minutes/2025/02.04.2025 Regular Meeting Minutes.docx?t=202604151141220"
  },
+ "minutes08ef2a40c045": {
+  "board": "Borough Council",
+  "chars": 8539,
+  "collected_at": "2026-12-16T19:59:19+00:00",
+  "county": "Crawford",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Minutes",
+  "url": "https://www.cityofmeadville.org/12.01.2026 Regular Meeting Minutes.docx?t=202612160947130"
+ },
  "minutes0fb2320dbc77": {
   "board": "Borough Council",
   "chars": 8773,

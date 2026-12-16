@@ -839,6 +839,21 @@
   "title": "View Minutes",
   "url": "https://brightontwp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/02112026_1500-PCMin-December-1-2025.pdf"
  },
+ "minutes0ac95e56d4bc": {
+  "board": "Board of Supervisors",
+  "chars": 15633,
+  "collected_at": "2026-12-16T19:57:52+00:00",
+  "county": "Beaver",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Brighton Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://brightontwp.org/departments/board-of-supervisors/",
+  "title": "View Minutes",
+  "url": "https://brightontwp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/12162026_1326-Board-of-Sup-min-11-09-2026.pdf"
+ },
  "minutes0ae8220037fc": {
   "board": "Planning Commission",
   "chars": 1402,

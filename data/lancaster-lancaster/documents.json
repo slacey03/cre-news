@@ -1394,6 +1394,21 @@
   "title": "Minutes",
   "url": "https://www.twp.lancaster.pa.us/7-21-26 LTPC Minutes.pdf?t=202608190904010"
  },
+ "minutesb1a3dc7327a6": {
+  "board": "Planning Commission",
+  "chars": 3344,
+  "collected_at": "2026-12-16T19:58:52+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Lancaster Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.twp.lancaster.pa.us/government/boards___commissions/planning_commission/agendas___minutes.php",
+  "title": "Minutes",
+  "url": "https://www.twp.lancaster.pa.us/10-20-26 LTPC Minutes.pdf?t=202612160821250"
+ },
  "minutesbe22fa440c6a": {
   "board": "Planning Commission",
   "chars": 3396,
