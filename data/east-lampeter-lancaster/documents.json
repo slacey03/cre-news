@@ -2354,6 +2354,21 @@
   "title": "View Minutes",
   "url": "https://eastlampetertownship.org/wp-content/uploads/2026/11/4b_10.05.2026-BOS-MINUTES.pdf"
  },
+ "minutes2040218f5438": {
+  "board": "Board of Supervisors",
+  "chars": 2736,
+  "collected_at": "2026-12-16T04:48:16+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-01",
+  "municipality": "East Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
+  "title": "View Minutes",
+  "url": "https://eastlampetertownship.org/wp-content/uploads/2026/12/ELSA-November2026.pdf"
+ },
  "minutes20c5c1859f64": {
   "board": "Board of Supervisors",
   "chars": 11113,

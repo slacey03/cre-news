@@ -209,6 +209,21 @@
   "title": "20251216SpecialMeeting.pdf",
   "url": "https://www.ralphotownship.org/app/download/16768906/20251216SpecialMeeting.pdf"
  },
+ "minutes7c92d3f9d1a9": {
+  "board": "Township Meetings",
+  "chars": 5650,
+  "collected_at": "2026-12-16T04:51:07+00:00",
+  "county": "Northumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Ralpho Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.ralphotownship.org/meeting-minutes/2026-2030/",
+  "title": "20261110.pdf",
+  "url": "https://www.ralphotownship.org/app/download/16900339/20261110.pdf"
+ },
  "minutes916c6339d8a6": {
   "board": "Township Meetings",
   "chars": 5239,

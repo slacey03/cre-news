@@ -44,6 +44,21 @@
   "title": "Feb 5, 2026",
   "url": "https://uptownship.org/wp-content/uploads/2026/03/February-5-2026.pdf"
  },
+ "agenda2f88fbf6bf3d": {
+  "board": "Planning Commission",
+  "chars": 2865,
+  "collected_at": "2026-12-16T04:51:34+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Upper Pottsgrove Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uptownship.org/planning-commission/",
+  "title": "Oct 1, 2026",
+  "url": "https://uptownship.org/wp-content/uploads/2026/12/10.-October-1-2026.pdf"
+ },
  "agenda320ff01ce09f": {
   "board": "Board of Commissioners",
   "chars": 13638,
@@ -493,6 +508,21 @@
   "source_page": "https://uptownship.org/board-commissions/board-of-commissioners/",
   "title": "November 2, 2026",
   "url": "https://uptownship.org/wp-content/uploads/2026/11/BOC-20261102-SIGNED.pdf"
+ },
+ "agendad9f2df67ffdf": {
+  "board": "Planning Commission",
+  "chars": 1057,
+  "collected_at": "2026-12-16T04:51:40+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Upper Pottsgrove Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uptownship.org/planning-commission/",
+  "title": "December 17, 2026",
+  "url": "https://uptownship.org/wp-content/uploads/2026/12/12.-PC-Agenda-12.17.2026.pdf"
  },
  "agendae9b1f94af034": {
   "board": "Board of Commissioners",

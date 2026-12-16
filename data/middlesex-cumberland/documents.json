@@ -644,6 +644,21 @@
   "title": "07-01-2026",
   "url": "https://middlesextwp.com/wp-content/uploads/2026/07/07-01-2026.pdf"
  },
+ "agenda7472d89a9bcc": {
+  "board": "Board of Supervisors",
+  "chars": 2506,
+  "collected_at": "2026-12-16T04:49:41+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-18",
+  "municipality": "Middlesex Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/",
+  "title": "12-18-2026",
+  "url": "https://middlesextwp.com/wp-content/uploads/2026/11/12-18-2026-.pdf"
+ },
  "agenda7f2d1a12c21c": {
   "board": "Planning Commission",
   "chars": 1286,
@@ -1348,6 +1363,21 @@
   "source_page": "https://middlesextwp.com/board-of-supervisors/board-of-supervisor-minutes/",
   "title": "08-06-2025",
   "url": "https://middlesextwp.com/wp-content/uploads/2026/06/08-06-2025-1.pdf"
+ },
+ "minutes0461bc3ef5cb": {
+  "board": "Planning Commission",
+  "chars": 10036,
+  "collected_at": "2026-12-16T04:49:36+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Middlesex Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://middlesextwp.com/planning/planning-commission-minutes/",
+  "title": "PC MINUTES 11-09-26",
+  "url": "https://middlesextwp.com/wp-content/uploads/2026/12/PC-MINUTES-11-09-26.pdf"
  },
  "minutes08b22c6c8e8e": {
   "board": "Board of Supervisors",
@@ -2188,6 +2218,21 @@
   "source_page": "https://middlesextwp.com/board-of-supervisors/board-of-supervisor-minutes/",
   "title": "07-01-2026",
   "url": "https://middlesextwp.com/wp-content/uploads/2026/08/07-01-2026-.pdf"
+ },
+ "minutesaa07039b696e": {
+  "board": "Planning Commission",
+  "chars": 7584,
+  "collected_at": "2026-12-16T04:49:30+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-10-12",
+  "municipality": "Middlesex Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://middlesextwp.com/planning/planning-commission-minutes/",
+  "title": "PC MINUTES 10-12-26 (as approved 11-9-2026)",
+  "url": "https://middlesextwp.com/wp-content/uploads/2026/12/PC-MINUTES-10-12-26-as-approved-11-9-2026.pdf"
  },
  "minutesae31ffd5b596": {
   "board": "Board of Supervisors",

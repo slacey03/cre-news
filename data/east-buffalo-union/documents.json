@@ -494,6 +494,21 @@
   "title": "2026-10-26 BOS Minutes",
   "url": "https://ebtwp.org/wp-content/uploads/2026/11/10.26.2026-WS-Meeting.pdf"
  },
+ "minutesa964f73eedf5": {
+  "board": "Board of Supervisors",
+  "chars": 4610,
+  "collected_at": "2026-12-16T04:48:09+00:00",
+  "county": "Union",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "East Buffalo Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/",
+  "title": "2026-11-23 BOS Minutes",
+  "url": "https://ebtwp.org/wp-content/uploads/2026/12/11.23.2026-WS-Meeting.pdf"
+ },
  "minutesac54ac6c7a4e": {
   "board": "Board of Supervisors",
   "chars": 9664,
