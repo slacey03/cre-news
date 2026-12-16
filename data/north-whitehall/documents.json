@@ -1001,5 +1001,22 @@
   "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes.php",
   "text": "11-9-26 minutes.pdf",
   "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Board of Supervisors/2026/11-9-26 minutes.pdf?t=202612151232260"
+ },
+ "minutes_planning-commission_2026-10-26_09282fab08": {
+  "board": "Planning Commission",
+  "chars": 4861,
+  "collected_at": "2026-12-16T19:57:34+00:00",
+  "context": "26 Oct 2026",
+  "county": "Lehigh",
+  "kind": "minutes",
+  "meeting_date": "2026-10-26",
+  "municipality": "North Whitehall Township",
+  "ocr": false,
+  "pages": 2,
+  "rolling": false,
+  "sha256": "09282fab08c1789b4a8cde8f3e7d48bd8f41fc29ea077316279d641fe85c2837",
+  "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes_.php",
+  "text": "Oct 2026 PC Minutes.pdf",
+  "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Planning Commission/2026/Oct 2026 PC Minutes.pdf?t=202612161148390"
  }
 }
