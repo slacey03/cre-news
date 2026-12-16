@@ -35,6 +35,42 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/bosagenda.pdf"
  },
+ "agenda_governing-body_2026-12-14_2c42d0e834": {
+  "board": "Governing Body",
+  "chars": 7951,
+  "collected_at": "2026-12-16T04:47:59+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Lower Mount Bethel Township",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 4,
+  "rolling": true,
+  "sha256": "2c42d0e8349fa0ddfa2212d981fb73fe7768548d6ea01f91184f907bc5e4257a",
+  "source_page": "https://www.lowermtbethel.org/",
+  "text": "HERE",
+  "url": "https://www.lowermtbethel.org/talenenergydatacenterreport.pdf"
+ },
+ "agenda_governing-body_2026-12-14_4bf8171ca6": {
+  "board": "Governing Body",
+  "chars": 4550,
+  "collected_at": "2026-12-16T04:47:54+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "Lower Mount Bethel Township",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 21,
+  "rolling": true,
+  "sha256": "4bf8171ca6f7ce3ffa5a32fa82e5e4dfd742de4fbe7549d9b35399d1facf692b",
+  "source_page": "https://www.lowermtbethel.org/",
+  "text": "HERE",
+  "url": "https://www.lowermtbethel.org/farmlandpreservationreport.pdf"
+ },
  "agenda_governing-body_2026-12-14_ead7cc873c": {
   "board": "Governing Body",
   "chars": 2485,
@@ -376,5 +412,23 @@
   "source_page": "https://www.lowermtbethel.org/minutes.html",
   "text": "October 19 & October 26, 2026 Workshop & Special Meeting",
   "url": "https://www.lowermtbethel.org/minutes/19oct26.pdf"
+ },
+ "minutes_governing-body_2026-11-02_8c206321fa": {
+  "board": "Governing Body",
+  "chars": 15613,
+  "collected_at": "2026-12-16T04:48:56+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Lower Mount Bethel Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 4,
+  "rolling": false,
+  "sha256": "8c206321fae4468d966fecbaeccc983720c8580ec7203fbe2684ec66380fcdc4",
+  "source_page": "https://www.lowermtbethel.org/minutes.html",
+  "text": "November 2, 2026 Regular Meeting",
+  "url": "https://www.lowermtbethel.org/minutes/02nov26.pdf"
  }
 }

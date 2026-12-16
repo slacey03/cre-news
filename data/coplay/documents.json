@@ -466,5 +466,23 @@
   "source_page": "https://www.coplayborough.org/minutes.html",
   "text": "November 3, 2026",
   "url": "https://www.coplayborough.org/minutes/03nov26.pdf"
+ },
+ "minutes_governing-body_2026-12-01_65834793c2": {
+  "board": "Governing Body",
+  "chars": 4285,
+  "collected_at": "2026-12-16T04:47:12+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "Coplay Borough",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 2,
+  "rolling": false,
+  "sha256": "65834793c25e9e6e056a5f2cfbb4f3f30c599eee3d4ea070522c17e7f5cf53ec",
+  "source_page": "https://www.coplayborough.org/minutes.html",
+  "text": "December 1, 2026",
+  "url": "https://www.coplayborough.org/minutes/01dec26.pdf"
  }
 }
