@@ -104,6 +104,21 @@
   "title": "Attachment",
   "url": "https://www.chestercity.com/wp-content/uploads/2026/06/04.22.26-City-Council-Meeting-Attachment-City-of-Chester-PA.pdf"
  },
+ "agenda05efdb5e09a0": {
+  "board": "Planning Commission",
+  "chars": 2733,
+  "collected_at": "2026-12-16T04:47:59+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Agenda",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/12.16.26-Zoning-Hearing-Board-Agenda-City-of-Chester-PA.pdf"
+ },
  "agenda06a4606d0757": {
   "board": "Borough Council",
   "chars": 2610,
@@ -703,6 +718,21 @@
   "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
   "title": "Agenda",
   "url": "https://www.chestercity.com/wp-content/uploads/2025/10/10.22.25-City-Council-Meeting-Agenda-City-of-Chester-PA.pdf"
+ },
+ "agenda40bffa9df0e2": {
+  "board": "Planning Commission",
+  "chars": 744,
+  "collected_at": "2026-12-16T04:47:38+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-10-21",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Agenda",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/10.21.26-Zoning-Hearing-Board-Agenda-City-of-Chester-PA.pdf"
  },
  "agenda423c63ca9695": {
   "board": "Borough Council",
@@ -2429,6 +2459,21 @@
   "title": "Citation",
   "url": "https://www.chestercity.com/wp-content/uploads/2025/06/05.31.25-Citation-Recognition-of-Jessie-B.-Powell-City-of-Chester-PA.pdf"
  },
+ "agendabff604edc392": {
+  "board": "Planning Commission",
+  "chars": 3130,
+  "collected_at": "2026-12-16T04:47:48+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-11-18",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Agenda",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/11.18.26-Zoning-Hearing-Board-Agenda-City-of-Chester-PA.pdf"
+ },
  "agendac0512afc3a11": {
   "board": "Township Meetings",
   "chars": 1194,
@@ -2548,6 +2593,21 @@
   "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
   "title": "Attachment 2",
   "url": "https://www.chestercity.com/wp-content/uploads/2026/02/01.28.26-City-Council-Meeting-Attachment-2-City-of-Chester-PA.pdf"
+ },
+ "agendacada795d6e20": {
+  "board": "Borough Council",
+  "chars": 86694,
+  "collected_at": "2026-12-16T04:47:53+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 55,
+  "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
+  "title": "Agenda",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/Deliberative-Agenda-121426.pdf"
  },
  "agendacc9509ff1cfb": {
   "board": "Borough Council",
@@ -3104,6 +3164,21 @@
   "title": "Minutes",
   "url": "https://www.chestercity.com/wp-content/uploads/2025/08/02.26.25-City-Council-Meeting-Minutes-City-of-Chester-PA.pdf"
  },
+ "minutes02e63cf36d3f": {
+  "board": "Planning Commission",
+  "chars": 28423,
+  "collected_at": "2026-12-16T04:47:28+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-09-09",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Minutes",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/09.09.26-Planning-Commission-Meeting-Minutes-City-of-Chester-PA.pdf"
+ },
  "minutes054b9803455a": {
   "board": "Planning Commission",
   "chars": 28318,
@@ -3133,6 +3208,21 @@
   "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
   "title": "Minutes",
   "url": "https://www.chestercity.com/wp-content/uploads/2026/06/04.08.26-City-Council-Meeting-Minutes-City-of-Chester-PA.pdf"
+ },
+ "minutes0df53d0f8930": {
+  "board": "Planning Commission",
+  "chars": 17320,
+  "collected_at": "2026-12-16T04:47:33+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Minutes",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/10.14.26-Planning-Commission-Meeting-Minutes-City-of-Chester-PA.pdf"
  },
  "minutes1e7abdcd217e": {
   "board": "Borough Council",
@@ -3283,6 +3373,21 @@
   "source_page": "https://www.chestercity.com/city-officials/city-council-meetings/city-council-meeting-archives/",
   "title": "Minutes",
   "url": "https://www.chestercity.com/wp-content/uploads/2025/08/05.14.25-City-Council-Meeting-Minutes-City-of-Chester-PA.pdf"
+ },
+ "minutes430d1d735ff8": {
+  "board": "Planning Commission",
+  "chars": 16322,
+  "collected_at": "2026-12-16T04:47:43+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Chester",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.chestercity.com/departments/community-and-economic-development/planning-and-zoning/",
+  "title": "Minutes",
+  "url": "https://www.chestercity.com/wp-content/uploads/2026/12/11.17.26-Planning-Commission-Meeting-Minutes-City-of-Chester-PA.pdf"
  },
  "minutes48248eaedc8b": {
   "board": "Borough Council",
