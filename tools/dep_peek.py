@@ -7,9 +7,9 @@ import pagewatch
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 
-PAGES = ["https://eastcoventry-pa.gov/index.asp?SEC=70F10836-198C-464F-9DBE-30D904CB45D6",
-         "https://newhanoverpa.gov/departments/planning/approved_plans.php",
-         "https://newhanoverpa.gov/departments/planning/active_plans.php"]
+PAGES = ["https://www.plumstead.org/plan-development.html",
+         "https://towamencin.org/information/land-development/",
+         "https://www.uppergwynedd.org/node/18721"]
 for page in PAGES:
     try:
         host = "{0.scheme}://{0.netloc}".format(urlparse(page)); s = PoliteSession(host); r = s.get(page)
@@ -21,6 +21,14 @@ for page in PAGES:
         print(f"PG {page} {r.status_code} {len(r.text)}B docs={len(docs)} filelike={len(filelike)} subpages={len(subpages)}")
         for d in docs[:60]: print("   D", d["meeting_date"], d["kind"], repr(d["title"][:60]), d["url"][:120])
         for t, u in filelike[:40]: print("   F", repr(t), u[:140])
-        for t, u in subpages[:0]: print("   S", repr(t), u[:140])
+        for t, u in subpages[:12]: print("   S", repr(t), u[:140])
     except Exception as e:
         print("PG", page, "ERR", str(e)[:200])
+
+import os, psycopg
+try:
+    conn = psycopg.connect(os.environ["SUPABASE_DB_URL"])
+    for r in conn.execute("""select to_char(date_trunc('month', coalesce(finished_at, submitted_at)),'YYYY-MM'), count(*), round(sum(cost)::numeric,2)
+                             from extract_batches where cost is not null group by 1 order by 1""").fetchall(): print("COST", r)
+    print("READ30", conn.execute("select count(*) from documents where extracted_at > now() - interval '30 days'").fetchall())
+except Exception as e: print("COSTERR", str(e)[:200])
