@@ -238,5 +238,35 @@
   "pages": 5,
   "title": "Red Hill Borough Council Meeting Agenda",
   "url": "https://www.redhillborough.org/AgendaCenter/ViewFile/Agenda/_12092026-40"
+ },
+ "agenda_12172026-42": {
+  "board": "PLANNING COMMISSION AGENDAS",
+  "chars": 126,
+  "collected_at": "2026-12-17T13:11:59+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12172026-42",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Red Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "RED HILL PLANNING COMMISSION AGENDA",
+  "url": "https://www.redhillborough.org/AgendaCenter/ViewFile/Agenda/_12172026-42"
+ },
+ "agenda_12222026-41": {
+  "board": "BOROUGH COUNCIL AGENDAS",
+  "chars": 873,
+  "collected_at": "2026-12-17T13:11:49+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12222026-41",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Red Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Red Hill Borough Council Meeting Agenda",
+  "url": "https://www.redhillborough.org/AgendaCenter/ViewFile/Agenda/_12222026-41"
  }
 }
