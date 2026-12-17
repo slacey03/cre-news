@@ -749,6 +749,21 @@
   "title": "Planning Commission Minutes",
   "url": "https://www.sewickleytownship.org/AgendaCenter/ViewFile/Minutes/_11102026-77"
  },
+ "minutes_11182026-79": {
+  "board": "Board of Supervisors",
+  "chars": 13707,
+  "collected_at": "2026-12-17T16:40:56+00:00",
+  "county": "Westmoreland",
+  "doc_id": "minutes_11182026-79",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Sewickley Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.sewickleytownship.org/AgendaCenter/ViewFile/Minutes/_11182026-79"
+ },
  "minutes_11192026-76": {
   "board": "Zoning Board",
   "chars": 1100,
