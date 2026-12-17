@@ -222,5 +222,12 @@
 "found": 62,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-17T13:19:39+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://clarionboro.org/minutes-agendas/2026-minutes-agendas/: HTTPSConnectionPool(host='clarionboro.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='clarionboro.org', port=443) at 0x78bee6cdae40>, 'Connection to clarionboro.org timed "
 }
 ]
