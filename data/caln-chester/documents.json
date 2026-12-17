@@ -134,6 +134,21 @@
   "title": "Pipe Cap Option Sequencing",
   "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/25-552_pipe_cap_option_construction_phases_10202026.pdf"
  },
+ "agendab71ece08b415": {
+  "board": "Board of Commissioners",
+  "chars": 10366,
+  "collected_at": "2026-12-17T13:12:15+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-11",
+  "municipality": "Caln Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.calntownship.org/agendas-boc.html",
+  "title": "Beaver Creek Trib/GO Carlson Culvert",
+  "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/07.3_2026-12-11_bc_trib___go_culvert_co1_proposal.pdf"
+ },
  "agendab77ca74f8552": {
   "board": "Township Meetings",
   "chars": 27830,
@@ -163,6 +178,21 @@
   "source_page": "https://www.calntownship.org/news/archives/11-2026",
   "title": "Waiver Request Letter (10/15/2025)",
   "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/pac220255.00_2025-10-15_l__wrl_.pdf"
+ },
+ "agendacf4907eef2fc": {
+  "board": "Board of Commissioners",
+  "chars": 4598,
+  "collected_at": "2026-12-17T13:12:05+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Caln Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.calntownship.org/agendas-boc.html",
+  "title": "2026-10 Setting of the Township Taxes",
+  "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/05.1_ordinance_2026-10_2027_annual_taxes.pdf"
  },
  "agendad09b11d2c4f9": {
   "board": "Township Meetings",
@@ -268,5 +298,20 @@
   "source_page": "https://www.calntownship.org/agendas-boc.html",
   "title": "October 29, 2026",
   "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/08.2_2026-10-29_commissioners_meeting_minutes.pdf"
+ },
+ "minutesd3baee51a5f0": {
+  "board": "Board of Commissioners",
+  "chars": 9510,
+  "collected_at": "2026-12-17T13:12:10+00:00",
+  "county": "Chester",
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "Caln Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.calntownship.org/agendas-boc.html",
+  "title": "November 19, 2026",
+  "url": "https://www.calntownship.org/uploads/9/9/7/5/99755464/12.1_2026-11-19_meeting_minutes.pdf"
  }
 }

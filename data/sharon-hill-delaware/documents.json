@@ -524,6 +524,21 @@
   "title": "Agenda",
   "url": "https://sharonhillboro.com/wp-content/uploads/agenda-20260305.pdf"
  },
+ "agendacda67e36a604": {
+  "board": "Borough Council",
+  "chars": 1424,
+  "collected_at": "2026-12-17T13:15:51+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Sharon Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://sharonhillboro.com/council-meeting-minutes-agendas/",
+  "title": "Agenda",
+  "url": "https://sharonhillboro.com/wp-content/uploads/agenda-20261217.pdf"
+ },
  "agendae4e82a167171": {
   "board": "Borough Council",
   "chars": 1672,
