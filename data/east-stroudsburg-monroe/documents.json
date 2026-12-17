@@ -2024,6 +2024,21 @@
   "title": "August 4, 2026",
   "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/08/8.4.26-Council-Agenda.pdf"
  },
+ "agendaf77e188f9f2d": {
+  "board": "Borough Council",
+  "chars": 117777,
+  "collected_at": "2026-12-17T13:12:48+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "East Stroudsburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 39,
+  "source_page": "https://eaststroudsburgboro.org/borough-council-agendas/",
+  "title": "December 17, 2026 Business Meeting",
+  "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/12/12.17.26-Council-FINAL-AGENDA-w.packet.pdf"
+ },
  "agendaf79758e2cb61": {
   "board": "Township Meetings",
   "chars": 629,

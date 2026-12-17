@@ -74,6 +74,21 @@
   "title": "Agenda",
   "url": "https://www.eastwhiteland.org/Planning & Development/PC Agenda 10.28.26.pdf?t=202610231615280"
  },
+ "agenda09ea69d313bf": {
+  "board": "Planning Commission",
+  "chars": 256236,
+  "collected_at": "2026-12-17T13:13:17+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 135,
+  "source_page": "https://www.eastwhiteland.org/government/departments/planning_development/sentinel,_green_fig_data_center_on_swedesford_road.php",
+  "title": "19- Monitoring 12-07-26 to 12-11-26",
+  "url": "https://www.eastwhiteland.org/Planning & Development/Sentinel, Green Fig Data Center on Swedesford Road/19 - Monitoring 12-07-26 to 12-11-26.pdf?t=202612161655580"
+ },
  "agenda0ac99eb50f70": {
   "board": "Township Meetings",
   "chars": 510,
@@ -1528,6 +1543,21 @@
   "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/open_space_trails_committee.php",
   "title": "Minutes",
   "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Open Space & Trails Committee/2025/OSC Meeting Minutes 09.11.25.pdf?t=202601280905440"
+ },
+ "minutes27203749599a": {
+  "board": "Township Meetings",
+  "chars": 1993,
+  "collected_at": "2026-12-17T13:13:12+00:00",
+  "county": "Chester",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/open_space_trails_committee.php",
+  "title": "Minutes",
+  "url": "https://www.eastwhiteland.org/OSC December 2026 Final.docx?t=202612161737190"
  },
  "minutes427b3f805fea": {
   "board": "Township Meetings",
