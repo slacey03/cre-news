@@ -229,5 +229,12 @@
 "found": null,
 "new": null,
 "error": "https://rosstwpmcpa.gov/planning-commission: 404 Client Error: Not Found for url: https://rosstwpmcpa.gov/planning-commission"
+},
+{
+"run_at": "2026-12-17T16:47:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://rosstwpmcpa.gov/planning-commission: 404 Client Error: Not Found for url: https://rosstwpmcpa.gov/planning-commission"
 }
 ]
