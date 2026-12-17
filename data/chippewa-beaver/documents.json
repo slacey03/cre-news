@@ -989,6 +989,21 @@
   "title": "View Minutes",
   "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/05212026_0501-2026-4-15-Supervisors-Reg--Mtg--Minutes-.pdf"
  },
+ "minutes6e53c4fc1ea7": {
+  "board": "Board of Supervisors",
+  "chars": 5091,
+  "collected_at": "2026-12-17T16:41:36+00:00",
+  "county": "Beaver",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Chippewa Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://chippewa-twp.org/meeting-agendas-minutes/",
+  "title": "View Minutes",
+  "url": "https://chippewa-twp.org/wp-content/plugins/pacer-municipalities/admin/uploads/agendas_minutes/12172026_0203-2026-11-18-MINUTES-COMBINED.pdf"
+ },
  "minutes7806cdef659f": {
   "board": "Board of Supervisors",
   "chars": 6696,
