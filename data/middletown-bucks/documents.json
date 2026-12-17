@@ -1,4 +1,19 @@
 {
+ "agenda04af45dea806": {
+  "board": "Board of Supervisors",
+  "chars": 4233,
+  "collected_at": "2026-12-17T16:44:25+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Middletown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes",
+  "title": "2026-12-21-Special-Meeting-BOS-Agenda.pdf",
+  "url": "https://www.middletownbucks.org/getattachment/Community/News-Events/Calendar/2026/December/Board-of-Supervisors-Special-Meeting/2026-12-21-Special-Meeting-BOS-Agenda.pdf"
+ },
  "agenda1a6bfd494dca": {
   "board": "Board of Supervisors",
   "chars": 4161,
