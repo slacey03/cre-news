@@ -1259,6 +1259,21 @@
   "title": "September 15, 2026 \u2013 Agenda",
   "url": "https://www.yorkcity.org/wp-content/uploads/2026/09/9-15-26-Council-Agenda-1.pdf"
  },
+ "agendacbebaff91fe2": {
+  "board": "City Council",
+  "chars": 3776,
+  "collected_at": "2026-12-17T13:11:41+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of York",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.yorkcity.org/government/city-council/agendas/",
+  "title": "December 28, 2026 \u2013 Agenda",
+  "url": "https://www.yorkcity.org/wp-content/uploads/2026/12/12-28-26-Council-Agenda.pdf"
+ },
  "agendacd36c7ad8eb3": {
   "board": "Planning Commission",
   "chars": 1297,

@@ -222,5 +222,12 @@
 "found": null,
 "new": null,
 "error": "https://londongrove.org/minutes/: HTTPSConnectionPool(host='londongrove.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='londongrove.org', port=443) at 0x78ff51ac1d90>, 'Connection to londongrove.org timed out. (connect timeout=60)'));"
+},
+{
+"run_at": "2026-12-17T13:13:09+00:00",
+"status": "ok",
+"found": 155,
+"new": 0,
+"error": null
 }
 ]
