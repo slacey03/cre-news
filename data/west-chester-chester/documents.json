@@ -644,6 +644,21 @@
   "text": "Agenda",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14209,plainText=false)"
  },
+ "agenda_historical-architectural-review_2026-12-17_e28a41f4c0": {
+  "board": "Historical & Architectural Review",
+  "chars": 928,
+  "collected_at": "2026-12-18T12:54:19+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 2,
+  "sha256": "e28a41f4c02be25aa78403852e817bb1adde2472266f3479aad7906317da7269",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5706/files",
+  "text": "Agenda",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255,plainText=false)"
+ },
  "agenda_historical-commission_2025-12-18_19b6e22460": {
   "board": "Historical Commission",
   "chars": 1841,
@@ -808,6 +823,21 @@
   "source_page": "https://westchesterpa.portal.civicclerk.com/event/5717/files",
   "text": "Agenda",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14211,plainText=false)"
+ },
+ "agenda_historical-commission_2026-12-17_e553acef43": {
+  "board": "Historical Commission",
+  "chars": 824,
+  "collected_at": "2026-12-18T12:54:31+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 1,
+  "sha256": "e553acef4376bb0cd26cf203a2302cb283b1a26bd242d11b1b170badc56fbdd7",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5718/files",
+  "text": "Agenda",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=16277,plainText=false)"
  },
  "agenda_planning-commission-voting_2026-01-12_faf14e4990": {
   "board": "Planning Commission- Voting",
@@ -1798,6 +1828,21 @@
   "source_page": "https://westchesterpa.portal.civicclerk.com/event/5705/files",
   "text": "Agenda Packet",
   "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14210,plainText=false)"
+ },
+ "packet_historical-architectural-review_2026-12-17_9579e86ae3": {
+  "board": "Historical & Architectural Review",
+  "chars": 13178,
+  "collected_at": "2026-12-18T12:54:26+00:00",
+  "county": "Chester",
+  "kind": "packet",
+  "meeting_date": "2026-12-17",
+  "municipality": "West Chester Borough",
+  "ocr": false,
+  "pages": 50,
+  "sha256": "9579e86ae33efc603b5b291b5d847e7d3b20fd82cd357ee61eef2e40bd3ea9a9",
+  "source_page": "https://westchesterpa.portal.civicclerk.com/event/5706/files",
+  "text": "Agenda Packet",
+  "url": "https://westchesterpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15256,plainText=false)"
  },
  "packet_planning-commission-voting_2026-09-14_d37db9f605": {
   "board": "Planning Commission- Voting",

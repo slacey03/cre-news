@@ -299,6 +299,21 @@
   "text": "Dec. 3, 2026",
   "url": "https://hampdentwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=816,plainText=false)"
  },
+ "agenda_board-of-commissioners_2026-12-17_4848865a68": {
+  "board": "Board of Commissioners",
+  "chars": 4020,
+  "collected_at": "2026-12-18T12:53:25+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Hampden Township",
+  "ocr": false,
+  "pages": 3,
+  "sha256": "4848865a6888977e9abb7bb9c36602bab99cfdbfba86f5fc0a15ba39545ed9b0",
+  "source_page": "https://hampdentwppa.portal.civicclerk.com/event/1134/files",
+  "text": "Dec. 17, 2026",
+  "url": "https://hampdentwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=836,plainText=false)"
+ },
  "agenda_planning-commission_2026-06-11_8522be0c8b": {
   "board": "Planning Commission",
   "chars": 2181,
@@ -553,6 +568,21 @@
   "source_page": "https://hampdentwppa.portal.civicclerk.com/event/994/files",
   "text": "Dec. 3 Public packet",
   "url": "https://hampdentwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=818,plainText=false)"
+ },
+ "packet_board-of-commissioners_2026-12-17_e2f72cde51": {
+  "board": "Board of Commissioners",
+  "chars": 136737,
+  "collected_at": "2026-12-18T12:53:31+00:00",
+  "county": "Cumberland",
+  "kind": "packet",
+  "meeting_date": "2026-12-17",
+  "municipality": "Hampden Township",
+  "ocr": false,
+  "pages": 57,
+  "sha256": "e2f72cde513d62c512160656fe3f194b705a771a7d031c2af1d7206cf179e0c1",
+  "source_page": "https://hampdentwppa.portal.civicclerk.com/event/1134/files",
+  "text": "Dec. 17, 2026 Public Packet",
+  "url": "https://hampdentwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=838,plainText=false)"
  },
  "packet_planning-commission_2026-06-11_4c9099a7ba": {
   "board": "Planning Commission",
