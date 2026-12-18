@@ -1723,5 +1723,20 @@
   "pages": 6,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_11192026-1437"
+ },
+ "minutes_12032026-1439": {
+  "board": "Board of Supervisors",
+  "chars": 20011,
+  "collected_at": "2026-12-18T23:52:14+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_12032026-1439",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "East Brandywine Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Minutes/_12032026-1439"
  }
 }
