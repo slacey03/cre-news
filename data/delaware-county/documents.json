@@ -149,6 +149,21 @@
   "title": "March",
   "url": "https://delcopa.gov/sites/default/files/2025-04/Agenda202503.pdf"
  },
+ "agenda6ae85da4d967": {
+  "board": "County Planning Commission",
+  "chars": 3459,
+  "collected_at": "2026-12-18T16:21:46+00:00",
+  "county": "Delaware",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Delaware County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://delcopa.gov/planning/dev/agendas",
+  "title": "December",
+  "url": "https://delcopa.gov/sites/default/files/2026-12/Agenda202612.pdf"
+ },
  "agenda723c9665a2ae": {
   "board": "County Planning Commission",
   "chars": 2173,
