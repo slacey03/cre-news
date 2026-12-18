@@ -163,13 +163,22 @@ def ask(client, model, p, ctx):
     return out, msg.usage
 
 
+def as_obj(x):
+    if isinstance(x, str):
+        try: x = json.loads(x)
+        except ValueError: return {}
+    return x if isinstance(x, dict) else {}
+
+
 def clean(out, ctx):
     c = flat(ctx)
+    out = {k: as_obj(v) for k, v in out.items() if k != "notes"}
     res, dropped = {}, []
     for role in ("applicant", "owner"):
         r = out.get(role) or {}
         if r.get("name") and verified(r.get("evidence"), c, r["name"]):
-            res[role] = {"name": r["name"].strip(), "company": bool(r.get("is_company")) and bool(BIZ.search(r["name"])),
+            nm = re.split(r"\s+c/o\s+|\s+\(c/o", r["name"].strip(), flags=re.I)[0].strip(" ,;")
+            res[role] = {"name": nm, "company": bool(r.get("is_company")) and bool(BIZ.search(nm)),
                          "evidence": r.get("evidence")}
         elif r.get("name"):
             dropped.append(role)
@@ -234,7 +243,7 @@ def sample():
         tin += u.input_tokens; tout += u.output_tokens
         print("T", json.dumps({"id": p["id"], "project": p["name"], "address": p["address"], "town": p["municipality"],
                                "county": p["county"], "category": p["category"], "stage": p["stage"], "docs": len(used),
-                               "result": res, "dropped_unverified": dropped, "notes": out.get("notes"),
+                               "result": res, "dropped_unverified": dropped, "notes": str(out.get("notes") or "")[:300],
                                "tokens": [u.input_tokens, u.output_tokens]}, default=str, ensure_ascii=False))
     print("T TOTAL", tin, tout, round(tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT, 4), model)
     print("T ELIGIBLE", conn.execute(f"select count(*) from pipeline where coalesce(category,'') not in {SKIP_CATS!r}".replace("[", "(").replace("]", ")")).fetchone(),
