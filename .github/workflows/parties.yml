@@ -1,0 +1,21 @@
+name: Who's behind it
+# Reads each project's own township documents for applicant, owner, engineers and attorney (tools/parties.py).
+# Manual only until approved; add a nightly schedule once the running cost is OK'd.
+on:
+  workflow_dispatch:
+    inputs:
+      max_projects: { description: "Projects to check this run", default: "200" }
+concurrency: { group: parties, cancel-in-progress: false }
+jobs:
+  parties:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install anthropic "psycopg[binary]"
+      - run: python -u tools/parties.py run ${{ github.event.inputs.max_projects || '200' }}
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
