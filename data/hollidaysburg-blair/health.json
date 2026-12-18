@@ -250,5 +250,12 @@
 "found": 89,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T16:27:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://hollidaysburgpa.org/borough-meeting-minutes/: robots.txt disallows https://hollidaysburgpa.org/borough-meeting-minutes/"
 }
 ]
