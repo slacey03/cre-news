@@ -1138,5 +1138,20 @@
   "pages": 4,
   "title": "Council Mayor Minutes",
   "url": "https://www.etownonline.com/AgendaCenter/ViewFile/Minutes/_11192026-77"
+ },
+ "minutes_12032026-78": {
+  "board": "Council Mayor",
+  "chars": 11343,
+  "collected_at": "2026-12-18T13:30:24+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_12032026-78",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "Elizabethtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Council Mayor Minutes",
+  "url": "https://www.etownonline.com/AgendaCenter/ViewFile/Minutes/_12032026-78"
  }
 }
