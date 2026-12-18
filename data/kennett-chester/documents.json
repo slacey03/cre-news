@@ -1303,5 +1303,20 @@
   "pages": 2,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_11182026-930"
+ },
+ "minutes_12022026-932": {
+  "board": "Board of Supervisors",
+  "chars": 5037,
+  "collected_at": "2026-12-18T23:52:28+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_12022026-932",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Kennett Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Minutes/_12022026-932"
  }
 }
