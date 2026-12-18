@@ -778,5 +778,20 @@
   "pages": 10,
   "title": "Borough Council Minutes",
   "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Minutes/_10142026-75"
+ },
+ "minutes_11092026-85": {
+  "board": "Borough Council",
+  "chars": 28658,
+  "collected_at": "2026-12-18T12:53:05+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11092026-85",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Plum Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 18,
+  "title": "Borough Council Minutes",
+  "url": "https://www.plumboro.com/AgendaCenter/ViewFile/Minutes/_11092026-85"
  }
 }
