@@ -149,6 +149,21 @@
   "title": "Agenda",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/10/10-20-26-BOS-Approved-BUdget-Agenda.pdf"
  },
+ "agenda28d544a8c579": {
+  "board": "Board of Supervisors",
+  "chars": 4260,
+  "collected_at": "2026-12-18T12:55:05+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Agenda",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/12-16-26-BOS-Approved-Agenda.pdf"
+ },
  "agenda29bd83adad57": {
   "board": "Planning Commission",
   "chars": 2127,
@@ -1618,6 +1633,21 @@
   "source_page": "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
   "title": "Minutes",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/04/March-11-2026-Reg-Approved-Minutes.pdf"
+ },
+ "minutesd199329975dc": {
+  "board": "Board of Supervisors",
+  "chars": 33841,
+  "collected_at": "2026-12-18T12:54:39+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Dickinson Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 11,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Minutes",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/November-18-2026-Approved-Mins.pdf"
  },
  "minutesd1f247864c66": {
   "board": "Planning Commission",

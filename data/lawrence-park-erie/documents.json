@@ -269,6 +269,21 @@
   "title": "05.13.26 \u2013 Consolidated Reports",
   "url": "https://www.lawrenceparktwp.org/wp-content/uploads/2026/06/combinepdf-6.pdf"
  },
+ "agendade79a7a92620": {
+  "board": "Board of Commissioners",
+  "chars": 9546,
+  "collected_at": "2026-12-18T12:59:52+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Lawrence Park Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.lawrenceparktwp.org/board-meetings/",
+  "title": "12.16.26 \u2013 Consolidated Reports",
+  "url": "https://www.lawrenceparktwp.org/wp-content/uploads/2026/12/combinepdf-8.pdf"
+ },
  "agendae0d67cde75de": {
   "board": "Board of Commissioners",
   "chars": 7887,
@@ -403,6 +418,21 @@
   "source_page": "https://www.lawrenceparktwp.org/board-meetings/",
   "title": "07.08.26 \u2013 Board of Commissioners Meeting Minutes",
   "url": "https://www.lawrenceparktwp.org/wp-content/uploads/2026/08/07.08.26-Minutes-Draft.pdf"
+ },
+ "minutesadd933da6e44": {
+  "board": "Board of Commissioners",
+  "chars": 6790,
+  "collected_at": "2026-12-18T12:59:47+00:00",
+  "county": "Erie",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Lawrence Park Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.lawrenceparktwp.org/board-meetings/",
+  "title": "11.18.26 \u2013 Board of Commissioners Meeting Minutes",
+  "url": "https://www.lawrenceparktwp.org/wp-content/uploads/2026/12/11-18-26_Minutes_Draft.pdf"
  },
  "minutesbb523d17cc8f": {
   "board": "Board of Commissioners",
