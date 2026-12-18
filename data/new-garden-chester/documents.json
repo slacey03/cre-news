@@ -733,5 +733,20 @@
   "pages": 4,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_09212026-419"
+ },
+ "minutes_10192026-426": {
+  "board": "Board of Supervisors",
+  "chars": 8306,
+  "collected_at": "2026-12-18T16:21:50+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_10192026-426",
+  "kind": "minutes",
+  "meeting_date": "2026-10-19",
+  "municipality": "New Garden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_10192026-426"
  }
 }

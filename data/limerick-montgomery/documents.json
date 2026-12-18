@@ -749,6 +749,21 @@
   "title": "BOS Agenda & Packet",
   "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_12152026-665"
  },
+ "agenda_12222026-666": {
+  "board": "Board of Supervisors",
+  "chars": 536279,
+  "collected_at": "2026-12-18T16:21:48+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12222026-666",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Limerick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 500,
+  "title": "BOS Agenda & Packet",
+  "url": "https://www.limerickpa.org/AgendaCenter/ViewFile/Agenda/_12222026-666"
+ },
  "minutes_01052026-611": {
   "board": "Board of Supervisors",
   "chars": 21110,
