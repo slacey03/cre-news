@@ -1619,6 +1619,21 @@
   "title": "View Minutes",
   "url": "https://colliertownship.net/wp-content/uploads/2026/09/BOC-Meeting-Minutes-8-24-2026.pdf"
  },
+ "minutes7d5075b4e821": {
+  "board": "Board of Commissioners",
+  "chars": 21911,
+  "collected_at": "2026-12-18T16:22:08+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-10-12",
+  "municipality": "Collier Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 11,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Minutes",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/BOC-Meeting-Minutes-with-Attachments-FINAL-10-12-2026.pdf"
+ },
  "minutes88642450ab85": {
   "board": "Board of Commissioners",
   "chars": 11894,
@@ -1723,6 +1738,21 @@
   "source_page": "https://colliertownship.net/minutes-agendas/",
   "title": "View Minutes",
   "url": "https://colliertownship.net/wp-content/uploads/2026/02/BOC-Meeting-Minutes-Reorganization-1-5-2026.pdf"
+ },
+ "minutesaff9ffdfe07e": {
+  "board": "Board of Commissioners",
+  "chars": 16193,
+  "collected_at": "2026-12-18T16:22:50+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Collier Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Minutes",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/BOC-Meeting-Minutes-11-9-2026.pdf"
  },
  "minutesb4eecd6f60ff": {
   "board": "Board of Commissioners",
@@ -1843,6 +1873,21 @@
   "source_page": "https://colliertownship.net/minutes-agendas/",
   "title": "View Minutes",
   "url": "https://colliertownship.net/wp-content/uploads/2026/02/January-13-2026-Minutes.pdf"
+ },
+ "minutesdcfbcb0a24fa": {
+  "board": "Board of Commissioners",
+  "chars": 22318,
+  "collected_at": "2026-12-18T16:22:30+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-10-26",
+  "municipality": "Collier Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 14,
+  "source_page": "https://colliertownship.net/minutes-agendas/",
+  "title": "View Minutes",
+  "url": "https://colliertownship.net/wp-content/uploads/2026/12/BOC-Meeting-Minutes-with-Attachments-Final-10-26-2026.pdf"
  },
  "minutese64f2b5833ec": {
   "board": "Board of Commissioners",

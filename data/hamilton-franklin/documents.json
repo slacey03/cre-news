@@ -89,6 +89,21 @@
   "title": "Minutes 7/15/25 Planning Commission Meeting",
   "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2025/08/htpc-meeting-7.15.25-minutes.pdf"
  },
+ "minutes16fa747db4f1": {
+  "board": "Planning Commission",
+  "chars": 1622,
+  "collected_at": "2026-12-18T16:23:16+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Hamilton Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://twphamiltonfranklinpa.org/meetings/",
+  "title": "Minutes 10/20/26 Planning Commission Meeting",
+  "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/htpc-meeting-10.20.26-minutes.pdf"
+ },
  "minutes27bc99e636bd": {
   "board": "Planning Commission",
   "chars": 4744,
@@ -403,6 +418,21 @@
   "source_page": "https://twphamiltonfranklinpa.org/meetings/",
   "title": "Minutes 5/06/26 Meeting",
   "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/05/2026-05-06-regular-meeting.pdf"
+ },
+ "minutes8ff69144b2f9": {
+  "board": "Planning Commission",
+  "chars": 7347,
+  "collected_at": "2026-12-18T16:23:23+00:00",
+  "county": "Franklin",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Hamilton Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://twphamiltonfranklinpa.org/meetings/",
+  "title": "Minutes 12/2/26 Meeting",
+  "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/2026-12-2-26-regular-meeting.pdf"
  },
  "minutes938481dedc50": {
   "board": "Planning Commission",

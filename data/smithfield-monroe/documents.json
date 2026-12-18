@@ -749,6 +749,21 @@
   "title": "2026.08.13-PC-Minutes.pdf",
   "url": "https://smithfieldtownship.com/wp-content/uploads/2026/09/2026.08.13-PC-Minutes.pdf"
  },
+ "minutesd83ed51f6e7b": {
+  "board": "Board of Supervisors",
+  "chars": 3272,
+  "collected_at": "2026-12-18T16:25:19+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Smithfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://smithfieldtownship.com/boards-and-commissions/board-of-supervisors-2026/",
+  "title": "2026.12.02-BOS-Minutes.pdf",
+  "url": "https://smithfieldtownship.com/wp-content/uploads/2026/12/2026.12.02-BOS-Minutes.pdf"
+ },
  "minutese8b082c0f5e8": {
   "board": "Board of Supervisors",
   "chars": 1975,
