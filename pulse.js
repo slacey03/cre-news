@@ -53,8 +53,10 @@ window.pulseChart = function (P, w, h, opts) {
 // ---- Market Pulse from ZoningTrack's own projects (statewide, or one county for members) ----
 // Last 12 months of development projects proposed, by type. Square feet and units only where the filing listed them.
 window.loadProjectPulse = async function (sb, county) {
-  const one = county && county !== 'all';
-  const q = one ? sb.from('project_pulse_county').select('*').eq('county', county) : sb.from('project_pulse_state').select('*');
+  // county: 'all', one county name, or a list of counties (their totals are added together)
+  const list = Array.isArray(county) ? county : county && county !== 'all' ? [county] : [];
+  const one = list.length > 0;
+  const q = one ? sb.from('project_pulse_county').select('*').in('county', list) : sb.from('project_pulse_state').select('*');
   const { data, error } = await q;
   if (error || !data || !data.length) return null;
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -68,7 +70,7 @@ window.loadProjectPulse = async function (sb, county) {
   const first = months[0], last = months[11];
   const label = m => MON[+m.slice(5, 7) - 1];
   return {
-    county: one ? county : null,
+    county: one ? list.join(', ') : null,
     total: sum(data, 'projects'),
     range: label(first) + ' ' + first.slice(0, 4) + '–' + label(last) + ' ' + last.slice(0, 4),
     groups: Object.values(groups).sort((a, b) => b.projects - a.projects),

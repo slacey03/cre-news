@@ -157,6 +157,25 @@
   .ai-text { font-size: 15px; line-height: 1.65; color: var(--ink-soft); }
   .re-note { margin-top: 14px; padding-top: 14px; border-top: 1px dotted var(--rule); font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; line-height: 1.45; color: var(--warn); }
   .section { margin-bottom: 28px; }
+  /* Multi-select pickers (counties, municipalities) */
+  .msel { position: relative; display: inline-block; }
+  .msel-btn { min-width: 190px; max-width: 280px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding-right: 28px !important; position: relative; }
+  .msel-btn::after { content: ''; position: absolute; right: 12px; top: 50%; margin-top: -3px; border: 4px solid transparent; border-top: 5px solid var(--ink-soft); }
+  .msel-btn.on { border-color: var(--primary) !important; color: var(--primary) !important; }
+  .msel-pop { position: absolute; z-index: 1200; top: calc(100% + 4px); left: 0; width: 300px; max-width: 86vw; background: var(--bg); border: 1px solid var(--rule); box-shadow: 0 8px 24px rgba(20,30,40,.12); }
+  .msel-pop[hidden] { display: none; }
+  .msel-pop.right { left: auto; right: 0; }
+  .msel-q { width: 100%; box-sizing: border-box; border: none; border-bottom: 1px solid var(--rule); padding: 11px 12px; font: 14px 'DM Sans', sans-serif; outline: none; }
+  .msel-acts { display: flex; justify-content: space-between; align-items: center; padding: 7px 12px; border-bottom: 1px solid var(--rule); font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faded); }
+  .msel-acts button { background: none; border: none; padding: 4px 0; font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--primary); cursor: pointer; }
+  .msel-list { max-height: 320px; overflow-y: auto; padding: 4px 0; }
+  .msel-list label { display: flex; align-items: center; gap: 9px; padding: 7px 12px; font-size: 14px; cursor: pointer; }
+  .msel-list label:hover { background: var(--bg-alt); }
+  .msel-list label small { color: var(--ink-faded); font-size: 12px; }
+  .msel-list input { width: 16px; height: 16px; accent-color: var(--primary); flex: none; }
+  .msel-list .msel-sep { border-top: 1px solid var(--rule); margin: 4px 0; }
+  .msel-empty { padding: 12px; font-size: 13px; color: var(--ink-faded); }
+  @media (max-width: 768px) { .msel, .msel-btn { width: 100%; max-width: none; } .msel-pop { width: 100%; max-width: none; } }
   /* Who's behind it (members): companies named in the project's own township documents */
   .wbi { background: var(--bg-alt); border: 1px solid var(--rule); border-left: 3px solid var(--primary); border-radius: 0; padding: 20px 22px; margin: 8px 0 28px; }
   .wbi-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
@@ -453,8 +472,8 @@
       <button class="filter-btn" data-filter="residential">Residential</button>
       <button class="filter-btn" data-filter="zoning">Zoning Changes</button>
     </div>
-    <select class="sort-select" id="county"><option value="all">All Counties</option></select>
-    <select class="sort-select" id="township"><option value="all">All Municipalities</option></select>
+    <div class="msel" id="county-ms"></div>
+    <div class="msel" id="town-ms"></div>
     <select class="sort-select" id="range">
       <option value="90">Activity: last 3 months</option>
       <option value="180">Activity: last 6 months</option>
@@ -625,11 +644,63 @@ async function loadTimeline(r) {
   if (r.id === activeId) renderDetail();
 }
 
+// Multi-select picker: a button that opens a searchable checkbox list. Values are kept in a Set.
+function makeMulti(el, { all, one, many, search, onChange }) {
+  const st = { values: new Set(), options: [], q: '' };
+  el.innerHTML = `<button type="button" class="sort-select msel-btn" aria-haspopup="listbox" aria-expanded="false"></button>
+    <div class="msel-pop" hidden><input class="msel-q" type="search" placeholder="${esc(search)}" aria-label="${esc(search)}">
+      <div class="msel-acts"><span class="msel-n"></span><span><button type="button" class="msel-clear">Clear</button> &nbsp;·&nbsp; <button type="button" class="msel-done">Done</button></span></div>
+      <div class="msel-list" role="listbox" aria-multiselectable="true"></div></div>`;
+  const btn = el.querySelector('.msel-btn'), pop = el.querySelector('.msel-pop'), q = el.querySelector('.msel-q'), list = el.querySelector('.msel-list');
+  const label = () => {
+    const n = st.values.size, o = st.options.find(x => st.values.has(x.value));
+    btn.textContent = !n ? all : n === 1 && o ? one(o) : many(n);
+    btn.classList.toggle('on', n > 0);
+    el.querySelector('.msel-n').textContent = n ? `${n} selected` : 'Pick one or more';
+  };
+  const draw = () => {
+    const words = normText(st.q).split(' ').filter(Boolean);
+    const hit = o => words.every(w => normText(o.label + ' ' + (o.sub || '')).includes(w));
+    const chosen = st.options.filter(o => st.values.has(o.value) && hit(o)), rest = st.options.filter(o => !st.values.has(o.value) && hit(o));
+    const row = o => `<label><input type="checkbox" value="${esc(o.value)}" ${st.values.has(o.value) ? 'checked' : ''}><span>${esc(o.label)}${o.sub ? ` <small>${esc(o.sub)}</small>` : ''}</span></label>`;
+    list.innerHTML = (chosen.map(row).join('') + (chosen.length && rest.length ? '<div class="msel-sep"></div>' : '') + rest.slice(0, 400).map(row).join(''))
+      || '<div class="msel-empty">No matches</div>';
+    if (rest.length > 400) list.insertAdjacentHTML('beforeend', `<div class="msel-empty">Type to find more (${rest.length - 400} not shown)</div>`);
+  };
+  const open = yes => { pop.hidden = !yes; btn.setAttribute('aria-expanded', yes); if (yes) {
+    pop.classList.toggle('right', btn.getBoundingClientRect().left + 310 > document.documentElement.clientWidth); st.q = q.value = ''; draw(); if (!isPhone()) q.focus(); } };
+  btn.addEventListener('click', () => { const yes = pop.hidden; document.querySelectorAll('.msel-pop').forEach(p => { p.hidden = true; }); open(yes); });
+  q.addEventListener('input', () => { st.q = q.value; draw(); });
+  list.addEventListener('change', e => { const v = e.target.value; e.target.checked ? st.values.add(v) : st.values.delete(v); label(); onChange(); });
+  el.querySelector('.msel-done').addEventListener('click', () => { open(false); btn.focus(); });
+  el.querySelector('.msel-clear').addEventListener('click', () => { st.values.clear(); label(); draw(); onChange(); });
+  document.addEventListener('click', e => { if (!el.contains(e.target)) open(false); });
+  el.addEventListener('keydown', e => { if (e.key === 'Escape') { open(false); btn.focus(); } });
+  label();
+  return {
+    get values() { return [...st.values]; },
+    set(vals) { st.values = new Set((vals || []).filter(v => st.options.some(o => o.value === v))); label(); if (!pop.hidden) draw(); },
+    setOptions(opts) { st.options = opts; st.values = new Set([...st.values].filter(v => opts.some(o => o.value === v))); label(); if (!pop.hidden) draw(); },
+  };
+}
+// Towns are "Municipality|County": the same town name exists in several counties.
+const townKey = r => `${r.municipality}|${r.county || ''}`;
+let countyMS = null, townMS = null;
+function selCounties() { return countyMS ? countyMS.values : []; }
+function selTowns() { return townMS ? townMS.values : []; }
 function fillTownships() {
-  const c = document.getElementById('county').value, sel = document.getElementById('township'), cur = sel.value;
-  const munis = [...new Set(ROWS.filter(r => c === 'all' || r.county === c).map(r => r.municipality).filter(Boolean))].sort();
-  sel.innerHTML = '<option value="all">All Municipalities</option>' + munis.map(m => `<option>${esc(m)}</option>`).join('');
-  if (munis.includes(cur)) sel.value = cur;
+  if (!townMS) return;
+  const cs = new Set(selCounties()), seen = new Map(), names = {};
+  ROWS.forEach(r => { if (!r.municipality || (cs.size && !cs.has(r.county))) return;
+    const k = townKey(r); if (!seen.has(k)) { seen.set(k, r); names[r.municipality] = (names[r.municipality] || 0) + 1; } });
+  townMS.setOptions([...seen.entries()].sort((a, b) => a[1].municipality.localeCompare(b[1].municipality) || String(a[1].county).localeCompare(String(b[1].county)))
+    .map(([k, r]) => ({ value: k, label: r.municipality, sub: r.county ? r.county + ' County' : '' })));
+}
+function initPickers() {
+  countyMS = makeMulti(document.getElementById('county-ms'), { all: 'All Counties', one: o => o.label, many: n => `${n} counties`,
+    search: 'Search counties', onChange: () => { fillTownships(); renderPulse(); renderFeed(); } });
+  townMS = makeMulti(document.getElementById('town-ms'), { all: 'All Municipalities', one: o => o.label, many: n => `${n} municipalities`,
+    search: 'Search municipalities', onChange: () => renderFeed() });
 }
 
 async function loadData(session) {
@@ -666,9 +737,9 @@ async function loadData(session) {
   document.getElementById('controls').style.display = member ? '' : 'none';
   document.getElementById('controls').classList.toggle('member', member);
   if (member) {
+    if (!countyMS) initPickers();
     const counties = [...new Set(ROWS.map(r => r.county).filter(Boolean))].sort();
-    document.getElementById('county').innerHTML = '<option value="all">All Counties</option>' +
-      counties.map(c => `<option value="${esc(c)}">${esc(c)} County</option>`).join('');
+    countyMS.setOptions(counties.map(c => ({ value: c, label: c + ' County' })));
     fillTownships();
     // Back / a reload keeps the filters you had (saved for this tab only)
     let saved = null; try { saved = JSON.parse(sessionStorage.getItem('zt_filters') || 'null'); } catch (e) {}
@@ -703,10 +774,10 @@ async function loadData(session) {
 function matches(r) {
   if (!member) return true;
   const q = normText(document.getElementById('search').value);
-  const town = document.getElementById('township').value, county = document.getElementById('county').value;
-  if (county !== 'all' && r.county !== county) return false;
+  const towns = selTowns(), counties = selCounties();
+  if (counties.length && !counties.includes(r.county)) return false;
   if (document.getElementById('hide-minor').checked && ['residential minor', 'property maintenance'].includes(r.category)) return false;
-  if (town !== 'all' && r.municipality !== town) return false;
+  if (towns.length && !towns.includes(townKey(r))) return false;
   if (document.getElementById('dep-only').checked && !isDep(r)) return false;
   if (document.getElementById('plans-only').checked && !PLAN_IDS.has(String(r.id))) return false;
   const st = document.getElementById('status').value;
@@ -817,16 +888,17 @@ async function renderActivity() {
 // Lehigh and Northampton also show the Lehigh Valley Planning Commission's BuildLV figures.
 let pulseFor = null;
 async function renderPulse() {
-  const sel = document.getElementById('county'), county = member && sel ? sel.value : 'all';
+  const list = member ? selCounties() : [], county = list.length ? list.slice().sort().join(',') : 'all';
   if (pulseFor === county) return;
   pulseFor = county;
+  const lvOnly = list.length && list.every(c => ['Lehigh', 'Northampton'].includes(c));
   const [P, LV] = await Promise.all([
-    window.loadProjectPulse ? loadProjectPulse(sb, county) : null,
-    ['Lehigh', 'Northampton'].includes(county) && window.loadPulse ? loadPulse(sb) : null]);
+    window.loadProjectPulse ? loadProjectPulse(sb, list.length ? list : 'all') : null,
+    lvOnly && window.loadPulse ? loadPulse(sb) : null]);
   if (pulseFor !== county) return;          // the filter changed while loading
   const el = document.getElementById('pulse');
   if (!P || !P.total) { el.style.display = 'none'; return; }
-  const F = pulseFmt, where = P.county ? `${esc(P.county)} County` : 'Pennsylvania';
+  const F = pulseFmt, where = !P.county ? 'Pennsylvania' : list.length === 1 ? `${esc(P.county)} County` : list.length <= 3 ? esc(list.join(', ')) + ' Counties' : `${list.length} counties`;
   const lv = LV ? `<div class="lv"><b>Lehigh Valley (LVPC BuildLV):</b> ${F.sqft(LV.sqft)} sq ft non-residential proposed, ${esc(LV.range)}${LV.sqftPct != null ? ` <b style="color:var(--primary)">${F.arrow(LV.sqftPct)}</b>` : ''} · ${num(LV.units)} housing units · ${num(LV.plans)} plans reviewed</div>` : '';
   el.innerHTML = `<div><div class="pk">Market pulse · ${where}</div><div class="pv">${num(P.total)} projects</div>
     <div class="ps">development proposed, ${esc(P.range)}</div></div>
@@ -943,7 +1015,7 @@ function renderDetail() {
   if (paid && r._plans === undefined) loadPlans(r);
   const head = `
     <button class="btn back-btn" onclick="closeDetail()">← Back to list</button>
-    <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
+    <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))}, ${esc(JSON.stringify(r.county || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
     <div class="detail-meta">${esc(r.municipality)} · first seen ${esc(fmtDate(r.first_seen))} · last activity ${esc(fmtDate(r.last_seen))}</div>
     <div class="detail-title">${esc(r.name)}</div>
     <div class="tags" style="margin-bottom:22px">${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span><span class="tag">${r.mentions} meeting${r.mentions === 1 ? '' : 's'}</span></div>
@@ -1042,13 +1114,17 @@ document.getElementById('filter-group').addEventListener('click', e => {
   document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
   b.classList.add('active'); activeFilter = b.dataset.filter; renderFeed();
 });
-['search', 'county', 'township', 'status', 'range', 'hide-minor', 'dep-only', 'plans-only'].forEach(id =>
-  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => { if (id === 'county') { fillTownships(); renderPulse(); } renderFeed(); }));
+['search', 'status', 'range', 'hide-minor', 'dep-only', 'plans-only'].forEach(id =>
+  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', () => renderFeed()));
 
 // Breadcrumb: back to the whole list, or to this municipality's projects
-function crumbTo(town) {
-  const sel = document.getElementById('township');
-  if (member && sel) { sel.value = [...sel.options].some(o => o.value === town) ? town : 'all'; }
+function crumbTo(town, county) {
+  if (member && townMS) {
+    if (town === 'all') { countyMS.set([]); fillTownships(); townMS.set([]); }
+    else { if (selCounties().length && !selCounties().includes(county)) { countyMS.set([]); fillTownships(); }
+           townMS.set([`${town}|${county || ''}`]); }
+    renderPulse();
+  }
   renderFeed();
   if (isPhone() && document.body.classList.contains('show-detail')) closeDetail();
   else document.getElementById('feed').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1135,7 +1211,7 @@ function renderMap() {
     });
     pinLayer.addLayer(m); markers[r.id] = m;
   });
-  const key = [activeFilter, document.getElementById('county').value, document.getElementById('township').value, document.getElementById('hide-minor').checked, document.getElementById('dep-only').checked, document.getElementById('plans-only').checked, document.getElementById('search').value].join('|');
+  const key = [activeFilter, selCounties().join(','), selTowns().join(','), document.getElementById('hide-minor').checked, document.getElementById('dep-only').checked, document.getElementById('plans-only').checked, document.getElementById('search').value].join('|');
   if (key !== fitKey && pinned.length) { map.fitBounds(L.latLngBounds(pinned.map(r => [r.lat, r.lon])), { padding: [24, 24], maxZoom: 15 }); fitKey = key; }
   else if (activeId !== lastActive && markers[activeId] && !isPhone()) map.panTo(markers[activeId].getLatLng());
   lastActive = activeId;
@@ -1144,13 +1220,19 @@ function renderMap() {
 // ---- Member tools: saved searches with email alerts, weekly digest preference ----
 const val = id => document.getElementById(id).value, chk = id => document.getElementById(id).checked;
 function currentFilters() {
-  return { q: val('search').trim(), county: val('county'), township: val('township'), status: val('status'), range: val('range'),
+  const cs = selCounties(), ts = selTowns();
+  return { q: val('search').trim(), counties: cs, towns: ts,
+           county: cs.length === 1 ? cs[0] : 'all', township: ts.length === 1 ? ts[0].split('|')[0] : 'all', status: val('status'), range: val('range'),
            group: activeFilter, hide_minor: chk('hide-minor'), dep_only: chk('dep-only'), plans_only: chk('plans-only') };
 }
 function applyFilters(f) {
   document.getElementById('search').value = f.q || '';
-  document.getElementById('county').value = f.county || 'all'; fillTownships(); renderPulse();
-  document.getElementById('township').value = f.township || 'all';
+  // older saved searches hold one county / one town name; newer ones hold lists
+  const cs = f.counties || (f.county && f.county !== 'all' ? [f.county] : []);
+  countyMS && countyMS.set(cs); fillTownships(); renderPulse();
+  let ts = f.towns || [];
+  if (!f.towns && f.township && f.township !== 'all') ts = ROWS.filter(r => r.municipality === f.township && (!cs.length || cs.includes(r.county))).map(townKey);
+  townMS && townMS.set([...new Set(ts)]);
   document.getElementById('status').value = f.status || 'all';
   document.getElementById('range').value = f.range || 'all';
   document.getElementById('hide-minor').checked = f.hide_minor !== false;
@@ -1164,8 +1246,10 @@ function describeFilters(f) {
   const bits = [];
   if (f.q) bits.push(`"${f.q}"`);
   if (f.group && f.group !== 'all') bits.push({ commercial: 'Commercial', industrial: 'Industrial', residential: 'Residential', zoning: 'Zoning changes' }[f.group]);
-  if (f.township && f.township !== 'all') bits.push(f.township);
-  else if (f.county && f.county !== 'all') bits.push(f.county + ' County');
+  const ts = (f.towns || (f.township && f.township !== 'all' ? [f.township] : [])).map(t => t.split('|')[0]);
+  const cs = f.counties || (f.county && f.county !== 'all' ? [f.county] : []);
+  if (ts.length) bits.push(ts.length <= 3 ? ts.join(', ') : `${ts.length} municipalities`);
+  else if (cs.length) bits.push(cs.length === 1 ? cs[0] + ' County' : cs.length <= 3 ? cs.join(', ') + ' Counties' : `${cs.length} counties`);
   if (f.status && f.status !== 'all') bits.push(document.querySelector(`#status option[value="${f.status}"]`)?.textContent || f.status);
   if (f.dep_only) bits.push('DEP permits');
   if (f.plans_only) bits.push('has plans');

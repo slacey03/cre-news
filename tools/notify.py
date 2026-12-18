@@ -57,9 +57,14 @@ PLAN_IDS = set()   # projects with plan sheets matched to them (plan_links); fil
 def matches(r, f):
     rg = f.get("range", "all")
     if rg not in (None, "", "all") and (not r["last_seen"] or r["last_seen"] < TODAY - timedelta(days=int(rg))): return False
-    if f.get("county", "all") != "all" and r["county"] != f["county"]: return False
+    # newer saved searches hold lists (counties; towns as "Municipality|County"); older ones one county / one town name
+    cs = f.get("counties") or ([f["county"]] if f.get("county", "all") not in (None, "", "all") else [])
+    if cs and r["county"] not in cs: return False
     if f.get("hide_minor", True) and r["category"] in ("residential minor", "property maintenance"): return False
-    if f.get("township", "all") != "all" and r["municipality"] != f["township"]: return False
+    ts = f.get("towns")
+    if ts:
+        if f"{r['municipality']}|{r['county'] or ''}" not in ts: return False
+    elif f.get("township", "all") not in (None, "", "all") and r["municipality"] != f["township"]: return False
     if f.get("dep_only") and "PA DEP" not in (r["boards"] or []): return False
     if f.get("plans_only") and str(r["id"]) not in PLAN_IDS: return False
     st = f.get("status", "all")
