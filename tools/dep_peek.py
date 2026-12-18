@@ -6,7 +6,7 @@ c = connect()
 for r in c.execute("""
   select m.key, m.name, m.county,
          count(d.id) filter (where d.meeting_date >= current_date - 365) docs12,
-         max(d.meeting_date) last_meeting, max(d.created_at)::date last_collected,
+         max(d.meeting_date) last_meeting, max(d.collected_at)::date last_collected,
          string_agg(distinct d.board, '; ') filter (where d.meeting_date >= current_date - 365) boards
     from municipalities m left join documents d on d.municipality_key = m.key
    where m.county in ('Lehigh','Northampton')
