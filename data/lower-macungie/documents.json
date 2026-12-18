@@ -763,5 +763,20 @@
   "pages": 5,
   "title": "Board of Commissioners Minutes",
   "url": "https://www.lowermac.com/AgendaCenter/ViewFile/Minutes/_11052026-634"
+ },
+ "minutes_12032026-640": {
+  "board": "Board of Commissioners",
+  "chars": 9853,
+  "collected_at": "2026-12-18T23:52:11+00:00",
+  "county": "Lehigh",
+  "doc_id": "minutes_12032026-640",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "Lower Macungie Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://www.lowermac.com/AgendaCenter/ViewFile/Minutes/_12032026-640"
  }
 }
