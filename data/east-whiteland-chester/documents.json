@@ -404,6 +404,21 @@
   "title": "Agenda",
   "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Board of Supervisors/2025/2026 Budget GF agenda for 10.20.25.pdf?t=202510171517500"
  },
+ "agenda3e2e17d4ed88": {
+  "board": "Planning Commission",
+  "chars": 1117,
+  "collected_at": "2026-12-18T16:27:17+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2027-02-22",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.eastwhiteland.org/government/departments/planning_development/sentinel,_green_fig_data_center_on_swedesford_road.php",
+  "title": "Extension Letter to A. Rau 2.22.27",
+  "url": "https://www.eastwhiteland.org/Planning & Development/Sentinel, Green Fig Data Center on Swedesford Road/Letter to A. Rau - extension to 2.22.27(1876772.1)(1876797.1).pdf?t=202612180911040"
+ },
  "agenda3e4691ab1102": {
   "board": "Board of Supervisors",
   "chars": 741,
@@ -1138,6 +1153,21 @@
   "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/planning_commission.php",
   "title": "Agenda",
   "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Planning Commission/2025/PC Agenda 3.26.25.docx?t=202602111637210"
+ },
+ "agendac37e0ff03fe5": {
+  "board": "Planning Commission",
+  "chars": 49359,
+  "collected_at": "2026-12-18T16:26:40+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-07-01",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 26,
+  "source_page": "https://www.eastwhiteland.org/government/departments/planning_development/sentinel,_green_fig_data_center_on_swedesford_road.php",
+  "title": "ZHB-2026-07 Sentinel Green Fig Monopole",
+  "url": "https://www.eastwhiteland.org/Planning & Development/Sentinel, Green Fig Data Center on Swedesford Road/ZHB 2026-07 Sentinel Green Fig Monopole.pdf?t=202612180908080"
  },
  "agendaced0624d1b16": {
   "board": "Township Meetings",
