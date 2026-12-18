@@ -157,6 +157,32 @@
   .ai-text { font-size: 15px; line-height: 1.65; color: var(--ink-soft); }
   .re-note { margin-top: 14px; padding-top: 14px; border-top: 1px dotted var(--rule); font-family: 'Playfair Display', serif; font-style: italic; font-size: 16px; line-height: 1.45; color: var(--warn); }
   .section { margin-bottom: 28px; }
+  /* Who's behind it (members): companies named in the project's own township documents */
+  .wbi { background: var(--bg-alt); border: 1px solid var(--rule); border-left: 3px solid var(--primary); border-radius: 0; padding: 20px 22px; margin: 8px 0 28px; }
+  .wbi-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .wbi-head h3 { margin: 0; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 22px; letter-spacing: -0.01em; color: var(--ink); }
+  .wbi-src { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faded); }
+  .wbi-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .wbi-row.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 8px; }
+  .wbi-box { flex: 1 1 170px; min-width: 0; background: var(--bg); border: 1px solid var(--rule); border-radius: 0; padding: 11px 12px; }
+  .wbi-box.key { border: 2px solid var(--warn); padding: 10px 11px; }
+  .wbi-box.missing { border: 1px dashed #B8C0CB; }
+  .wbi-box .wbi-k { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faded); }
+  .wbi-box .wbi-v { font-weight: 700; font-size: 14px; margin-top: 4px; color: var(--ink); overflow-wrap: anywhere; }
+  .wbi-box.missing .wbi-v { color: var(--ink-faded); font-weight: 500; }
+  .wbi-box .wbi-s { font-size: 12px; color: var(--ink-faded); margin-top: 2px; overflow-wrap: anywhere; }
+  .wbi-box.soon .wbi-v { color: #8A4B00; }
+  .wbi-rel { margin-top: 18px; }
+  .wbi-rel .wbi-k { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+  .wbi-table { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--bg); border: 1px solid var(--rule); }
+  .wbi-table th { text-align: left; font-family: 'DM Mono', monospace; font-size: 9px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faded); padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  .wbi-table td { padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .wbi-table td.by { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.04em; color: var(--primary); }
+  .wbi-table .co { display: block; font-family: 'DM Sans', sans-serif; font-size: 11px; color: var(--ink-faded); letter-spacing: 0; }
+  .wbi-none { font-size: 13px; color: var(--ink-faded); }
+  .wbi-more { margin-top: 8px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; background: none; border: 1px solid var(--rule); padding: 8px 10px; cursor: pointer; color: var(--ink-soft); }
+  .wbi-foot { margin: 14px 0 0; font-family: 'Playfair Display', serif; font-style: italic; font-size: 13px; color: var(--ink-soft); }
+  @media (max-width: 768px) { .wbi-row.three { grid-template-columns: 1fr; } .wbi-table th.town, .wbi-table td.town { display: none; } }
   .doc-text { font-family: 'DM Mono', monospace; font-size: 12px; line-height: 1.7; white-space: pre-wrap; color: var(--ink-soft); background: var(--bg-alt); border: 1px solid var(--rule); border-radius: 3px; padding: 18px 20px; }
   .related { border-top: 1px solid var(--rule); }
   .related-item { padding: 12px 0; border-bottom: 1px dotted var(--rule); }
@@ -863,6 +889,52 @@ function newsFacts(r) {
 function daysBetween(a, b) { return Math.round((new Date(b) - new Date(a)) / 86400000); }
 function spanText(d) { return d >= 60 ? Math.round(d / 30) + ' months' : d >= 14 ? Math.round(d / 7) + ' weeks' : d + ' days'; }
 
+// "Who's behind it" (members): parties named in the project's own township documents (tools/parties.py).
+async function loadParties(r) {
+  if (r._parties !== undefined || r._partiesLoading) return;
+  r._partiesLoading = true;
+  try {
+    const { data, error } = await sb.from('project_parties').select('data,related,checked_at').eq('pipeline_id', r.id).maybeSingle();
+    r._parties = error ? null : (data || null);
+  } catch (e) { r._parties = null; }
+  r._partiesLoading = false;
+  if (activeId === r.id) { const el = document.getElementById('wbi'); if (el) el.innerHTML = partiesInner(r); }
+}
+function wbiBox(label, value, sub, opts = {}) {
+  if (!value) return `<div class="wbi-box missing"><div class="wbi-k">${esc(label)}</div><div class="wbi-v">${esc(opts.missing || 'Not named in the documents')}</div></div>`;
+  return `<div class="wbi-box ${opts.key ? 'key' : ''}"><div class="wbi-k">${esc(label)}</div><div class="wbi-v">${esc(value)}</div>${sub ? `<div class="wbi-s">${esc(sub)}</div>` : ''}</div>`;
+}
+function partiesInner(r) {
+  const P = r._parties;
+  if (P === undefined) return `<div class="wbi-head"><h3>Who's behind it</h3><span class="wbi-src">Loading…</span></div>`;
+  if (!P) return `<div class="wbi-head"><h3>Who's behind it</h3><span class="wbi-src">From township records</span></div>
+    <p class="wbi-none" style="margin:12px 0 0">Not checked yet. We're working through the township records for each project; this fills in once this one is read.</p>`;
+  const d = P.data || {}, ap = d.applicant, ow = d.owner, ae = d.applicant_engineer, te = d.township_engineer, at = d.attorney;
+  const rel = P.related || [];
+  const firmBox = (label, x, subFn) => x && (x.firm || x.person) ? wbiBox(label, x.firm || x.person, x.firm ? subFn(x) : '') : wbiBox(label, null);
+  const shown = r._relAll ? rel : rel.slice(0, 8);
+  return `<div class="wbi-head"><h3>Who's behind it</h3><span class="wbi-src">From township records · ${esc(fmtDate(String(P.checked_at || '').slice(0, 10)))}</span></div>
+    <div class="wbi-row">
+      ${wbiBox('Applicant', ap && ap.name, '')}
+      ${wbiBox('Property owner', ow && ow.name, '', { key: !!(ow && ow.name) })}
+      <div class="wbi-box missing soon"><div class="wbi-k">State record</div><div class="wbi-v">Coming soon</div><div class="wbi-s">Business registration details, from an approved data source</div></div>
+    </div>
+    <div class="wbi-row three">
+      ${firmBox("Applicant's engineer", ae, x => x.person ? x.person : '')}
+      ${firmBox('Township engineer', te, x => [x.date ? 'Review letter, ' + fmtDate(x.date) : '', x.person || ''].filter(Boolean).join(' · '))}
+      ${firmBox('Attorney', at, x => x.person || '')}
+    </div>
+    <div class="wbi-rel"><div class="wbi-k">Other projects by these companies</div>
+      ${rel.length ? `<table class="wbi-table"><thead><tr><th>Project</th><th class="town">Town</th><th>Stage</th><th>Linked by</th></tr></thead><tbody>
+        ${shown.map(x => `<tr><td><a href="/dashboard?p=${encodeURIComponent(x.id)}" onclick="selectItem(${esc(JSON.stringify(String(x.id)))});return false">${esc(x.name)}</a></td>
+          <td class="town">${esc(x.town)}</td><td>${esc(x.stage)}</td><td class="by">${esc(x.by)}<span class="co">${esc(x.company)}</span></td></tr>`).join('')}
+        </tbody></table>${rel.length > shown.length ? `<button class="wbi-more" onclick="showAllRel('${r.id}')">Show all ${rel.length}</button>` : ''}`
+        : `<div class="wbi-none">No other tracked projects by these companies yet.</div>`}
+    </div>
+    <p class="wbi-foot">Names come from public township records; anything not in them is left blank, never guessed. Projects are linked by company name only. Home addresses are never shown.</p>`;
+}
+function showAllRel(id) { const r = ROWS.find(x => x.id === id); if (!r) return; r._relAll = true; const el = document.getElementById('wbi'); if (el) el.innerHTML = partiesInner(r); }
+
 function renderDetail() {
   const r = ROWS.find(x => x.id === activeId);
   const el = document.getElementById('detail');
@@ -924,7 +996,9 @@ function renderDetail() {
         ${t.request ? `<div class="tl-req">${esc(t.request)}</div>` : ''}
         ${t.outcome ? `<div class="tl-out">${esc(t.outcome)}</div>` : ''}
         ${t.newsy ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">Read the article ↗</a>` : link(t)}</div>`).join('')}
-    </div></div>`;
+    </div></div>
+    <div class="wbi" id="wbi">${partiesInner(r)}</div>`;
+  loadParties(r);
 }
 
 // Back-button friendly: the open project is kept in the address (?p=...). On phones the project detail is its

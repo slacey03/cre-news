@@ -371,3 +371,13 @@ create or replace view project_pulse_county as
   select month, county, grp, projects, sqft, sqft_n, units, units_n from pulse_mv where (select public.has_zoning());
 revoke all on project_pulse_county from anon;
 grant select on project_pulse_county to authenticated;
+
+-- Who's behind it (tools/parties.py): companies and firms named in each project's own township documents.
+-- Members with ZoningTrack read it; nobody else (anon sees nothing).
+create table if not exists project_parties (pipeline_id text primary key, data jsonb, related jsonb default '[]',
+  checked_at timestamptz default now(), docs_hash text, version int, model text, in_tok int, out_tok int);
+alter table project_parties enable row level security;
+drop policy if exists members_read_parties on project_parties;
+create policy members_read_parties on project_parties for select to authenticated using ((select public.has_zoning()));
+revoke all on project_parties from anon;
+grant select on project_parties to authenticated;

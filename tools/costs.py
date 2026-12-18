@@ -18,3 +18,10 @@ size = conn.execute("""select pg_size_pretty(pg_database_size(current_database()
 print(f"DATABASE size={size[0]} documents_table={size[2]} (Pro plan: 8 GB included)")
 docs = conn.execute("select count(*), count(extracted_at) from documents").fetchone()
 print(f"DOCUMENTS total={docs[0]} read={docs[1]}")
+# Who's behind it (tools/parties.py): half-price batches, cost recorded per batch
+try:
+    for m, n, cost in conn.execute("""select to_char(date_trunc('month', coalesce(finished_at, submitted_at)), 'YYYY-MM'), count(*),
+                                             coalesce(sum(cost), 0) from parties_batches group by 1 order by 1""").fetchall():
+        print(f"PARTIES {m} batches={n} cost={float(cost):.2f}")
+except Exception:
+    conn.rollback(); print("PARTIES none yet")

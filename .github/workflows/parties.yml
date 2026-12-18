@@ -1,0 +1,24 @@
+name: Who's behind it
+# Reads each project's own township documents for applicant, owner, engineers and attorney (tools/parties.py),
+# in half-price batches: new projects, projects with new documents, and the backfill of older ones.
+on:
+  schedule:
+    - cron: "41 8 * * *"     # nightly, ~3:41 AM Eastern, after extraction and plan sheets
+  workflow_dispatch:
+    inputs:
+      max_projects: { description: "Projects to submit this run", default: "4000" }
+concurrency: { group: parties, cancel-in-progress: false }
+jobs:
+  parties:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install anthropic "psycopg[binary]"
+      - run: python -u tools/parties.py batch ${{ github.event.inputs.max_projects || '4000' }}
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WAIT_MIN: "75"
