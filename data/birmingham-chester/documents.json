@@ -899,6 +899,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Minutes/_11022026-83"
  },
+ "minutes_11102026-84": {
+  "board": "Planning Commission",
+  "chars": 14458,
+  "collected_at": "2026-12-18T12:52:55+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11102026-84",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Birmingham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Minutes/_11102026-84"
+ },
  "minutes_11172026-85": {
   "board": "Historical Architectural Review Board",
   "chars": 5973,
