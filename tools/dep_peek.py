@@ -1,13 +1,9 @@
-"""Probe: test-collect Upper Allen Township with its Development Projects page (runner-only data)."""
-import sys, json
-sys.path.insert(0, "collectors")
-import pagewatch
-site = [x for x in pagewatch.SITES if x[0] == "upper-allen-cumberland"][0]
-page = site[3][-1]
-s = pagewatch.PoliteSession("https://uatwp.org") if hasattr(pagewatch, "PoliteSession") else None
-import requests
-from civicplus import PoliteSession
-r = PoliteSession("https://uatwp.org").get(page[0])
-docs = pagewatch.find_docs(r.text, page[0], page[1], page[2], fallback_date=__import__("datetime").date.today())
-print("found on page:", len(docs))
-for d in sorted(docs, key=lambda d: d["meeting_date"], reverse=True): print("  ", d["meeting_date"], d["kind"], d["title"][:60], d["url"][:120])
+"""Probe: spot-check recently saved plan sheets (read only)."""
+import os, psycopg, re
+with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
+    rows = c.execute("""select s.document_id, s.page, s.score, s.label, left(regexp_replace(coalesce(s.text,''), '\\s+', ' ', 'g'), 160),
+                               (select count(*) from plan_links l where l.document_id=s.document_id and l.page=s.page), s.created_at::date
+                        from plan_sheets s where s.created_at > now() - interval '3 days' order by s.created_at desc limit 60""").fetchall()
+    for r in rows: print("SH", r)
+    print("recent links by project", c.execute("""select l.project_id, count(*) from plan_links l join plan_sheets s using(document_id,page)
+        where s.created_at > now() - interval '3 days' group by 1""").fetchall())
