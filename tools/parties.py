@@ -95,8 +95,11 @@ def keys_for(p):
     m = re.search(r"\b(\d{1,6})\s+([A-Za-z][A-Za-z.]+)", addr)
     if m:
         ks.add(f"{m.group(1)} {m.group(2)}".lower())
-    for f in ("plan_numbers",):
-        for x in (p.get(f) or "").replace(";", ",").split(","):
+    pn = p.get("plan_numbers") or []
+    pn = pn if isinstance(pn, list) else str(pn).replace(";", ",").split(",")
+    if True:
+        for x in pn:
+            x = str(x)
             if len(x.strip()) >= 4: ks.add(x.strip().lower())
     for f in ("name", "applicant", "owner"):
         for w in re.findall(r"[A-Za-z][A-Za-z'&]{4,}", p.get(f) or ""):
