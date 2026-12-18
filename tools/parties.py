@@ -157,7 +157,7 @@ def ask(client, model, p, ctx):
     head = (f"Project: {p.get('name')}\nAddress: {p.get('address')}\nMunicipality: {p.get('municipality')} ({p.get('county')} County)\n"
             f"Request: {p.get('request')}\n\n--- EXCERPTS ---\n")
     msg = client.messages.create(model=model, max_tokens=1500, system=SYSTEM, tools=[TOOL],
-                                 tool_choice={"type": "tool", "name": "record_parties"},
+                                 tool_choice={"type": "auto"},
                                  messages=[{"role": "user", "content": head + ctx}])
     out = next((b.input for b in msg.content if b.type == "tool_use"), {}) or {}
     return out, msg.usage
