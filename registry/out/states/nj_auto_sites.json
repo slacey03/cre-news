@@ -1,0 +1,4769 @@
+[
+ {
+  "key": "absecon-city-atlantic-nj",
+  "name": "City of Absecon",
+  "county": "Atlantic",
+  "population": "9137",
+  "pages": [
+   [
+    "https://abseconnj.gov/council-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://abseconnj.gov/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://abseconnj.gov/zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "allamuchy-township-warren-nj",
+  "name": "Allamuchy Township",
+  "county": "Warren",
+  "population": "5335",
+  "pages": [
+   [
+    "https://allamuchynj.org/2025meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://allamuchynj.org/index.asp?SEC=317B1C4C-28D7-465B-9DCA-EB5BC91B1B84",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://allamuchynj.org/index.asp?SEC=D35CCE4C-9F96-4D6A-9CB0-6239650AE13B",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allamuchynj.org/lub2025agendasminutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allamuchynj.org/smsdmeeting2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "allendale-borough-bergen-nj",
+  "name": "Allendale Borough",
+  "county": "Bergen",
+  "population": "6848",
+  "pages": [
+   [
+    "https://www.allendalenj.gov/your-government/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.allendalenj.gov/your-government/news-and-notices/legal-notices/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "allentown-borough-monmouth-nj",
+  "name": "Allentown Borough",
+  "county": "Monmouth",
+  "population": "1734",
+  "pages": [
+   [
+    "https://allentownboronj.com/index.asp?SEC=CB80CA31-4BF6-4136-94A2-A3DDB49A1572&DE=E1B03BE0-34A3-4159-AD01-4870E3C52C35",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://allentownboronj.com/index.asp?SEC=F95B1871-5FB3-42AD-8D2B-59550C1112DF&DE=469B9B91-6729-417E-B874-6B8F8811D442",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allentownboronj.com/index.asp?SEC=CB80CA31-4BF6-4136-94A2-A3DDB49A1572&DE=61F34DFF-6AF2-4C07-B460-C712378AD3C3",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://allentownboronj.com/index.asp?SEC=F95B1871-5FB3-42AD-8D2B-59550C1112DF&DE=D3A981D7-8A3D-4E78-9E0E-8CF0D585F45D",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allentownboronj.com/index.asp?SEC=191D5348-0DA6-46B3-BEE2-6116739C99EA",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "alloway-township-salem-nj",
+  "name": "Alloway Township",
+  "county": "Salem",
+  "population": "3283",
+  "pages": [
+   [
+    "https://allowaytownship.com/2026-planning-board-meeting-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allowaytownship.com/2025-planning-board-meeting-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allowaytownship.com/2025-environmental-commission-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://allowaytownship.com/2026-environmental-commission-meeting-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "alpha-borough-warren-nj",
+  "name": "Alpha Borough",
+  "county": "Warren",
+  "population": "2328",
+  "pages": [
+   [
+    "https://www.alphaboronj.org/offices/planning_board.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.alphaboronj.org/document_center/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.alphaboronj.org/residents/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "avalon-borough-cape-may-nj",
+  "name": "Avalon Borough",
+  "county": "Cape May",
+  "population": "1243",
+  "pages": [
+   [
+    "https://avalonboro.net/government/department-of-administration/avalon-planning-zoning-board/avalon-planning-zoning-board/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://avalonboro.net/government/department-of-administration/avalon-borough-clerk/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "barnegat-township-ocean-nj",
+  "name": "Barnegat Township",
+  "county": "Ocean",
+  "population": "24296",
+  "pages": [
+   [
+    "https://www.barnegat.net/2025-planning-board-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.barnegat.net/2026-planning-board-agendas/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.barnegat.net/2026-township-committee-agenda/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.barnegat.net/2025-township-committee-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.barnegat.net/2025-township-committee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "barrington-borough-camden-nj",
+  "name": "Barrington Borough",
+  "county": "Camden",
+  "population": "7075",
+  "pages": [
+   [
+    "https://barringtonboro.com/government/council-business-dates/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://barringtonboro.com/archived-council-business/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://barringtonboro.com/planning-board/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bass-river-township-burlington-nj",
+  "name": "Bass River Township",
+  "county": "Burlington",
+  "population": "1355",
+  "pages": [
+   [
+    "https://bassriver-nj.org/planning/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://bassriver-nj.org/commissioners/",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "beach-haven-borough-ocean-nj",
+  "name": "Beach Haven Borough",
+  "county": "Ocean",
+  "population": "1027",
+  "pages": [
+   [
+    "https://beachhaven-nj.gov/government/council-meeting-schedule/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://beachhaven-nj.gov/government/land-use-board/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bergenfield-borough-bergen-nj",
+  "name": "Bergenfield Borough",
+  "county": "Bergen",
+  "population": "28321",
+  "pages": [
+   [
+    "https://bergenfieldnj.gov/documents/mayor-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bergenfieldnj.gov/documents/mayor-council-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "berlin-borough-camden-nj",
+  "name": "Berlin Borough",
+  "county": "Camden",
+  "population": "7489",
+  "pages": [
+   [
+    "https://www.berlinnj.org/council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.berlinnj.org/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.berlinnj.org/workshop-meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "berlin-township-camden-nj",
+  "name": "Berlin Township",
+  "county": "Camden",
+  "population": "5867",
+  "pages": [
+   [
+    "https://berlintwp.com/mayor-council-new/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://berlintwp.com/planning-zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://berlintwp.com/planning-zoning-board-archives/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "blairstown-township-warren-nj",
+  "name": "Blairstown Township",
+  "county": "Warren",
+  "population": "5704",
+  "pages": [
+   [
+    "https://www.blairstowntownship.org/government/2019_township_committee_agendas_minutes_and_ordinances/index.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.blairstowntownship.org/government/land_use_board_.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.blairstowntownship.org/government/land_use_board_agendas,_minutes,_and_resolutions.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.blairstowntownship.org/government/meeting_notices/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bloomingdale-borough-passaic-nj",
+  "name": "Bloomingdale Borough",
+  "county": "Passaic",
+  "population": "7777",
+  "pages": [
+   [
+    "https://www.bloomingdalenj.net/cn/meetings/?tpid=12988",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bradley-beach-borough-monmouth-nj",
+  "name": "Bradley Beach Borough",
+  "county": "Monmouth",
+  "population": "4282",
+  "pages": [
+   [
+    "https://www.bradleybeachnj.gov/land-use-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.bradleybeachnj.gov/fletcher-lake-commission/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.bradleybeachnj.gov/tourism-department/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brick-township-ocean-nj",
+  "name": "Brick Township",
+  "county": "Ocean",
+  "population": "73620",
+  "pages": [
+   [
+    "https://www.bricknj.gov/government/boards_commissions/board_of_adjustment.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.bricknj.gov/government/township_council/council_meeting_minutes_agendas.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.bricknj.gov/government/boards_commissions/planning_board.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.bricknj.gov/government/boards_commissions/trap_neuter_return_tnr_committee.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brigantine-city-atlantic-nj",
+  "name": "City of Brigantine",
+  "county": "Atlantic",
+  "population": "7716",
+  "pages": [
+   [
+    "https://brigantinebeach.org/municipal/government/council-meetings/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://brigantinebeach.org/municipal/departments/brigantine-planning-board/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "brooklawn-borough-camden-nj",
+  "name": "Brooklawn Borough",
+  "county": "Camden",
+  "population": "1815",
+  "pages": [
+   [
+    "https://brooklawn-nj.com/your-government/meetings-minutes-agendas-documents/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://brooklawn-nj.com/your-government/public-notices/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "buena-vista-township-atlantic-nj",
+  "name": "Buena Vista Township",
+  "county": "Atlantic",
+  "population": "7033",
+  "pages": [
+   [
+    "https://buenavistanj.com/township-committee/committee-agendas/2025-committee-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://buenavistanj.com/township-committee/committee-minutes/2025-committee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://buenavistanj.com/township-committee/committee-agendas/2026-committee-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://buenavistanj.com/township-committee/committee-minutes/2026-committee-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "burlington-city-burlington-nj",
+  "name": "City of Burlington",
+  "county": "Burlington",
+  "population": "9743",
+  "pages": [
+   [
+    "https://www.burlingtonnj.us/common-council-meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "butler-borough-morris-nj",
+  "name": "Butler Borough",
+  "county": "Morris",
+  "population": "8047",
+  "pages": [
+   [
+    "https://www.butlerborough.com:443/cn/Meetings/?tpid=2408",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "byram-township-sussex-nj",
+  "name": "Byram Township",
+  "county": "Sussex",
+  "population": "8028",
+  "pages": [
+   [
+    "https://www.byramtwp.org/index.php/meetings/council",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.byramtwp.org/index.php/meetings/committees/planning_board",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.byramtwp.org/index.php/meetings/committees/board_of_health",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "caldwell-borough-essex-nj",
+  "name": "Caldwell Borough",
+  "county": "Essex",
+  "population": "9027",
+  "pages": [
+   [
+    "http://caldwell-nj.com/index.asp?SEC=AEC968B8-3D85-4D00-B723-3115FB1BE4F3",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://caldwell-nj.com/index.asp?SEC=7BB8DD30-E308-4D88-8E0A-37BF9A729F89&DE=59AD9BCC-581D-4FBC-B408-14F45B104303",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "califon-borough-hunterdon-nj",
+  "name": "Califon Borough",
+  "county": "Hunterdon",
+  "population": "1005",
+  "pages": [
+   [
+    "https://www.califonboro.org/2025-council-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.califonboro.org/2026-borough-council-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.califonboro.org/2026-planning-board-agenda-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.califonboro.org/2025-planning-board-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.califonboro.org/2025-environmental-commission-agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "camden-city-camden-nj",
+  "name": "City of Camden",
+  "county": "Camden",
+  "population": "71791",
+  "pages": [
+   [
+    "https://www.camdennj.gov/municipal-board-of-alcoholic-beverage-control-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.camdennj.gov/2026-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.camdennj.gov/2025-council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.camdennj.gov/2025-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.camdennj.gov/2026-council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "camden-county-camden-nj",
+  "name": "Camden County",
+  "county": "Camden",
+  "population": "535799",
+  "pages": [
+   [
+    "https://www.camdencounty.com/commissioner-caucus-meetings/",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://www.camdencounty.com/service/board-of-taxation/taxation-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "cape-may-point-borough-cape-may-nj",
+  "name": "Cape May Point Borough",
+  "county": "Cape May",
+  "population": "305",
+  "pages": [
+   [
+    "https://capemaypoint.org/documentcenter.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://capemaypoint.org/viewdocuments.php?id=30",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://capemaypoint.org/viewdocuments.php?id=26",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://capemaypoint.org/viewdocuments.php?id=27",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://capemaypoint.org/viewdocuments.php?id=15",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "carneys-point-township-salem-nj",
+  "name": "Carneys Point Township",
+  "county": "Salem",
+  "population": "8637",
+  "pages": [
+   [
+    "https://carneyspointtwp.org/government/township_committee_meeting_minutes___agendas/township_meeting_agenda___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://carneyspointtwp.org/departments/planning_board/planning_board_agendas___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://carneyspointtwp.org/departments/industrial_commission_for_economic_development.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://carneyspointtwp.org/government/public_notices/index.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "chatham-township-morris-nj",
+  "name": "Chatham Township",
+  "county": "Morris",
+  "population": "10983",
+  "pages": [
+   [
+    "https://chathamtownship.org/government/mayor-township-committee/resolutions/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://chathamtownship.org/government/mayor-township-committee/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://chathamtownship.org/government/environmental-commission/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://chathamtownship.org/government/board-of-adjustment/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://chathamtownship.org/government/board-of-health/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "cinnaminson-township-burlington-nj",
+  "name": "Cinnaminson Township",
+  "county": "Burlington",
+  "population": "17064",
+  "pages": [
+   [
+    "https://cinnaminsonnj.org/agendas-resolutions-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "clementon-borough-camden-nj",
+  "name": "Clementon Borough",
+  "county": "Camden",
+  "population": "5338",
+  "pages": [
+   [
+    "https://clementon-nj.com/2026-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://clementon-nj.com/2025-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://clementon-nj.com/2025-zoning-meeting-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://clementon-nj.com/2026-zoning-meeting-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "collingswood-borough-camden-nj",
+  "name": "Collingswood Borough",
+  "county": "Camden",
+  "population": "14186",
+  "pages": [
+   [
+    "https://www.collingswood.com/government/minutes_agendas_ordinances_and_resolutions/agendas_and_minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.collingswood.com/government/minutes_agendas_ordinances_and_resolutions/planning_agendas_and_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.collingswood.com/government/minutes_agendas_ordinances_and_resolutions/planning_resolutions.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "colts-neck-township-monmouth-nj",
+  "name": "Colts Neck Township",
+  "county": "Monmouth",
+  "population": "9957",
+  "pages": [
+   [
+    "https://coltsneck.org/planning-board",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "deal-borough-monmouth-nj",
+  "name": "Deal Borough",
+  "county": "Monmouth",
+  "population": "900",
+  "pages": [
+   [
+    "https://dealnj.gov/departments/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://dealnj.gov/document/pb-8-neptune-avenue-files/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "delran-township-burlington-nj",
+  "name": "Delran Township",
+  "county": "Burlington",
+  "population": "17882",
+  "pages": [
+   [
+    "https://delrantownship.org/documents/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://delrantownship.org/documents/planning-board-agendas-minutes-2025/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://delrantownship.org/documents/planning-board-agendas-minutes-2026/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "denville-township-morris-nj",
+  "name": "Denville Township",
+  "county": "Morris",
+  "population": "17107",
+  "pages": [
+   [
+    "https://www.denvillenj.gov/township_council_agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.denvillenj.gov/zoning_board_of_adjustment_agendas_minutes.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.denvillenj.gov/denville_environmental_council._meetings.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.denvillenj.gov/planning_board_agendas_minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "dover-town-morris-nj",
+  "name": "Dover Town",
+  "county": "Morris",
+  "population": "18460",
+  "pages": [
+   [
+    "http://www.dover.nj.us/Cit-e-Access/Meetings/?TID=17&TPID=2320",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "downe-township-cumberland-nj",
+  "name": "Downe Township",
+  "county": "Cumberland",
+  "population": "1399",
+  "pages": [
+   [
+    "https://downetwpnj.org/downe-twp-planning-board-meeting-feb-9-2021/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dunellen-borough-middlesex-nj",
+  "name": "Dunellen Borough",
+  "county": "Middlesex",
+  "population": "7637",
+  "pages": [
+   [
+    "https://www.dunellen-nj.gov/government/mayor_and_council/messages_from_the_mayor.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.dunellen-nj.gov/public_notice/public_notice_archive_.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.dunellen-nj.gov/agencies/dunellen_downtown_management_organization/ddmo_meeting_notes.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.dunellen-nj.gov/redevelopment/redevelopment_documents.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-greenwich-township-gloucester-nj",
+  "name": "East Greenwich Township",
+  "county": "Gloucester",
+  "population": "11706",
+  "pages": [
+   [
+    "https://www.eastgreenwichnj.com/government/township-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.eastgreenwichnj.com/government/planning-and-zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "east-windsor-township-mercer-nj",
+  "name": "East Windsor Township",
+  "county": "Mercer",
+  "population": "30045",
+  "pages": [
+   [
+    "https://www.east-windsor.nj.us/council-meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.east-windsor.nj.us/zoningboardmeetingagendas",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.east-windsor.nj.us/planningboardagendas",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "eatontown-borough-monmouth-nj",
+  "name": "Eatontown Borough",
+  "county": "Monmouth",
+  "population": "13597",
+  "pages": [
+   [
+    "https://www.eatontownnj.com/old-orchards-residential-development-public-documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "edison-township-middlesex-nj",
+  "name": "Edison Township",
+  "county": "Middlesex",
+  "population": "107588",
+  "pages": [
+   [
+    "https://www.edisonnj.org/departments/council/council_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.edisonnj.org/departments/clerk_s_office/council_agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.edisonnj.org/departments/boards_and_committees/culturalartscommission.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.edisonnj.org/departments/engineering_department/community_development_block_grant.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.edisonnj.org/news_detail_T12_R922.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "egg-harbor-township-atlantic-nj",
+  "name": "Egg Harbor Township",
+  "county": "Atlantic",
+  "population": "47842",
+  "pages": [
+   [
+    "https://www.ehtnj.gov/government/meetings/ordinances_for_public_hearing.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "elk-township-gloucester-nj",
+  "name": "Elk Township",
+  "county": "Gloucester",
+  "population": "4424",
+  "pages": [
+   [
+    "https://www.elktownshipnj.gov/government/township_committee/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.elktownshipnj.gov/government/boards_and_committees/planning_and_zoning/index.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.elktownshipnj.gov/government/resolutions.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "elmer-borough-salem-nj",
+  "name": "Elmer Borough",
+  "county": "Salem",
+  "population": "1347",
+  "pages": [
+   [
+    "http://www.elmerboroughnj.com/LandUseBoard.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.elmerboroughnj.com/ArchivedMeetingAgendas.html",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "http://www.elmerboroughnj.com/ArchivedMeetingMinutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elmwood-park-borough-bergen-nj",
+  "name": "Elmwood Park Borough",
+  "county": "Bergen",
+  "population": "21422",
+  "pages": [
+   [
+    "https://www.elmwoodparknj.us/governing-body/agendas/agendas-2026",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.elmwoodparknj.us/governing-body/agendas/agendas-2025",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.elmwoodparknj.us/governing-body/minutes/minutes-2025",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.elmwoodparknj.us/governing-body/minutes/minutes-2026",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "elsinboro-township-salem-nj",
+  "name": "Elsinboro Township",
+  "county": "Salem",
+  "population": "1001",
+  "pages": [
+   [
+    "https://elsinborotownship.com/agendas-and-meetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "emerson-borough-bergen-nj",
+  "name": "Emerson Borough",
+  "county": "Bergen",
+  "population": "7290",
+  "pages": [
+   [
+    "https://emersonnj.gov/mcmeetings",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://emersonnj.gov/index.asp?SEC=98E01485-1091-477F-83FC-E4052618BE22",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "englewood-cliffs-borough-bergen-nj",
+  "name": "Englewood Cliffs Borough",
+  "county": "Bergen",
+  "population": "5342",
+  "pages": [
+   [
+    "https://englewoodcliffsnj.org/government/transparency/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://englewoodcliffsnj.org/government/transparency/public_notice.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://englewoodcliffsnj.org/government/transparency/resolutions.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "essex-county-essex-nj",
+  "name": "Essex County",
+  "county": "Essex",
+  "population": "896379",
+  "pages": [
+   [
+    "https://essexcountynj.org/wdb/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://essexcountynj.org/youth-services-commission/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "fanwood-borough-union-nj",
+  "name": "Fanwood Borough",
+  "county": "Union",
+  "population": "7774",
+  "pages": [
+   [
+    "https://fanwoodnj.org/departments/planning-board/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "far-hills-borough-somerset-nj",
+  "name": "Far Hills Borough",
+  "county": "Somerset",
+  "population": "924",
+  "pages": [
+   [
+    "https://www.farhillsnj.org/planning_board.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.farhillsnj.org/borough_council.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.farhillsnj.org/board_of_health.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.farhillsnj.org/how_do_i_/latest_news-archive/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "farmingdale-borough-monmouth-nj",
+  "name": "Farmingdale Borough",
+  "county": "Monmouth",
+  "population": "1504",
+  "pages": [
+   [
+    "https://www.farmingdaleborough.org/government/agendas.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.farmingdaleborough.org/government/agendas___packets.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.farmingdaleborough.org/agenda_details_T48_R277.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "florence-township-burlington-nj",
+  "name": "Florence Township",
+  "county": "Burlington",
+  "population": "12812",
+  "pages": [
+   [
+    "https://www.florence-nj.gov/departments/clerk/agendas-and-minutes/2025-township-council-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.florence-nj.gov/departments/clerk/agendas-and-minutes/2026-township-council-agenda-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.florence-nj.gov/departments/clerk/agendas-and-minutes/2025-planning-board-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.florence-nj.gov/departments/clerk/agendas-and-minutes/2025-zoning-board-agendas-and-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.florence-nj.gov/departments/clerk/agendas-and-minutes/2026-zoning-board-agendas-and-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "folsom-borough-atlantic-nj",
+  "name": "Folsom Borough",
+  "county": "Atlantic",
+  "population": "1811",
+  "pages": [
+   [
+    "https://folsomborough.com/government/council-meeting-doc-archive.asp",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://folsomborough.com/government/council-meetings.asp",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://folsomborough.com/boards/meeting-documents.asp?varType=Planning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-borough-sussex-nj",
+  "name": "Franklin Borough",
+  "county": "Sussex",
+  "population": "4912",
+  "pages": [
+   [
+    "https://www.franklinborough.org/index.php/departments/borough-council/meeting-agenda-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.franklinborough.org/index.php/minutes/planning-board-minutes",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.franklinborough.org/index.php/departments/borough-council/resolutions",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-lakes-borough-bergen-nj",
+  "name": "Franklin Lakes Borough",
+  "county": "Bergen",
+  "population": "11079",
+  "pages": [
+   [
+    "https://www.franklinlakes.org/index.asp?SEC=1EAA46DD-746C-40C2-84D7-6B2D899087C6&DE=DBF0049E-AB42-488B-9148-EEEF9CFCC92A",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-hunterdon-nj",
+  "name": "Franklin Township",
+  "county": "Hunterdon",
+  "population": "3267",
+  "pages": [
+   [
+    "https://franklin-twp.org/public-notices-archive/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "franklin-township-warren-nj",
+  "name": "Franklin Township",
+  "county": "Warren",
+  "population": "2968",
+  "pages": [
+   [
+    "https://www.franklintwpwarren.org/land-use-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.franklintwpwarren.org/open-space/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "garwood-borough-union-nj",
+  "name": "Garwood Borough",
+  "county": "Union",
+  "population": "4454",
+  "pages": [
+   [
+    "https://garwood.org/index.asp?SEC=41C2539D-0E0B-4C52-A008-C8B29F83D676&DE=C1426D72-AF91-40E2-B4C2-D4F3D2AE9953",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://garwood.org/index.asp?SEC=41C2539D-0E0B-4C52-A008-C8B29F83D676&DE=319E220A-C6A5-4FE6-8E8D-273B0EDD3F01",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://garwood.org/index.asp?SEC=F1FADC10-C165-4045-A85C-06CA4206D2A8",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://garwood.org/mtngdates_minutes_agendas",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://garwood.org/index.asp?SEC=3A352997-4291-4966-88B4-8CA27A169698",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "gibbsboro-borough-camden-nj",
+  "name": "Gibbsboro Borough",
+  "county": "Camden",
+  "population": "2189",
+  "pages": [
+   [
+    "https://gibbsborotownhall.com/council-agenga/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://gibbsborotownhall.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://gibbsborotownhall.com/planning-board-agenda/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://gibbsborotownhall.com/planning-board-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "glen-gardner-borough-hunterdon-nj",
+  "name": "Glen Gardner Borough",
+  "county": "Hunterdon",
+  "population": "1682",
+  "pages": [
+   [
+    "https://glengardnernj.gov/agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "gloucester-city-camden-nj",
+  "name": "City of Gloucester",
+  "county": "Camden",
+  "population": "11484",
+  "pages": [
+   [
+    "https://www.cityofgloucester.org/ccmua-meeting-9-12-26-meeting-documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "gloucester-township-camden-nj",
+  "name": "Gloucester Township",
+  "county": "Camden",
+  "population": "66034",
+  "pages": [
+   [
+    "https://glotwp.com/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://glotwp.com/zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://glotwp.com/department/community-development-planning/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "green-township-sussex-nj",
+  "name": "Green Township",
+  "county": "Sussex",
+  "population": "3627",
+  "pages": [
+   [
+    "https://www.greentwp.com/cn/Meetings/?tpid=14069",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greentwp.com:443/cn/Meetings/?TID=147&TPID=14069&did=2135",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greentwp.com/cn/meetings/?did=2135",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greentwp.com/cn/meetings/?did=2351",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.greentwp.com/cn/meetings/?did=2139",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "greenwich-township-warren-nj",
+  "name": "Greenwich Township",
+  "county": "Warren",
+  "population": "5473",
+  "pages": [
+   [
+    "https://www.greenwichtownship.org/2026-township-committee-agendas-and-supporting-documents/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.greenwichtownship.org/affordable-housing-documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hackensack-city-bergen-nj",
+  "name": "City of Hackensack",
+  "county": "Bergen",
+  "population": "46030",
+  "pages": [
+   [
+    "https://www.hackensack.org/planning",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hackensack.org/zoning",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "haddon-township-camden-nj",
+  "name": "Haddon Township",
+  "county": "Camden",
+  "population": "15407",
+  "pages": [
+   [
+    "https://www.haddontwp.com/resources/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.haddontwp.com/resources/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.haddontwp.com/current-legal-notices/archived-legal-notices/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "haddonfield-borough-camden-nj",
+  "name": "Haddonfield Borough",
+  "county": "Camden",
+  "population": "12550",
+  "pages": [
+   [
+    "https://www.haddonfieldnj.org/government/departments/borough_clerk/borough_legal_notices.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "haledon-borough-passaic-nj",
+  "name": "Haledon Borough",
+  "county": "Passaic",
+  "population": "9052",
+  "pages": [
+   [
+    "https://www.haledonboronj.com/minutes-and-agendas-2025",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.haledonboronj.com/minutes-and-agendas-2026",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.haledonboronj.com/planning-zoning-board",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hamburg-borough-sussex-nj",
+  "name": "Hamburg Borough",
+  "county": "Sussex",
+  "population": "3266",
+  "pages": [
+   [
+    "https://hamburgnj.org/meeting-minutes/mayor-and-council-minutes/mayor-and-council-minutes-2025/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hamburgnj.org/meeting-minutes/land-use-board-minutes/land-use-board-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hamburgnj.org/meeting-minutes/board-of-public-works-minutes/board-of-public-works-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hamburgnj.org/meeting-minutes/board-of-public-works-minutes/board-of-public-works-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hamburgnj.org/meeting-minutes/land-use-board-minutes/land-use-board-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hammonton-town-atlantic-nj",
+  "name": "Hammonton Town",
+  "county": "Atlantic",
+  "population": "14711",
+  "pages": [
+   [
+    "https://www.townofhammonton.org/mayor-council/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.townofhammonton.org/2026-joint-land-use-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofhammonton.org/2025-joint-land-use-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofhammonton.org/2026-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.townofhammonton.org/2025-agendas/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harmony-township-warren-nj",
+  "name": "Harmony Township",
+  "county": "Warren",
+  "population": "2503",
+  "pages": [
+   [
+    "https://harmonytwp-nj.gov/boards-and-committees/township-committee/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "harvey-cedars-borough-ocean-nj",
+  "name": "Harvey Cedars Borough",
+  "county": "Ocean",
+  "population": "391",
+  "pages": [
+   [
+    "https://www.harveycedars.org/cn/Meetings/?tpid=14462",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hasbrouck-heights-borough-bergen-nj",
+  "name": "Hasbrouck Heights Borough",
+  "county": "Bergen",
+  "population": "12125",
+  "pages": [
+   [
+    "https://hasbrouck-heightsnj.org/pages/mayor-and-council-meeting-agenda-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hasbrouck-heightsnj.org/pages/land-use-board-agendas-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://hasbrouck-heightsnj.org/pages/board-of-health-meeting-agenda-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "haworth-borough-bergen-nj",
+  "name": "Haworth Borough",
+  "county": "Bergen",
+  "population": "3343",
+  "pages": [
+   [
+    "https://www.haworthnj.org/index.asp?SEC=A235F697-6C29-47C2-A886-F326437FB563&DE=7887EB9E-6362-4C5E-B5B9-0186B673191E",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.haworthnj.org/index.asp?SEC=A235F697-6C29-47C2-A886-F326437FB563&DE=B8768DBE-64FB-4D9A-8D63-EACFD57C92DA",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.haworthnj.org/index.asp?SEC=3432A972-98DB-4B66-BB79-B9ED2AA5D1E9&DE=238B77C5-E69F-4CF2-B91B-8079E370C0FA",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.haworthnj.org/index.asp?SEC=3432A972-98DB-4B66-BB79-B9ED2AA5D1E9&DE=E2025DC4-486D-49FF-862A-E3E0D57B1F71",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.haworthnj.org/index.asp?SEC=1CCEB929-C507-4759-AD53-2D95CFBF77EB",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "helmetta-borough-middlesex-nj",
+  "name": "Helmetta Borough",
+  "county": "Middlesex",
+  "population": "2455",
+  "pages": [
+   [
+    "https://www.helmettaboro.com/cn/Meetings/ArchMeetings.cfm?tpid=10570",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "high-bridge-borough-hunterdon-nj",
+  "name": "High Bridge Borough",
+  "county": "Hunterdon",
+  "population": "3546",
+  "pages": [
+   [
+    "https://highbridge.org/documents-and-forms/council-agendas-and-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://highbridge.org/documents-and-forms/planning-board-agenda-and-meeting-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "highlands-borough-monmouth-nj",
+  "name": "Highlands Borough",
+  "county": "Monmouth",
+  "population": "4621",
+  "pages": [
+   [
+    "https://highlandsnj.gov/government/mayors-welcome-updates/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hightstown-borough-mercer-nj",
+  "name": "Hightstown Borough",
+  "county": "Mercer",
+  "population": "5900",
+  "pages": [
+   [
+    "https://www.hightstownborough.com/documents/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.hightstownborough.com/document-category/planning-board-agenda/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hightstownborough.com/planning-and-zoning/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hightstownborough.com/notice-category/meetings/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hillsdale-borough-bergen-nj",
+  "name": "Hillsdale Borough",
+  "county": "Bergen",
+  "population": "10143",
+  "pages": [
+   [
+    "https://www.hillsdalenj.org/index.asp?SEC=2B732015-C806-4655-A0E8-235C2D2F96B5",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.hillsdalenj.org/index.asp?SEC=79992A5A-30B2-4F6B-B9EB-B1B0204298DF",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.hillsdalenj.org/index.asp?SEC=23B99A6B-1462-4A2B-8B9B-2979F92A223C",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hillsdalenj.org/index.asp?SEC=21D66F5D-92F0-4ECA-B498-1C709C66DC3A",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hillsdalenj.org/index.asp?SEC=0CABBB48-DA4E-46F2-ADBB-F1B81A5E975E",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hillside-township-union-nj",
+  "name": "Hillside Township",
+  "county": "Union",
+  "population": "22456",
+  "pages": [
+   [
+    "https://www.hillsidenj.us/agendas-and-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hopatcong-borough-sussex-nj",
+  "name": "Hopatcong Borough",
+  "county": "Sussex",
+  "population": "14362",
+  "pages": [
+   [
+    "https://www.hopatcong.org/departments/borough_clerk_registrar/agendas___minutes/borough_council.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.hopatcong.org/departments/borough_clerk_registrar/agendas___minutes/land_use_board.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.hopatcong.org/departments/borough_clerk_registrar/agendas___minutes/environmental_commission.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.hopatcong.org/departments/borough_clerk_registrar/agendas___minutes/open_space.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.hopatcong.org/departments/borough_clerk_registrar/agendas___minutes/board_of_health.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "hope-township-warren-nj",
+  "name": "Hope Township",
+  "county": "Warren",
+  "population": "1835",
+  "pages": [
+   [
+    "https://www.hopetwp-nj.us/boards-and-committees",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.hopetwp-nj.us/planning-board",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.hopetwp-nj.us/township-committee-archive",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "hopewell-township-cumberland-nj",
+  "name": "Hopewell Township",
+  "county": "Cumberland",
+  "population": "4391",
+  "pages": [
+   [
+    "https://hopewelltwp-nj.com/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "independence-township-warren-nj",
+  "name": "Independence Township",
+  "county": "Warren",
+  "population": "5469",
+  "pages": [
+   [
+    "https://independencenj.com/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://independencenj.com/land-use-board/land-use-board/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "interlaken-borough-monmouth-nj",
+  "name": "Interlaken Borough",
+  "county": "Monmouth",
+  "population": "828",
+  "pages": [
+   [
+    "https://www.interlakenboro.com/council-minutes.html",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.interlakenboro.com/workshop-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.interlakenboro.com/minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.interlakenboro.com/pb-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.interlakenboro.com/stc-minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "irvington-township-essex-nj",
+  "name": "Irvington Township",
+  "county": "Essex",
+  "population": "61176",
+  "pages": [
+   [
+    "https://irvingtonnj.gov/public-document-archive/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://irvingtonnj.gov/public-meeting-schedule/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "island-heights-borough-ocean-nj",
+  "name": "Island Heights Borough",
+  "county": "Ocean",
+  "population": "1650",
+  "pages": [
+   [
+    "https://islandheightsborough.gov/planning/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "jamesburg-borough-middlesex-nj",
+  "name": "Jamesburg Borough",
+  "county": "Middlesex",
+  "population": "5783",
+  "pages": [
+   [
+    "https://www.jamesburgborough.org/government/land_use_board/agendas_&_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.jamesburgborough.org/government/mayor.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "keansburg-borough-monmouth-nj",
+  "name": "Keansburg Borough",
+  "county": "Monmouth",
+  "population": "9755",
+  "pages": [
+   [
+    "https://keansburgnj.gov/development/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://keansburgnj.gov/keansburg-government/meeting-agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://keansburgnj.gov/keansburg-government/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://keansburgnj.gov/keansburg-government/public-notices/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "kinnelon-borough-morris-nj",
+  "name": "Kinnelon Borough",
+  "county": "Morris",
+  "population": "9966",
+  "pages": [
+   [
+    "https://www.kinnelonboro.org/cn/Meetings/?tpid=8667",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.kinnelonboro.org/cn/webpage.cfm?tpid=9002",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "knowlton-township-warren-nj",
+  "name": "Knowlton Township",
+  "county": "Warren",
+  "population": "2894",
+  "pages": [
+   [
+    "https://knowlton-nj.com/government/2026-meeting-minutes-agendas/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://knowlton-nj.com/government/2025-meeting-minutes-agendas/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lake-como-borough-monmouth-nj",
+  "name": "Lake Como Borough",
+  "county": "Monmouth",
+  "population": "1697",
+  "pages": [
+   [
+    "https://lakecomonj.org/home/page/15",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://lakecomonj.org/home/page/29",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://lakecomonj.org/home/page/21",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lakehurst-borough-ocean-nj",
+  "name": "Lakehurst Borough",
+  "county": "Ocean",
+  "population": "2636",
+  "pages": [
+   [
+    "https://lakehurst-nj.gov/government/board_committees/land_use_board/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://lakehurst-nj.gov/government/council_meetings.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://lakehurst-nj.gov/government/public_notices.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lavallette-borough-ocean-nj",
+  "name": "Lavallette Borough",
+  "county": "Ocean",
+  "population": "1787",
+  "pages": [
+   [
+    "https://www.lavallette.org/councilmeetings.html",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.lavallette.org/planningboard.html",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "little-egg-harbor-township-ocean-nj",
+  "name": "Little Egg Harbor Township",
+  "county": "Ocean",
+  "population": "20784",
+  "pages": [
+   [
+    "https://www.leht.com/zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.leht.com/planning-board/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.leht.com/2025-agenda-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.leht.com/2026-agenda-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.leht.com/agenda-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "little-falls-township-passaic-nj",
+  "name": "Little Falls Township",
+  "county": "Passaic",
+  "population": "13360",
+  "pages": [
+   [
+    "https://littlefallsnj.gov/index.asp?SEC={99E3D9C3-5A8D-4368-ADA1-317D9B469466}",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://littlefallsnj.gov/index.asp?SEC={7BD55623-46F0-42C4-8CDB-121A38386EE9}",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://littlefallsnj.gov/index.asp?SEC={C0098D29-2936-4E2A-9012-E51A688CF996}&Type=B_MEET",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://littlefallsnj.govoffice.com/index.asp?SEC={D7C83BAD-295A-4E14-9A8C-0142D5216E99}&Type=B_MEET",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "long-beach-township-ocean-nj",
+  "name": "Long Beach Township",
+  "county": "Ocean",
+  "population": "3153",
+  "pages": [
+   [
+    "https://www.longbeachtownship.com/public-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "lower-township-cape-may-nj",
+  "name": "Lower Township",
+  "county": "Cape May",
+  "population": "22057",
+  "pages": [
+   [
+    "https://townshipoflower.org/mayorcouncil",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "lumberton-township-burlington-nj",
+  "name": "Lumberton Township",
+  "county": "Burlington",
+  "population": "12803",
+  "pages": [
+   [
+    "https://www.lumbertontwp.com/government/public_notices/township_clerk_notices.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.lumbertontwp.com/government/public_notices/land_development_board_notices.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.lumbertontwp.com/government/boards_and_meetings/land_development_board.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "manalapan-township-monmouth-nj",
+  "name": "Manalapan Township",
+  "county": "Monmouth",
+  "population": "40905",
+  "pages": [
+   [
+    "https://mtnj.org/government/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://mtnj.org/government/public_notices/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "manchester-township-ocean-nj",
+  "name": "Manchester Township",
+  "county": "Ocean",
+  "population": "45115",
+  "pages": [
+   [
+    "http://www.manchestertwp.com/previous-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.manchestertwp.com/committees/environmental-commission/environmental-commission-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://manchestertwp.com/committees/rent-leveling-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.manchestertwp.com/departments/department-of-inspection/planning-division/manchester-planning-board-previous-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.manchestertwp.com/departments/department-of-inspection/board-of-adjustments/zoning-board-of-adjustments-previous-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mansfield-township-warren-nj",
+  "name": "Mansfield Township",
+  "county": "Warren",
+  "population": "7781",
+  "pages": [
+   [
+    "https://mansfieldtownship-nj.gov/index.php/government/agendas-minutes-bill-list",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mansfieldtownship-nj.gov/index.php/boards-committees/economic-development-advisory-council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mansfieldtownship-nj.gov/index.php/boards-committees/land-use-board",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "maple-shade-township-burlington-nj",
+  "name": "Maple Shade Township",
+  "county": "Burlington",
+  "population": "19980",
+  "pages": [
+   [
+    "https://mapleshade.com/council-resolutions/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mapleshade.com/zoning-board-members/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://mapleshade.com/planning-board-members/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://mapleshade.com/council-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://mapleshade.com/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "maywood-borough-bergen-nj",
+  "name": "Maywood Borough",
+  "county": "Bergen",
+  "population": "10080",
+  "pages": [
+   [
+    "https://www.maywoodnj.com/index.asp?SEC=84449C85-D004-45A9-9FC2-CB58564C2B7C&DE=6ACCBBC2-4277-4D6C-8349-7FDE0312D4BD",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.maywoodnj.com/index.asp?SEC=084C9DDF-1FC1-4FB1-8A55-E2723C432255&DE=B35B3ADF-B32C-4025-88B8-7447A3689505",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.maywoodnj.com/index.asp?SEC=084C9DDF-1FC1-4FB1-8A55-E2723C432255&DE=AC1018E7-B88E-4495-A663-077F79F613E9",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.maywoodnj.com/index.asp?SEC=84449C85-D004-45A9-9FC2-CB58564C2B7C&DE=D57FE9D1-1CF8-43C1-AF8C-89B687F3E93A",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "medford-township-burlington-nj",
+  "name": "Medford Township",
+  "county": "Burlington",
+  "population": "24497",
+  "pages": [
+   [
+    "https://medfordtownship.com/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mendham-borough-morris-nj",
+  "name": "Mendham Borough",
+  "county": "Morris",
+  "population": "4981",
+  "pages": [
+   [
+    "https://www.mendhamnj.org/cn/Meetings/?tpid=9678",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "merchantville-borough-camden-nj",
+  "name": "Merchantville Borough",
+  "county": "Camden",
+  "population": "3820",
+  "pages": [
+   [
+    "https://www.merchantvillenj.gov/department/municipal_clerk/agendas_minutes_resolutions_ordinances.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "middle-township-cape-may-nj",
+  "name": "Middle Township",
+  "county": "Cape May",
+  "population": "20380",
+  "pages": [
+   [
+    "https://middletownship.com/departments/clerkregistrar/committee-meeting-agenda-2026/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://middletownship.com/departments/clerkregistrar/prior-meeting-minutes/committee-meeting-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middletownship.com/departments/clerkregistrar/prior-meeting-minutes/committee-meeting-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://middletownship.com/departments/zoning-office/planning/planning-board-meeting-dates/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://middletownship.com/departments/zoning-office/zoning/zoning-board-meeting-dates/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "millstone-borough-somerset-nj",
+  "name": "Millstone Borough",
+  "county": "Somerset",
+  "population": "448",
+  "pages": [
+   [
+    "https://www.millstoneboro.org/government/borough_council/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.millstoneboro.org/government/planning_board/agendas___minutes.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "millstone-township-monmouth-nj",
+  "name": "Millstone Township",
+  "county": "Monmouth",
+  "population": "10376",
+  "pages": [
+   [
+    "https://www.millstonenj.gov/planning-zoning-boards-notices",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.millstonenj.gov/departments/planning-board/master-plan",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.millstonenj.gov/departments/planning-board",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "milltown-borough-middlesex-nj",
+  "name": "Milltown Borough",
+  "county": "Middlesex",
+  "population": "7037",
+  "pages": [
+   [
+    "https://www.milltownnj.org/410/Borough-Council-Meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.milltownnj.org/397/Planning-Board",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "monmouth-beach-borough-monmouth-nj",
+  "name": "Monmouth Beach Borough",
+  "county": "Monmouth",
+  "population": "3174",
+  "pages": [
+   [
+    "https://www.monmouthbeach.org/government/boards-commissions/planning-and-zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.monmouthbeach.org/government/departments/construction-department/checklists/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "monroe-township-gloucester-nj",
+  "name": "Monroe Township",
+  "county": "Gloucester",
+  "population": "37117",
+  "pages": [
+   [
+    "https://monroetownshipnj.org/meeting-agendas/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetownshipnj.org/township-council/regular-council-meeting-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://monroetownshipnj.org/township-council/regular-council-meetings/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetownshipnj.org/5boards-and-commissions/planning-board/meeting-agendas/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://monroetownshipnj.org/5boards-and-commissions/open-space-advisory/open-space-commitee/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "monroe-township-middlesex-nj",
+  "name": "Monroe Township",
+  "county": "Middlesex",
+  "population": "48594",
+  "pages": [
+   [
+    "https://www.monroetwp.com/index.php/mayor-council/mayor-s-proclamation",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "montague-township-sussex-nj",
+  "name": "Montague Township",
+  "county": "Sussex",
+  "population": "3792",
+  "pages": [
+   [
+    "https://www.montaguenj.org/government___boards/mayor___township_committee/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.montaguenj.org/government___boards/land_use_board/agendas___minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "montvale-borough-bergen-nj",
+  "name": "Montvale Borough",
+  "county": "Bergen",
+  "population": "8436",
+  "pages": [
+   [
+    "https://www.montvalenj.gov/your-government/agendas-and-minutes/mayor-and-council/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.montvalenj.gov/your-government/agendas-and-minutes/planning-board/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.montvalenj.gov/your-government/agendas-and-minutes/environmental-commission/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.montvalenj.gov/your-government/legal-public-notices/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.montvalenj.gov/your-government/agendas-and-minutes/board-of-health/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "mount-arlington-borough-morris-nj",
+  "name": "Mount Arlington Borough",
+  "county": "Morris",
+  "population": "5909",
+  "pages": [
+   [
+    "https://mountarlingtonnj.org/2025-council-agenda-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mountarlingtonnj.org/commissions/land-use-board/lub-meetings/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mountarlingtonnj.org/2026-council-meeting-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mountarlingtonnj.org/commissions/board-of-health/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mountain-lakes-borough-morris-nj",
+  "name": "Mountain Lakes Borough",
+  "county": "Morris",
+  "population": "4472",
+  "pages": [
+   [
+    "https://mountainlakes.gov/mtn-lakes-borough-council/2025-council-agendas-minutes-and-public-notices/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mountainlakes.gov/mtn-lakes-borough-council/2026-council-agendas-minutes-and-public-notices/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://mountainlakes.gov/committees-and-commissions/affordable-housing-advisory-committee/affordable-housing-advisory-committee-documents/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "mountainside-borough-union-nj",
+  "name": "Mountainside Borough",
+  "county": "Union",
+  "population": "7020",
+  "pages": [
+   [
+    "https://www.mountainside-nj.com/our-government/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.mountainside-nj.com/department/planning-board/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "neptune-township-monmouth-nj",
+  "name": "Neptune Township",
+  "county": "Monmouth",
+  "population": "28061",
+  "pages": [
+   [
+    "https://neptunetownship.org/agendas-minutes/township-committee",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://neptunetownship.org/agendas-minutes/planning-board/2021-planning-board-documents-information",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://neptunetownship.org/rent-leveling-board-0",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://neptunetownship.org/agendas-minutes/zoning-board-adjustment/zoning-board-adjustment-virtual-meeting-documents",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://neptunetownship.org/agendas-minutes/zoning-board-adjustment",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "newfield-borough-gloucester-nj",
+  "name": "Newfield Borough",
+  "county": "Gloucester",
+  "population": "1774",
+  "pages": [
+   [
+    "https://newfieldborough.org/documents/council-minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://newfieldborough.org/boards-commissions/planning-zoning-board/",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://newfieldborough.org/documents/legal-notices/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "north-haledon-borough-passaic-nj",
+  "name": "North Haledon Borough",
+  "county": "Passaic",
+  "population": "8927",
+  "pages": [
+   [
+    "https://northhaledon.com/government/mayor___council/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "north-wildwood-city-cape-may-nj",
+  "name": "City of North Wildwood",
+  "county": "Cape May",
+  "population": "3621",
+  "pages": [
+   [
+    "https://northwildwood.com/departments/city-clerk/council-schedule-agenda-and-minutes/council-schedule-agenda-and-minutes-archive/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://northwildwood.com/departments/zoningplanning-board/planning-board-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "northfield-city-atlantic-nj",
+  "name": "City of Northfield",
+  "county": "Atlantic",
+  "population": "8434",
+  "pages": [
+   [
+    "https://www.cityofnorthfield.org/government/council-agendas.asp",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.cityofnorthfield.org/government/council-minutes.asp",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.cityofnorthfield.org/government/planning-notices.asp",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.cityofnorthfield.org/government/planning-minutes.asp",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ocean-county-ocean-nj",
+  "name": "Ocean County",
+  "county": "Ocean",
+  "population": "673746",
+  "pages": [
+   [
+    "https://www.co.ocean.nj.us/frmMeetingAgendas.aspx",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.co.ocean.nj.us/frmMeetingMinutes.aspx",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://planning.co.ocean.nj.us/frmPBApprovedMinutesSummaryofApprovals",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://planning.co.ocean.nj.us/frmEPNaturalLandTrust",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://planning.co.ocean.nj.us/frmEPFarmlandPreservation",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ocean-gate-borough-ocean-nj",
+  "name": "Ocean Gate Borough",
+  "county": "Ocean",
+  "population": "1932",
+  "pages": [
+   [
+    "https://oceangatenjgov.com/council-agendas-1",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ogdensburg-borough-sussex-nj",
+  "name": "Ogdensburg Borough",
+  "county": "Sussex",
+  "population": "2258",
+  "pages": [
+   [
+    "https://ogdensburgnj.org/minutes/board-of-health/board-of-health-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://ogdensburgnj.org/departments/board-of-health/board-of-health-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "palmyra-borough-burlington-nj",
+  "name": "Palmyra Borough",
+  "county": "Burlington",
+  "population": "7438",
+  "pages": [
+   [
+    "https://www.boroughofpalmyra.com/government/minutes_agendas/index.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.boroughofpalmyra.com/departments/legal_notices_archive.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "parsippany-troy-hills-township-morris-nj",
+  "name": "Parsippany-Troy Hills Township",
+  "county": "Morris",
+  "population": "56162",
+  "pages": [
+   [
+    "https://parsippany.net/government/boards?menuId=jd%20zy6hVbb0=",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "paulsboro-borough-gloucester-nj",
+  "name": "Paulsboro Borough",
+  "county": "Gloucester",
+  "population": "6196",
+  "pages": [
+   [
+    "https://paulsboronj.org/documents/minutes-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://paulsboronj.org/documents/legal-notices/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "peapack-and-gladstone-borough-somerset-nj",
+  "name": "Peapack and Gladstone Borough",
+  "county": "Somerset",
+  "population": "2558",
+  "pages": [
+   [
+    "https://www.peapackgladstone.org/government/public-notices",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pemberton-township-burlington-nj",
+  "name": "Pemberton Township",
+  "county": "Burlington",
+  "population": "26903",
+  "pages": [
+   [
+    "https://www.pemberton-twp.com/government/minutes_ordinances/current_year_meeting_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.pemberton-twp.com/government/legal_notices/index.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.pemberton-twp.com/government/minutes_ordinances/ordinances.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "phillipsburg-town-warren-nj",
+  "name": "Phillipsburg Town",
+  "county": "Warren",
+  "population": "15249",
+  "pages": [
+   [
+    "https://phillipsburgnj.org/our-town/departments/town-clerk/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://phillipsburgnj.org/our-town/departments/town-clerk/agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://phillipsburgnj.org/our-town/departments/zoning-office/land-use-board/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pine-hill-borough-camden-nj",
+  "name": "Pine Hill Borough",
+  "county": "Camden",
+  "population": "10764",
+  "pages": [
+   [
+    "https://www.pinehillboronj.com/meeting-minutes/council-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.pinehillboronj.com/meeting-minutes/planning-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "piscataway-township-middlesex-nj",
+  "name": "Piscataway Township",
+  "county": "Middlesex",
+  "population": "60804",
+  "pages": [
+   [
+    "http://piscatawaynj.org/government/meeting_information.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "http://piscatawaynj.org/government/public_notices.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "pitman-borough-gloucester-nj",
+  "name": "Pitman Borough",
+  "county": "Gloucester",
+  "population": "8780",
+  "pages": [
+   [
+    "https://www.pitman.org/elected_officials/mayor___council/borough_council_agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.pitman.org/elected_officials/mayor___council/public_notices.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.pitman.org/departments/construction___zoning/planning___zoning_board/planning___zoning_board_minutes.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "point-pleasant-borough-ocean-nj",
+  "name": "Point Pleasant Borough",
+  "county": "Ocean",
+  "population": "18941",
+  "pages": [
+   [
+    "http://ptboro.com/government/zoning-board-of-adjustment/meeting-agendas-and-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://ptboro.com/government/mayor-council/meeting-agendas-and-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "http://ptboro.com/government/planning-board/meeting-agenda-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "port-republic-city-atlantic-nj",
+  "name": "City of Port Republic",
+  "county": "Atlantic",
+  "population": "1101",
+  "pages": [
+   [
+    "https://www.portrepublicnj.org/2026minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.portrepublicnj.org/government/city-council/2025minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.portrepublicnj.org/2026-planning-board-meetings/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.portrepublicnj.org/boards/2025-planning-board-meetings/",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "prospect-park-borough-passaic-nj",
+  "name": "Prospect Park Borough",
+  "county": "Passaic",
+  "population": "6372",
+  "pages": [
+   [
+    "https://www.prospectpark.net/government/mayor___council/city_council_meetings/agendas___minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.prospectpark.net/government/transparency/public_notices/index.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.prospectpark.net/government/transparency/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ridgefield-borough-bergen-nj",
+  "name": "Ridgefield Borough",
+  "county": "Bergen",
+  "population": "11501",
+  "pages": [
+   [
+    "https://www.ridgefieldnj.gov/index.asp?SEC=D6EBFCFE-3CA6-4D00-816E-0773293DCB3B&DE=EE83813A-7024-49DE-ABB3-2FAE20375AF2",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.ridgefieldnj.gov/index.asp?SEC=D6EBFCFE-3CA6-4D00-816E-0773293DCB3B&DE=B2F85774-35C9-4D69-AF9A-D10BC44EEA9B",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.ridgefieldnj.gov/index.asp?SEC=D6EBFCFE-3CA6-4D00-816E-0773293DCB3B&DE=5EF249B2-92D1-42AB-9A12-38B92F5C9B18",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.ridgefieldnj.gov/index.asp?SEC=D6EBFCFE-3CA6-4D00-816E-0773293DCB3B&DE=0D48314A-C3CA-49D6-B802-C2D6C736B19F",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "riverside-township-burlington-nj",
+  "name": "Riverside Township",
+  "county": "Burlington",
+  "population": "8003",
+  "pages": [
+   [
+    "https://riversidetwp.org/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://riversidetwp.org/agendas-meeting/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "riverton-borough-burlington-nj",
+  "name": "Riverton Borough",
+  "county": "Burlington",
+  "population": "2764",
+  "pages": [
+   [
+    "https://riverton-nj.com/planning-board-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "robbinsville-township-mercer-nj",
+  "name": "Robbinsville Township",
+  "county": "Mercer",
+  "population": "15476",
+  "pages": [
+   [
+    "https://www.robbinsville.net/government/boards_committees_commissions/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.robbinsville.net/government/boards_committees_commissions/economic_development_advisory_committee_edac/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.robbinsville.net/government/township_council/2026_meeting_schedule/index.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "rockleigh-borough-bergen-nj",
+  "name": "Rockleigh Borough",
+  "county": "Bergen",
+  "population": "407",
+  "pages": [
+   [
+    "https://www.rockleighnj.org/mayor-council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.rockleighnj.org/planning-hpc",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.rockleighnj.org/mc-agenda-archive",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.rockleighnj.org/mc-minutes-archive",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.rockleighnj.org/pb-hpc-minutes-archive",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "roselle-borough-union-nj",
+  "name": "Roselle Borough",
+  "county": "Union",
+  "population": "22695",
+  "pages": [
+   [
+    "https://www.boroughofroselle.com/government/agendas___minutes/council.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://boroughofroselle.com/government/agendas___minutes/legal_notices.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.boroughofroselle.com/government/agendas___minutes/planning_board.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.boroughofroselle.com/government/agendas___minutes/zoning_board.php",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.boroughofroselle.com/government/agendas___minutes/board_of_health.php",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "saddle-brook-township-bergen-nj",
+  "name": "Saddle Brook Township",
+  "county": "Bergen",
+  "population": "14294",
+  "pages": [
+   [
+    "https://saddlebrooknj.us/meeting-agendas-and-minutes/council-meetings/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://saddlebrooknj.us/meeting-agendas-and-minutes/zoning-board-meetings/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://saddlebrooknj.us/meeting-agendas-and-minutes/planning-board-meetings/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "saddle-river-borough-bergen-nj",
+  "name": "Saddle River Borough",
+  "county": "Bergen",
+  "population": "3372",
+  "pages": [
+   [
+    "https://saddleriver.gov/publicnotices",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://saddleriver.gov/index.asp?SEC=80EBC3BF-6A5B-4A0A-9C7D-F1577A923D72",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "sayreville-borough-middlesex-nj",
+  "name": "Sayreville Borough",
+  "county": "Middlesex",
+  "population": "45345",
+  "pages": [
+   [
+    "https://www.sayreville.com:443/cn/Meetings/?tpid=8645",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.sayreville.com:443/cn/webpage.cfm?tpid=19351",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "shamong-township-burlington-nj",
+  "name": "Shamong Township",
+  "county": "Burlington",
+  "population": "6460",
+  "pages": [
+   [
+    "https://www.shamong.net/department_contacts__hours/meetingsagendasminutes/joint_land_use_board_jlub.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.shamong.net/department_contacts__hours/meetingsagendasminutes/rent_control_board_rcb.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shiloh-borough-cumberland-nj",
+  "name": "Shiloh Borough",
+  "county": "Cumberland",
+  "population": "444",
+  "pages": [
+   [
+    "https://shilohborough.com/government/agendas-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "shrewsbury-township-monmouth-nj",
+  "name": "Shrewsbury Township",
+  "county": "Monmouth",
+  "population": "1076",
+  "pages": [
+   [
+    "http://www.townshipofshrewsbury.com/resolutionsminutes-20-26.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "somerdale-borough-camden-nj",
+  "name": "Somerdale Borough",
+  "county": "Camden",
+  "population": "5566",
+  "pages": [
+   [
+    "https://somerdale-nj.com/meeting-agendas/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "somers-point-city-atlantic-nj",
+  "name": "City of Somers Point",
+  "county": "Atlantic",
+  "population": "10469",
+  "pages": [
+   [
+    "https://www.somerspointgov.org/mainpages/council_meeting_docs.asp?docYear=2025",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.somerspointgov.org/mainpages/council_meeting_docs.asp",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.somerspointgov.org/mainpages/zoning_meeting_docs.asp?docYear=2025",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.somerspointgov.org/mainpages/planning_board.asp",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.somerspointgov.org/mainpages/zoning_meeting_docs.asp",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "somerville-borough-somerset-nj",
+  "name": "Somerville Borough",
+  "county": "Somerset",
+  "population": "12346",
+  "pages": [
+   [
+    "https://www.somervillenj.org/documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-bound-brook-borough-somerset-nj",
+  "name": "South Bound Brook Borough",
+  "county": "Somerset",
+  "population": "4863",
+  "pages": [
+   [
+    "https://sbbnj.com/meeting-minutes/2026-meeting-minutes-agendas-planning-board/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://sbbnj.com/meeting-minutes/2025-meeting-minutes-agendas-planning-board/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://sbbnj.com/meeting-minutes/2026-meeting-minutes-council/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "south-harrison-township-gloucester-nj",
+  "name": "South Harrison Township",
+  "county": "Gloucester",
+  "population": "3395",
+  "pages": [
+   [
+    "https://www.southharrison-nj.org/documents/township-committee",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.southharrison-nj.org/documents/planning-and-zoning",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-toms-river-borough-ocean-nj",
+  "name": "South Toms River Borough",
+  "county": "Ocean",
+  "population": "3643",
+  "pages": [
+   [
+    "https://www.southtomsriver.org/2025minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.southtomsriver.org/agendaslanduseboard",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.southtomsriver.org/landuseboardminutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "spring-lake-heights-borough-monmouth-nj",
+  "name": "Spring Lake Heights Borough",
+  "county": "Monmouth",
+  "population": "4890",
+  "pages": [
+   [
+    "https://springlakehts.com/mayor-and-borough-council/council-meeting-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://springlakehts.com/land-use-board/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://springlakehts.com/board-of-health/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "stone-harbor-borough-cape-may-nj",
+  "name": "Stone Harbor Borough",
+  "county": "Cape May",
+  "population": "796",
+  "pages": [
+   [
+    "https://stoneharbornj.org/agendameetings/watch-mayor-and-council-meetings-online/borough-council-agendas-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://stoneharbornj.org/agendameetings/zoning-board-agendas-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://stoneharbornj.org/agendameetings/planning-board-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "stratford-borough-camden-nj",
+  "name": "Stratford Borough",
+  "county": "Camden",
+  "population": "6981",
+  "pages": [
+   [
+    "https://stratfordnj.org/council-meetings",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://stratfordnj.org/public-announcements",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "surf-city-borough-ocean-nj",
+  "name": "Surf City Borough",
+  "county": "Ocean",
+  "population": "1243",
+  "pages": [
+   [
+    "https://surfcitynj.org/council-meeting-documents/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tavistock-borough-camden-nj",
+  "name": "Tavistock Borough",
+  "county": "Camden",
+  "population": "9",
+  "pages": [
+   [
+    "https://tavistocknj.org/documents",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "totowa-borough-passaic-nj",
+  "name": "Totowa Borough",
+  "county": "Passaic",
+  "population": "11065",
+  "pages": [
+   [
+    "https://www.totowanj.org/council",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.totowanj.org/planningboard",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.totowanj.org/board-of-adjustment-old",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.totowanj.org/board-of-health",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "tuckerton-borough-ocean-nj",
+  "name": "Tuckerton Borough",
+  "county": "Ocean",
+  "population": "3577",
+  "pages": [
+   [
+    "https://tuckertonborough.com/land-use-meetings/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "union-county-union-nj",
+  "name": "Union County",
+  "county": "Union",
+  "population": "601863",
+  "pages": [
+   [
+    "https://ucnj.org/commissioners/agendas-minutes-and-videos/",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "union-township-hunterdon-nj",
+  "name": "Union Township",
+  "county": "Hunterdon",
+  "population": "6507",
+  "pages": [
+   [
+    "https://uniontwp-hcnj.gov/index.asp?SEC=530211D5-487D-4A5B-87C0-D2FF5179FEE3",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://uniontwp-hcnj.gov/index.asp?SEC=5E0B0078-1A44-4ED6-9717-0FA283FAE0DF",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://uniontwp-hcnj.gov/index.asp?SEC=15D19982-50D4-462A-95B9-FEE16CEC9A62&DE=B4241544-E435-4A99-9CA6-E300F90900BA",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "upper-deerfield-township-cumberland-nj",
+  "name": "Upper Deerfield Township",
+  "county": "Cumberland",
+  "population": "7645",
+  "pages": [
+   [
+    "https://upperdeerfield.com/administration/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://upperdeerfield.com/boards-committees/planning-board-land-use/planning-board-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "upper-pittsgrove-township-salem-nj",
+  "name": "Upper Pittsgrove Township",
+  "county": "Salem",
+  "population": "3432",
+  "pages": [
+   [
+    "https://upperpittsgrovenj.org/agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://upperpittsgrovenj.org/agendas-and-minutes-2/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "upper-township-cape-may-nj",
+  "name": "Upper Township",
+  "county": "Cape May",
+  "population": "12539",
+  "pages": [
+   [
+    "https://uppertownship.com/township-committee/committee-meetings-agendas-minutes-and-video/2025-committee-meetings-2/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://uppertownship.com/township-committee/committee-meetings-agendas-minutes-and-video/2026-committee-meetings/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://uppertownship.com/2025-zoning-board-agendas-and-minutes-2/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://uppertownship.com/2026-planning-board-agendas-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://uppertownship.com/2025-planning-board-agendas-minutes-2/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "vernon-township-sussex-nj",
+  "name": "Vernon Township",
+  "county": "Sussex",
+  "population": "22358",
+  "pages": [
+   [
+    "https://www.vernontwp.com/index.php/government/legal-notices",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wanaque-borough-passaic-nj",
+  "name": "Wanaque Borough",
+  "county": "Passaic",
+  "population": "11317",
+  "pages": [
+   [
+    "https://wanaquenj.gov/index.asp?SEC=7128A5CE-22A2-4E93-B035-E1416415004A&DE=697041DE-211D-4FD5-B05E-AD16510044C7&Type=B_BASIC",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://wanaquenj.gov/index.asp?SEC=7128A5CE-22A2-4E93-B035-E1416415004A&DE=5F45CDA6-A4C3-4E29-A64E-DC7A11ED7479&Type=B_BASIC",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wanaquenj.gov/index.asp?SEC=C2C149FF-CFD6-4C0A-8905-2D467403D96F&Type=B_BASIC",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://wanaquenj.gov/index.asp?SEC=7128A5CE-22A2-4E93-B035-E1416415004A&DE=ECCCC950-9F1C-40B6-90E4-4A71F72D415E&Type=B_BASIC",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wantage-township-sussex-nj",
+  "name": "Wantage Township",
+  "county": "Sussex",
+  "population": "10811",
+  "pages": [
+   [
+    "https://www.wantagetwp.com/committees/landuse/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-burlington-nj",
+  "name": "Washington Township",
+  "county": "Burlington",
+  "population": "693",
+  "pages": [
+   [
+    "https://wtbcnj.org/township-committee-agendas-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wtbcnj.org/township-committee-agendas-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wtbcnj.org/planning-zoning-board-agendas-minutes/",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wtbcnj.org/board-of-education-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-gloucester-nj",
+  "name": "Washington Township",
+  "county": "Gloucester",
+  "population": "48677",
+  "pages": [
+   [
+    "https://www.twp.washington.nj.us/government/agendas_and_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.twp.washington.nj.us/government/boards_commissions/sports_advisory_board/index.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.twp.washington.nj.us/government/resolutions.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "washington-township-warren-nj",
+  "name": "Washington Township",
+  "county": "Warren",
+  "population": "6492",
+  "pages": [
+   [
+    "https://www.washington-twp-warren.org/government/committee_agenda,_minutes,_ordinances___bill_lists.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.washington-twp-warren.org/government/commissions___boards/land_use_board.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.washington-twp-warren.org/government/township_administration/legal_ads/index.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wayne-township-passaic-nj",
+  "name": "Wayne Township",
+  "county": "Passaic",
+  "population": "54838",
+  "pages": [
+   [
+    "https://waynetownship.com/planning-and-zoning/planning-and-zoning-documents/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://waynetownship.com/planning-and-zoning/planning-board-agenda/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://waynetownship.com/township-council/council-meetings-agendas/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://waynetownship.com/planning-and-zoning/board-of-adjustment/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wenonah-borough-gloucester-nj",
+  "name": "Wenonah Borough",
+  "county": "Gloucester",
+  "population": "2283",
+  "pages": [
+   [
+    "https://boroughofwenonah.com/2025-agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://boroughofwenonah.com/2026-agendas-and-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://boroughofwenonah.com/2025-planning-board-agendas-and-minutes/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://boroughofwenonah.com/2026-planning-board-agendas-and-minutes-2/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-deptford-township-gloucester-nj",
+  "name": "West Deptford Township",
+  "county": "Gloucester",
+  "population": "22197",
+  "pages": [
+   [
+    "https://www.westdeptford.com/government/meeting_agendas/township_committee.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.westdeptford.com/government/meeting_agendas/committee_for_people_with_disabilities.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.westdeptford.com/government/meeting_agendas/environmental_commission.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.westdeptford.com/government/meeting_agendas/zoning_board.php",
+    "Zoning Hearing Board",
+    {}
+   ],
+   [
+    "https://www.westdeptford.com/government/meeting_agendas/veterans_committee.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "west-milford-township-passaic-nj",
+  "name": "West Milford Township",
+  "county": "Passaic",
+  "population": "24862",
+  "pages": [
+   [
+    "https://www.westmilford.org/cn/Meetings/?tpid=1446",
+    "Zoning Hearing Board",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-new-york-town-hudson-nj",
+  "name": "West New York Town",
+  "county": "Hudson",
+  "population": "52912",
+  "pages": [
+   [
+    "https://www.westnewyorknj.org/meetings/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.westnewyorknj.org/departments/office-of-the-planning-board-and-zoning-board-of-adjustment/",
+    "Zoning Hearing Board",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "west-wildwood-borough-cape-may-nj",
+  "name": "West Wildwood Borough",
+  "county": "Cape May",
+  "population": "540",
+  "pages": [
+   [
+    "https://westwildwood.org/2025-borough-agendas-and-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westwildwood.org/agendas-minutes/borough-meetings/2026-borough-agendas-and-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westwildwood.org/agendas-minutes/planningzoning/",
+    "Planning Commission",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "west-windsor-township-mercer-nj",
+  "name": "West Windsor Township",
+  "county": "Mercer",
+  "population": "29518",
+  "pages": [
+   [
+    "https://www.westwindsortwp.gov/government/council/agendas_minutes.php",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.westwindsortwp.gov/government/mayor/proclamations.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.westwindsortwp.gov/departments/planning_zoning/master_plan.php",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://www.westwindsortwp.gov/agenda_detail_T12_R399.php",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://www.westwindsortwp.gov/departments/planning_zoning/development_activity.php",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "westville-borough-gloucester-nj",
+  "name": "Westville Borough",
+  "county": "Gloucester",
+  "population": "4264",
+  "pages": [
+   [
+    "https://westville-nj.com/borough-government/council-agendas-meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://westville-nj.com/borough-government/borough-resolutions/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "weymouth-township-atlantic-nj",
+  "name": "Weymouth Township",
+  "county": "Atlantic",
+  "population": "2614",
+  "pages": [
+   [
+    "https://www.weymouthnj.org/government/township_committee/agendas_1.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "white-township-warren-nj",
+  "name": "White Township",
+  "county": "Warren",
+  "population": "4606",
+  "pages": [
+   [
+    "https://www.white-township.com/agendas/2025",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.white-township.com/land-use-board-2026",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.white-township.com/land-use-board-2025",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wildwood-city-cape-may-nj",
+  "name": "City of Wildwood",
+  "county": "Cape May",
+  "population": "5157",
+  "pages": [
+   [
+    "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2026",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2025",
+    "Board of Commissioners",
+    {}
+   ],
+   [
+    "https://wildwoodnj.gov/documentcenter/23/planningzoningboardofadjustment/2026",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://wildwoodnj.gov/documentcenter/23/commissionersmeetings/2024",
+    "Board of Commissioners",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "wildwood-crest-borough-cape-may-nj",
+  "name": "Wildwood Crest Borough",
+  "county": "Cape May",
+  "population": "3101",
+  "pages": [
+   [
+    "https://wildwoodcrest.org/minutes.php",
+    "Board of Commissioners",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://wildwoodcrest.org/agendas.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://wildwoodcrest.org/creativeartscouncil.php",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "winfield-township-union-nj",
+  "name": "Winfield Township",
+  "county": "Union",
+  "population": "1423",
+  "pages": [
+   [
+    "https://www.winfield-nj.org/2025-agenda--minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.winfield-nj.org/2026-agenda--minutes.html",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "wood-ridge-borough-bergen-nj",
+  "name": "Wood-Ridge Borough",
+  "county": "Bergen",
+  "population": "10137",
+  "pages": [
+   [
+    "https://www.woodridgenj.gov/pages/legal-notices",
+    "Planning Commission",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "woodbine-borough-cape-may-nj",
+  "name": "Woodbine Borough",
+  "county": "Cape May",
+  "population": "2128",
+  "pages": [
+   [
+    "https://www.boroughofwoodbine.net/copy-of-2024-agendas-minutes",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.boroughofwoodbine.net/borough-clerk",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "woodland-township-burlington-nj",
+  "name": "Woodland Township",
+  "county": "Burlington",
+  "population": "1544",
+  "pages": [
+   [
+    "https://www.woodlandtownship.org/2026-committee-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.woodlandtownship.org/2025-committee-meetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.woodlandtownship.org/2025landuseboardmeetings",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.woodlandtownship.org/2026landuseboardmeetings",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "woodstown-borough-salem-nj",
+  "name": "Woodstown Borough",
+  "county": "Salem",
+  "population": "3678",
+  "pages": [
+   [
+    "https://historicwoodstown.org/index.asp?SEC=6C952CCB-080C-4209-A774-A246CD820701&DE=C03FF8B5-B8A2-4E0D-A81A-EC5AF0B7D0A3&Type=B_BASIC",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://historicwoodstown.org/index.asp?SEC=2D8BB20D-FFF3-43AE-AEAB-48883CA533BE&DE=16C2843E-7F33-422F-BE29-3D2D8017E246&Type=B_BASIC",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://historicwoodstown.org/index.asp?SEC=6C952CCB-080C-4209-A774-A246CD820701&DE=7B33D861-155C-42C1-859B-C6AC0D31080A&Type=B_BASIC",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://historicwoodstown.org/index.asp?SEC=2D8BB20D-FFF3-43AE-AEAB-48883CA533BE&DE=0679D7DB-4F89-40AB-9994-CC79B693E848&Type=B_BASIC",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "woolwich-township-gloucester-nj",
+  "name": "Woolwich Township",
+  "county": "Gloucester",
+  "population": "12577",
+  "pages": [
+   [
+    "https://woolwichtwp.org/government/woolwich-township-minutes-agendas/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://woolwichtwp.org/government/woolwich-township-legal-advertisements/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ }
+]

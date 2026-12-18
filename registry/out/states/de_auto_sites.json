@@ -1,0 +1,575 @@
+[
+ {
+  "key": "arden-village-new-castle-de",
+  "name": "Arden Village",
+  "county": "New Castle",
+  "population": "430",
+  "pages": [
+   [
+    "https://arden.delaware.gov/committees/arden-board-of-assessors/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://arden.delaware.gov/committees/archives/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://arden.delaware.gov/committees/community-planning/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://arden.delaware.gov/town-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "ardencroft-village-new-castle-de",
+  "name": "Ardencroft Village",
+  "county": "New Castle",
+  "population": "226",
+  "pages": [
+   [
+    "https://ardencroft.delaware.gov/event/ardencroft-village-assembly-meeting-5/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "ardentown-village-new-castle-de",
+  "name": "Ardentown Village",
+  "county": "New Castle",
+  "population": "255",
+  "pages": [
+   [
+    "https://ardentown.delaware.gov/meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bellefonte-town-new-castle-de",
+  "name": "Bellefonte Town",
+  "county": "New Castle",
+  "population": "1225",
+  "pages": [
+   [
+    "https://www.townofbellefonte.com/commission-meeting-minutes-2025/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.townofbellefonte.com/commission-meeting-minutes-2026/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "bethel-town-sussex-de",
+  "name": "Bethel Town",
+  "county": "Sussex",
+  "population": "239",
+  "pages": [
+   [
+    "https://bethel.delaware.gov/agendas-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "blades-town-sussex-de",
+  "name": "Blades Town",
+  "county": "Sussex",
+  "population": "1179",
+  "pages": [
+   [
+    "https://blades.delaware.gov/events/town-council-meeting-100/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://blades.delaware.gov/events/town-council-meeting-97/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://blades.delaware.gov/events/town-council-meeting-91/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://blades.delaware.gov/events/town-council-meeting-85/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://blades.delaware.gov/events/town-council-meeting-84/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "bridgeville-town-sussex-de",
+  "name": "Bridgeville Town",
+  "county": "Sussex",
+  "population": "2568",
+  "pages": [
+   [
+    "https://bridgeville.delaware.gov/minutes-2/commission-meeting-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bridgeville.delaware.gov/minutes-2/commission-workshop-minutes/",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://bridgeville.delaware.gov/events/commission-workshop-156/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://bridgeville.delaware.gov/events/commission-meeting-150/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://bridgeville.delaware.gov/events/commission-meeting-154/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "dagsboro-town-sussex-de",
+  "name": "Dagsboro Town",
+  "county": "Sussex",
+  "population": "870",
+  "pages": [
+   [
+    "https://dagsboro.delaware.gov/events/town-council-meeting-47/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://dagsboro.delaware.gov/events/town-council-meeting-45/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://dagsboro.delaware.gov/events/town-council-meeting-53/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://dagsboro.delaware.gov/events/town-council-meeting-52/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://dagsboro.delaware.gov/events/town-council-meeting-40/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "delmar-town-sussex-de",
+  "name": "Delmar Town",
+  "county": "Sussex",
+  "population": "2027",
+  "pages": [
+   [
+    "https://www.townofdelmar.us/archived-meeting-minutes-and-agendas.htm",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.townofdelmar.us/meeting-minutes-and-agendas.htm",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "felton-town-kent-de",
+  "name": "Felton Town",
+  "county": "Kent",
+  "population": "1316",
+  "pages": [
+   [
+    "https://felton.delaware.gov/events/town-council-meeting-79/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://felton.delaware.gov/events/town-council-meeting-76/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://felton.delaware.gov/events/council-meeting-14/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://felton.delaware.gov/events/town-council-meeting-83/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://felton.delaware.gov/events/town-council-meeting-72/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "frederica-town-kent-de",
+  "name": "Frederica Town",
+  "county": "Kent",
+  "population": "1073",
+  "pages": [
+   [
+    "https://frederica.delaware.gov/events/town-councilpublic-hearing/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://frederica.delaware.gov/events/town-council-meetingpublic-hearing-2/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://frederica.delaware.gov/events/town-council-meetingpublic-hearing-4/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://frederica.delaware.gov/events/town-council-meetingpublic-hearing-3/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://frederica.delaware.gov/events/town-council-meeting-187/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "greenwood-town-sussex-de",
+  "name": "Greenwood Town",
+  "county": "Sussex",
+  "population": "990",
+  "pages": [
+   [
+    "https://greenwood.delaware.gov/meeting-minutes-and-agenda/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "henlopen-acres-town-sussex-de",
+  "name": "Henlopen Acres Town",
+  "county": "Sussex",
+  "population": "139",
+  "pages": [
+   [
+    "https://henlopenacres.delaware.gov/events/public-hearing-replacing-chapter-114-trees-of-the-municipal-code-of-the-town-of-henlopen-acres-in-its-entirety-with-a-new-chapter-114-trees/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "houston-town-kent-de",
+  "name": "Houston Town",
+  "county": "Kent",
+  "population": "381",
+  "pages": [
+   [
+    "https://houston.delaware.gov/meeting-minutes",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "laurel-town-sussex-de",
+  "name": "Laurel Town",
+  "county": "Sussex",
+  "population": "3865",
+  "pages": [
+   [
+    "https://www.townoflaurel.net/mayor_and_council_meetings.htm",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "little-creek-town-kent-de",
+  "name": "Little Creek Town",
+  "county": "Kent",
+  "population": "195",
+  "pages": [
+   [
+    "https://littlecreek.delaware.gov/events/town-council-meeting-95/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://littlecreek.delaware.gov/events/town-council-meeting-94/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://littlecreek.delaware.gov/events/town-council-meeting-93/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://littlecreek.delaware.gov/events/town-council-meeting-92/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://littlecreek.delaware.gov/events/town-council-meeting-91/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "millsboro-town-sussex-de",
+  "name": "Millsboro Town",
+  "county": "Sussex",
+  "population": "6863",
+  "pages": [
+   [
+    "https://www.millsboro.org/government/agendas_minutes.php",
+    "Township Meetings",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://www.millsboro.org/government/downtown_millsboro_committee.php",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://www.millsboro.org/government/annexation_committee_s.php",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "millville-town-sussex-de",
+  "name": "Millville Town",
+  "county": "Sussex",
+  "population": "1825",
+  "pages": [
+   [
+    "https://millville.delaware.gov/meetings-notices/town-projects/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://millville.delaware.gov/event/town-council-meeting-94/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://millville.delaware.gov/event/park-planning-committee-meeting/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://millville.delaware.gov/event/plan-zoning-meeting-12/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "new-castle-city-new-castle-de",
+  "name": "City of New Castle",
+  "county": "New Castle",
+  "population": "5551",
+  "pages": [
+   [
+    "https://newcastlecity.delaware.gov/events/city-council-meeting-112/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://newcastlecity.delaware.gov/events/city-council-meeting-117/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://newcastlecity.delaware.gov/events/city-council-meeting-115/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "newport-town-new-castle-de",
+  "name": "Newport Town",
+  "county": "New Castle",
+  "population": "910",
+  "pages": [
+   [
+    "https://newport.delaware.gov/agendas/",
+    "Township Meetings",
+    {}
+   ],
+   [
+    "https://newport.delaware.gov/past-meetingsminutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ]
+  ]
+ },
+ {
+  "key": "odessa-town-new-castle-de",
+  "name": "Odessa Town",
+  "county": "New Castle",
+  "population": "366",
+  "pages": [
+   [
+    "https://odessa.delaware.gov/events/mayor-council-58/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://odessa.delaware.gov/events/mayor-council-65/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "selbyville-town-sussex-de",
+  "name": "Selbyville Town",
+  "county": "Sussex",
+  "population": "2878",
+  "pages": [
+   [
+    "https://selbyville.delaware.gov/meeting-minutes/",
+    "Borough Council",
+    {
+     "kind": "minutes"
+    }
+   ],
+   [
+    "https://selbyville.delaware.gov/planning-zoning-commission/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://selbyville.delaware.gov/board-of-adjustment/",
+    "Township Meetings",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "slaughter-beach-town-sussex-de",
+  "name": "Slaughter Beach Town",
+  "county": "Sussex",
+  "population": "218",
+  "pages": [
+   [
+    "https://slaughterbeach.delaware.gov/events/town-council-meeting-77/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "south-bethany-town-sussex-de",
+  "name": "South Bethany Town",
+  "county": "Sussex",
+  "population": "451",
+  "pages": [
+   [
+    "https://southbethany.delaware.gov/events/town-council-meeting-44/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://southbethany.delaware.gov/events/town-council-meeting-55/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://southbethany.delaware.gov/events/town-council-meeting-50/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://southbethany.delaware.gov/events/town-council-meeting-43/",
+    "Borough Council",
+    {}
+   ],
+   [
+    "https://southbethany.delaware.gov/events/town-council-meeting-58/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ },
+ {
+  "key": "townsend-town-new-castle-de",
+  "name": "Townsend Town",
+  "county": "New Castle",
+  "population": "2717",
+  "pages": [
+   [
+    "https://townsend.delaware.gov/events/town-council-meeting-90/",
+    "Borough Council",
+    {}
+   ]
+  ]
+ }
+]
