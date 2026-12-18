@@ -376,5 +376,23 @@
   "source_page": "https://www.uppermilford.net/bos-minutes",
   "text": "November 5, 2026",
   "url": "https://www.uppermilford.net/minutes/2026 11 05 Minutes.pdf"
+ },
+ "minutes_governing-body_2026-11-19_bfdd179e56": {
+  "board": "Governing Body",
+  "chars": 21272,
+  "collected_at": "2026-12-18T12:53:04+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "Upper Milford Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 8,
+  "rolling": true,
+  "sha256": "bfdd179e567071485e9da3822a32374f00906c70b1c9e236fbf06b8edf0a67d3",
+  "source_page": "https://www.uppermilford.net/bos-minutes",
+  "text": "November 19, 2026",
+  "url": "https://www.uppermilford.net/minutes/2026 11 19 Minutes.pdf"
  }
 }
