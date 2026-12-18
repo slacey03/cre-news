@@ -1588,5 +1588,50 @@
   "pages": 4,
   "title": "Borough Council Minutes",
   "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Minutes/_11042026-854"
+ },
+ "minutes_11182026-855": {
+  "board": "Borough Council",
+  "chars": 8570,
+  "collected_at": "2026-12-18T12:53:00+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11182026-855",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Franklin Park Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "Borough Council Minutes",
+  "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Minutes/_11182026-855"
+ },
+ "minutes_11182026-857": {
+  "board": "Borough Council",
+  "chars": 4927,
+  "collected_at": "2026-12-18T12:53:11+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11182026-857",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Franklin Park Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "Borough Council Minutes",
+  "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Minutes/_11182026-857"
+ },
+ "minutes_12022026-859": {
+  "board": "Borough Council",
+  "chars": 7569,
+  "collected_at": "2026-12-18T12:52:44+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_12022026-859",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Franklin Park Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "Borough Council Minutes",
+  "url": "https://www.franklinparkborough.us/AgendaCenter/ViewFile/Minutes/_12022026-859"
  }
 }

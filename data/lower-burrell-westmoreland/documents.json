@@ -1138,5 +1138,20 @@
   "pages": 4,
   "title": "Municipal Authority Minutes",
   "url": "https://www.cityoflowerburrell.com/AgendaCenter/ViewFile/Minutes/_10202026-422"
+ },
+ "minutes_11092026-423": {
+  "board": "City Council",
+  "chars": 3270,
+  "collected_at": "2026-12-18T12:52:45+00:00",
+  "county": "Westmoreland",
+  "doc_id": "minutes_11092026-423",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "City of Lower Burrell",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "City Council Minutes",
+  "url": "https://www.cityoflowerburrell.com/AgendaCenter/ViewFile/Minutes/_11092026-423"
  }
 }

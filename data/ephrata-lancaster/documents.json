@@ -1,4 +1,19 @@
 {
+ "agenda_01112027-1616": {
+  "board": "Borough Council",
+  "chars": 1504,
+  "collected_at": "2026-12-18T12:52:48+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_01112027-1616",
+  "kind": "agenda",
+  "meeting_date": "2027-01-11",
+  "municipality": "Ephrata Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Public Hearing - Zoning Ordinance Amendment",
+  "url": "https://ephrataboro.org/AgendaCenter/ViewFile/Agenda/_01112027-1616"
+ },
  "agenda_06082026-1545": {
   "board": "Borough Council",
   "chars": 9913,
