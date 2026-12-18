@@ -1,9 +1,17 @@
-"""Probe: spot-check recently saved plan sheets (read only)."""
-import os, psycopg, re
-with psycopg.connect(os.environ["SUPABASE_DB_URL"]) as c:
-    rows = c.execute("""select s.document_id, s.page, s.score, s.label, left(regexp_replace(coalesce(s.text,''), '\\s+', ' ', 'g'), 160),
-                               (select count(*) from plan_links l where l.document_id=s.document_id and l.page=s.page), s.created_at::date
-                        from plan_sheets s where s.created_at > now() - interval '3 days' order by s.created_at desc limit 60""").fetchall()
-    for r in rows: print("SH", r)
-    print("recent links by project", c.execute("""select l.project_id, count(*) from plan_links l join plan_sheets s using(document_id,page)
-        where s.created_at > now() - interval '3 days' group by 1""").fetchall())
+"""Probe (read-only): Lehigh/Northampton coverage by municipality."""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from db import connect
+c = connect()
+for r in c.execute("""
+  select m.key, m.name, m.county,
+         count(d.id) filter (where d.meeting_date >= current_date - 365) docs12,
+         max(d.meeting_date) last_meeting, max(d.created_at)::date last_collected,
+         string_agg(distinct d.board, '; ') filter (where d.meeting_date >= current_date - 365) boards
+    from municipalities m left join documents d on d.municipality_key = m.key
+   where m.county in ('Lehigh','Northampton')
+   group by 1,2,3 order by 3,2""").fetchall():
+    print("T M", "|".join(str(x) for x in r))
+for r in c.execute("""select municipality, county, count(*) from pipeline where county in ('Lehigh','Northampton')
+   and last_seen >= current_date - 365 group by 1,2 order by 2,1""").fetchall():
+    print("T P", "|".join(str(x) for x in r))
