@@ -1243,5 +1243,20 @@
   "pages": 3,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Minutes/_11102026-659"
+ },
+ "minutes_11242026-664": {
+  "board": "Board of Supervisors",
+  "chars": 12291,
+  "collected_at": "2026-12-18T23:52:17+00:00",
+  "county": "Erie",
+  "doc_id": "minutes_11242026-664",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Millcreek Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Minutes/_11242026-664"
  }
 }
