@@ -328,5 +328,20 @@
   "pages": 4,
   "title": "Planning Minutes",
   "url": "https://www.butlercountypa.gov/AgendaCenter/ViewFile/Minutes/_10212026-739"
+ },
+ "minutes_11182026-746": {
+  "board": "Planning",
+  "chars": 6331,
+  "collected_at": "2026-12-18T23:52:05+00:00",
+  "county": "Butler",
+  "doc_id": "minutes_11182026-746",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Butler County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Planning Minutes",
+  "url": "https://www.butlercountypa.gov/AgendaCenter/ViewFile/Minutes/_11182026-746"
  }
 }
