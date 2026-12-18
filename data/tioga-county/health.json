@@ -68,5 +68,12 @@
 "found": null,
 "new": null,
 "error": "http://www.tiogacountypa.us/departments/planning-commission/planning-commission-agenda: HTTPConnectionPool(host='www.tiogacountypa.us', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.tiogacountypa.us', port=80) at 0x7f3488f8f500>, 'Conne"
+},
+{
+"run_at": "2026-12-18T12:52:43+00:00",
+"status": "ok",
+"found": 42,
+"new": 0,
+"error": null
 }
 ]

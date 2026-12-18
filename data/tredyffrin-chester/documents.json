@@ -149,6 +149,21 @@
   "title": "Download PDF (297KB)",
   "url": "https://www.tredyffrin.gov/files/assets/township/v/1/document-central/meeting-agendas/planning-commission-agendas/2026-pc-agendas/09172026-planning-commission-agenda.pdf"
  },
+ "agenda346b6ea0af32": {
+  "board": "Board of Supervisors",
+  "chars": 34600,
+  "collected_at": "2026-12-18T12:57:38+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Tredyffrin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 41,
+  "source_page": "https://www.tredyffrin.gov/Minutes-and-agenda/2026-Board-of-Supervisors/12212026-BOS-Meeting",
+  "title": "Download PDF (12MB)",
+  "url": "https://www.tredyffrin.gov/files/assets/township/v/1/document-central/meeting-agendas/board-of-supervisors-agendas/2026-bos-agendas/12212026-bos-agenda-and-materials.pdf"
+ },
  "agenda47d26b078a4c": {
   "board": "Board of Supervisors",
   "chars": 74628,
