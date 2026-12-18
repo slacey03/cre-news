@@ -674,6 +674,36 @@
   "title": "Zoning Hearing Board Agenda",
   "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Agenda/_12152026-2126"
  },
+ "agenda_12212026-2130": {
+  "board": "Planning Commission",
+  "chars": 59,
+  "collected_at": "2026-12-18T12:53:01+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12212026-2130",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Lansdale Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Agendas and Minutes",
+  "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Agenda/_12212026-2130"
+ },
+ "agenda_12212026-2131": {
+  "board": "Economic Development Committee",
+  "chars": 1559,
+  "collected_at": "2026-12-18T12:52:50+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_12212026-2131",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Lansdale Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Economic Development - Agenda and Minutes",
+  "url": "https://www.lansdale.org/AgendaCenter/ViewFile/Agenda/_12212026-2131"
+ },
  "minutes_01192026-1983": {
   "board": "Planning Commission",
   "chars": 5838,

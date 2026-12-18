@@ -313,5 +313,35 @@
   "pages": 3,
   "title": "Borough Mayor & Council Minutes",
   "url": "https://www.blawnox.com/AgendaCenter/ViewFile/Minutes/_09092026-64"
+ },
+ "minutes_10142026-65": {
+  "board": "Borough Mayor & Council",
+  "chars": 5165,
+  "collected_at": "2026-12-18T12:52:59+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_10142026-65",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "Blawnox Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "Borough Mayor & Council Minutes",
+  "url": "https://www.blawnox.com/AgendaCenter/ViewFile/Minutes/_10142026-65"
+ },
+ "minutes_11182026-66": {
+  "board": "Borough Mayor & Council",
+  "chars": 4380,
+  "collected_at": "2026-12-18T12:52:48+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11182026-66",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Blawnox Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Mayor & Council Minutes",
+  "url": "https://www.blawnox.com/AgendaCenter/ViewFile/Minutes/_11182026-66"
  }
 }
