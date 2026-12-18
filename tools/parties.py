@@ -118,7 +118,7 @@ def context_for(conn, p):
            and t.get("document_id") and not str(t["document_id"]).startswith("news:")]
     ids = list(dict.fromkeys(ids))
     if not ids:
-        return "", [], ""
+        return "", [], "", ""
     docs = conn.execute("select id, board, kind, meeting_date, url, body from documents where id = any(%s) and body is not null "
                         "order by meeting_date desc nulls last", (ids,)).fetchall()
     keys = keys_for(p)
@@ -153,7 +153,7 @@ def context_for(conn, p):
     for (t,) in sheets:
         parts.append("\n=== Plan sheet title block ===\n" + t[:1500])
     h = hashlib.sha1(json.dumps(sorted(ids)).encode()).hexdigest()[:16]
-    return "".join(parts), used, h
+    return "".join(parts), used, h, "\n".join(d[5] for d in docs)
 
 
 def ask(client, model, p, ctx):
@@ -204,6 +204,28 @@ def clean(out, ctx):
     return res, dropped
 
 
+LABEL = {"owner": r"\b(owner|owners|landowner|ownership|owned by|record owner|equitable owner)\b",
+         "applicant": r"\b(applicant|appellant|developer|petitioner|on behalf of)\b"}
+
+
+def fallback(res, p, full):
+    """Fill an empty applicant/owner from our earlier extraction, but only if the name is in the documents' full text
+    with the role word within 150 characters of it. The quote shown is that passage."""
+    text = re.sub(r"\s+", " ", full or "")
+    for role in ("owner", "applicant"):
+        name = (p.get(role) or "").strip()
+        if role in res or not name or len(name) < 4:
+            continue
+        rx = r"\s*".join(re.escape(w) for w in name.split())
+        for m in re.finditer(rx, text, re.I):
+            win = text[max(0, m.start() - 150): m.end() + 150]
+            if re.search(LABEL[role], win, re.I):
+                nm = re.split(r"\s+c/o\s+", name, flags=re.I)[0].strip(" ,;")
+                res[role] = {"name": nm, "company": bool(BIZ.search(nm)) and not re.fullmatch(r"[A-Z][a-z]+ [A-Z]\.? ?[A-Z][a-z]+", nm),
+                             "evidence": win.strip()[:250], "from": "earlier extraction, checked against documents"}
+                break
+
+
 def pick_model(client):
     import anthropic
     for m in MODELS:
@@ -244,11 +266,12 @@ def sample():
     model = pick_model(client)
     tin = tout = 0
     for p in rows(conn, SAMPLE_SQL):
-        ctx, used, _ = context_for(conn, p)
+        ctx, used, _, full = context_for(conn, p)
         if not ctx:
             print("T", json.dumps({"project": p["name"], "town": p["municipality"], "error": "no township documents"})); continue
         out, u = ask(client, model, p, ctx)
         res, dropped = clean(out, ctx)
+        fallback(res, p, full)
         tin += u.input_tokens; tout += u.output_tokens
         print("T", json.dumps({"id": p["id"], "project": p["name"], "address": p["address"], "town": p["municipality"],
                                "county": p["county"], "category": p["category"], "stage": p["stage"], "docs": len(used),
@@ -271,7 +294,7 @@ def run(n):
               or x.checked_at < p.last_seen) order by p.last_seen desc limit %s""", n)
     tin = tout = done = 0
     for p in cands:
-        ctx, used, h = context_for(conn, p)
+        ctx, used, h, full = context_for(conn, p)
         old = conn.execute("select docs_hash from project_parties where pipeline_id = %s", (p["id"],)).fetchone()
         if old and old[0] == h:
             conn.execute("update project_parties set checked_at = now() where pipeline_id = %s", (p["id"],)); conn.commit(); continue
@@ -280,6 +303,7 @@ def run(n):
         else:
             out, u = ask(client, model, p, ctx)
             res, _ = clean(out, ctx)
+            fallback(res, p, full)
             tin += u.input_tokens; tout += u.output_tokens
         conn.execute("""insert into project_parties (pipeline_id, data, docs_hash, version, model, in_tok, out_tok, checked_at)
                         values (%s,%s,%s,%s,%s,%s,%s,now()) on conflict (pipeline_id) do update set data = excluded.data,
