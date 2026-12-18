@@ -36,6 +36,48 @@ SITES = [
         ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/agenda/", "Planning Commission", {"match": r"/uploads/20\d\d/"}),
         ("https://www.wilsonborough.org/boards-and-commissions/planning-commission/minutes/", "Planning Commission", {"match": r"/uploads/20\d\d/", "kind": "minutes"}),
         ("https://www.wilsonborough.org/boards-and-commissions/zoning-board/zoning-hearing-board/", "Zoning Hearing Board", {"match": r"/uploads/20\d\d/"})]),
+    # ---- Lehigh Valley gap towns (Dec 18, 2026): each page tested with find_docs before adding ----
+    ("lynn", "Lynn Township", "Lehigh", [
+        ("https://www.lynntwp.org/bos-agendas/", None),
+        ("https://www.lynntwp.org/calendar/meeting-minutes/", None, {"kind": "minutes"})]),
+    ("lower-milford", "Lower Milford Township", "Lehigh", [
+        ("https://www.lowermilford.org/bos-agenda-and-minutes", "Board of Supervisors"),
+        ("https://www.lowermilford.org/planning-commission", PC)]),
+    ("fountain-hill", "Fountain Hill Borough", "Lehigh", [
+        ("https://www.fountainhill.org/government/council-minutes/", "Borough Council", {"follow": r"/document/council-(meeting-)?(minutes|agenda)"}),
+        ("https://www.fountainhill.org/government/planning-zoning/", PC, {"follow": r"/document/planning-commi"}),
+        ("https://www.fountainhill.org/government/planning-zoning/", ZHB, {"follow": r"/document/zoning-(hearing|board)"})]),
+    ("bangor", "Bangor Borough", "Northampton", [
+        ("https://bangorborough.org/government/borough-council-agenda/", "Borough Council"),
+        ("https://bangorborough.org/government/council-minutes/", "Borough Council", {"kind": "minutes"}),
+        ("https://bangorborough.org/planning-commission-agendas/", PC),
+        ("https://bangorborough.org/zhb-agendas/", ZHB)]),
+    ("hellertown", "Hellertown Borough", "Northampton", [
+        ("https://hellertownborough.org/2026-planning-commission-agenda-and-minutes/", PC)]),
+    ("north-catasauqua", "North Catasauqua Borough", "Northampton", [
+        ("https://www.northcatasauqua.org/council-meeting-minutes", "Borough Council", {"kind": "minutes"})]),
+    ("pen-argyl", "Pen Argyl Borough", "Northampton", [
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", "Borough Council", {"follow": r"/document/council-(agenda|minutes|meeting)"}),
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", PC, {"follow": r"/document/planning"}),
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", ZHB, {"follow": r"/document/zoning"})]),
+    ("walnutport", "Walnutport Borough", "Northampton", [
+        ("https://walnutportpa.org/meeting-minutes/", "Borough Council", {"match": r"/wp-content/uploads/20\d\d/"})]),
+    ("west-easton", "West Easton Borough", "Northampton", [
+        ("https://westeaston.gov/agenda-2/", "Borough Council"),
+        ("https://westeaston.gov/meeting-minutes/", "Borough Council", {"kind": "minutes"})]),
+    ("williams", "Williams Township", "Northampton", [
+        ("https://www.williamstwp.org/board-of-supervisors/", "Board of Supervisors")]),
+    ("upper-mount-bethel", "Upper Mount Bethel Township", "Northampton", [
+        ("https://www.umbt.org/?page_id=15", "Board of Supervisors"),
+        ("https://www.umbt.org/?page_id=16", "Board of Supervisors", {"kind": "minutes"})]),
+    ("glendon", "Glendon Borough", "Northampton", [
+        ("https://glendonboro.com/agenda/", "Borough Council"),
+        ("https://glendonboro.com/minutes/", "Borough Council", {"kind": "minutes"})]),
+    ("portland", "Portland Borough", "Northampton", [
+        ("https://portlandboroughpa.com/borough-government/borough-council/monthly-meeting-agenda/", "Borough Council"),
+        ("https://portlandboroughpa.com/borough-government/borough-council/council-minutes/", "Borough Council", {"kind": "minutes"})]),
+    ("stockertown", "Stockertown Borough", "Northampton", [
+        ("https://stockertown.org/council-minutes", "Borough Council", {"kind": "minutes"})]),
     ("nazareth", "Nazareth Borough", "Northampton", [
         ("https://www.nazarethboroughpa.com/council-minutes", "Borough Council", {"match": r"/minutes/", "kind": "minutes"})]),
     # ---- Berks corridor towns (Dec 2026) ----
