@@ -236,5 +236,12 @@
 "found": 1340,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T13:18:48+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/: HTTPSConnectionPool(host='middlesextwp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='middlesextwp.com', port=443) at 0x7f0ab86a4e60>, 'Connection to middle"
 }
 ]

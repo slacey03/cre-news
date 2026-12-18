@@ -236,5 +236,12 @@
 "found": 30,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T13:11:21+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.plumstead.org/bos-minutes.html: HTTPSConnectionPool(host='www.plumstead.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.plumstead.org', port=443) at 0x7f0ab81ff7a0>, 'Connection to www.plumstead.org timed out. (connect"
 }
 ]

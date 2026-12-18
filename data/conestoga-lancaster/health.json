@@ -236,5 +236,12 @@
 "found": 332,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T12:54:22+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://conestogatwp.com/board-of-supervisors/: robots.txt disallows https://conestogatwp.com/board-of-supervisors/; https://conestogatwp.com/planning-commission/: robots.txt disallows https://conestogatwp.com/planning-commission/; https://conestogatwp.com/zoning-hearing-board/: robots.txt disallows"
 }
 ]

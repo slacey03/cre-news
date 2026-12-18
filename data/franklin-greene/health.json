@@ -236,5 +236,12 @@
 "found": 7,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T12:56:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://franklintownshipgreenecounty.com/agendas/: robots.txt disallows https://franklintownshipgreenecounty.com/agendas/"
 }
 ]

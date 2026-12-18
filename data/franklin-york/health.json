@@ -236,5 +236,12 @@
 "found": 122,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T12:56:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://franklintownship.org/meeting-minutes-agendas/: robots.txt disallows https://franklintownship.org/meeting-minutes-agendas/; https://franklintownship.org/planning-commission-meeting-minutesagendas/: robots.txt disallows https://franklintownship.org/planning-commission-meeting-minutesagendas/"
 }
 ]
