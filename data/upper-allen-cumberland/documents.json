@@ -239,6 +239,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/Agenda - 11-18-2026.pdf?t=202611131407110"
  },
+ "agenda20931206dd66": {
+  "board": "Planning Commission",
+  "chars": 116169,
+  "collected_at": "2026-12-18T13:42:45+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-10-08",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 10/08/26",
+  "url": "https://uatwp.org/Site Plan 2026-1008.pdf?t=202610300907040"
+ },
  "agenda214fa4773b63": {
   "board": "Township Meetings",
   "chars": 673,
@@ -328,6 +343,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/zoning_hearing_board.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/Documents/Agenda & Minutes/Zoning Hearing Board (ZHB)/2026/Agendas/May 14 2026 ZHB Agenda.pdf?t=202605080819090"
+ },
+ "agenda29c8cd8be4f7": {
+  "board": "Planning Commission",
+  "chars": 3543,
+  "collected_at": "2026-12-18T13:32:32+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-07-01",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 07/01/2026",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-0701.pdf?t=202607100851590"
  },
  "agenda2c65bdffdb81": {
   "board": "Board of Commissioners",
@@ -433,6 +463,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/02-18-26 BOC Agenda.pdf?t=202602181043550"
+ },
+ "agenda361a4bf4795c": {
+  "board": "Planning Commission",
+  "chars": 6255,
+  "collected_at": "2026-12-18T13:32:39+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-07-01",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 07/01/2026",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-0701 (Paulus).pdf?t=202607100858140"
  },
  "agenda3642f1f22855": {
   "board": "Township Meetings",
@@ -628,6 +673,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/sewer_advisory_board.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/2025-9-25 SAB Agenda.pdf?t=202509230727520"
+ },
+ "agenda46de448aad66": {
+  "board": "Planning Commission",
+  "chars": 243663,
+  "collected_at": "2026-12-18T13:32:58+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-08-03",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 17,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 08/03/26",
+  "url": "https://uatwp.org/Site Plan AC8 2026-0803.pdf?t=202608241449000"
  },
  "agenda485614ae9231": {
   "board": "Zoning Hearing Board",
@@ -944,6 +1004,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/Documents/Agenda & Minutes/Zoning Hearing Board (ZHB)/2025/Agendas/July 10 2025 ZHB Agenda.pdf?t=202506261433490"
  },
+ "agenda6af165640f5a": {
+  "board": "Planning Commission",
+  "chars": 2959,
+  "collected_at": "2026-12-18T13:32:46+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-07-13",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 07/13/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-0713.pdf?t=202607161158140"
+ },
  "agenda6cb161781805": {
   "board": "Zoning Hearing Board",
   "chars": 750,
@@ -1229,6 +1304,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/01-21-26 BOC Agenda.pdf?t=202601161020060"
  },
+ "agenda925c351aa50f": {
+  "board": "Planning Commission",
+  "chars": 44379,
+  "collected_at": "2026-12-18T13:37:52+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-09-01",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 19,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 09/01/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plans 2026-0901.pdf?t=202609111504080"
+ },
  "agenda93dcbcf652db": {
   "board": "Township Meetings",
   "chars": 624,
@@ -1258,6 +1348,21 @@
   "source_page": "https://www.uatwp.org/government/agendas_minutes/../agendas___minutes/public_improvements_stormwater_improvements_committee.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/07-14-26 PI SI Agenda.pdf?t=202607101143380"
+ },
+ "agenda97b06cfabba9": {
+  "board": "Planning Commission",
+  "chars": 237295,
+  "collected_at": "2026-12-18T13:44:29+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-11-16",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 32,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 11/16/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plans 2026-1116.pdf?t=202611240956170"
  },
  "agenda98d7daebb0ff": {
   "board": "Board of Commissioners",
@@ -1664,6 +1769,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/Departments/2026-12-17 SAB Agenda.docx?t=202612151322300"
  },
+ "agendaba5eff5d5f6c": {
+  "board": "Planning Commission",
+  "chars": 243380,
+  "collected_at": "2026-12-18T13:38:13+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-09-09",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 17,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 09/09/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plans AC8 2026-0909.pdf?t=202609111507420"
+ },
  "agendabbeb715ac416": {
   "board": "Board of Commissioners",
   "chars": 4374,
@@ -1678,6 +1798,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/01-22-25 BOC Agenda.pdf?t=202501220806050"
+ },
+ "agendabf3933d8f7b6": {
+  "board": "Planning Commission",
+  "chars": 2971,
+  "collected_at": "2026-12-18T13:44:44+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-11-25",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 11/25/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-1125.pdf?t=202612011006320"
  },
  "agendabfd3fb58cb4b": {
   "board": "Zoning Hearing Board",
@@ -1708,6 +1843,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/08-06-25 BOC Agenda.pdf?t=202508010937370"
+ },
+ "agendac6fb015ad757": {
+  "board": "Planning Commission",
+  "chars": 40153,
+  "collected_at": "2026-12-18T13:37:32+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-08-06",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 19,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 08/06/26",
+  "url": "https://uatwp.org/Site Plans 2026-0806.pdf?t=202608101132390"
  },
  "agendace835ad33fac": {
   "board": "Township Meetings",
@@ -1753,6 +1903,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Agenda",
   "url": "https://www.uatwp.org/01-08-25 BOC Agenda.pdf?t=202501220804370"
+ },
+ "agendad7f51ca011ad": {
+  "board": "Planning Commission",
+  "chars": 6405,
+  "collected_at": "2026-12-18T13:37:27+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-08-04",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 08/04/2026",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-0804 (Paulus).pdf?t=202608201121260"
  },
  "agendad9f75dd9759c": {
   "board": "Planning Commission",
@@ -1994,6 +2159,21 @@
   "title": "Agenda",
   "url": "https://www.uatwp.org/06-16-26 PI SI Agenda.pdf?t=202606141528450"
  },
+ "agendaffcd8ad8295f": {
+  "board": "Planning Commission",
+  "chars": 3733,
+  "collected_at": "2026-12-18T13:37:50+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-08-12",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://uatwp.org/departments/community_development/development_projects.php",
+  "title": "Site Plan 08/12/26",
+  "url": "https://uatwp.org/Departments/Community Development/Development Projects/Site Plan 2026-0812.pdf?t=202608210905460"
+ },
  "minutes00a8fa9affdb": {
   "board": "Board of Commissioners",
   "chars": 162751,
@@ -2038,6 +2218,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Minutes",
   "url": "https://www.uatwp.org/09-03-25 Public Hearing.pdf?t=202509181042110"
+ },
+ "minutes07f1875d334e": {
+  "board": "Board of Commissioners",
+  "chars": 9284,
+  "collected_at": "2026-12-18T13:44:23+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
+  "title": "Minutes",
+  "url": "https://www.uatwp.org/11-04-26 BOC Minutes.pdf?t=202612180831450"
  },
  "minutes0ac03182dddf": {
   "board": "Planning Commission",
@@ -2473,6 +2668,21 @@
   "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
   "title": "Minutes",
   "url": "https://www.uatwp.org/02-19-25 BOC Minutes.pdf?t=202508281245380"
+ },
+ "minutes572c6fb31542": {
+  "board": "Board of Commissioners",
+  "chars": 16806,
+  "collected_at": "2026-12-18T13:42:53+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-10-21",
+  "municipality": "Upper Allen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.uatwp.org/government/agendas___minutes/board_of_commissioners.php",
+  "title": "Minutes",
+  "url": "https://www.uatwp.org/10-21-26 BOC Minutes.pdf?t=202612180830380"
  },
  "minutes5829824d1389": {
   "board": "Zoning Hearing Board",
