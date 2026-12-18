@@ -577,6 +577,23 @@
   "text": "Agenda",
   "url": "https://lowernazareth.com/2026-11 PC Agenda - Final Update.pdf?t=202611121053410"
  },
+ "agenda_planning-commission_2026-12-21_4438e27d40": {
+  "board": "Planning Commission",
+  "chars": 1020,
+  "collected_at": "2026-12-18T12:53:17+00:00",
+  "context": "12/21/26 Planning Commission Agenda",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "4438e27d400e57ddb895d05964e8b24fea6f50ebd75b8de612108b5b936ac2e5",
+  "source_page": "https://lowernazareth.com/boards_commissions/pc_agendas___minutes.php",
+  "text": "Agenda",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Planning Commission/Agenda and Minutes/2026/2026-12 PC Agenda.pdf?t=202612171341180"
+ },
  "agenda_zoning-hearing-board_2026-01-27_415073e8bd": {
   "board": "Zoning Hearing Board",
   "chars": 1060,
