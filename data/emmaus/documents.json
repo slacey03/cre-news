@@ -524,6 +524,21 @@
   "title": "12/10/2026 Agenda",
   "url": "https://www.emmauspa.gov/AgendaCenter/ViewFile/Agenda/_12102026-176"
  },
+ "agenda_12212026-178": {
+  "board": "Borough Council Meetings",
+  "chars": 6693,
+  "collected_at": "2026-12-18T16:21:44+00:00",
+  "county": "Lehigh",
+  "doc_id": "agenda_12212026-178",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Emmaus Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "12/21/2026 Agenda",
+  "url": "https://www.emmauspa.gov/AgendaCenter/ViewFile/Agenda/_12212026-178"
+ },
  "minutes_01052026-141": {
   "board": "Borough Council Meetings",
   "chars": 7821,
