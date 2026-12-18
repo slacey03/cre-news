@@ -21,7 +21,7 @@ MODELS = ["claude-sonnet-5-5", "claude-sonnet-5"]
 PRICE_IN, PRICE_OUT = 2.0, 10.0      # USD per million tokens, standard (batch = half)
 VERSION = 1
 SKIP_CATS = ("residential minor", "zoning text or map amendment", "property maintenance", "historic review")
-WIN_BEFORE, WIN_AFTER, PER_DOC, TOTAL = 2500, 4000, 9000, 36000
+WIN_BEFORE, WIN_AFTER, PER_DOC, TOTAL = 1500, 2500, 5000, 20000
 
 SETUP = """
 create table if not exists project_parties (pipeline_id text primary key, data jsonb, related jsonb default '[]',
@@ -50,7 +50,10 @@ SYSTEM = ("You read excerpts of Pennsylvania municipal meeting documents (agenda
           "applicant_engineer = the engineer/surveyor/site designer who prepared the applicant's plans (not the township's). "
           "township_engineer = the municipality's own engineer or reviewing engineer firm (e.g. who wrote the review letter). "
           "attorney = the applicant's attorney or law firm. Never record street addresses, phone numbers or emails of anyone. "
-          "Each evidence must be copied character-for-character from the excerpts. Call record_parties exactly once.")
+          "An architect, planner, landscape architect or traffic consultant is NOT an engineer: leave those out. "
+          "owner only when the text labels them as owner/landowner/record owner/equitable owner or says they own the property. "
+          "Put every finding in the fields (notes are only for ambiguity). Each evidence is a SHORT quote (under 150 "
+          "characters) copied character-for-character from the excerpts, including the name. Call record_parties exactly once.")
 
 SUFFIX = [(r"\bl\s*\.?\s*l\s*\.?\s*c\b\.?", " llc "), (r"\bl\s*\.?\s*l\s*\.?\s*p\b\.?", " llp "), (r"\bl\s*\.\s*p\b\.?", " lp "),
           (r"\bincorporated\b", " inc "), (r"\binc\b\.?", " inc "), (r"\bcorporation\b", " corp "), (r"\bcorp\b\.?", " corp "),
@@ -176,6 +179,8 @@ def clean(out, ctx):
     res, dropped = {}, []
     for role in ("applicant", "owner"):
         r = out.get(role) or {}
+        if role == "owner" and r.get("name") and not re.search(r"own|landowner|titled|property of", r.get("evidence") or "", re.I):
+            dropped.append("owner (not labeled owner)"); continue
         if r.get("name") and verified(r.get("evidence"), c, r["name"]):
             nm = re.split(r"\s+c/o\s+|\s+\(c/o", r["name"].strip(), flags=re.I)[0].strip(" ,;")
             res[role] = {"name": nm, "company": bool(r.get("is_company")) and bool(BIZ.search(nm)),
@@ -190,6 +195,10 @@ def clean(out, ctx):
             dropped.append(role); continue
         if person and not verified(r.get("evidence"), c, person) and person.lower() not in c:
             person = ""
+        ev = (r.get("evidence") or "") + " " + firm
+        if role in ("applicant_engineer", "township_engineer") and not re.search(
+                r"engineer|engineering|surveyor|surveying|p\.\s?e\.|prepared by|plans? by", ev, re.I):
+            dropped.append(role + " (not called an engineer)"); continue
         d = r.get("date") if role == "township_engineer" and r.get("date") and re.match(r"\d{4}-\d{2}-\d{2}$", r["date"]) else None
         res[role] = {"firm": firm or None, "person": person or None, "date": d, "evidence": r.get("evidence")}
     return res, dropped
