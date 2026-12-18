@@ -1289,5 +1289,20 @@
   "pages": 4,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.forkstownship.org/AgendaCenter/ViewFile/Minutes/_11192026-368"
+ },
+ "minutes_12032026-369": {
+  "board": "Board of Supervisors",
+  "chars": 12580,
+  "collected_at": "2026-12-18T16:21:45+00:00",
+  "county": "Northampton",
+  "doc_id": "minutes_12032026-369",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "Forks Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.forkstownship.org/AgendaCenter/ViewFile/Minutes/_12032026-369"
  }
 }
