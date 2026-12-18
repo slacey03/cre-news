@@ -1484,6 +1484,21 @@
   "title": "February 4, 2025 \u2013 Agenda",
   "url": "https://www.yorkcity.org/wp-content/uploads/2025/01/2-4-25-Council-Agenda.pdf"
  },
+ "agendafcc487b5f4da": {
+  "board": "City Council",
+  "chars": 3764,
+  "collected_at": "2026-12-18T12:52:55+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of York",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.yorkcity.org/government/city-council/agendas/",
+  "title": "December 28, 2026 \u2013 Agenda",
+  "url": "https://www.yorkcity.org/wp-content/uploads/2026/12/12-28-26-Council-Agenda-1.pdf"
+ },
  "agendafd8ff7405861": {
   "board": "City Council",
   "chars": 7712,

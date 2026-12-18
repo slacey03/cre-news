@@ -899,6 +899,21 @@
   "title": "Agenda",
   "url": "https://www.southhanover.org/BOS AGENDA 01-28-25.pdf?t=202507111604150"
  },
+ "agenda9e1174e7cbdd": {
+  "board": "Board of Supervisors",
+  "chars": 709,
+  "collected_at": "2026-12-18T12:56:43+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+  "title": "Agenda",
+  "url": "https://www.southhanover.org/BOS AGENDA 12-22-26.docx?t=202612180546190"
+ },
  "agendaa6312596fa63": {
   "board": "Board of Supervisors",
   "chars": 1462,
