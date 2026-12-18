@@ -4761,6 +4761,13 @@
     {
      "kind": "minutes"
     }
+   ],
+   [
+    "https://uatwp.org/departments/community_development/development_projects.php",
+    "Planning Commission",
+    {
+     "match": "site plan|plan\\b|plans\\b|elevation|rendering|truck turn"
+    }
    ]
   ]
  },
