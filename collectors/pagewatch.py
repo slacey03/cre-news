@@ -229,7 +229,10 @@ SITES = [
          {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*Municipal.Planning.Code).*(plan|narrative|dwg|drawing|subdivision|site|set)"})]),
     ("new-hanover-montgomery", "New Hanover Township", "Montgomery", [
         ("https://newhanoverpa.gov/departments/planning/active_plans.php", PC,
-         {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"})]),
+         {"undated": True, "match": r"plan|review|waiver|question|remand|resolution|authorization to post"}),
+        # Approved Plans page posts each approved plan set (checked Dec 17, 2026)
+        ("https://newhanoverpa.gov/departments/planning/approved_plans.php", PC,
+         {"undated": True, "match": r"approved plan"})]),
     ("bethel-delaware", "Bethel Township", "Delaware", [
         ("https://www.betheltwp.com/currentpcprojects", PC, {"undated": True})]),
     # Middletown Township, Bucks (Dec 2026): Kentico site; agenda links are file pages that serve the PDF (no .pdf in the URL).

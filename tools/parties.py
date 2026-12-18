@@ -27,6 +27,9 @@ SETUP = """
 create table if not exists project_parties (pipeline_id text primary key, data jsonb, related jsonb default '[]',
   checked_at timestamptz default now(), docs_hash text, version int, model text, in_tok int, out_tok int);
 alter table project_parties enable row level security;
+create table if not exists parties_batches (id text primary key, model text, status text, items jsonb,
+  submitted_at timestamptz default now(), finished_at timestamptz, in_tok bigint, out_tok bigint, cost numeric);
+alter table parties_batches enable row level security;
 """
 
 ROLE = {"type": ["object", "null"], "properties": {
@@ -156,6 +159,13 @@ def context_for(conn, p):
     return "".join(parts), used, h, "\n".join(d[5] for d in docs)
 
 
+def request(model, p, ctx):
+    head = (f"Project: {p.get('name')}\nAddress: {p.get('address')}\nMunicipality: {p.get('municipality')} ({p.get('county')} County)\n"
+            f"Request: {p.get('request')}\n\n--- EXCERPTS ---\n")
+    return dict(model=model, max_tokens=1500, system=SYSTEM, tools=[TOOL], tool_choice={"type": "auto"},
+                messages=[{"role": "user", "content": head + ctx}])
+
+
 def ask(client, model, p, ctx):
     head = (f"Project: {p.get('name')}\nAddress: {p.get('address')}\nMunicipality: {p.get('municipality')} ({p.get('county')} County)\n"
             f"Request: {p.get('request')}\n\n--- EXCERPTS ---\n")
@@ -164,6 +174,17 @@ def ask(client, model, p, ctx):
                                  messages=[{"role": "user", "content": head + ctx}])
     out = next((b.input for b in msg.content if b.type == "tool_use"), {}) or {}
     return out, msg.usage
+
+
+STREET = re.compile(r"\b\d{1,6}\s+(?:[NSEW]\.?\s+)?[A-Za-z0-9.' ]{2,40}?\b(?:road|rd|street|st|avenue|ave|drive|dr|lane|ln|"
+                    r"pike|boulevard|blvd|court|ct|circle|way|place|pl|highway|hwy|terrace|trail|parkway|pkwy)\b\.?[^.;]{0,40}", re.I)
+
+
+def scrub(ev):
+    """Quotes are kept for checking only (never displayed); street addresses and contact details are removed."""
+    ev = STREET.sub("[address removed]", ev or "")
+    ev = re.sub(r"\S+@\S+|\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}", "[removed]", ev)
+    return ev[:250]
 
 
 def as_obj(x):
@@ -201,6 +222,8 @@ def clean(out, ctx):
             dropped.append(role + " (not called an engineer)"); continue
         d = r.get("date") if role == "township_engineer" and r.get("date") and re.match(r"\d{4}-\d{2}-\d{2}$", r["date"]) else None
         res[role] = {"firm": firm or None, "person": person or None, "date": d, "evidence": r.get("evidence")}
+    for v in res.values():
+        v["evidence"] = scrub(v.get("evidence"))
     return res, dropped
 
 
@@ -219,12 +242,14 @@ def fallback(res, p, full):
         rx = r"\s*".join(re.escape(w) for w in name.split())
         for m in re.finditer(rx, text, re.I):
             before, after = text[max(0, m.start() - 45): m.start()], text[m.end(): m.end() + 30]
+            if re.match(r"\s*[A-Z][a-z]|\s*,?\s*(llc|inc|lp|l\.)", after) and not re.match(r"\s*(LLC|Inc|LP)\b", name.split()[-1]):
+                continue   # the match is only the start of a longer name
             near = re.search(LABEL[role] + r"[^.;]{0,25}$", before, re.I) or \
                    re.match(r"\W{0,4}(the |as )?" + LABEL[role], after, re.I)
             if near:
                 nm = re.split(r"\s+c/o\s+", name, flags=re.I)[0].strip(" ,;")
                 res[role] = {"name": nm, "company": bool(BIZ.search(nm)) and not re.fullmatch(r"[A-Z][a-z]+ [A-Z]\.? ?[A-Z][a-z]+", nm),
-                             "evidence": (before + m.group(0) + after).strip()[:250], "from": "earlier extraction, checked against documents"}
+                             "evidence": scrub((before + m.group(0) + after).strip()), "from": "earlier extraction, checked against documents"}
                 break
 
 
@@ -323,6 +348,8 @@ def link(conn=None):
     conn = conn or connect()
     data = conn.execute("""select x.pipeline_id, x.data, p.name, p.municipality, p.stage, p.last_seen
                              from project_parties x join pipeline p on p.id = x.pipeline_id""").fetchall()
+    current = {pid: rel for pid, rel in conn.execute("select pipeline_id, related from project_parties").fetchall()}
+    changed = 0
     index = {}
     for pid, d, name, town, stage, seen in data:
         d = d or {}
@@ -352,9 +379,90 @@ def link(conn=None):
                              "by": label[(role, orole)], "company": shown}
         out = sorted(rel.values(), key=lambda r: r["seen"], reverse=True)
         out.sort(key=lambda r: r["by"] == "Same engineering firm")   # company links first, newest first
-        conn.execute("update project_parties set related = %s where pipeline_id = %s", (Jsonb(out[:40]), pid))
+        if (current.get(pid) or []) != out[:40]:
+            conn.execute("update project_parties set related = %s where pipeline_id = %s", (Jsonb(out[:40]), pid)); changed += 1
+            if changed % 500 == 0: conn.commit()
     conn.commit()
-    print(f"parties: links updated for {len(data)} projects")
+    print(f"parties: links checked for {len(data)} projects, {changed} changed")
+
+
+def save(conn, p, res, h, model, tin, tout):
+    from psycopg.types.json import Jsonb
+    conn.execute("""insert into project_parties (pipeline_id, data, docs_hash, version, model, in_tok, out_tok, checked_at)
+                    values (%s,%s,%s,%s,%s,%s,%s,now()) on conflict (pipeline_id) do update set data = excluded.data,
+                    docs_hash = excluded.docs_hash, version = excluded.version, model = excluded.model,
+                    in_tok = excluded.in_tok, out_tok = excluded.out_tok, checked_at = now()""",
+                 (p["id"], Jsonb(res), h, VERSION, model, tin, tout))
+
+
+def collect(conn, client):
+    """Save finished batches. Returns how many are still running."""
+    running = 0
+    for bid, model, items in conn.execute("select id, model, items from parties_batches where status = 'submitted'").fetchall():
+        info = client.messages.batches.retrieve(bid)
+        if info.processing_status != "ended":
+            running += 1; continue
+        tin = tout = n = 0
+        for res in client.messages.batches.results(bid):
+            pid = items.get(res.custom_id)
+            if not pid or res.result.type != "succeeded":
+                continue
+            msg = res.result.message
+            out = next((b.input for b in msg.content if b.type == "tool_use"), {}) or {}
+            ps = rows(conn, f"select {COLS} from pipeline where id = %s", pid)
+            if not ps: continue
+            p = ps[0]
+            ctx, _, h, full = context_for(conn, p)     # rebuilt to check every quote against the documents
+            r, _ = clean(out, ctx)
+            fallback(r, p, full)
+            save(conn, p, r, h, model, msg.usage.input_tokens, msg.usage.output_tokens)
+            tin += msg.usage.input_tokens; tout += msg.usage.output_tokens; n += 1
+            if n % 200 == 0: conn.commit()
+        cost = (tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT) / 2
+        conn.execute("update parties_batches set status = 'done', finished_at = now(), in_tok = %s, out_tok = %s, cost = %s where id = %s",
+                     (tin, tout, cost, bid))
+        conn.commit()
+        print(f"parties: batch {bid} saved {n} projects, ${cost:.2f}")
+    return running
+
+
+def run_batch(n):
+    """Collect finished batches, then submit up to N projects that are new, changed, or never checked (half price)."""
+    import anthropic, time
+    from psycopg.types.json import Jsonb
+    conn = connect()
+    conn.execute("set statement_timeout = '15min'")
+    conn.execute(SETUP); conn.commit()
+    client = anthropic.Anthropic()
+    collect(conn, client)
+    model = pick_model(client)
+    busy = {v for (v,) in conn.execute("select e.value from parties_batches b, jsonb_each_text(b.items) e where b.status = 'submitted'").fetchall()}
+    cands = rows(conn, f"""select {COLS} from pipeline p left join project_parties x on x.pipeline_id = p.id
+        where coalesce(p.category,'') not in {SKIP_CATS!r} and (x.pipeline_id is null or x.version < {VERSION}
+              or x.checked_at < p.last_seen) order by (x.pipeline_id is null) desc, p.last_seen desc limit %s""", n + len(busy))
+    items, reqs, same = {}, [], 0
+    for p in cands:
+        if p["id"] in busy or len(reqs) >= n: continue
+        ctx, used, h, full = context_for(conn, p)
+        old = conn.execute("select docs_hash from project_parties where pipeline_id = %s", (p["id"],)).fetchone()
+        if old and old[0] == h:     # no new documents: nothing to re-read
+            conn.execute("update project_parties set checked_at = now() where pipeline_id = %s", (p["id"],)); same += 1; continue
+        if not ctx:
+            r = {}; fallback(r, p, full); save(conn, p, r, h, model, 0, 0); continue
+        cid = f"p{len(reqs)}"
+        items[cid] = p["id"]; reqs.append({"custom_id": cid, "params": request(model, p, ctx)})
+    conn.commit()
+    if reqs:
+        batch = client.messages.batches.create(requests=reqs)
+        conn.execute("insert into parties_batches (id, model, status, items) values (%s,%s,'submitted',%s)", (batch.id, model, Jsonb(items)))
+        conn.commit()
+        print(f"parties: submitted batch {batch.id} with {len(reqs)} projects ({same} unchanged skipped)")
+    else:
+        print(f"parties: nothing new to submit ({same} unchanged)")
+    deadline = time.time() + int(os.environ.get("WAIT_MIN", "60")) * 60
+    while collect(conn, client) and time.time() < deadline:
+        time.sleep(90)
+    link(conn)
 
 
 if __name__ == "__main__":
@@ -362,3 +470,4 @@ if __name__ == "__main__":
     if mode == "sample": sample()
     elif mode == "run": run(int(sys.argv[2]) if len(sys.argv) > 2 else 200)
     elif mode == "link": link()
+    elif mode == "batch": run_batch(int(sys.argv[2]) if len(sys.argv) > 2 else 3000)
