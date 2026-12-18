@@ -243,5 +243,12 @@
 "found": null,
 "new": null,
 "error": "https://brightontwp.org/departments/board-of-supervisors/: HTTPSConnectionPool(host='brightontwp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='brightontwp.org', port=443) at 0x7f170277be30>, 'Connection to brightontwp.org timed out."
+},
+{
+"run_at": "2026-12-18T13:30:58+00:00",
+"status": "ok",
+"found": 156,
+"new": 0,
+"error": null
 }
 ]
