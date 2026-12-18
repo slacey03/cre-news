@@ -1168,5 +1168,35 @@
   "pages": 5,
   "title": "Planning Commission Minutes",
   "url": "https://www.township.north-huntingdon.pa.us/AgendaCenter/ViewFile/Minutes/_11022026-683"
+ },
+ "minutes_11122026-685": {
+  "board": "Board of Commissioners Special Meetings",
+  "chars": 23737,
+  "collected_at": "2026-12-18T16:22:05+00:00",
+  "county": "Westmoreland",
+  "doc_id": "minutes_11122026-685",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "North Huntingdon Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 8,
+  "title": "Board of Commissioners Special Meetings Minutes",
+  "url": "https://www.township.north-huntingdon.pa.us/AgendaCenter/ViewFile/Minutes/_11122026-685"
+ },
+ "minutes_11182026-686": {
+  "board": "Board of Commissioners Regular Meetings",
+  "chars": 11138,
+  "collected_at": "2026-12-18T16:21:46+00:00",
+  "county": "Westmoreland",
+  "doc_id": "minutes_11182026-686",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "North Huntingdon Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 8,
+  "title": "Board of Commissioners Regular Meetings Minutes",
+  "url": "https://www.township.north-huntingdon.pa.us/AgendaCenter/ViewFile/Minutes/_11182026-686"
  }
 }
