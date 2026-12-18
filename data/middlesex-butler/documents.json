@@ -898,5 +898,20 @@
   "pages": 3,
   "title": "12.16.2026 BOS Meeting Agenda",
   "url": "https://www.middlesextownship.org/AgendaCenter/ViewFile/Agenda/_12162026-516"
+ },
+ "agenda_12172026-518": {
+  "board": "Board of Supervisors",
+  "chars": 1364,
+  "collected_at": "2026-12-18T12:52:40+00:00",
+  "county": "Butler",
+  "doc_id": "agenda_12172026-518",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Middlesex Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "12.2.2026 BOS Signed Meeting Agenda",
+  "url": "https://www.middlesextownship.org/AgendaCenter/ViewFile/Agenda/_12172026-518"
  }
 }
