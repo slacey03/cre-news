@@ -1,46 +1,50 @@
-"""Probe (read-only): why Lehigh Valley towns aren't collecting. Homepage, robots.txt, website system, agenda links."""
-import re, requests
+"""Probe (read-only): find agenda pages for Lehigh Valley towns and test them with pagewatch.find_docs."""
+import os, re, sys, collections, requests
+from datetime import date, timedelta
 from urllib.parse import urljoin, urlparse
 from urllib import robotparser
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
+from pagewatch import find_docs
+from bs4 import BeautifulSoup
 UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-T = [("catasauqua","https://www.catasauqua.org"),("coopersburg","https://www.coopersburgborough.org"),("fountain-hill","https://www.fountainhill.org"),
-("heidelberg","https://www.heidelberglehigh.org"),("lower-milford","https://www.lowermilford.org"),("lowhill","https://www.lowhilltownship.org"),
-("lynn","https://www.lynntwp.org"),("salisbury","https://www.salisburylehighpa.gov"),("south-whitehall","https://www.southwhitehall.com"),
-("upper-macungie","https://www.uppermac.org"),("bangor","https://bangorborough.org"),("bath","https://www.bathborough.org"),
-("chapman","https://www.chapmanborough.com"),("east-bangor","https://www.eastbangorborough.org"),("freemansburg","https://boroughoffreemansburg.org"),
-("glendon","https://glendonboro.com"),("hellertown","https://www.hellertownborough.org"),("north-catasauqua","https://www.northcatasauqua.org"),
-("northampton-boro","https://www.northamptonboro.com"),("pen-argyl","https://www.penargylborough.com"),("portland","https://portlandboroughpa.com"),
-("roseto","https://www.rosetoborough.org"),("stockertown","https://stockertown.org"),("tatamy","https://www.tatamypa.com"),
-("walnutport","https://walnutportpa.org"),("west-easton","https://westeaston.gov"),("wind-gap","https://www.windgap-pa.gov"),
-("bethlehem-twp","https://www.bethlehemtownship.org"),("east-allen","https://www.eatwp.org"),("hanover-northampton","https://www.hanovertwp-nc.org"),
-("palmer","https://www.palmertwp.com"),("upper-mount-bethel","https://www.umbt.org"),("williams","https://www.williamstwp.org")]
-CMS = {"civicplus": r"civicplus|/AgendaCenter|/DocumentCenter", "revize": r"revize", "granicus": r"granicus", "civicclerk": r"civicclerk",
-       "ecode360": r"ecode360", "municode": r"municode|meetings\.municode", "icompass": r"icompass", "diligent": r"diligent|boardbook",
-       "boarddocs": r"boarddocs", "wordpress": r"wp-content", "squarespace": r"squarespace", "wix": r"wix\.com|wixstatic", "govoffice": r"govoffice",
-       "cloudflare-challenge": r"cf-challenge|Just a moment|challenge-platform", "edl": r"egovlink|e-gov link"}
+TOWNS = {"fountain-hill": "https://www.fountainhill.org", "heidelberg": "https://www.heidelberglehigh.org", "lower-milford": "https://www.lowermilford.org",
+ "lynn": "https://www.lynntwp.org", "salisbury": "https://www.salisburylehighpa.gov", "bangor": "https://bangorborough.org", "bath": "https://bathborough.org",
+ "east-bangor": "https://eastbangorborough.org", "glendon": "https://glendonboro.com", "hellertown": "https://hellertownborough.org",
+ "north-catasauqua": "https://www.northcatasauqua.org", "pen-argyl": "https://penargylborough.com", "portland": "https://portlandboroughpa.com",
+ "stockertown": "https://stockertown.org", "tatamy": "https://www.tatamypa.com", "walnutport": "https://walnutportpa.org", "west-easton": "https://westeaston.gov",
+ "wind-gap": "https://windgap-pa.gov", "williams": "https://www.williamstwp.org", "bethlehem-twp": "https://www.bethlehemtownship.org",
+ "northampton-boro": "https://northamptonborough.org", "roseto": "https://www.rosetoborough.org", "palmer": "https://www.palmertwp.com",
+ "upper-mount-bethel": "https://www.umbt.org", "chapman": "https://www.chapmanborough.com"}
+KEEP = re.compile(r"agenda|minute|meeting|planning|zoning|board|commission|council|supervisor|hearing|government|document", re.I)
+SKIPX = re.compile(r"\.(pdf|docx?|jpg|png|gif|svg|ico|css|js|xml)(\?|$)|mailto:|tel:|facebook|twitter|youtube|instagram|wp-json|xmlrpc|/feed|calendar/\d|/event/", re.I)
+since = (date.today() - timedelta(days=365)).isoformat()
 s = requests.Session(); s.headers["User-Agent"] = UA
-for key, url in T:
-    out = {"key": key}
+for key, home in TOWNS.items():
+    host = urlparse(home).netloc.replace("www.", "")
+    rp = robotparser.RobotFileParser()
     try:
-        rb = s.get(urljoin(url, "/robots.txt"), timeout=20)
-        rp = robotparser.RobotFileParser(); rp.parse(rb.text.splitlines() if rb.ok else [])
-        out["robots_ok"] = rp.can_fetch(UA, url + "/") if rb.ok else "no robots"
-        r = s.get(url, timeout=25)
-        out["status"] = r.status_code; out["final"] = urlparse(r.url).netloc
-        h = r.text
-        out["cms"] = [k for k, rx in CMS.items() if re.search(rx, h, re.I)]
-        links = re.findall(r'href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', h, re.I | re.S)
-        ag = [(urljoin(r.url, u), re.sub(r"<[^>]+>|\s+", " ", t).strip()[:40]) for u, t in links
-              if re.search(r"agenda|minute|meeting|planning|zoning|board", u + " " + t, re.I)]
-        out["agenda_links"] = len(ag)
-        out["sample"] = [a for a in dict(ag).items()][:4]
-        # follow the first agenda/meeting page and count PDFs
-        page = next((u for u, t in ag if re.search(r"agenda|minute|planning", u + t, re.I) and urlparse(u).netloc.endswith(urlparse(r.url).netloc.replace("www.", ""))), None)
-        if page:
-            p2 = s.get(page, timeout=25)
-            out["page"] = page; out["page_status"] = p2.status_code
-            out["pdfs_on_page"] = len(set(re.findall(r'href=["\']([^"\']+\.pdf[^"\']*)["\']', p2.text, re.I)))
-            out["page_cms"] = [k for k, rx in CMS.items() if re.search(rx, p2.text, re.I)]
-    except Exception as e:
-        out["error"] = type(e).__name__ + ": " + str(e)[:120]
-    print("T", out)
+        rb = s.get(urljoin(home, "/robots.txt"), timeout=15); rp.parse(rb.text.splitlines() if rb.ok else [])
+    except Exception: rp.parse([])
+    seen, queue, results = set(), [(home, 0)], []
+    while queue and len(seen) < 45:
+        url, depth = queue.pop(0)
+        if url in seen: continue
+        seen.add(url)
+        if not rp.can_fetch(UA, url): results.append((url, "robots-blocked", 0, {})); continue
+        try:
+            r = s.get(url, timeout=20)
+        except Exception as e:
+            continue
+        if r.status_code != 200 or "html" not in r.headers.get("content-type", ""): continue
+        docs = [d for d in find_docs(r.text, r.url, None) if d["meeting_date"] >= since]
+        if docs:
+            results.append((r.url, "ok", len(docs), collections.Counter(f"{d['board']}/{d['kind']}" for d in docs)))
+        if depth < 2:
+            for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
+                u = urljoin(r.url, a["href"]).split("#")[0]
+                if urlparse(u).netloc.replace("www.", "") != host or SKIPX.search(u) or u in seen: continue
+                if KEEP.search(u + " " + a.get_text(" ", strip=True)): queue.append((u, depth + 1))
+    results.sort(key=lambda x: -x[2])
+    print("T ==", key, f"pages checked {len(seen)}")
+    for u, st, n, c in results[:7]:
+        print("T   ", n, st, u, dict(c))
