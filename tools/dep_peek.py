@@ -1,50 +1,31 @@
-"""Probe (read-only): find agenda pages for Lehigh Valley towns and test them with pagewatch.find_docs."""
-import os, re, sys, collections, requests
-from datetime import date, timedelta
-from urllib.parse import urljoin, urlparse
+"""Probe (read-only): list document links on specific Lehigh Valley agenda pages."""
+import re, requests
+from urllib.parse import urljoin
 from urllib import robotparser
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
-from pagewatch import find_docs
 from bs4 import BeautifulSoup
 UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-TOWNS = {"fountain-hill": "https://www.fountainhill.org", "heidelberg": "https://www.heidelberglehigh.org", "lower-milford": "https://www.lowermilford.org",
- "lynn": "https://www.lynntwp.org", "salisbury": "https://www.salisburylehighpa.gov", "bangor": "https://bangorborough.org", "bath": "https://bathborough.org",
- "east-bangor": "https://eastbangorborough.org", "glendon": "https://glendonboro.com", "hellertown": "https://hellertownborough.org",
- "north-catasauqua": "https://www.northcatasauqua.org", "pen-argyl": "https://penargylborough.com", "portland": "https://portlandboroughpa.com",
- "stockertown": "https://stockertown.org", "tatamy": "https://www.tatamypa.com", "walnutport": "https://walnutportpa.org", "west-easton": "https://westeaston.gov",
- "wind-gap": "https://windgap-pa.gov", "williams": "https://www.williamstwp.org", "bethlehem-twp": "https://www.bethlehemtownship.org",
- "northampton-boro": "https://northamptonborough.org", "roseto": "https://www.rosetoborough.org", "palmer": "https://www.palmertwp.com",
- "upper-mount-bethel": "https://www.umbt.org", "chapman": "https://www.chapmanborough.com"}
-KEEP = re.compile(r"agenda|minute|meeting|planning|zoning|board|commission|council|supervisor|hearing|government|document", re.I)
-SKIPX = re.compile(r"\.(pdf|docx?|jpg|png|gif|svg|ico|css|js|xml)(\?|$)|mailto:|tel:|facebook|twitter|youtube|instagram|wp-json|xmlrpc|/feed|calendar/\d|/event/", re.I)
-since = (date.today() - timedelta(days=365)).isoformat()
+PAGES = ["https://www.fountainhill.org/government/council-minutes/", "https://www.fountainhill.org/government/planning-zoning/",
+ "https://www.heidelberglehigh.org/supervisors", "https://www.heidelberglehigh.org/planning", "https://www.heidelberglehigh.org/",
+ "https://www.salisburylehighpa.gov/page/board-of-commissioners", "https://www.salisburylehighpa.gov/page/planning-commission", "https://www.salisburylehighpa.gov/page/zoning-hearing-board",
+ "https://bathborough.org/government/meetings-agendas-minutes/", "https://penargylborough.com/forms-documents/agendas-minutes/",
+ "https://www.tatamypa.com/planzone.html", "https://walnutportpa.org/meeting-minutes/", "https://windgap-pa.gov/agenda-and-minutes/",
+ "https://windgap-pa.gov/planning-zoning/", "https://www.bethlehemtownship.org/boc-minutes", "https://www.bethlehemtownship.org/index?scrollto=agendas",
+ "https://eastbangorborough.org/", "https://www.palmertwp.com/bos.html", "https://northamptonborough.org/", "https://www.rosetoborough.org/"]
 s = requests.Session(); s.headers["User-Agent"] = UA
-for key, home in TOWNS.items():
-    host = urlparse(home).netloc.replace("www.", "")
-    rp = robotparser.RobotFileParser()
+for p in PAGES:
     try:
-        rb = s.get(urljoin(home, "/robots.txt"), timeout=15); rp.parse(rb.text.splitlines() if rb.ok else [])
-    except Exception: rp.parse([])
-    seen, queue, results = set(), [(home, 0)], []
-    while queue and len(seen) < 45:
-        url, depth = queue.pop(0)
-        if url in seen: continue
-        seen.add(url)
-        if not rp.can_fetch(UA, url): results.append((url, "robots-blocked", 0, {})); continue
-        try:
-            r = s.get(url, timeout=20)
-        except Exception as e:
-            continue
-        if r.status_code != 200 or "html" not in r.headers.get("content-type", ""): continue
-        docs = [d for d in find_docs(r.text, r.url, None) if d["meeting_date"] >= since]
-        if docs:
-            results.append((r.url, "ok", len(docs), collections.Counter(f"{d['board']}/{d['kind']}" for d in docs)))
-        if depth < 2:
-            for a in BeautifulSoup(r.text, "html.parser").find_all("a", href=True):
-                u = urljoin(r.url, a["href"]).split("#")[0]
-                if urlparse(u).netloc.replace("www.", "") != host or SKIPX.search(u) or u in seen: continue
-                if KEEP.search(u + " " + a.get_text(" ", strip=True)): queue.append((u, depth + 1))
-    results.sort(key=lambda x: -x[2])
-    print("T ==", key, f"pages checked {len(seen)}")
-    for u, st, n, c in results[:7]:
-        print("T   ", n, st, u, dict(c))
+        r = s.get(p, timeout=25)
+    except Exception as e:
+        print("T ==", p, "ERR", type(e).__name__); continue
+    soup = BeautifulSoup(r.text, "html.parser")
+    links = []
+    for a in soup.find_all("a", href=True):
+        u = urljoin(r.url, a["href"]); t = " ".join(a.get_text(" ", strip=True).split())[:60]
+        if re.search(r"\.pdf|\.docx?|uploads|download|/document|DocumentCenter|file|drive\.google|/media/", u, re.I):
+            links.append((t, u[-110:]))
+    print("T ==", p, r.status_code, "doc links:", len(links), "| page words:", " ".join(soup.get_text(" ").split())[:0])
+    for t, u in links[:9]:
+        print("T     ", repr(t), "→", u)
+    if not links:
+        print("T      (no doc links) iframes:", [f.get("src", "")[:90] for f in soup.find_all("iframe")][:3],
+              "| links w/ agenda|minutes:", [ (a.get_text(' ',strip=True)[:30], a['href'][:80]) for a in soup.find_all('a', href=True) if re.search('agenda|minute|meeting', a['href']+a.get_text(), re.I)][:6])
