@@ -218,11 +218,13 @@ def fallback(res, p, full):
             continue
         rx = r"\s*".join(re.escape(w) for w in name.split())
         for m in re.finditer(rx, text, re.I):
-            win = text[max(0, m.start() - 150): m.end() + 150]
-            if re.search(LABEL[role], win, re.I):
+            before, after = text[max(0, m.start() - 45): m.start()], text[m.end(): m.end() + 30]
+            near = re.search(LABEL[role] + r"[^.;]{0,25}$", before, re.I) or \
+                   re.match(r"\W{0,4}(the |as )?" + LABEL[role], after, re.I)
+            if near:
                 nm = re.split(r"\s+c/o\s+", name, flags=re.I)[0].strip(" ,;")
                 res[role] = {"name": nm, "company": bool(BIZ.search(nm)) and not re.fullmatch(r"[A-Z][a-z]+ [A-Z]\.? ?[A-Z][a-z]+", nm),
-                             "evidence": win.strip()[:250], "from": "earlier extraction, checked against documents"}
+                             "evidence": (before + m.group(0) + after).strip()[:250], "from": "earlier extraction, checked against documents"}
                 break
 
 
