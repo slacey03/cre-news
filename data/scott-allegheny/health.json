@@ -250,5 +250,12 @@
 "found": null,
 "new": null,
 "error": "https://scott-twp.com/government/agendas-and-minutes/?meeting_year=2025: HTTPSConnectionPool(host='scott-twp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='scott-twp.com', port=443) at 0x7fa3d8e47c50>, 'Connection to scott-twp.com ti"
+},
+{
+"run_at": "2026-12-19T00:02:25+00:00",
+"status": "ok",
+"found": 102,
+"new": 1,
+"error": null
 }
 ]

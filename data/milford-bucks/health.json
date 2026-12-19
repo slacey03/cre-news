@@ -257,5 +257,12 @@
 "found": null,
 "new": null,
 "error": "https://milfordtownship.org/board-of-supervisors-minutes/: 429 Client Error: Too Many Requests for url: https://milfordtownship.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2fboard-of-supervisors-minutes%2f; https://milfordtownship.org/planning-commission/: 429 Client Error: Too Many Requ"
+},
+{
+"run_at": "2026-12-18T23:55:26+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
 }
 ]

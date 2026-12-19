@@ -2084,6 +2084,21 @@
   "title": "April 21, 2025",
   "url": "http://conewagotwp.us/wp-content/uploads/2025/04/April-21-2025-BOS-Meeting.pdf"
  },
+ "minutes8d0c3ab4620c": {
+  "board": "Board of Supervisors",
+  "chars": 3024,
+  "collected_at": "2026-12-18T23:53:36+00:00",
+  "county": "Adams",
+  "kind": "minutes",
+  "meeting_date": "2026-12-21",
+  "municipality": "Conewago Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://conewagotwp.us/board-of-supervisors-meeting-agendas-and-minutes/",
+  "title": "December 21, 2026",
+  "url": "http://conewagotwp.us/wp-content/uploads/2026/12/December-21-2026-BOS-Meeting-2.pdf"
+ },
  "minutes8e700ab5e641": {
   "board": "Board of Supervisors",
   "chars": 5963,
@@ -2578,6 +2593,21 @@
   "source_page": "https://conewagotwp.us/board-of-supervisors-workshop-agendas-and-minutes/",
   "title": "February 17, 2025",
   "url": "http://conewagotwp.us/wp-content/uploads/2025/02/February-17-2025-BOS-Workshop.pdf"
+ },
+ "minutesc57f3ecc02bd": {
+  "board": "Board of Supervisors",
+  "chars": 278,
+  "collected_at": "2026-12-18T23:53:37+00:00",
+  "county": "Adams",
+  "kind": "minutes",
+  "meeting_date": "2026-12-21",
+  "municipality": "Conewago Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://conewagotwp.us/board-of-supervisors-workshop-agendas-and-minutes/",
+  "title": "December 21, 2026",
+  "url": "http://conewagotwp.us/wp-content/uploads/2026/12/December-21-2026-BOS-Workshop.pdf"
  },
  "minutesc6ea9fc5587e": {
   "board": "Township Meetings",
