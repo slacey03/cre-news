@@ -1,8 +1,20 @@
-"""Probe (read-only): Bethlehem plans count; two-county labels; Allentown documents."""
-import os, sys
-sys.path.insert(0, os.path.dirname(__file__))
-from db import connect
-c = connect()
-print("T beth projects w/ plans", c.execute("""select count(distinct pl.project_id) from plan_links pl join pipeline p on p.id::text=pl.project_id::text where p.county='Northampton/Lehigh'""").fetchone())
-print("T two-county labels", c.execute("select county, count(*) from pipeline where county like '%/%' group by 1 order by 2 desc").fetchall())
-print("T allentown docs", c.execute("""select board, kind, count(*), count(*) filter (where pages is null), min(left(url,100)) from documents where municipality_key ilike 'allentown%' and meeting_date >= current_date-365 group by 1,2 order by 3 desc limit 8""").fetchall())
+"""Probe (read-only): do Allentown's Legistar planning items carry plan attachments?"""
+import requests, re
+UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
+s = requests.Session(); s.headers["User-Agent"] = UA
+B = "https://webapi.legistar.com/v1/allentownpa"
+ev = s.get(f"{B}/events", params={"$filter": "EventDate ge datetime'2026-06-01'", "$orderby": "EventDate desc"}, timeout=30).json()
+pcs = [e for e in ev if re.search(r"planning|zoning", e["EventBodyName"], re.I)][:4]
+tot = 0
+for e in pcs:
+    items = s.get(f"{B}/events/{e['EventId']}/eventitems", params={"AgendaNote": 1, "MinutesNote": 1, "Attachments": 1}, timeout=30).json()
+    print("T EVENT", e["EventBodyName"], e["EventDate"][:10], "items", len(items), "| agenda file:", bool(e.get("EventAgendaFile")))
+    for it in items:
+        atts = it.get("EventItemMatterAttachments") or []
+        if it.get("EventItemMatterId") or atts:
+            names = [(a.get("MatterAttachmentName") or "")[:50] for a in atts]
+            tot += len(atts)
+            if atts: print("T    ", (it.get("EventItemTitle") or "")[:70].replace("\n"," "), "|", len(atts), names[:4])
+print("T total attachments", tot)
+print("T robots", s.get("https://webapi.legistar.com/robots.txt", timeout=20).text[:200].replace("\n"," | "))
+print("T robots2", s.get("https://allentownpa.legistar.com/robots.txt", timeout=20).text[:200].replace("\n"," | "))
