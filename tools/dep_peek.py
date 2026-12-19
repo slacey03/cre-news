@@ -1,29 +1,18 @@
-"""Probe (read-only): for each na studios town, which hidden document folders exist, and does a calendar list PC dates."""
-import os, re, sys, time, requests
-from urllib.parse import urljoin
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
-from nastudios import SITES
-UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
-s = requests.Session(); s.headers["User-Agent"] = UA
-FOLDERS = ["planning", "plan", "pc", "zoning", "zhb", "zoninghearing", "agendas", "agenda", "minutes"]
-for key, name, county, home in SITES:
-    base = home if home.endswith("/") else home + "/"
-    out = []
-    for f in FOLDERS:
-        try:
-            r = s.get(base + f + "/", timeout=15, allow_redirects=False)
-            out.append(f"{f}:{r.status_code}")
-        except Exception as e:
-            out.append(f"{f}:ERR")
-        time.sleep(0.3)
-    cal = ""
-    try:
-        h = s.get(base, timeout=15).text
-        links = re.findall(r'href="([^"]*(?:calendar|meeting|schedule)[^"]*)"', h, re.I)[:3]
-        for l in links:
-            t = s.get(urljoin(base, l), timeout=15).text
-            pc = len(re.findall(r"planning", t, re.I)); dates = len(re.findall(r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{1,2}", t))
-            cal += f" {l}(planning x{pc}, dates x{dates})"
-    except Exception:
-        pass
-    print("T", key, "|", " ".join(out), "|", cal[:200])
+"""Probe (read-only): towns collecting governing-body documents but no planning/zoning documents (24 months)."""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from db import connect
+c = connect()
+rows = c.execute("""
+  select m.county, m.name, m.key,
+         count(*) filter (where d.board !~* 'planning|zoning|zhb') gov,
+         count(*) filter (where d.board ~* 'planning') pc,
+         count(*) filter (where d.board ~* 'zoning|zhb') zhb
+    from municipalities m join documents d on d.municipality_key = m.key
+   where d.meeting_date >= current_date - 730 and m.key not like '%-county' and m.key not in ('lvpc','bcpc')
+   group by 1,2,3 having count(*) filter (where d.board ~* 'planning') = 0 and count(*) filter (where d.board !~* 'planning|zoning|zhb') >= 6
+   order by 1,2""").fetchall()
+print("T total", len(rows))
+from collections import Counter
+print("T by county", Counter(r[0] for r in rows).most_common(40))
+for r in rows: print("T", "|".join(str(x) for x in r))
