@@ -1,35 +1,20 @@
-"""Probe (read-only): na studios sites - which dated PDF archives (folders) exist beyond /minutes/."""
-import os, re, sys, collections, requests
-from urllib.parse import urljoin, urlparse
-from urllib import robotparser
+"""Probe (read-only): where does Maxatawny link its planning-commission files?"""
+import re, requests
+from urllib.parse import urljoin
 from bs4 import BeautifulSoup
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
-from nastudios import SITES
 UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
 s = requests.Session(); s.headers["User-Agent"] = UA
-DATED = re.compile(r"/(\d{1,2}[a-z]{3}\d{2}|[a-z]{3}\d{1,2}\d{2}|\d{6,8})[a-z_-]*\.pdf$", re.I)
-for key, name, county, home in SITES:
-    host = urlparse(home).netloc
+H = "https://www.maxatawny.org/"
+print("T robots", s.get(H + "robots.txt", timeout=20).text[:300].replace("\n", " | "))
+home = s.get(H, timeout=20)
+links = [(a.get_text(" ", strip=True)[:40], urljoin(H, a["href"])) for a in BeautifulSoup(home.text, "html.parser").find_all("a", href=True)]
+print("T home links", len(links)); print("T", [l for l in links if not l[1].lower().endswith('.pdf')][:60])
+print("T home pdfs", [l for l in links if l[1].lower().endswith('.pdf')][:20])
+for p in ["planning.html", "pc-minutes.html", "planning-commission.html", "planning_minutes.html", "pc_minutes.html", "planning/", "zoning.html", "zhb.html", "agendas.html", "meetings.html"]:
     try:
-        r = s.get(home, timeout=20)
+        r = s.get(H + p, timeout=15)
+        pdfs = re.findall(r'href="([^"]+\.pdf)"', r.text, re.I)
+        print("T try", p, r.status_code, len(pdfs), pdfs[:6])
     except Exception as e:
-        print("T", key, "ERR", type(e).__name__); continue
-    soup = BeautifulSoup(r.text, "html.parser")
-    pages = {r.url}
-    for a in soup.find_all("a", href=True):
-        u = urljoin(r.url, a["href"]).split("#")[0]
-        if urlparse(u).netloc == host and not u.lower().endswith(".pdf") and re.search(r"plan|zon|minute|agenda|meeting|board|commission|archive", u + a.get_text(), re.I):
-            pages.add(u)
-    dirs = collections.Counter(); samples = {}; pagesof = collections.defaultdict(set)
-    for p in list(pages)[:15]:
-        try:
-            h = r.text if p == r.url else s.get(p, timeout=20).text
-        except Exception:
-            continue
-        for a in BeautifulSoup(h, "html.parser").find_all("a", href=True):
-            u = urljoin(p, a["href"])
-            if u.lower().endswith(".pdf") and urlparse(u).netloc == host:
-                d = urlparse(u).path.rsplit("/", 1)[0] or "/"
-                if DATED.search(u):
-                    dirs[d] += 1; samples.setdefault(d, u.rsplit("/", 1)[1]); pagesof[d].add(urlparse(p).path)
-    print("T", key, "|", {d: (n, samples[d], sorted(pagesof[d])[:2]) for d, n in dirs.most_common(6)})
+        print("T try", p, "ERR", type(e).__name__)
+r = s.get(H + "planning/20feb25.pdf", timeout=20); print("T file", r.status_code, r.headers.get("content-type"), len(r.content))
