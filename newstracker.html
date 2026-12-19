@@ -1169,7 +1169,7 @@ async function loadData() {
     const { data: { session } } = await SB.auth.getSession();
     let ok = false;
     if (session) {
-      await SB.rpc('start_trial');                       // first sign-in starts the 3-day trial
+      await SB.rpc('start_trial');                       // first sign-in starts the 7-day trial
       ok = !!(await SB.rpc('has_news')).data;
       const nl = document.getElementById('nav-login');
       if (nl) { nl.textContent = 'Log out'; nl.href = '#'; nl.onclick = e => { e.preventDefault(); SB.auth.signOut().then(() => location.reload()); }; }
@@ -1206,7 +1206,7 @@ function showTeaser(signedIn) {
     document.getElementById('articles').innerHTML = items + `<div class="empty" style="text-align:center;padding:34px 20px">
       <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin:0 0 8px">Every development story in Pennsylvania, in one place</h3>
       <p style="margin:0 0 18px">NewsTracker follows more than 180 news sources across all 67 counties, with a map, county filters and links to tracked projects.
-      ${signedIn ? 'Your plan doesn\'t include NewsTracker yet.' : 'Try it free for 3 days, no card needed.'}</p>
+      ${signedIn ? 'Your plan doesn\'t include NewsTracker yet.' : 'Try it free for 7 days, no card needed.'}</p>
       <a class="nav-signup" style="display:inline-block;padding:12px 18px;border-radius:3px;background:#2d5a3d;color:#fff;text-decoration:none;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase"
          href="${signedIn ? '/pricing' : '/signup'}">${signedIn ? 'See plans' : 'Start free trial'}</a>
       ${signedIn ? '' : '<p style="margin:14px 0 0;font-size:13px">Already a member? <a href="/login?next=/newstracker">Log in</a></p>'}</div>`;

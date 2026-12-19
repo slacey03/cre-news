@@ -520,7 +520,7 @@
 
   <div class="colophon">
     <span>Updated daily from public municipal records</span>
-    <span><a href="/signup">Start a free 3-day trial →</a></span>
+    <span><a href="/signup">Start a free 7-day trial →</a></span>
     <span>Powered by ZoningTrack · Dashboard v0.2</span>
   </div>
 </div>
@@ -706,7 +706,7 @@ function initPickers() {
 async function loadData(session) {
   member = false; paid = false; trial = null;
   if (session) {
-    // first sign-in starts the 3-day trial; later it reports trial / member / ended
+    // first sign-in starts the 7-day trial; later it reports trial / member / ended
     const { data: t } = await sb.rpc('start_trial');
     trial = t || null;
     // One private file holds the whole list (refreshed after every data update): one download, almost no database work.
@@ -927,7 +927,7 @@ function renderFeed() {
       <div class="tags">${isNew(r) ? '<span class="tag newwk">New this week</span>' : ''}${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span>${r.mentions > 1 ? `<span class="tag">${r.mentions} meetings</span>` : ''}${member && (r.news || []).length ? `<span class="tag stage">In the news</span>` : ''}${PLAN_IDS.has(String(r.id)) ? '<span class="tag plans">Plans</span>' : ''}</div>
     </div>`).join('')
     + (list.length > 400 ? `<div class="more">Showing 400 of ${list.length}. Narrow with search or filters.</div>` : '')
-    + (!member ? `<div class="lock"><h3>Thousands more projects</h3><p>Try everything free for 3 days: every project in Pennsylvania, the map and email alerts. No card needed.</p><a class="btn primary" href="/signup">Start free trial</a></div>` : '');
+    + (!member ? `<div class="lock"><h3>Thousands more projects</h3><p>Try everything free for 7 days: every project in Pennsylvania, the map and email alerts. No card needed.</p><a class="btn primary" href="/signup">Start free trial</a></div>` : '');
 }
 
 // ---- Watchlist: star a project, keep a private note (watch.js) ----

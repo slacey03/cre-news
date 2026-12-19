@@ -268,11 +268,11 @@
     <button class="btn primary" type="submit" id="save">Save password and log in</button>
     <div class="msg" id="msg2"></div>
   </form>
-  <p class="note">New to ZoningTrack? <a href="/signup">Start a free 3-day trial</a>. No card needed.</p>
+  <p class="note">New to ZoningTrack? <a href="/signup">Start a free 7-day trial</a>. No card needed.</p>
 
   <div class="colophon">
     <span>© 2026 ZoningTrack · Pennsylvania</span>
-    <span><a href="/signup">Start a free 3-day trial →</a></span>
+    <span><a href="/signup">Start a free 7-day trial →</a></span>
     <span><a href="/about" class="mail" data-u="hello" data-d="zoningtrack.com" data-show>Email us</a></span>
   </div>
 </div>
@@ -283,7 +283,7 @@ const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb
 const $ = id => document.getElementById(id);
 const msg = $('msg'), go = $('go');
 const say = (el, text, ok, html) => { el.className = 'msg' + (ok ? ' ok' : ''); el[html ? 'innerHTML' : 'textContent'] = text; };
-const WAIT = 'No ZoningTrack account for that email yet. <a href="/signup">Start a free 3-day trial</a>. No card needed.';
+const WAIT = 'No ZoningTrack account for that email yet. <a href="/signup">Start a free 7-day trial</a>. No card needed.';
 const recovering = /type=recovery/.test(location.hash + location.search);
 
 function showSetPassword() {
@@ -301,7 +301,7 @@ sb.auth.getSession().then(({ data }) => {
 // Before launch only emails on the members list can log in or get emails from this page.
 // After logging in, go back to the page that sent you here (only pages on this site).
 const NEXT = (() => { const n = new URLSearchParams(location.search).get('next') || ''; return /^\/dashboard(\?|$)/.test(n) ? n : '/dashboard'; })();
-// Anyone can log in: the first sign-in starts a 3-day free trial; paying members see everything.
+// Anyone can log in: the first sign-in starts a 7-day free trial; paying members see everything.
 async function allowed(email) { return !!email; }
 const emailVal = () => $('email').value.trim().toLowerCase();
 

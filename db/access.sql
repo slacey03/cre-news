@@ -38,7 +38,7 @@ revoke all on function public.is_member() from public;
 grant execute on function public.is_member() to anon, authenticated;
 
 -- Plans (Dec 2026): 'news' = NewsTracker, 'zoning' = ZoningTrack dashboard, 'bundle' = both.
--- Founder, complimentary members and 3-day trials get the bundle.
+-- Founder, complimentary members and 7-day trials get the bundle.
 alter table members add column if not exists plan text not null default 'bundle';
 alter table members drop constraint if exists members_plan_check;
 alter table members add constraint members_plan_check check (plan in ('news', 'zoning', 'bundle'));
@@ -164,7 +164,7 @@ create table if not exists alert_sent (
   primary key (search_id, pipeline_id));
 alter table alert_sent enable row level security;
 
--- Free trial: anyone can sign up and gets full access for 3 days, once per email.
+-- Free trial: anyone can sign up and gets full access for 7 days, once per email.
 -- (Replaces the earlier one-county free account.)
 drop view if exists public.pipeline_free;
 drop view if exists public.county_counts;
@@ -191,8 +191,8 @@ begin
     return json_build_object('status', 'ended', 'ends', m.expires_at);
   end if;
   insert into trials (email_hash) values (h);
-  insert into members (email_hash, note, expires_at) values (h, 'trial', now() + interval '3 days');
-  return json_build_object('status', 'trial', 'ends', now() + interval '3 days', 'new', true);
+  insert into members (email_hash, note, expires_at) values (h, 'trial', now() + interval '7 days');
+  return json_build_object('status', 'trial', 'ends', now() + interval '7 days', 'new', true);
 end $$;
 revoke all on function public.start_trial() from public;
 grant execute on function public.start_trial() to authenticated;
