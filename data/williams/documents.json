@@ -1,0 +1,62 @@
+{
+ "minutes280563f274ca": {
+  "board": "Board of Supervisors",
+  "chars": 13476,
+  "collected_at": "2026-12-18T23:52:27+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-08-12",
+  "municipality": "Williams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.williamstwp.org/board-of-supervisors/",
+  "title": "August 12, 2026 BOS Meeting Minutes",
+  "url": "https://www.williamstwp.org/wp-content/uploads/2026/09/BOS-August-12-2026.pdf"
+ },
+ "minutes2d70b077fa18": {
+  "board": "Board of Supervisors",
+  "chars": 6125,
+  "collected_at": "2026-12-18T23:52:17+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-07-08",
+  "municipality": "Williams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://www.williamstwp.org/board-of-supervisors/",
+  "title": "July 8, 2026 BOS Meeting Minutes",
+  "url": "https://www.williamstwp.org/wp-content/uploads/2026/08/July-8-2026-BOS-Meeting-Minutes.pdf"
+ },
+ "minutesef380ab43bff": {
+  "board": "Board of Supervisors",
+  "chars": 10714,
+  "collected_at": "2026-12-18T23:52:43+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-10-14",
+  "municipality": "Williams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.williamstwp.org/board-of-supervisors/",
+  "title": "October 14, 2026 BOS Meeting Minutes",
+  "url": "https://www.williamstwp.org/wp-content/uploads/2026/11/BOS-October-2026-minutes.pdf"
+ },
+ "minutesfc7ac8551100": {
+  "board": "Board of Supervisors",
+  "chars": 9367,
+  "collected_at": "2026-12-18T23:52:36+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-09-09",
+  "municipality": "Williams Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.williamstwp.org/board-of-supervisors/",
+  "title": "September 9, 2026 BOS Meeting Minutes",
+  "url": "https://www.williamstwp.org/wp-content/uploads/2026/10/BOS-September-2026-Minutes.pdf"
+ }
+}

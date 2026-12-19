@@ -1,4 +1,19 @@
 {
+ "agenda033fb05a1456": {
+  "board": "County Planning Commission",
+  "chars": 2049,
+  "collected_at": "2026-12-18T23:52:43+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Crawford County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://crawfordcountypa.net/government/planning/planning-commission/",
+  "title": "Agenda",
+  "url": "https://crawfordcountypa.net/wp-content/uploads/2026/12/2026-12_21_Regular-Meeting-Agenda.pdf"
+ },
  "agenda10cf640cca34": {
   "board": "County Planning Commission",
   "chars": 2067,
