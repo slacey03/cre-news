@@ -44,6 +44,7 @@ jobs:
           - { collector: bcpc, shard: "" }
     env:
       LOOKBACK_DAYS: ${{ inputs.lookback_days || '190' }}
+      ARCHIVE_DAYS: ${{ inputs.lookback_days || '75' }}   # template towns' hidden dated folders: 75 days daily, the backfill window on a backfill
       LVPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
       BCPC_SINCE: ${{ inputs.lookback_days != '' && '2024-12-01' || '2025-01-01' }}
       SHARD: ${{ matrix.shard }}

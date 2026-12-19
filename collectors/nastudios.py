@@ -6,7 +6,13 @@ What these sites publish:
   - the home page holds each board's CURRENT agenda (Supervisors/Council, Planning Commission,
     Zoning Hearing Board, ...) as a PDF with a reused file name (e.g. planagenda.pdf) or a
     public Google Drive file -- overwritten when the next agenda goes up;
-  - a minutes page lists the governing body's dated minutes (minutes/05jan26.pdf).
+  - a minutes page lists the governing body's dated minutes (minutes/05jan26.pdf);
+  - many ALSO keep dated Planning Commission / zoning board files in folders that no page links to
+    (e.g. maxatawny.org/planning/20feb25.pdf; the folder itself answers 403, no listing).
+
+Hidden archives: for each such folder that exists, the collector checks whether a file named for each
+weekday's date exists (one small request per date, the site's own naming style), over ARCHIVE_DAYS
+(default 75; 730 for a backfill). Found files are then collected like any other dated document.
 
 Because current agendas are overwritten, documents are tracked by CONTENT (sha256), not URL:
 each run re-checks the current agendas and stores any version not seen before. Dated files are
@@ -24,6 +30,11 @@ sys.path.insert(0, os.path.dirname(__file__))
 from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health  # shared helpers
 
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
+ARCHIVE_DAYS = int(os.environ.get("ARCHIVE_DAYS", "75"))
+# hidden dated-file folders seen on these sites -> board (None = read the board from the document)
+HIDDEN = [("planning", "Planning Commission"), ("plan", "Planning Commission"), ("pc", "Planning Commission"),
+          ("zoning", "Zoning Hearing Board"), ("zhb", "Zoning Hearing Board"), ("agendas", None)]
+MON3 = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
 SITES = [
@@ -145,6 +156,48 @@ def fetch_doc(sess, drive_sessions, d):
     return r.content
 
 
+def hidden_archive(sess, base, key, index, known_urls):
+    """Dated files in folders no page links to: try each weekday's file name; return docs found."""
+    import requests as rq
+    padded = any(re.search(r"/0\d[a-z]{3}\d{2}\.pdf$", v.get("url", ""), re.I) for v in index.values())
+    s = rq.Session(); s.headers["User-Agent"] = sess.s.headers["User-Agent"]
+    delay = max(sess.rp.crawl_delay(sess.s.headers["User-Agent"]) or 0, 1.5)
+    found, today = [], date.today()
+    for folder, board in HIDDEN:
+        url0 = urljoin(base, folder + "/")
+        if not sess.rp.can_fetch(sess.s.headers["User-Agent"], url0):
+            continue
+        try:
+            st = s.get(url0, timeout=30, allow_redirects=False).status_code
+        except Exception:
+            continue
+        time.sleep(delay)
+        if st not in (200, 403):        # 403 = folder exists but no listing; 404/30x = no such folder
+            continue
+        hits = 0
+        for back in range(ARCHIVE_DAYS + 1):
+            d = today - timedelta(days=back)
+            if d.weekday() >= 5:
+                continue
+            name = (f"{d.day:02d}" if padded else str(d.day)) + MON3[d.month - 1] + d.strftime("%y") + ".pdf"
+            u = urljoin(url0, name)
+            if u in known_urls:
+                continue
+            try:
+                r = s.head(u, timeout=30, allow_redirects=True)
+            except Exception:
+                continue
+            finally:
+                time.sleep(delay)
+            if r.status_code == 200 and "pdf" in r.headers.get("content-type", "pdf").lower():
+                hits += 1
+                found.append({"url": u, "drive_id": None, "text": f"{folder}/{name}", "board": board or "Governing Body",
+                              "board_from_text": board is None, "kind": "unknown", "meeting_date": d.isoformat(),
+                              "rolling": False, "source_page": url0, "on_home_page": False, "hidden_archive": True})
+        print(f"  [{key}] hidden folder /{folder}/: {hits} dated files found (last {ARCHIVE_DAYS} days)")
+    return found
+
+
 def collect(site):
     key, name, county, base = site
     out_dir = os.path.join(DATA_DIR, key); text_dir = os.path.join(out_dir, "text")
@@ -172,7 +225,12 @@ def collect(site):
         except Exception as e:
             print(f"  [{key}] page skipped {p}: {e}")
 
-    cutoff = (date.today() - timedelta(days=LOOKBACK_DAYS)).isoformat()
+    try:
+        docs += hidden_archive(sess, home.url, key, index, seen_url | {d["url"] for d in docs})
+    except Exception as e:
+        print(f"  [{key}] hidden archive check skipped: {e}")
+
+    cutoff = (date.today() - timedelta(days=max(LOOKBACK_DAYS, ARCHIVE_DAYS))).isoformat()
     unique = {}
     for d in docs:
         unique.setdefault(d["drive_id"] or d["url"], d)
@@ -206,6 +264,11 @@ def collect(site):
         needs_ocr = len(text.strip()) < 50 * pages_n
         if needs_ocr:
             text = ocr_text(content)
+        if d.get("hidden_archive"):
+            head = text[:1500].lower()
+            d["kind"] = "minutes" if re.search(r"\bminutes\b", head) and not re.search(r"\bagenda\b", head[:300]) else "agenda"
+            if d.get("board_from_text"):
+                d["board"] = board_of(text[:600]) or "Governing Body"
         meeting = d["meeting_date"] or (parse_date(text[:3000]) or None)
         meeting = meeting.isoformat() if isinstance(meeting, date) else meeting
         board_slug = re.sub(r"[^a-z]+", "-", d["board"].lower()).strip("-")
