@@ -239,6 +239,21 @@
   "title": "Tax Payers Special Meeting Agenda 102126",
   "url": "https://www.plainstownship.org/wp-content/uploads/2026/10/Tax-Payers-Special-Meeting-Agenda-102126.pdf"
  },
+ "agenda43dae8bb748d": {
+  "board": "Township Meetings",
+  "chars": 697,
+  "collected_at": "2026-12-19T21:21:02+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Plains Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+  "title": "Agenda (Special Mtg) 121726",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Agenda-Special-Mtg-121726.pdf"
+ },
  "agenda44188fe7ec4f": {
   "board": "Township Meetings",
   "chars": 618,
@@ -433,6 +448,36 @@
   "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
   "title": "Work Session Agenda November 5, 2026",
   "url": "https://www.plainstownship.org/wp-content/uploads/2026/11/Work-Session-Agenda-November-5-2026.pdf"
+ },
+ "agendaadde85b977c5": {
+  "board": "Township Meetings",
+  "chars": 768,
+  "collected_at": "2026-12-19T21:21:37+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Plains Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+  "title": "Agenda (Zoning Amend) 121726",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Agenda-Zoning-Amend-121726.pdf"
+ },
+ "agendab0ded596dbb8": {
+  "board": "Township Meetings",
+  "chars": 916,
+  "collected_at": "2026-12-19T21:21:43+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Plains Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+  "title": "Agenda (SALDO Amend) 121726",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Agenda-SALDO-Amend-121726.pdf"
  },
  "agendab101b22c6a44": {
   "board": "Township Meetings",
