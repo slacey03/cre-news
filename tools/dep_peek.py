@@ -1,21 +1,27 @@
-"""Probe: list document links on Chester, Delaware and York county planning pages (read only)."""
-import re, sys
-sys.path.insert(0, "collectors")
-from civicplus import PoliteSession
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-PAGES = ["https://www.chescoplanning.org/PlanReview/Reports.cfm",
-         "https://delcopa.gov/planning/dev/agendas",
-         "https://www.ycpc.org/", "https://www.ycpc.org/sitemap.xml", "https://www.ycpc.org/DocumentCenter"]
-for page in PAGES:
+"""Probe (read-only): daily check."""
+import os, sys, re, requests
+sys.path.insert(0, os.path.dirname(__file__))
+from db import connect
+c = connect()
+one = lambda s: c.execute(s).fetchone()
+print("T plans", one("select count(*), count(distinct project_id) from plan_links"))
+print("T plan_docs", one("select count(*), count(*) filter (where sheets>0) from plan_docs"))
+for r in c.execute("""select pl.project_id, p.name, p.municipality, pl.document_id, pl.page, pl.label, pl.how, ps.created_at::date,
+       left(regexp_replace(coalesce(ps.text,''),'\\s+',' ','g'),200)
+  from plan_links pl join plan_sheets ps using (document_id, page) join pipeline p on p.id::text = pl.project_id
+ where ps.created_at >= now() - interval '2 days' order by ps.created_at desc limit 40""").fetchall():
+    print("NEW", r)
+UA = "ZoningTrack (zoningtrack.com)"
+pages = ["https://www.fountainhill.org/government/council-minutes/", "https://www.fountainhill.org/government/planning-zoning/",
+ "https://penargylborough.com/forms-documents/agendas-minutes/", "https://www.cityofarnoldpa.org/agenda-and-meeting-minutes",
+ "https://bennertownship.org/planning-zoning/planning-commission/", "https://www.dicksoncityborough.org/en-US",
+ "https://northheidelbergtwp.org/board-of-supervisors-meetings/", "https://northheidelbergtwp.org/planning-commission/"]
+for u in pages:
     try:
-        host = "/".join(page.split("/")[:3]); s = PoliteSession(host); r = s.get(page)
-        soup = BeautifulSoup(r.text, "html.parser")
-        links = [(a.get_text(" ", strip=True)[:70], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
-        locs = [l.get_text() for l in soup.find_all("loc")]
-        print("PG", page, r.status_code, len(links), "links", len(locs), "locs")
-        rx = r"\.pdf|DocumentCenter/View|staff|report|agenda|review|plan" 
-        for t, u in [l for l in links if re.search(rx, l[0] + l[1], re.I)][:40]: print("   ", repr(t), u[:160])
-        for u in [l for l in locs if re.search(r"staff|report|review|agenda|plan", l, re.I)][:40]: print("   LOC", u)
+        r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
+        links = re.findall(r'href=["\']([^"\']+)', r.text)
+        keep = [l for l in links if re.search(r'(pdf|document|agenda|minute|upload|DocumentCenter|planning)', l, re.I)]
+        print("PAGE", u, r.status_code, len(r.text), "links", len(links))
+        for l in keep[:40]: print("  L", l[:160])
     except Exception as e:
-        print("PG", page, "ERR", str(e)[:150])
+        print("PAGE", u, "ERR", e)
