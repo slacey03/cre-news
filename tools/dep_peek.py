@@ -1,12 +1,9 @@
-"""Probe (read-only): one Berks parcel's location from the county parcel layer on PASDA."""
-import requests, json
-U = "https://services.pasda.psu.edu/server/rest/services/pasda/BerksCounty/MapServer/6/query"
-r = requests.get(U, params={"where": "PROPID='63544318326402'", "outFields": "*", "returnGeometry": "true", "outSR": 4326, "f": "json"},
-                 headers={"User-Agent": "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"}, timeout=60).json()
-for f in r.get("features", []):
-    a = f["attributes"]; ring = f["geometry"]["rings"][0]
-    xs = [p[0] for p in ring]; ys = [p[1] for p in ring]
-    keep = {k: v for k, v in a.items() if k.upper() in ("PROPID","ACREAGE","CALCACRES","DEEDACRES","MUNICIPAL","MUNI","LOCATION","SITEADDR","PROPLOC","LUC","CLASS","ZONING","NAME1")}
-    print("T", json.dumps(keep))
-    print("T center", round(sum(ys)/len(ys), 6), round(sum(xs)/len(xs), 6), "bbox", round(min(ys),5), round(min(xs),5), round(max(ys),5), round(max(xs),5))
-print("T n", len(r.get("features", [])), r.get("error"))
+"""Probe (read-only): other plans on/near the ALDI Maxatawny parcel."""
+import os, sys, re
+sys.path.insert(0, os.path.dirname(__file__))
+from db import connect
+c = connect()
+for k, d, b in c.execute("""select municipality_key, meeting_date, body from documents where body ~* '(fanelli|sharadin|63544318326402|5443-18-32)' order by meeting_date""").fetchall():
+    for m in re.finditer(r"fanelli|sharadin|63544318326402|5443-18-32", b, re.I):
+        print("T", k, d, "|", re.sub(r"\s+", " ", b[max(0, m.start()-350): m.end()+450])); break
+for r in c.execute("""select name, municipality, stage, last_seen from pipeline where (name ~* 'fanelli|sharadin' or request ~* 'fanelli|sharadin' or applicant ~* 'fanelli' or owner ~* 'fanelli')""").fetchall(): print("T P", r)
