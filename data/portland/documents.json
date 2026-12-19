@@ -29,6 +29,51 @@
   "title": "Secretary\u2019s Minutes | October 5, 2026",
   "url": "http://portlandboroughpa.com/wp-content/uploads/2026/11/October-5-2026.pdf"
  },
+ "minutes1dd3377f5f44": {
+  "board": "Borough Council",
+  "chars": 10058,
+  "collected_at": "2026-12-19T00:18:12+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-03-23",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | March 23, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/05/March-23-2026.pdf"
+ },
+ "minutes26f4f1feec80": {
+  "board": "Borough Council",
+  "chars": 17605,
+  "collected_at": "2026-12-19T00:19:35+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-06-01",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | June 1, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/07/June-1-2026.pdf"
+ },
+ "minutes3f7d2dd83ff2": {
+  "board": "Borough Council",
+  "chars": 19103,
+  "collected_at": "2026-12-19T00:18:39+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-04-06",
+  "municipality": "Portland Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | April 6, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/06/4-6-2026-Council-Meeting-Minutes.pdf"
+ },
  "minutes40753e62adc8": {
   "board": "Borough Council",
   "chars": 9827,
@@ -44,6 +89,21 @@
   "title": "Secretary\u2019s Minutes | June 17, 2026",
   "url": "http://portlandboroughpa.com/wp-content/uploads/2026/07/June-17-2026.pdf"
  },
+ "minutes436b74448b49": {
+  "board": "Borough Council",
+  "chars": 28862,
+  "collected_at": "2026-12-19T00:15:05+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-01-05",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | January 5, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/02/January-5-2026.pdf"
+ },
  "minutes650478822b15": {
   "board": "Borough Council",
   "chars": 3544,
@@ -58,6 +118,21 @@
   "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
   "title": "Secretary\u2019s Minutes | September 18, 2026",
   "url": "http://portlandboroughpa.com/wp-content/uploads/2026/11/September-18-2026.pdf"
+ },
+ "minutes66b4e3964d6f": {
+  "board": "Borough Council",
+  "chars": 12751,
+  "collected_at": "2026-12-19T00:17:02+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-02-23",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | February 23, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/04/February-23-2026.pdf"
  },
  "minutes68b2346cadd2": {
   "board": "Borough Council",
@@ -149,6 +224,36 @@
   "title": "Secretary\u2019s Minutes | September 28, 2026",
   "url": "http://portlandboroughpa.com/wp-content/uploads/2026/11/September-28-2026.pdf"
  },
+ "minutesb1de52c06809": {
+  "board": "Borough Council",
+  "chars": 20829,
+  "collected_at": "2026-12-19T00:18:40+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-05-04",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | May 4, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/06/May-4-2026.pdf"
+ },
+ "minutesb9b09be3b9ef": {
+  "board": "Borough Council",
+  "chars": 15883,
+  "collected_at": "2026-12-19T00:17:32+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-03-02",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | March 2, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/04/March-2-2026.pdf"
+ },
  "minutescca7004f55fd": {
   "board": "Borough Council",
   "chars": 18233,
@@ -178,5 +283,20 @@
   "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
   "title": "Secretary\u2019s Minutes | August 14, 2026",
   "url": "http://portlandboroughpa.com/wp-content/uploads/2026/09/August-14-2026.pdf"
+ },
+ "minuteseb84db9b18bd": {
+  "board": "Borough Council",
+  "chars": 19080,
+  "collected_at": "2026-12-19T00:16:17+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-02-02",
+  "municipality": "Portland Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://portlandboroughpa.com/borough-government/borough-council/council-minutes/",
+  "title": "Secretary\u2019s Minutes | February 2, 2026",
+  "url": "http://portlandboroughpa.com/wp-content/uploads/2026/03/February-2-2026.pdf"
  }
 }
