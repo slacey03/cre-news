@@ -1,37 +1,15 @@
-"""Probe (read-only): why Lehigh Valley plan sheets don't attach to projects."""
-import os, sys, collections
+"""Probe (read-only): are plan links orphaned by a project rebuild?"""
+import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
-from plan_sheets import match_score
 c = connect()
-sheets = c.execute("""select s.document_id, s.page, s.text, d.municipality_key, d.board, d.kind, d.meeting_date, left(d.url,90)
-   from plan_sheets s join documents d on d.id = s.document_id join municipalities m on m.key = d.municipality_key
-   where m.county in ('Lehigh','Northampton')""").fetchall()
-print("T sheets", len(sheets))
-docs = sorted({s[0] for s in sheets})
-projs = {}
-for pid, name, address, applicant, owner, parcel, doc in c.execute("""select p.id::text, p.name, p.address, p.applicant, p.owner, p.parcel, t->>'document_id'
-     from pipeline p, jsonb_array_elements(p.timeline) t where t->>'document_id' = any(%s)""", (docs,)).fetchall():
-    projs.setdefault(doc, {})[pid] = dict(name=name, address=address, applicant=applicant, owner=owner, parcel=parcel)
-reasons = collections.Counter(); bydoc = collections.defaultdict(list)
-for doc, page, text, mk, board, kind, md, url in sheets:
-    cands = projs.get(doc, {})
-    tl = len((text or "").strip())
-    if not cands: r = "document has no projects"
-    elif not tl: r = "no text on sheet (scan) + %s projects" % ("1" if len(cands)==1 else "several")
-    else:
-        sc = sorted(((match_score(text, p)[0], match_score(text, p)[1], p["name"]) for p in cands.values()), key=lambda x: -x[0])
-        best = sc[0]; second = sc[1][0] if len(sc) > 1 else -1
-        r = "matched" if best[0] >= 4 and best[0] > second else ("tie" if best[0] >= 4 else "weak match (<4)")
-        bydoc[doc].append((page, best[0], second, best[1][:60], best[2][:50], (text or "")[:160].replace("\n", " ")))
-    reasons[r] += 1
-    bydoc.setdefault(doc, [])
-print("T reasons", dict(reasons))
-n = 0
-for doc, rows in bydoc.items():
-    meta = next(s for s in sheets if s[0] == doc)
-    print("T DOC", meta[3], meta[4], meta[5], meta[6], meta[7], "| projects in doc:", len(projs.get(doc, {})), [p["name"][:40] for p in list(projs.get(doc, {}).values())[:4]])
-    for r in rows[:2]:
-        print("T    ", r)
-    n += 1
-    if n >= 18: break
+print("T links", c.execute("select count(*), count(distinct project_id) from plan_links").fetchone())
+print("T orphan", c.execute("select count(*) from plan_links pl where not exists (select 1 from pipeline p where p.id::text = pl.project_id::text)").fetchone())
+print("T LV linked", c.execute("""select p.county, count(distinct p.id) from plan_links pl join pipeline p on p.id::text = pl.project_id::text
+   where p.county in ('Lehigh','Northampton') group by 1""").fetchall())
+print("T sheets by LV doc linked?", c.execute("""select count(*) filter (where exists (select 1 from plan_links pl where pl.document_id=s.document_id and pl.page=s.page)), count(*)
+   from plan_sheets s join documents d on d.id=s.document_id join municipalities m on m.key=d.municipality_key where m.county in ('Lehigh','Northampton')""").fetchone())
+print("T LV links by county of project", c.execute("""select p.county, p.municipality, count(*) from plan_links pl join plan_sheets s using (document_id, page)
+   join documents d on d.id=s.document_id join municipalities m on m.key=d.municipality_key join pipeline p on p.id::text=pl.project_id::text
+   where m.county in ('Lehigh','Northampton') group by 1,2 order by 3 desc limit 10""").fetchall())
+print("T pipeline Bethlehem county", c.execute("select county, count(*) from pipeline where municipality ilike 'city of bethlehem%' or municipality ilike 'bethlehem city%' group by 1").fetchall())
