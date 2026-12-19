@@ -412,5 +412,25 @@
   "source_page": "https://washington-township.com/minutes.html",
   "text": "November 10, 2026",
   "url": "https://washington-township.com/minutes/10nov26.pdf"
+ },
+ "minutes_planning-commission_2026-10-20_162382ce82": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 12237,
+  "collected_at": "2026-12-19T21:27:17+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 6,
+  "rolling": false,
+  "sha256": "162382ce82de5395713ebe432084e822f32ce9b0ce728159f40d52d510960ec6",
+  "source_page": "https://washington-township.com/planning/",
+  "text": "planning/20oct26.pdf",
+  "url": "https://washington-township.com/planning/20oct26.pdf"
  }
 }

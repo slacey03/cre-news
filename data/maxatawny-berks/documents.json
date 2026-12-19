@@ -214,5 +214,25 @@
   "source_page": "https://www.maxatawny.org/bos-minutes.html",
   "text": "November 9, 2026",
   "url": "https://www.maxatawny.org/minutes/9nov26.pdf"
+ },
+ "minutes_planning-commission_2026-10-15_6ee3b09334": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 2212,
+  "collected_at": "2026-12-19T21:23:57+00:00",
+  "county": "Berks",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "Maxatawny Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 2,
+  "rolling": false,
+  "sha256": "6ee3b09334fc0f6cf8bf7fcd35b10ec993532c751f447aab7e0769d9226cc5f0",
+  "source_page": "https://www.maxatawny.org/planning/",
+  "text": "planning/15oct26.pdf",
+  "url": "https://www.maxatawny.org/planning/15oct26.pdf"
  }
 }

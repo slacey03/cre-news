@@ -17,6 +17,26 @@
   "text": "AGENDA",
   "url": "https://www.macungie.pa.us/council/26oct26agenda.pdf"
  },
+ "agenda_planning-commission_2026-11-17_ace008e980": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 4945,
+  "collected_at": "2026-12-19T21:22:42+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "Macungie Borough",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "ace008e980e57dc5ce419927a88f1137e065fa92b40116b89655fb53e1934755",
+  "source_page": "https://www.macungie.pa.us/planning/",
+  "text": "planning/17nov26.pdf",
+  "url": "https://www.macungie.pa.us/planning/17nov26.pdf"
+ },
  "minutes_governing-body_2026-01-05_ad1fc84e1c": {
   "board": "Governing Body",
   "chars": 7281,
