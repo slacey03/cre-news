@@ -299,6 +299,21 @@
   "title": "Agenda",
   "url": "https://monessen.us/wp-content/uploads/2025/05/Agenda-May-8-2025-Council-Work-Session-002-AAMCO-002.pdf"
  },
+ "agenda5ad8fff7abf7": {
+  "board": "Borough Council",
+  "chars": 4324,
+  "collected_at": "2026-12-19T21:19:42+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "City of Monessen",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
+  "title": "Agenda",
+  "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/12/Council-Meeting-12-21-2026.pdf"
+ },
  "agenda5c8d64ecae8e": {
   "board": "Borough Council",
   "chars": 7037,
@@ -1228,6 +1243,36 @@
   "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
   "title": "Minutes",
   "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/10/September-24-2026-Meeting-Minutes.pdf"
+ },
+ "minutesf3b5a771f4c5": {
+  "board": "Borough Council",
+  "chars": 18075,
+  "collected_at": "2026-12-19T21:19:37+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2026-10-22",
+  "municipality": "City of Monessen",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
+  "title": "Minutes",
+  "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/12/Monessen_Council_Minutes_October_22_2026.pdf"
+ },
+ "minutesf51d6fc55925": {
+  "board": "Borough Council",
+  "chars": 9802,
+  "collected_at": "2026-12-19T21:19:31+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2026-10-08",
+  "municipality": "City of Monessen",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
+  "title": "Minutes",
+  "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/12/Monessen_October_8_2026_Work_Session_Minutes.pdf"
  },
  "minutesf8de28e7fb74": {
   "board": "Borough Council",
