@@ -24,6 +24,11 @@ def main():
         print("list snapshot: SUPABASE_URL / SUPABASE_SERVICE_KEY missing, skipped"); return
     t = time.time()
     conn = connect()
+    try:                               # lasting manual corrections, re-applied after each rebuild
+        from project_fixes import apply
+        apply(conn)
+    except Exception as e:
+        conn.rollback(); print('project fixes skipped:', e)
     # the same JSON the database's web API returns for these columns, newest activity first
     body = conn.execute(f"select coalesce(json_agg(x order by x.last_seen desc nulls last, x.id), '[]')::text "
                         f"from (select {SLIM} from pipeline) x").fetchone()[0]

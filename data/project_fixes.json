@@ -1,0 +1,15 @@
+[
+  {
+    "id": "7e85532a29de03d4",
+    "match": {"municipality": "Maxatawny Township", "name": "ALDI Inc"},
+    "set": {
+      "name": "ALDI – Sharadin Road at Kutztown Road",
+      "address": "West side of Sharadin Rd, north of Kutztown Rd (near Kutztown)",
+      "parcel": "63544318326402",
+      "category": "retail",
+      "lat": 40.504004,
+      "lon": -75.7939
+    },
+    "note": "Location given by Seth Dec 19, 2026; parcel confirmed in the County of Berks parcel layer (Maxatawny, commercial class). Minutes give no street address."
+  }
+]
