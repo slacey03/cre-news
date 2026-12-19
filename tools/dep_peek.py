@@ -1,14 +1,12 @@
-"""Probe (read-only): member sign-up and login counts (no emails printed)."""
-import os, sys
+"""Probe (read-only): Aldi near Kutztown in our data."""
+import os, sys, json
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
 c = connect()
-one = lambda s: c.execute(s).fetchone()
-print("T accounts", one("select count(*), count(*) filter (where created_at >= now()-interval '30 days'), count(*) filter (where created_at >= now()-interval '7 days') from auth.users"))
-print("T logged in", one("select count(*) filter (where last_sign_in_at >= now()-interval '7 days'), count(*) filter (where last_sign_in_at >= now()-interval '30 days'), count(*) filter (where last_sign_in_at is null) from auth.users"))
-print("T by week", c.execute("select to_char(date_trunc('week', created_at),'MM-DD'), count(*) from auth.users group by 1 order by 1 desc limit 8").fetchall())
-for t in ("trials", "members", "saved_searches", "watch_stars", "watch_areas", "email_prefs"):
-    try: print("T", t, one(f"select count(*) from {t}"))
-    except Exception as e: c.rollback(); print("T", t, "n/a")
-try: print("T trials status", c.execute("select status, count(*) from trials group by 1").fetchall())
-except Exception: c.rollback()
+for r in c.execute("""select name, address, municipality, stage, first_seen, last_seen, jsonb_array_length(timeline) from pipeline
+   where (name ilike '%aldi%' or request ilike '%aldi%') and county ilike '%berks%'""").fetchall(): print("T P", r)
+for r in c.execute("""select municipality_key, board, kind, meeting_date, left(url,100) from documents
+   where (municipality_key ilike 'kutztown%' or municipality_key ilike 'maxatawny%') order by meeting_date desc limit 12""").fetchall(): print("T D", r)
+for r in c.execute("""select municipality_key, board, kind, meeting_date, left(url,100) from documents
+   where body ilike '%aldi%' and (municipality_key ilike 'kutztown%' or municipality_key ilike 'maxatawny%' or municipality_key ilike 'berks%')""").fetchall(): print("T A", r)
+print("T news", c.execute("select data->>'title', data->>'link' from news_articles where data->>'title' ilike '%aldi%' and (data->>'title' ilike '%kutztown%' or data->>'summary' ilike '%kutztown%')").fetchall())
