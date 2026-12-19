@@ -1,16 +1,21 @@
-"""Probe (read-only): today's numbers."""
-import os, sys
-sys.path.insert(0, os.path.dirname(__file__))
-from db import connect
-c = connect()
-one = lambda s: c.execute(s).fetchone()
-print("T projects12", one("select count(*) from pipeline where last_seen >= current_date - 365"))
-print("T new7", one("select count(*) from pipeline where first_seen >= current_date - 7"))
-print("T plans", one("select count(distinct project_id) from plan_links"))
-print("T LV plans", one("select count(distinct pl.project_id) from plan_links pl join pipeline p on p.id::text=pl.project_id::text where string_to_array(p.county,'/') && array['Lehigh','Northampton']"))
-print("T parties", one("select count(*), count(*) filter (where data <> '{}'::jsonb), count(*) filter (where jsonb_array_length(related) > 0) from project_parties"))
-print("T newtowns", c.execute("""select municipality_key, count(*) from documents where municipality_key in
- ('lynn','lower-milford','fountain-hill','bangor','hellertown','north-catasauqua','pen-argyl','walnutport','west-easton','williams','upper-mount-bethel','glendon','portland','stockertown')
- group by 1 order by 2 desc""").fetchall())
-print("T newtown projects", one("""select count(*) from pipeline p where exists (select 1 from jsonb_array_elements(p.timeline) t, documents d where d.id = t->>'document_id' and d.municipality_key in
- ('lynn','lower-milford','fountain-hill','bangor','hellertown','north-catasauqua','pen-argyl','walnutport','west-easton','williams','upper-mount-bethel','glendon','portland','stockertown'))"""))
+"""Probe: list document links on Chester, Delaware and York county planning pages (read only)."""
+import re, sys
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+PAGES = ["https://www.chescoplanning.org/PlanReview/Reports.cfm",
+         "https://delcopa.gov/planning/dev/agendas",
+         "https://www.ycpc.org/", "https://www.ycpc.org/sitemap.xml", "https://www.ycpc.org/DocumentCenter"]
+for page in PAGES:
+    try:
+        host = "/".join(page.split("/")[:3]); s = PoliteSession(host); r = s.get(page)
+        soup = BeautifulSoup(r.text, "html.parser")
+        links = [(a.get_text(" ", strip=True)[:70], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
+        locs = [l.get_text() for l in soup.find_all("loc")]
+        print("PG", page, r.status_code, len(links), "links", len(locs), "locs")
+        rx = r"\.pdf|DocumentCenter/View|staff|report|agenda|review|plan" 
+        for t, u in [l for l in links if re.search(rx, l[0] + l[1], re.I)][:40]: print("   ", repr(t), u[:160])
+        for u in [l for l in locs if re.search(r"staff|report|review|agenda|plan", l, re.I)][:40]: print("   LOC", u)
+    except Exception as e:
+        print("PG", page, "ERR", str(e)[:150])
