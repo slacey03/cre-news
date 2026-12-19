@@ -5,5 +5,12 @@
 "found": null,
 "new": null,
 "error": "https://westeaston.gov/agenda-2/: HTTPSConnectionPool(host='westeaston.gov', port=443): Read timed out. (read timeout=60); https://westeaston.gov/meeting-minutes/: HTTPSConnectionPool(host='westeaston.gov', port=443): Read timed out. (read timeout=60)"
+},
+{
+"run_at": "2026-12-19T00:17:37+00:00",
+"status": "ok",
+"found": 28,
+"new": 28,
+"error": null
 }
 ]
