@@ -374,6 +374,21 @@
   "title": "WORK SESSION \u2013AGENDA 02022026",
   "url": "https://bellefonte.net/wp-content/uploads/2026/01/WORK-SESSION-AGENDA-02022026.pdf"
  },
+ "agenda476476ca7b3f": {
+  "board": "Borough Council",
+  "chars": 38354,
+  "collected_at": "2026-12-18T23:54:19+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 21,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "WORK SESSION \u2013AGENDA 12212026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Worksession-Agenda-12.21.26.pdf"
+ },
  "agenda48a908f36177": {
   "board": "Borough Council",
   "chars": 9783,
@@ -583,6 +598,21 @@
   "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
   "title": "WORK SESSION \u2013AGENDA 09152025",
   "url": "https://bellefonte.net/wp-content/uploads/2025/09/WORK-SESSION-AGENDA-09152025.pdf"
+ },
+ "agenda6e0d705f76a3": {
+  "board": "Borough Council",
+  "chars": 190589,
+  "collected_at": "2026-12-18T23:54:25+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 185,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "AGENDA Council Regular Meeting \u2013 12.21.2026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/AGENDA-Council-Regular-Meeting-12.21.2026.pdf"
  },
  "agenda6f390a285f14": {
   "board": "Borough Council",

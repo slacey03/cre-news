@@ -239,6 +239,21 @@
   "title": "Agenda",
   "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/March_2025_-_AGENDA_-_General_Authority.pdf"
  },
+ "agenda5705eb3db5e8": {
+  "board": "Borough Council",
+  "chars": 1235,
+  "collected_at": "2026-12-18T23:55:34+00:00",
+  "county": "Venango",
+  "kind": "agenda",
+  "meeting_date": "2026-12-07",
+  "municipality": "City of Franklin",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
+  "title": "Agenda - 12-07-26",
+  "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/Agenda_-_12-07-26(1).pdf"
+ },
  "agenda58624d696505": {
   "board": "Township Meetings",
   "chars": 1946,
@@ -808,6 +823,21 @@
   "source_page": "https://franklinpa.gov/index.asp?SEC=6F6DC6E5-D2E7-4EE1-94DE-EBFC202B8B3E",
   "title": "Minutes",
   "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/DOC020426-02042026105642.pdf"
+ },
+ "minutes2f37c6775c93": {
+  "board": "Borough Council",
+  "chars": 10699,
+  "collected_at": "2026-12-18T23:55:11+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "City of Franklin",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
+  "title": "Approved Minutes - 11-02-26",
+  "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/Approved_Minutes_-_11-02-26.pdf"
  },
  "minutes36a664ad8d2d": {
   "board": "Borough Council",
@@ -1483,6 +1513,21 @@
   "source_page": "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
   "title": "Approved Minutes - 12-01-25 - 2026 Budget Public Hearing",
   "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/Approved_Minutes_-_12-01-25_-_Budget_Public_Hearing.pdf"
+ },
+ "minutesed3a56220fb5": {
+  "board": "Borough Council",
+  "chars": 2900,
+  "collected_at": "2026-12-18T23:55:30+00:00",
+  "county": "Venango",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Franklin",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
+  "title": "Approved Minutes - Special Council Meeting - 11-23-26",
+  "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/Approved_Minutes_-_Special_Council_Mtg_-_11-23-26.pdf"
  },
  "minutesf4043b4c0c61": {
   "board": "Township Meetings",
