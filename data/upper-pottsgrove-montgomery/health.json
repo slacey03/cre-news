@@ -285,5 +285,12 @@
 "found": 474,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-19T21:30:19+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://uptownship.org/board-commissions/board-of-commissioners/: HTTPSConnectionPool(host='uptownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='uptownship.org', port=443) at 0x7f5081ddc080>, 'Connection to uptownship.org timed "
 }
 ]
