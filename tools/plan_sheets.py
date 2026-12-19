@@ -19,6 +19,7 @@ import io, os, re, sys, time, urllib.robotparser
 from urllib.parse import urlparse
 sys.path.insert(0, os.path.dirname(__file__))
 import requests
+import psycopg
 from db import connect, run_ddl
 
 UA = "ZoningTrack (zoningtrack.com)"
@@ -276,6 +277,9 @@ def reset(conn):
     print(f"reset: removed {len(paths)} previews")
 
 
+BUSY = (psycopg.errors.DeadlockDetected, psycopg.errors.LockNotAvailable, psycopg.errors.SerializationFailure)
+
+
 def main():
     if not (SB_URL and SB_KEY):
         raise SystemExit("SUPABASE_URL / SUPABASE_SERVICE_KEY missing")
@@ -328,13 +332,23 @@ def main():
                     n = len(imgs)
                     note = f"{total} drawing pages" if total else None
         except Exception as ex:
-            status, note = "error", str(ex)[:200]
+            if isinstance(ex, psycopg.Error):
+                conn.rollback()   # a lock clash with another job (e.g. a deadlock) aborts the transaction
+                if isinstance(ex, BUSY):
+                    print(f"  db busy on {doc_id}; it will be re-checked next run", flush=True)
+                    time.sleep(5); continue
+            status, note, n = "error", str(ex)[:200], 0
             stats["errors"] += 1
-        conn.execute("""insert into plan_docs (document_id, status, pages, sheets, note, detector) values (%s,%s,%s,%s,%s,%s)
-                        on conflict (document_id) do update set checked_at = now(), status = excluded.status,
-                          pages = excluded.pages, sheets = excluded.sheets, note = excluded.note, detector = excluded.detector""",
-                     (doc_id, status, pages, n, note, DETECTOR))
-        conn.commit()
+        try:
+            conn.execute("""insert into plan_docs (document_id, status, pages, sheets, note, detector) values (%s,%s,%s,%s,%s,%s)
+                            on conflict (document_id) do update set checked_at = now(), status = excluded.status,
+                              pages = excluded.pages, sheets = excluded.sheets, note = excluded.note, detector = excluded.detector""",
+                         (doc_id, status, pages, n, note, DETECTOR))
+            conn.commit()
+        except BUSY:
+            conn.rollback()
+            print(f"  db busy on {doc_id}; it will be re-checked next run", flush=True)
+            time.sleep(5); continue
         stats["checked"] += 1
         if status != "ok":
             stats["skipped"] += 1
@@ -345,7 +359,11 @@ def main():
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
                              and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)""",
                           (DETECTOR,)).fetchone()[0]
-    assign(conn)
+    for attempt in range(3):   # the full rebuild can clash with another job's lock; retry briefly
+        try:
+            assign(conn); break
+        except BUSY:
+            conn.rollback(); print("plan matching: db busy, retrying", flush=True); time.sleep(30)
     print(f"checked {stats['checked']} PDFs: {stats['with_plans']} had plan sheets ({stats['sheets']} previews saved); "
           f"{stats['skipped']} skipped (robots/blocked/not PDF), {stats['errors']} errors; {left} PDFs left to check")
 

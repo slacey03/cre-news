@@ -289,6 +289,14 @@ SITES = [
          {"doc": r"/Zoning-Hearing-Board-Meeting-Agendas/[^/?#]+$"}),
         ("https://www.middletownbucks.org/Community/Township-Info/Land-Developments", PC,
          {"undated": True, "doc": r"getattachment/.*\.pdf", "match": r"view the plans"})]),
+    # Cranberry Township, Butler (Dec 2026): agendas on a Provox portal; each meeting page links its agenda PDF (/file/getfile/N)
+    ("cranberry-butler", "Cranberry Township", "Butler", [
+        ("https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/meeting/list", "Board of Supervisors",
+         {"follow": r"/meeting/details/\d+$", "follow_text": r"Board of Supervisors", "doc": r"/file/getfile/\d+$"}),
+        ("https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/meeting/list", PC,
+         {"follow": r"/meeting/details/\d+$", "follow_text": r"Planning", "doc": r"/file/getfile/\d+$"}),
+        ("https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/meeting/list", ZHB,
+         {"follow": r"/meeting/details/\d+$", "follow_text": r"Zoning Hearing", "doc": r"/file/getfile/\d+$"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),
@@ -523,15 +531,26 @@ def collect(site):
             soup = BeautifulSoup(resp.text, "html.parser")
             site_files = {urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)}
             links = [urljoin(page_url, a["href"].strip()).split("#")[0] for a in soup.find_all("a", href=True)]
+        # Meeting pages whose address carries no date (Provox: /meeting/details/909) take the date and board from the
+        # link text or its table row ("12/07/2026 ... Planning Advisory Commission Meeting").
+        texts = {}
+        if not opts.get("sitemap"):
+            for a in soup.find_all("a", href=True):
+                row = a.find_parent(["tr", "li"])
+                u = urljoin(page_url, a["href"].strip()).split("#")[0]
+                texts[u] = texts.get(u, "") + " " + a.get_text(" ", strip=True) + " " + (row.get_text(" ", strip=True) if row else "")
+        text_rx = re.compile(opts["follow_text"], re.I) if opts.get("follow_text") else None
         out = []
         for link in dict.fromkeys(links):
             if not rx.search(link) or link in seen_meetings:
                 continue
+            if text_rx and not text_rx.search(texts.get(link, "")):
+                continue
             seen_meetings.add(link)
-            when = parse_date(link)
+            when = parse_date(link) or parse_date(texts.get(link, ""))
             if not when or when.isoformat() < cutoff or when > date.today() + timedelta(days=21):
                 continue
-            inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap")}
+            inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap", "follow_text")}
             out += find_docs(session_for(link).get(link).text, link, board, inner, fallback_date=when, skip_urls=site_files)
         return out
 
