@@ -209,6 +209,21 @@
   "title": "3-16-26",
   "url": "https://birdsboropa.org/wp-content/uploads/2026/03/Agenda_03.16.26.pdf"
  },
+ "agenda4db542a6d936": {
+  "board": "Borough Council",
+  "chars": 3857,
+  "collected_at": "2026-12-18T23:52:58+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Birdsboro Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://birdsboropa.org/council/",
+  "title": "12-21-26",
+  "url": "https://birdsboropa.org/wp-content/uploads/2026/12/Agenda_12.21.26.pdf"
+ },
  "agenda506c64bddf1f": {
   "board": "Borough Council",
   "chars": 4836,

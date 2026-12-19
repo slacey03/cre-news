@@ -383,5 +383,12 @@
 "found": 102,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-18T23:56:21+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://centretownship.com/meeting-minutes/: 404 Client Error: Not Found for url: https://centretownship.com/meeting-minutes/"
 }
 ]
