@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
 
 PATH = os.path.join(os.path.dirname(__file__), "..", "data", "project_fixes.json")
-ALLOWED = {"name", "address", "parcel", "category", "lat", "lon", "acres", "square_feet", "applicant", "owner"}
+ALLOWED = {"name", "use", "address", "parcel", "category", "lat", "lon", "acres", "square_feet", "applicant", "owner"}
 
 
 def apply(conn):

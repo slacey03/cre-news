@@ -1,15 +1,19 @@
 [
   {
     "id": "7e85532a29de03d4",
-    "match": {"municipality": "Maxatawny Township", "name": "ALDI Inc"},
+    "match": {
+      "municipality": "Maxatawny Township",
+      "name": "ALDI Inc"
+    },
     "set": {
-      "name": "ALDI – Sharadin Road at Kutztown Road",
+      "name": "ALDI, Tractor Supply + 3 restaurant pads – Kutztown Rd at Sharadin Rd",
       "address": "West side of Sharadin Rd, north of Kutztown Rd (near Kutztown)",
       "parcel": "63544318326402",
       "category": "retail",
       "lat": 40.504004,
-      "lon": -75.7939
+      "lon": -75.7939,
+      "use": "Two-lot commercial subdivision: Lot A – ALDI grocery store and one restaurant; Lot B – Tractor Supply and two restaurants. Access from Kutztown Road and the access way behind the existing St. Luke's. (Maxatawny Planning Commission minutes, Feb 20, 2025: https://www.maxatawny.org/planning/20feb25.pdf)"
     },
-    "note": "Location given by Seth Dec 19, 2026; parcel confirmed in the County of Berks parcel layer (Maxatawny, commercial class). Minutes give no street address."
+    "note": "Location given by Seth Dec 19, 2026; parcel confirmed in the County of Berks parcel layer (Maxatawny, commercial class). Minutes give no street address. Scope from Maxatawny PC minutes Feb 20, 2025 (sketch plan)."
   }
 ]
