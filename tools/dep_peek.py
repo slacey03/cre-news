@@ -1,19 +1,19 @@
-"""Probe (read-only): functional-gov-wp document pages."""
-import re, json, requests
+"""Probe (read-only): plans-under-review pages."""
+import re, sys, urllib.robotparser, requests
+from urllib.parse import urljoin, urlparse
 UA = "ZoningTrack (zoningtrack.com)"
-for base, u in [("https://www.fountainhill.org", "https://www.fountainhill.org/document/planning-commision-agenda-september-14th-2026/"),
-                ("https://penargylborough.com", "https://penargylborough.com/document/council-agenda-december-14th-2026/")]:
-    print("ROBOTS", requests.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=30).text[:600].replace("\n", " | "))
-    r = requests.get(u, headers={"User-Agent": UA}, timeout=40); t = r.text
-    print("PAGE", u, r.status_code, len(t))
-    urls = list(dict.fromkeys(re.findall(r'(?:href|src|data-[a-z-]+)=["\']([^"\']+)', t)))
-    for x in urls:
-        if not re.search(r'\.(css|js|png|jpg|jpeg|ico|svg|woff2?)(\?|$)|fonts\.|/wp-includes/', x): print("  U", x[:200])
-    for m in re.finditer(r'wp-json/wp/v2/[a-z_-]+/\d+', t): print("  API", m.group(0))
-    body = re.sub(r'<(script|style|svg)[^>]*>.*?</\1>', '', t, flags=re.S | re.I)
-    body = re.sub(r'<[^>]+>', ' ', body); body = re.sub(r'\s+', ' ', body)
-    i = body.find('Agenda'); print("  TEXT", body[max(0, i-300):i+1200])
-    api = re.search(r'(https?://[^"\']+/wp-json/wp/v2/[a-z_-]+/\d+)', t)
-    if api:
-        j = requests.get(api.group(1), headers={"User-Agent": UA}, timeout=30)
-        print("  JSON", j.status_code, re.sub(r'\s+', ' ', j.text)[:2000])
+for u in ["https://www.cranberrytownship.org/610", "https://umtownship.org/?p=401388", "https://www.uppergwynedd.org/node/18721",
+          "https://www.cranberrytownship.org/AgendaCenter", "https://www.umtownship.org/meetings/"]:
+    host = urlparse(u).scheme + "://" + urlparse(u).netloc
+    rp = urllib.robotparser.RobotFileParser(host + "/robots.txt")
+    try: rp.read(); ok = rp.can_fetch(UA, u)
+    except Exception as e: ok = f"robots err {e}"
+    try:
+        r = requests.get(u, headers={"User-Agent": UA}, timeout=40)
+    except Exception as e:
+        print("PAGE", u, "ERR", e); continue
+    print("PAGE", u, r.status_code, len(r.text), "robots ok:", ok, "final", r.url)
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r.text, re.S | re.I):
+        href, txt = m.group(1), re.sub(r'<[^>]+>|\s+', ' ', m.group(2)).strip()
+        if re.search(r'(\.pdf|DocumentCenter/View|/files/|uploads/|Agenda|download|drive\.google|dropbox|sharefile)', href, re.I):
+            print("  L", txt[:90], "|", urljoin(r.url, href)[:170])

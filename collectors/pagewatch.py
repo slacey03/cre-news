@@ -43,10 +43,11 @@ SITES = [
     ("lower-milford", "Lower Milford Township", "Lehigh", [
         ("https://www.lowermilford.org/bos-agenda-and-minutes", "Board of Supervisors"),
         ("https://www.lowermilford.org/planning-commission", PC)]),
+    # Fountain Hill, Pen Argyl: each /document/... link serves the PDF itself (no page to follow)
     ("fountain-hill", "Fountain Hill Borough", "Lehigh", [
-        ("https://www.fountainhill.org/government/council-minutes/", "Borough Council", {"follow": r"/document/council-(meeting-)?(minutes|agenda)"}),
-        ("https://www.fountainhill.org/government/planning-zoning/", PC, {"follow": r"/document/planning-commi"}),
-        ("https://www.fountainhill.org/government/planning-zoning/", ZHB, {"follow": r"/document/zoning-(hearing|board)"})]),
+        ("https://www.fountainhill.org/government/council-minutes/", "Borough Council", {"doc": r"/document/council-(meeting-)?(minutes|agenda)"}),
+        ("https://www.fountainhill.org/government/planning-zoning/", PC, {"doc": r"/document/planning-commi"}),
+        ("https://www.fountainhill.org/government/planning-zoning/", ZHB, {"doc": r"/document/zoning-(hearing|board)"})]),
     ("bangor", "Bangor Borough", "Northampton", [
         ("https://bangorborough.org/government/borough-council-agenda/", "Borough Council"),
         ("https://bangorborough.org/government/council-minutes/", "Borough Council", {"kind": "minutes"}),
@@ -57,9 +58,9 @@ SITES = [
     ("north-catasauqua", "North Catasauqua Borough", "Northampton", [
         ("https://www.northcatasauqua.org/council-meeting-minutes", "Borough Council", {"kind": "minutes"})]),
     ("pen-argyl", "Pen Argyl Borough", "Northampton", [
-        ("https://penargylborough.com/forms-documents/agendas-minutes/", "Borough Council", {"follow": r"/document/council-(agenda|minutes|meeting)"}),
-        ("https://penargylborough.com/forms-documents/agendas-minutes/", PC, {"follow": r"/document/planning"}),
-        ("https://penargylborough.com/forms-documents/agendas-minutes/", ZHB, {"follow": r"/document/zoning"})]),
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", "Borough Council", {"doc": r"/document/council-(agenda|minutes|meeting)"}),
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", PC, {"doc": r"/document/planning"}),
+        ("https://penargylborough.com/forms-documents/agendas-minutes/", ZHB, {"doc": r"/document/zoning"})]),
     ("walnutport", "Walnutport Borough", "Northampton", [
         ("https://walnutportpa.org/meeting-minutes/", "Borough Council", {"match": r"/wp-content/uploads/20\d\d/"})]),
     ("west-easton", "West Easton Borough", "Northampton", [
@@ -450,7 +451,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     for url, text in best.items():
         if url in skip_urls:
             continue
-        fname = unquote(urlparse(url).path.rsplit("/", 1)[-1])
+        fname = unquote(urlparse(url).path.rstrip("/").rsplit("/", 1)[-1])   # /document/council-agenda-dec-1st-2026/ serves the PDF itself
         label = f"{text} {fname}"
         if match_rx and not match_rx.search(f"{label} {url}"):
             continue
