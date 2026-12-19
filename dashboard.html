@@ -685,13 +685,15 @@ function makeMulti(el, { all, one, many, search, onChange }) {
 }
 // Towns are "Municipality|County": the same town name exists in several counties.
 const townKey = r => `${r.municipality}|${r.county || ''}`;
+// a project in two counties (Bethlehem: "Northampton/Lehigh") counts for both
+const countiesOf = r => String(r.county || '').split('/').map(c => c.trim()).filter(Boolean);
 let countyMS = null, townMS = null;
 function selCounties() { return countyMS ? countyMS.values : []; }
 function selTowns() { return townMS ? townMS.values : []; }
 function fillTownships() {
   if (!townMS) return;
   const cs = new Set(selCounties()), seen = new Map(), names = {};
-  ROWS.forEach(r => { if (!r.municipality || (cs.size && !cs.has(r.county))) return;
+  ROWS.forEach(r => { if (!r.municipality || (cs.size && !countiesOf(r).some(c => cs.has(c)))) return;
     const k = townKey(r); if (!seen.has(k)) { seen.set(k, r); names[r.municipality] = (names[r.municipality] || 0) + 1; } });
   townMS.setOptions([...seen.entries()].sort((a, b) => a[1].municipality.localeCompare(b[1].municipality) || String(a[1].county).localeCompare(String(b[1].county)))
     .map(([k, r]) => ({ value: k, label: r.municipality, sub: r.county ? r.county + ' County' : '' })));
@@ -738,7 +740,7 @@ async function loadData(session) {
   document.getElementById('controls').classList.toggle('member', member);
   if (member) {
     if (!countyMS) initPickers();
-    const counties = [...new Set(ROWS.map(r => r.county).filter(Boolean))].sort();
+    const counties = [...new Set(ROWS.flatMap(countiesOf))].sort();
     countyMS.setOptions(counties.map(c => ({ value: c, label: c + ' County' })));
     fillTownships();
     // Back / a reload keeps the filters you had (saved for this tab only)
@@ -775,7 +777,7 @@ function matches(r) {
   if (!member) return true;
   const q = normText(document.getElementById('search').value);
   const towns = selTowns(), counties = selCounties();
-  if (counties.length && !counties.includes(r.county)) return false;
+  if (counties.length && !countiesOf(r).some(c => counties.includes(c))) return false;
   if (document.getElementById('hide-minor').checked && ['residential minor', 'property maintenance'].includes(r.category)) return false;
   if (towns.length && !towns.includes(townKey(r))) return false;
   if (document.getElementById('dep-only').checked && !isDep(r)) return false;
@@ -1231,7 +1233,7 @@ function applyFilters(f) {
   const cs = f.counties || (f.county && f.county !== 'all' ? [f.county] : []);
   countyMS && countyMS.set(cs); fillTownships(); renderPulse();
   let ts = f.towns || [];
-  if (!f.towns && f.township && f.township !== 'all') ts = ROWS.filter(r => r.municipality === f.township && (!cs.length || cs.includes(r.county))).map(townKey);
+  if (!f.towns && f.township && f.township !== 'all') ts = ROWS.filter(r => r.municipality === f.township && (!cs.length || countiesOf(r).some(c => cs.includes(c)))).map(townKey);
   townMS && townMS.set([...new Set(ts)]);
   document.getElementById('status').value = f.status || 'all';
   document.getElementById('range').value = f.range || 'all';

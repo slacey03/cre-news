@@ -56,7 +56,7 @@ window.loadProjectPulse = async function (sb, county) {
   // county: 'all', one county name, or a list of counties (their totals are added together)
   const list = Array.isArray(county) ? county : county && county !== 'all' ? [county] : [];
   const one = list.length > 0;
-  const q = one ? sb.from('project_pulse_county').select('*').in('county', list) : sb.from('project_pulse_state').select('*');
+  const q = one ? sb.from('project_pulse_county').select('*').overlaps('counties', list) : sb.from('project_pulse_state').select('*');
   const { data, error } = await q;
   if (error || !data || !data.length) return null;
   const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

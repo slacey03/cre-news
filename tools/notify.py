@@ -59,7 +59,7 @@ def matches(r, f):
     if rg not in (None, "", "all") and (not r["last_seen"] or r["last_seen"] < TODAY - timedelta(days=int(rg))): return False
     # newer saved searches hold lists (counties; towns as "Municipality|County"); older ones one county / one town name
     cs = f.get("counties") or ([f["county"]] if f.get("county", "all") not in (None, "", "all") else [])
-    if cs and r["county"] not in cs: return False
+    if cs and not any(c.strip() in cs for c in (r["county"] or "").split("/")): return False   # Bethlehem: "Northampton/Lehigh"
     if f.get("hide_minor", True) and r["category"] in ("residential minor", "property maintenance"): return False
     ts = f.get("towns")
     if ts:

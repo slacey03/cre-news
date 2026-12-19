@@ -368,7 +368,9 @@ create or replace view project_pulse_state as
 grant select on project_pulse_state to anon, authenticated;
 
 create or replace view project_pulse_county as
-  select month, county, grp, projects, sqft, sqft_n, units, units_n from pulse_mv where (select public.has_zoning());
+  select month, county, grp, projects, sqft, sqft_n, units, units_n,
+         string_to_array(county, '/') as counties   -- Bethlehem is "Northampton/Lehigh": it counts for either county, once
+  from pulse_mv where (select public.has_zoning());
 revoke all on project_pulse_county from anon;
 grant select on project_pulse_county to authenticated;
 
