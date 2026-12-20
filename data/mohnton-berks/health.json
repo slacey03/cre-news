@@ -425,5 +425,12 @@
 "found": null,
 "new": null,
 "error": "https://mohntonboro.org/agenda-minutes/: robots.txt disallows https://mohntonboro.org/agenda-minutes/"
+},
+{
+"run_at": "2026-12-20T15:43:34+00:00",
+"status": "ok",
+"found": 113,
+"new": 0,
+"error": null
 }
 ]
