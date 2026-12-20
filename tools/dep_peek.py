@@ -3,7 +3,7 @@ import os, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
 import subprocess
 subprocess.run("sudo apt-get install -y -qq tesseract-ocr >/dev/null 2>&1", shell=True)
-os.environ["PLAN_MINUTES"] = "7"
+os.environ["PLAN_MINUTES"] = "6"
 import plan_sheets as ps
 from db import connect, run_ddl
 c = connect()
