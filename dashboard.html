@@ -23,7 +23,7 @@
 <meta name="description" content="ZoningTrack monitors municipal zoning agendas, meeting minutes, and local real estate news across Pennsylvania — and uses AI to surface what matters.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
   /* ── Same palette, type and base as the NewsTracker ── */
   :root {
@@ -411,6 +411,18 @@
     .map-head .mc { display: block; margin: 2px 0 0; font-size: 12px; }
     .map-head .unpinned { margin: 4px 0 0; display: block; }
   }
+
+  /* Option C text: filters, alerts and project detail fields in Source Sans 3, sentence case */
+  .filter-btn, .sort-select, .msel-btn, .msel-acts, .check, .tools-bar .tb-count, .btn, .alerts-panel h4, .seg button, .map-head .mk,
+  .field .label, .wbi-k, .wbi-src, .wbi-table th, .wbi-more, .label {
+    font-family: 'Source Sans 3', 'DM Sans', sans-serif !important; text-transform: none !important; letter-spacing: 0 !important; }
+  .filter-btn, .sort-select, .msel-btn, .check, .btn, .seg button { font-size: 15px !important; font-weight: 600; }
+  .tools-bar .tb-count { font-size: 15px !important; font-weight: 600; }
+  .alerts-panel h4, .map-head .mk { font-size: 16px !important; font-weight: 600 !important; }
+  .field .label, .wbi-k, .wbi-table th { font-size: 13px !important; font-weight: 600 !important; color: var(--ink-faded) !important; }
+  .field .val, .search, .msel-q, .alerts-panel .note, .alerts-panel p { font-family: 'Source Sans 3', 'DM Sans', sans-serif !important; }
+  .field .val { font-size: 16px !important; }
+  .search, .msel-q { font-size: 16px !important; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <script src="/menu.js" defer></script>
@@ -546,7 +558,8 @@ let ROWS = [], member = false, paid = false, trial = null, activeId = null, acti
 document.getElementById('dateline').textContent =
   new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
 
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ordFix = t => t.replace(/\b(\d+)(St|Nd|Rd|Th)\b/g, (m, n, x) => { const v = +n % 100, e = (v > 10 && v < 14) ? 'th' : ({1:'st',2:'nd',3:'rd'}[v % 10] || 'th'); return x.toLowerCase() === e ? n + e : m; });
+const esc = s => ordFix(String(s ?? '')).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : '';
 const title = s => String(s || '').replace(/\b\w/g, c => c.toUpperCase());
 const num = n => n == null ? null : Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
@@ -699,9 +712,9 @@ function fillTownships() {
     .map(([k, r]) => ({ value: k, label: r.municipality, sub: r.county ? r.county + ' County' : '' })));
 }
 function initPickers() {
-  countyMS = makeMulti(document.getElementById('county-ms'), { all: 'All Counties', one: o => o.label, many: n => `${n} counties`,
+  countyMS = makeMulti(document.getElementById('county-ms'), { all: 'All counties', one: o => o.label, many: n => `${n} counties`,
     search: 'Search counties', onChange: () => { fillTownships(); renderPulse(); renderFeed(); } });
-  townMS = makeMulti(document.getElementById('town-ms'), { all: 'All Municipalities', one: o => o.label, many: n => `${n} municipalities`,
+  townMS = makeMulti(document.getElementById('town-ms'), { all: 'All municipalities', one: o => o.label, many: n => `${n} municipalities`,
     search: 'Search municipalities', onChange: () => renderFeed() });
 }
 
