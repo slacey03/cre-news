@@ -286,15 +286,27 @@ select s.document_id, array_agg(s.page order by s.page), min(d.url),
  limit 300"""
 
 
-def ocr_page(page):
+OCR_WORKERS = 4
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")   # one core per Tesseract; pages run side by side instead
+
+
+def render_for_ocr(page):
     import pymupdf as fitz
-    import pytesseract
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     zoom = min(4500 / max(page.rect.width, page.rect.height), 200 / 72)
     pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False, colorspace=fitz.csGRAY)
-    img = Image.frombytes("L", (pix.width, pix.height), pix.samples)
-    return pytesseract.image_to_string(img, config="--psm 11", timeout=90)
+    return Image.frombytes("L", (pix.width, pix.height), pix.samples)
+
+
+def read_image(img):
+    import pytesseract
+    try:
+        return pytesseract.image_to_string(img, config="--psm 11", timeout=90)
+    except Exception as ex:
+        print(f"  OCR page: {str(ex)[:80]}"); return ""
+    finally:
+        img.close()
 
 
 def ocr_pass(conn):
@@ -305,31 +317,35 @@ def ocr_pass(conn):
     except Exception as ex:
         print(f"OCR skipped (Tesseract not available: {str(ex)[:80]})"); return 0
     import pymupdf as fitz
+    from concurrent.futures import ThreadPoolExecutor
+    pool = ThreadPoolExecutor(OCR_WORKERS)
     todo = conn.execute(OCR_SQL).fetchall()
     print(f"OCR: {len(todo)} packets have scanned sheets to read", flush=True)
     done = 0
     for doc_id, pages, url, _ in todo:
         if time.time() > DEADLINE - 120:
             print("OCR: time box reached; the rest continue next run"); break
-        texts = {}
+        texts, unreadable = {}, True
         try:
             if allowed(url):
                 r = requests.get(url, timeout=90, headers={"User-Agent": UA})
                 if r.ok and r.content.startswith(b"%PDF"):
+                    unreadable = False
                     pdf = fitz.open(stream=r.content, filetype="pdf")
-                    for p in pages:
-                        if time.time() > DEADLINE - 60 or p > len(pdf):
+                    pages = [p for p in pages if p <= len(pdf)]
+                    for i in range(0, len(pages), OCR_WORKERS):   # render one batch (PyMuPDF: one thread), read it in parallel
+                        if time.time() > DEADLINE - 60:
                             break
-                        try:
-                            texts[p] = ocr_page(pdf[p - 1])
-                        except Exception as ex:
-                            print(f"  OCR {doc_id} p{p}: {str(ex)[:80]}"); texts[p] = ""
-            if not texts:   # file gone or blocked: mark read so it isn't fetched every night
+                        batch = pages[i:i + OCR_WORKERS]
+                        imgs = [render_for_ocr(pdf[p - 1]) for p in batch]
+                        texts.update(zip(batch, pool.map(read_image, imgs)))
+            if unreadable:   # file gone or blocked: mark read so it isn't fetched every night
                 texts = {p: "" for p in pages}
             with conn.transaction():
                 for p, t in texts.items():
                     conn.execute("update plan_sheets set text = left(coalesce(text, '') || %s, 8000), ocr = true where document_id = %s and page = %s",
                                  ("\n" + t.replace("\x00", ""), doc_id, p))
+            conn.commit()
             done += len(texts)
         except Exception as ex:
             if isinstance(ex, psycopg.Error):
