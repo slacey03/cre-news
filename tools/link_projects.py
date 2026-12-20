@@ -46,6 +46,10 @@ STAGE_RANK = {"sketch/concept": 1, "ordinance/rezoning": 1, "preliminary plan": 
 FUTURE_CAP = str(__import__("datetime").date.today() + __import__("datetime").timedelta(days=180))
 
 
+def addr_title(a):
+    """Title-case an address but keep ordinals lowercase (47th, not 47Th)."""
+    return re.sub(r"\b(\d+)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), (a or "").title())
+
 def norm_plan(s):
     s = re.sub(r"[^A-Z0-9]", "", (s or "").upper())
     return s if len(s) >= 3 and not s.isdigit() or len(s) >= 5 else None
@@ -586,7 +590,7 @@ def add_phl_zoning(conn, rows, resolve):
             url = "https://www.phila.gov/departments/department-of-licenses-and-inspections/"
         cat = "residential minor" if PHL_MINOR.search(desc) and not re.search(r"\b([3-9]|\d{2,})\s*(?:dwelling )?units\b|multi-?family|mixed[- ]use", desc, re.I) else None
         rows.append(dict(id=f"phl:{rid}", document_id=f"phl:{rid}", municipality_key=key, municipality=mname, board=board,
-                         meeting_date=when, plan_number=plan, name=addr.title(), address=addr.title(), parcel=opa or parcel,
+                         meeting_date=when, plan_number=plan, name=addr_title(addr), address=addr_title(addr), parcel=opa or parcel,
                          owner=owner, applicant=applicant, request=(f"{kind}: {desc}" if kind else desc)[:900], zoning=None,
                          size=None, acres=None, square_feet=None, use=None, category=cat, stage=stage, outcome=outcome,
                          kind="permit" if src == "permit" else "hearing", url=f"https://atlas.phila.gov/{quote(addr)}/zoning",
@@ -620,7 +624,7 @@ def add_pgh_permits(conn, rows, resolve):
               (f" — project value ${value:,.0f}" if value else "") + (f" — {hood}" if hood else "")
         rows.append(dict(id=f"pgh:{pid}", document_id=f"pgh:{pid}", municipality_key=key, municipality=mname,
                          board="Pittsburgh PLI (permit)" if not early else f"Pittsburgh PLI ({ptype.lower()})",
-                         meeting_date=when, plan_number=pid, name=addr.title(), address=addr.title(), parcel=parcel,
+                         meeting_date=when, plan_number=pid, name=addr_title(addr), address=addr_title(addr), parcel=parcel,
                          owner=owner if owner not in (None, "None") else None,
                          applicant=contractor if contractor not in (None, "None") else None, request=req[:900], zoning=None,
                          size=None, acres=None, square_feet=None, use=None, category=cat, stage=stage, outcome=None if early else status,
