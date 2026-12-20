@@ -59,6 +59,21 @@
   "title": "Planning Commission Meeting Agenda - January 7, 2026",
   "url": "https://pocopson.org/wp-content/uploads/bsk-pdf-manager/2026/01/1-7-26-PC-Meeting-Agenda.pdf"
  },
+ "agenda3dd142078c1a": {
+  "board": "Board of Supervisors",
+  "chars": 1600,
+  "collected_at": "2026-12-20T12:50:12+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Pocopson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://pocopson.org/bos-minutes-agendas/",
+  "title": "Board of Supervisors Meeting Agenda - December 21, 2026",
+  "url": "https://pocopson.org/wp-content/uploads/bsk-pdf-manager/2026/12/12.-Board-of-Supervisors-Meeting-Agenda-December-21-2026.pdf"
+ },
  "agenda4e4323ff936f": {
   "board": "Board of Supervisors",
   "chars": 1974,
