@@ -453,5 +453,12 @@
 "found": 0,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-20T12:58:18+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.maxatawny.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.maxatawny.org', port=443) at 0x7fd1f515c950>, 'Connection to www.maxatawny.org timed out. (connect timeout=60)'))"
 }
 ]
