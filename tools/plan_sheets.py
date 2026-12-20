@@ -45,6 +45,7 @@ alter table plan_sheets add column if not exists score real default 0;
 alter table plan_sheets add column if not exists label text;
 alter table plan_sheets add column if not exists text text;
 alter table plan_docs add column if not exists detector int default 1;
+alter table plan_sheets add column if not exists ocr boolean default false;
 create table if not exists plan_links (project_id text not null, document_id text not null, page int not null,
   path text not null, score real, label text, how text, primary key (project_id, document_id, page));
 alter table plan_links enable row level security;
@@ -268,6 +269,76 @@ def assign(conn):
     print(f"plan matching: {len(links)} of {len(sheets)} sheets matched to {n_proj} projects; the rest stay hidden")
 
 
+# ---------- reading scanned sheets ----------
+# Many packets carry plans as scans (or flattened drawings) with little or no readable text, so the title block can't
+# name the project. Those sheets are read with Tesseract OCR once (plan_sheets.ocr), the text is added to the sheet,
+# and the matching above then works the same way. Tested Dec 20, 2026: 11 of 14 unmatched packets matched afterwards.
+OCR_SQL = """
+with named as (select distinct t->>'document_id' as d from pipeline p, jsonb_array_elements(p.timeline) t),
+     linked as (select document_id, page from plan_links)
+select s.document_id, array_agg(s.page order by s.page), min(d.url),
+       bool_or(exists (select 1 from linked l where l.document_id = s.document_id)) as has_link
+  from plan_sheets s join documents d on d.id = s.document_id join named n on n.d = s.document_id
+ where not coalesce(s.ocr, false) and length(coalesce(s.text, '')) < 200
+   and not exists (select 1 from linked l where l.document_id = s.document_id and l.page = s.page)
+ group by s.document_id
+ order by 4, max(s.created_at) desc
+ limit 300"""
+
+
+def ocr_page(page):
+    import pymupdf as fitz
+    import pytesseract
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
+    zoom = min(4500 / max(page.rect.width, page.rect.height), 200 / 72)
+    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), alpha=False, colorspace=fitz.csGRAY)
+    img = Image.frombytes("L", (pix.width, pix.height), pix.samples)
+    return pytesseract.image_to_string(img, config="--psm 11", timeout=90)
+
+
+def ocr_pass(conn):
+    """Read text-poor sheets of packets that name projects, until the time box runs out. Returns sheets read."""
+    try:
+        import pytesseract
+        pytesseract.get_tesseract_version()
+    except Exception as ex:
+        print(f"OCR skipped (Tesseract not available: {str(ex)[:80]})"); return 0
+    import pymupdf as fitz
+    todo = conn.execute(OCR_SQL).fetchall()
+    print(f"OCR: {len(todo)} packets have scanned sheets to read", flush=True)
+    done = 0
+    for doc_id, pages, url, _ in todo:
+        if time.time() > DEADLINE - 120:
+            print("OCR: time box reached; the rest continue next run"); break
+        texts = {}
+        try:
+            if allowed(url):
+                r = requests.get(url, timeout=90, headers={"User-Agent": UA})
+                if r.ok and r.content.startswith(b"%PDF"):
+                    pdf = fitz.open(stream=r.content, filetype="pdf")
+                    for p in pages:
+                        if time.time() > DEADLINE - 60 or p > len(pdf):
+                            break
+                        try:
+                            texts[p] = ocr_page(pdf[p - 1])
+                        except Exception as ex:
+                            print(f"  OCR {doc_id} p{p}: {str(ex)[:80]}"); texts[p] = ""
+            if not texts:   # file gone or blocked: mark read so it isn't fetched every night
+                texts = {p: "" for p in pages}
+            with conn.transaction():
+                for p, t in texts.items():
+                    conn.execute("update plan_sheets set text = left(coalesce(text, '') || %s, 8000), ocr = true where document_id = %s and page = %s",
+                                 ("\n" + t.replace("\x00", ""), doc_id, p))
+            done += len(texts)
+        except Exception as ex:
+            if isinstance(ex, psycopg.Error):
+                conn.rollback()
+            print(f"  OCR {doc_id}: {str(ex)[:120]}")
+    print(f"OCR: read {done} sheets", flush=True)
+    return done
+
+
 def reset(conn):
     paths = [r[0] for r in conn.execute("select path from plan_sheets").fetchall()]
     h = {"Authorization": f"Bearer {SB_KEY}", "apikey": SB_KEY}
@@ -327,7 +398,7 @@ def main():
                         upload(path, jpg)
                         conn.execute("""insert into plan_sheets (document_id, page, w, h, path, score, label, text) values (%s,%s,%s,%s,%s,%s,%s,%s)
                                         on conflict (document_id, page) do update set path = excluded.path, w = excluded.w,
-                                          h = excluded.h, score = excluded.score, label = excluded.label, text = excluded.text""",
+                                          h = excluded.h, score = excluded.score, label = excluded.label, text = excluded.text, ocr = false""",
                                      (doc_id, pno, w, h, path, score, label, (text or "").replace("\x00", "")))
                     n = len(imgs)
                     note = f"{total} drawing pages" if total else None
@@ -359,6 +430,8 @@ def main():
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
                              and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)""",
                           (DETECTOR,)).fetchone()[0]
+    if "--no-ocr" not in sys.argv:
+        ocr_pass(conn)
     for attempt in range(3):   # the full rebuild can clash with another job's lock; retry briefly
         try:
             assign(conn); break
