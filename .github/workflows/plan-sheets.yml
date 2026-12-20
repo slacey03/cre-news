@@ -15,7 +15,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install "psycopg[binary]" pymupdf requests
+      - run: sudo apt-get install -y -qq tesseract-ocr > /dev/null   # reads scanned plan sheets' title blocks
+      - run: pip install "psycopg[binary]" pymupdf requests pytesseract pillow
       - run: python tools/plan_sheets.py ${{ github.event.inputs.max_docs || '400' }}
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
