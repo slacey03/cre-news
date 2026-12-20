@@ -292,5 +292,12 @@
 "found": 46,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-20T12:49:17+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://germantownship.org/agendas/: robots.txt disallows https://germantownship.org/agendas/"
 }
 ]

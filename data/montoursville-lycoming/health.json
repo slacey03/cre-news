@@ -292,5 +292,12 @@
 "found": 50,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-20T12:49:42+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://montoursvilleborough.org/borough/boards-commissioners/meeting-minutes/: robots.txt disallows https://montoursvilleborough.org/borough/boards-commissioners/meeting-minutes/"
 }
 ]
