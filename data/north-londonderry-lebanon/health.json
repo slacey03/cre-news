@@ -292,5 +292,12 @@
 "found": null,
 "new": null,
 "error": "https://www.nlondtwp.com/about/: HTTPSConnectionPool(host='www.nlondtwp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nlondtwp.com', port=443) at 0x7f50815c6120>, 'Connection to www.nlondtwp.com timed out. (connect timeout=60)')"
+},
+{
+"run_at": "2026-12-20T12:51:51+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
 }
 ]
