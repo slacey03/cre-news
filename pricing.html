@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#fff; --bg-alt:#F3F5F8; --ink:#111417; --ink-soft:#2B2F35; --ink-faded:#646B74; --rule:#E1E5EB; --primary:#2d5a3d; --primary-dark:#1f3f2a; --accent:#4a8c61; }
+  :root { --bg:#fff; --bg-alt:#F3F5F8; --ink:#111417; --ink-soft:#2B2F35; --ink-faded:#646B74; --rule:#E1E5EB; --primary:#237449; --primary-dark:#1a5a37; --accent:#4a8c61; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: var(--bg); color: var(--ink); font-family: 'DM Sans', sans-serif; font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
   .container { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
@@ -56,25 +56,15 @@
   footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; color: var(--ink-faded); font-size: 13px; text-align: center; }
   footer a { color: var(--primary); }
   @media (max-width: 860px) { .plans { grid-template-columns: 1fr !important; } h1 { font-size: 32px; } .brand-nav { gap: 14px; } .stats { gap: 20px; } }
+  .brand-logo .brand-img { height: 46px; width: auto; display: block; }
+  @media (max-width: 600px) { .brand-logo .brand-img { height: 38px; } }
 </style>
 <script src="/menu.js" defer></script>
 </head>
 <body>
 <div class="container">
   <div class="brand-bar">
-    <a href="/" class="brand-logo">
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="3" y="3" width="58" height="58" rx="10" ry="10" fill="none" stroke="#2d5a3d" stroke-width="3"/>
-        <!-- Stylized zoning map grid lines -->
-        <path d="M 14 18 L 26 18 M 30 18 L 50 18 M 14 26 L 22 26 M 42 26 L 50 26 M 14 38 L 22 38 M 42 38 L 50 38 M 14 50 L 26 50 M 38 50 L 50 50 M 22 14 L 22 22 M 50 14 L 50 30 M 14 30 L 26 30 M 14 42 L 22 42 M 38 42 L 50 42 M 26 46 L 26 54 M 42 46 L 42 54"
-              stroke="#2d5a3d" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <!-- Location pin centered -->
-        <path d="M 32 18 C 27 18, 24 22, 24 27 C 24 33, 32 44, 32 44 C 32 44, 40 33, 40 27 C 40 22, 37 18, 32 18 Z"
-              fill="#4a8c61"/>
-        <circle cx="32" cy="27" r="3.5" fill="#ffffff"/>
-      </svg>
-      <span class="wordmark">ZoningTrack</span>
-    </a>
+    <a href="/" class="brand-logo"><img src="/logo.svg" alt="ZoningTrack" class="brand-img"></a>
     <nav class="brand-nav">
       <a href="/dashboard">Dashboard</a>
       <a href="/about">About</a>

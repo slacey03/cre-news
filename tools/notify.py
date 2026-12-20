@@ -134,7 +134,7 @@ def token_for(conn, uid, token):
 
 
 # ---------- email rendering ----------
-NAVY, INK, SOFT, RULE = "#2d5a3d", "#1b2330", "#5b6573", "#e3e7ec"
+NAVY, INK, SOFT, RULE = "#237449", "#1b2330", "#5b6573", "#e3e7ec"
 
 
 def e(s): return html.escape(str(s or ""))

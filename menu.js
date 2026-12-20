@@ -24,7 +24,7 @@
       .zt-more > button { display: inline-flex; align-items: center; gap: 7px; font: inherit; letter-spacing: inherit; text-transform: inherit;
         color: inherit; background: none; border: 1px solid transparent; border-radius: 4px; padding: 6px 8px; margin: 0; cursor: pointer; }
       .zt-more > button:hover, .zt-more > button[aria-expanded="true"] { border-color: #E1E5EB; background: #F3F5F8; color: #111417; }
-      .zt-more > button.here { color: #2d5a3d; }
+      .zt-more > button.here { color: #237449; }
       .zt-more svg { width: 18px; height: 18px; display: block; }
       .zt-menu { position: fixed; z-index: 2000; min-width: 270px; background: #fff; border: 1px solid #E1E5EB; border-radius: 10px;
         box-shadow: 0 12px 32px rgba(17,20,23,.14); padding: 6px; display: none; text-transform: none; letter-spacing: 0; }
@@ -33,7 +33,7 @@
       .zt-menu a:hover, .zt-menu a:focus { background: #F3F5F8; outline: none; }
       .zt-menu a.on { background: #EEF6F1; }
       .zt-menu b { display: block; font: 700 15px 'DM Sans', sans-serif; color: #111417; }
-      .zt-menu a.on b { color: #2d5a3d; }
+      .zt-menu a.on b { color: #237449; }
       .zt-menu span { display: block; font: 13px 'DM Sans', sans-serif; color: #646B74; margin-top: 2px; }`;
     document.head.appendChild(css);
     const wrap = document.createElement('div');

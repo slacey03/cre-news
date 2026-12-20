@@ -33,8 +33,8 @@
     --ink-soft: #2B2F35;
     --ink-faded: #646B74;
     --rule: #E1E5EB;
-    --primary: #2d5a3d;
-    --primary-dark: #1f3f2a;
+    --primary: #237449;
+    --primary-dark: #1a5a37;
     --accent: #4a8c61;
     --accent-soft: #9fc9ad;
   }
@@ -56,7 +56,7 @@
     position: fixed;
     inset: 0;
     background-image:
-      radial-gradient(circle at 15% 25%, rgba(45, 90, 61, 0.025) 0%, transparent 50%),
+      radial-gradient(circle at 15% 25%, rgba(35, 116, 73, 0.025) 0%, transparent 50%),
       radial-gradient(circle at 85% 75%, rgba(74, 140, 97, 0.02) 0%, transparent 50%);
     pointer-events: none;
     z-index: 0;
@@ -165,14 +165,14 @@
   .brand-nav a.nav-login { border: 1px solid var(--rule); padding: 7px 12px 6px; border-radius: 3px; color: var(--ink-soft); }
   .brand-nav a.nav-login:hover { border-color: var(--primary); color: var(--primary); }
   .brand-nav a.nav-signup { background: var(--primary); color: #fff; padding: 7px 12px 6px; border-radius: 3px; border-bottom: none; }
-  .brand-nav a.nav-signup:hover { background: var(--primary-dark, #1f3f2a); color: #fff; }
+  .brand-nav a.nav-signup:hover { background: var(--primary-dark, #1a5a37); color: #fff; }
   .brand-nav a.nav-login.active, .brand-nav a.nav-signup.active { border-bottom: none; }
   @media (max-width: 768px) { .brand-nav { flex-wrap: wrap; row-gap: 10px; } }
 
   .login-card { max-width: 520px; border: 1px solid var(--rule); border-left: 3px solid var(--primary); border-radius: 4px; background: var(--bg-alt); padding: 28px 30px; margin: 8px 0 24px; }
   .login-card label { display: block; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-faded); margin-bottom: 8px; }
   .login-card input { width: 100%; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 3px; font-family: 'DM Sans', sans-serif; font-size: 15px; background: var(--bg); outline: none; margin-bottom: 14px; }
-  .login-card input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(45, 90, 61, 0.1); }
+  .login-card input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(35, 116, 73, 0.1); }
   .login-card .btn { cursor: pointer; }
   .login-card .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
   .msg { margin-top: 16px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
@@ -209,6 +209,8 @@
     .brand-nav a.active:not(.nav-signup):not(.nav-login)::after { bottom: -6px !important; }
   }
   @media (max-width: 360px) { .brand-nav { gap: 9px !important; font-size: 9px !important; letter-spacing: 0.03em !important; } .brand-nav a.nav-login, .brand-nav a.nav-signup { padding: 6px 7px 5px !important; } }
+  .brand-logo .brand-img { height: 46px; width: auto; display: block; }
+  @media (max-width: 600px) { .brand-logo .brand-img { height: 38px; } }
 </style>
 <script src="/menu.js" defer></script>
 </head>
@@ -216,19 +218,7 @@
 
 <div class="container">
   <div class="brand-bar">
-    <a href="/" class="brand-logo">
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="3" y="3" width="58" height="58" rx="10" ry="10" fill="none" stroke="#2d5a3d" stroke-width="3"/>
-        <!-- Stylized zoning map grid lines -->
-        <path d="M 14 18 L 26 18 M 30 18 L 50 18 M 14 26 L 22 26 M 42 26 L 50 26 M 14 38 L 22 38 M 42 38 L 50 38 M 14 50 L 26 50 M 38 50 L 50 50 M 22 14 L 22 22 M 50 14 L 50 30 M 14 30 L 26 30 M 14 42 L 22 42 M 38 42 L 50 42 M 26 46 L 26 54 M 42 46 L 42 54"
-              stroke="#2d5a3d" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <!-- Location pin centered -->
-        <path d="M 32 18 C 27 18, 24 22, 24 27 C 24 33, 32 44, 32 44 C 32 44, 40 33, 40 27 C 40 22, 37 18, 32 18 Z"
-              fill="#4a8c61"/>
-        <circle cx="32" cy="27" r="3.5" fill="#ffffff"/>
-      </svg>
-      <span class="wordmark">ZoningTrack</span>
-    </a>
+    <a href="/" class="brand-logo"><img src="/logo.svg" alt="ZoningTrack" class="brand-img"></a>
     <nav class="brand-nav">
       <a href="/dashboard">Dashboard</a>
       <a href="/about">About</a>

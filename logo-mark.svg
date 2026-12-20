@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 358 324 281"><g fill="none" stroke="#237449" stroke-width="6.6" stroke-linecap="square" stroke-linejoin="miter">
+ <rect x="234" y="370.5" width="300" height="256" rx="24" stroke-width="8.4"/>
+ <path d="M260 503 V397 H422.3 V430"/>
+ <path d="M260 512.5 V600 H402.7 V571.7 H311.7 V600"/>
+ <path d="M277.3 397 V453"/>
+ <path d="M295.7 397 V437.7 H324"/>
+ <path d="M359 556.7 H310 A32.7 32.7 0 0 1 277.3 524 V469.3 H295.7 V514 A28.7 28.7 0 0 0 324.4 542.7 H356" stroke-linecap="butt"/>
+ <path d="M426.7 496.5 A25 25 0 0 1 451 521.5 V533 H401" stroke-linecap="butt"/>
+ <path d="M394 546.7 H420 A30 30 0 0 1 450 576.7 V606.7 H467" stroke-linecap="butt"/>
+ <path d="M389 557.3 H415 A23.3 23.3 0 0 1 438.3 580.6 V606.7" stroke-linecap="butt"/>
+ <path d="M449.3 396 H507.3 V457.7 H462 A12.7 12.7 0 0 1 449.3 445 Z"/>
+ <rect x="469.3" y="485" width="40" height="86"/>
+ <rect x="482.7" y="585" width="26.6" height="19.3"/>
+</g>
+<path fill="#237449" fill-rule="evenodd" d="M376.5 554 C366 534, 327 492, 327 464 A49.5 49.5 0 0 1 426 464 C426 492, 387 534, 376.5 554 Z M376.5 445 A19 19 0 1 0 376.5 483 A19 19 0 1 0 376.5 445 Z"/></svg>

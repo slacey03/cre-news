@@ -32,11 +32,11 @@
     --ink-soft: #2B2F35;
     --ink-faded: #646B74;
     --rule: #E1E5EB;            /* subtle dividers */
-    --primary: #2d5a3d;         /* primary green */
-    --primary-dark: #1f3f2a;
+    --primary: #237449;         /* primary green */
+    --primary-dark: #1a5a37;
     --accent: #4a8c61;          /* accent green */
     --accent-soft: #9fc9ad;     /* light green (text on dark) */
-    --good: #2d5a3d;
+    --good: #237449;
     --warn: #3D5573;
     --danger: #8b3a2a;
   }
@@ -58,7 +58,7 @@
     position: fixed;
     inset: 0;
     background-image:
-      radial-gradient(circle at 15% 25%, rgba(45, 90, 61, 0.025) 0%, transparent 50%),
+      radial-gradient(circle at 15% 25%, rgba(35, 116, 73, 0.025) 0%, transparent 50%),
       radial-gradient(circle at 85% 75%, rgba(74, 140, 97, 0.02) 0%, transparent 50%);
     pointer-events: none;
     z-index: 0;
@@ -249,7 +249,7 @@
   }
   .search:focus {
     border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(45, 90, 61, 0.1);
+    box-shadow: 0 0 0 3px rgba(35, 116, 73, 0.1);
   }
   .search::placeholder { color: var(--ink-faded); }
 
@@ -598,7 +598,7 @@
   .brand-nav a.nav-login { border: 1px solid var(--rule); padding: 7px 12px 6px; border-radius: 3px; color: var(--ink-soft); }
   .brand-nav a.nav-login:hover { border-color: var(--primary); color: var(--primary); }
   .brand-nav a.nav-signup { background: var(--primary); color: #fff; padding: 7px 12px 6px; border-radius: 3px; border-bottom: none; }
-  .brand-nav a.nav-signup:hover { background: var(--primary-dark, #1f3f2a); color: #fff; }
+  .brand-nav a.nav-signup:hover { background: var(--primary-dark, #1a5a37); color: #fff; }
   .brand-nav a.nav-login.active, .brand-nav a.nav-signup.active { border-bottom: none; }
   @media (max-width: 768px) { .brand-nav { flex-wrap: wrap; row-gap: 10px; } }
   /* ZoningTrack navy design (Nov 2026): white base, black text, green = brand, navy = action/navigation, cool gray panels */
@@ -637,6 +637,8 @@
     .filter-group { overflow-x: auto; scrollbar-width: none; }
     .filter-btn { flex: 0 0 auto; }
   }
+  .brand-logo .brand-img { height: 46px; width: auto; display: block; }
+  @media (max-width: 600px) { .brand-logo .brand-img { height: 38px; } }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <style>
@@ -646,7 +648,7 @@
   #news-map { height: 380px; }
   .leaflet-popup-content { margin: 12px 14px; font-family: 'DM Sans', sans-serif; font-size: 13px; line-height: 1.45; max-height: 260px; overflow: auto; }
   .leaflet-popup-content h4 { margin: 0 0 6px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #646B74; font-weight: 500; }
-  .leaflet-popup-content a { color: #2d5a3d; text-decoration: none; display: block; margin: 0 0 6px; }
+  .leaflet-popup-content a { color: #237449; text-decoration: none; display: block; margin: 0 0 6px; }
   .leaflet-popup-content a:hover { text-decoration: underline; }
   .leaflet-popup-content small { color: #646B74; }
   .nt-count { background: transparent; border: 0; box-shadow: none; color: #fff; font: 500 11px "DM Sans", sans-serif; padding: 0; }
@@ -661,19 +663,7 @@
 <div class="container">
   <!-- Parent brand bar: ZoningTrack -->
   <div class="brand-bar">
-    <a href="/" class="brand-logo">
-      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="3" y="3" width="58" height="58" rx="10" ry="10" fill="none" stroke="#2d5a3d" stroke-width="3"/>
-        <!-- Stylized zoning map grid lines -->
-        <path d="M 14 18 L 26 18 M 30 18 L 50 18 M 14 26 L 22 26 M 42 26 L 50 26 M 14 38 L 22 38 M 42 38 L 50 38 M 14 50 L 26 50 M 38 50 L 50 50 M 22 14 L 22 22 M 50 14 L 50 30 M 14 30 L 26 30 M 14 42 L 22 42 M 38 42 L 50 42 M 26 46 L 26 54 M 42 46 L 42 54"
-              stroke="#2d5a3d" stroke-width="2" fill="none" stroke-linecap="round"/>
-        <!-- Location pin centered -->
-        <path d="M 32 18 C 27 18, 24 22, 24 27 C 24 33, 32 44, 32 44 C 32 44, 40 33, 40 27 C 40 22, 37 18, 32 18 Z"
-              fill="#4a8c61"/>
-        <circle cx="32" cy="27" r="3.5" fill="#ffffff"/>
-      </svg>
-      <span class="wordmark">ZoningTrack</span>
-    </a>
+    <a href="/" class="brand-logo"><img src="/logo.svg" alt="ZoningTrack" class="brand-img"></a>
     <nav class="brand-nav">
       <a href="/dashboard">Dashboard</a>
       <a href="/about">About</a>
@@ -741,7 +731,7 @@
   </div>
 
   <div class="news-map-wrap">
-    <div class="news-map-head"><span id="news-map-count">Stories by town</span><span><span style="color:#D85A30">●</span> exact project location &nbsp; <span style="color:#2d5a3d">○</span> somewhere in the town or county</span></div>
+    <div class="news-map-head"><span id="news-map-count">Stories by town</span><span><span style="color:#D85A30">●</span> exact project location &nbsp; <span style="color:#237449">○</span> somewhere in the town or county</span></div>
     <div id="news-map"></div>
   </div>
   <div class="articles" id="articles"></div>
@@ -932,7 +922,7 @@ function statusLine(p) {
   if (!p.status) return '';
   const quiet = p.status === 'approved' && p.last && p.last < new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
   const label = p.status === 'completed' ? 'Completed / opened' : quiet ? 'Approved · no recent activity' : p.status.charAt(0).toUpperCase() + p.status.slice(1);
-  return `<div style="margin:-2px 0 8px;font-size:12px;color:#2d5a3d"><b>Status now:</b> ${label}${p.last ? ' · last activity ' + new Date(p.last + 'T12:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : ''}</div>`;
+  return `<div style="margin:-2px 0 8px;font-size:12px;color:#237449"><b>Status now:</b> ${label}${p.last ? ' · last activity ' + new Date(p.last + 'T12:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : ''}</div>`;
 }
 function drawNewsMap() {
   const list = newsList;
@@ -958,7 +948,7 @@ function drawNewsMap() {
       items.forEach((a, i) => {
         const r = 16 + 13 * Math.sqrt(i), ang = i * 2.39996;   // sunflower spiral: evenly spaced, no overlaps
         const p = newsMap.layerPointToLatLng(L.point(c.x + r * Math.cos(ang), c.y + r * Math.sin(ang)));
-        L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 2, fillColor: '#2d5a3d', fillOpacity: .25 })
+        L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 2, fillColor: '#237449', fillOpacity: .25 })
           .bindPopup(`<h4>${esc(g.place)}</h4><a href="${esc(a.link)}" target="_blank" rel="noopener">${clean(a.title)}</a><small>${esc(a.outlet || a.source || '')}</small>`)
           .bindTooltip(clean(a.title), { direction: 'top' })
           .addTo(newsLayer);
@@ -966,7 +956,7 @@ function drawNewsMap() {
       return;
     }
     const r = Math.min(26, 7 + Math.sqrt(n) * 3.2);
-    const m = L.circleMarker(g.pt, { radius: r, color: '#ffffff', weight: 1.5, fillColor: '#2d5a3d', fillOpacity: .85 });
+    const m = L.circleMarker(g.pt, { radius: r, color: '#ffffff', weight: 1.5, fillColor: '#237449', fillOpacity: .85 });
     m.bindPopup(`<h4>${esc(g.place)} · ${n} stor${n === 1 ? 'y' : 'ies'}</h4>` + items.slice(0, 12).map(a =>
       `<a href="${esc(a.link)}" target="_blank" rel="noopener">${clean(a.title)}</a>`).join('') +
       (n > 12 ? `<small>zoom in to see each story as its own pin</small>` : ''));
@@ -1207,7 +1197,7 @@ function showTeaser(signedIn) {
       <h3 style="font-family:'Playfair Display',serif;font-size:24px;margin:0 0 8px">Every development story in Pennsylvania, in one place</h3>
       <p style="margin:0 0 18px">NewsTracker follows more than 180 news sources across all 67 counties, with a map, county filters and links to tracked projects.
       ${signedIn ? 'Your plan doesn\'t include NewsTracker yet.' : 'Try it free for 7 days, no card needed.'}</p>
-      <a class="nav-signup" style="display:inline-block;padding:12px 18px;border-radius:3px;background:#2d5a3d;color:#fff;text-decoration:none;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase"
+      <a class="nav-signup" style="display:inline-block;padding:12px 18px;border-radius:3px;background:#237449;color:#fff;text-decoration:none;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase"
          href="${signedIn ? '/pricing' : '/signup'}">${signedIn ? 'See plans' : 'Start free trial'}</a>
       ${signedIn ? '' : '<p style="margin:14px 0 0;font-size:13px">Already a member? <a href="/login?next=/newstracker">Log in</a></p>'}</div>`;
   });
