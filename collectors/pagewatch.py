@@ -253,7 +253,7 @@ SITES = [
         ("https://mtpennborough.com/meeting-agendas", None, {"default": "Borough Council"}),
         ("https://mtpennborough.com/meeting-minutes", None, {"default": "Borough Council", "kind": "minutes"})]),
     ("centre-berks", "Centre Township", "Berks", [
-        ("https://centretownship.com/meeting-minutes/", None, {"default": "Board of Supervisors", "kind": "minutes"})]),
+        ("https://centretownship.com/meetings/", None, {"default": "Board of Supervisors", "kind": "minutes"})]),
     ("hereford-berks", "Hereford Township", "Berks", [
         ("https://www.herefordtownship.org/minutes-and-agendas", None, {"default": "Board of Supervisors"})]),
     ("albany-berks", "Albany Township", "Berks", [
