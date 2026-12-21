@@ -14,6 +14,21 @@
   "title": "Township Council Meeting Agenda (PDF)",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_01052026-174"
  },
+ "agenda_01052027-217": {
+  "board": "Planning Commission",
+  "chars": 443,
+  "collected_at": "2026-12-21T19:51:32+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_01052027-217",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting - Cancellation Notice (PDF)",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_01052027-217"
+ },
  "agenda_01062026-173": {
   "board": "Planning Commission",
   "chars": 246,
@@ -28,6 +43,21 @@
   "pages": 1,
   "title": "Planning Commission Meeting - Cancellation Notice (PDF)",
   "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_01062026-173"
+ },
+ "agenda_01112027-216": {
+  "board": "Zoning Hearing Board",
+  "chars": 4264,
+  "collected_at": "2026-12-21T19:51:42+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_01112027-216",
+  "kind": "agenda",
+  "meeting_date": "2027-01-11",
+  "municipality": "Bristol Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Zoning Hearing Board Regular Meeting Agenda (PDF)",
+  "url": "https://www.bristoltwppa.gov/AgendaCenter/ViewFile/Agenda/_01112027-216"
  },
  "agenda_01122026-172": {
   "board": "Zoning Hearing Board",
