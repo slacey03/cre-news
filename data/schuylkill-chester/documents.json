@@ -1093,5 +1093,20 @@
   "pages": 6,
   "title": "Board of Supervisors Minutes",
   "url": "https://schuylkilltwp.org/AgendaCenter/ViewFile/Minutes/_10262026-311"
+ },
+ "minutes_11092026-315": {
+  "board": "Board of Supervisors",
+  "chars": 9151,
+  "collected_at": "2026-12-21T19:51:32+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_11092026-315",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Schuylkill Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://schuylkilltwp.org/AgendaCenter/ViewFile/Minutes/_11092026-315"
  }
 }

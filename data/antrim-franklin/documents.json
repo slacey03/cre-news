@@ -779,6 +779,21 @@
   "title": "Board of Supervisors Regular Meeting Agenda",
   "url": "https://www.twp.antrim.pa.us/AgendaCenter/ViewFile/Agenda/_12082026-129"
  },
+ "agenda_12212026-130": {
+  "board": "Antrim Township Municipal Authority",
+  "chars": 3218,
+  "collected_at": "2026-12-21T19:51:32+00:00",
+  "county": "Franklin",
+  "doc_id": "agenda_12212026-130",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Antrim Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Antrim Township Municipal Authority Regular Meeting Agenda",
+  "url": "https://www.twp.antrim.pa.us/AgendaCenter/ViewFile/Agenda/_12212026-130"
+ },
  "minutes_01052026-35": {
   "board": "Board of Supervisors",
   "chars": 15574,
