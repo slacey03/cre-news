@@ -644,6 +644,21 @@
   "title": "Planning Commission Agenda",
   "url": "https://www.paradisetownship.com/AgendaCenter/ViewFile/Agenda/_12082026-148"
  },
+ "agenda_12212026-150": {
+  "board": "Board of Supervisors",
+  "chars": 1645,
+  "collected_at": "2026-12-21T19:51:56+00:00",
+  "county": "Monroe",
+  "doc_id": "agenda_12212026-150",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Paradise Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Regular Business Meeting",
+  "url": "https://www.paradisetownship.com/AgendaCenter/ViewFile/Agenda/_12212026-150"
+ },
  "minutes_01052026-21": {
   "board": "Board of Supervisors",
   "chars": 5074,
