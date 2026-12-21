@@ -854,6 +854,21 @@
   "title": "View Minutes",
   "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/04/1.22.2026-Minutes.pdf"
  },
+ "minutes6db6c71e8c6f": {
+  "board": "Township Meetings",
+  "chars": 5100,
+  "collected_at": "2026-12-21T19:56:57+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "Nether Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
+  "title": "View Minutes",
+  "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/12/11.19.2026-Minutes.pdf"
+ },
  "minutes748191d534bb": {
   "board": "Township Meetings",
   "chars": 5766,
@@ -1094,6 +1109,21 @@
   "title": "View Minutes",
   "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/08/4.23.2026-Minutes.pdf"
  },
+ "minutese1f1b089b1fb": {
+  "board": "Township Meetings",
+  "chars": 9017,
+  "collected_at": "2026-12-21T19:56:52+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Nether Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
+  "title": "View Minutes",
+  "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/12/11.12.2026-Minutes.pdf"
+ },
  "minutese3a3ddd520eb": {
   "board": "Township Meetings",
   "chars": 7200,
@@ -1123,6 +1153,21 @@
   "source_page": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
   "title": "View Minutes",
   "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/09/1.5.2026-Minutes-re-org.pdf"
+ },
+ "minutesf7a6d5db5858": {
+  "board": "Township Meetings",
+  "chars": 7033,
+  "collected_at": "2026-12-21T19:56:47+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-10-22",
+  "municipality": "Nether Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/",
+  "title": "View Minutes",
+  "url": "https://netherprovidence.org/wordpress/wp-content/uploads/2026/12/10.22.2026-Minutes.pdf"
  },
  "minutesfa0908f85a83": {
   "board": "Township Meetings",

@@ -29,6 +29,21 @@
   "title": "Wednesday, December 16",
   "url": "http://www.eastpennsboro.net/December 16, 2026 Workshop Agenda.pdf?t=202612151558270"
  },
+ "agenda43a7c3d0f4a1": {
+  "board": "Board of Commissioners",
+  "chars": 976,
+  "collected_at": "2026-12-21T19:54:47+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "here",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 Workshop Agenda.pdf?t=202612211343530"
+ },
  "agenda43ad1d035e4b": {
   "board": "Board of Commissioners",
   "chars": 976,
@@ -73,6 +88,21 @@
   "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
   "title": "here",
   "url": "http://www.eastpennsboro.net/11.2.26 Agenda.pdf?t=202611101529010"
+ },
+ "agenda6f9ef08a409a": {
+  "board": "Board of Commissioners",
+  "chars": 3035,
+  "collected_at": "2026-12-21T19:54:42+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "here",
+  "url": "http://www.eastpennsboro.net/December 16, 2026 BoC Meeting Agenda.pdf?t=202612211343400"
  },
  "agenda8df1cf63ef76": {
   "board": "Board of Commissioners",
@@ -148,5 +178,20 @@
   "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
   "title": "here",
   "url": "http://www.eastpennsboro.net/December 7, 2026 Special Budget Meeting Agenda.pdf?t=202612161450320"
+ },
+ "agendaf9e65948e985": {
+  "board": "Board of Commissioners",
+  "chars": 1383,
+  "collected_at": "2026-12-21T19:54:52+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "East Pennsboro Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.eastpennsboro.net/government/townshipmeetings.php",
+  "title": "here",
+  "url": "http://www.eastpennsboro.net/EPTA Final Agenda - 12-17-26.pdf?t=202612211345270"
  }
 }

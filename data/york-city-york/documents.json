@@ -869,6 +869,21 @@
   "title": "9-September 14 2026 Agenda with motions for Board-Spanish",
   "url": "https://www.yorkcity.org/wp-content/uploads/2026/09/9-September-14-2026-Agenda-with-motions-for-Board-Spanish-1.pdf"
  },
+ "agenda8fce42be48ec": {
+  "board": "City Council",
+  "chars": 8592,
+  "collected_at": "2026-12-21T19:51:52+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of York",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.yorkcity.org/government/city-council/agendas/",
+  "title": "December 28, 2026 \u2013 Agenda",
+  "url": "https://www.yorkcity.org/wp-content/uploads/2026/12/12-28-26-Agenda-Continued-from-12-15-26.pdf"
+ },
  "agenda90c49e209c86": {
   "board": "Planning Commission",
   "chars": 2714,

@@ -269,6 +269,21 @@
   "title": "Agenda",
   "url": "https://monessen.us/wp-content/uploads/2026/06/June-11-2026-Work-Session-Agenda.pdf"
  },
+ "agenda4beb91e865cd": {
+  "board": "Borough Council",
+  "chars": 4690,
+  "collected_at": "2026-12-21T19:56:05+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "City of Monessen",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.cityofmonessen.com/meeting-minutes/",
+  "title": "Agenda",
+  "url": "https://www.cityofmonessen.com/wp-content/uploads/2026/12/Council-Meeting-12-21-2026-1.pdf"
+ },
  "agenda4ea0a3a8fd07": {
   "board": "Borough Council",
   "chars": 4890,

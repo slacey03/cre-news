@@ -306,5 +306,12 @@
 "found": 2190,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-21T20:14:20+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://eastgoshen.org/boards/board-of-supervisors/: HTTPSConnectionPool(host='eastgoshen.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eastgoshen.org', port=443) at 0x7ff6020c6450>, 'Connection to eastgoshen.org timed out. (connect"
 }
 ]
