@@ -201,7 +201,9 @@ appeal request application project property properties building buildings phase 
 group holdings estate real the and for with from residential commercial industrial mixed use center plaza park
 village crossing square place court ridge creek farm farms hill hills new old upper lower main construction data
 improvements improvement landscaping green great memorial heritage renovation renovations addition expansion store
-stores office offices center centre services service""".split())
+stores office offices center centre services service
+engineering engineers engineer design designs designed revised revision consulting consultants surveying surveyors
+infrastructure state first""".split())   # words every title block carries (engineering firm, "State Route", revisions)
 
 
 def _words(*vals):
