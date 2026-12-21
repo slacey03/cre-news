@@ -1,17 +1,12 @@
-"""Probe: candidates after cap change; spot-check today's links."""
-import os, sys, re, random
+"""Probe: refresh West Brandywine plan postings; county check on portal towns."""
+import os, sys, json
 sys.path.insert(0, os.path.dirname(__file__)); sys.argv=[sys.argv[0]]
 from db import connect
-import plan_sheets as P
-c=connect(); C=c.execute(P.CANDIDATES,(P.DETECTOR,1000)).fetchall(); print("CAND",len(C),[x[0] for x in C][:8])
-print("NOW",c.execute("select count(*),count(distinct project_id) from plan_links").fetchone())
-m=lambda s: re.sub(r'\S+@\S+|\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}','[x]',str(s))
-R=c.execute("""select l.document_id,l.page,l.how,p.name,p.address,left(regexp_replace(s.text,'\\s+',' ','g'),170) from plan_links l join pipeline p on p.id=l.project_id join plan_sheets s using(document_id,page)
- where s.created_at > now()-interval '3 hours'""").fetchall()
-random.seed(1); seen=set(); n=0; random.shuffle(R)
-for r in R:
-    if (r[0],r[3]) in seen: continue
-    seen.add((r[0],r[3])); n+=1
-    if n<=45: print("L",m(r))
-print("PLANPOST docs", c.execute("select municipality_key,count(*) from documents where meta->>'plan_post'='true' group by 1").fetchall())
-print("HEALTH left", c.execute("select count(*) from documents where extracted_at is null").fetchone())
+c=connect(); k='west-brandywine-chester'; d=json.load(open(f'data/{k}/documents.json')); n=0
+for i,v in d.items():
+    t=open(f'data/{k}/text/{i}.txt').read().replace("\x00","")
+    n+=c.execute("update documents set body=%s, chars=%s, meta=coalesce(meta,'{}'::jsonb)||'{\"plan_post\":true}'::jsonb, extracted_at=null where id=%s and coalesce(meta->>'plan_post','')<>'true'",(t,len(t),f'{k}/{i}')).rowcount
+for b,l in (('Planning Commission','Planning%'),('Zoning Hearing','Zoning Hearing%')):
+    print("boards",c.execute("update documents set board=%s where municipality_key in ('ferguson-centre','pine-allegheny') and board ~ '20[0-9][0-9]' and board ilike %s",(b,'%'+l)).rowcount)
+c.commit(); print("updated",n)
+print(c.execute("select municipality_key,count(*),count(*) filter (where extracted_at is null) from documents where meta->>'plan_post'='true' group by 1").fetchall())

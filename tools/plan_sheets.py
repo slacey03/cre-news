@@ -211,7 +211,7 @@ village crossing square place court ridge creek farm farms hill hills new old up
 improvements improvement landscaping green great memorial heritage renovation renovations addition expansion store
 stores office offices center centre services service
 engineering engineers engineer design designs designed revised revision consulting consultants surveying surveyors
-infrastructure state first""".split())   # words every title block carries (engineering firm, "State Route", revisions)
+infrastructure state first facility facilities storm stormwater surface agreement""".split())   # words every title block carries (engineering firm, "State Route", revisions)
 
 
 def _words(*vals):
@@ -282,7 +282,7 @@ def between(rows, taken):
 
 
 # Ordinances, policies and studies have no plan set of their own: sheets in the same packet belong to other items.
-NOT_A_SITE = re.compile(r"\bordinance|\bresolution\b|text amendment|\bamendments\b|\bchapter \d|comprehensive plan|\bbudget\b|capital improvement", re.I)
+NOT_A_SITE = re.compile(r"\bordinance|\bresolution\b|text amendment|\bamendments\b|\bchapter \d|comprehensive plan|\bbudget\b|capital improvement|\bopen space(,? and [a-z ]+)? plan\b|recreation plan|parks for all", re.I)
 
 
 def assign(conn):
