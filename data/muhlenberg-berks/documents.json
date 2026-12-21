@@ -374,6 +374,21 @@
   "text": "November 16, 2026 BOC Agenda v2",
   "url": "https://muhlenbergtwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3708,plainText=false)"
  },
+ "agenda_board-of-commissioners_2026-12-21_948b66c8f9": {
+  "board": "Board of Commissioners",
+  "chars": 3379,
+  "collected_at": "2026-12-21T19:51:45+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Muhlenberg Township",
+  "ocr": false,
+  "pages": 3,
+  "sha256": "948b66c8f9b10c88ad30597d1959d17e4cda1dfc6b83da043b2c03738a8003aa",
+  "source_page": "https://muhlenbergtwppa.portal.civicclerk.com/event/536/files",
+  "text": "December 21, 2026 BOC Agenda",
+  "url": "https://muhlenbergtwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3722,plainText=false)"
+ },
  "agenda_general_2026-10-31_a26cde78fa": {
   "board": "General",
   "chars": 285,

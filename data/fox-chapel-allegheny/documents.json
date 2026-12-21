@@ -314,6 +314,21 @@
   "text": "Borough Council November 16, 2026 Agenda",
   "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7449,plainText=false)"
  },
+ "agenda_borough-council_2026-12-21_b0efb42e6e": {
+  "board": "Borough Council",
+  "chars": 3786,
+  "collected_at": "2026-12-21T19:51:45+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Fox Chapel Borough",
+  "ocr": false,
+  "pages": 2,
+  "sha256": "b0efb42e6e322b5a87b6f00ab857c095151ee5a02664f9633edf72e9a73f43f5",
+  "source_page": "https://foxchapelpa.portal.civicclerk.com/event/1160/files",
+  "text": "Borough Council December 21, 2026",
+  "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9458,plainText=false)"
+ },
  "agenda_general_2026-06-02_2bff45cd7c": {
   "board": "General",
   "chars": 466,
@@ -1198,5 +1213,20 @@
   "source_page": "https://foxchapelpa.portal.civicclerk.com/event/1159/files",
   "text": "Borough Council November 16, 2026 Agenda Packet_p",
   "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7453,plainText=false)"
+ },
+ "packet_borough-council_2026-12-21_c9187b0dc7": {
+  "board": "Borough Council",
+  "chars": 64525,
+  "collected_at": "2026-12-21T19:51:52+00:00",
+  "county": "Allegheny",
+  "kind": "packet",
+  "meeting_date": "2026-12-21",
+  "municipality": "Fox Chapel Borough",
+  "ocr": false,
+  "pages": 46,
+  "sha256": "c9187b0dc7adfd8e0291198b28224d735429787b1e825465729b8a8365626eac",
+  "source_page": "https://foxchapelpa.portal.civicclerk.com/event/1160/files",
+  "text": "Borough Council December 21, 2026_p",
+  "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9462,plainText=false)"
  }
 }
