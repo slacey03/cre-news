@@ -368,7 +368,7 @@ def build(rows):
                                 [r.get("name") for r in g]),
             stage=cur_stage, outcome=latest("outcome"), request=latest("request"),
             status=status_of(cur_stage, latest("outcome"), None, g[-1].get("meeting_date"), TODAY,
-                             direct=any(str(r.get("document_id") or "").split("/")[0] == m for r in g)),
+                             direct=any(str(r.get("document_id") or "").split("/")[0].removesuffix("-plans") == m for r in g)),
             boards=sorted({r["board"] for r in g if r.get("board")}),
             first_seen=g[0].get("meeting_date"), last_seen=g[-1].get("meeting_date"), mentions=len(g),
             timeline=timeline)

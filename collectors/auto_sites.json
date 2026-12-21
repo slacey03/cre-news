@@ -112,6 +112,15 @@
     "https://www.archbaldpa.gov/agenda_detail_T7_R207.php",
     "Planning Commission",
     {}
+   ],
+   [
+    "https://www.archbaldpa.gov/departments/conditional_use_applications/index.php",
+    "Borough Council",
+    {
+     "undated": true,
+     "match": "^(?!.*dropbox).*(site plan|decision|conditional use application)",
+     "keep": true
+    }
    ]
   ]
  },
@@ -4525,6 +4534,15 @@
     "https://swataratwp.com/all-board-of-commissioners-meeting-audios/2025-board-of-commissioners-meeting-agendas/",
     "Board of Commissioners",
     {}
+   ],
+   [
+    "https://swataratwp.com/active-land-development-subdivision-plans/",
+    "Planning Commission",
+    {
+     "undated": true,
+     "keep": true,
+     "match": "^(?!.*(fee schedule|checklist|ordinance))"
+    }
    ]
   ]
  },

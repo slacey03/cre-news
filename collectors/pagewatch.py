@@ -306,7 +306,7 @@ SITES = [
     # Agenda Center is empty, but the Land Development page posts each current project's plans (undated: first-seen date)
     ("west-brandywine-chester", "West Brandywine Township", "Chester", [
         ("https://www.wbrandywine.org/254/Land-Development-Updates", PC,
-         {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*(flyer|(opponents|supervisors) exhibits))"})]),
+         {"undated": True, "keep": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*(flyer|(opponents|supervisors) exhibits))"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),
@@ -319,6 +319,30 @@ SITES = [
          {"follow": r"/meetings/20\d\d/planning-commission/"}),
         ("https://www.bethlehem-pa.gov/calendar-planning-zoning/?y={y}&m={m}", ZHB,
          {"follow": r"/meetings/20\d\d/zoning-hearing-board/"})]),
+]
+
+# Pages where a town posts the plans of its current projects, for towns whose meetings another collector reads.
+# They save to their own folder (<town>-plans, so two jobs never write one folder); tools/load_supabase.py files them
+# under the town itself. Found Dec 21, 2026 by scanning 667 town sites for plan pages.
+_CPDOC = r"/DocumentCenter/View/\d+"
+_NOT_REPORT = r"^(?!.*(traffic|erosion|environmental|fiscal|stormwater|investigation|act.2|settlement|appeal decision|withdrawal|geotech|zoning map|calendar|leaf))"
+SITES += [
+    ("uwchlan-chester-plans", "Uwchlan Township", "Chester", [
+        ("https://www.uwchlan.com/311/Proposed-Subdivision-and-Land-Developmen", PC, {"undated": True, "keep": True, "row": True, "doc": _CPDOC, "match": _NOT_REPORT + r".*plan"})]),
+    ("buckingham-bucks-plans", "Buckingham Township", "Bucks", [
+        ("https://www.buckinghampa.org/210/Proposed-Development", PC, {"undated": True, "keep": True, "row": True, "doc": _CPDOC})]),
+    ("red-hill-montgomery-plans", "Red Hill Borough", "Montgomery", [
+        ("https://www.redhillborough.org/1233/Borough-and-Land-Development-Projects", PC, {"undated": True, "keep": True, "row": True, "doc": _CPDOC, "match": r"main|site plan|project plan"})]),
+    ("patton-centre-plans", "Patton Township", "Centre", [
+        ("https://twp.patton.pa.us/172/Land-Development-Plans", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
+    ("downingtown-chester-plans", "Downingtown Borough", "Chester", [
+        ("https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions", PC, {"undated": True, "keep": True, "row": True, "doc": _CPDOC})]),
+    ("limerick-montgomery-plans", "Limerick Township", "Montgomery", [
+        ("https://www.limerickpa.org/437/Conditional-Use-Hearings", "Board of Supervisors", {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\bCU\b"})]),
+    ("west-bradford-chester-plans", "West Bradford Township", "Chester", [
+        ("https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
+    ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
+        ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
 ]
 
 # Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.
@@ -471,6 +495,18 @@ def archive_docs(html, page_url):
     return docs
 
 
+PLAN_POST_DAYS = 730   # plan postings stay up while a project is active: keep those posted in the last 24 months
+
+
+def posted_date(url):
+    """When a file was put on the site, where its address says so: /uploads/2026/09/ (WordPress) or ?t=20260424... (Revize)."""
+    m = re.search(r"[?&]t=(20\d\d)(\d\d)(\d\d)\d*", url)
+    if m:
+        return _d(*m.groups())
+    m = re.search(r"/uploads/(20\d\d)/(\d\d)/", url)
+    return _d(m.group(1), m.group(2), 1) if m else None
+
+
 def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_urls=()):
     """One record per dated development-board document linked from a page (duplicate links merged)."""
     opts = opts or {}
@@ -483,7 +519,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     # Use it only where it changes the path, so links on other sites keep the same URL (and the same doc_id).
     base_tag = soup.find("base", href=True)
     base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
-    best = {}
+    best, rows = {}, {}
     for a in soup.find_all("a", href=True):
         # browsers read "\" as "/" in web links (Turtle Creek: images\pdfs\2026\...) and forgive a doubled
         # scheme typo (East Franklin: "hhttps://"); do the same so those files download
@@ -498,6 +534,9 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         text = " ".join(a.get_text(" ", strip=True).replace("\xa0", " ").split())
         if url not in best or len(text) > len(best[url]):
             best[url] = text
+            if opts.get("row"):   # plan tables: links just say "Plan"; the row names the project and its submission date
+                tr = a.find_parent(["tr", "li", "p"])
+                rows[url] = " ".join(tr.get_text(" ", strip=True).replace("\xa0", " ").split())[:180] if tr else ""
     docs = []
     for url, text in best.items():
         if url in skip_urls:
@@ -506,7 +545,8 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         label = f"{text} {fname}"
         if match_rx and not match_rx.search(f"{label} {url}"):
             continue
-        if OFF_BOARD.search(label) or (NOT_MEETING.search(label) and not re.search(r"agenda|minute|hearing", label, re.I)):
+        # "keep": pages that hold only project plans, where "New Park Forest Middle School" is a project, not a parks board
+        if not opts.get("keep") and (OFF_BOARD.search(label) or (NOT_MEETING.search(label) and not re.search(r"agenda|minute|hearing", label, re.I))):
             continue
         if re.search(r"cancel", label, re.I):
             continue
@@ -514,12 +554,16 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         if not board:
             continue
         ym = re.search((opts or {}).get("ym") or r"(?!x)x", url)   # per-page year/month pattern in the URL, e.g. Agenda202611.pdf
-        meeting = (_d(ym.group(1), ym.group(2), 1) if ym else None) or parse_date(text, fname) or fallback_date
+        meeting = (_d(ym.group(1), ym.group(2), 1) if ym else None) or parse_date(text, fname, rows.get(url)) or \
+            (posted_date(url) if opts.get("undated") else None) or fallback_date
         if not meeting:
             continue
         kind = kind_of(text, fname) or (opts or {}).get("kind") or "agenda"
+        title = (fname if GENERIC_LINK.fullmatch(text) else text) or fname
+        if rows.get(url) and rows[url] != text:
+            title = f"{title} - {rows[url]}"
         docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
-                     "board": board, "kind": kind, "title": (fname if GENERIC_LINK.fullmatch(text) else text) or fname,
+                     "board": board, "kind": kind, "title": title,
                      "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
     return docs
 
@@ -604,7 +648,8 @@ def collect(site):
             out += find_docs(session_for(link).get(link).text, link, board, inner, fallback_date=when, skip_urls=site_files)
         return out
 
-    seen_meetings = set()
+    seen_meetings, plan_posts = set(), set()
+    plan_cutoff = min(cutoff, (date.today() - timedelta(days=PLAN_POST_DAYS)).isoformat())
     listing, errors = {}, []
     for page_url, board, opts in expanded:
         try:
@@ -614,8 +659,10 @@ def collect(site):
             # "undated": plan postings (pending-plans pages) often carry no date; they take the day we first see them
             first_seen = date.today() if (opts or {}).get("undated") else None
             found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
-                find_docs(resp.text, page_url, board, {k: v for k, v in (opts or {}).items() if k != "undated"}, fallback_date=first_seen)
+                find_docs(resp.text, page_url, board, opts, fallback_date=first_seen)
             for d in found:
+                if (opts or {}).get("undated"):
+                    plan_posts.add(d["doc_id"])
                 listing.setdefault(d["doc_id"], d)
             if not found:   # say what came back, so an empty page can be told from a block or a redesign
                 title = re.search(r"<title[^>]*>(.*?)</title>", resp.text, re.I | re.S)
@@ -628,7 +675,7 @@ def collect(site):
             print(f"  ! {page_url}: {str(e)[:150]}")
     if errors and not listing:
         raise RuntimeError("; ".join(errors)[:300])
-    todo = [d for d in listing.values() if d["meeting_date"] >= cutoff and d["doc_id"] not in index]
+    todo = [d for d in listing.values() if d["meeting_date"] >= (plan_cutoff if d["doc_id"] in plan_posts else cutoff) and d["doc_id"] not in index]
     FOUND[key] = len(listing)
     print(f"[{key}] {len(listing)} dated documents listed, {len(todo)} new within {LOOKBACK_DAYS} days")
     saved = dead = 0
@@ -649,10 +696,13 @@ def collect(site):
             elif r.content.startswith(b"%PDF"):
                 text, pages_n = pdf_text(r.content)
                 needs_ocr = len(text.strip()) < 50 * pages_n
-                if needs_ocr:
-                    text = ocr_text(r.content)
+                if needs_ocr:   # plan sets: the cover sheets name the project; the drawings themselves are read by plan_sheets.py
+                    text = ocr_text(r.content, 3, 4500) if d["doc_id"] in plan_posts else ocr_text(r.content)
             else:
                 raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
+            if d["doc_id"] in plan_posts:   # the page's own words for the project come first; long note sheets add nothing
+                text = f"Plan posted on the town's current-projects page: {d['title']}\n\n{text[:20000]}"
+                rec["plan_post"] = True
             rec.update(pages=pages_n, chars=len(text.strip()), needs_ocr=needs_ocr, ocr=needs_ocr)
             # PDFs can carry broken characters (lone surrogates) that can't be written as UTF-8: replace them
             text = text.encode("utf-8", "replace").decode("utf-8")

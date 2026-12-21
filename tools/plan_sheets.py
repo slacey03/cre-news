@@ -29,7 +29,7 @@ BUCKET = "plans"
 MIN_LONG_SIDE = 1200          # points (1/72 in): >= ~16.7 in
 MAX_SHEETS = 30
 DETECTOR = 2          # bump when detection changes: PDFs checked by an older detector are re-checked
-MAX_MB = 120
+MAX_MB = 400          # full plan sets run to 350 MB
 WIDTH_PX = 1600
 MAX_DOCS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 400
 DEADLINE = time.time() + 60 * int(os.environ.get("PLAN_MINUTES", "40"))
@@ -54,9 +54,9 @@ alter table plan_links enable row level security;
 CANDIDATES = """
 select d.id, d.url, exists (select 1 from projects p where p.document_id = d.id) as linked
   from documents d
- where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)') and coalesce(d.kind, '') <> 'minutes'
+ where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.meta->>'plan_post' = 'true' or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)') and coalesce(d.kind, '') <> 'minutes'
    and d.url like 'http%%'
-   and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)
+   and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB')
  order by linked desc, d.meeting_date desc
  limit %s"""
 
@@ -301,10 +301,15 @@ def assign(conn):
                 continue
             projs.setdefault(doc, {})[pid] = dict(name=name, address=address, applicant=applicant, owner=owner, parcel=parcel)
     links = []
+    # files a town posts as "the plans" of one current project: every drawing in them is that project's
+    posts = {r[0] for r in conn.execute("""select id from documents where id = any(%s) and (meta->>'plan_post' = 'true'
+              or source_page ~* 'Plans-Under-Review|active_plans|approved_plans|currentpcprojects|Land-Developments$')""", (docs,)).fetchall()}
     for doc, page, path, score, label, text in sheets:
         cands = projs.get(doc, {})
         if not cands:
             continue
+        if doc in posts and len(cands) == 1:
+            links.append((next(iter(cands)), doc, page, path, score, label, "posted by the town as this project's plans")); continue
         scored = sorted(((match_score(text, p), pid) for pid, p in cands.items()), key=lambda x: -x[0][0])
         (best, why), pid = scored[0]
         second = scored[1][0][0] if len(scored) > 1 else -1
@@ -510,9 +515,9 @@ def main():
         if n:
             stats["with_plans"] += 1; stats["sheets"] += n
             print(f"  plans: {doc_id} ({n} sheets{', project' if linked else ''})", flush=True)
-    left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)')
+    left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.meta->>'plan_post' = 'true' or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)')
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
-                             and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s)""",
+                             and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB')""",
                           (DETECTOR,)).fetchone()[0]
     if "--no-ocr" not in sys.argv:
         ocr_pass(conn)
