@@ -1,49 +1,24 @@
-"""Probe: find where towns post now."""
-import sys, os, re
+"""Probe: agenda pages of three towns + Benner."""
+import sys, os, re, time
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
 from civicplus import PoliteSession
-from concurrent.futures import ThreadPoolExecutor
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 import pagewatch as W
-T={"pine-allegheny":["https://www.twp.pine.pa.us/","https://www.twp.pine.pa.us/AgendaCenter"],
-"north-strabane":["https://www.northstrabanetwp.com/","https://www.northstrabanetwp.com/AgendaCenter"],
-"south-middleton":["https://www.smiddleton.com/","https://www.smiddleton.com/2289/Planning-Documents"],
-"harmar":["https://www.harmartownship-pa.gov/"],"bridgewater":["https://www.bridgewatertwp.us/"],
-"penn-westmoreland":["https://penntwp.org/"],"arnold":["https://www.cityofarnoldpa.org/agenda-and-meeting-minutes"],
-"dickson-city":["https://www.dicksoncityborough.org/en-US"],"benner":["https://bennertownship.org/"],"robeson":["https://www.robesontownship.com/"],
-"west-reading":["https://westreadingborough.com/"],"beaver-falls":["https://beaverfallspa.org/"],"narberth":["https://narberthpa.gov/"],
-"swarthmore":["https://www.swarthmorepa.org/"],"shamokin":["http://www.shamokincity.org/"],"north-heidelberg":["https://northheidelbergtwp.org/"],
-"foster":["https://fostertownship.jimdofree.com/minutes/"],"brecknock":["https://www.brecknocktownship.us/"]}
-KW=re.compile(r"agenda|minute|meeting|planning|zoning|land.?develop|supervisors|council|commissioner|plans? under|packet",re.I)
-BAD=re.compile(r"facebook|calendar\.aspx|mailto|tel:|\.ics|login|jobs|recreation|police|/events?/|gcal|google|outlook",re.I)
-def go(item):
-    k,urls=item; out=[f"=== {k}"]
-    try:
-        S={}; host=urlparse(urls[0]).netloc.replace("www.",""); seen=set(); queue=[(u,0) for u in urls]; n=0
-        while queue and n<14:
-            u,dep=queue.pop(0)
-            if u in seen: continue
-            seen.add(u); n+=1
-            b=urlparse(u).scheme+"://"+urlparse(u).netloc
-            try:
-                S.setdefault(b,None); S[b]=S[b] or PoliteSession(b); S[b].delay=min(S[b].delay,10)
-                r=S[b].s.get(u,timeout=40) if S[b].rp.can_fetch("ZoningTrack",u) else None
-                import time; time.sleep(4)
-            except Exception as e: out.append(f"  ! {u} {str(e)[:100]}"); continue
-            if r is None: out.append(f"  robots {u}"); continue
-            if W.BOT_CHECK.search(r.text[:5000]): out.append(f"  botcheck {u}"); break
-            sp=BeautifulSoup(r.text,"html.parser"); docs=[]; nav=[]
-            for a in sp.find_all("a",href=True):
-                h=urljoin(u,a["href"].strip()).split("#")[0]; t=" ".join(a.get_text(" ",strip=True).split())
-                if re.search(r"\.pdf|\.docx?|ViewFile|DocumentCenter/View|/download|drive\.google|showpublisheddocument",h,re.I): docs.append((t[:60],h))
-                elif host in urlparse(h).netloc and KW.search(t+" "+h) and not BAD.search(h) and h not in seen: nav.append((t[:40],h))
-                elif KW.search(t) and host not in urlparse(h).netloc and not BAD.search(h): out.append(f"    ext {t[:50]} -> {h[:140]}")
-            new=[d for d in docs if re.search(r"2026|[._-]26\b",d[0]+d[1])]
-            f=W.find_docs(r.text,u,"X",{}); m=max([d["meeting_date"] for d in f],default="-")
-            out.append(f"  {r.status_code} {u} docs={len(docs)} 2026={len(new)} parsed={len(f)} newest={m} ex={[ (d[0],d[1][-70:]) for d in new[:2]]}")
-            if dep<2: queue+= [(h,dep+1) for _,h in dict((h,(t,h)) for t,h in nav).values() if h not in seen][:12]
-    except Exception as e: out.append("  ERR "+str(e)[:200])
-    return "\n".join(dict.fromkeys(out))
-with ThreadPoolExecutor(9) as ex:
-    for o in ex.map(go,T.items()): print(o,flush=True)
+for base,u in [("https://www.twp.pine.pa.us","/379/Agendas-Minutes"),("https://www.northstrabanetwp.com","/158/Agendas-Minutes"),("https://www.northstrabanetwp.com","/183/Planning-Commission"),("https://www.smiddleton.com","/2147/Agendas-Minutes"),("https://www.smiddleton.com","/2301/Planning"),("https://bennertownship.org","/resources/meetings-events/")]:
+    s=PoliteSession(base); r=s.get(base+u); sp=BeautifulSoup(r.text,"html.parser")
+    print("===",base+u,r.status_code,len(r.text))
+    seen=set()
+    for a in sp.find_all("a",href=True):
+        h=urljoin(base+u,a["href"].strip()); t=" ".join(a.get_text(" ",strip=True).split())
+        if h in seen: continue
+        seen.add(h)
+        if re.search(r"agenda|minute|meeting|packet|archive|document|pdf|download|civicweb|municode|boarddocs|granicus|laserfiche|video",h+t,re.I): print("  ",t[:70],"->",h[:170])
+    for f in sp.find_all("iframe"): print("  IFRAME",(f.get("src") or "")[:200])
+    m=sp.find(id=re.compile("moduleContent|page",re.I)); print("  TXT"," ".join((m or sp).get_text(" ",strip=True).split())[:500])
+    if "benner" in base: print("  PARSED",[(d["meeting_date"],d["title"]) for d in W.find_docs(r.text,base+u,"PC",{})])
+rs=PoliteSession("https://ecode360.com"); print("ECODE robots", rs.s.get("https://ecode360.com/robots.txt").text[:1500])
+for u in ["https://ecode360.com/documents/pub/PE1662/Agendas/","https://ecode360.com/HA2589/documents/Agendas"]:
+    print(u, rs.rp.can_fetch("ZoningTrack/0.1",u))
+    if rs.rp.can_fetch("ZoningTrack/0.1",u):
+        r=rs.s.get(u,timeout=60); print(r.status_code,len(r.text),re.sub(r"\s+"," ",BeautifulSoup(r.text,"html.parser").get_text(" "))[:600]); print([a["href"] for a in BeautifulSoup(r.text,"html.parser").find_all("a",href=True)][:60]); time.sleep(5)
