@@ -91,7 +91,6 @@ MUNICIPALITIES = [
     {"key": "west-lampeter-lancaster", "name": "West Lampeter Township", "county": "Lancaster", "base": "https://www.westlampeter.com"},
     {"key": "antrim-franklin", "name": "Antrim Township", "county": "Franklin", "base": "https://www.twp.antrim.pa.us"},
     {"key": "south-fayette-allegheny", "name": "South Fayette Township", "county": "Allegheny", "base": "https://southfayettepa.com"},
-    {"key": "south-middleton-cumberland", "name": "South Middleton Township", "county": "Cumberland", "base": "https://www.smiddleton.com"},
     {"key": "north-fayette-allegheny", "name": "North Fayette Township", "county": "Allegheny", "base": "https://www.northfayettepa.gov"},
     {"key": "franklin-park-allegheny", "name": "Franklin Park Borough", "county": "Allegheny", "base": "https://www.franklinparkborough.us"},
     {"key": "north-strabane-washington", "name": "North Strabane Township", "county": "Washington", "base": "https://northstrabanetwp.com"},

@@ -23,6 +23,8 @@ SITES = {
     "hampden-cumberland": ("Hampden Township", "Cumberland", "hampdentwppa"),
     "west-chester-chester": ("West Chester Borough", "Chester", "westchesterpa"),
     "fox-chapel-allegheny": ("Fox Chapel Borough", "Allegheny", "foxchapelpa"),
+    # its own site's Agenda Center stopped in 2023; its Agendas & Minutes page now opens this portal (Dec 21, 2026)
+    "south-middleton-cumberland": ("South Middleton Township", "Cumberland", "southmiddletontwppa"),
 }
 
 FILE_KINDS = re.compile(r"agenda|minutes|packet", re.I)

@@ -263,6 +263,7 @@ SITES = [
     ("jefferson-berks", "Jefferson Township", "Berks", [
         ("https://jeffersontwpbc.com/meet-dates/", None, {"default": "Board of Supervisors"})]),
     ("north-heidelberg-berks", "North Heidelberg Township", "Berks", [
+        ("https://northheidelbergtwp.org/board-of-supervisors-agenda/", None, {"default": "Board of Supervisors"}),   # back since Dec 2026
         ("https://northheidelbergtwp.org/board-of-supervisors-meetings/", None, {"default": "Board of Supervisors"}),   # old agenda page 404s (Dec 2026)
         ("https://northheidelbergtwp.org/planning-commission/", PC),
         ("https://northheidelbergtwp.org/zoning-hearing-board/", ZHB)]),
@@ -545,7 +546,7 @@ def collect(site):
                 u = urljoin(page_url, a["href"].strip()).split("#")[0]
                 texts[u] = texts.get(u, "") + " " + a.get_text(" ", strip=True) + " " + (row.get_text(" ", strip=True) if row else "")
         text_rx = re.compile(opts["follow_text"], re.I) if opts.get("follow_text") else None
-        out = []
+        out, undated = [], 0
         for link in dict.fromkeys(links):
             if not rx.search(link) or link in seen_meetings:
                 continue
@@ -553,7 +554,9 @@ def collect(site):
                 continue
             seen_meetings.add(link)
             when = parse_date(link) or parse_date(texts.get(link, ""))
-            if not when or when.isoformat() < cutoff or when > date.today() + timedelta(days=21):
+            if not when and opts.get("undated_pages") and undated < opts["undated_pages"]:
+                undated += 1   # posts titled only "Draft Agenda": the file inside carries the date
+            elif not when or when.isoformat() < cutoff or when > date.today() + timedelta(days=21):
                 continue
             inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap", "follow_text")}
             out += find_docs(session_for(link).get(link).text, link, board, inner, fallback_date=when, skip_urls=site_files)

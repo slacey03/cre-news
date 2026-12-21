@@ -211,6 +211,13 @@
     "https://bennertownship.org/planning-zoning/planning-commission/",
     "Planning Commission",
     {}
+   ],
+   [
+    "https://bennertownship.org/resources/meetings-events/",
+    "Planning Commission",
+    {
+     "match": "planning|\\bpc\\b"
+    }
    ]
   ]
  },
@@ -277,6 +284,15 @@
     "https://www.brecknocktownship.us/boards-and-commissions/planning-commission/",
     "Planning Commission",
     {}
+   ],
+   [
+    "https://www.brecknocktownship.us/",
+    "Board of Supervisors",
+    {
+     "follow": "agenda|/\\d+-2/",
+     "follow_text": "agenda",
+     "undated_pages": 8
+    }
    ]
   ]
  },
