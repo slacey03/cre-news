@@ -1,0 +1,25 @@
+name: State portals (staged)
+# Second look at staged states' dry runs: towns whose agendas sit in a CivicClerk portal. Updates only
+# registry/out/states/<state>_dryrun.csv; nothing goes to the database or the AI.
+on:
+  workflow_dispatch:
+    inputs:
+      states: { description: "states, space-separated", default: "de nj va ny oh wv" }
+permissions:
+  contents: write
+concurrency: { group: state-portals, cancel-in-progress: false }
+jobs:
+  portals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 lxml pymupdf pypdf "psycopg[binary]"
+      - run: python -u tools/state_portals.py $STATES
+        env: { STATES: "${{ inputs.states }}" }
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add registry/out/states && git commit -m "Staged dry runs: portal towns counted" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && break; sleep $((i * 5)); done

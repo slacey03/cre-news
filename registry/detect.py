@@ -42,7 +42,7 @@ VENDORS = [
     ("Granicus (meetings)", r"[a-z0-9-]+\.granicus\.com"),
     ("Legistar", r"[a-z0-9-]+\.legistar\.com"),
     ("CivicClerk", r"[a-z0-9-]+\.(?:portal\.)?civicclerk\.com"),
-    ("CivicClerk", r"clerkEmbedProps\s*=\s*\{\s*tenant:\s*[\"']([A-Za-z0-9]+)[\"']"),   # embedded portal (e.g. Muhlenberg)
+    ("CivicClerk", r"clerkEmbedProps\s*=\s*\{\s*[\"']?tenant[\"']?\s*:\s*[\"']([A-Za-z0-9]+)[\"']"),   # embedded portal (e.g. Muhlenberg)
     ("eSCRIBE", r"[a-z0-9-]+\.escribemeetings\.com"),
     ("BoardDocs", r"go\.boarddocs\.com/[^\s\"'<>]+"),
     ("Municode Meetings", r"[a-z0-9-]+\.municodemeetings\.com"),
