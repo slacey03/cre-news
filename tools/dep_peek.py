@@ -14,9 +14,14 @@ def links(s,u,rx=RX,n=60):
         seen.add(h); out.append((t[:70],h))
     print("PG",u,r.status_code,len(out)); [print("   ",t,"->",h[:150]) for t,h in out[:n]]
     return out
-for b in ["https://www.manheimtownship.org","https://www.wbrandywine.org"]:
-    try:
-        s=PoliteSession(b); s.delay=6; print("==",b,"archive ok",s.rp.can_fetch(UA,b+"/Archive.aspx"),"cal ok",s.rp.can_fetch(UA,b+"/Calendar.aspx?EID=1"),"doccenter",s.rp.can_fetch(UA,b+"/DocumentCenter/View/1"),"idx",s.rp.can_fetch(UA,b+"/DocumentCenter/Index/1"))
-        L=links(s,b+"/",n=50); links(s,b+"/Archive.aspx",re.compile("AMID|ADID"),40)
-        for t,h in [x for x in L if re.search(r"agenda|minutes|under review|planning.?commission|land.?dev",x[0]+x[1],re.I) and x[1].startswith(b)][:6]: links(s,h,n=40)
-    except Exception as e: print("ERR",b,str(e)[:200])
+
+s=PoliteSession("https://www.manheimtownship.org"); s.delay=6; b="https://www.manheimtownship.org"
+t=s.get(b+"/Archive.aspx").text; sp=BeautifulSoup(t,"html.parser")
+opts=[(o.get("value"),o.get_text(strip=True)) for o in sp.find_all("option")]; print("OPTS",opts[:60]); print("AMID",sorted(set(re.findall(r"AMID=\d+",t)))[:60])
+print("TXT"," ".join(sp.get_text(" ",strip=True).split())[1200:3000])
+links(s,b+"/478/Planning-Zoning",re.compile("."),90)
+for v,n in opts:
+    if re.search(r"planning|zoning|commissioners",n or "",re.I) and str(v).isdigit(): links(s,b+f"/Archive.aspx?AMID={v}",re.compile("ADID|ViewFile",re.I),12)
+s=PoliteSession("https://www.wbrandywine.org"); s.delay=6; b="https://www.wbrandywine.org"
+for u in ["/254/Land-Development-Updates","/CivicAlerts.aspx?AID=113"]: links(s,b+u,re.compile("DocumentCenter|View|\\.pdf|develop|plan",re.I),60)
+r=s.get(b+"/AgendaCenter"); print("AC",len(r.text)," ".join(BeautifulSoup(r.text,"html.parser").get_text(" ",strip=True).split())[:1500])
