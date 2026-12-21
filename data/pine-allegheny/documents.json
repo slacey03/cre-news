@@ -225,7 +225,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3170,plainText=false)"
  },
  "agenda_zoning-hearing-board-wednesday-december-pm_2026-12-02_7eece35608": {
-  "board": "Zoning Hearing Board Wednesday, December 2, 2026 (6:00 pm)",
+  "board": "Zoning Hearing",
   "chars": 556,
   "collected_at": "2026-12-21T13:27:19+00:00",
   "county": "Allegheny",
@@ -240,7 +240,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3147,plainText=false)"
  },
  "agenda_zoning-hearing-board-wednesday-july_2026-07-08_8891f5b1b9": {
-  "board": "Zoning Hearing Board Wednesday, July 8, 2026",
+  "board": "Zoning Hearing",
   "chars": 464,
   "collected_at": "2026-12-21T14:04:21+00:00",
   "county": "Allegheny",
@@ -255,7 +255,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3022,plainText=false)"
  },
  "agenda_zoning-hearing-board-wednesday-september_2026-09-09_f8f7cc2f56": {
-  "board": "Zoning Hearing Board Wednesday, September 9, 2026",
+  "board": "Zoning Hearing",
   "chars": 646,
   "collected_at": "2026-12-21T13:52:50+00:00",
   "county": "Allegheny",
@@ -705,7 +705,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3171,plainText=false)"
  },
  "packet_zoning-hearing-board-wednesday-december-pm_2026-12-02_6f27be05bd": {
-  "board": "Zoning Hearing Board Wednesday, December 2, 2026 (6:00 pm)",
+  "board": "Zoning Hearing",
   "chars": 9992,
   "collected_at": "2026-12-21T13:27:28+00:00",
   "county": "Allegheny",
@@ -720,7 +720,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3148,plainText=false)"
  },
  "packet_zoning-hearing-board-wednesday-july_2026-07-08_d0aeb27216": {
-  "board": "Zoning Hearing Board Wednesday, July 8, 2026",
+  "board": "Zoning Hearing",
   "chars": 3477,
   "collected_at": "2026-12-21T14:04:28+00:00",
   "county": "Allegheny",
@@ -735,7 +735,7 @@
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3023,plainText=false)"
  },
  "packet_zoning-hearing-board-wednesday-september_2026-09-09_f391d293d6": {
-  "board": "Zoning Hearing Board Wednesday, September 9, 2026",
+  "board": "Zoning Hearing",
   "chars": 17478,
   "collected_at": "2026-12-21T13:52:58+00:00",
   "county": "Allegheny",

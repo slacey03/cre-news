@@ -270,7 +270,7 @@
   "url": "https://fergusontwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2912,plainText=false)"
  },
  "agenda_november-planning-commission_2026-11-23_50819c4fb9": {
-  "board": "November 23, 2026 Planning Commission",
+  "board": "Planning Commission",
   "chars": 2794,
   "collected_at": "2026-12-21T13:30:11+00:00",
   "county": "Centre",
@@ -660,7 +660,7 @@
   "url": "https://fergusontwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2913,plainText=false)"
  },
  "packet_november-planning-commission_2026-11-23_0381b79b1e": {
-  "board": "November 23, 2026 Planning Commission",
+  "board": "Planning Commission",
   "chars": 168636,
   "collected_at": "2026-12-21T13:31:00+00:00",
   "county": "Centre",
