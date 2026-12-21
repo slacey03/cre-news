@@ -283,5 +283,20 @@
   "source_page": "https://soleburytwp.org/bos-minutes",
   "title": "April 7, 2026",
   "url": "https://soleburytwp.org/minutes/07apr26.pdf"
+ },
+ "minutesfaf025b03b08": {
+  "board": "Board of Supervisors",
+  "chars": 21687,
+  "collected_at": "2026-12-21T19:53:42+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-06",
+  "municipality": "Solebury Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 26,
+  "source_page": "https://soleburytwp.org/bos-minutes",
+  "title": "October 6, 2026",
+  "url": "https://soleburytwp.org/minutes/06oct26.pdf"
  }
 }
