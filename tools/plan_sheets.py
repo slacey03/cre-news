@@ -280,6 +280,10 @@ def between(rows, taken):
     return out
 
 
+# Ordinances, policies and studies have no plan set of their own: sheets in the same packet belong to other items.
+NOT_A_SITE = re.compile(r"\bordinance|\bresolution\b|text amendment|\bamendments\b|\bchapter \d|comprehensive plan|\bbudget\b|capital improvement", re.I)
+
+
 def assign(conn):
     """Rebuild plan_links: each sheet -> the one project it names. Runs after every plan run and pipeline rebuild."""
     sheets, sizes = [], {}
@@ -293,6 +297,8 @@ def assign(conn):
         for pid, name, address, applicant, owner, parcel, doc in conn.execute("""
               select p.id::text, p.name, p.address, p.applicant, p.owner, p.parcel, t->>'document_id'
                 from pipeline p, jsonb_array_elements(p.timeline) t where t->>'document_id' = any(%s)""", (docs[i:i + 200],)).fetchall():
+            if not (address or "").strip() and not (parcel or "").strip() and NOT_A_SITE.search(name or ""):
+                continue
             projs.setdefault(doc, {})[pid] = dict(name=name, address=address, applicant=applicant, owner=owner, parcel=parcel)
     links = []
     for doc, page, path, score, label, text in sheets:
