@@ -1074,5 +1074,25 @@
   "source_page": "https://www.weisenbergtownship.org/planning/",
   "text": "planning/17dec26.pdf",
   "url": "https://www.weisenbergtownship.org/planning/17dec26.pdf"
+ },
+ "minutes_planning-commission_2026-12-21_53f5525992": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 4752,
+  "collected_at": "2026-12-21T19:53:35+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "minutes",
+  "meeting_date": "2026-12-21",
+  "municipality": "Weisenberg Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 2,
+  "rolling": false,
+  "sha256": "53f55259927038ab4c49dbf282d8fb63c413063733b3857137c461f17f522ddd",
+  "source_page": "https://www.weisenbergtownship.org/planning/",
+  "text": "planning/21dec26.pdf",
+  "url": "https://www.weisenbergtownship.org/planning/21dec26.pdf"
  }
 }
