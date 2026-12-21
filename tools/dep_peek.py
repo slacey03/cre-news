@@ -1,9 +1,17 @@
-"""Probe: test portal towns (45 days)."""
-import sys, os, subprocess, json, glob
-sys.path.insert(0, os.path.dirname(__file__))
-subprocess.run("sudo apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null 2>&1; pip -q install pdf2image pytesseract",shell=True)
-r=subprocess.run("LOOKBACK_DAYS=45 timeout 1200 python collectors/civicclerk.py upper-darby-delaware moon-allegheny ferguson-centre north-strabane-washington pine-allegheny richland-allegheny easttown-chester",shell=True,capture_output=True,text=True); print(r.stdout[-9000:]); print(r.stderr[-500:])
-import re
-from db import connect
-c=connect()
-print("COSTPERDOC", c.execute("select round(sum(cost)::numeric,2), sum(jsonb_array_length(doc_ids)) from extract_batches where jsonb_typeof(doc_ids)='array' and coalesce(finished_at,submitted_at) > now()-interval '20 days'").fetchone())
+"""Probe: portals 2."""
+import sys, os, json
+sys.path.insert(0, os.path.dirname(__file__)); from concurrent.futures import ThreadPoolExecutor
+import state_portals as S
+T=json.load(open(os.path.join(os.path.dirname(__file__),"_t.json")))
+def go(it):
+    try: return it[0],S.from_site(it[1])
+    except Exception as e: return it[0],None
+n=0
+with ThreadPoolExecutor(30) as ex:
+    for k,t in ex.map(go,T.items()):
+        n+= t is not None
+        if t:
+            r=dict(website="",name=k,county=""); 
+            try: ok=S.count(r,t[0]); print("PORTAL",k,t,ok,r.get("docs_12mo"),r.get("dev_docs_12mo"),r.get("newest"),r.get("plan_sheets"),r.get("sample_pages"),flush=True)
+            except Exception as e: print("PORTAL",k,t,"ERR",str(e)[:100],flush=True)
+print("reached",n,"of",len(T))
