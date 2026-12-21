@@ -1,19 +1,14 @@
-"""Probe: list what the new plan pages would collect, and sample plan sheets."""
-import sys, os, requests, time, datetime
-H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); sys.path.insert(0,os.path.join(H,"..","collectors")); sys.argv=[sys.argv[0]]
-import pagewatch as W, plan_sheets as P
-cut=(datetime.date.today()-datetime.timedelta(days=730)).isoformat()
-keys=[s for s in W.SITES if s[0].endswith("-plans") or s[0] in("jenkintown-montgomery","swatara-dauphin","archbald-lackawanna","west-brandywine-chester")]
-for key,name,co,pages in keys:
-    for u,b,o in [(list(p)+[None])[:3] for p in pages]:
-        if not (o or {}).get("undated"): continue
-        try:
-            s=W.PoliteSession(u.split("/",3)[0]+"//"+u.split("/")[2]); r=s.get(u); D=W.find_docs(r.text,u,b,o,fallback_date=datetime.date.today()); K=[d for d in D if d["meeting_date"]>=cut]
-            print("##",key,"botcheck" if W.BOT_CHECK.search(r.text[:5000]) else "",len(D),"->",len(K))
-            for i,d in enumerate(sorted(K,key=lambda d:d["meeting_date"],reverse=True)):
-                n=""
-                if i<9:
-                    try: x=s.get(d["url"]).content; a=P.sheets_of(x); n=f"{a[0]}p {a[1]} sheets {len(x)//1000}KB"
-                    except Exception as e: n="ERR "+str(e)[:70]
-                print("  ",d["meeting_date"],d["kind"],d["title"][:110],"|",n,flush=True)
-        except Exception as e: print("ERR",key,str(e)[:200])
+"""Probe: matching dry run 3 + collect two plan pages."""
+import os, sys, contextlib, subprocess, collections
+sys.path.insert(0, os.path.dirname(__file__)); sys.argv=[sys.argv[0]]
+from db import connect
+import plan_sheets as P
+c=connect(); before={r[0] for r in c.execute("select project_id from plan_links").fetchall()}; n0=c.execute("select count(*) from plan_links").fetchone()[0]; c.commit()
+class W:
+    execute=lambda s,*a: c.execute(*a); cursor=lambda s: c.cursor(); commit=lambda s: None; transaction=lambda s: contextlib.nullcontext()
+P.assign(W())
+L=c.execute("select l.project_id,l.document_id,l.page,p.name from plan_links l join pipeline p on p.id=l.project_id where l.how like 'posted by%'").fetchall()
+print("POSTED",len(L),len({x[0] for x in L}),"new projects",sorted({(x[1].split('/')[0],x[3]) for x in L if x[0] not in before})[:40]); print("WAS",n0,len(before))
+print("CAND", len(c.execute(P.CANDIDATES,(P.DETECTOR,400)).fetchall()))
+c.rollback()
+subprocess.run("sudo apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null 2>&1; pip -q install pdf2image pytesseract; timeout 400 python -u collectors/pagewatch.py downingtown-chester-plans limerick-montgomery-plans patton-centre-plans buckingham-bucks-plans 2>&1 | cut -c1-250 | tail -40; head -c 300 data/downingtown-chester-plans/text/*.txt | head -40",shell=True)

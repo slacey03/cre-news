@@ -295,7 +295,7 @@ _OCR_LOCK = threading.Lock()   # one scanned document at a time per job: OCR is 
 OCR_MAX_PAGES = 150
 
 
-def ocr_text(content):
+def ocr_text(content, max_pages=OCR_MAX_PAGES, long_side=None):
     """Read text from a scanned PDF with Tesseract OCR (installed on the GitHub runner), one page at a time so a
     long scanned packet can't exhaust the runner's memory."""
     from pdf2image import convert_from_bytes, pdfinfo_from_bytes
@@ -306,8 +306,8 @@ def ocr_text(content):
         except Exception:
             n = OCR_MAX_PAGES
         out = []
-        for p in range(1, min(n, OCR_MAX_PAGES) + 1):
-            imgs = convert_from_bytes(content, dpi=200, first_page=p, last_page=p)
+        for p in range(1, min(n, max_pages) + 1):
+            imgs = convert_from_bytes(content, dpi=200, first_page=p, last_page=p, **({"size": (long_side, None)} if long_side else {}))
             for img in imgs:
                 out.append(pytesseract.image_to_string(img)); img.close()
         return "\n\n".join(out)

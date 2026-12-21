@@ -32,13 +32,14 @@ def main():
         n = skipped = pending = 0
         for idx in sorted(glob.glob(os.path.join(ROOT, "data", "*", "documents.json"))):
             key = os.path.basename(os.path.dirname(idx))
+            town = key.removesuffix("-plans")   # a town's plan-postings folder belongs to the town itself
             docs = json.load(open(idx))
             if not docs:
                 continue
             first = next(iter(docs.values()))
             conn.execute("""insert into municipalities (key, name, county) values (%s,%s,%s)
                             on conflict (key) do update set name=excluded.name, county=excluded.county, updated_at=now()""",
-                         (key, first.get("municipality"), first.get("county")))
+                         (town, first.get("municipality"), first.get("county")))
             for doc_id, v in docs.items():
                 v = clean(v)
                 title0 = v.get("title") or (v.get("text") if isinstance(v.get("text"), str) else None)
@@ -60,7 +61,7 @@ def main():
                         collected_at=excluded.collected_at, loaded_at=now(),
                         extracted_at = case when documents.sha256 is distinct from excluded.sha256 then null else documents.extracted_at end
                     """,
-                    (f"{key}/{doc_id}", key, v.get("municipality"), v.get("county"), v.get("board"), v.get("kind"),
+                    (f"{key}/{doc_id}", town, v.get("municipality"), v.get("county"), v.get("board"), v.get("kind"),
                      v.get("meeting_date") or None, title, v.get("url"), v.get("source_page"), v.get("sha256"),
                      v.get("pages"), v.get("chars"), v.get("ocr"), v.get("rolling"),
                      Jsonb(v["agenda_items"]) if v.get("agenda_items") is not None else None, Jsonb(meta), body,

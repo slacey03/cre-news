@@ -118,7 +118,7 @@
     "Borough Council",
     {
      "undated": true,
-     "match": "site plan|decision|conditional use application",
+     "match": "^(?!.*dropbox).*(site plan|decision|conditional use application)",
      "keep": true
     }
    ]
@@ -4540,7 +4540,8 @@
     "Planning Commission",
     {
      "undated": true,
-     "keep": true
+     "keep": true,
+     "match": "^(?!.*(fee schedule|checklist|ordinance))"
     }
    ]
   ]

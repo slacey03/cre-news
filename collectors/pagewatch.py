@@ -342,7 +342,7 @@ SITES += [
     ("west-bradford-chester-plans", "West Bradford Township", "Chester", [
         ("https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
-        ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
+        ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
 ]
 
 # Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.
@@ -696,10 +696,13 @@ def collect(site):
             elif r.content.startswith(b"%PDF"):
                 text, pages_n = pdf_text(r.content)
                 needs_ocr = len(text.strip()) < 50 * pages_n
-                if needs_ocr:
-                    text = ocr_text(r.content)
+                if needs_ocr:   # plan sets: the cover sheets name the project; the drawings themselves are read by plan_sheets.py
+                    text = ocr_text(r.content, 3, 4500) if d["doc_id"] in plan_posts else ocr_text(r.content)
             else:
                 raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
+            if d["doc_id"] in plan_posts:   # the page's own words for the project come first; long note sheets add nothing
+                text = f"Plan posted on the town's current-projects page: {d['title']}\n\n{text[:20000]}"
+                rec["plan_post"] = True
             rec.update(pages=pages_n, chars=len(text.strip()), needs_ocr=needs_ocr, ocr=needs_ocr)
             # PDFs can carry broken characters (lone surrogates) that can't be written as UTF-8: replace them
             text = text.encode("utf-8", "replace").decode("utf-8")
