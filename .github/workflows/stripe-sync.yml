@@ -6,7 +6,7 @@ concurrency: { group: stripe-sync, cancel-in-progress: false }
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,4 +17,5 @@ jobs:
           pip install -q "psycopg[binary]" && python tools/stripe_sync.py
         env:
           STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          LOOP_MINUTES: "330"   # keep checking so a new subscriber gets access within minutes (see the script)
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
