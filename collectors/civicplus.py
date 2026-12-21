@@ -22,11 +22,12 @@ UA = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
-# Checked Dec 11, 2026: these CivicPlus sites have an empty Agenda Center (0 found every run) and post elsewhere:
-#   catasauqua -> Diligent Community portal; pennsburg-montgomery -> eCode360; peters-washington, moon-allegheny,
-#   richland-allegheny, upper-darby-delaware, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
-#   ferguson-centre, marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which their
-#   robots.txt disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
+# Checked Dec 11 and 21, 2026: these CivicPlus sites have an empty Agenda Center (0 found every run) and post elsewhere:
+#   catasauqua -> Diligent Community portal; pennsburg-montgomery, harmar-allegheny (since 2025) -> eCode360;
+#   peters-washington, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
+#   marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which its robots.txt
+#   disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
+#   When a site moves to a portal, its Agendas & Minutes page names it: look for {"tenant": "..."} (civicclerk.py).
 # Removed Dec 21, 2026: plum-venango and pine-armstrong pointed at the websites of Plum Borough and Pine Township in
 #   Allegheny County (same name, other county), so Plum's projects showed up twice, once in the wrong county.
 MUNICIPALITIES = [
@@ -56,7 +57,6 @@ MUNICIPALITIES = [
     {"key": "buckingham-bucks", "name": "Buckingham Township", "county": "Bucks", "base": "https://www.buckinghampa.org"},
     {"key": "hanover-york", "name": "Hanover Borough", "county": "York", "base": "https://hanoverboroughpa.gov"},
     # Statewide: towns on CivicPlus found by the statewide registry (98 towns, Dec 2026)
-    {"key": "upper-darby-delaware", "name": "Upper Darby Township", "county": "Delaware", "base": "https://www.upperdarby.org"},
     {"key": "millcreek-erie", "name": "Millcreek Township", "county": "Erie", "base": "https://www.millcreektownship.com"},
     {"key": "lower-paxton-dauphin", "name": "Lower Paxton Township", "county": "Dauphin", "base": "https://www.lowerpaxton-pa.gov"},
     {"key": "hempfield-westmoreland", "name": "Hempfield Township", "county": "Westmoreland", "base": "https://www.hempfieldtwp.com"},
@@ -67,7 +67,6 @@ MUNICIPALITIES = [
     {"key": "mccandless-allegheny", "name": "McCandless Township", "county": "Allegheny", "base": "https://www.townofmccandless.org"},
     {"key": "monroeville-allegheny", "name": "Monroeville Borough", "county": "Allegheny", "base": "https://www.monroeville.pa.us"},
     {"key": "plum-allegheny", "name": "Plum Borough", "county": "Allegheny", "base": "https://www.plumboro.com"},
-    {"key": "moon-allegheny", "name": "Moon Township", "county": "Allegheny", "base": "https://www.moontwp.us"},
     {"key": "upper-moreland-montgomery", "name": "Upper Moreland Township", "county": "Montgomery", "base": "https://www.uppermoreland.org"},
     {"key": "marple-delaware", "name": "Marple Township", "county": "Delaware", "base": "https://www.marpletwp.com"},
     {"key": "west-goshen-chester", "name": "West Goshen Township", "county": "Chester", "base": "https://www.westgoshen.org"},
@@ -80,7 +79,6 @@ MUNICIPALITIES = [
     {"key": "west-whiteland-chester", "name": "West Whiteland Township", "county": "Chester", "base": "https://www.westwhiteland.org"},
     {"key": "uwchlan-chester", "name": "Uwchlan Township", "county": "Chester", "base": "https://www.uwchlan.com"},
     {"key": "warwick-lancaster", "name": "Warwick Township", "county": "Lancaster", "base": "https://www.warwicktownship.org"},
-    {"key": "ferguson-centre", "name": "Ferguson Township", "county": "Centre", "base": "https://www.twp.ferguson.pa.us"},
     {"key": "whitemarsh-montgomery", "name": "Whitemarsh Township", "county": "Montgomery", "base": "https://www.whitemarshtwp.org"},
     {"key": "hermitage-mercer", "name": "Hermitage city (comb.) Township", "county": "Mercer", "base": "https://www.hermitage.net"},
     {"key": "phoenixville-chester", "name": "Phoenixville Borough", "county": "Chester", "base": "https://www.phoenixville.org"},
@@ -93,18 +91,15 @@ MUNICIPALITIES = [
     {"key": "south-fayette-allegheny", "name": "South Fayette Township", "county": "Allegheny", "base": "https://southfayettepa.com"},
     {"key": "north-fayette-allegheny", "name": "North Fayette Township", "county": "Allegheny", "base": "https://www.northfayettepa.gov"},
     {"key": "franklin-park-allegheny", "name": "Franklin Park Borough", "county": "Allegheny", "base": "https://www.franklinparkborough.us"},
-    {"key": "north-strabane-washington", "name": "North Strabane Township", "county": "Washington", "base": "https://northstrabanetwp.com"},
     {"key": "ephrata-lancaster", "name": "Ephrata Borough", "county": "Lancaster", "base": "https://ephrataboro.org"},
     {"key": "west-bradford-chester", "name": "West Bradford Township", "county": "Chester", "base": "https://www.westbradford.org"},
     {"key": "new-garden-chester", "name": "New Garden Township", "county": "Chester", "base": "https://www.newgarden.org"},
-    {"key": "pine-allegheny", "name": "Pine Township", "county": "Allegheny", "base": "https://www.twp.pine.pa.us"},
     {"key": "lower-burrell-westmoreland", "name": "City of Lower Burrell", "county": "Westmoreland", "base": "https://www.cityoflowerburrell.com"},
     {"key": "cecil-washington", "name": "Cecil Township", "county": "Washington", "base": "https://www.ceciltownship-pa.gov"},
     {"key": "elizabethtown-lancaster", "name": "Elizabethtown Borough", "county": "Lancaster", "base": "https://www.etownonline.com"},
     # Girard moved from a WordPress site to CivicPlus in Dec 2026; earlier meetings were already collected from the old pages
     {"key": "girard-erie", "name": "Girard Township", "county": "Erie", "base": "https://www.girardtownship.com", "since": "2026-12-10"},
     {"key": "upper-uwchlan-chester", "name": "Upper Uwchlan Township", "county": "Chester", "base": "https://www.upperuwchlan-pa.gov"},
-    {"key": "richland-allegheny", "name": "Richland Township", "county": "Allegheny", "base": "https://richland.pa.us"},
     {"key": "north-middleton-cumberland", "name": "North Middleton Township", "county": "Cumberland", "base": "https://www.nmiddleton.com"},
     {"key": "lansdowne-delaware", "name": "Lansdowne Borough", "county": "Delaware", "base": "https://www.lansdowneborough.com"},
     {"key": "willistown-chester", "name": "Willistown Township", "county": "Chester", "base": "https://www.willistown.pa.us"},

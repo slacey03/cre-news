@@ -25,6 +25,14 @@ SITES = {
     "fox-chapel-allegheny": ("Fox Chapel Borough", "Allegheny", "foxchapelpa"),
     # its own site's Agenda Center stopped in 2023; its Agendas & Minutes page now opens this portal (Dec 21, 2026)
     "south-middleton-cumberland": ("South Middleton Township", "Cumberland", "southmiddletontwppa"),
+    # CivicPlus sites whose Agendas & Minutes page shows this portal in place of the old, empty Agenda Center
+    "upper-darby-delaware": ("Upper Darby Township", "Delaware", "upperdarbypa"),
+    "moon-allegheny": ("Moon Township", "Allegheny", "moontwppa"),
+    "ferguson-centre": ("Ferguson Township", "Centre", "fergusontwppa"),
+    "north-strabane-washington": ("North Strabane Township", "Washington", "northstrabanetownshippa"),
+    "pine-allegheny": ("Pine Township", "Allegheny", "pinepa"),
+    "richland-allegheny": ("Richland Township", "Allegheny", "richlandtwppa"),
+    "easttown-chester": ("Easttown Township", "Chester", "easttowntwppa"),
 }
 
 FILE_KINDS = re.compile(r"agenda|minutes|packet", re.I)
