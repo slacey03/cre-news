@@ -298,6 +298,15 @@ SITES = [
          {"follow": r"/meeting/details/\d+$", "follow_text": r"Planning", "doc": r"/file/getfile/\d+$"}),
         ("https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/meeting/list", ZHB,
          {"follow": r"/meeting/details/\d+$", "follow_text": r"Zoning Hearing", "doc": r"/file/getfile/\d+$"})]),
+    # CivicPlus sites that post in the older Archive Center instead of the Agenda Center (Dec 21, 2026)
+    ("manheim-lancaster", "Manheim Township", "Lancaster", [
+        ("https://www.manheimtownship.org/Archive.aspx", None, {"archive": True})]),
+    ("swarthmore-delaware", "Swarthmore Borough", "Delaware", [
+        ("https://www.swarthmorepa.org/archive.aspx", None, {"archive": True})]),
+    # Agenda Center is empty, but the Land Development page posts each current project's plans (undated: first-seen date)
+    ("west-brandywine-chester", "West Brandywine Township", "Chester", [
+        ("https://www.wbrandywine.org/254/Land-Development-Updates", PC,
+         {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*(flyer|party opponents))"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),
@@ -393,6 +402,10 @@ def parse_date(*texts):
         m = re.search(r"(?<!\d)(\d{1,2})(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*(\d{2}|20\d\d)(?!\d)", t, re.I)
         if m and (d := _d(m.group(3), MONTHS[m.group(2).lower()], m.group(1))):
             return d
+        # '15 July 2026 Planning Commission Agenda', '07-December-2026', '8-December-26'
+        m = re.search(r"(?<![\d/.\-])(\d{1,2})[\s\-]+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?[\s\-]+(20\d\d|2[4-9])(?!\d)", s, re.I)
+        if m and (d := _d(m.group(3), MONTHS[m.group(2)[:3].lower()], m.group(1))):
+            return d
     for t in texts:   # last resort: month and year only ('January 2026 Agenda', 'CDPSAgendaJanuary2026', '03_2026_PC') -> 1st of month
         if not t:
             continue
@@ -431,9 +444,38 @@ def kind_of(text, fname):
 GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?", re.I)
 
 
+ARCHIVE_SKIP = re.compile(r"recording|video|audio|advisory|re-?write|ordinance update|implementation|comprehensive plan|finance|personnel|public safety|public works|general government", re.I)
+
+
+def archive_docs(html, page_url):
+    """CivicPlus "Archive Center" (/Archive.aspx): one drop-down per board, one option per document. The heading above
+    the drop-down names the board; the option's number is the file's address."""
+    docs = []
+    for sel in BeautifulSoup(html, "html.parser").find_all("select", id=re.compile(r"^amid", re.I)):
+        head = sel.find_previous("label")
+        head = head.get_text(" ", strip=True) if head else ""
+        for o in sel.find_all("option"):
+            m = re.fullmatch(r"\d+_\d+_0_(\d+)", (o.get("value") or "").strip())
+            text = " ".join(o.get_text(" ", strip=True).split())
+            label = f"{head} {text}"
+            if not m or OFF_BOARD.search(label) or ARCHIVE_SKIP.search(label):
+                continue
+            board = next((b for b, rx in BOARD_FROM_TEXT if rx.search(head)), None) or next((b for b, rx in BOARD_FROM_TEXT if rx.search(text)), None)
+            meeting = parse_date(text)
+            if not board or not meeting:
+                continue
+            url = urljoin(page_url, f"/ArchiveCenter/ViewFile/Item/{m.group(1)}")
+            kind = kind_of(text, "") or kind_of(head, "") or "agenda"
+            docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12], "board": board, "kind": kind,
+                         "title": text, "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
+    return docs
+
+
 def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_urls=()):
     """One record per dated development-board document linked from a page (duplicate links merged)."""
     opts = opts or {}
+    if opts.get("archive"):
+        return archive_docs(html, page_url)
     doc_rx = re.compile(opts["doc"], re.I) if opts.get("doc") else DOC
     match_rx = re.compile(opts["match"], re.I) if opts.get("match") else None
     soup = BeautifulSoup(html, "html.parser")

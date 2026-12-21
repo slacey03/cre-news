@@ -35,6 +35,7 @@ SITES = {
     "easttown-chester": ("Easttown Township", "Chester", "easttowntwppa"),
 }
 
+GENERIC_BOARD = re.compile(r"^(general|governing body|advisory body|council (first|second|third|fourth) \w+)$", re.I)
 FILE_KINDS = re.compile(r"agenda|minutes|packet", re.I)
 
 
@@ -75,6 +76,8 @@ def collect(key):
     for e in events(sess, api, cutoff):
         board = (e.get("categoryName") or e.get("eventName") or "").strip()
         label = f"{board} {e.get('eventName') or ''}"
+        if GENERIC_BOARD.search(board) and KEEP_BOARD.search(e.get("eventName") or ""):   # "Governing Body", "General": the meeting's own name says which board
+            board = re.sub(r"\s*[-–(]?\s*\b(regular|special|rescheduled|workshop|work session|meeting|public hearing)\b.*$", "", e["eventName"].strip(), flags=re.I).strip(" -–") or board
         if not KEEP_BOARD.search(label) or SKIP_BOARD.search(label) or re.search(r"cancel", e.get("eventName") or "", re.I):
             continue
         meeting = (e.get("startDateTime") or "")[:10] or None

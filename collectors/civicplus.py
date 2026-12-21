@@ -24,7 +24,7 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
 # Checked Dec 11 and 21, 2026: these CivicPlus sites have an empty Agenda Center (0 found every run) and post elsewhere:
 #   catasauqua -> Diligent Community portal; pennsburg-montgomery, harmar-allegheny (since 2025) -> eCode360;
-#   peters-washington, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
+#   peters-washington, west-brandywine-chester, manheim-lancaster, swarthmore-delaware -> pagewatch.py;
 #   marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which its robots.txt
 #   disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
 #   When a site moves to a portal, its Agendas & Minutes page names it: look for {"tenant": "..."} (civicclerk.py).
@@ -61,7 +61,6 @@ MUNICIPALITIES = [
     {"key": "lower-paxton-dauphin", "name": "Lower Paxton Township", "county": "Dauphin", "base": "https://www.lowerpaxton-pa.gov"},
     {"key": "hempfield-westmoreland", "name": "Hempfield Township", "county": "Westmoreland", "base": "https://www.hempfieldtwp.com"},
     {"key": "wilkes-barre-luzerne", "name": "City of Wilkes-Barre", "county": "Luzerne", "base": "https://www.wilkes-barre.city"},
-    {"key": "manheim-lancaster", "name": "Manheim Township", "county": "Lancaster", "base": "https://www.manheimtownship.org"},
     {"key": "north-huntingdon-westmoreland", "name": "North Huntingdon Township", "county": "Westmoreland", "base": "https://www.township.north-huntingdon.pa.us"},
     {"key": "shaler-allegheny", "name": "Shaler Township", "county": "Allegheny", "base": "https://www.shaler.org"},
     {"key": "mccandless-allegheny", "name": "McCandless Township", "county": "Allegheny", "base": "https://www.townofmccandless.org"},
@@ -115,12 +114,10 @@ MUNICIPALITIES = [
     {"key": "east-huntingdon-westmoreland", "name": "East Huntingdon Township", "county": "Westmoreland", "base": "https://www.easthuntingdontownship.org"},
     {"key": "kennett-chester", "name": "Kennett Township", "county": "Chester", "base": "https://www.kennett.pa.us"},
     {"key": "gettysburg-adams", "name": "Gettysburg Borough", "county": "Adams", "base": "https://www.gettysburgpa.gov"},
-    {"key": "west-brandywine-chester", "name": "West Brandywine Township", "county": "Chester", "base": "https://www.wbrandywine.org"},
     {"key": "east-brandywine-chester", "name": "East Brandywine Township", "county": "Chester", "base": "https://www.ebrandywine.org"},
     {"key": "marshall-allegheny", "name": "Marshall Township", "county": "Allegheny", "base": "https://www.twp.marshall.pa.us"},
     {"key": "west-view-allegheny", "name": "West View Borough", "county": "Allegheny", "base": "https://www.wvboro.com"},
     {"key": "cumberland-greene", "name": "Cumberland Township", "county": "Greene", "base": "https://www.cmbtownship.com"},
-    {"key": "swarthmore-delaware", "name": "Swarthmore Borough", "county": "Delaware", "base": "https://www.swarthmorepa.org"},
     {"key": "sewickley-westmoreland", "name": "Sewickley Township", "county": "Westmoreland", "base": "https://www.sewickleytownship.org"},
     {"key": "east-hanover-dauphin", "name": "East Hanover Township", "county": "Dauphin", "base": "https://www.easthanovertwpdcpa.org"},
     {"key": "monaca-beaver", "name": "Monaca Borough", "county": "Beaver", "base": "https://www.monacapa.net"},
