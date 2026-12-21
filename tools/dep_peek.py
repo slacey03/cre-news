@@ -1,50 +1,25 @@
-"""Probe: pages where towns post current development plans."""
-import sys, os, re, json
-H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,H); sys.path.insert(0,os.path.join(H,"..","collectors"))
-from state_portals import quick
-from pagewatch import BOT_CHECK
-from urllib.parse import urljoin, urlparse
+"""Probe: list plan pages."""
+import sys, os, re
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
+from civicplus import PoliteSession, UA
+from urllib.parse import urljoin, urlparse, unquote
 from bs4 import BeautifulSoup
-from concurrent.futures import ThreadPoolExecutor
-T=json.load(open(H+"/_t.json")); USED=set(json.load(open(H+"/_u.json")))
-A=re.compile(r"under review|pending (plan|project|appl|develop|land)|(current|active|ongoing|proposed|recent|upcoming|major|new) (land )?(develop|subdivision|zoning appl|plan submi)|(land )?development (project|update|activit|proposal|plan|submission|application|tracker|news)|subdivisions? (and|&) land development (project|plan|appl|submi)|plan submissions?|submitted plans|project plans|conditional use (hearing|appl)|data center",re.I)
-NO=re.compile(r"ordinance|checklist|procedure|\bfee|economic|community development|application (form|packet)|how do i|workforce|recreation|comprehensive|\.pdf",re.I)
-MID=re.compile(r"planning|zoning|land.?use|development|building|codes",re.I)
-DOC=re.compile(r"\.pdf|DocumentCenter/View|showpublisheddocument|getattachment|drive\.google|dropbox|/download",re.I)
-PL=re.compile(r"plan|sketch|site|layout|drawing|sheet|subdivision|land dev|sald|exhibit|\bLD\b",re.I)
-JUNK=re.compile(r"form|application|checklist|fee|ordinance|comprehensive|schedule|guide|manual|brochure|instruction|stormwater|minutes|agenda|budget|hazard|act 537|emergency|recreation plan|zoning map",re.I)
-def go(it):
-    k,base=it; out=[]
+for u in """https://jenkintownboro.com/zoning-and-land-development-applications/
+https://swataratwp.com/active-land-development-subdivision-plans/
+https://www.uwchlan.com/311/Proposed-Subdivision-and-Land-Developmen
+https://www.buckinghampa.org/210/Proposed-Development
+https://www.redhillborough.org/1233/Borough-and-Land-Development-Projects
+https://twp.patton.pa.us/172/Land-Development-Plans
+https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions
+https://www.limerickpa.org/437/Conditional-Use-Hearings
+https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und
+https://www.archbaldpa.gov/departments/conditional_use_applications/index.php
+https://www.columbiapa.net/departments/mcginness_redevelopment_plans/index.php""".split():
     try:
-        u0=urlparse(base); s=quick(f"{u0.scheme}://{u0.netloc}"); s.delay=min(s.delay,8)
-        r=s.get(base)
-        if BOT_CHECK.search(r.text[:5000]): return k,[]
-        host=urlparse(r.url).netloc; cand={}; mid=[]
-        def scan(html,url):
-            for a in BeautifulSoup(html,"html.parser").find_all("a",href=True):
-                h=urljoin(url,a["href"].strip()).split("#")[0]; t=" ".join(a.get_text(" ",strip=True).split())
-                if urlparse(h).netloc!=host or DOC.search(h): continue
-                sl=re.sub(r"[-_/]+"," ",urlparse(h).path)
-                if (A.search(t) or A.search(sl)) and not NO.search(t+" "+sl): cand.setdefault(h,t)
-                elif MID.search(t+sl) and h not in mid: mid.append(h)
-        scan(r.text,r.url)
-        for m in mid[:4]:
-            try: scan(s.get(m).text,m)
-            except Exception: pass
-        for h,t in list(cand.items())[:7]:
-            if h in USED or h.rstrip("/") in USED: continue
-            try: x=s.get(h)
-            except Exception: continue
-            main=BeautifulSoup(x.text,"html.parser"); docs={}
-            for a in main.find_all("a",href=True):
-                hh=urljoin(h,a["href"]); tt=" ".join(a.get_text(" ",strip=True).split())
-                if DOC.search(hh) and not JUNK.search(tt+" "+hh.rsplit("/",1)[-1]): docs[hh]=tt
-            pl=[(tt[:50],hh[-60:]) for hh,tt in docs.items() if PL.search(tt+hh)]
-            if len(pl)>=2: out.append((len(pl),len(docs),t[:40],h,pl[:3]))
-    except Exception as e: pass
-    return k,out
-with ThreadPoolExecutor(40) as ex:
-    R=[x for x in ex.map(go,T.items()) if x[1]]
-for k,o in sorted(R,key=lambda x:-max(z[0] for z in x[1])):
-    for z in sorted(o,reverse=True)[:2]: print("DEV",k,z)
-print("towns",len(R))
+        b=urlparse(u); s=PoliteSession(f"{b.scheme}://{b.netloc}"); r=s.get(u); sp=BeautifulSoup(r.text,"html.parser"); print("##",u,r.status_code,"docs ok",s.rp.can_fetch(UA,f"{b.scheme}://{b.netloc}/DocumentCenter/View/1"))
+        seen=set()
+        for a in sp.find_all("a",href=True):
+            h=urljoin(r.url,a["href"].strip()).split("#")[0]
+            if h in seen or not re.search(r"\.pdf|DocumentCenter/View|/DocumentCenter/Index",h,re.I): continue
+            seen.add(h); row=a.find_parent(["tr","li","p"]); print(" ",a.get_text(" ",strip=True)[:60],"|",unquote(h).split("//",1)[1].split("/",1)[1][-95:],"|",(" ".join(row.get_text(" ",strip=True).split())[:70] if row else ""))
+    except Exception as e: print("ERR",u,str(e)[:200])
