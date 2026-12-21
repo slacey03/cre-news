@@ -1,29 +1,49 @@
-"""Probe: remove the wrong-county copy of Plum Borough's documents, and status-table 'sheets'."""
-import os, sys, requests
-sys.path.insert(0, os.path.dirname(__file__)); sys.argv=[sys.argv[0]]
-from db import connect
-import plan_sheets as P
-c = connect(); q=lambda s,*a: c.execute(s,a).fetchall()
-ids=[r[0] for r in q("select id from documents where municipality_key='plum-venango'")]
-twins=q("select count(*) from documents a where municipality_key='plum-venango' and exists (select 1 from documents b where b.municipality_key='plum-allegheny' and b.url=a.url)")[0][0]
-pids=[r[0] for r in q("select id from pipeline where municipality_key='plum-venango'")]
-used=q("select (select count(*) from watch_stars where pipeline_id = any(%s)), (select count(*) from alert_sent where pipeline_id = any(%s))",pids,pids)[0]
-print("docs",len(ids),"twins",twins,"projects",len(pids),"starred/alerted",used)
-def drop(rows):
-    paths=[r[2] for r in rows]
-    for i in range(0,len(paths),100):
-        r=requests.delete(f"{P.SB_URL}/storage/v1/object/{P.BUCKET}",headers={"Authorization":f"Bearer {P.SB_KEY}","apikey":P.SB_KEY},json={"prefixes":paths[i:i+100]},timeout=60); print("storage",r.status_code)
-    for d,p,_ in rows:
-        c.execute("delete from plan_links where document_id=%s and page=%s",(d,p)); c.execute("delete from plan_sheets where document_id=%s and page=%s",(d,p))
-tab=[(d,p,pa) for d,p,pa,t in q("select document_id,page,path,text from plan_sheets") if P.STATUS_TABLE.search(t or "")]
-print("status tables",len(tab),sorted({x[0] for x in tab})[:30])
-if len(tab)<=40: drop(tab)
-if len(ids)==twins==53 and used[0]==0:
-    drop(q("select document_id,page,path from plan_sheets where document_id = any(%s)",ids))
-    c.execute("delete from plan_docs where document_id = any(%s)",(ids,))
-    c.execute("delete from project_parties where pipeline_id = any(%s)",(pids,))
-    c.execute("delete from pipeline where municipality_key='plum-venango' and not exists (select 1 from jsonb_array_elements(timeline) t where t->>'document_id' not like 'plum-venango/%%')", ())
-    print("deleted docs", c.execute("delete from documents where municipality_key='plum-venango'").rowcount)
-c.commit()
-P.assign(c)
-print("AFTER", q("select count(*),count(distinct project_id) from plan_links"), q("select municipality,county,count(*) from pipeline where municipality ilike 'plum %%' group by 1,2"))
+"""Probe: find where towns post now."""
+import sys, os, re
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
+from civicplus import PoliteSession
+from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urljoin, urlparse
+from bs4 import BeautifulSoup
+import pagewatch as W
+T={"pine-allegheny":["https://www.twp.pine.pa.us/","https://www.twp.pine.pa.us/AgendaCenter"],
+"north-strabane":["https://www.northstrabanetwp.com/","https://www.northstrabanetwp.com/AgendaCenter"],
+"south-middleton":["https://www.smiddleton.com/","https://www.smiddleton.com/2289/Planning-Documents"],
+"harmar":["https://www.harmartownship-pa.gov/"],"bridgewater":["https://www.bridgewatertwp.us/"],
+"penn-westmoreland":["https://penntwp.org/"],"arnold":["https://www.cityofarnoldpa.org/agenda-and-meeting-minutes"],
+"dickson-city":["https://www.dicksoncityborough.org/en-US"],"benner":["https://bennertownship.org/"],"robeson":["https://www.robesontownship.com/"],
+"west-reading":["https://westreadingborough.com/"],"beaver-falls":["https://beaverfallspa.org/"],"narberth":["https://narberthpa.gov/"],
+"swarthmore":["https://www.swarthmorepa.org/"],"shamokin":["http://www.shamokincity.org/"],"north-heidelberg":["https://northheidelbergtwp.org/"],
+"foster":["https://fostertownship.jimdofree.com/minutes/"],"brecknock":["https://www.brecknocktownship.us/"]}
+KW=re.compile(r"agenda|minute|meeting|planning|zoning|land.?develop|supervisors|council|commissioner|plans? under|packet",re.I)
+BAD=re.compile(r"facebook|calendar\.aspx|mailto|tel:|\.ics|login|jobs|recreation|police|/events?/|gcal|google|outlook",re.I)
+def go(item):
+    k,urls=item; out=[f"=== {k}"]
+    try:
+        S={}; host=urlparse(urls[0]).netloc.replace("www.",""); seen=set(); queue=[(u,0) for u in urls]; n=0
+        while queue and n<14:
+            u,dep=queue.pop(0)
+            if u in seen: continue
+            seen.add(u); n+=1
+            b=urlparse(u).scheme+"://"+urlparse(u).netloc
+            try:
+                S.setdefault(b,None); S[b]=S[b] or PoliteSession(b); S[b].delay=min(S[b].delay,10)
+                r=S[b].s.get(u,timeout=40) if S[b].rp.can_fetch("ZoningTrack",u) else None
+                import time; time.sleep(4)
+            except Exception as e: out.append(f"  ! {u} {str(e)[:100]}"); continue
+            if r is None: out.append(f"  robots {u}"); continue
+            if W.BOT_CHECK.search(r.text[:5000]): out.append(f"  botcheck {u}"); break
+            sp=BeautifulSoup(r.text,"html.parser"); docs=[]; nav=[]
+            for a in sp.find_all("a",href=True):
+                h=urljoin(u,a["href"].strip()).split("#")[0]; t=" ".join(a.get_text(" ",strip=True).split())
+                if re.search(r"\.pdf|\.docx?|ViewFile|DocumentCenter/View|/download|drive\.google|showpublisheddocument",h,re.I): docs.append((t[:60],h))
+                elif host in urlparse(h).netloc and KW.search(t+" "+h) and not BAD.search(h) and h not in seen: nav.append((t[:40],h))
+                elif KW.search(t) and host not in urlparse(h).netloc and not BAD.search(h): out.append(f"    ext {t[:50]} -> {h[:140]}")
+            new=[d for d in docs if re.search(r"2026|[._-]26\b",d[0]+d[1])]
+            f=W.find_docs(r.text,u,"X",{}); m=max([d["meeting_date"] for d in f],default="-")
+            out.append(f"  {r.status_code} {u} docs={len(docs)} 2026={len(new)} parsed={len(f)} newest={m} ex={[ (d[0],d[1][-70:]) for d in new[:2]]}")
+            if dep<2: queue+= [(h,dep+1) for _,h in dict((h,(t,h)) for t,h in nav).values() if h not in seen][:12]
+    except Exception as e: out.append("  ERR "+str(e)[:200])
+    return "\n".join(dict.fromkeys(out))
+with ThreadPoolExecutor(9) as ex:
+    for o in ex.map(go,T.items()): print(o,flush=True)
