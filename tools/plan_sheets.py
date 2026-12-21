@@ -27,7 +27,7 @@ SB_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
 SB_KEY = os.environ.get("SUPABASE_SERVICE_KEY", "")
 BUCKET = "plans"
 MIN_LONG_SIDE = 1200          # points (1/72 in): >= ~16.7 in
-MAX_SHEETS = 30
+MAX_SHEETS = 60       # was 30: long packets hold several projects' plans, and the later ones were left out
 DETECTOR = 2          # bump when detection changes: PDFs checked by an older detector are re-checked
 MAX_MB = 400          # full plan sets run to 350 MB
 WIDTH_PX = 1600
@@ -56,7 +56,8 @@ select d.id, d.url, exists (select 1 from projects p where p.document_id = d.id)
   from documents d
  where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.meta->>'plan_post' = 'true' or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)') and coalesce(d.kind, '') <> 'minutes'
    and d.url like 'http%%'
-   and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB')
+   and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB'
+                     and not (x.sheets = 30 and x.note ~ '^(3[1-9]|[4-9][0-9]|[0-9]{3,}) '))
  order by linked desc, d.meeting_date desc
  limit %s"""
 
@@ -517,7 +518,8 @@ def main():
             print(f"  plans: {doc_id} ({n} sheets{', project' if linked else ''})", flush=True)
     left = conn.execute("""select count(*) from documents d where d.meeting_date >= current_date - 730 and (d.pages >= 3 or d.meta->>'plan_post' = 'true' or d.url ~* '(site|sketch|plan|subdivision|land.?dev|zba|zoning.board)')
                              and coalesce(d.kind,'') <> 'minutes' and d.url like 'http%%'
-                             and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB')""",
+                             and not exists (select 1 from plan_docs x where x.document_id = d.id and coalesce(x.detector, 1) >= %s and coalesce(x.note, '') <> '>120 MB'
+                     and not (x.sheets = 30 and x.note ~ '^(3[1-9]|[4-9][0-9]|[0-9]{3,}) '))""",
                           (DETECTOR,)).fetchone()[0]
     if "--no-ocr" not in sys.argv:
         ocr_pass(conn)
