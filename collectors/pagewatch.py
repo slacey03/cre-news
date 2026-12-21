@@ -306,7 +306,7 @@ SITES = [
     # Agenda Center is empty, but the Land Development page posts each current project's plans (undated: first-seen date)
     ("west-brandywine-chester", "West Brandywine Township", "Chester", [
         ("https://www.wbrandywine.org/254/Land-Development-Updates", PC,
-         {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*(flyer|party opponents))"})]),
+         {"undated": True, "doc": r"/DocumentCenter/View/\d+", "match": r"^(?!.*(flyer|(opponents|supervisors) exhibits))"})]),
     # Lehigh Valley (Nov 2026)
     ("upper-saucon", "Upper Saucon Township", "Lehigh", [
         ("https://uppersaucon.org/events/category/township-calendar/board-of-supervisors/list/?eventDisplay=past", "Board of Supervisors"),
