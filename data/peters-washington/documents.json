@@ -1,4 +1,20 @@
 {
+ "agenda019c21c4469a": {
+  "board": "Planning Commission",
+  "chars": 4054,
+  "collected_at": "2026-12-21T19:52:15+00:00",
+  "county": "Washington",
+  "kind": "agenda",
+  "meeting_date": "2025-02-03",
+  "municipality": "Peters Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 24,
+  "plan_post": true,
+  "source_page": "https://peterstownship.com/525/Plans-Under-Review",
+  "title": "Woodbriar Estates Residential Subdivision - Final Land Development Plan dated February 3, 2025",
+  "url": "https://peterstownship.com/DocumentCenter/View/6150"
+ },
  "agenda098f53e13eff": {
   "board": "Planning Commission",
   "chars": 3384,
@@ -209,6 +225,22 @@
   "title": "Project Plans (PDF)",
   "url": "https://peterstownship.com/DocumentCenter/View/7457/03---Land-Development-Plan-Set_Optimized"
  },
+ "agenda6c502af7bdf0": {
+  "board": "Planning Commission",
+  "chars": 1092,
+  "collected_at": "2026-12-21T19:54:05+00:00",
+  "county": "Washington",
+  "kind": "agenda",
+  "meeting_date": "2025-06-09",
+  "municipality": "Peters Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "plan_post": true,
+  "source_page": "https://peterstownship.com/525/Plans-Under-Review",
+  "title": "640 E. McMurray Rd. Site Plan dated June 9, 2025",
+  "url": "https://peterstownship.com/DocumentCenter/View/6628"
+ },
  "agenda6e45dd836c0e": {
   "board": "Planning Commission",
   "chars": 96167,
@@ -388,6 +420,22 @@
   "source_page": "https://peterstownship.com/525/Plans-Under-Review",
   "title": "Narrative and Scope of Work",
   "url": "https://peterstownship.com/DocumentCenter/View/6374"
+ },
+ "agendac3befdd05cea": {
+  "board": "Planning Commission",
+  "chars": 15351,
+  "collected_at": "2026-12-21T19:54:03+00:00",
+  "county": "Washington",
+  "kind": "agenda",
+  "meeting_date": "2025-05-07",
+  "municipality": "Peters Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "plan_post": true,
+  "source_page": "https://peterstownship.com/525/Plans-Under-Review",
+  "title": "501 Bower Hill Road Subdivision Plan dated May 7, 2025",
+  "url": "https://peterstownship.com/DocumentCenter/View/6519"
  },
  "agendac6993367ad38": {
   "board": "Planning Commission",
