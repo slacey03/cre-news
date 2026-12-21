@@ -1138,5 +1138,20 @@
   "pages": 3,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.westearltwp.org/AgendaCenter/ViewFile/Minutes/_11092026-106"
+ },
+ "minutes_11232026-110": {
+  "board": "Board of Supervisors",
+  "chars": 5072,
+  "collected_at": "2026-12-21T19:51:32+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_11232026-110",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "West Earl Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://www.westearltwp.org/AgendaCenter/ViewFile/Minutes/_11232026-110"
  }
 }
