@@ -36,6 +36,17 @@ SITES = {
 }
 
 GENERIC_BOARD = re.compile(r"^(general|governing body|advisory body|council (first|second|third|fourth) \w+)$", re.I)
+DATE_TEXT = re.compile(r"\b(mon|tues|wednes|thurs|fri|satur|sun)day\b,?|\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{1,2}(st|nd|rd|th)?,?(\s+20\d\d)?|\d{1,2}/\d{1,2}/\d{2,4}|\(?\d{1,2}:\d\d\s*[ap]\.?m\.?\)?", re.I)
+
+
+def meeting_board(event):
+    """'November 23, 2026 Planning Commission Regular Meeting' -> 'Planning Commission'"""
+    t = DATE_TEXT.sub(" ", event)
+    t = re.sub(r"\b(regular|special|rescheduled|workshop|work session|meeting|public hearing)\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s+", " ", t).strip(" -–(),")
+    return re.sub(r"\s+Board$", "", t)
+
+
 FILE_KINDS = re.compile(r"agenda|minutes|packet", re.I)
 
 
@@ -77,7 +88,7 @@ def collect(key):
         board = (e.get("categoryName") or e.get("eventName") or "").strip()
         label = f"{board} {e.get('eventName') or ''}"
         if GENERIC_BOARD.search(board) and KEEP_BOARD.search(e.get("eventName") or ""):   # "Governing Body", "General": the meeting's own name says which board
-            board = re.sub(r"\s*[-–(]?\s*\b(regular|special|rescheduled|workshop|work session|meeting|public hearing)\b.*$", "", e["eventName"].strip(), flags=re.I).strip(" -–") or board
+            board = meeting_board(e["eventName"]) or board
         if not KEEP_BOARD.search(label) or SKIP_BOARD.search(label) or re.search(r"cancel", e.get("eventName") or "", re.I):
             continue
         meeting = (e.get("startDateTime") or "")[:10] or None
