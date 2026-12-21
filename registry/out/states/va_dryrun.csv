@@ -3,14 +3,14 @@ fairfax-county-fairfax-va,Fairfax County,Fairfax,county,1167873,https://www.fair
 prince-william-county-prince-william-va,Prince William County,Prince William,county,502966,https://pwcgov.org/,blocked,0,0,0,0,,,0,0,0,0,
 virginia-beach-independent-city-virginia-beach-va,City of Virginia Beach,Virginia Beach,independent city,453737,https://virginiabeach.gov/,page watcher,1,106,37,19,2027-01-01,Planning Commission,37,0,0,0,sample: robots.txt disallows https://s3.us-east-1.amazonaws.com/virginia-beach-departmen | sample: robots.txt disallows https://s3.us-east-1.amazonaws.com/virginia-beach-departmen
 loudoun-county-loudoun-va,Loudoun County,Loudoun,county,449749,https://www.loudoun.gov/,CivicPlus,1,37,0,0,2018-04-30,,0,0,0,0,
-chesterfield-county-chesterfield-va,Chesterfield County,Chesterfield,county,397148,https://www.chesterfield.gov/,vendor: CivicClerk,0,0,0,0,,,0,0,0,0,
+chesterfield-county-chesterfield-va,Chesterfield County,Chesterfield,county,397148,https://www.chesterfield.gov/,CivicClerk,0,137,137,71,2026-12-17,Board of Zoning Appeals; Planning Commission,55,0,0,0,
 henrico-county-henrico-va,Henrico County,Henrico,county,342775,https://henrico.gov/,page watcher,2,164,76,37,2026-12-15,,0,0,0,0,
 chesapeake-independent-city-chesapeake-va,City of Chesapeake,Chesapeake,independent city,255332,https://www.cityofchesapeake.net/,CivicPlus,1,171,171,78,2026-12-16,Board of Zoning Appeals,8,2,2,0,
 arlington-county-arlington-va,Arlington County,Arlington,county,243931,https://www.arlingtonva.us/Home,page watcher,2,14,9,2,2026-10-20,,0,0,0,0,
 richmond-independent-city-richmond-va,City of Richmond,Richmond,independent city,237257,https://rva.gov/,vendor: Legistar,0,0,0,0,,,0,0,0,0,
 norfolk-independent-city-norfolk-va,City of Norfolk,Norfolk,independent city,231013,https://www.norfolk.gov/,CivicPlus,1,95,95,47,2026-12-17,City Planning Commission Public Hearings,25,1,4,0,
 newport-news-independent-city-newport-news-va,City of Newport News,Newport News,independent city,183230,https://www.nnva.gov/,CivicPlus,1,54,10,2,2026-10-06,Planning Commission,0,0,0,0,
-stafford-county-stafford-va,Stafford County,Stafford,county,170803,https://staffordcountyva.gov/,no meeting pages found,4,16,0,0,2025-10-23,Planning Board,0,0,0,0,
+stafford-county-stafford-va,Stafford County,Stafford,county,170803,https://staffordcountyva.gov/,CivicClerk,4,256,256,112,2026-12-18,Board of Zoning Appeals; Planning Commission Meetings,84,1,145,7,
 alexandria-independent-city-alexandria-va,City of Alexandria,Alexandria,independent city,160662,http://alexandriava.gov/,page watcher,1,48,5,1,2026-08-20,Planning Commission,5,2,200,0,
 spotsylvania-county-spotsylvania-va,Spotsylvania County,Spotsylvania,county,155388,https://www.spotsylvania.va.us/,CivicPlus,1,5,0,0,2019-05-23,,0,0,0,0,
 hampton-independent-city-hampton-va,City of Hampton,Hampton,independent city,137315,https://www.hampton.gov,blocked,0,0,0,0,,,0,0,0,0,
@@ -25,11 +25,11 @@ portsmouth-independent-city-portsmouth-va,City of Portsmouth,Portsmouth,independ
 rockingham-county-rockingham-va,Rockingham County,Rockingham,county,89316,https://www.rockinghamcountyva.gov/,CivicPlus,1,61,61,27,2026-12-09,Board of Zoning Appeals; Planning Commission,23,2,42,2,
 james-city-county-james-city-va,James City County,James City,county,83326,https://www.jamescitycountyva.gov,blocked,0,0,0,0,,,0,0,0,0,
 bedford-county-bedford-va,Bedford County,Bedford,county,83059,https://www.bedfordcountyva.gov/,blocked,0,0,0,0,,,0,0,0,0,
-lynchburg-independent-city-lynchburg-va,City of Lynchburg,Lynchburg,independent city,81347,https://www.lynchburgva.gov/,vendor: CivicClerk,1,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+lynchburg-independent-city-lynchburg-va,City of Lynchburg,Lynchburg,independent city,81347,https://www.lynchburgva.gov/,CivicClerk,1,115,115,45,2026-12-08,,0,0,0,0,
 augusta-county-augusta-va,Augusta County,Augusta,county,78940,https://www.co.augusta.va.us/,blocked,0,0,0,0,,,0,0,0,0,
 fauquier-county-fauquier-va,Fauquier County,Fauquier,county,76503,http://www.fauquiercounty.gov/,blocked,0,0,0,0,,,0,0,0,0,
 york-county-york-va,York County,York,county,71374,https://www.yorkcounty.gov/,CivicPlus,1,117,101,11,2026-12-08,Board of Zoning/Subdivision Appeals; Planning Commission,10,2,3,0,
-pittsylvania-county-pittsylvania-va,Pittsylvania County,Pittsylvania,county,59490,https://www.pittsylvaniacountyva.gov/,no meeting pages found,3,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+pittsylvania-county-pittsylvania-va,Pittsylvania County,Pittsylvania,county,59490,https://www.pittsylvaniacountyva.gov/,CivicClerk,3,143,143,62,2026-12-15,Board of Supervisors; Board of Zoning Appeals; Planning Commission,66,2,198,2,
 culpeper-county-culpeper-va,Culpeper County,Culpeper,county,57666,http://www.culpepercounty.gov/,no meeting pages found,0,0,0,0,,,0,0,0,0,
 campbell-county-campbell-va,Campbell County,Campbell,county,55629,https://www.co.campbell.va.us/,CivicPlus,1,134,133,59,2026-12-09,Board of Supervisors; Board of Zoning Appeals; Planning Commission,19,2,4,0,
 franklin-county-franklin-va,Franklin County,Franklin,county,55526,https://www.franklincountyva.gov/,CivicPlus,1,75,73,34,2027-01-05,Board of Zoning Appeals; Planning Commission,29,2,97,1,
@@ -43,11 +43,11 @@ charlottesville-independent-city-charlottesville-va,City of Charlottesville,Char
 manassas-independent-city-manassas-va,City of Manassas,Manassas,independent city,44332,https://www.manassasva.gov/,vendor: Granicus (meetings),0,0,0,0,,,0,0,0,0,
 prince-george-county-prince-george-va,Prince George County,Prince George,county,43936,https://www.princegeorgecountyva.gov/,page watcher,1,21,4,1,2026-09-01,Planning Commission,4,2,11,0,
 louisa-county-louisa-va,Louisa County,Louisa,county,42924,https://www.louisacounty.gov/,CivicPlus,1,67,37,23,2026-11-18,,0,0,0,0,
-warren-county-warren-va,Warren County,Warren,county,42740,https://www.warrencountyva.gov/,vendor: CivicClerk,1,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
-danville-independent-city-danville-va,City of Danville,Danville,independent city,41647,https://www.danvilleva.gov/,no meeting pages found,3,0,0,0,,,0,0,0,0,
-isle-of-wight-county-isle-of-wight-va,Isle of Wight County,Isle of Wight,county,41321,https://www.isleofwight.gov/,vendor: CivicClerk,0,0,0,0,,,0,0,0,0,
+warren-county-warren-va,Warren County,Warren,county,42740,https://www.warrencountyva.gov/,CivicClerk,1,171,171,80,2026-12-10,Board of Zoning Appeals; Planning Commission,58,1,2,0,
+danville-independent-city-danville-va,City of Danville,Danville,independent city,41647,https://www.danvilleva.gov/,CivicClerk,3,151,151,72,2026-12-17,Board of Zoning Appeals; Planning Commission,40,2,164,2,
+isle-of-wight-county-isle-of-wight-va,Isle of Wight County,Isle of Wight,county,41321,https://www.isleofwight.gov/,CivicClerk,0,114,114,56,2026-12-10,Board of Zoning Appeals; Planning Commission,47,1,101,2,
 gloucester-county-gloucester-va,Gloucester County,Gloucester,county,40097,https://ghs.gc.k12.va.us/,no meeting pages found,0,0,0,0,,,0,0,0,0,
-orange-county-orange-va,Orange County,Orange,county,40083,https://orangecountyva.gov/,CivicPlus,1,36,0,0,2021-05-11,,0,0,0,0,
+orange-county-orange-va,Orange County,Orange,county,40083,https://orangecountyva.gov/,CivicClerk,1,116,116,58,2026-12-16,Board of Zoning Appeals; Planning Commission,40,2,47,0,
 tazewell-county-tazewell-va,Tazewell County,Tazewell,county,38635,http://tazewellcountyva.org/,page watcher,3,448,28,14,2026-10-26,Planning Commission,0,0,0,0,
 wise-county-wise-va,Wise County,Wise,county,34824,https://www.wisecounty.org/,CivicPlus,1,68,57,17,2026-12-10,Planning Commission,0,0,0,0,
 caroline-county-caroline-va,Caroline County,Caroline,county,34413,https://co.caroline.va.us/,CivicPlus,1,79,79,44,2026-12-17,Planning Commission; Zoning Board of Appeals,18,2,2,0,
@@ -57,7 +57,7 @@ petersburg-independent-city-petersburg-va,City of Petersburg,Petersburg,independ
 pulaski-county-pulaski-va,Pulaski County,Pulaski,county,33586,https://www.pulaskicounty.org/,vendor: BoardDocs,0,0,0,0,,,0,0,0,0,
 halifax-county-halifax-va,Halifax County,Halifax,county,33447,https://www.halifaxcountyva.gov/,CivicPlus,1,214,212,106,2026-12-17,Board of Supervisors; Board of Zoning Appeals; Planning Commission,28,2,238,0,
 powhatan-county-powhatan-va,Powhatan County,Powhatan,county,32591,https://www.powhatanva.gov/,,0,0,0,0,,,0,0,0,0,"HTTPSConnectionPool(host='www.powhatanva.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.p"
-amherst-county-amherst-va,Amherst County,Amherst,county,31962,https://www.amherstcountyva.gov,no meeting pages found,5,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+amherst-county-amherst-va,Amherst County,Amherst,county,31962,https://www.amherstcountyva.gov,CivicClerk,5,129,129,52,2026-12-17,Board of Supervisors; Board of Zoning Appeals; Planning Commission,48,2,340,2,
 mecklenburg-county-mecklenburg-va,Mecklenburg County,Mecklenburg,county,30747,https://mecklenburgva.com/,,0,0,0,0,,,0,0,0,0,"HTTPSConnectionPool(host='mecklenburgva.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='meckle"
 fredericksburg-independent-city-fredericksburg-va,City of Fredericksburg,Fredericksburg,independent city,30393,https://www.fredericksburgva.gov,blocked,0,0,0,0,,,0,0,0,0,
 king-george-county-king-george-va,King George County,King George,county,29646,https://www.kinggeorgecountyva.gov/,CivicPlus,1,216,188,89,2027-01-11,Board of Supervisors; Board of Zoning Appeals; Planning Commission; Zoning & Subdivision Ordinance Overhaul Work Session,22,2,3,0,
@@ -80,18 +80,18 @@ christiansburg-town-montgomery-va,Christiansburg Town,Montgomery,town,23348,http
 hopewell-independent-city-hopewell-va,City of Hopewell,Hopewell,independent city,23261,https://www.hopewellva.gov/,CivicPlus,1,143,136,57,2026-12-15,Board of Zoning Appeals; Planning Commission,23,2,76,0,
 rockbridge-county-rockbridge-va,Rockbridge County,Rockbridge,county,22663,https://www.co.rockbridge.va.us/,CivicPlus,1,100,86,38,2026-12-21,Board of Zoning Appeals; Planning Commission; Solar Committee,27,2,152,9,
 prince-edward-county-prince-edward-va,Prince Edward County,Prince Edward,county,22391,https://www.co.prince-edward.va.us/Home,page watcher,5,380,79,35,2026-12-16,Planning Commission,12,2,36,0,
-greene-county-greene-va,Greene County,Greene,county,21958,https://www.greenecountyva.gov/,vendor: CivicClerk,1,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+greene-county-greene-va,Greene County,Greene,county,21958,https://www.greenecountyva.gov/,CivicClerk,1,104,104,40,2026-12-16,Board of Zoning Appeals; Planning Commission,28,2,368,0,
 lee-county-lee-va,Lee County,Lee,county,21642,https://www.leecova.com/,no meeting pages found,2,486,44,19,2026-12-15,,0,0,0,0,
 scott-county-scott-va,Scott County,Scott,county,21200,https://www.scottcountyva.gov/,CivicPlus,1,34,22,8,2026-12-09,,0,0,0,0,
 culpeper-town-culpeper-va,Culpeper Town,Culpeper,town,20062,https://www.culpeperva.gov/,vendor: iCompass/CivicWeb,0,0,0,0,,,0,0,0,0,
-westmoreland-county-westmoreland-va,Westmoreland County,Westmoreland,county,19715,https://www.westmoreland-county.org/,vendor: CivicClerk,1,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
-king-william-county-king-william-va,King William County,King William,county,19617,https://www.kwc.gov/,CivicPlus,1,119,0,0,2024-02-01,Board of Supervisors; Board of Zoning Appeals; Economic Development Authority; Planning Commission,0,0,0,0,
+westmoreland-county-westmoreland-va,Westmoreland County,Westmoreland,county,19715,https://www.westmoreland-county.org/,CivicClerk,1,67,67,31,2026-12-14,Board of Zoning Appeals; Planning Commission,14,2,90,5,
+king-william-county-king-william-va,King William County,King William,county,19617,https://www.kwc.gov/,CivicClerk,1,134,134,50,2026-12-14,Board of Zoning Appeals; Planning Commission,39,2,122,4,
 colonial-heights-independent-city-colonial-heights-va,City of Colonial Heights,Colonial Heights,independent city,18738,http://www.colonialheightsva.gov/,CivicPlus,1,98,98,41,2026-12-08,Planning Commission; Zoning Appeals,26,2,65,24,
 buchanan-county-buchanan-va,Buchanan County,Buchanan,county,18492,https://buchanancountyvirginia.gov/,page watcher,1,17,9,3,2026-10-05,,0,0,0,0,
 southampton-county-southampton-va,Southampton County,Southampton,county,18110,https://www.southamptoncounty.org/,no meeting pages found,4,1,0,0,2024-03-26,,0,0,0,0,
 patrick-county-patrick-va,Patrick County,Patrick,county,17424,https://www.co.patrick.va.us/,CivicPlus,1,133,133,59,2026-12-16,Board of Supervisors; Planning Commission,9,2,3,0,
 radford-independent-city-radford-va,City of Radford,Radford,independent city,17243,https://www.radfordva.gov/,CivicPlus,1,119,119,49,2026-12-14,Planning Commission,17,2,4,0,
-appomattox-county-appomattox-va,Appomattox County,Appomattox,county,17172,https://www.appomattoxcountyva.gov/,no meeting pages found,3,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+appomattox-county-appomattox-va,Appomattox County,Appomattox,county,17172,https://www.appomattoxcountyva.gov/,CivicClerk,3,84,84,33,2026-12-16,Planning Commission,9,2,82,0,
 buckingham-county-buckingham-va,Buckingham County,Buckingham,county,17137,https://www.buckinghamcountyva.org/,page watcher,1,120,23,13,2026-11-23,Planning Commission,23,2,150,0,
 giles-county-giles-va,Giles County,Giles,county,16564,https://virginiasmtnplayground.com/,no meeting pages found,1,2,1,1,2026-08-24,Board,1,1,152,0,
 vienna-town-fairfax-va,Vienna Town,Fairfax,town,16473,https://www.viennava.gov/Home,no meeting pages found,4,1,0,0,2008-04-07,Planning Board,0,0,0,0,403 Client Error: Forbidden for url: https://vienna-va.legistar.com/Calendar.aspx
@@ -107,7 +107,7 @@ front-royal-town-warren-va,Front Royal Town,Warren,town,15011,https://www.frontr
 nelson-county-nelson-va,Nelson County,Nelson,county,14920,https://www.nelsoncounty-va.gov/,page watcher,3,241,52,23,2026-12-16,Planning Commission,22,2,83,0,
 alleghany-county-alleghany-va,Alleghany County,Alleghany,county,14546,https://visitalleghanyhighlands.com/,no meeting pages found,0,0,0,0,,,0,0,0,0,
 madison-county-madison-va,Madison County,Madison,county,14237,https://www.madisonco.virginia.gov/,CivicPlus,1,209,195,78,2026-12-16,Board of Zoning Appeals; Planning Commission; Planning Commission Subcommittees,44,2,60,0,
-martinsville-independent-city-martinsville-va,City of Martinsville,Martinsville,independent city,13849,https://www.martinsville-va.gov/,CivicPlus,1,6,0,0,2025-02-04,,0,0,0,0,
+martinsville-independent-city-martinsville-va,City of Martinsville,Martinsville,independent city,13849,https://www.martinsville-va.gov/,CivicClerk,1,95,95,43,2026-12-16,Planning Commission,7,2,2,0,
 amelia-county-amelia-va,Amelia County,Amelia,county,13632,http://va-ameliacounty.civicplus.com/,blocked,0,0,0,0,,,0,0,0,0,
 poquoson-independent-city-poquoson-va,City of Poquoson,Poquoson,independent city,13292,https://www.poquoson-va.gov/,CivicPlus,1,74,73,31,2026-12-15,Board of Zoning Appeals; Planning Commission,22,2,51,0,
 dickenson-county-dickenson-va,Dickenson County,Dickenson,county,13236,https://www.dickensonva.org/,CivicPlus,1,23,0,0,2022-09-27,,0,0,0,0,
@@ -125,14 +125,14 @@ warrenton-town-fauquier-va,Warrenton Town,Fauquier,town,10057,https://www.warren
 richmond-county-richmond-va,Richmond County,Richmond,county,9294,https://co.richmond.va.us/,page watcher,3,182,12,4,2026-12-07,Planning Commission,9,0,0,0,sample: robots.txt disallows https://co.richmond.va.us/images/pdf/December_7_2026.pdf | sample: robots.txt disallows https://co.richmond.va.us/images/pdf/October_5_2026.pdf
 pulaski-town-pulaski-va,Pulaski Town,Pulaski,town,8985,https://www.pulaskitown.org/,no meeting pages found,2,2,0,0,2025-04-01,Planning Board,0,0,0,0,
 purcellville-town-loudoun-va,Purcellville Town,Loudoun,town,8929,https://www.purcellvilleva.gov/,CivicPlus,1,51,0,0,2020-08-21,Board of Zoning Appeals; Planning Commission,0,0,0,0,
-smithfield-town-isle-of-wight-va,Smithfield Town,Isle of Wight,town,8533,https://www.smithfieldva.gov/,,0,0,0,0,,,0,0,0,0,"HTTPSConnectionPool(host='www.smithfieldva.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
-mathews-county-mathews-va,Mathews County,Mathews,county,8529,https://www.mathewscountyva.gov/,no meeting pages found,3,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+smithfield-town-isle-of-wight-va,Smithfield Town,Isle of Wight,town,8533,https://www.smithfieldva.gov/,CivicClerk,0,144,144,71,2026-12-15,Board of Zoning Appeals; Planning Commission; Town Council,55,1,2,0,
+mathews-county-mathews-va,Mathews County,Mathews,county,8529,https://www.mathewscountyva.gov/,CivicClerk,3,155,155,67,2026-12-17,Board of Zoning Appeals; Joint Board of Supervisors / Planning Commission; Planning Commission; Wetlands Zoning Board,75,2,57,1,
 franklin-independent-city-franklin-va,City of Franklin,Franklin,independent city,8478,https://www.franklinva.gov,CivicPlus,1,71,71,20,2026-11-13,Planning Commission,3,2,75,18,
 abingdon-town-washington-va,Abingdon Town,Washington,town,8376,https://www.abingdon-va.gov/,no meeting pages found,5,0,0,0,,,0,0,0,0,
 wytheville-town-wythe-va,Wytheville Town,Wythe,town,8265,https://www.wytheville.org/,page watcher,2,131,38,19,2026-12-07,Planning Commission,14,0,0,0,sample: robots.txt disallows https://www.wytheville.org/docs/general/120726-CITIZENS-HAN | sample: robots.txt disallows https://www.wytheville.org/docs/general/082026-Building-Per
 vinton-town-roanoke-va,Vinton Town,Roanoke,town,8059,https://www.vintonva.gov/,no meeting pages found,2,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
 south-boston-town-halifax-va,South Boston Town,Halifax,town,7966,https://www.southboston.com/,page watcher,1,290,31,15,2026-12-14,,0,0,0,0,
-farmville-town-cumberland-va,Farmville Town,Cumberland,town,7846,http://www.farmvilleva.com/,CivicPlus,1,11,0,0,2022-03-09,,0,0,0,0,
+farmville-town-cumberland-va,Farmville Town,Cumberland,town,7846,http://www.farmvilleva.com/,CivicClerk,1,117,117,49,2026-12-16,Board of Zoning Appeals; General; Planning Commission; Town Council,39,2,60,0,
 lexington-independent-city-lexington-va,City of Lexington,Lexington,independent city,7769,https://www.lexingtonva.gov/,blocked,0,0,0,0,,,0,0,0,0,
 ashland-town-hanover-va,Ashland Town,Hanover,town,7565,https://ashlandva.gov/,no meeting pages found,5,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
 rappahannock-county-rappahannock-va,Rappahannock County,Rappahannock,county,7439,,unreachable,0,0,0,0,,,0,0,0,0,
@@ -142,7 +142,7 @@ buena-vista-independent-city-buena-vista-va,City of Buena Vista,Buena Vista,inde
 galax-independent-city-galax-va,City of Galax,Galax,independent city,6670,https://galaxva.com/,page watcher,4,0,0,0,,,0,0,0,0,
 bedford-town-bedford-va,Bedford Town,Bedford,town,6657,https://www.bedfordva.gov/,CivicPlus,1,97,97,47,2026-12-15,Board of Zoning Appeals; Planning Commission,23,2,159,1,
 charles-city-county-charles-city-va,Charles City County,Charles City,county,6623,https://www.charlescityva.us/,CivicPlus,1,90,77,37,2026-12-15,Planning Commission; The Board of Zoning Appeals,7,2,108,0,
-surry-county-surry-va,Surry County,Surry,county,6603,https://www.surrycountyva.gov/,CivicPlus,1,28,0,0,2023-11-09,Board of Zoning Appeals; Planning Commission,0,0,0,0,
+surry-county-surry-va,Surry County,Surry,county,6603,https://www.surrycountyva.gov/,CivicClerk,1,102,102,44,2026-12-17,General,21,1,43,0,
 bridgewater-town-rockingham-va,Bridgewater Town,Rockingham,town,6596,http://bridgewater.town/,page watcher,2,161,37,18,2026-12-01,,0,0,0,0,
 bland-county-bland-va,Bland County,Bland,county,6151,https://www.blandcountyva.gov/,page watcher,3,320,50,20,2026-12-07,Planning Commission,5,1,2,0,
 woodstock-town-shenandoah-va,Woodstock Town,Shenandoah,town,5807,https://woodstockva.gov/,CivicPlus,1,52,52,30,2026-12-14,Planning Commission Meetings,4,2,18,0,
@@ -158,7 +158,7 @@ orange-town-orange-va,Orange Town,Orange,town,4880,https://www.townoforangeva.go
 luray-town-page-va,Luray Town,Page,town,4831,https://www.townofluray.com/,page watcher,3,26,23,19,2026-12-16,Planning Commission,11,0,0,0,sample: robots.txt disallows https://cdn.prod.website-files.com/61dc332d33b0eea59090b041 | sample: robots.txt disallows https://cdn.prod.website-files.com/61dc332d33b0eea59090b041
 craig-county-craig-va,Craig County,Craig,county,4800,https://www.craigcountyva.gov/,CivicPlus,1,33,33,15,2026-12-03,Board of Supervisors,1,1,97,0,
 south-hill-town-mecklenburg-va,South Hill Town,Mecklenburg,town,4690,https://www.southhillva.gov/,page watcher,1,6,1,0,2026-02-01,,0,0,0,0,
-berryville-town-clarke-va,Berryville Town,Clarke,town,4574,https://www.berryvilleva.gov/,vendor: CivicClerk,1,0,0,0,,,0,0,0,0,agenda center empty (HTTP 200)
+berryville-town-clarke-va,Berryville Town,Clarke,town,4574,https://www.berryvilleva.gov/,CivicClerk,1,61,61,26,2026-12-08,Board of Zoning Appeals; General; Planning Commission,20,2,203,22,
 tazewell-town-tazewell-va,Tazewell Town,Tazewell,town,4486,https://www.townoftazewell.org/,page watcher,4,49,49,33,2026-12-01,,0,0,0,0,
 broadway-town-rockingham-va,Broadway Town,Rockingham,town,4170,https://broadwayva.gov/,page watcher,2,58,0,0,2025-06-24,Planning Commission,0,0,0,0,
 bath-county-bath-va,Bath County,Bath,county,4076,https://www.bathcountyva.gov/,no meeting pages found,5,3,3,3,2027-01-12,Governing Body; Planning Commission,3,2,2,0,
