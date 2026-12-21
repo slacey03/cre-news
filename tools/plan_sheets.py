@@ -124,8 +124,15 @@ def rank(page):
     return score, (m.group(0).title() if m else None)
 
 
+# Planning-department status tables ("App No. ... Expires/Extension ... BOS Review") are printed on 11x17 and name real
+# projects, streets and "land development", but they are lists, not drawings.
+STATUS_TABLE = re.compile(r"plans in process|project tracking updated|app(?:lication)?\.? ?no\.?.{0,120}?expir\w+/extension", re.I | re.S)
+
+
 def is_drawing(page):
     text = page.get_text()
+    if STATUS_TABLE.search(text):
+        return False, "status table"
     words = len(text.split())
     dollars = text.count("$")
     kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
@@ -240,15 +247,58 @@ def match_score(text, proj):
     return score, "; ".join(why)
 
 
+STREET_TYPE = r"(?:road|rd|street|st|avenue|ave|drive|dr|lane|ln|pike|boulevard|blvd|court|ct|circle|way|place|pl|highway|hwy|parkway|pkwy)"
+
+
+def street_on_sheet(text, address):
+    """The name of the project's street if the sheet labels that street ('WESTON WAY'), else None."""
+    t = " ".join((text or "").lower().split())
+    for m in re.finditer(r"((?:[A-Za-z][A-Za-z'.]+\s+){1,3}?)" + STREET_TYPE + r"\b", address or "", re.I):
+        name = " ".join(m.group(1).lower().split())
+        if name and re.search(rf"\b{re.escape(name)}\s+{STREET_TYPE}\b", t):
+            return name
+    return None
+
+
+def between(rows, taken):
+    """Sheets that name no project but sit inside one project's plan set: consecutive pages of the same sheet size with
+    the same project named on the sheet before and the sheet after. rows: (page, w, h, ...) of one document."""
+    rows = sorted(rows, key=lambda r: r[0])
+    out, i = [], 0
+    while i < len(rows):
+        if rows[i][0] in taken:
+            i += 1; continue
+        j = i
+        while j < len(rows) and rows[j][0] not in taken:
+            j += 1
+        if 0 < i and j < len(rows):
+            a, b, run = rows[i - 1], rows[j], rows[i:j]
+            size = lambda r: (round(r[1] or 0), round(r[2] or 0))
+            if taken[a[0]] == taken[b[0]] and b[0] - a[0] == len(run) + 1 and {size(r) for r in run} | {size(b)} == {size(a)}:
+                out += [(r, taken[a[0]]) for r in run]
+        i = j
+    return out
+
+
+# Ordinances, policies and studies have no plan set of their own: sheets in the same packet belong to other items.
+NOT_A_SITE = re.compile(r"\bordinance|\bresolution\b|text amendment|\bamendments\b|\bchapter \d|comprehensive plan|\bbudget\b|capital improvement", re.I)
+
+
 def assign(conn):
     """Rebuild plan_links: each sheet -> the one project it names. Runs after every plan run and pipeline rebuild."""
-    sheets = conn.execute("select document_id, page, path, score, label, text from plan_sheets").fetchall()
+    sheets, sizes = [], {}
+    for d, pg, path, score, label, text, w, h in conn.execute("select document_id, page, path, score, label, text, w, h from plan_sheets").fetchall():
+        if STATUS_TABLE.search(text or ""):
+            continue
+        sheets.append((d, pg, path, score, label, text)); sizes[(d, pg)] = (w, h)
     docs = sorted({s[0] for s in sheets})
     projs = {}
     for i in range(0, len(docs), 200):
         for pid, name, address, applicant, owner, parcel, doc in conn.execute("""
               select p.id::text, p.name, p.address, p.applicant, p.owner, p.parcel, t->>'document_id'
                 from pipeline p, jsonb_array_elements(p.timeline) t where t->>'document_id' = any(%s)""", (docs[i:i + 200],)).fetchall():
+            if not (address or "").strip() and not (parcel or "").strip() and NOT_A_SITE.search(name or ""):
+                continue
             projs.setdefault(doc, {})[pid] = dict(name=name, address=address, applicant=applicant, owner=owner, parcel=parcel)
     links = []
     for doc, page, path, score, label, text in sheets:
@@ -262,6 +312,22 @@ def assign(conn):
             links.append((pid, doc, page, path, score, label, why))
         elif len(cands) == 1 and (cands[pid]["address"] or "").strip() and not (text or "").strip():
             links.append((pid, doc, page, path, score, label, "only project in this document (scanned sheet)"))
+        elif len(cands) == 1 and sum(1 for rx in PLAN_WORDS if rx.search(text or "")) >= 3 \
+                and not re.search(r"\bphotos?\b|photograph", text or "", re.I):
+            street = street_on_sheet(text, cands[pid]["address"])
+            if street:   # layout sheets often label only the streets; the title is on the cover sheet
+                links.append((pid, doc, page, path, score, label, f"only project in this document; street: {street}"))
+    taken, by_doc = {}, {}
+    for l in links:
+        taken.setdefault(l[1], {})[l[2]] = l[0]
+    for doc, page, path, score, label, _ in sheets:
+        if doc in taken:
+            by_doc.setdefault(doc, []).append((page, *sizes[(doc, page)], path, score, label))
+    n_named = len(links)
+    for doc, rows in by_doc.items():
+        for (page, _, _, path, score, label), pid in between(rows, taken[doc]):
+            links.append((pid, doc, page, path, score, label, "inside this project's plan set"))
+    print(f"plan matching: {len(links) - n_named} more sheets sit inside a matched plan set")
     with conn.transaction():
         conn.execute("delete from plan_links")
         with conn.cursor() as cur:

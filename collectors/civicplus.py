@@ -27,6 +27,8 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 #   richland-allegheny, upper-darby-delaware, west-brandywine-chester, manheim-lancaster -> calendar event pages / Archive;
 #   ferguson-centre, marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which their
 #   robots.txt disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
+# Removed Dec 21, 2026: plum-venango and pine-armstrong pointed at the websites of Plum Borough and Pine Township in
+#   Allegheny County (same name, other county), so Plum's projects showed up twice, once in the wrong county.
 MUNICIPALITIES = [
     {"key": "forks", "name": "Forks Township", "county": "Northampton",
      "base": "https://www.forkstownship.org"},
@@ -152,8 +154,6 @@ MUNICIPALITIES = [
     {"key": "east-mckeesport-allegheny", "name": "East McKeesport Borough", "county": "Allegheny", "base": "https://www.eastmckeesportboro.com"},
     {"key": "blawnox-allegheny", "name": "Blawnox Borough", "county": "Allegheny", "base": "https://www.blawnox.com"},
     {"key": "bradford-woods-allegheny", "name": "Bradford Woods Borough", "county": "Allegheny", "base": "https://www.bradfordwoodspa.org"},
-    {"key": "plum-venango", "name": "Plum Township", "county": "Venango", "base": "https://www.plumboro.com"},
-    {"key": "pine-armstrong", "name": "Pine Township", "county": "Armstrong", "base": "https://www.twp.pine.pa.us"},
     # County planning commissions (statewide): only the planning board, projects filed under the town they're in
     {"key": "lancaster-county", "name": "Lancaster County Planning", "county": "Lancaster", "base": "https://lancastercountyplanning.org", "boards": r"^planning commission"},
     {"key": "cumberland-county", "name": "Cumberland County Planning", "county": "Cumberland", "base": "https://www.cumberlandcountypa.gov", "boards": r"^planning commission"},

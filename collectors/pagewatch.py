@@ -481,6 +481,11 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     return docs
 
 
+# A page that asks visitors to prove they are human ("One moment, please...") instead of the listing. We never answer
+# or work around it: the town is reported as an error, its saved documents stay, and the next daily run looks again.
+BOT_CHECK = re.compile(r"<title[^>]*>\s*(one moment, please|just a moment|checking your browser|attention required)", re.I)
+
+
 def collect(site):
     key, name, county, pages = site
     out_dir = os.path.join(DATA_DIR, key); text_dir = os.path.join(out_dir, "text")
@@ -559,6 +564,8 @@ def collect(site):
     for page_url, board, opts in expanded:
         try:
             resp = session_for(page_url).get(page_url)
+            if BOT_CHECK.search(resp.text[:5000]) or (resp.status_code == 202 and len(resp.text) < 1000):
+                raise RuntimeError("the site answered with a bot check instead of the page")
             # "undated": plan postings (pending-plans pages) often carry no date; they take the day we first see them
             first_seen = date.today() if (opts or {}).get("undated") else None
             found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
