@@ -15,13 +15,19 @@ def links(s,u,rx=RX,n=60):
     print("PG",u,r.status_code,len(out)); [print("   ",t,"->",h[:150]) for t,h in out[:n]]
     return out
 
-s=PoliteSession("https://www.manheimtownship.org"); s.delay=6; b="https://www.manheimtownship.org"
-t=s.get(b+"/Archive.aspx").text; sp=BeautifulSoup(t,"html.parser")
-opts=[(o.get("value"),o.get_text(strip=True)) for o in sp.find_all("option")]; print("OPTS",opts[:60]); print("AMID",sorted(set(re.findall(r"AMID=\d+",t)))[:60])
-print("TXT"," ".join(sp.get_text(" ",strip=True).split())[1200:3000])
-links(s,b+"/478/Planning-Zoning",re.compile("."),90)
-for v,n in opts:
-    if re.search(r"planning|zoning|commissioners",n or "",re.I) and str(v).isdigit(): links(s,b+f"/Archive.aspx?AMID={v}",re.compile("ADID|ViewFile",re.I),12)
+for b,u in [("https://www.manheimtownship.org","/Archive.aspx"),("https://www.swarthmorepa.org","/archive.aspx"),("https://www.peterstownship.com","/Archive.aspx"),("https://www.twp.marshall.pa.us","/Archive.aspx"),("https://www.catasauqua.org","/Archive.aspx"),("https://www.bridgewatertwp.us","/Archive.aspx"),("https://www.neshannock.org","/Archive.aspx")]:
+    try:
+        s=PoliteSession(b); s._retry=lambda u: s.s.get(u,timeout=40); t=s.get(b+u); sp=BeautifulSoup(t.text,"html.parser")
+        print("==",b,t.status_code,"viewfile ok",s.rp.can_fetch(UA,b+"/ArchiveCenter/ViewFile/Item/3836"))
+        for i,sel in enumerate(sp.find_all("select")):
+            o=[(x.get("value"),x.get_text(strip=True)) for x in sel.find_all("option") if re.match(r"\d+_\d+_0_\d+$",x.get("value") or "")]
+            if o:
+                lab=sel.find_previous(string=lambda z: z and z.strip() and z.parent.name not in("option","script","style"))
+                print("  SEL",sel.get("name"),sel.get("id"),"| LABEL",repr(lab.strip()[:80]),"|",len(o),o[:2])
+        if "manheim" in b:
+            print(str(sp.find_all("select")[2].parent)[:900])
+            r=s.get(b+"/ArchiveCenter/ViewFile/Item/3836"); print("FILE",r.status_code,r.headers.get("content-type"),len(r.content),r.content[:8])
+    except Exception as e: print("ERR",b,str(e)[:200])
 s=PoliteSession("https://www.wbrandywine.org"); s.delay=6; b="https://www.wbrandywine.org"
-for u in ["/254/Land-Development-Updates","/CivicAlerts.aspx?AID=113"]: links(s,b+u,re.compile("DocumentCenter|View|\\.pdf|develop|plan",re.I),60)
-r=s.get(b+"/AgendaCenter"); print("AC",len(r.text)," ".join(BeautifulSoup(r.text,"html.parser").get_text(" ",strip=True).split())[:1500])
+for u in ["/254/Land-Development-Updates","/CivicAlerts.aspx?AID=113"]: links(s,b+u,re.compile("DocumentCenter|View|\\.pdf",re.I),60)
+r=s.get(b+"/AgendaCenter"); print("AC",len(r.text)," ".join(BeautifulSoup(r.text,"html.parser").get_text(" ",strip=True).split())[:900])
