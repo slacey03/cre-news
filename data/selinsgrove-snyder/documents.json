@@ -254,6 +254,21 @@
   "title": "Agenda 12-7-2026",
   "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/12/AGENDA-120726.pdf"
  },
+ "agendae7221cfc1991": {
+  "board": "Borough Council",
+  "chars": 2854,
+  "collected_at": "2026-12-21T19:53:21+00:00",
+  "county": "Snyder",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Selinsgrove Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://selinsgrove.org/government/borough-council-agendas-minutes/",
+  "title": "Agenda 12-21-2026",
+  "url": "https://selinsgrove.org/wp-content/uploads/bsk-pdf-manager/2026/12/AGENDA-122126.REVISED.pdf"
+ },
  "agendaed30e00e5e0e": {
   "board": "Borough Council",
   "chars": 6578,
