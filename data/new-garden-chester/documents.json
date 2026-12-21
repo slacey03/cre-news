@@ -689,6 +689,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_06152026-399"
  },
+ "minutes_07082026-400": {
+  "board": "Historical Commission",
+  "chars": 4195,
+  "collected_at": "2026-12-21T19:51:48+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_07082026-400",
+  "kind": "minutes",
+  "meeting_date": "2026-07-08",
+  "municipality": "New Garden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Historical Commission Minutes",
+  "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_07082026-400"
+ },
  "minutes_07202026-404": {
   "board": "Board of Supervisors",
   "chars": 6421,
@@ -704,6 +719,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_07202026-404"
  },
+ "minutes_08122026-409": {
+  "board": "Historical Commission",
+  "chars": 1901,
+  "collected_at": "2026-12-21T19:51:38+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_08122026-409",
+  "kind": "minutes",
+  "meeting_date": "2026-08-12",
+  "municipality": "New Garden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Historical Commission Minutes",
+  "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_08122026-409"
+ },
  "minutes_08172026-411": {
   "board": "Board of Supervisors",
   "chars": 4240,
@@ -718,6 +748,21 @@
   "pages": 3,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_08172026-411"
+ },
+ "minutes_09092026-415": {
+  "board": "Historical Commission",
+  "chars": 1371,
+  "collected_at": "2026-12-21T19:51:28+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_09092026-415",
+  "kind": "minutes",
+  "meeting_date": "2026-09-09",
+  "municipality": "New Garden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Historical Commission Minutes",
+  "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Minutes/_09092026-415"
  },
  "minutes_09212026-419": {
   "board": "Board of Supervisors",
