@@ -1,33 +1,29 @@
-"""Probe: dry run of new plan matching (rolled back)."""
-import os, sys, re, random
+"""Probe: remove the wrong-county copy of Plum Borough's documents, and status-table 'sheets'."""
+import os, sys, requests
 sys.path.insert(0, os.path.dirname(__file__)); sys.argv=[sys.argv[0]]
 from db import connect
 import plan_sheets as P
-c = connect()
-before={(a,b,d) for a,b,d in c.execute("select project_id,document_id,page from plan_links").fetchall()}
+c = connect(); q=lambda s,*a: c.execute(s,a).fetchall()
+ids=[r[0] for r in q("select id from documents where municipality_key='plum-venango'")]
+twins=q("select count(*) from documents a where municipality_key='plum-venango' and exists (select 1 from documents b where b.municipality_key='plum-allegheny' and b.url=a.url)")[0][0]
+pids=[r[0] for r in q("select id from pipeline where municipality_key='plum-venango'")]
+used=q("select (select count(*) from watch_stars where pipeline_id = any(%s)), (select count(*) from alert_sent where pipeline_id = any(%s))",pids,pids)[0]
+print("docs",len(ids),"twins",twins,"projects",len(pids),"starred/alerted",used)
+def drop(rows):
+    paths=[r[2] for r in rows]
+    for i in range(0,len(paths),100):
+        r=requests.delete(f"{P.SB_URL}/storage/v1/object/{P.BUCKET}",headers={"Authorization":f"Bearer {P.SB_KEY}","apikey":P.SB_KEY},json={"prefixes":paths[i:i+100]},timeout=60); print("storage",r.status_code)
+    for d,p,_ in rows:
+        c.execute("delete from plan_links where document_id=%s and page=%s",(d,p)); c.execute("delete from plan_sheets where document_id=%s and page=%s",(d,p))
+tab=[(d,p,pa) for d,p,pa,t in q("select document_id,page,path,text from plan_sheets") if P.STATUS_TABLE.search(t or "")]
+print("status tables",len(tab),sorted({x[0] for x in tab})[:30])
+if len(tab)<=40: drop(tab)
+if len(ids)==twins==53 and used[0]==0:
+    drop(q("select document_id,page,path from plan_sheets where document_id = any(%s)",ids))
+    c.execute("delete from plan_docs where document_id = any(%s)",(ids,))
+    c.execute("delete from project_parties where pipeline_id = any(%s)",(pids,))
+    c.execute("delete from pipeline where municipality_key='plum-venango' and not exists (select 1 from jsonb_array_elements(timeline) t where t->>'document_id' not like 'plum-venango/%%')", ())
+    print("deleted docs", c.execute("delete from documents where municipality_key='plum-venango'").rowcount)
 c.commit()
-class W:   # same connection, but nothing is committed
-    def __init__(s,c): s.c=c
-    def execute(s,*a): return s.c.execute(*a)
-    def cursor(s): return s.c.cursor()
-    def commit(s): pass
-    def transaction(s):
-        import contextlib; return contextlib.nullcontext()
-P.assign(W(c))
-rows=c.execute("""select l.project_id,l.document_id,l.page,l.how,left(regexp_replace(s.text,'\\s+',' ','g'),150),(select name from pipeline p where p.id=l.project_id), s.w,s.h
- from plan_links l join plan_sheets s using(document_id,page)""").fetchall()
-c.rollback()
-after={r[:3] for r in rows}
-m=lambda s: re.sub(r'\S+@\S+|\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}','[x]',str(s))
-print("GAIN",len(after-before),"LOST",len(before-after), "projects", len({x[0] for x in before}),"->",len({x[0] for x in after}))
-for x in sorted(before-after): print("LOST",x, c.execute("select name from pipeline where id=%s",(x[0],)).fetchone())
-random.seed(5)
-for k in ("inside","only project in this document; street"):
-    L=[r for r in rows if r[3].startswith(k)]; print(k,len(L),len({r[1] for r in L}))
-    for r in random.sample(L,min(1,len(L))): print("G",m(r[1:]))
-print("INDB", c.execute("select count(*) from plan_links").fetchone())
-sec=lambda t,f: print("##",t,f())
-q=lambda s,*a: c.execute(s,a).fetchall()
-sec("venango docs without twin", lambda: q("select count(*) from documents a where municipality_key='plum-venango' and not exists (select 1 from documents b where b.municipality_key='plum-allegheny' and b.url=a.url)"))
-sec("venango pipeline sources", lambda: q("select split_part(t->>'document_id','/',1), count(*) from pipeline p, jsonb_array_elements(p.timeline) t where p.municipality_key='plum-venango' group by 1"))
-print(q("select table_name, column_name from information_schema.columns where table_schema='public' and column_name in ('document_id','pipeline_id','project_id') order by 1"))
+P.assign(c)
+print("AFTER", q("select count(*),count(distinct project_id) from plan_links"), q("select municipality,county,count(*) from pipeline where municipality ilike 'plum %%' group by 1,2"))
