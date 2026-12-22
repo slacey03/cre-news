@@ -2458,5 +2458,20 @@
   "pages": 1,
   "title": "Planning Commission Minutes",
   "url": "https://www.middlesmithfieldtownship.com/AgendaCenter/ViewFile/Minutes/_11182026-905"
+ },
+ "minutes_12162026-914": {
+  "board": "Planning Commission",
+  "chars": 391,
+  "collected_at": "2026-12-22T17:36:49+00:00",
+  "county": "Monroe",
+  "doc_id": "minutes_12162026-914",
+  "kind": "minutes",
+  "meeting_date": "2026-12-16",
+  "municipality": "Middle Smithfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.middlesmithfieldtownship.com/AgendaCenter/ViewFile/Minutes/_12162026-914"
  }
 }
