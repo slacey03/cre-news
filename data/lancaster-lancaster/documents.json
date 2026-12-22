@@ -1514,6 +1514,21 @@
   "title": "Minutes",
   "url": "https://www.twp.lancaster.pa.us/09-14-2026 BoS Mtg Minutes.pdf?t=202610141056330"
  },
+ "minutesd46add518e2f": {
+  "board": "Board of Supervisors",
+  "chars": 8459,
+  "collected_at": "2026-12-22T14:48:10+00:00",
+  "county": "Lancaster",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Lancaster Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.twp.lancaster.pa.us/government/elected_officials/board_of_supervisors/agendas___minutes.php",
+  "title": "Minutes",
+  "url": "https://www.twp.lancaster.pa.us/11-09-2026 BoS Mtg Minutes.pdf?t=202612220944540"
+ },
  "minutese9a7d7b378d7": {
   "board": "Board of Supervisors",
   "chars": 11190,
