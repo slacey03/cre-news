@@ -313,5 +313,12 @@
 "found": null,
 "new": null,
 "error": "https://www.richmond-township.org/bos-minutes.html: HTTPSConnectionPool(host='www.richmond-township.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.richmond-township.org', port=443) at 0x7ff5fb6f7230>, 'Connection to www.richmond-"
+},
+{
+"run_at": "2026-12-22T14:45:53+00:00",
+"status": "ok",
+"found": 13,
+"new": 0,
+"error": null
 }
 ]

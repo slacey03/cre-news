@@ -1,0 +1,448 @@
+Plan posted on the town's current-projects page: 121 MacDade MSD - PCSM Report 260825
+
+112 North Lewis Road 
+Royersford, PA 19468 
+Ph.: 610-948-8947 
+Email: gkelczewski@bercekassociates.com 
+POST CONSTRUCTION STORMWATER 
+MANAGEMENT REPORT 
+for 
+SY Builders, LLC 
+121 MacDade Road 
+Parcel No. 61-00-03382-00-4 
+Upper Providence Township 
+Montgomery County, Pennsylvania 
+***************************** 
+Job No. 26-084 
+August 25, 2026 
+
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+TABLE OF CONTENTS 
+ 
+ Stormwater Management Narrative 
+  A. Project Description 
+  B. Stormwater Management 
+  C. Recharge Volume and Water Quality Volume 
+D. Stormwater Infiltration Testing 
+E. Managed Release Concept (MRC) 
+F. Streambank Erosion Requirements 
+G. Peak Rate Control Requirements 
+  H. Roof Drain Calculations  
+  I. Swale Calculations 
+ Stormwater Reference Data 
+ Web Soil Survey Soils Map 
+NOAA Atlas 14 Rainfall Data 
+SCS Runoff Curve Numbers (CN values) 
+Rational Runoff Coefficients 
+Recharge Volume and Water Quality Volume Calculations (Lot #2) 
+Manage Release Concept (MRC) Calculations (Lot #2) 
+Streambank Erosion Calculations (Lot #2) 
+Peak Rate Calculations (Lot #2) 
+Roof Drain Calculations (Lot #2) 
+Swale Calculations (Lot #2) 
+Summary of Soil Testing for Stormwater Infiltration 
+Drainage Area Plans   
+1
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+STORMWATER MANAGEMENT NARRATIVE 
+ 
+A. PROJECT DESCRIPTION 
+SY Builders, LLC are proposing a 2 lot residential subdivision. Lot #1 contains an 
+existing dwelling. Lot #2 is undeveloped. Lot #2 is proposed to be a residential use. 
+For Lot #1, the only proposed site improvement is the addition of a water lateral to 
+provide public water service. For Lot #2, site improvements will include the addition of 
+a proposed residential dwelling and a driveway. The original tract area is 1.31 acres 
+(gross) and 1.05 acres (net). After the minor subdivision is completed, Lot #1 is 
+proposed to have a lot area of 0.44 acres (net) and Lot #2 is proposed to have a lot 
+area of 0.61 acres (net).  The site is located on the west side of MacDade Road and 
+approximately 635 ft. north of the Egypt Road (S.R. 4002)/MacDade Road 
+intersection. The site is located within Upper Providence Township, Montgomery 
+County, PA. For Lot #1. the site address is 121 MacDade Road, Phoenixville, PA 
+19460. The site is located within the R-2 Residential zoning district.   
+ 
+Tax Map ID: 61-00-03372-00-4 
+ 
+Lot #1 is currently served by on-site water (well) and public sanitary sewer. Lot #1 is 
+proposed to be connected to public water. Lot #2 is proposed to be connected to 
+public water and public sanitary sewer. The public sanitary sewer main in MacDade 
+Road is conveyed to the Oaks Wastewater Treatment Plant which is operated by the 
+Lower Perkiomen Valley Regional Sewer Authority. 
+ 
+Stormwater runoff from this site drains to the Schuylkill River. The Pennsylvania 
+Department of Environmental Protection designates this watershed as a Warm Water 
+Fishery, Migratory Fishes (WWF, MF) watershed area.  This project is not located in 
+an area designated by the Pennsylvania Department of Environmental Protection as a 
+Special Exception or Exceptional Value watershed. The unnamed tributary to Indian 
+Creek is located along the southeastern side of the site.  
+ 
+Steep slope areas are not located on this site. The site is not located within the 
+existing 100 year floodplain area as per FEMA Flood Insurance Rate Map 
+42091C0238G. A wetland evaluation has not been completed for this site. It is not 
+anticipated that wetland areas are located on the site. 
+  
+2
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+B. STORMWATER MANAGEMENT 
+Stormwater Management was designed in accordance with the requirements of Upper 
+Providence Township’s Stormwater Management Ordinance (Chapter 258). The 
+proposed limit of disturbance area is 27,624 s.f or 0.634 acres.  
+For Lot #2, the impervious area is proposed to increase from 147 s.f. (existing) to 5,236 
+s.f. (proposed). For Lot #2, the proposed impervious area for the proposed dwelling and 
+driveway is 5,089 s.f. or 0.117 acres. (5,236 s.f.-147 s.f.) 
+For the stormwater calculations in this report, an additional 500 s.f. of future impervious 
+area has been added to the proposed impervious area for a total of 5,589 s.f. or 0.128 
+acres.  
+For Lot #2, Managed Release Concept (MRC) Rain Garden #1 (SCM 001) has been 
+provided for recharge volume and water quality volume credit (2 year storm event only). 
+The MRC Rain Garden has been designed to contain a minimum of 1,343 cubic feet. 
+The MRC Rain Garden will contain amended soils (24” depth, 30% voids) with an 
+Internal Water Storage (IWS - 12” depth, 0% voids) below the bottom of the MRC Rain 
+Garden. Typically, a 15% void ratio is provided for the Internal Water Storage (IWS). For 
+this project, the limiting zone elevation (elev. 249.41) is directly below the bottom of the 
+Internal Water Storage (IWS) bottom (elev. 249.50). Since a 1 ft. minimum separation 
+distance has not been provided between the limiting zone elevation and the bottom of 
+the Internal Water Storage (IWS), a void ratio of 0% has been utilized for the Internal 
+Water Storage (IWS). The bottom area of the MRC Rain Garden is 885 s.f. Yard drains 
+and downspouts will be directed toward the MRC Rain Garden. An emergency spillway 
+with a depth of 1.0 ft. has been provided for the proposed MRC Rain Garden. The 
+emergency spillway has been lined with a permanent erosion control matting. The 
+emergency spillway will drain into proposed Underground Recharge Bed #1 (SCM 002). 
+For Lot #2, Underground Recharge Bed #1 (SCM 002) has been provided for peak rate 
+control (2 thru 100 year storm events). The Underground Recharge Bed will have a 
+bottom area of 1,200 s.f. The Underground Recharge Bed has been designed to contain 
+a minimum of 1,706 cubic feet below the 4” PVC riser pipe crest elevation of 249.00. 
+Yard drains will be directed toward the Underground Recharge Bed. A 2 ft. x 4 ft. Type 
+M Inlet outlet control structure with a 4” PVC riser pipe will drain to an existing storm 
+inlet located on adjacent properties. 
+As per the Web Soil Survey website, the existing soil types for consist of BwA – 
+Buckingham silt loam, 3% to 8% slopes, ReB – Readington silt loam, 3% to 8% slopes, 
+ReC- Readington silt load, 8% to 15% slopes and UusD – Urban land-Udorthents, shale 
+and sandstone complex, 8% to 25% slopes. BwA soil is designated as Hydrologic Soil 
+Group “B/D”. ReB & ReC soils are both designated as Hydrologic Soil Group “C”. UusD 
+soil is designated as Hydrologic Soil Group “A”. Hydrologic Soil Group “C” has been 
+utilized for the stormwater calculations in this report. 
+  
+3
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+C. RECHARGE VOLUME AND WATER QUALITY VOLUME  
+For recharge volume and water quality volume requirements, the proposed rain 
+garden is designed to infiltrate the 2 year volume difference between the pre-
+development and post-development conditions using SCS-Method and 3.21 inches of 
+rainfall. The required recharge/water quality volume was determined to be 1,272 cubic 
+feet. 
+For Lot #2, a recharge/water quality volume of 1,343 cubic feet has been provided 
+below the emergency spillway crest within Managed Release Concept (MRC) Rain 
+Garden #1 (SCM 001).  
+For the pre-development condition, the disturbed portion of the site has been considered 
+to have either a meadow or woods ground cover. For the post-development condition, 
+the disturbed portion of the site is considered to have either a lawn or impervious ground 
+cover. The net 2-year volume is being infiltrated within the proposed MRC Rain Garden.  
+For Managed Release Concept (MRC) Rain Garden #1 (SCM 001), the runoff volume 
+tributary to the rain garden has been determined to be 1,771 cubic feet for the 2 year 
+storm, which is greater than the provided net 2 year volume. 
+Curve Numbers for the SCS Method were obtained from the SCS TR-55 manual, dated 
+June 1986. 
+  
+4
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+D. STORMWATER INFILTRATION TESTING 
+Four test pits/soil probes were conducted on this site on August 11, 2026 (SW-1, SW-
+2, SW-3 & SW-4). SW-1 & SW-2 were completed on Lot #1 and SW-3 & SW-4 were 
+completed on Lot #2. 
+ 
+SW-1 indicated a limiting zone depth of 9” below the existing grade elevation of 253.50 
+due to redox mottling. For SW-1, the limiting zone elevation is at approximate 
+elevation 252.75. SW-2 indicated a limiting zone depth of 11” below the existing grade 
+elevation of 253.50 due to redox mottling. For SW-2, the limiting zone elevation is at 
+approximate elevation 252.58. SW-3 indicated a limiting zone depth of 9” below the 
+existing grade elevation of 250.00 due to redox mottling. For SW-3, the limiting zone 
+elevation is at approximate elevation 249.25. SW-4 indicated a limiting zone depth of 
+7” below the existing grade elevation of 250.00 due to redox mottling. For SW-4, the 
+limiting zone elevation is at approximate elevation 249.41. 
+ 
+For the proposed MRC Rain Garden, the bottom of the Internal Water Storage (IWS) is 
+at elevation 249.50 and the top of the Internal Water Storage (IWS) is at elevation 
+250.50. For the proposed MRC Rain Garden, a separation distance of 1 ft. has been 
+provided between the top of the Internal Water Storage (IWS) and the limiting zone 
+elevation (elev. 249.41). Due to the existing flat topography of the existing Lot #2 area, 
+a 2 ft. separation distance between the bottom of the Internal Water Storage (IWS) 
+and the limiting zone elevation was determined not to be feasible. The current PADEP 
+Managed Release Concept (MRC) documentation requires a 1 ft. minimum separation 
+distance between the bottom of the Internal Water Storage (IWS) and the limiting zone 
+elevation    
+ 
+Eight stormwater infiltration tests were completed on August 11, 2026 (SW1-A, SW1-
+B, SW2-A, SW2-B, SW3-A, SW3-B, SW4-A & SW4-B). Stormwater infiltration tests 
+(SW3-A, SW3-B, SW4-A & SW4-B) were completed in the location of the proposed 
+MRC Rain Garden on Lot #2. The results of the four stormwater infiltration tests (SW3-
+A, SW3-B, SW4-A & SW4-B) were utilized for the design of the proposed MRC Rain 
+Garden. The four stormwater infiltration tests SW3-A, SW3-B, SW4-A & SW4-B) were 
+all tested at an approximate elevation of 247.00 (36” below existing grade).  
+ 
+For SW3-A, SW3-B, SW4-A & SW4-B on Lot #2, the four stormwater infiltration tests 
+provided infiltration rates of 0 in./hr., 0 in./hr., 0 in./hr. and 0.25 in.hr., respectively. The 
+geometric mean of the four stormwater infiltration tests was determined to be 0.0038 
+in./hr. A Safety Factor of 2 has been applied to the geometric mean to determine a 
+design stormwater infiltration rate of 0.0019 in./hr. Since the design stormwater 
+infiltration rate is less than 0.10 in./hr. and the limiting zone elevations are shallow, the 
+Managed Release Concept (MRC) has been utlilized for the stormwater design for Lot 
+#2.   
+ 
+The test pit and stormwater infiltration test results are included in this report. 
+  
+5
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+  
+E. MANAGED RELEASE CONCEPT (MRC) CALCULATIONS 
+ 
+Due to the poor stormwater infiltration test results, infiltration volume/groundwater 
+recharge volume has been deemed to be infeasible. Since infiltration 
+volume/groundwater recharge volume is not feasible for this project, PADEP’s 
+Managed Release Concept (MRC) has been utilized to provide a 4” perforated PVC 
+underdrain pipe with an internal water storage area below the proposed Managed 
+Release Concept (MRC) Rain Garden (SCM 001). The underdrain and the internal 
+water storage area are intended to provide additional water quality and 
+evapotranspiration benefits. The proposed permanent Managed Release Concept 
+(MRC) Rain Garden (SCM 001) is located on Lot #2.  
+ 
+Since the total drainage area tributary to the MRC Rain Garden is less than 1.0 acre 
+and the Equivalent Impervious Area is less than 0.50 acres, PADEP’s Managed 
+Release Concept (MRC) Simplified Design has been utilized for Lot #2.     
+  
+6
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+F.  STREAM BANK EROSION REQUIREMENTS 
+For the Streambank Erosion requirements, the 2-year post-development peak discharge 
+rate has been reduced to less than the 1-year pre-development peak discharge rate 
+utilizing the SCS Method. 
+SCS Method hydrographs with an SCS Type II distribution were generated for each 
+storm event utilizing Hydrology Studio 2026 version 3.0.0.44.  
+Runoff Curve Numbers for the SCS Method were obtained from Section 150-12.B.(6) of 
+Upper Providence Township’s Stormwater Management Ordinance. 
+Rainfall depths were obtained from the NOAA Atlas 14 website. 
+A time of concentration of 6.00 minutes has been utilized for all pre-development 
+hydrographs and post-development hydrographs. 
+A time of concentration of 5.00 minutes has been utilized for the post-development 
+hydrographs for Managed Release Concept (MRC) Rain Garden #1 (SCM 001) and for 
+Underground Recharge Bed #1 (SCM 002).  
+The amended soils within Managed Release Concept (MRC) Rain Garden #1 (SCM 
+001) are considered to have a void ratio of 30%. 
+The stone within Underground Recharge Bed #1 (SCM 002) is considered to have a 
+void ratio of 40%. 
+For the pre-development condition, the disturbed portion of the site has been considered 
+to be either a wooded area, meadow area or an impervious area. For the pre-
+development condition, 20% of the existing impervious within the disturbed area is 
+considered to be an existing meadow area. For the post-development condition, the 
+disturbed portion of the site is considered to have either a lawn or impervious ground 
+cover. 
+For the post-development condition, the drainage area tributary to Managed Release 
+Concept (MRC) Rain Garden #1 (SCM 001) is 0.260 acres. For the post-development 
+condition, the drainage area tributary to Underground Recharge Bed #1 (SCM 002) is 
+0.065 acres. The drainage area considered to be bypass area is 0.309 acres. For the 
+peak rate calculations for Lot #2, the total drainage area is 0.634 acres. 
+  
+7
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+Managed Release Concept (MRC) Rain Garden #1 (SCM 001) and Underground 
+Recharge Bed #1 (SCM 002) will reduce the overall discharges from the site from the 
+pre-development peak flow rates as listed in the chart below: 
+ 
+SUMMARY OF TOTAL FLOWS 
+Storm Pre Post  
+Frequency Release Rate Combined Total 
+years Flow (cfs) Flow (cfs) 
+1 0.65 0.41 
+2 0.65 0.62 
+  
+8
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+G.  PEAK RATE CONTROL REQUIREMENTS 
+For the 2, 5, 10, 25, 50 and 100-year storm events, the post-development peak 
+discharge rates have been reduced to less than the pre-development peak discharge 
+rates. 
+For the peak rate calculations, Rational Method hydrographs were generated for each 
+storm event utilizing Hydrology Studio 2026, version 3.0.0.44.  
+For the pre-development and post-development peak rate calculations, the Rational 
+Method has been utilized since the existing lot area is less than 20 acres.  
+Runoff coefficients for the Rational Method were obtained from Section 150-12.B.(6) of 
+Upper Providence Township’s Stormwater Management Ordinance.  
+Rainfall intensities were obtained from the NOAA Atlas 14 website. 
+A time of concentration of 6.00 minutes has been utilized for all pre-development 
+hydrographs and post-development hydrographs. 
+A time of concentration of 5.00 minutes has been utilized for the post-development 
+hydrographs for Managed Release Concept (MRC) Rain Garden #1 (SCM 001) and for 
+Underground Recharge Bed #1 (SCM 002).  
+The amended soils within Managed Release Concept (MRC) Rain Garden #1 (SCM 
+001) are considered to have a void ratio of 30%. 
+The stone within Underground Recharge Bed #1 (SCM 002) is considered to have a 
+void ratio of 40%. 
+For the pre-development condition, the disturbed portion of the site has been considered 
+to be either a wooded area, meadow area or an impervious area. For the pre-
+development condition, 20% of the existing impervious within the disturbed area is 
+considered to be an existing meadow area. For the post-development condition, the 
+disturbed portion of the site is considered to have either a lawn or impervious ground 
+cover. 
+For the post-development condition, the drainage area tributary to Managed Release 
+Concept (MRC) Rain Garden #1 (SCM 001) is 0.260 acres. For the post-development 
+condition, the drainage area tributary to Underground Recharge Bed #1 (SCM 002) is 
+0.065 acres. The drainage area considered to be bypass area is 0.309 acres. For the 
+peak rate calculations for Lot #2, the total drainage area is 0.634 acres. 
+9
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+For proposed Underground Recharge Bed #1 (SCM 002), a freeboard of 1.49 ft. has 
+been provided within the proposed underground recharge bed. The freeboard is 
+provided between the 100 year peak elevation (249.01) and the top of grate elevation 
+(250.50). 
+Managed Release Concept (MRC) Rain Garden #1 (SCM 001) and Underground 
+Recharge Bed #1 (SCM 002) will reduce the overall discharges from the site from the 
+pre-development peak flow rates as listed in the chart below: 
+ 
+SUMMARY OF TOTAL FLOWS 
+Storm Pre Post  
+Frequency Release Rate Combined Total 
+years Flow (cfs) Flow (cfs) 
+2 0.65 0.55 
+5 0.77 0.64 
+10 0.84 0.70 
+25 0.93 0.78 
+50 0.99 0.83 
+100 1.05 0.87 
+ 
+  
+10
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+H. ROOF DRAIN CALCULATIONS 
+Roof Drain calculations have been provided for the 100 year storm event.  
+Runoff coefficients for the Rational Method were obtained from Section 150-12.B.(6) of 
+Upper Providence Township’s Stormwater Management Ordinance. 
+Rainfall intensities were obtained from the NOAA Atlas 14 website. 
+ 
+I. SWALE CALCULATIONS 
+Swale A & B calculations have been provided for the 100 year storm event.  
+Runoff coefficients for the Rational Method were obtained from Section 150-12.B.(6) of 
+Upper Providence Township’s Stormwater Management Ordinance. 
+Rainfall intensities were obtained from the NOAA Atlas 14 website. 
+ 
+ 
+  
+11
+
+BLANK PAGE
+12
+
+SY Builders, LLC – 121 MacDade Road 
+Upper Providence Township, Montgomery County, PA 
+    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Stormwater Reference Data 
+ 
+Web Soil Survey Soils Map 
+ 
+NOAA Atlas 14 Rainfall data 
+ 
+Runoff Curve Numbers (CN values) 
+ 
+Rational Runoff Coefficients 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+13
+
+Soil Map—Montgomery County, Pennsylvania
+Natural Resources
+Conservation Service
+Web Soil Survey
+National Cooperative Soil Survey
+7/17/2026
+Page 1 of 3
+4443510 4443520 4443530 4443540 4443550 4443560 4443570 4443580 4443590 4443600 4443610
+4443510 4443520 4443530 4443540 4443550 4443560 4443570 4443580 4443590 4443600 4443610
+457740 457750 457760 457770 457780 457790 457800 457810 457820 457830 457840 457850 457860 457870 457880 457890 457900
+457740 457750 457760 457770 457780 457790 457800 457810 457820 457830 457840 457850 457860 457870 457880 457890 457900
+40°  8' 30'' N
+75°  29' 46'' W
+40°  8' 30'' N
+75°  29' 38'' W
+40°  8' 27'' N
+75°  29' 46'' W
+40°  8' 27'' N
+75°  29' 38'' WN
+Map projection: Web Mercator   Corner coordinates: WGS84   Edge tics: UTM Zone 18N WGS84
+0 35 70 140 210
+Feet
+0 10 20 40 60
+Meters
+Map Scale: 1:775 if printed on A landscape (11" x 8.5") sheet.
+Soil Map may not be valid at this scale.
+14
+
+MAP LEGEND MAP INFORMATION
+Area of Interest (AOI)
+Area of Interest (AOI)
+Soils
+Soil Map Unit Polygons
+Soil Map Unit Lines
+Soi

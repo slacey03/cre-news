@@ -1,0 +1,738 @@
+Plan posted on the town's current-projects page: Mennonite Road 9-Lot SD PLD - Mennonite Rd -RevSWM 2026-10-09
+
+ 
+STORMWATER MANAGEMENT REPORT 
+ 
+ 
+ 
+ 
+for 
+ 
+ 
+ 
+ 
+ 
+425 Mennonite Road 
+Upper Providence Township 
+Montgomery County, Pennsylvania 
+ 
+ 
+ 
+December 18, 2025 
+Last Revised: October 9, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Howell Job# 5130 
+ 
+ 
+ 
+ 
+Prepared for: 
+ 
+Moscariello Development, LLC. 
+24 Donny Brook Way 
+Collegeville, PA 19426 
+ 
+ 
+ 
+ 
+ 
+Prepared by: 
+HOWELL ENGINEERING 
+1250 Wrights Lane, West Chester, PA 19380 
+Phone:  610-918-9002    Fax:  610-918-9003 
+PROFESSIONAL
+REGISTERED
+ENGINEER
+PENN S Y L V A N I A
+COMMON W E A LTH O F
+PE083065
+CHRISTOPHER M. DAILY
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page i 
+TABLE OF CONTENTS 
+Section Page 
+ 
+1.0 INTRODUCTION ......................................................................................................................................... 1 
+ 1.1 Land Use  ......................................................................................................................................... 1 
+ 1.2 Site Soils ........................................................................................................................................... 1 
+ 1.3 Site/Geological Limitations ........................................................................................................... 1 
+ 
+2.0 RUNOFF MANAGEMENT......................................................................................................................... 1 
+ 
+3.0 CONCLUSIONS ........................................................................................................................................... 2 
+ 
+   
+ 
+  
+  
+ 
+APPENDICES 
+ 
+ Appendix A Stormwater Infiltration/Water Quality Calculations 
+ Appendix B Township Post Development Flow Reduction Summary 
+ Appendix C SCS Runoff Coefficient Calculations 
+Appendix D Hydraflow Hydrograph Reports 
+Appendix E Managed Release Concept (MRC) Calculations 
+Appendix F NRCS Soil Resource Report 
+Appendix G Infiltration Report 
+Appendix H Dewatering Calculations 
+Appendix I Conveyance Calculations 
+Appendix J Emergency Spillway Calculations 
+Appendix K Level Spreader Calculations 
+Appendix L Rip Rap Apron Calculations 
+Appendix M Drainage Area Maps 
+ Appendix N Swale Conveyance Calculations  
+ 
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page 1 
+1.0 INTRODUCTION  
+ 
+This Stormwater Management Report presents the permanent control measures/facilities required to 
+support the construction of nine (9) single-family dwellings on a vacant residential lot. The project is 
+located at 425 Mennonite Road in Upper Providence Township, Montgomery County, Pennsylvania. 
+ 
+The proposed project consists of the subdivision and construction of nine (9) single-family dwellings, a cul-
+de-sac, stormwater management facilities, and utilities. The buildings will be constructed to comply with 
+design standards and safety requirements of the Township. 
+ 
+1.1 LAND USE 
+ 
+The existing land consists of woodland and meadow conditions, and it has been vacant.  There are delineated 
+wetlands in the west-most corner of the property closest to the Pottstown Expressway. 
+ 
+The topography depicts a natural downslope from the front east-most corner of the property to the rear west 
+corner of the property, where there are delineated wetlands. One point of analysis (POA) was utilized for the 
+stormwater management design for this project. 
+ 
+1.2 SITE SOILS 
+ 
+Soils information is provided by the Natural Resources Conservation Service, United States Department 
+of Agriculture, and their Web Soil Survey. The below mentioned soils are further evaluated in the NRCS 
+Soil Resource Report, which is located in the Appendix. 
+ 
+AbA – Abbottstown Silt Loam, 0 to 3 percent slopes, hydrologic soil group D 
+ 
+LaB – Lansdale Loam, 3 to 8 percent slopes, hydrologic soil group B 
+ 
+ReB – Readington Silt Loam, 3 to 8 percent slopes, hydrologic soil group C 
+ 
+PeB – Penn Silt Loam, 3 to 8 percent slopes, hydrologic soil group B 
+ 
+PeC – Penn Silt Loam, 8 to 15 percent slopes, hydrologic soil group B 
+ 
+RwA – Rowland Silt Loam, 0 to 3 percent slopes, hydrologic soil group C 
+ 
+1.3 SOIL/GEOLOGIC LIMITATIONS 
+ 
+Very poor infiltration results in several locations throughout the site were encountered. As a result, 
+stormwater management facilities utilizing both infiltration and the Managed Release Concept (MRC) 
+were implemented into the overall stormwater design. One subsurface infiltration bed and one above 
+ground Managed Release Concept (MRC) Basin have been proposed on the site. 
+ 
+ 
+2.0 RUNOFF MANAGEMENT 
+ 
+The purpose of the stormwater management design is to quantify, and control stormwater runoff generated 
+by the modifications of the ground surface conditions to the site. Post-development stormwater management 
+is achieved at the site through a series of one (1) subsurface infiltration bed, one (1) Managed Release 
+Concept (MRC) Bioretention Basin, and one (1) Detention Basin placed on site to control runoff. Site soils 
+were evaluated during an infiltration feasibility evaluation. There are significant areas of poor infiltration 
+throughout the site. 
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page 2 
+ 
+The stormwater analysis was conducted with one (1) Point of Analysis (POA). The Soil Conservation 
+Service (SCS) method was used for both volume and peak rate control during the design. The stormwater 
+system was designed to provide an overall reduction in the post-developed runoff per the Township’s 
+rate control requirements for new development. A stormwater conveyance system will be utilized to 
+convey runoff from the proposed improvements to the proposed stormwater facilities. The stormwater 
+conveyance system was designed to convey flows up to the 100-year storm event. Flows to the pipes were 
+modeled using the Universal Rational Method and the pipes were sized using Manning’s Method and 
+Hydraulic Grade Line calculations. The MRC SMPs have been designed per the PADEP’s Managed 
+Release Concept white paper revised August 15, 2025. 
+ 
+ 
+3.0 CONCLUSIONS 
+ 
+Howell Engineering has completed a detailed stormwater engineering design for the project located in 
+Upper Providence Township, Montgomery County, Pennsylvania. Using site-specific topography, soils, 
+land cover, and Township Ordinances, Howell Engineering designed the stormwater management system 
+for the proposed development.  The objective of the stormwater design was to develop site-specific 
+stormwater management structures that reduce post-development runoff to pre-development runoff rates 
+and provide volumetric storage per Township and PADEP NPDES Phase II requirements. 
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page A 
+ 
+APPENDIX A 
+ 
+Stormwater Infiltration/Water Quality Calculations 
+
+Outfall1
+Total Earth Disturbance:
+Minor / Major Amendment
+8.104 0.000 1.915
+(In Watershed)(In Watershed)
+Start POA Numbering 
+at: 001
+Receiving Waters
+Total Drainage 
+Area (DA) 
+(acres)
+PAG-02 NOIApplication Type:
+Municipality: Upper Providence Township
+425 S Mennonite Road
+New Project
+Structural 
+SCM(s)
+Yes
+Ch. 93 
+Class
+1
+Discharge to Non-Surface 
+Waters WWF, MF
+Existing Imp., 
+Project Site DA 
+(acres)
+Proposed Imp., 
+Project Site DA 
+(acres)
+001 8.104
+County: Montgomery
+Project Name:
+9.970 acres
+Project Type: Single-Family Housing
+Total Project Site 
+Area: 9.970 acres
+Point of 
+Analysis (POA) 
+No.
+Project Site DA 
+(acres)
+No. of Post-Construction Points of Analysis:
+DEP PCSM Spreadsheet
+Version 2.2, June 2026
+General Information
+Discharge to Non-Surface 
+Waters WWF, MF1.864 1.864
+Totals: 0.000 2.079
+Undetained 
+Areas
+9.968 9.968
+0.000 0.164
+QualityRateInstructions
+ General Volume
+General Worksheet 9/3/2026 Page 2
+
+
+
+
+
+Volume Management
+inches inches
+4
+LandCover_PreConstruction
+LandCover_PreConstruction
+LandCover_PreConstruction
+LandCover_PreConstruction
+4
+0 - 0
+0 Y 1
+0 - 0
+0 1
+INFILTRATION & ET CREDITS - TOTAL (CF):
+Media 
+Depth 
+(ft)
+Vegeta-
+ted?
+Infil. 
+Period 
+(hrs)
+Infil. 
+Rate 
+(in/hr)
+4.0No210.483
+590
+Yes 1.0
+No
+Structural SCM Volume Credits:
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, Etc.) - Good Condition 
+(Grass Cover > 75%) 0.972 4,946
+Area (acres)
+1.40
+Impervious Areas: Paved Parking Lots, Roofs, Driveways, Etc. (Excluding ROW) 2.079
+No. Rows:
+Runoff Volume (cf)
+28,030
+16,707
+22,39598
+TOTAL (ACRES): 9.970
+MANAGED RELEASE CREDIT (CF): 19,942
+Cu
+mu
+lati
+Dry Extended Detention 
+Basin 16,4023.8753
+Discharge
+to SCM No. 
+2
+to SCM No. 
+3
+Off-Site
+MRC?
+Rain Garden / 
+Bioretention
+20,018
+48,049TOTAL (ACRES): 9.969
+CREDIT (CF):
+No. Structural SCMs:
+Infiltration 
+/ Vegetated 
+Area (SF)
+5,040
+5,056
+17,234
+Off-Site 
+Vol. Routed 
+to SCM (CF)
+0
+590
+0
+Total Vol. 
+Routed to 
+SCM (CF)
+3.557 20,533
+SCM 
+No.
+1
+2001
+Incremental 
+SCM DA 
+(acres)
+0.672
+SCM Name
+Infiltration Bed
+2.97
+Post-Construction Conditions:
+CN Q Runoff (in)
+TOTAL (CF):
+Land Cover Soil Group
+61 1.279
+D 80 0.500
+0.041
+Pervious as Meadow
+Land Cover Area (acres)
+58
+NET CHANGE IN VOLUME TO MANAGE (CF):
+TOTAL (CF):
+Non-Structural SCM Volume Credits:
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, Etc.) - Good Condition 
+(Grass Cover > 75%) 4.436
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, Etc.) - Good Condition 
+(Grass Cover > 75%) 2.482
+1.04
+DEP PCSM Spreadsheet
+Version 2.2, June 2026
+2-Year / 24-Hour Storm Event (NOAA Atlas 14): 3.2 Alternative 2-Year / 24-Hour Storm Event:
+Alternative Source:
+No. Rows:Pre-Construction Conditions: Automatically Calculate CN, Ia, Runoff and VolumeExempt from Meadow in Good Condition
+Project: 425 S Mennonite Road
+Q Runoff (in)
+0.34
+Outside LOD Ia (in)
+1.448 3,584
+Runoff Volume (cf)CN
+78
+0.88
+1.27 1,1460.564
+Ia (in)
+N/A
+0.44 4,000B
+C 74 0.703
+5,235 4,435
+TRUEStart SCM Numbering at: 1
+Tree Planting Credit
+Stored 
+Volume 
+(CF)
+18,353
+78 0.564 1.27 4,946
+71 0.817
+001
+ET Credit 
+(CF)
+POA 
+No.
+3
+Other (attach calculations):
+Description:
+0
+VOLUME REQUIREMENT SATISFIED
+TOTAL CREDITS (CF): 23,752
+NET CHANGE IN VOLUME TO MANAGE (CF): 20,018
+001
+42,170
+20,533
+3,810
+3,810
+Infiltration 
+Credit (CF)
+3,810
+3,810 0Totals:
+2.894
+Soil Group
+B
+Pervious as Meadow 5.758 C
+Pervious as Meadow 1.070 D
+Impervious as Meadow 0.248 N/A
+INFILTRATION & ET CREDITS - PROJECT SITE (CF):
+QualityRateInstructions
+ General Volume
+Volume Worksheet 9/3/2026 Page 3
+
+Rate Control
+Report Summary of Peak Rates Only
+Project: 425 S Mennonite Road
+Precipitation Amounts:
+DEP PCSM Spreadsheet
+Version 2.2, June 2026
+NOAA 100-Year 24-Hour Storm Event (in):
+Alternative 10-Year 24-Hour Storm Event (in):
+Alternative 50-Year 24-Hour Storm Event (in):
+Alternative 100-Year 24-Hour Storm Event (in):
+4.69
+6.47
+7.34
+NOAA 10-Year 24-Hour Storm Event (in):
+NOAA 50-Year 24-Hour Storm Event (in):
+Alternative 2-Year 24-Hour Storm Event (in):3.2NOAA 2-Year 24-Hour Storm Event (in):
+Attach model input and output data or other calculations to support the rates reported below.
+Peak Discharge Rates (cfs)
+Pre-Construction Post-Construction Net Change
+2-Year Storm: 7.36 2.80 -4.55 Rate Control Satisfied
+100-Year Storm: 42.56 33.97 -8.59 Rate Control Satisfied
+10-Year Storm: 18.53 7.21 -11.32 Rate Control Satisfied
+50-Year Storm: 34.28 29.09 -5.19 Rate Control Satisfied
+QualityRateInstructions
+ General Volume
+Rate Worksheet 9/3/2026 Page 4
+
+Water Quality
+4
+POLLUTANT LOAD REDUCTION REQUIREMENTS (LBS): 130.43 0.42 0.84
+TOTALS: 215.84
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, 
+Etc.) - Good Condition (Grass Cover > 75%) 0.823 B 61 1.279 0.44 1,326
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, 
+Etc.) - Good Condition (Grass Cover > 75%) 0.820 C 74 0.703 1.04 3,088
+Characterize Undetained Areas (for Untreated Stormwater) No. Rows:
+Runoff Volume (cf)Q Runoff (in)Ia (in)CNSoil GroupArea (acres)Land Cover
+Impervious Areas: Paved Parking Lots, Roofs, 
+Driveways, Etc. (Excluding ROW) 0.164 N/A 98 0.041 2.97 1,767
+TOTAL (ACRES): 9.97 0.81 4.8748,049
+Open Space (Lawns, Parks, Golf Courses, 
+Cemeteries, Etc.) - Good Condition (Grass 
+Cover > 75%)
+Open Space 0.97
+TOTAL (ACRES): 9.97
+Grassland/Herbaceous 1.07
+Impervious as Meadow Grassland/Herbaceous 0.25
+Project: 425 S Mennonite Road
+TOTALS:
+0.16
+DEP PCSM Spreadsheet
+Version 2.2, June 2026
+4,946
+18,353
+3,584 0.51
+Pre-Construction Pollutant Loads:
+Soil 
+Group
+Runoff 
+Volume 
+(cf)
+Pollutant Conc. (mg/L) Pollutant Loads (lbs)
+TSS TP TN TSS TP TN
+0.71
+0.25 2.64
+Land Cover (from Volume Worksheet) Land Cover for Water Quality
+Pervious as Meadow Grassland/Herbaceous
+Area 
+(acres)
+2.89
+Pervious as Meadow Grassland/Herbaceous 5.76
+Pervious as Meadow
+B 48.8 0.22 2.30 10.92 0.05
+D 48.8 0.22 2.30 15.07 0.07
+C 48.8 0.22 2.30 55.93
+Post-Construction Pollutant Loads (without SCMs):
+Soil 
+Group
+Runoff 
+Volume 
+(cf)
+Pollutant Conc. (mg/L) Pollutant Loads (lbs)
+TSS TP TN TSS TP TN
+85.41 0.39 4.03
+N/A 65.0 0.29 2.05 90.90 0.41 2.8722,395Impervious Areas: Paved Parking Lots, Roofs, Driveways, Etc. (Excluding ROW) Residential
+Land Cover (from Volume Worksheet) Land Cover for Water Quality Area (acres)
+2.08
+B 78.0 0.25 1.25 19.48 0.06 0.314,000
+C 78.0 0.25 1.25 81.37 0.26 1.3016,707
+Open Space (Lawns, Parks, Golf Courses, 
+Cemeteries, Etc.) - Good Condition (Grass 
+Cover > 75%)
+Open Space 2.48
+Open Space (Lawns, Parks, Golf Courses, 
+Cemeteries, Etc.) - Good Condition (Grass 
+Cover > 75%)
+Open Space 4.44
+D 78.0 0.25 1.25 24.09 0.08 0.394,946
+N/A 1,146 48.8 0.22 2.30 3.49 0.02
+QualityRateInstructions
+ General Volume
+PRINT
+Quality Worksheet 9/3/2026 Page 5
+
+Other (attach calculations)
+-
+Y
+-
+TSS TP TN
+3.58 0.01 0.10
+1.864
+Open Space (Lawns, Parks, Golf Courses, Cemeteries, 
+Etc.) - Good Condition (Grass Cover > 75%) 0.057 D 80 0.500 1.40 290
+Pervious Undetained Area Credit
+TSS TP TN
+Structural SCM Water Quality Credits:
+19,943 - - -
+001 3 Dry Extended Detention Basin
+5,235 3,810001
+3.88 16,402
+1,425
+Description:
+Non-Structural SCM Water Quality Credits:
+001
+1 Infiltration Bed 0.67
+2 Rain Garden / Bioretention 3.56
+Use default SCM Outflows and Median SCM Outflow Concentrations
+POA 
+No.
+SCM 
+No. SCM Name
+MRC?
+SCM 
+DA 
+(acres)
+Vol. Routed 
+to SCM (CF)
+Inf. & ET 
+Credits (CF)
+Capture & 
+Buffer 
+Credits 
+(CF)
+Outflow 
+(CF)
+Outflow Conc. (mg/L) Pollutant Loads (lbs)
+TSS TP TN TSS TP TN
+- - - -
+-
+16,402 22.00 0.19 1.22 22.53 0.19 1.25
+--
+19,943 - -
+TSS TP TN
+WATER QUALITY REQUIREMENT SATISFIED
+22.53 0.19 1.25
+30.08 0.11 0.59
+3.58 0.01 0.10
+49.03 0.29 1.74
+85.41 0.39 4.03
+CERTIFICATION
+I certify under penalty of law and subject to the penalties of 18 Pa.C.S. § 4904 (relating to unsworn falsification to authorities) that this document and all
+attachments were prepared under my direction or supervision in accordance with a system designed to assure that qualified personnel properly gathered
+and evaluated the information submitted. Based on my inquiry of the person or persons who manage the system, or those persons directly responsible for
+gathering the information, the information submitted is, to the best of my knowledge and belief, true, accurate, and complete. I further certify that the
+structure, function, and calculations contained in this spreadsheet have not been modified in comparison to the spreadsheet DEP has posted to its website
+or, if modifications were made, an explanation of the modifications made is attached to this spreadsheet.
+Christopher M. Daily, P.E.
+Spreadsheet User Name
+8/27/2026
+Date
+POLLUTANT LOADS FROM STRUCTURAL SCM (TREATED) OUTFLOWS (LBS):
+POLLUTANT LOADS FROM UNTREATED STORMWATER (LBS):
+NON-STRUCTURAL SCM WATER QUALITY CREDITS (LBS):
+NET POLLUTANT LOADS FROM SITE, POST-CONSTRUCTION (LBS):
+POLLUTANT LOADS FROM SITE, PRE-CONSTRUCTION (LBS):
+Quality Worksheet 9/3/2026 Page 6
+
+PROJECT: 9/4/2026
+2-Year Rainfall: 3.20 in
+BMP:
+Cover Type Soil Type Area (sf) Area (ac) CN S la (0.2*S) Q Runoff1 (in) Runoff Volume2 
+(ft3)
+Impervious N/A 18,416 0.42 98 0.2041 0.0408 2.97 4,554
+Lawn B 5,176 0.12 61 6.3934 1.2787 0.44 191
+Lawn C 5,662 0.13 74 3.5135 0.7027 1.04 490
+TOTAL: 29,254 0.67 5,235
+BMP:
+Cover Type Soil Type Area (sf) Area (ac) CN S la (0.2*S) Q Runoff1 (in) Runoff Volume2 
+(ft3)
+Impervious N/A 4,281 0.10 98 0.2041 0.0408 2.97 1,059
+Lawn B 140 0.00 61 6.3934 1.2787 0.44 5
+Lawn C 17,045 0.39 74 3.5135 0.7027 1.04 1,474
+Lawn D 0 0.00 80 2.5000 0.5000 1.40 0
+TOTAL: 21,466 0.49 2,538
+BMP:
+Cover Type Soil Type Area (sf) Area (ac) CN S la (0.2*S) Q Runoff1 (in) Runoff Volume2 
+(ft3)
+Impervious N/A 19,176 0.44 98 0.2041 0.0408 2.97 4,742
+Lawn B 49,173 1.13 61 6.3934 1.2787 0.44 1,819
+Lawn C 62,472 1.43 74 3.5135 0.7027 1.04 5,401
+Lawn D 37,995 0.87 80 2.5000 0.5000 1.40 4,439
+TOTAL: 168,816 3.88 16,402
+BMP:
+Cover Type Soil Type Area (sf) Area (ac) CN S la (0.2*S) Q Runoff1 (in) Runoff Volume2 
+(ft3)
+Impervious N/A 41,566 0.95 98 0.2041 0.0408 2.97 10,279
+Lawn B 17,791 0.41 61 6.3934 1.2787 0.44 658
+Lawn C 72,339 1.66 74 3.5135 0.7027 1.04 6,255
+Lawn D 1,791 0.04 80 2.5000 0.5000 1.40 209
+TOTAL: 133,487 3.06 17,401
+RUNOFF VOLUME FOR 2-YR STORM EVENT TO SELECTED BMPS
+425 Mennonite Road
+Bed 1 (SCM #1)
+Overland to Detention Basin (SCM #3)
+Flow Splitter
+Overland to 2 Year Basin (SCM #2)
+3930-PM-WM0035 / Rev 5/2007
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page B 
+ 
+APPENDIX B 
+ 
+Township Post Development Flow Reduction Summary 
+ 
+
+Stormwater Summary
+DATE: 9/4/2026
+BY: GPF
+REV: 2
+JOB NO.: 5130 PROJECT: TOWNSHIP: UPPER PROVIDENCE
+DESCRIPTION: PEAK RATE REDUCTIONS
+1-year 4.038 cfs Hydrograph 1
+1-year 5.338 cfs Hydrograph 4
+1-year 1.727 cfs Hydrograph 18
+2-year 7.358 cfs Hydrograph 1
+2-year 9.188 cfs Hydrograph 4
+2-year 2.804 cfs Hydrograph 18
+5-year 13.14 cfs Hydrograph 1
+5-year 15.77 cfs Hydrograph 4
+5-year 4.890 cfs Hydrograph 18
+10-year 18.53 cfs Hydrograph 1
+10-year 21.86 cfs Hydrograph 4
+10-year 7.208 cfs Hydrograph 18
+25-year 26.85 cfs Hydrograph 1
+25-year 31.31 cfs Hydrograph 4
+25-year 13.54 cfs Hydrograph 18
+50-year 34.28 cfs Hydrograph 1
+50-year 39.60 cfs Hydrograph 4
+50-year 29.09 cfs Hydrograph 18
+100-year 42.56 cfs Hydrograph 1
+100-year 48.79 cfs Hydrograph 4
+100-year 33.97 cfs Hydrograph 18
+Post-Developed 50-Year Flow = 29.09 cfs
+46.96 cfs
+33.97 cfs
+91.35 cfs
+Peak Flow Reduction Requirements
+425 MENNONITE ROAD
+Pre-Developed
+Pre-Developed
+Off-Site
+Off-Site
+Post-Developed
+Post-Developed
+Pre-Developed
+Off-Site
+Post-Developed
+Pre-Developed
+Off-Site
+Post-Developed
+Pre-Developed
+Off-Site
+Post-Developed
+Pre-Developed
+Off-Site
+Post-Developed
+Pre-Developed
+Off-Site
+Post-Developed
+OKPre-Developed 2 Year Flow + Off-Site 50-Year Flow = 
+Post-Developed 100-Year Flow = OKPre-Developed 100-Year Flow + Off-Site 100-Year Flow = 
+2
+
+  
+425 Mennonite Road  Stormwater Management Report 
+Montgomery County, Pennsylvania  Page C 
+ 
+APPENDIX C  
+ 
+SCS Runoff Coefficient Calculations 
+
+SOIL CONSERVATION SERVICE
+HYDROLOGIC DATA FOR WATERSHED
+RUNOFF COMPUTATIONS
+DATE: 9/4/2026
+BY: GPF
+REV: 2
+JOB NO.: 5130 PROJECT: 425 Mennonite Road TOWNSHIP: Upper Providence
+DESCRIPTION: PRE-DEVELOPED
+Total Area: 9.97 acres
+Hydrological Hydrologic Soil Runoff Area Complex Number Comment
+Symbol Soil Name Soil Group Land Use Condition Curve Number acres acres
+B Meadow Good 58 2.893 167.82
+C Meadow Good 71 5.758 408.80
+D Meadow Good 78 1.070 83.45
+N/A Impervious Good 71 0.248 17.64 **as meadow**
+Total Area 9.970 677.71
+Weighted Soil 677.7 = 68.0
+Complex Number 10.0
+
+
+SOIL CONSERVATION SERVICE
+HYDROLOGIC DATA FOR WATERSHED
+RUNOFF COMPUTATIONS
+DATE: 9/4/2026
+BY: GPF
+REV: 2
+JOB NO.: 5130 PROJECT: 425 Mennonite Road TOWNSHIP: Upper Providence
+DESCRIPTION: OFFSITE
+Total Area: 10.42 acres Offsite to be Piped through
+Hydrological Hydrologic Soil Runoff Area Complex Number Comment
+Symbol Soil Name Soil Group Land Use Condition Curve Number acres acres
+N/A Impervious Good 98 1.656 162.29
+A Lawn Good 61 0.313 19.09 **assumed B**
+B Lawn Good 61 6.409 390.96
+C Lawn Good 74 2.038 150.80
+Total Area 10.42 723.14
+Weighted Soil 723.1 = 69.4
+Complex Number 10.4
+Total Area: 0.27 acres Offsite to

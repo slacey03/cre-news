@@ -1,0 +1,419 @@
+Plan posted on the town's current-projects page: Lovers Lane TLD/PLD/FLD - 1755_PCSM Report 2025-12-15 1
+
+ 
+Holmes Cunningham Engineering 
+Phone: 215-586-3330  · 409 East Butler Avenue, Unit 5 · Doylestown, PA 18901 ·  www.hcengineering.net 
+  
+POST CONSTRUCTION STORMWATER  
+MANAGEMENT PLAN NARRATIVE 
+ 
+765 South Collegeville Road 
+T.M.P. #61-00-01084-00-7 
+Upper Providence Township, Montgomery County, PA 
+ 
+Prepared For: 
+Select Properties, Inc. 
+2312 North Broad Street 
+Colmar, PA 18915 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Robert Cunningham, P.E. 
+PA License No. PE 076424 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+Revised: December 15, 2025 
+Revised: September 16, 2025 
+Revised: April 8, 2025 
+Revised: February 21, 2025 
+Revised: November 20, 2024 
+July 29, 2024 
+HCE Job 1755  
+
+ 
+ 
+ 
+ 
+TABLE OF CONTENTS   
+Page 
+INTRODUCTION ......................................................................................................................... 1 
+General Project Information ............................................................................................ 1 
+Plan Preparer .................................................................................................................. 1 
+EXISTING CONDITIONS ............................................................................................................... 1 
+Existing Site Description .................................................................................................. 1 
+Existing Stormwater Management ................................................................................... 1 
+Receiving Watershed Act 167 ......................................................................................... 1 
+Chapter 93 Classification, Impairment & TMDL Status .................................................... 2 
+PROPOSED CONDITIONS ............................................................................................................ 2 
+Proposed Development ................................................................................................... 2 
+Proposed Stormwater Management ................................................................................ 2 
+DESIGN METHODOLOGY ............................................................................................................ 2 
+Stormwater Management Design .................................................................................... 2 
+Storm Sewer Design ....................................................................................................... 3 
+Managed Release Concept (MRC) Design...................................................................... 3 
+Past, Present and Proposed Land Uses .......................................................................... 4 
+Topography ..................................................................................................................... 4 
+Soil Types and Limitations .............................................................................................. 4 
+Existing Geologic Formation and Soil Conditions/ Geologic Mapping Features ............... 4 
+BEST MANAGEMENT PRACTICES (BMPs) ..................................................................................... 4 
+Non-Structural BMPs ...................................................................................................... 4 
+Structural BMPs .............................................................................................................. 5 
+BMP Maintenance ........................................................................................................... 5 
+CRITICAL STAGES OF PCSM PLAN IMPLEMENTATION................................................................... 5 
+THERMAL IMPACTS ANALYSIS .................................................................................................... 5 
+INFILTRATION TESTING .............................................................................................................. 5 
+Riparian Buffers .............................................................................................................. 6 
+Conclusion & Summary .............................................................................................................. 6  
+LIST OF FIGURES 
+FIGURE   DESCRIPTION  
+1 Locus Map 
+2 Pre Development Drainage Area Map 
+3 Post Development Drainage Area Map 
+4 Inlet Drainage Area Map  
+LIST OF APPENDICES 
+APPENDIX  DESCRIPTION 
+A Stormwater Peak Rate Calculations 
+B Stormwater Volume Calculations 
+C   Storm Sewer Calculations 
+D   MRC Facility Calculations 
+E   Soil Testing Report 
+F   MRC Supplementary Calculations
+
+1 
+ 
+ 
+INTRODUCTION 
+ 
+This report addresses the engineering design of the stormwater conveyance and management 
+systems for the site and roadways impacted by the development.  These facilities have been 
+designed in accordance with regulations set forth by the Pennsylvania Department of 
+Transportation and the Upper Providence Township Stormwater Management Ordinance.   
+ 
+General Project Information 
+The project consists of a subdivision and construction of eleven (11) new single-family dwellings 
+and driveways, including a roadway and sidewalks connecting to South Collegeville Road and 
+Lover’s Lane, on an approximately 9.42-acre tract. The total limit of disturbance is shown on the 
+permit plans. The site is located at the intersection of South Collegeville Road and Lover’s Lane 
+in Upper Providence Township, Montgomery County. The site contains an existing single-family 
+home and associated improvements, all of which are proposed to be removed. The rest of the 
+site consists of woods. 
+  
+Plan Preparer 
+The Post Construction Management Plan has been prepared by Mr. Robert Cunningham, P.E. of 
+Holmes Cunningham Engineering, Doylestown, PA.  Holmes Cunningham Engineering is a civil 
+engineering consulting firm established in 2013 with partners that have over 25 years combined 
+experience in the land development engineering field. Mr. Cunningham is trained and experienced 
+in stormwater calculation and design methods and techniques applicable to the size and scope 
+of the project.  
+ 
+EXISTING CONDITIONS  
+ 
+Existing Site Description 
+The existing 9.42-acre site is currently used as a single-family residential dwelling. The site takes 
+vehicular access from Lover’s Lane. The site is bordered by residential properties to the 
+southwest, a Cemetery to the Northwest, South Collegeville Road to the southeast, and Lover’s 
+Lane to the northeast.  
+ 
+Existing Stormwater Management 
+There are no existing stormwater management facilities located on site. The stormwater runoff 
+from the site drains toward the southwest and southeast and eventually to Schuylkill River. 
+ 
+The stormwater runoff was analyzed at two discharge points. Discharge Point 1 (DP-001) is at 
+the southwest corner of the site, and discharge Point 2 (DP-002) is at the southeast corner of the 
+site.  
+ 
+Receiving Watershed Act 167 
+The site drains to Schuylkill River. Currently, the Schuylkill River watershed is not in a Act 167 
+Plan. However, the project is designed to meet the requirements stated in the Upper Providence 
+Township Stormwater Management Ordinance as well as those set forth by the Pennsylvania 
+Department of Environmental Protection.  
+ 
+
+2 
+ 
+ 
+Chapter 93 Classification, Impairment & TMDL Status 
+Schuylkill River has an existing and designated classification under Chapter 93 as “WWF –Warm 
+Water Fishes” and “MF – Migratory Fishes”. The receiving watercourses are impaired according 
+to Category 4a, 4c, and 5 of the Integrated Water Quality Monitoring and Assessment Report 
+(2016). The list of impairments includes Urban Runoff/Storm Sewers – Cause Unknown, 
+Municipal Point Source Discharges – Cause Unknown, and Agriculture – Cause Unknown. The 
+Schuylkill River is subject to a TMDL for Polychorinated Biphenyls (PCBS). 
+ 
+PROPOSED CONDITIONS  
+ 
+Proposed Development 
+The proposed development will consist of eleven (11) new single-family detached dwellings.  The 
+development will include an interior roadway and utilities. Interior roadways will include a 32-foot 
+cartway. The project will also include the installation of two new stormwater facilities on the site. 
+ 
+Proposed Stormwater Management 
+A storm sewer system is proposed to collect runoff from the proposed homes, driveways, and 
+streets to direct it to the new stormwater facilities, then convey outfalls to discharge locations.  
+The proposed system is designed to collect the runoff and direct it to the existing discharge points 
+from the site. Prior to discharge from the site the storm sewers will discharge to stormwater 
+management facilities. 
+ 
+In order to meet Township requirements for peak rate, the proposed discharges will be directed 
+to a infiltration basin and rain garden with managed release concepts which are proposed as part 
+of the project. These facilities will attenuate the peak rate of runoff from the site. The infiltration 
+basin and rain garden have also been designed to provide management of stormwater volume to 
+meet Township and State stormwater volume requirements. 
+ 
+The proposed stormwater management infrastructure will cause the rate and volume of runoff 
+reaching the point of analysis to be reduced. 
+ 
+DESIGN METHODOLOGY 
+ 
+Stormwater Management Design 
+A detailed analysis of both the pre-development and post-development stormwater runoff has 
+been performed in order that the facility proposed to control stormwater be designed to meet the 
+stormwater control criteria of the Township, the PADOT, and the PADEP.  
+ 
+Hydrographs for the existing and proposed watersheds were developed using the SCS Method 
+which is outlined in the USDA Soil Conservation Service Publication TR-55 "Urban Hydrology for 
+Small Watersheds."   
+ 
+A value for area, curve number (CN), and time of concentration (Tc) was calculated for each 
+watershed. The curve number is a land sensitive coefficient that dictates the relationship between 
+total rainfall depth and direct storm runoff.  Based on the coverage of soil groups and land use in 
+the area, an average CN was determined for each watershed for existing and proposed 
+conditions.  
+
+3 
+ 
+ 
+ 
+To calculate time of concentration for each watershed, the method outlined in the USDA Soil 
+Conservation Service Publication TR-55 "Urban Hydrology for Small Watersheds."  The TR-55 
+procedure simulates a watershed as a series of overland flows, channel flows, and inflow and 
+outflow structures for its contribution to runoff.  
+ 
+Rainfall intensities were taken from the intensity-duration-frequency curve, which is based on 
+Pennsylvania Department of Transportation (PADOT) standards.  
+ 
+No alternative approach was used in determining design criteria or values for rate, volume, or 
+water quality. 
+ 
+Storm Sewer Design 
+The Rational Method was used to design the proposed storm sewer system. The storm sewer 
+system was designed in accordance with PADOT requirements and is capable of safely 
+conveying the 100-year storm.  All storm sewers were designed assuming a 5-minute time of 
+concentration (Tc).   
+ 
+Managed Release Concept (MRC) Design 
+The proposed design uses the Managed Release Concept (MRC), which is a post-construction 
+stormwater management (PCSM) strategy that comprises the collection, management, and 
+filtration of captured runoff from the contributing drainage area through a best management 
+practice (BMP) and includes release of a portion of the captured runoff through an underdrain 
+within the BMP. The MRC BMP is vegetated and doesn’t require pretreatment to meet water 
+quality requirements.  MRC is used for this project because infiltration is infeasible to meet 
+regulatory requirements under § 102.8(g)(2). 
+ 
+MRC requires that runoff from the 1.2-inch/2-hour storm is temporarily impounded for use by 
+vegetation, is filtered through a soil media, is infiltrated through on-site undisturbed soils to the 
+highest degree feasible, and is released through an underdrain or control structure at a rate similar 
+to the lateral unsaturated flow movement to the receiving waters from undeveloped areas. Flow 
+out of the MRC during the 1.2- inch/2-hour storm event must be limited to the managed release 
+rate, which flows through the underdrain only. 
+ 
+Runoff above the 1.2-inch/2-hour storm and up to the 2-year/24-hour storm is managed back to 
+the 1-year/24-hour peak rate in one or more BMPs to protect and improve geomorphologic 
+processes downstream of earth disturbances. An internal water storage is included in the design 
+for further water quality and evapotranspiration (ET) benefits. When the MRC is designed 
+according to the design standards within, it may be used to satisfy 25 Pa. Code § 102.8(g)(2) 
+requirements for the management of all events up to and including the 2-year/24-hour storm. 
+ 
+Additionally, the proposed design follows the requirements as listed under MRC Design 
+Standards in the PADEP Bureau of Clean document titled, “Managed Release Concept”, Version 
+1.2, last revised August 25, 2020. 
+ 
+
+4 
+ 
+ 
+SPECIFIC PLAN REQUIREMENTS  
+The post construction stormwater management plan has been designed to minimize any increase 
+in stormwater runoff rate or volume after construction of the project.  Factors that contribute to 
+stormwater runoff have been considered and addressed during preparation of the plan. 
+ 
+Past, Present and Proposed Land Uses 
+The site has historically (for the past 50 years) been used as a single-family residence. Over the 
+past several years, the site has been used as a single-family residence. The existing structures 
+are proposed to be demolished, and the site is proposed to be residential buildings.  
+ 
+Topography 
+All existing topographic features of the project area and immediately surrounding areas have 
+been shown on the plans.   
+ 
+Soil Types and Limitations 
+The site has been delineated using USDA Survey Map, as shown on the plans.  The following 
+soils are identified within the limits of construction. 
+ 
+SOIL TYPES 
+Sym  Name Hydric (Y/N) Depth to Bedrock (in.) Depth to Water Table (in.) HSG  
+LaD Lansdale loam, 15 to 25 Percent Slopes N 42-60 > 80 B 
+ReB  Readington Silt Loam, 3 to 8 Percent Slopes N 40-60 18-36 C 
+RhC  Reaville Silt Loam. 8 to15 Percent Slopes N 20-40 6-36 D 
+ 
+A list of limitations and resolutions have been provided on the E&S and PCSM Plans.  
+ 
+Existing Geologic Formation and Soil Conditions/ Geologic Mapping Features 
+The existing site is not underlain by any naturally occurring geologic formations or soil conditions 
+which could cause pollution during earth disturbance.  
+ 
+BEST MANAGEMENT PRACTICES (BMPS) 
+ 
+The current NPDES regulations put emphasis on addressing stormwater quality in addition to 
+addressing quantity reductions. A number of Best Management Practices (BMP’s) are proposed 
+in the stormwater runoff and conveyance design to meet the NPDES requirements.  Below is a 
+list of BMPs used to achieve the requirements of Upper Providence Township and PADEP. 
+Please see Appendix B for BMP calculations and the PCSM plan for illustration of BMPs and 
+points of interest. 
+ 
+Non-Structural BMPs 
+ 
+Re-Vegetate Disturbed Areas:  All disturbed areas will be permanently seeded or landscaped. 
+Additionally, new trees will be planted through the site to reduce thermal impacts of impervious 
+
+5 
+ 
+ 
+surfaces and reduce runoff volume through transpiration. 
+ 
+Minimize Total Disturbed Areas:  In order to meet water quality requirements for this site, the 
+disturbed areas have been minimized with certain areas of the site being preserved and not 
+graded or vegetation removed. These areas have been delineated in the PCSM Plan. 
+ 
+Rooftop Disconnection: Disconnecting roof leaders from conventional stormwater conveyance 
+systems allows rooftop runoff to be collected and managed on site.  Rooftop runoff can be directed 
+to designated areas for on-site storage, treatment and volume control. The proposed roof leaders 
+for each dwelling unit will discharge to vegetated areas. 
+ 
+Structural BMPs 
+ 
+Vegetated Basin with Managed Release Concept:  The rain garden with a managed release 
+concept is designed to reduce the peak rate of stormwater discharge and to manage and treat 
+the quality of discharge.  Runoff is slowed and stored in the basin, allowing it to filter through 
+engineered BMP soil media to treat and manage the runoff.  Runoff is managed by entering a 
+perforated underdrain with a capped upward outlet, reducing the thermal impact of discharge and 
+allowing treated water to discharge.  
+ 
+BMP Maintenance 
+ 
+The proposed stormwater management facilities and Best Management Practices will be owned 
+and maintained by the homeowner’s association. A Best Management Practices Maintenance 
+Plan can be found on the PCSM Drawing. 
+ 
+CRITICAL STAGES OF PCSM PLAN IMPLEMENTATION 
+ 
+The construction/conversion of the vegetated basin will require the oversight of a licensed 
+professional or their designee. 
+ 
+THERMAL IMPACTS ANALYSIS 
+ 
+Thermal impacts will be minimized through the installation of the vegetated basin which will 
+capture and manage the initial runoff which has the highest temperature. Additionally, area 
+disturbed will be permanently seeded. Thermal impacts will also be minimized during construction 
+because the runoff from disturbed areas will be filtered through a sediment facility prior to 
+discharging off site. 
+ 
+INFILTRATION TESTING 
+ 
+Preliminary Stormwater Test Pit Investigation was performed by VW Consultants LLC on 
+February 23 & 27, 2024.  A total of 12 soil test pits were excavated as part of the investigation.  
+Infiltration tests were conducted at each test pit location. Bedrock was observed in all of the soil 
+test pits. Groundwater table was not observed in any of the test pits. The average infiltration rate 
+ranged from 0.0 in/hr to 3.0 in/hr. The test pit results are included in Appendix E. 
+
+6 
+ 
+ 
+ 
+The infiltration tests were performed at the location of the proposed infiltration facility. The 
+infiltration testing showed poor percolation rates and soil conditions. Due to these results, the 
+basins have been designed as vegetated basins with a managed release concept (MRC). This is 
+designed to treat and capture water, making its way to and through the water quality media within 
+the basin.  The runoff is then released through a small-diameter orifice within the basin underdrain. 
+  
+Riparian Buffers 
+ 
+There are no required riparian buffers as the proposed project does not drain to a high-quality or 
+exceptional value watershed. Therefore, there are no riparian buffer offsets or equivalency 
+proposed as part of this project. 
+ 
+CONCLUSION & SUMMARY 
+ 
+The proposed development will reduce the peak rate of runoff below the existing flows to each 
+point of discharge from the site in all storm events. Below is a table comparing the existing and 
+proposed peak flow rates from the site to the points of discharge. 
+ 
+ 
+*From Hydraflow calculations. 
+** Allowed peak rate is calculated by adding the reduced rate for existing disturbed areas with the 
+current rate of existing undisturbed areas (if applicable) to the discharge point. 
+ 
+Below is a table comparing the actual existing runoff volume to the points of discharge with the 
+proposed runoff volume for the 2-year storm event. 
+STORM 
+(YR) 
+PEAK RATE  
+DISCHARGE TO DP-001 
+(SCS Method)  
+DISTURBED  
+(CFS) 
+UNDISTURBED  
+(CFS) 
+TOTAL EXISTING* 
+(CFS) 
+ALLOW ABLE* * 
+(CFS) 
+PROPOSED 
+(CFS) 
+1 4.921  0.770  5.691 5.691 0.568 
+2 8.498  1.330  9.828 6.251 0.891 
+10  20.280  3.172  23.450 23.450 6.073 
+50  36.950  5.781  42.740 14.279 14.240 
+100  45.620  7.137  52.760 52.760 20.060 
+STORM 
+(YR) 
+PEAK RATE  
+DISCHARGE TO DP-002 
+(SCS Method)  
+DISTURBED  
+(CFS) 
+UNDISTURBED  
+(CFS) 
+TOTAL EXISTING* 
+(CFS) 
+ALLOW ABLE* * 
+(CFS) 
+PROPOSED 
+(CFS) 
+1 0.463  1. 128  1.569 1.569 0.779 
+2 0.783  1. 518  2.279 1.981 0.990 
+10  1.830  2. 639  4.446 4.469 1.570 
+50  3.282  4.032  7.287 4.815 2.270 
+100  4.043  4. 716  8.720 8.759 2.611 
+
+7 
+ 
+ 
+ 
+STOR
+M 
+(YR) 
+STORM

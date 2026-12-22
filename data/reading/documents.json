@@ -1184,6 +1184,21 @@
   "title": "Nom & Appts Committee 4/20/2026",
   "url": "https://www.readingpa.gov/images/council_noms_appts_summary/Nom__Appts_Report_04-20-26.pdf"
  },
+ "agenda3d5d8b2bc598": {
+  "board": "City Council",
+  "chars": 8767,
+  "collected_at": "2026-12-22T14:46:09+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-16",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Nom & Appts Committee 11/16/2026",
+  "url": "https://www.readingpa.gov/images/council_noms_appts_summary/Nom__Appts_Report_11-16-26.pdf"
+ },
  "agenda3df2fcbd941a": {
   "board": "Planning Commission",
   "chars": 1225,
@@ -1858,6 +1873,21 @@
   "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
   "title": "Evidentary Hearing Agenda for 05/18/2026",
   "url": "https://www.readingpa.gov/images/council_special/Amend_Zoning_Ord_PH_re_CC__MC_Adaptive_Reuse_5-18-26.pdf"
+ },
+ "agenda6fbd1eb3722f": {
+  "board": "City Council",
+  "chars": 22426,
+  "collected_at": "2026-12-22T14:46:14+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-18",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Summary 11/18/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_summaries/COW_summary_11-18-26.pdf"
  },
  "agenda70a86777b9d1": {
   "board": "City Council",
@@ -3824,6 +3854,21 @@
   "title": "Committee of the Whole Agenda 11/10/2025",
   "url": "https://www.readingpa.gov/images/council_cow_agenda/COW_agenda_11-10-25b.pdf"
  },
+ "agendad7ac4d02ba9e": {
+  "board": "City Council",
+  "chars": 30209,
+  "collected_at": "2026-12-22T14:46:19+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Summary 11/23/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_summaries/COW_summary_11-23-26.pdf"
+ },
  "agendad7e8e8cdb244": {
   "board": "Zoning Hearing Board",
   "chars": 3587,
@@ -4393,6 +4438,21 @@
   "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
   "title": "Regular Council Meeting",
   "url": "https://www.readingpa.gov/images/City_Council_regular_agenda/2-23-26A1.pdf"
+ },
+ "agendaf18e0039634d": {
+  "board": "City Council",
+  "chars": 14402,
+  "collected_at": "2026-12-22T14:46:04+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-16",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Summary 11/16/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_summaries/COW_summary_11-16-26.pdf"
  },
  "agendaf471c82269f3": {
   "board": "Zoning Hearing Board",

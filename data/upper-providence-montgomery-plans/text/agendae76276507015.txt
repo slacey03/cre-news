@@ -1,0 +1,409 @@
+Plan posted on the town's current-projects page: Parkhouse Residential PLD - Parkhouse -Revised SWM Report 2026-08-28
+
+ 
+ 
+STORMWATER MANAGEMENT REPORT 
+ 
+for 
+ 
+ 
+PARKHOUSE TRACT 
+RESIDENTIAL DEVELOPMENT 
+46 Single Family Detached Dwellings &  
+503 Single Family Attached Dwelling Units 
+ 
+ 
+Upper Providence Township, 
+Montgomery County 
+Pennsylvania 
+ 
+ 
+ 
+February 25, 2026 
+Last Revised: August 28, 2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Howell Engineering Job #5007 
+ 
+ 
+  
+ 
+ 
+Prepared by: 
+HOWELL ENGINEERING 
+1250 Wrights Lane, West Chester, PA 19380 
+Phone:  610-918-9002    Fax:  610-918-9003 
+ 
+ 
+ 
+
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page i 
+ 
+TABLE OF CONTENTS 
+Section Page 
+ 
+1.0 INTRODUCTION ......................................................................................................................... 1 
+ 1.1 Land Use ........................................................................................................................... 2 
+ 1.2 Site Soils ............................................................................................................................. 4 
+ 1.3 Soils Limitations ............................................................................................................... 4 
+ 
+2.0 RUNOFF MANAGEMENT ......................................................................................................... 5 
+ 
+  
+3.0 PERMANENT BMPs .................................................................................................................... 6 
+ 3.1 Managed Release Concept (MRC) .............................................................................. 6-8 
+ 3.2 Flow Splitter Design ........................................................................................................ 9 
+ 
+ 
+4.0 CONCLUSIONS ............................................................................................................................ 9 
+ 
+ 
+ 
+LIST OF FIGURES 
+ 
+ Figure 1-1 Site Location Map ............................................................................................... 3 
+ 
+ 
+APPENDICES 
+ 
+Appendix A DEP PCSM Spreadsheets (Volume, Rate, WQ) & MRC Design Summary 
+Sheet 
+Appendix B Upper Providence Township Post Development Flow Reduction 
+Summaries 
+Appendix C SCS Runoff Coefficients Calculations 
+Appendix D SCS Hydrograph Reports & Basin Routings 
+Appendix E Site Soil Report 
+Appendix F Infiltration Testing Report 
+Appendix G Outlet Protection Calculations 
+Appendix H MRC Hydrograph Routings (1.2” - 2yr Storm) 
+Appendix I Emergency Spillway & Anti-Seep Collar Calculations 
+Appendix J Storm Sewers Report 
+Appendix K Swale and Conveyance Calculations 
+Appendix L Dewatering Calculations 
+Appendix M Level Spreader Calculations / Adequacy of Discharge Analysis 
+Appendix N LandStudies Floodplain Restoration Report 
+Appendix O Sediment Basin/Trap Calculations 
+ 
+ 
+  
+ 
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 1 
+ 
+1.0 INTRODUCTION  
+ 
+This Stormwater Management Report presents the temporary and permanent control 
+measures/facilities required to support construction of 46 single-family detached dwellings, 503 
+single family attached dwellings (townhouses), a community center and associated 
+improvements on a property encompassed by Old State Road (T-426), Hafner Road (T-304), 
+Second Avenue (S.R. 4015), Black Rock Road (S.R. 0113), South Trappe Road, and Yeager Road 
+(T-320). The following Stormwater Management Report and supporting calculations is for the 
+entire residential development and associated improvements. Widening and realignment of 
+certain surrounding public roads are also part of this project and included in the stormwater 
+management design. 
+ 
+The proposed development consists of constructing 549 dwellings with community center in 
+Upper Providence Township, with access roads, stormwater management facilities, and public 
+utilities.  There will be five access points to the parcel.  Three will be off Old State Road, two 
+from Black Rock Road, and the remaining access point off South Trappe Road. The project also 
+proposes the realignment of the Old State Road and Second Avenue intersection.  The buildings 
+and roads will be constructed to comply with design standards and safety requirements of the 
+Township and local Fire Marshal.    
+ 
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 2 
+ 
+1.1 LAND USE 
+ 
+The existing land, currently and dating back 50 years ago, can be categorized as a primarily 
+agricultural use with some woodlands located along the drainage features that flow through the 
+site.  To the west of the primary water course on the site (Tributary 01604 to Schuylkill River), a 
+ridge through the site splits drainage areas between Tributary 01604 to Schuylkill River and the 
+Schuylkill River. POA001 is located at the property line where the surface waters (Tibutary 
+01604 to Schuylkill River) exit the project site via the existing Black Rock Road culvert. POA002 
+is located at an existing Type M inlet at the intersection of Second Avenue and Black Rock Road, 
+which is then discharged overland towards the same water course. To the east of this water 
+course, the site drainage is further divided towards Tributary 01604 to Schuylkill River, and two 
+points of analysis of existing municipal stormwater infrastructure ultimately discharging 
+towards an UNT to Schuylkill River. POA003 is located at an existing Type M inlet within Black 
+Rock Road, and POA004 is located at a proposed manhole within Black Rock Road, connecting 
+to the existing storm sewers. The topography on the property slopes moderately away from the 
+ridgeline with pockets of steeper slopes located along drainage features through the center of the 
+property. 
+ 
+The stormwater runoff generated by the property discharges to eight separate locations. Discharge 
+Points (DP) 001, 002, and 003 are located near the southwest center of the site.  They flow to a 
+smaller tributary stream (UNT to Schuylkill River), then converging with Tributary 01604 to 
+Schuylkill River on the site prior to ultimately flowing offsite to the south towards the 
+Schuylkill River. Discharge point 004 is located to the east of the primary water course through 
+the site to the northeast and drains towards Tributary 01604 to Schuylkill River. Discharge Point 
+005 is located at the south corner of the property, draining towards Tributary 01604 to 
+Schuylkill River just prior to entering the existing culvert under Black Rock Road.  Discharge 
+Point 006 is located to the southwest of the property connecting to an existing PennDOT Storm 
+Sewer at the intersection of Black Rock Road, Second Avenue, and Dreibelbis Road.  The 
+PennDOT infrastructure flows off site under Black Rock Road to the southeast then discharging 
+overland towards the Schuylkill River. DP 007 is located within Black Rock Road approximately 
+1,000 feet to the southwest of DP 008 where proposed storm sewer infrastructure connects to an 
+existing PennDOT Storm Sewer system, then travelling under Black Rock Road to an UNT to 
+Schuylkill River.   Similarly, DP 008 is located within the Black Rock Road right-of-way where site 
+discharge connects directly to the PennDOT Storm Sewer near the intersection of Black Rock Road 
+and South Trappe Road where the flow travels under Black Rock Road, then overland towards an 
+UNT to Schuylkill River. (see PCSM Plan sheets for locations of DPs) 
+ 
+Per Pennsylvania Department of Environmental Protection, 25 Pa. Code, 93.9g “Water Quality 
+Standards” the following designations are applicable: 
+Tributary 01604 to the Schuylkill River is classified as a Warm Water Fished (WWF) watercourse. 
+The UNT to the Schuylkill River is classified as a Warm Water Fished (WWF) watercourse. 
+The Schuylkill River is classified as a Warm Water Fished (WWF) watercourse. 
+ 
+ 
+
+Figure Number:   
+FIGURE 1-1 
+Title:
+SITE LOCATION MAP
+Source:
+United States Department of the Interior Geological Survey
+7.5 Minute Series (Topographic) Map
+Phoenixville, Pennsylvania Quadrangle 
+Scale 1:24000
+Parkhouse Development
+Upper Providence Township
+Montgomery County, 
+Pennsylvania
+SITE LOCATION
+
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 4 
+ 
+SITE SOILS 
+Below are the descriptions of the soil series found on the tract: 
+ 
+AbB ABBOTTSTOWN SILT LOAM, 3 TO 8 PERCENT SLOPES 
+Bo BOWMANSVILLE-KNAUERS SILT LOAMS 
+PeB PENN SILT LOAM, 3 TO 8 PERCENT SLOPES 
+PeC PENN SILT LOAM, 8 TO 15 PERCENT SLOPES 
+PkD PENN-KLINESVILLE CHANNERY SILT LOAMS, 15 TO 25 PERCENT SLOPES 
+ReA READINGTON SILT LOAM, 0 TO 3 PERCENT SLOPES 
+ReB READINGTON SILT LOAM, 3 TO 8 PERCENT SLOPES 
+RwA ROWLAND SILT LOAM, 0 TO 3 PERCENT SLOPES 
+RwB ROWLAND SILT LOAM, 3 TO 8 PERCENT SLOPES 
+UusD URBAN LAND-UDORTHENTS, SHALE AND SANDSTONE COMPLEX, 8 TO 25 
+PERCENT SLOPES 
+ 
+1.3 SOIL/GEOLOGIC LIMITATIONS: 
+ 
+Redoximorphic features and groundwater, in addition to shallow rock were encountered in 
+many locations tested across the site during infiltration testing.  Howell Engineering has taken 
+into consideration these known soil limitations when designing the infiltration BMPs for the 
+project. The stormwater infiltration facilities have been set a minimum of 2 feet higher than any 
+consistent prohibitive soil limitation elevations witnessed during infiltration testing and 
+adequate infiltration results have been achieved at the adjusted elevations where infiltration is 
+proposed. 
+ 
+If during construction, any other unknown soil limitation (i.e. bedrock) is discovered the 
+contractor is responsible for immediately contacting the site geo-technical engineer, design 
+engineer, conservation district and the township engineer for an appropriate solution.  The site 
+design drawings contain a pumped water filter bag detail which should be utilized if any 
+excavations need to be dewatered due to high groundwater or excessive rainfall.  
+ 
+Geologic formations/soil conditions that may have the potential to cause pollution:  
+There are no known geologic formations that have the potential to cause pollution during earth 
+disturbance activities.  During earth disturbance activities, a combination of dust control 
+mechanisms and possibly contaminated soils removal to a permitted off-site facility will 
+minimize potential migration of contamination. If during construction, an unknown geologic 
+formation or soil condition is discovered the contractor is responsible for immediately 
+contacting the Montgomery County Conservation District and the design engineer. 
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 5 
+ 
+2.0 RUNOFF MANAGEMENT 
+ 
+The purpose of the stormwater management design is to quantify, and control stormwater runoff 
+generated by the modifications of the ground surface conditions to the site (buildings, roads, and 
+other associated improvements).  Post-development stormwater management is achieved at the 
+site through a series of infiltration beds, infiltration basins, detention basins, detention beds, an 
+MRC Bioretention Basin and Floodplain Restoration.  Stormwater is planned to be managed 
+through the use of typical infiltration facilities where feasible, and detention only facilities 
+which will slowly release runoff.  
+ 
+Hydraflow Hydrographs computer program was utilized to model the storm water runoff and 
+routings using the SCS Method for all design storms (1, 2, 5, 10, 25, 50, & 100-year storms).  The 
+design storms for the modeling calculations were obtained from the Upper Providence 
+Township Stormwater Management Ordinance.  The basins have been designed utilizing the 
+Soil Conservation Service (SCS) method for infiltration requirements and Upper Providence 
+Township regulations for peak flow calculations (See Appendices for worksheets).  For Peak 
+Rate control, the regulations per Table 23-308-1, the two (2) year post-development runoff shall 
+be released at a rate not to exceed the one (1) year pre-development peak rate and the five (5) 
+ten (10), twenty five (25), and fifty (50) year post-development runoff shall be released at a rate 
+not to exceed the two (2) year pre-development peak rate. 
+ 
+A stormwater conveyance system will be utilized to convey runoff from the proposed 
+improvements to the proposed basins and bed. The system will consist of roof drains, inlets, 
+street inlets, conveyance piping, and/or swales.    The stormwater conveyance system is designed 
+to capture and convey flows up to the 100-year storm event.  Flows to the pipes were generated 
+using the Universal Rational Method and the pipes sized using Manning’s Method and 
+Hydraulic Grade Line calculations are provided. 
+ 
+The stormwater BMPs have been designed and sized to fully infiltrate the increase in volume, 
+pre to post-development for the 2-year storm as required by the NPDES Phase II regulations.  In 
+addition to traditional infiltration methods, an MRC (Managed Release Concept) Bioretention 
+Berm is also provided based on certain limitations for infiltration throughout the site. This SCM 
+will follow the Pennsylvania Department of Environmental Protection’s (PaDEP) whitepaper 
+entitled Managed Release Concept dated May 15, 2019.  As stated in this outline, MRC requires 
+storage (which includes runoff storage in the media void space) that temporarily impounds the 
+captured runoff from storm events up to and including the 2-year/24-hour storm.  The runoff 
+from the 1.2-inch/2-hour storm is temporarily impounded within the 1 foot deep internal water 
+storage, is filtered through the amended soil media, and is released through an  underdrain  
+and  control  structure  at  a  rate  similar  to  the  lateral  unsaturated  flow  movement  to  the 
+receiving waters from developed areas. Runoff above the 1.2-inch/2-hour storm and below the 
+2-year/24-hour storm are managed back to the 1-year/24-hour peak  rate  in  one  or  more  
+BMPs  to  protect  and  improve geomorphologic processes downstream of earth disturbances. 
+An internal water storage is included in the design for further water quality benefits. The 
+system is routed assuming the internal water storage is full.  When the MRC is designed 
+according to the design standards within, it may be used to satisfy 25 Pa. Code § 102.8(2) 
+requirements for all events up to and including the 2-year/24-hour storm. 
+ 
+ 
+ 
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 6 
+ 
+Mitigating Thermal Impacts:  
+The potential thermal impacts to surface waters are mitigated by the proposed stormwater 
+management system.  The BMP facilities are designed to provide infiltration of the net 2-year 
+volume increase, which will slowly drain through existing soils which will allow cooling prior 
+to reaching surface waters.  It is this “first flush” that carries the highest thermal impact therefore 
+through various storage, filtering, and slow release methods, the BMPs mitigate any thermal 
+impacts to the stream by allowing infiltrated runoff to cool prior to reaching surface waters. 
+ 
+ 
+3.0 PERMANENT BMP's 
+ 
+PCSM NARRATIVE - (102.8(b)) 
+This plan will further act to perform/provide the following: 
+ 
+ Preserve the integrity of stream channels and maintain and protect the physical, 
+biological and chemical qualities of the receiving stream 
+ Prevent an increase in the rate of stormwater runoff 
+ Minimize any increase in stormwater runoff volume 
+ Minimize impervious areas 
+ Maximize the protection of existing drainage features and existing vegetation 
+ Minimize land clearing and grading 
+ Minimize soil compaction 
+ Utilize other structural or nonstructural BMPs that prevent or minimize changes in 
+stormwater runoff 
+ 
+The applicant has been able to demonstrate compliance with 102.8(b), through the use of typical 
+infiltration practices plus the use of the managed release concept (MRC) and Floodplain 
+Restoration.   
+ 
+Permanent BMP's proposed for the developed site are as follows: 
+ Surface Infiltration Basin with amended soils 
+ Subsurface Infiltration Bed 
+ Surface Bioretention Berm (MRC) 
+ Surface Detention Basins 
+ Subsurface Detention Bed 
+ Floodplain Restoration 
+ Level Spreaders 
+ Vegetated Swales 
+ 
+3.1 Managed Release Concept: 
+ 
+A summary of all structural stormwater BMPs is provided below with each having an explanation 
+as to why that individual BMP was or was not used as part of the stormwater design.   
+ 
+6.4.1 Porous Pavement – A porous pavement walking trail is proposed to limit runoff from remote 
+areas of the community.   
+ 
+6.4.2 Infiltration Basin –Infiltration basins are proposed where feasible with this application.   
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 7 
+ 
+ 
+6.4.3 Infiltration Bed - An infiltration bed is proposed with this application.   
+ 
+6.4.4 Infiltration Trench – As noted above, the infiltration BMPs that are proposed for this 
+development are infiltration basins and an infiltration bed.  An infiltration trench is not needed. 
+ 
+6.4.5 Rain Garden/Bioretention – While a true rain garden is not proposed with this, infiltration 
+basins with amended soils and plug plantings are proposed, so it will act like a large rain garden. 
+ 
+6.4.6 Dry Well/Seepage Pit – An infiltration bed is proposed with this application.   
+ 
+6.4.7 Constructed Filter – A surface constructed filter with MRC are proposed with this 
+application.    
+ 
+6.4.8 Vegetated Swale – Vegetated swales are proposed where needed to convey surface runoff.    
+ 
+6.4.9 Vegetated Filter Strip –  Several small perimeter areas of uncontrolled lawn runoff are 
+flowing in a sheet flow condition through well vegetated areas prior to reaching surface waters.  
+ 
+6.4.10 Infiltration Berm & Retentive Grading - Infiltration basins has been chosen to be used in 
+this project, not a berm/retentive grading. 
+ 
+6.5.1 Vegetated Roof – The proposed residential buildings will not provide a vegetated roof as it is 
+not feasible or practical due to the fact that they will be privately owned in addition to having a 
+sloped roof.    
+ 
+6.5.2 Capture and Re-use – The proposed residential buildings will not include a system to re-
+utilize stormwater.  
+ 
+6.6.1 Constructed Wetlands –Wetlands already exist along the stream channel that flows through 
+the site. Floodplain restoration will enhance and create more wetland area in this vicinity. 
+ 
+6.6.2 Wet Pond/Retention Basin – Wet ponds are not being provided for this community. 
+ 
+6.7.1 Riparian Buffer/Riparian Forest Buffer Restoration – The current riparian buffer is wooded 
+outside of the stream corridor and is planned to remain in that state.  Floodplain restoration is 
+being proposed as part of this project and is being handled by LandStudies. 
+ 
+6.7.2 Landscape Restoration/Reforestation – Landscaping is being provided throughout the 
+property but is not used for stormwater purposes. 
+ 
+6.8.1 Level Spreader – Level Spreaders are proposed for each basin outfall that drains to the 
+surface.    
+ 
+MRC Design Standards – Surface Bioretention with MRC 
+ 
+1. Runoff Capture – The MRC facility has been designed to capture and manage the runoff 
+volume generated by a 1.2”/ 2-hr storm for the entire drainage area conveyed to the MRC.  
+Hydraflow Hydrographs Extension for Autodesk Civil 3D was used for the routing.  The 3-
+
+  
+Parkhouse Tract   
+Upper Providence Township, Montgomery County Page 8 
+ 
+year storm available in the program was customized for the 1.2”/2-hr storm. 
+ 
+2. Release Rate – The maximum allowed release rate is calculated utilizing the equivalent 
+impervious area.  This is calculated by determining the total volume of runoff generated 
+during the 1.2-inch/2hr storm from all areas contributing to the MRC and divided by 
+0.08333 feet.  The release rate is then rounded to the nearest hundredth of a cfs. 
+ 
+3. Internal Water Storage – The MRC facilities have been designed to provide one foot of 
+internal water storage.  
+ 
+4. Peak Flow Attenuation – The MRC facilities and downstream SCM have been designed to 
+reduce the peak flow to the MRCs during a 2-yea
