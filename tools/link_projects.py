@@ -571,6 +571,11 @@ def add_phl_zoning(conn, rows, resolve):
             continue
         desc = re.sub(r"\s+", " ", desc or "").strip()
         res = " ".join(str((raw or {}).get(k) or "") for k in ("decision", "meetingresult", "appealstatus")).lower()
+        hearing_note = ""
+        if src == "zba" and when > str(TODAY):   # hearing still ahead: date the case by when it was filed
+            filed = str((raw or {}).get("createddate") or "")[:10]
+            hearing_note = f" (hearing scheduled {when})"
+            when = filed if filed and filed <= str(TODAY) else str(TODAY)
         if src == "zba":
             if re.search(r"withdrawn", res):
                 stage, outcome = "withdrawn", "withdrawn"
@@ -591,7 +596,7 @@ def add_phl_zoning(conn, rows, resolve):
         cat = "residential minor" if PHL_MINOR.search(desc) and not re.search(r"\b([3-9]|\d{2,})\s*(?:dwelling )?units\b|multi-?family|mixed[- ]use", desc, re.I) else None
         rows.append(dict(id=f"phl:{rid}", document_id=f"phl:{rid}", municipality_key=key, municipality=mname, board=board,
                          meeting_date=when, plan_number=plan, name=addr_title(addr), address=addr_title(addr), parcel=opa or parcel,
-                         owner=owner, applicant=applicant, request=(f"{kind}: {desc}" if kind else desc)[:900], zoning=None,
+                         owner=owner, applicant=applicant, request=((f"{kind}: {desc}" if kind else desc)[:880] + hearing_note), zoning=None,
                          size=None, acres=None, square_feet=None, use=None, category=cat, stage=stage, outcome=outcome,
                          kind="permit" if src == "permit" else "hearing", url=f"https://atlas.phila.gov/{quote(addr)}/zoning",
                          source_page=url, project_municipality="Philadelphia"))

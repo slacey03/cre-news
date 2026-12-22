@@ -729,7 +729,7 @@ async function loadData(session) {
         }
       }
     }
-    if (!error && data && data.length) { ROWS = data.sort((a, b) => (b.last_seen || '').localeCompare(a.last_seen || '')); member = paid = true; loadPlanIds(); ZTW.load(sb).then(ok => { if (ok) { renderFeed(); renderDetail(); } }); }
+    if (!error && data && data.length) { ROWS = data.sort((a, b) => actDate(b).localeCompare(actDate(a))); member = paid = true; loadPlanIds(); ZTW.load(sb).then(ok => { if (ok) { renderFeed(); renderDetail(); } }); }
     // a busy database is not a lost membership: try again a few times before showing the public view
     if (error && (session._tries = (session._tries || 0) + 1) <= 2) { await new Promise(r => setTimeout(r, 5000 * session._tries)); return loadData(session); }
   }
@@ -825,7 +825,9 @@ function searchHit(hay, q) {
   return hay.includes(q);
 }
 
-const isNew = r => r.first_seen && (Date.now() - new Date(r.first_seen + 'T12:00:00')) / 86400000 <= 7;
+const TODAY_ISO = new Date().toLocaleDateString('en-CA');
+const actDate = r => { const d = r.last_seen || ''; return d > TODAY_ISO ? TODAY_ISO : d; };   // a meeting still ahead counts as today, never above it
+const isNew = r => r.first_seen && r.first_seen <= TODAY_ISO && (Date.now() - new Date(r.first_seen + 'T12:00:00')) / 86400000 <= 7;
 
 // DEP construction stormwater permits (statewide, tools/dep_permits.py) show as a tag; an open public comment period gets its own
 function isDep(r) { return (r.boards || []).includes('PA DEP'); }
@@ -926,7 +928,7 @@ function renderFeed() {
   feed.innerHTML = list.slice(0, 400).map(r => `
     <div class="item ${r.id === activeId ? 'active' : ''}${member ? ' watchable' : ''}" onclick="selectItem('${r.id}')">
       ${member ? `<button class="star-btn" aria-label="${ZTW.has(r.id) ? 'Remove from My Watchlist' : 'Star: add to My Watchlist'}" title="${ZTW.has(r.id) ? 'Starred' : 'Star this project'}" onclick="event.stopPropagation(); starToggle('${r.id}')">${ZTW.icon(ZTW.has(r.id))}</button>` : ''}
-      <div class="item-meta"><span class="source-name">${esc(r.municipality)}</span><span>${esc(fmtDate(r.last_seen))}</span></div>
+      <div class="item-meta"><span class="source-name">${esc(r.municipality)}</span><span>${r.last_seen > TODAY_ISO ? 'Upcoming · ' : ''}${esc(fmtDate(r.last_seen))}</span></div>
       <div class="item-title">${esc(r.name)}</div>
       ${member && r.address ? `<div class="item-ai">${esc(r.address)}</div>` : ''}
       <div class="tags">${isNew(r) ? '<span class="tag newwk">New this week</span>' : ''}${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span>${r.mentions > 1 ? `<span class="tag">${r.mentions} meetings</span>` : ''}${member && (r.news || []).length ? `<span class="tag stage">In the news</span>` : ''}${PLAN_IDS.has(String(r.id)) ? '<span class="tag plans">Plans</span>' : ''}</div>
@@ -1021,7 +1023,7 @@ function renderDetail() {
   const head = `
     <button class="btn back-btn" onclick="closeDetail()">← Back to list</button>
     <div class="crumb"><a href="/dashboard" onclick="return crumbTo('all')">Dashboard</a> › ${member ? `<a href="/dashboard" onclick="return crumbTo(${esc(JSON.stringify(r.municipality || ''))}, ${esc(JSON.stringify(r.county || ''))})">${esc(r.municipality)}</a>` : esc(r.municipality)} › <b>${esc(r.name)}</b></div>
-    <div class="detail-meta">${esc(r.municipality)} · first seen ${esc(fmtDate(r.first_seen))} · last activity ${esc(fmtDate(r.last_seen))}</div>
+    <div class="detail-meta">${esc(r.municipality)} · first seen ${esc(fmtDate(r.first_seen))} · ${r.last_seen > TODAY_ISO ? 'next meeting' : 'last activity'} ${esc(fmtDate(r.last_seen))}</div>
     <div class="detail-title">${esc(r.name)}</div>
     <div class="tags" style="margin-bottom:22px">${statusTag(r)}${depTags(r)}<span class="tag cat">${esc(r.category)}</span><span class="tag stage">${esc(r.stage)}</span><span class="tag">${r.mentions} meeting${r.mentions === 1 ? '' : 's'}</span></div>
     ${member ? `<button class="btn star-big ${ZTW.has(r.id) ? 'on' : ''}" onclick="starToggle('${r.id}')">${ZTW.icon(ZTW.has(r.id))}${ZTW.has(r.id) ? 'Starred · in My Watchlist' : 'Star this project'}</button>

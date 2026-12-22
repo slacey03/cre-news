@@ -72,7 +72,7 @@ create or replace view public.pipeline_teaser as
   select id, municipality, name, category, stage, first_seen, last_seen, mentions
   from pipeline
   where category not in ('residential minor', 'property maintenance', 'other', 'historic review', 'zoning text or map amendment', 'infrastructure/utility')
-    and last_seen <= current_date + 60
+    and last_seen <= current_date
   order by last_seen desc nulls last
   limit 15;
 create index if not exists pipeline_last_seen_idx on pipeline (last_seen desc nulls last);   -- keeps the teaser and dashboard fast
