@@ -898,5 +898,20 @@
   "pages": 7,
   "title": "Board of Commissioners Minutes",
   "url": "https://www.marpletwp.com/AgendaCenter/ViewFile/Minutes/_10122026-285"
+ },
+ "minutes_11092026-287": {
+  "board": "Board of Commissioners",
+  "chars": 13213,
+  "collected_at": "2026-12-22T14:47:04+00:00",
+  "county": "Delaware",
+  "doc_id": "minutes_11092026-287",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Marple Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "title": "Board of Commissioners Minutes",
+  "url": "https://www.marpletwp.com/AgendaCenter/ViewFile/Minutes/_11092026-287"
  }
 }
