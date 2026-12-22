@@ -362,5 +362,12 @@
 "found": null,
 "new": null,
 "error": "https://delcopa.gov/planning/dev/agendas: robots.txt disallows https://delcopa.gov/planning/dev/agendas"
+},
+{
+"run_at": "2026-12-22T14:46:25+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://delcopa.gov/planning/dev/agendas: robots.txt disallows https://delcopa.gov/planning/dev/agendas"
 }
 ]

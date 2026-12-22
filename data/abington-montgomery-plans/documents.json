@@ -1,0 +1,18 @@
+{
+ "agenda2867d97c0b53": {
+  "board": "Planning Commission",
+  "chars": 20084,
+  "collected_at": "2026-12-22T14:46:30+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Abington Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1517,
+  "plan_post": true,
+  "source_page": "https://www.abingtonpa.gov/landuse",
+  "title": "Land Development Application (PDF)",
+  "url": "https://www.abingtonpa.gov/DocumentCenter/View/4443"
+ }
+}
