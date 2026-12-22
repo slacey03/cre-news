@@ -1,4 +1,19 @@
 {
+ "minutes084b250ec829": {
+  "board": "Township Meetings",
+  "chars": 11095,
+  "collected_at": "2026-12-22T14:47:59+00:00",
+  "county": "Warren",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "City of Warren",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.cityofwarrenpa.gov/index.asp?SEC=A3CC57C7-87EA-4276-8CA7-7A581E66ECE8&DE=DB0494D6-3AC4-4A79-BE11-2BF2556AD6F5",
+  "title": "November 16, 2026 Regular Meeting",
+  "url": "https://www.cityofwarrenpa.gov/vertical/sites/%7BCDBD0A89-8CCA-46C2-BCCB-A88A2A856A75%7D/uploads/111626.pdf"
+ },
  "minutes15e78155e8f2": {
   "board": "Township Meetings",
   "chars": 4614,
@@ -118,6 +133,21 @@
   "source_page": "https://www.cityofwarrenpa.gov/index.asp?SEC=A3CC57C7-87EA-4276-8CA7-7A581E66ECE8&DE=DB0494D6-3AC4-4A79-BE11-2BF2556AD6F5",
   "title": "April 20, 2026 Regular Meeting",
   "url": "https://www.cityofwarrenpa.gov/vertical/sites/%7BCDBD0A89-8CCA-46C2-BCCB-A88A2A856A75%7D/uploads/042026.pdf"
+ },
+ "minutes4e172e511552": {
+  "board": "Township Meetings",
+  "chars": 3785,
+  "collected_at": "2026-12-22T14:48:10+00:00",
+  "county": "Warren",
+  "kind": "minutes",
+  "meeting_date": "2026-12-14",
+  "municipality": "City of Warren",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.cityofwarrenpa.gov/index.asp?SEC=A3CC57C7-87EA-4276-8CA7-7A581E66ECE8&DE=DB0494D6-3AC4-4A79-BE11-2BF2556AD6F5",
+  "title": "December 14, 2026 Budget Public Hearing and Special Meeting",
+  "url": "https://www.cityofwarrenpa.gov/vertical/sites/%7BCDBD0A89-8CCA-46C2-BCCB-A88A2A856A75%7D/uploads/121426_Budget_Pub_Hear__Sp_Mtg.pdf"
  },
  "minutes6452c9de95ab": {
   "board": "Township Meetings",
