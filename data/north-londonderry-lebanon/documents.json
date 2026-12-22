@@ -59,6 +59,21 @@
   "title": "Meeting Agenda \u2013 January 5, 2026",
   "url": "https://www.nlondtwp.com/wp-content/uploads/2025/12/AgendaAuthReorg.pdf"
  },
+ "agenda3f2856fe9ba4": {
+  "board": "Township Meetings",
+  "chars": 3149,
+  "collected_at": "2026-12-22T17:39:37+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-11-01",
+  "municipality": "North Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.nlondtwp.com/about/",
+  "title": "November 2026",
+  "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/2026-NovemberMin.pdf"
+ },
  "agenda476e40cc3b36": {
   "board": "Township Meetings",
   "chars": 4588,
@@ -193,6 +208,21 @@
   "source_page": "https://www.nlondtwp.com/about/",
   "title": "Meeting Agenda \u2013 October 19, 2026",
   "url": "https://www.nlondtwp.com/wp-content/uploads/2026/10/AgendaPlanOct.pdf"
+ },
+ "agendaef7025a31e8e": {
+  "board": "Township Meetings",
+  "chars": 1334,
+  "collected_at": "2026-12-22T17:39:43+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "North Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.nlondtwp.com/about/",
+  "title": "Meeting Agenda \u2013 December 21, 2026",
+  "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/AgendaSupvDec.pdf"
  },
  "agendaf416c85eb3c3": {
   "board": "Township Meetings",
