@@ -1,20 +1,13 @@
-"""Probe (read-only): how far ahead of the news ZoningTrack saw projects."""
-import os, sys
+"""Probe (read-only): verify the three 'saw it first' examples."""
+import os, sys, json
 sys.path.insert(0, os.path.dirname(__file__))
 from db import connect
-c = connect(); q=lambda s: c.execute(s).fetchall()
-base = """from pipeline where news_first is not null and first_seen is not null and first_seen <= current_date
-          and news_first <= current_date and first_seen >= current_date - 730"""
-print("T n", q(f"select count(*), count(*) filter (where first_seen < news_first), count(*) filter (where first_seen = news_first), count(*) filter (where first_seen > news_first) {base}"))
-print("T lead_days", q(f"""select percentile_cont(0.5) within group (order by news_first - first_seen),
-     round(avg(news_first - first_seen)), percentile_cont(0.75) within group (order by news_first - first_seen)
-     {base} and first_seen < news_first"""))
-print("T lead_all_median", q(f"select percentile_cont(0.5) within group (order by news_first - first_seen) {base}"))
-print("T by_cat", q(f"""select category, count(*), percentile_cont(0.5) within group (order by news_first - first_seen)
-     {base} and first_seen < news_first group by 1 having count(*) >= 5 order by 2 desc limit 10"""))
-print("T buckets", q(f"""select case when news_first-first_seen>=365 then '12mo+' when news_first-first_seen>=180 then '6-12mo'
-     when news_first-first_seen>=90 then '3-6mo' when news_first-first_seen>=30 then '1-3mo' else 'under 1mo' end b, count(*)
-     {base} and first_seen < news_first group by 1 order by 2 desc"""))
-print("T examples", q(f"""select name, municipality, category, first_seen, news_first, news_first-first_seen
-     {base} and first_seen < news_first and category in ('industrial/warehouse','retail','restaurant','mixed-use','data center','office','medical','hotel/hospitality','multifamily')
-     and name !~* '^\\d' order by (news_first-first_seen) desc limit 15"""))
+c = connect()
+for nm in ("Bethlehem Earth Commerce Data Center", "Harvey's Corner convenience store with fueling", "Saxton Walks Planned Commercial Development"):
+    r = c.execute("select id, name, municipality, first_seen, news_first, timeline, news from pipeline where name = %s", (nm,)).fetchone()
+    if not r: print("T missing", nm); continue
+    print("T ==", r[1], "|", r[2], "| first", r[3], "| news", r[4])
+    for t in (r[5] or [])[:3]:
+        print("T   rec", t.get("date"), "|", t.get("board"), "|", (t.get("request") or "")[:170].replace("\n"," "), "|", (t.get("url") or "")[:90])
+    for n in sorted((r[6] or []), key=lambda n: str(n.get("date") or n.get("published") or ""))[:2]:
+        print("T   news", json.dumps({k: (str(v)[:120]) for k, v in n.items() if k in ("date","published","title","source","link","url")}))
