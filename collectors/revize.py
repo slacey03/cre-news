@@ -23,6 +23,11 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
 GOV, PC, ZHB, NOTICE = "Governing Body", "Planning Commission", "Zoning Hearing Board", "Public Notices"
 SITES = {
+    # Not collected before (Dec 22, 2026)
+    "warrington-bucks": ("Warrington Township", "Bucks", "https://warringtontownship.org/", [
+        ("departments/planning_development_zoning/planning_commission.php", PC),
+        ("departments/planning_development_zoning/upcoming_zoning_hearing_board_applications.php", ZHB),
+        ("local_government/advisory_boards/zoning_hearing_board.php", ZHB)]),
     "north-whitehall": ("North Whitehall Township", "Lehigh", "https://www.northwhitehall.org/", [
         ("boards_commissions/agendas_and_minutes.php", GOV),
         ("boards_commissions/agendas_and_minutes_.php", PC)]),

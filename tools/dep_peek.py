@@ -1,14 +1,20 @@
-"""Probe (read-only): AI reading cost per document, last 30 days."""
-import os, sys
-sys.path.insert(0, os.path.dirname(__file__))
-from db import connect
-c = connect()
-print("T batches30", c.execute("select count(*), round(sum(cost)::numeric,2), sum(jsonb_array_length(coalesce(items,'[]'::jsonb))) from extract_batches where coalesce(finished_at, submitted_at) > now()-interval '30 days'").fetchone() if False else "")
-try:
-    cols = [r[0] for r in c.execute("select column_name from information_schema.columns where table_name='extract_batches'").fetchall()]
-    print("T cols", cols)
-    print("T b30", c.execute("select count(*), round(sum(cost)::numeric,2) from extract_batches where coalesce(finished_at, submitted_at) > now()-interval '30 days'").fetchone())
-except Exception as e: c.rollback(); print("ERR", e)
-print("T read30", c.execute("select count(*) from documents where extracted_at > now()-interval '30 days'").fetchone())
-print("T new30", c.execute("select count(*) from documents where meeting_date > current_date-30").fetchone())
-print("T docs12mo", c.execute("select count(*) from documents where meeting_date > current_date-365").fetchone())
+"""Probe: test Warrington on the Revize collector; list its board pages' links."""
+import sys, os, subprocess, json, re, requests
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
+from civicplus import UA
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+subprocess.run("sudo apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null 2>&1; pip -q install pdf2image pytesseract", shell=True)
+for u in ["https://warringtontownship.org/departments/planning_development_zoning/planning_commission.php",
+          "https://warringtontownship.org/departments/planning_development_zoning/upcoming_zoning_hearing_board_applications.php",
+          "https://warringtontownship.org/local_government/advisory_boards/zoning_hearing_board.php",
+          "https://warringtontownship.org/local_government/board_of_supervisors.php"]:
+    try:
+        r = requests.get(u, timeout=30, headers={"User-Agent": UA}); s = BeautifulSoup(r.text, "html.parser")
+        L = [(" ".join(a.get_text(" ", strip=True).split())[:70], urljoin(u, a["href"])) for a in s.find_all("a", href=True)]
+        P = [l for l in L if re.search(r"\.pdf|/download/", l[1], re.I)]
+        print("PAGE", u, r.status_code, len(P)); [print("  P", l) for l in P[:25]]
+        [print("  S", l) for l in L if re.search(r"agenda|minute|supervisor", l[0], re.I)][:10]
+    except Exception as e: print("ERR", u, e)
+r = subprocess.run("LOOKBACK_DAYS=365 timeout 1500 python -u collectors/revize.py warrington-bucks", shell=True, capture_output=True, text=True)
+print("RUN"); print(r.stdout[-5000:]); print(r.stderr[-1500:])
