@@ -448,5 +448,20 @@
   "source_page": "https://richlandtwppa.portal.civicclerk.com/event/3609/files",
   "text": "PCM October 2026 Minutes",
   "url": "https://richlandtwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=867,plainText=false)"
+ },
+ "minutes_planning-commission_2026-11-16_0d764f4192": {
+  "board": "Planning Commission",
+  "chars": 5441,
+  "collected_at": "2026-12-22T17:37:00+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Richland Township",
+  "ocr": false,
+  "pages": 4,
+  "sha256": "0d764f4192a6b507877002fd83bf71eab0e436ae4accf1dc2e8e715c8d19ac60",
+  "source_page": "https://richlandtwppa.portal.civicclerk.com/event/3610/files",
+  "text": "PCM November 2026 Minutes",
+  "url": "https://richlandtwppa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=876,plainText=false)"
  }
 }
