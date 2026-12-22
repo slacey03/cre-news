@@ -779,6 +779,21 @@
   "title": "Agenda",
   "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2025/04.01.25/04.01.2025 Regular Meeting Agenda.pdf?t=202503271925460"
  },
+ "agendaa6ade6260da7": {
+  "board": "Borough Council",
+  "chars": 829,
+  "collected_at": "2026-12-22T17:43:18+00:00",
+  "county": "Crawford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "City of Meadville",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.cityofmeadville.org/government/agendas___minutes/index.php",
+  "title": "Agenda",
+  "url": "https://www.cityofmeadville.org/Document_Center/Council Packets/2026/12.22.26/12.22.2026 Special Meeting Agenda.pdf?t=202612221033510"
+ },
  "agendaac63bb336b67": {
   "board": "Borough Council",
   "chars": 1164,

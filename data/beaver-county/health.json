@@ -152,5 +152,12 @@
 "found": 1,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-22T17:41:10+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.beavercountypa.gov/departments/planning-commission/planning-commission: HTTPConnectionPool(host='www.beavercountypa.gov', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.beavercountypa.gov', port=80) at 0x7f3ae89bc770>, 'Connec"
 }
 ]

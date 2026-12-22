@@ -320,5 +320,12 @@
 "found": 170,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-22T17:39:59+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://butlertwp.org/about/meeting-minutes/: the site answered with a bot check instead of the page"
 }
 ]
