@@ -320,5 +320,12 @@
 "found": null,
 "new": null,
 "error": "https://www.springfielddelco.org/meeting-agenda-minutes/: the site answered with a bot check instead of the page; https://www.springfielddelco.org/planning-commission-minutes/: the site answered with a bot check instead of the page; https://www.springfielddelco.org/zoning-hearing-board-meetings/: th"
+},
+{
+"run_at": "2026-12-22T17:39:21+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
 }
 ]
