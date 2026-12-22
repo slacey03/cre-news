@@ -460,5 +460,12 @@
 "found": null,
 "new": null,
 "error": "https://shillingtonboro.com/minutes-reports/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-22T17:38:31+00:00",
+"status": "ok",
+"found": 52,
+"new": 0,
+"error": null
 }
 ]

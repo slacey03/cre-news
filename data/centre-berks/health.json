@@ -446,5 +446,12 @@
 "found": null,
 "new": null,
 "error": "https://centretownship.com/meetings/: robots.txt disallows https://centretownship.com/meetings/"
+},
+{
+"run_at": "2026-12-22T17:38:43+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
 }
 ]
