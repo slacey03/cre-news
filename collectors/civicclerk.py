@@ -33,6 +33,10 @@ SITES = {
     "pine-allegheny": ("Pine Township", "Allegheny", "pinepa"),
     "richland-allegheny": ("Richland Township", "Allegheny", "richlandtwppa"),
     "easttown-chester": ("Easttown Township", "Chester", "easttowntwppa"),
+    # Not collected before: their own sites link these portals for agendas (Dec 22, 2026)
+    "abington-montgomery": ("Abington Township", "Montgomery", "abingtonpa"),
+    "norristown-montgomery": ("Norristown Municipality", "Montgomery", "norristownpa"),
+    "upper-providence-montgomery": ("Upper Providence Township", "Montgomery", "upperprovidencetwppa"),
 }
 
 GENERIC_BOARD = re.compile(r"^(general|governing body|advisory body|council (first|second|third|fourth) \w+)$", re.I)
