@@ -313,5 +313,12 @@
 "found": 127,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-22T14:49:03+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tyroneboropa.com/agendas-minutes/: the site answered with a bot check instead of the page"
 }
 ]
