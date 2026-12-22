@@ -341,6 +341,14 @@ SITES += [
         ("https://www.limerickpa.org/437/Conditional-Use-Hearings", "Board of Supervisors", {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\bCU\b"})]),
     ("west-bradford-chester-plans", "West Bradford Township", "Chester", [
         ("https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
+    # Each current project has its own page under Land Development Projects, with its plan sets (Dec 22, 2026)
+    ("upper-providence-montgomery-plans", "Upper Providence Township", "Montgomery", [
+        ("https://www.upperprovmcpa.gov/474/Planning-and-Land-Development-Projects", PC,
+         {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT, "undated_pages": 80,
+          "follow": r"upperprovmcpa\.gov/(?!(?:474|480|493|503|513|516|517|529)/)(4[7-9]\d|[5-9]\d\d)/",
+          "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar)\b)\S"})]),
+    ("abington-montgomery-plans", "Abington Township", "Montgomery", [
+        ("https://www.abingtonpa.gov/landuse", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*guidance).*(application|plan)"})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
         ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
 ]
@@ -645,7 +653,16 @@ def collect(site):
             elif not when or when.isoformat() < cutoff or when > date.today() + timedelta(days=21):
                 continue
             inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap", "follow_text")}
-            out += find_docs(session_for(link).get(link).text, link, board, inner, fallback_date=when, skip_urls=site_files)
+            # one page per current project ("undated" plan pages): its files take the day we first see them
+            fallback = when or (date.today() if opts.get("undated") else None)
+            html = session_for(link).get(link).text
+            docs = find_docs(html, link, board, inner, fallback_date=fallback, skip_urls=site_files)
+            if opts.get("undated"):   # a project's own page: its name (the page title) leads each file's title
+                t = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+                page = htmllib.unescape(" ".join(t.group(1).split("|")[0].split())) if t else ""
+                for d in docs:
+                    d["title"] = f"{page} - {d['title']}" if page and page.lower() not in d["title"].lower() else d["title"]
+            out += docs
         return out
 
     seen_meetings, plan_posts = set(), set()
