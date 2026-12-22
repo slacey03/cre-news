@@ -30,7 +30,7 @@ def main():
     except Exception as e:
         conn.rollback(); print('project fixes skipped:', e)
     # the same JSON the database's web API returns for these columns, newest activity first
-    body = conn.execute(f"select coalesce(json_agg(x order by x.last_seen desc nulls last, x.id), '[]')::text "
+    body = conn.execute(f"select coalesce(json_agg(x order by least(x.last_seen, current_date) desc nulls last, x.id), '[]')::text "
                         f"from (select {SLIM} from pipeline) x").fetchone()[0]
     data = gzip.compress(body.encode(), 6)
     try:   # Market Pulse totals (db/access.sql pulse_mv) follow the same updates
