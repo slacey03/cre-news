@@ -1378,5 +1378,35 @@
   "pages": 20,
   "title": "New Hope Borough Council Minutes",
   "url": "https://www.newhopeborough.org/AgendaCenter/ViewFile/Minutes/_11042026-755"
+ },
+ "minutes_11092026-756": {
+  "board": "New Hope Planning Commission",
+  "chars": 18121,
+  "collected_at": "2026-12-22T14:46:08+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_11092026-756",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "New Hope Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "New Hope Planning Commission Minutes",
+  "url": "https://www.newhopeborough.org/AgendaCenter/ViewFile/Minutes/_11092026-756"
+ },
+ "minutes_11162026-758": {
+  "board": "New Hope Planning Commission",
+  "chars": 18184,
+  "collected_at": "2026-12-22T14:45:57+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_11162026-758",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "New Hope Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "New Hope Planning Commission Minutes",
+  "url": "https://www.newhopeborough.org/AgendaCenter/ViewFile/Minutes/_11162026-758"
  }
 }
