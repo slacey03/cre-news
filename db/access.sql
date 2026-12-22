@@ -383,3 +383,12 @@ drop policy if exists members_read_parties on project_parties;
 create policy members_read_parties on project_parties for select to authenticated using ((select public.has_zoning()));
 revoke all on project_parties from anon;
 grant select on project_parties to authenticated;
+
+-- Project ledger: the owner's private permanent record (tools/ledger.py). No policies: not readable by members or the public.
+create table if not exists project_ledger (
+  id bigserial primary key, project_key text not null, pipeline_id text, municipality text, county text,
+  name text, address text, parcel text, plan_numbers text[], category text, stage text, status text,
+  owner text, applicant text, applicant_engineer text, township_engineer text, attorney text,
+  first_seen date, last_seen date, source_url text, fingerprint text not null, recorded_at timestamptz default now());
+alter table project_ledger enable row level security;
+revoke all on project_ledger from anon, authenticated;

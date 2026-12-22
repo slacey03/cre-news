@@ -1,0 +1,31 @@
+name: Project ledger
+# The owner's private, permanent record of who was behind each development (tools/ledger.py).
+# Records after the nightly "Who's behind it" run; emails a spreadsheet to the owner each quarter or on request.
+on:
+  schedule:
+    - cron: "27 11 * * *"        # nightly, after the Who's behind it batch
+    - cron: "17 13 2 1,4,7,10 *" # quarterly export (Jan, Apr, Jul, Oct)
+  workflow_dispatch:
+    inputs:
+      mode: { description: "record or export", default: "record" }
+concurrency: { group: ledger, cancel-in-progress: false }
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q "psycopg[binary]" openpyxl
+      - name: Record
+        if: ${{ github.event.inputs.mode != 'export' }}
+        run: python -u tools/ledger.py record
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+      - name: Email the spreadsheet to the owner
+        if: ${{ github.event.inputs.mode == 'export' || github.event.schedule == '17 13 2 1,4,7,10 *' }}
+        run: python -u tools/ledger.py export
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
