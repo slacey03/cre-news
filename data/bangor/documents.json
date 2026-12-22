@@ -959,6 +959,21 @@
   "title": "September 28, 2026",
   "url": "https://bangorborough.org/wp-content/uploads/2026/11/Council-Meeting-9-28-26.pdf"
  },
+ "minutes583948e90ac2": {
+  "board": "Borough Council",
+  "chars": 3165,
+  "collected_at": "2026-12-22T17:39:03+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Bangor Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://bangorborough.org/government/council-minutes/",
+  "title": "November 23, 2026",
+  "url": "https://bangorborough.org/wp-content/uploads/2026/12/Council-Meeting-11-23-26.pdf"
+ },
  "minutes597aaf142cd0": {
   "board": "Planning Commission",
   "chars": 522,
@@ -1333,6 +1348,21 @@
   "source_page": "https://bangorborough.org/planning-commission-agendas/",
   "title": "November 10, 2026",
   "url": "https://bangorborough.org/wp-content/uploads/2026/11/Planning-Commission-Agenda-11-10-2026-no-minutes.pdf"
+ },
+ "minutesd24d184b2e46": {
+  "board": "Borough Council",
+  "chars": 2612,
+  "collected_at": "2026-12-22T17:38:57+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Bangor Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://bangorborough.org/government/council-minutes/",
+  "title": "November 9, 2026",
+  "url": "https://bangorborough.org/wp-content/uploads/2026/12/Council-Meeting-11-9-26.pdf"
  },
  "minutesd25125c0a09f": {
   "board": "Borough Council",

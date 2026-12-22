@@ -59,6 +59,21 @@
   "title": "May 18, 2026",
   "url": "https://stockertown.org/minutes/18may26.pdf"
  },
+ "minutes3c5af024d90b": {
+  "board": "Borough Council",
+  "chars": 8068,
+  "collected_at": "2026-12-22T17:38:36+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-09-14",
+  "municipality": "Stockertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://stockertown.org/council-minutes",
+  "title": "September 14, 2026",
+  "url": "https://stockertown.org/minutes/14sept26.pdf"
+ },
  "minutes4325193f1e7e": {
   "board": "Borough Council",
   "chars": 3783,
@@ -74,6 +89,21 @@
   "title": "January 19, 2026",
   "url": "https://stockertown.org/minutes/19jan26.pdf"
  },
+ "minutes591ba8dda59e": {
+  "board": "Borough Council",
+  "chars": 8579,
+  "collected_at": "2026-12-22T17:39:23+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Stockertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://stockertown.org/council-minutes",
+  "title": "November 2, 2026",
+  "url": "https://stockertown.org/minutes/2nov26.pdf"
+ },
  "minutes5ed5efa12342": {
   "board": "Borough Council",
   "chars": 5829,
@@ -88,6 +118,21 @@
   "source_page": "https://stockertown.org/council-minutes",
   "title": "June 15, 2026",
   "url": "https://stockertown.org/minutes/15jun26.pdf"
+ },
+ "minutes65e4827eac88": {
+  "board": "Borough Council",
+  "chars": 10359,
+  "collected_at": "2026-12-22T17:39:12+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-10-05",
+  "municipality": "Stockertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://stockertown.org/council-minutes",
+  "title": "October 5, 2026",
+  "url": "https://stockertown.org/minutes/5oct26.pdf"
  },
  "minutes698b56dec0f8": {
   "board": "Borough Council",
@@ -133,6 +178,36 @@
   "source_page": "https://stockertown.org/council-minutes",
   "title": "January 5, 2026 - Reorganization",
   "url": "https://stockertown.org/minutes/05jan26.pdf"
+ },
+ "minutesa9a60322e078": {
+  "board": "Borough Council",
+  "chars": 9225,
+  "collected_at": "2026-12-22T17:39:17+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-10-19",
+  "municipality": "Stockertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://stockertown.org/council-minutes",
+  "title": "October 19, 2026",
+  "url": "https://stockertown.org/minutes/19oct26.pdf"
+ },
+ "minutesb2accb1d8fce": {
+  "board": "Borough Council",
+  "chars": 16020,
+  "collected_at": "2026-12-22T17:39:28+00:00",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Stockertown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://stockertown.org/council-minutes",
+  "title": "December 7, 2026",
+  "url": "https://stockertown.org/minutes/7dec26.pdf"
  },
  "minutesb4a00b285daa": {
   "board": "Borough Council",
