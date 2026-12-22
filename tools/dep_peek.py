@@ -1,7 +1,18 @@
 """Probe (read-only): scan uncollected southeast/York towns' meeting + plan pages; test CivicClerk tenants."""
 import sys, os, re
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "collectors"))
-from civicplus import PoliteSession
+import requests, urllib.robotparser
+from civicplus import UA
+class PoliteSession:
+    def __init__(self, base):
+        self.base=base; self.rp=urllib.robotparser.RobotFileParser()
+        try:
+            r=requests.get(base+"/robots.txt",timeout=20,headers={"User-Agent":UA})
+            self.rp.parse(r.text.splitlines() if r.ok and "html" not in r.headers.get("content-type","") else [])
+        except Exception: self.rp.parse([])
+    def get(self,u):
+        if not self.rp.can_fetch(UA,u): raise PermissionError("robots disallows "+u)
+        return requests.get(u,timeout=25,headers={"User-Agent":UA})
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 PAGES = """https://www.abingtonpa.gov/landuse
