@@ -430,5 +430,25 @@
   "source_page": "https://www.lowermtbethel.org/minutes.html",
   "text": "November 2, 2026 Regular Meeting",
   "url": "https://www.lowermtbethel.org/minutes/02nov26.pdf"
+ },
+ "minutes_planning-commission_2026-10-20_5bb197f64d": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 9175,
+  "collected_at": "2026-12-22T14:50:57+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Lower Mount Bethel Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 4,
+  "rolling": false,
+  "sha256": "5bb197f64dcdac3dbf180c86f3fb1242f015f4b0d3fce2e234821e5d9e097eb4",
+  "source_page": "https://www.lowermtbethel.org/planning/",
+  "text": "planning/20oct26.pdf",
+  "url": "https://www.lowermtbethel.org/planning/20oct26.pdf"
  }
 }

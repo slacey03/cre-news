@@ -53,6 +53,24 @@
   "text": "Board of Supervisors",
   "url": "https://washington-township.com/agendas/bosagenda.pdf"
  },
+ "agenda_governing-body_2026-12-23_43d330427e": {
+  "board": "Governing Body",
+  "chars": 136,
+  "collected_at": "2026-12-22T14:54:19+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2026-12-23",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 2,
+  "rolling": true,
+  "sha256": "43d330427e04bf985d0bde28580ff35e931aa686b3fc381043354c534c2e4ec4",
+  "source_page": "https://washington-township.com/",
+  "text": "Board of Supervisors",
+  "url": "https://washington-township.com/agendas/bosagenda.pdf"
+ },
  "agenda_planning-commission_2026-10-20_3604c2cf3d": {
   "board": "Planning Commission",
   "chars": 532,

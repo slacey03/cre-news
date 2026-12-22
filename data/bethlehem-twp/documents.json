@@ -394,5 +394,25 @@
   "source_page": "https://www.bethlehemtownship.org/boc-minutes",
   "text": "November 16, 2026",
   "url": "https://www.bethlehemtownship.org/minutes/16nov26.pdf"
+ },
+ "minutes_planning-commission_2026-10-26_a9fc8055d0": {
+  "board": "Planning Commission",
+  "board_from_text": false,
+  "chars": 8190,
+  "collected_at": "2026-12-22T14:49:09+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "hidden_archive": true,
+  "kind": "minutes",
+  "meeting_date": "2026-10-26",
+  "municipality": "Bethlehem Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "a9fc8055d00423df20c92f939c3a68d7fac4dc1b2e2f3851c2f525ff480311a8",
+  "source_page": "https://www.bethlehemtownship.org/planning/",
+  "text": "planning/26oct26.pdf",
+  "url": "https://www.bethlehemtownship.org/planning/26oct26.pdf"
  }
 }
