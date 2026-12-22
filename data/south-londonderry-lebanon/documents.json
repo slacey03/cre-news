@@ -344,6 +344,21 @@
   "title": "Agenda",
   "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/11-12-25_bos_agenda.pdf"
  },
+ "agenda4b29058135c0": {
+  "board": "Township Meetings",
+  "chars": 1667,
+  "collected_at": "2026-12-22T17:45:55+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "South Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.southlondonderry.org/agendas--minutes.html",
+  "title": "Agenda",
+  "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/01-04-27_reorg.pdf"
+ },
  "agenda4fa1daf2c0a5": {
   "board": "Township Meetings",
   "chars": 869,
@@ -568,6 +583,21 @@
   "source_page": "https://www.southlondonderry.org/agendas--minutes4.html",
   "title": "Agenda",
   "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/pc_agenda_07-21-2026.pdf"
+ },
+ "agenda8783112d05a2": {
+  "board": "Township Meetings",
+  "chars": 2010,
+  "collected_at": "2026-12-22T17:46:00+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "South Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.southlondonderry.org/agendas--minutes.html",
+  "title": "Agenda",
+  "url": "https://www.southlondonderry.org/uploads/6/1/2/6/61268441/01-04-27_bos_agenda.pdf"
  },
  "agenda8b0110e55e2e": {
   "board": "Township Meetings",
