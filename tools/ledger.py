@@ -104,6 +104,7 @@ def record(conn):
         cur.executemany("""update project_ledger set last_seen = greatest(coalesce(last_seen, %s), %s),
               first_seen = least(coalesce(first_seen, %s), %s), source_url = coalesce(%s, source_url), pipeline_id = %s
               where id = %s""", [(a, a, b, b, c, p, i) for a, b, c, p, i in touched])
+    conn.commit()   # the select above opened a transaction, so the block above was only a savepoint: make it stick
     total = conn.execute("select count(*), count(distinct project_key) from project_ledger").fetchone()
     print(f"ledger: {len(new)} new or changed rows, {len(touched)} unchanged projects kept current; "
           f"{total[0]} rows covering {total[1]} projects")
@@ -117,6 +118,8 @@ def export(conn):
     key = os.environ.get("RESEND_API_KEY", "").strip()
     if not to or not key:
         sys.exit("ledger export: owner address or RESEND_API_KEY not found; nothing sent")
+    if not conn.execute("select 1 from project_ledger limit 1").fetchone():
+        sys.exit("ledger export: the ledger is empty; nothing sent")
     head = ["Municipality", "County", "Project", "Address", "Parcel", "Plan / case #", "Category", "Stage", "Status",
             "Owner", "Applicant", "Applicant's engineer", "Township engineer", "Attorney", "First seen", "Last seen",
             "Source", "Recorded"]
