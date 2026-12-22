@@ -479,6 +479,21 @@
   "text": "Notices of Decision",
   "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3020,plainText=false)"
  },
+ "minutes_zoning-hearing_2026-12-02_3de7d3ecab": {
+  "board": "Zoning Hearing",
+  "chars": 4869,
+  "collected_at": "2026-12-22T14:46:23+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Pine Township",
+  "ocr": false,
+  "pages": 3,
+  "sha256": "3de7d3ecab13381e63c6168e7d0b34cd2509b4a843cca55168461a99ce65feff",
+  "source_page": "https://pinepa.portal.civicclerk.com/event/973/files",
+  "text": "Notice of Decision - Harrington",
+  "url": "https://pinepa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3175,plainText=false)"
+ },
  "packet_board-of-supervisors_2026-06-15_f63cbb3211": {
   "board": "Board of Supervisors",
   "chars": 183286,

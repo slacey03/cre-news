@@ -809,6 +809,21 @@
   "text": "Borough Council October 19, 2026 Minutes",
   "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9444,plainText=false)"
  },
+ "minutes_borough-council_2026-11-16_fb0a9bc878": {
+  "board": "Borough Council",
+  "chars": 7525,
+  "collected_at": "2026-12-22T14:46:00+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Fox Chapel Borough",
+  "ocr": false,
+  "pages": 4,
+  "sha256": "fb0a9bc878aca4408ea4e8f5d349f3640824dc57a9940ca84e832c367aa0f577",
+  "source_page": "https://foxchapelpa.portal.civicclerk.com/event/1159/files",
+  "text": "Borough Council Minutes",
+  "url": "https://foxchapelpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9465,plainText=false)"
+ },
  "minutes_general_2026-06-02_3bc3d4076c": {
   "board": "General",
   "chars": 5452,
