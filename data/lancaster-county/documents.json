@@ -328,5 +328,20 @@
   "pages": 5,
   "title": "Planning Commission Minutes",
   "url": "https://lancastercountyplanning.org/AgendaCenter/ViewFile/Minutes/_10132026-593"
+ },
+ "minutes_11092026-595": {
+  "board": "Planning Commission",
+  "chars": 12477,
+  "collected_at": "2026-12-22T14:46:01+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_11092026-595",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Lancaster County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "title": "Planning Commission Minutes",
+  "url": "https://lancastercountyplanning.org/AgendaCenter/ViewFile/Minutes/_11092026-595"
  }
 }
