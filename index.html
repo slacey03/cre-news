@@ -521,7 +521,7 @@ sb.from('pipeline_teaser').select('*').then(({ data }) => {
   const el = document.getElementById('teaser');
   if (!data || !data.length) { el.innerHTML = '<div class="tz"><div class="tz-name">See the dashboard for the latest projects.</div></div>'; return; }
   el.innerHTML = data.slice(0, 6).map(r => `
-    <a class="tz" href="/dashboard">
+    <a class="tz" href="/dashboard?p=${encodeURIComponent(r.id)}">
       <div class="tz-meta"><span class="town">${esc(r.municipality)}</span><span>${esc(fmt(r.last_seen))}</span></div>
       <div class="tz-name">${esc(r.name)}</div>
       <span class="tag cat">${esc(r.category)}</span>${r.stage && r.stage !== 'other' ? `<span class="tag stage">${esc(r.stage)}</span>` : ''}
