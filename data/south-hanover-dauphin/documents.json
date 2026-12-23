@@ -1694,6 +1694,21 @@
   "title": "Minutes",
   "url": "https://www.southhanover.org/05-13-25 BOS Meeting Minutes.pdf?t=202506090837360"
  },
+ "minutes430235f81518": {
+  "board": "Board of Supervisors",
+  "chars": 7710,
+  "collected_at": "2026-12-23T17:31:52+00:00",
+  "county": "Dauphin",
+  "kind": "minutes",
+  "meeting_date": "2026-12-08",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+  "title": "Minutes",
+  "url": "https://www.southhanover.org/12-08-26 BOS Minutes - APPROVED.pdf?t=202612230911590"
+ },
  "minutes45b9a0cd0307": {
   "board": "Board of Supervisors",
   "chars": 19833,

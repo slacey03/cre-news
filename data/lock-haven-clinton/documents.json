@@ -419,6 +419,21 @@
   "title": "Regular meeting of Council Aug 3, 2026",
   "url": "https://www.lockhavenpa.gov/public/download/files/363657"
  },
+ "agendadcdbe3b2c8b3": {
+  "board": "Borough Council",
+  "chars": 19542,
+  "collected_at": "2026-12-23T17:26:06+00:00",
+  "county": "Clinton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-23",
+  "municipality": "City of Lock Haven",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 18,
+  "source_page": "https://www.lockhavenpa.gov/government/city-council/agenda-minutes",
+  "title": "Special meeting of Council Dec 23, 2026",
+  "url": "https://www.lockhavenpa.gov/public/download/files/370540"
+ },
  "agendaeccd121c9e5a": {
   "board": "Borough Council",
   "chars": 1267,
