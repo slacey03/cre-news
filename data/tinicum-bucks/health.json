@@ -327,5 +327,12 @@
 "found": 105,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-23T12:57:57+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2025-board-of-supervisors-meetings/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2026-park-rec-ag"
 }
 ]

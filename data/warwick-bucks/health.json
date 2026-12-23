@@ -327,5 +327,12 @@
 "found": 79,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-23T12:57:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
 }
 ]
