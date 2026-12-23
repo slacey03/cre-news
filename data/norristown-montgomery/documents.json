@@ -1289,6 +1289,21 @@
   "text": "Zoning Hearing Board",
   "url": "https://norristownpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1290,plainText=false)"
  },
+ "agenda_zoning-hearing_2026-12-22_fda33797f3": {
+  "board": "Zoning Hearing",
+  "chars": 7694,
+  "collected_at": "2026-12-23T12:51:50+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Norristown Municipality",
+  "ocr": false,
+  "pages": 4,
+  "sha256": "fda33797f39c6f59401f119517cc96f65a97a72fbb164bda79cd18da97449f04",
+  "source_page": "https://norristownpa.portal.civicclerk.com/event/519/files",
+  "text": "Zoning Hearing Board",
+  "url": "https://norristownpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1329,plainText=false)"
+ },
  "minutes_municipal-council_2025-01-02_f686fd1efb": {
   "board": "Municipal Council",
   "chars": 2219,

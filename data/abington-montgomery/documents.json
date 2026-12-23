@@ -959,6 +959,21 @@
   "text": "Agenda V2",
   "url": "https://abingtonpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9010,plainText=false)"
  },
+ "agenda_planning-commission_2026-12-22_5fdfc3958b": {
+  "board": "Planning Commission",
+  "chars": 1427,
+  "collected_at": "2026-12-23T12:52:02+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-22",
+  "municipality": "Abington Township",
+  "ocr": false,
+  "pages": 3,
+  "sha256": "5fdfc3958b6cc0b6e194965935adbfa73e5cade30b6cb9cd2c92245fbeeb3e8f",
+  "source_page": "https://abingtonpa.portal.civicclerk.com/event/2785/files",
+  "text": "Agenda V2",
+  "url": "https://abingtonpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9099,plainText=false)"
+ },
  "agenda_zoning-hearing_2025-01-21_4b3b17db3c": {
   "board": "Zoning Hearing",
   "chars": 7206,
@@ -3058,6 +3073,21 @@
   "source_page": "https://abingtonpa.portal.civicclerk.com/event/85/files",
   "text": "Agenda Packet V2",
   "url": "https://abingtonpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9011,plainText=false)"
+ },
+ "packet_planning-commission_2026-12-22_c140be4abd": {
+  "board": "Planning Commission",
+  "chars": 29267,
+  "collected_at": "2026-12-23T12:52:11+00:00",
+  "county": "Montgomery",
+  "kind": "packet",
+  "meeting_date": "2026-12-22",
+  "municipality": "Abington Township",
+  "ocr": false,
+  "pages": 17,
+  "sha256": "c140be4abd03c9eb06cd91dd2ec96e18e872acd2459b8eef74237c029f8410fc",
+  "source_page": "https://abingtonpa.portal.civicclerk.com/event/2785/files",
+  "text": "Agenda Packet V2",
+  "url": "https://abingtonpa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=9100,plainText=false)"
  },
  "packet_zoning-hearing_2025-01-21_99ff2659b2": {
   "board": "Zoning Hearing",
