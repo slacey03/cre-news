@@ -334,5 +334,12 @@
 "found": null,
 "new": null,
 "error": "https://mahoningtownshiponline.com/meetings: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T13:41:53+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://mahoningtownshiponline.com/meetings: the site answered with a bot check instead of the page"
 }
 ]

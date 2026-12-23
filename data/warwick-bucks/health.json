@@ -334,5 +334,12 @@
 "found": null,
 "new": null,
 "error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T13:43:11+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
 }
 ]

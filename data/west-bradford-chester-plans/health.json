@@ -33,5 +33,12 @@
 "found": null,
 "new": null,
 "error": "https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und: HTTPSConnectionPool(host='www.westbradford.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westbradford.org', port=443) at 0x7fc24dca55b0>, 'Connection to "
+},
+{
+"run_at": "2026-12-23T13:38:57+00:00",
+"status": "ok",
+"found": 4,
+"new": 0,
+"error": null
 }
 ]

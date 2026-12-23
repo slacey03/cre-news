@@ -194,5 +194,12 @@
 "found": null,
 "new": null,
 "error": "https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes: the site answered with a bot check instead of the page; https://www.middletownbucks.org/Departments/Building-Zoning/Planning-Commission.aspx: the site answered with a bot check instead of the page; https://www.middletow"
+},
+{
+"run_at": "2026-12-23T13:39:10+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.middletownbucks.org/Government/Board-of-Supervisors/Agendas-Minutes: the site answered with a bot check instead of the page; https://www.middletownbucks.org/Departments/Building-Zoning/Planning-Commission.aspx: the site answered with a bot check instead of the page; https://www.middletow"
 }
 ]
