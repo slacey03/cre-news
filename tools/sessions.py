@@ -57,7 +57,7 @@ def enforce(conn):
             per = {}
             for _, u in extra:
                 per[u] = per.get(u, 0) + 1
-            conn.executemany("insert into session_limit (user_id, removed) values (%s, %s)", list(per.items()))
+            conn.cursor().executemany("insert into session_limit (user_id, removed) values (%s, %s)", list(per.items()))
         conn.execute("delete from session_seen where day < current_date - 30")
         conn.execute("delete from session_limit where at < now() - interval '90 days'")
     conn.commit()
