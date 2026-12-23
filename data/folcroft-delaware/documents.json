@@ -809,6 +809,21 @@
   "title": "March 10, 2026",
   "url": "https://www.folcroftborough.com/s/WORKSHOP-MEETING-minutes-3-10-26.pdf"
  },
+ "minutesb4efd9295269": {
+  "board": "Borough Council",
+  "chars": 6235,
+  "collected_at": "2026-12-23T17:30:41+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Folcroft Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.folcroftborough.com/meeting-minutes-recordings",
+  "title": "November 24, 2026",
+  "url": "https://www.folcroftborough.com/s/COUNCIL-MEETING-MINUTES-November-24-2026.pdf"
+ },
  "minutesb6bf24d59930": {
   "board": "Borough Council",
   "chars": 4677,
@@ -973,6 +988,21 @@
   "source_page": "https://www.folcroftborough.com/meeting-minutes-recordings",
   "title": "March 24, 2026",
   "url": "https://www.folcroftborough.com/s/COUNCIL-MEETING-MINUTES-3-24-26.pdf"
+ },
+ "minutesf79dd530092a": {
+  "board": "Borough Council",
+  "chars": 3742,
+  "collected_at": "2026-12-23T17:30:40+00:00",
+  "county": "Delaware",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Folcroft Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.folcroftborough.com/meeting-minutes-recordings",
+  "title": "November 10, 2026",
+  "url": "https://www.folcroftborough.com/s/WORKSHOP-MEETING-MINUTES-11-10-26.pdf"
  },
  "minutesfcc90a177a85": {
   "board": "Borough Council",

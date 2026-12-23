@@ -341,5 +341,12 @@
 "found": 590,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-23T17:30:06+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.westhempfield.org/subpage.php?link=agendas_bos: the site answered with a bot check instead of the page; http://www.westhempfield.org/subpage.php?link=minutes_bos: the site answered with a bot check instead of the page; https://www.westhempfield.org/subpage.php?link=agendas_pc: the site an"
 }
 ]
