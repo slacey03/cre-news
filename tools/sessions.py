@@ -51,7 +51,7 @@ def enforce(conn):
             select s.id, s.user_id from (
               select s.id, s.user_id, row_number() over (partition by s.user_id order by {LAST_USED} desc) rn
               from auth.sessions s where s.user_id not in ({OWNERS})) s
-            where s.rn > %s""", (LIMIT,)).fetchall()
+            where s.rn > {int(LIMIT)}""").fetchall()
         if extra:
             conn.execute("delete from auth.sessions where id = any(%s)", ([i for i, _ in extra],))
             per = {}
