@@ -397,5 +397,12 @@
 "found": 120,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-23T13:42:46+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla: HTTPSConnectionPool(host='www.cumberlandcountypa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cumberlandcountypa.gov', port=443) at 0x7f81c54ad3a"
 }
 ]
