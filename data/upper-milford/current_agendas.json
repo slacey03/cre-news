@@ -5,7 +5,7 @@
   "text": "Board of Supervisors",
   "url": "https://drive.google.com/file/d/1wtUSHYgpu2u96hGPR40Y5XhyM0X2fPhD/view?usp=drive_link",
   "status": "posted; download not allowed (Google Drive rules)",
-  "checked_at": "2026-12-23T13:38:54+00:00"
+  "checked_at": "2026-12-23T17:26:29+00:00"
  },
  {
   "board": "Planning Commission",
@@ -13,7 +13,7 @@
   "text": "Planning Commission",
   "url": "https://drive.google.com/file/d/18OLKRXC3nCNW_dqfrBNBJ4Kkwsfi3YVf/view?usp=drive_link",
   "status": "posted; download not allowed (Google Drive rules)",
-  "checked_at": "2026-12-23T13:38:54+00:00"
+  "checked_at": "2026-12-23T17:26:29+00:00"
  },
  {
   "board": "Zoning Hearing Board",
@@ -21,42 +21,6 @@
   "text": "Zoning Hearing Board",
   "url": "https://drive.google.com/file/d/11Aq-w23-6Y13sjec4m2nW8SPhERPiRNb/view?usp=drive_link",
   "status": "posted; download not allowed (Google Drive rules)",
-  "checked_at": "2026-12-23T13:38:54+00:00"
- },
- {
-  "board": "Governing Body",
-  "kind": "minutes",
-  "text": "October 15, 2026",
-  "url": "https://www.uppermilford.net/minutes/20261015.pdf",
-  "status": "collected",
-  "checked_at": "2026-12-23T13:38:54+00:00",
-  "sha256": "e518af68a36c11bc858561eb6656f32c8bc3f24340793acf0d16300b77a08456"
- },
- {
-  "board": "Governing Body",
-  "kind": "minutes",
-  "text": "November 5, 2026",
-  "url": "https://www.uppermilford.net/minutes/2026 11 05 Minutes.pdf",
-  "status": "collected",
-  "checked_at": "2026-12-23T13:38:54+00:00",
-  "sha256": "105f63be9a62e3cb96545de46b3c420cd895f9cf1ff7219a530e41173f022422"
- },
- {
-  "board": "Governing Body",
-  "kind": "minutes",
-  "text": "November 19, 2026",
-  "url": "https://www.uppermilford.net/minutes/2026 11 19 Minutes.pdf",
-  "status": "collected",
-  "checked_at": "2026-12-23T13:38:54+00:00",
-  "sha256": "bfdd179e567071485e9da3822a32374f00906c70b1c9e236fbf06b8edf0a67d3"
- },
- {
-  "board": "Governing Body",
-  "kind": "minutes",
-  "text": "December 3, 2026",
-  "url": "https://www.uppermilford.net/minutes/2026 12 03 Minutes.pdf",
-  "status": "collected",
-  "checked_at": "2026-12-23T13:38:54+00:00",
-  "sha256": "d70c3cfca3a9ebacb7ea201140e175a3e44f5fde2f765d8957af35a150c7ab17"
+  "checked_at": "2026-12-23T17:26:29+00:00"
  }
 ]
