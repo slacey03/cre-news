@@ -2099,6 +2099,21 @@
   "title": "February 9, 2026",
   "url": "https://www.springtwpberks.org/wp-content/uploads/2026/02/2-9-26-Reg.-Mtg-minutes.pdf"
  },
+ "minutes5befe66dbc7e": {
+  "board": "Board of Supervisors",
+  "chars": 10639,
+  "collected_at": "2026-12-23T17:26:28+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-12-14",
+  "municipality": "Spring Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://www.springtwpberks.org/board-of-supervisors",
+  "title": "December 14, 2026",
+  "url": "https://www.springtwpberks.org/wp-content/uploads/2026/12/12-14-26-Regular-Mtg-minutes.pdf"
+ },
  "minutes5d767916e6fe": {
   "board": "Board of Supervisors",
   "chars": 9902,
