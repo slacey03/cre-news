@@ -2609,6 +2609,21 @@
   "title": "Download PDF (234KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/12-federal-street-107-of-2026.pdf"
  },
+ "agendafa91a6c6fc6d": {
+  "board": "Zoning Board of Adjustment",
+  "chars": 4656,
+  "collected_at": "2026-12-23T17:47:14+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2027-01-07",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-January-7-2027/January-7-2027-ZBA-Agenda",
+  "title": "Download pdf (136KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2027-1-7-zba-agenda_1.pdf"
+ },
  "agendafaa7c0ddddda": {
   "board": "Zoning Board of Adjustment",
   "chars": 3783,

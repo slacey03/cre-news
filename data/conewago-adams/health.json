@@ -341,5 +341,12 @@
 "found": 823,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-23T17:31:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://conewagotwp.us/public-safety-committee-meeting-agendas-and-reports/: the site answered with a bot check instead of the page; https://conewagotwp.us/board-of-supervisors-meeting-agendas-and-minutes/: the site answered with a bot check instead of the page; https://conewagotwp.us/finance-operat"
 }
 ]
