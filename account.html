@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage account — ZoningTrack</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Source+Sans+3:wght@400;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #ffffff; --bg-alt: #F3F5F8; --ink: #111417; --ink-soft: #2B2F35; --ink-faded: #646B74; --rule: #E1E5EB;
+          --primary: #237449; --primary-dark: #1a5a37; --accent: #4a8c61; --accent-soft: #9fc9ad; --third: #1F3A5F; --third-soft: #E8EEF6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'DM Sans', -apple-system, sans-serif; color: var(--ink); background: var(--bg); }
+  a { color: var(--primary); }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+  .brand-bar { border-bottom: 1px solid var(--rule); padding: 18px 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .brand-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand-logo svg { width: 38px; height: 38px; flex-shrink: 0; }
+  .brand-logo .wordmark { font-weight: 700; font-size: 22px; letter-spacing: -0.01em; color: var(--primary); }
+  .brand-nav { display: flex; gap: 26px; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; align-items: center; }
+  .brand-nav a { color: var(--ink-faded); text-decoration: none; padding-bottom: 3px; }
+  .brand-nav a:hover { color: var(--ink); }
+  .brand-nav a.active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+  .brand-nav button { font: inherit; letter-spacing: inherit; text-transform: inherit; border: 1px solid var(--rule); background: #fff; color: var(--ink-soft); padding: 7px 12px 6px; border-radius: 3px; cursor: pointer; }
+  .head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 36px 0 20px; }
+  .kicker { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-faded); }
+  h1 { margin: 8px 0 0; font-family: 'Playfair Display', serif; font-size: clamp(34px, 4vw, 46px); line-height: 1.1; letter-spacing: -0.02em; }
+  h1 span { color: var(--primary); }
+  .lede { margin: 10px 0 0; color: var(--ink-soft); font-size: 16px; max-width: 580px; line-height: 1.5; }
+  .since { background: var(--third-soft); color: var(--third); border-radius: 10px; padding: 14px 18px; font-size: 15px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
+  .tabs button { font: inherit; font-size: 15px; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--ink-faded); padding: 12px 16px; cursor: pointer; min-height: 44px; }
+  .tabs button.on { color: var(--primary); font-weight: 700; border-bottom-color: var(--primary); }
+  .layout { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; padding-bottom: 56px; }
+  .main { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+  aside { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+  .card { border: 1px solid var(--rule); border-radius: 12px; padding: 18px 20px; display: flex; gap: 14px; background: #fff; }
+  .card.fresh { border-color: #E0C27A; box-shadow: 0 0 0 1px #F3E2B5; }
+  .star { flex-shrink: 0; width: 40px; height: 40px; margin: -8px 0 0 -8px; padding: 8px; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+  .star:hover { background: rgba(224,162,27,.12); }
+  .star svg { width: 24px; height: 24px; display: block; }
+  .body { flex: 1; min-width: 0; }
+  .row1 { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
+  .title { font-weight: 700; font-size: 17px; color: var(--ink); text-decoration: none; }
+  .title:hover { color: var(--primary); text-decoration: underline; }
+  .where { font-size: 13px; color: var(--ink-faded); }
+  .update { margin-top: 10px; padding: 10px 12px; border-radius: 8px; font-size: 14px; line-height: 1.45; background: var(--bg-alt); color: var(--ink-soft); }
+  .update.new { background: #FFF6E5; color: #6B4304; }
+  .update.decision { background: #EEF6F1; color: var(--primary-dark); }
+  .next { margin-top: 8px; font-size: 14px; color: var(--third); }
+  .quiet { margin-top: 8px; font-size: 14px; color: var(--ink-faded); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; font-size: 12px; align-items: center; }
+  .tags span { border: 1px solid var(--rule); border-radius: 999px; padding: 3px 10px; color: var(--ink-soft); }
+  .tags span.plans { border-color: var(--accent-soft); background: #EEF6F1; color: var(--primary-dark); }
+  .tags button { margin-left: auto; font: inherit; font-size: 13px; font-weight: 700; color: var(--primary); background: none; border: 0; cursor: pointer; padding: 6px 0; min-height: 32px; }
+  .note { margin-top: 12px; }
+  .note label { display: block; font-size: 12px; font-weight: 700; color: var(--ink-faded); margin-bottom: 6px; }
+  .note textarea { width: 100%; min-height: 64px; resize: vertical; font: 14px/1.5 'DM Sans', sans-serif; color: var(--ink); border: 1px solid var(--rule); border-radius: 8px; padding: 10px 12px; }
+  .note .saved { font-size: 12px; color: var(--accent); min-height: 16px; margin-top: 2px; }
+  .panel { border: 1px solid var(--rule); border-radius: 12px; padding: 20px; background: var(--bg-alt); }
+  .panel h2 { margin: 0 0 4px; font-size: 17px; }
+  .panel .sub { margin: 0 0 14px; font-size: 13px; color: var(--ink-faded); }
+  .panel .lab { font-size: 13px; font-weight: 700; margin: 0 0 8px; }
+  .seg { display: flex; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+  .seg button { font: inherit; font-size: 13px; padding: 10px 14px; min-height: 44px; border-radius: 8px; border: 1px solid var(--rule); background: #fff; color: var(--ink-soft); cursor: pointer; }
+  .seg button.on { border-color: var(--primary); background: var(--primary); color: #fff; }
+  .checks { display: flex; flex-direction: column; gap: 10px; font-size: 14px; }
+  .checks label { display: flex; gap: 10px; align-items: center; min-height: 28px; cursor: pointer; }
+  .checks input { width: 18px; height: 18px; accent-color: var(--primary); }
+  .muted-note { font-size: 13px; color: #8A4B08; background: #FFF6E5; border-radius: 8px; padding: 10px 12px; margin-bottom: 14px; }
+  .promo { display: block; border: 1px solid var(--rule); border-radius: 12px; padding: 20px; text-decoration: none; color: var(--ink); }
+  .promo b { display: block; font-size: 17px; }
+  .promo span { display: block; font-size: 14px; color: var(--ink-soft); margin-top: 6px; line-height: 1.45; }
+  .promo i { display: block; font-style: normal; font-size: 14px; color: var(--primary); font-weight: 700; margin-top: 10px; }
+  .empty, .gate { border: 1px dashed var(--rule); border-radius: 12px; padding: 28px; text-align: center; color: var(--ink-soft); line-height: 1.55; }
+  .gate { margin: 40px 0 80px; }
+  .btn { display: inline-block; font: 700 14px 'DM Sans', sans-serif; padding: 12px 18px; border-radius: 8px; border: 1px solid var(--primary); background: var(--primary); color: #fff; text-decoration: none; cursor: pointer; }
+  .btn.ghost { background: #fff; color: var(--primary); }
+  .area-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .area-actions a, .area-actions button { font: 700 13px 'DM Sans', sans-serif; padding: 9px 14px; min-height: 40px; border-radius: 8px; border: 1px solid var(--rule); background: #fff; color: var(--ink-soft); text-decoration: none; cursor: pointer; }
+  .area-actions a.go { border-color: var(--primary); color: var(--primary); }
+  .switch { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-soft); cursor: pointer; }
+  .switch input { width: 18px; height: 18px; accent-color: var(--primary); }
+  .tip { font-size: 14px; color: var(--ink-faded); margin: 4px 0 0; }
+  @media (max-width: 600px) {
+    .container { padding: 0 16px; }
+    .brand-nav { width: 100%; overflow-x: auto; gap: 14px; font-size: 10px; letter-spacing: .06em; padding-bottom: 8px; }
+    .brand-nav a, .brand-nav button { flex: 0 0 auto; white-space: nowrap; }
+    .card { padding: 16px; }
+  }
+  .brand-logo .brand-img { height: 46px; width: auto; display: block; }
+  @media (max-width: 600px) { .brand-logo .brand-img { height: 38px; } }
+</style>
+<style>
+  .acct { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; padding-bottom: 64px; }
+  .box { border: 1px solid var(--rule); border-radius: 12px; padding: 22px 24px; background: #fff; }
+  .box h2 { margin: 0 0 4px; font-size: 18px; }
+  .box .sub { margin: 0 0 16px; font-size: 14px; color: var(--ink-faded); line-height: 1.45; }
+  .kv { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); font-size: 15px; }
+  .kv:first-of-type { border-top: 0; }
+  .kv span { color: var(--ink-faded); }
+  .kv b { text-align: right; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #EEF6F1; color: var(--primary-dark); }
+  .pill.warn { background: #FFF6E5; color: #6B4304; }
+  .soon { margin-top: 14px; font-size: 14px; line-height: 1.5; color: var(--ink-soft); background: var(--bg-alt); border-radius: 8px; padding: 12px 14px; }
+  .field { margin-bottom: 12px; }
+  .field label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; color: var(--ink-soft); }
+  .field input { width: 100%; font: 15px 'DM Sans', sans-serif; padding: 11px 12px; border: 1px solid var(--rule); border-radius: 8px; }
+  .msg { font-size: 14px; min-height: 20px; margin-top: 8px; }
+  .msg.ok { color: var(--primary); } .msg.bad { color: #A33A2B; }
+  .btn[disabled] { opacity: .45; cursor: not-allowed; }
+  .row-btns { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+</style>
+<script src="/menu.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <div class="brand-bar">
+    <a href="/" class="brand-logo"><img src="/logo.svg" alt="ZoningTrack" class="brand-img"></a>
+    <nav class="brand-nav">
+      <a href="/dashboard">Dashboard</a>
+      <button id="signout" style="display:none">Log out</button>
+    </nav>
+  </div>
+  <div id="app"><div class="gate">Loading your account…</div></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// Public project URL and publishable key (safe in a web page): the database only returns the signed-in member's own account.
+const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+// Stripe's customer portal link goes here once billing is live (Stripe > Settings > Billing > Customer portal).
+const BILLING_URL = '';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmt = d => { if (!d) return ''; const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); };
+const PLAN = { bundle: 'ZoningTrack + NewsTracker', zoning: 'ZoningTrack', news: 'NewsTracker' };
+
+async function start() {
+  const { data: { session } } = await sb.auth.getSession();
+  const app = document.getElementById('app');
+  if (!session) {
+    app.innerHTML = `<div class="gate"><h1>Manage <span>account</span></h1><p class="lede" style="margin:12px auto 20px">Log in to see your plan, email settings and password.</p>
+      <a class="btn" href="/login?next=/account">Log in</a> <a class="btn ghost" href="/signup">Start free trial</a></div>`;
+    return;
+  }
+  const so = document.getElementById('signout'); so.style.display = ''; so.onclick = async () => { await sb.auth.signOut(); location.href = '/'; };
+  const [{ data: acct }, { data: prefs }] = await Promise.all([sb.rpc('my_account'), sb.from('email_prefs').select('digest,alerts').maybeSingle()]);
+  const a = acct || {};
+  let status;
+  if (!a.plan) status = '<span class="pill warn">No active plan</span>';
+  else if (!a.active) status = `<span class="pill warn">Ended ${esc(fmt(a.ends))}</span>`;
+  else if (a.kind === 'trial') status = `<span class="pill">Free trial · ends ${esc(fmt(a.ends))}</span>`;
+  else if (a.kind === 'paid') status = `<span class="pill">Active · renews ${esc(fmt(a.ends))}</span>`;
+  else status = `<span class="pill">Active${a.ends ? ' through ' + esc(fmt(a.ends)) : ''}</span>`;
+  const billing = BILLING_URL
+    ? `<div class="row-btns"><a class="btn" href="${esc(BILLING_URL)}" target="_blank" rel="noopener">Manage billing</a></div>
+       <p class="soon">Change plans (for example, drop NewsTracker), update your card, see invoices or cancel. Billing is handled securely by Stripe. If you cancel, access continues to the end of the month you paid for.</p>`
+    : `<div class="row-btns"><button class="btn" disabled>Manage billing</button></div>
+       <p class="soon">Online billing opens soon. You'll be able to change plans, update your card, see invoices or cancel here. Until then, email <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a> with any change.</p>`;
+  const p = prefs || { digest: true, alerts: true };
+  app.innerHTML = `
+    <div class="head"><div><div class="kicker">Your account</div><h1>Manage <span>account</span></h1>
+      <p class="lede">Your plan, email settings and sign-in, in one place.</p></div></div>
+    <div class="acct">
+      <section class="box"><h2>Your plan</h2><p class="sub">What you have and when it renews.</p>
+        <div class="kv"><span>Plan</span><b>${esc(PLAN[a.plan] || 'None')}</b></div>
+        <div class="kv"><span>Status</span><b>${status}</b></div>
+        ${billing}
+        ${(!a.plan || !a.active) ? '<div class="row-btns"><a class="btn ghost" href="/signup">See plans</a></div>' : ''}
+      </section>
+      <section class="box"><h2>Emails</h2><p class="sub">Sent to ${esc(session.user.email)}.</p>
+        <div class="checks">
+          <label><input type="checkbox" id="pd" ${p.digest !== false ? 'checked' : ''}> Weekly digest (Monday mornings)</label>
+          <label><input type="checkbox" id="pa" ${p.alerts !== false ? 'checked' : ''}> Alerts for saved searches and watched projects</label>
+        </div>
+        <div class="msg" id="pmsg"></div>
+        <p class="tip">Choose which alerts you get in <a href="/watchlist">My Watchlist</a>.</p>
+      </section>
+      <section class="box"><h2>Sign-in</h2><p class="sub">You sign in with ${esc(session.user.email)}.</p>
+        <form id="pw" autocomplete="on">
+          <div class="field"><label for="p1">New password</label><input id="p1" type="password" minlength="8" autocomplete="new-password" required></div>
+          <div class="field"><label for="p2">Confirm new password</label><input id="p2" type="password" minlength="8" autocomplete="new-password" required></div>
+          <button class="btn" type="submit">Change password</button>
+          <div class="msg" id="pwmsg"></div>
+        </form>
+        <div class="row-btns"><button class="btn ghost" id="out2" type="button">Log out</button></div>
+      </section>
+    </div>`;
+  const save = async () => {
+    const m = document.getElementById('pmsg');
+    const { error } = await sb.from('email_prefs').upsert({ user_id: session.user.id, digest: document.getElementById('pd').checked,
+      alerts: document.getElementById('pa').checked, updated_at: new Date().toISOString() }, { onConflict: 'user_id' });
+    m.className = 'msg ' + (error ? 'bad' : 'ok'); m.textContent = error ? 'Could not save. Please try again.' : 'Saved.';
+  };
+  document.getElementById('pd').onchange = save; document.getElementById('pa').onchange = save;
+  document.getElementById('out2').onclick = so.onclick;
+  document.getElementById('pw').onsubmit = async e => {
+    e.preventDefault();
+    const m = document.getElementById('pwmsg'), a1 = document.getElementById('p1').value, a2 = document.getElementById('p2').value;
+    if (a1.length < 8) { m.className = 'msg bad'; m.textContent = 'Use at least 8 characters.'; return; }
+    if (a1 !== a2) { m.className = 'msg bad'; m.textContent = "The two passwords don't match."; return; }
+    const { error } = await sb.auth.updateUser({ password: a1 });
+    m.className = 'msg ' + (error ? 'bad' : 'ok');
+    m.textContent = error ? (error.message || 'Could not change the password.') : 'Password changed.';
+    if (!error) e.target.reset();
+  };
+}
+start();
+</script>
+</body>
+</html>

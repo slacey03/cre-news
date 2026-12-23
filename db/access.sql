@@ -392,3 +392,15 @@ create table if not exists project_ledger (
   first_seen date, last_seen date, source_url text, fingerprint text not null, recorded_at timestamptz default now());
 alter table project_ledger enable row level security;
 revoke all on project_ledger from anon, authenticated;
+
+-- Manage account page: the signed-in member's own plan, status and end date (nothing else from the row).
+create or replace function public.my_account() returns json
+  language sql stable security definer set search_path = public as $$
+  select json_build_object('plan', m.plan, 'ends', m.expires_at, 'active', (m.expires_at is null or m.expires_at > now()),
+    'kind', case when m.note = 'trial' then 'trial' when m.note ilike 'stripe%' then 'paid' else 'complimentary' end)
+  from members m
+  where m.email_hash = encode(sha256(convert_to(lower(coalesce(auth.jwt() ->> 'email', '')), 'UTF8')), 'hex')
+$$;
+revoke all on function public.my_account() from public;
+grant execute on function public.my_account() to authenticated;
+

@@ -6,12 +6,24 @@
     ['/property-watch', 'Property Watch', 'Draw an area and see every project in it'],
     ['/newstracker', 'NewsTracker', 'Development news, by town'],
   ];
+  // Signed in (the sign-in library keeps its session here): show Manage account and Log out instead of Sign up / Log in
+  const SIGNED_IN = (() => { try { return !!localStorage.getItem('sb-jrlircehkzivwkcauzdt-auth-token'); } catch (e) { return false; } })();
+  if (SIGNED_IN) ITEMS.push(['/account', 'Manage account', 'Plan, billing, emails and password']);
   function build() {
     const nav = document.querySelector('.brand-nav');
     if (!nav || nav.querySelector('.zt-more')) return;
+    if (SIGNED_IN) {
+      const up = nav.querySelector('a.nav-signup');
+      if (up) { up.textContent = 'Account'; up.href = '/account'; up.classList.add('nav-account'); }
+      const lin = nav.querySelector('#nav-login');
+      if (lin && /log in/i.test(lin.textContent)) {
+        lin.textContent = 'Log out';
+        lin.onclick = e => { e.preventDefault(); try { localStorage.removeItem('sb-jrlircehkzivwkcauzdt-auth-token'); } catch (x) {} location.href = '/'; };
+      }
+    }
     const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
     const tidy = () => nav.querySelectorAll('a').forEach(a => {
-      if (!a.closest('.zt-more') && ITEMS.some(([h]) => a.getAttribute('href') === h)) a.remove();
+      if (!a.closest('.zt-more') && !a.classList.contains('nav-account') && ITEMS.some(([h]) => a.getAttribute('href') === h)) a.remove();
     });
     tidy();
     new MutationObserver(tidy).observe(nav, { childList: true });   // pages that add these links later
@@ -39,7 +51,7 @@
     const wrap = document.createElement('div');
     wrap.className = 'zt-more';
     wrap.innerHTML = `<button type="button" class="${here ? 'here' : ''}" aria-haspopup="true" aria-expanded="false" aria-controls="zt-menu"
-        aria-label="Menu: My Watchlist, Property Watch, NewsTracker" title="My Watchlist, Property Watch, NewsTracker">
+        aria-label="Menu" title="Menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>`;
     const menu = document.createElement('div');
     menu.className = 'zt-menu'; menu.id = 'zt-menu'; menu.setAttribute('role', 'menu');
