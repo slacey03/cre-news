@@ -944,6 +944,21 @@
   "title": "4b Planning Commission Minutes",
   "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Minutes/_07012026-965"
  },
+ "minutes_07202026-979": {
+  "board": "4c Zoning Hearing Board",
+  "chars": 19424,
+  "collected_at": "2026-12-23T17:26:00+00:00",
+  "county": "York",
+  "doc_id": "minutes_07202026-979",
+  "kind": "minutes",
+  "meeting_date": "2026-07-20",
+  "municipality": "Hanover Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "4c Zoning Hearing Board Minutes",
+  "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Minutes/_07202026-979"
+ },
  "minutes_07222026-978": {
   "board": "1 Hanover Borough Council",
   "chars": 12703,
