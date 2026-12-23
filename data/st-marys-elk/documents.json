@@ -374,6 +374,36 @@
   "title": "October 19, 2026 - Regular Meeting",
   "url": "https://stmaryspa.gov/wp-content/uploads/2026/11/OCT19Minutes.pdf"
  },
+ "minutesacee8238a9c9": {
+  "board": "Borough Council",
+  "chars": 1753,
+  "collected_at": "2026-12-23T12:55:15+00:00",
+  "county": "Elk",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of St. Marys",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://stmaryspa.gov/city-council/",
+  "title": "December 1, 2026 - Special Meeting",
+  "url": "https://stmaryspa.gov/wp-content/uploads/2026/12/Council-Special-Meeting-Minutes-December-1-2026-SIGNED.pdf"
+ },
+ "minutesb0119b7d262c": {
+  "board": "Borough Council",
+  "chars": 10129,
+  "collected_at": "2026-12-23T12:55:03+00:00",
+  "county": "Elk",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "City of St. Marys",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://stmaryspa.gov/city-council/",
+  "title": "November 16, 2026 - Regular Meeting",
+  "url": "https://stmaryspa.gov/wp-content/uploads/2026/12/Council-Regular-Meeting-Minutes-November-2026-SIGNED.pdf"
+ },
  "minutesb3c8a7e9d0a5": {
   "board": "Borough Council",
   "chars": 19523,

@@ -344,6 +344,21 @@
   "title": "Meeting Minutes",
   "url": "https://www.fleetwoodboro.com/wp-content/uploads/2026-08-11-Meeting-Minutes_Rev2_No-Highlight-002.pdf"
  },
+ "minutesb09c4953ed07": {
+  "board": "Borough Council",
+  "chars": 8556,
+  "collected_at": "2026-12-23T12:51:13+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Fleetwood Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.fleetwoodboro.com/officials-minutes/",
+  "title": "Official Minutes",
+  "url": "https://www.fleetwoodboro.com/wp-content/uploads/2026-10-13-Meeting-Minutes_Rev1.pdf"
+ },
  "minutesb43e353305f8": {
   "board": "Borough Council",
   "chars": 12836,
@@ -358,6 +373,21 @@
   "source_page": "https://www.fleetwoodboro.com/officials-minutes/",
   "title": "Meeting Minutes",
   "url": "https://www.fleetwoodboro.com/wp-content/uploads/2026-09-14-Meeting-Minutes_Rev1.pdf"
+ },
+ "minutesba021a9580f7": {
+  "board": "Borough Council",
+  "chars": 13359,
+  "collected_at": "2026-12-23T12:51:18+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Fleetwood Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.fleetwoodboro.com/officials-minutes/",
+  "title": "Official Minutes",
+  "url": "https://www.fleetwoodboro.com/wp-content/uploads/2026-11-09-Meeting-Minutes_Rev2_NoHighlite.pdf"
  },
  "minutesc7cec205e9a4": {
   "board": "Borough Council",

@@ -1139,6 +1139,21 @@
   "title": "https://franklintownship.org/wp-content/uploads/9.9.26-FINAL-BOS-Meeting-Minutes-1.pdf",
   "url": "https://franklintownship.org/wp-content/uploads/9.9.26-FINAL-BOS-Meeting-Minutes-1.pdf"
  },
+ "minutes2ac1a73e3c3f": {
+  "board": "Planning Commission",
+  "chars": 2400,
+  "collected_at": "2026-12-23T12:53:32+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Franklin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://franklintownship.org/planning-commission-meeting-minutesagendas/",
+  "title": "November 10, 2026, PC Meeting Minutes",
+  "url": "https://franklintownship.org/wp-content/uploads/11.10.26-final-PC-Mtg-Minutes.pdf"
+ },
  "minutes2ac340d6e686": {
   "board": "Board of Supervisors",
   "chars": 8754,
