@@ -407,6 +407,23 @@
   "text": "Agenda",
   "url": "https://lowernazareth.com/Documents/Boards and Commissions/Board of Supervisors/Agenda and Minutes/2026/120926 BOS Agenda.pdf?t=202612081441150"
  },
+ "agenda_governing-body_2026-12-23_628596297f": {
+  "board": "Governing Body",
+  "chars": 757,
+  "collected_at": "2026-12-23T12:51:44+00:00",
+  "context": "12/23/26 Conditional Use Hearing - Nazareth Nest Phase II Agenda Packet Video",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-23",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "628596297fc29c5e4b0c446b5ec666cef0fe285b7e9561ca9cd36e8c31546ba7",
+  "source_page": "https://lowernazareth.com/boards_commissions/agendas___minutes.php",
+  "text": "Agenda",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Board of Supervisors/Agenda and Minutes/2026/122326 BOS Agenda.pdf?t=202612221430570"
+ },
  "agenda_planning-commission_2026-01-19_1c40139d03": {
   "board": "Planning Commission",
   "chars": 999,
@@ -1324,6 +1341,23 @@
   "source_page": "https://lowernazareth.com/boards_commissions/pc_agendas___minutes.php",
   "text": "Minutes",
   "url": "https://lowernazareth.com/Documents/Boards and Commissions/Planning Commission/Agenda and Minutes/2026/10-19-26 PC Minutes.pdf?t=202611180849200"
+ },
+ "minutes_planning-commission_2026-11-16_a7386712c4": {
+  "board": "Planning Commission",
+  "chars": 8609,
+  "collected_at": "2026-12-23T12:52:21+00:00",
+  "context": "11/16/26 Planning Commission Agenda Minutes",
+  "county": "Northampton",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Lower Nazareth Township",
+  "ocr": false,
+  "pages": 4,
+  "rolling": false,
+  "sha256": "a7386712c45e564ee0b67034b042d405cc0849f17e55dbd623c6762d81bc2bb6",
+  "source_page": "https://lowernazareth.com/boards_commissions/pc_agendas___minutes.php",
+  "text": "Minutes",
+  "url": "https://lowernazareth.com/Documents/Boards and Commissions/Planning Commission/Agenda and Minutes/2026/11-16-26 PC minutes.pdf?t=202612221342510"
  },
  "minutes_zoning-hearing-board_2026-01-27_89395d6e61": {
   "board": "Zoning Hearing Board",
