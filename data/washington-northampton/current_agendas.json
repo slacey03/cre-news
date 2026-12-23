@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "board": "Governing Body",
+  "kind": "agenda",
+  "text": "Board of Supervisors",
+  "url": "https://washington-township.com/agendas/bosagenda.pdf",
+  "status": "collected",
+  "checked_at": "2026-12-23T13:46:50+00:00",
+  "sha256": "43d330427e04bf985d0bde28580ff35e931aa686b3fc381043354c534c2e4ec4"
+ },
+ {
+  "board": "Planning Commission",
+  "kind": "agenda",
+  "text": "Planning Commission",
+  "url": "https://washington-township.com/agendas/planagenda.pdf",
+  "status": "collected",
+  "checked_at": "2026-12-23T13:46:50+00:00",
+  "sha256": "246fd60a5036acf95908aaf9b0b22ff6079c18ab9cea51392a2f8e9f1869d128"
+ },
+ {
+  "board": "Zoning Hearing Board",
+  "kind": "agenda",
+  "text": "Zoning Hearing Board",
+  "url": "https://washington-township.com/agendas/zoneagenda.pdf",
+  "status": "collected",
+  "checked_at": "2026-12-23T13:46:50+00:00",
+  "sha256": "5656dbf7fda457aa1858aba29536154ed884dce7312baf5936166409047a43de"
+ }
+]
