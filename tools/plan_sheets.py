@@ -178,6 +178,24 @@ def is_reduced_plan(page):
     return False, f"{paths} paths, image {img_cover:.0%}, {kw} terms, {words} words"
 
 
+def image_pdf(body):
+    """A PNG/JPEG site plan as a one-page PDF sized in pixels (so a full-size sheet reads as one); anything else unchanged.
+    Pictures under 2000 px on the long side are photos, renderings or thumbnails, not plan sheets."""
+    if not (body[:3] == b"\xff\xd8\xff" or body[:8] == b"\x89PNG\r\n\x1a\n"):
+        return body
+    import pymupdf as fitz
+    from PIL import Image
+    img = Image.open(io.BytesIO(body))
+    if max(img.size) < 2000:
+        return body
+    img.thumbnail((5000, 5000))
+    buf = io.BytesIO(); img.convert("RGB").save(buf, "JPEG", quality=85)
+    doc = fitz.open()
+    page = doc.new_page(width=img.size[0], height=img.size[1])
+    page.insert_image(page.rect, stream=buf.getvalue())
+    return doc.tobytes()
+
+
 def sheets_of(pdf_bytes):
     import pymupdf as fitz
     doc = fitz.open(stream=pdf_bytes, filetype="pdf")
@@ -403,9 +421,10 @@ def ocr_pass(conn):
         try:
             if allowed(url):
                 r = requests.get(url, timeout=90, headers={"User-Agent": UA})
-                if r.ok and r.content.startswith(b"%PDF"):
+                body = image_pdf(r.content) if r.ok else b""
+                if body.startswith(b"%PDF"):
                     unreadable = False
-                    pdf = fitz.open(stream=r.content, filetype="pdf")
+                    pdf = fitz.open(stream=body, filetype="pdf")
                     pages = [p for p in pages if p <= len(pdf)]
                     for i in range(0, len(pages), OCR_WORKERS):   # render one batch (PyMuPDF: one thread), read it in parallel
                         if time.time() > DEADLINE - 60:
@@ -474,6 +493,10 @@ def main():
                     status = f"http {r.status_code}"
                 elif len(body) > MAX_MB * 1_000_000:
                     status, note = "too big", f">{MAX_MB} MB"
+                if status == "ok" and not body.startswith(b"%PDF"):
+                    body = image_pdf(body)   # a site plan posted as a picture becomes a one-sheet PDF
+                if status != "ok":
+                    pass
                 elif not body.startswith(b"%PDF"):
                     status = "not pdf"
                 else:
