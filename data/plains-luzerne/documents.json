@@ -569,6 +569,21 @@
   "title": "PTPC Agenda October 2026",
   "url": "https://www.plainstownship.org/wp-content/uploads/2026/11/PTPC-Agenda-October-2026.pdf"
  },
+ "agendabb0443fca889": {
+  "board": "Township Meetings",
+  "chars": 695,
+  "collected_at": "2026-12-23T17:30:12+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "Plains Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-agenda/",
+  "title": "Agenda Validity Challenge Meeting December 28 2026",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Agenda-Validity-Challenge-Meeting-December-28-2026.pdf"
+ },
  "agendabdb1fa8d7dfd": {
   "board": "Township Meetings",
   "chars": 721,
@@ -1003,6 +1018,21 @@
   "source_page": "https://www.plainstownship.org/meeting-info/planning-meeting-minutes/",
   "title": "June 2025",
   "url": "https://www.plainstownship.org/wp-content/uploads/2026/06/June-2025.pdf"
+ },
+ "minutes6b470704c359": {
+  "board": "Township Meetings",
+  "chars": 11664,
+  "collected_at": "2026-12-23T17:29:30+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Plains Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.plainstownship.org/meeting-info/meeting-minutes/",
+  "title": "Meeting Minutes November 12, 2026",
+  "url": "https://www.plainstownship.org/wp-content/uploads/2026/12/Meeting-Minutes-November-12-2026.pdf"
  },
  "minutes785e12a647d2": {
   "board": "Township Meetings",

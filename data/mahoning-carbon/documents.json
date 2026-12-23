@@ -74,6 +74,21 @@
   "title": "Download PDF",
   "url": "https://mahoningtownshiponline.com/wp-content/uploads/2026/08/June102026minutes-Aug13.pdf"
  },
+ "minutes36989c2d14e5": {
+  "board": "Township Meetings",
+  "chars": 14074,
+  "collected_at": "2026-12-23T17:27:26+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "Mahoning Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://mahoningtownshiponline.com/meetings",
+  "title": "Download PDF",
+  "url": "https://mahoningtownshiponline.com/wp-content/uploads/2026/12/november112026minutes-Dec23.pdf"
+ },
  "minutes36c8374497ef": {
   "board": "Township Meetings",
   "chars": 10806,
@@ -193,6 +208,21 @@
   "source_page": "https://mahoningtownshiponline.com/meetings",
   "title": "Download PDF",
   "url": "https://mahoningtownshiponline.com/wp-content/uploads/2026/02/january52026minutes-Feb12.pdf"
+ },
+ "minutesdce24d7c1af6": {
+  "board": "Township Meetings",
+  "chars": 8521,
+  "collected_at": "2026-12-23T17:27:32+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Mahoning Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://mahoningtownshiponline.com/meetings",
+  "title": "Download PDF",
+  "url": "https://mahoningtownshiponline.com/wp-content/uploads/2026/12/november182026pcminutes-Dec23.pdf"
  },
  "minutese0dbeac520a3": {
   "board": "Township Meetings",
