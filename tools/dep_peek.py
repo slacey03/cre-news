@@ -25,5 +25,25 @@ for u in ["https://gisservices.its.ny.gov/arcgis/rest/services/NYS_Tax_Parcels_P
           "https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer?f=json"]:
     try: r = requests.get(u, timeout=40, headers=H); print("GIS", u, r.status_code, r.text[:150].replace("\n", " "))
     except Exception as e: print("GIS ERR", u, str(e)[:150])
-except Exception as e: print("UU ERR", e)
-except Exception as e: print("UU2 ERR", e)
+# Discovery: CivicPlus town sitemaps -> pages that list current land-development projects / plans
+import urllib.robotparser, time
+from civicplus import MUNICIPALITIES
+from concurrent.futures import ThreadPoolExecutor
+PLANRX = re.compile(r"land.?develop|current.?(development|project)|development.?project|plans?.?under.?review|pending.?(plan|application|development)|subdivision|proposed.?develop|active.?(plan|project)|site.?plan|sketch", re.I)
+def scan(m):
+    base = m["base"]; out = []
+    try:
+        rp = urllib.robotparser.RobotFileParser(); rp.parse(requests.get(base + "/robots.txt", timeout=20, headers=H).text.splitlines())
+        u = base + "/SiteMap"
+        if not rp.can_fetch(UA, u): return m["key"], ["robots"]
+        r = requests.get(u, timeout=40, headers=H)
+        s = BeautifulSoup(r.text, "html.parser")
+        for a in s.find_all("a", href=True):
+            t = " ".join(a.get_text(" ", strip=True).split())[:80]
+            if PLANRX.search(t) and not re.search(r"application|form|fee|ordinance|code|checklist|guide|permit", t, re.I):
+                out.append(f"{t} | {urljoin(u, a['href'])}")
+    except Exception as e: out.append("ERR " + str(e)[:80])
+    return m["key"], out
+with ThreadPoolExecutor(8) as ex:
+    for k, out in ex.map(scan, MUNICIPALITIES):
+        if out: print("SM", k); [print("    ", o) for o in sorted(set(out))[:12]]
