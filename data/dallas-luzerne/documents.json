@@ -1394,6 +1394,21 @@
   "title": "Supervisors Meeting Minutes April 7, 2026",
   "url": "https://dallastwp.org/wp-content/uploads/2026/05/Supervisors-Meeting-Minutes-04_07_26.pdf"
  },
+ "minutes1d662c02ed40": {
+  "board": "Zoning Hearing Board",
+  "chars": 3700,
+  "collected_at": "2026-12-23T12:52:24+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-06-22",
+  "municipality": "Dallas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://dallastwp.org/meetings/zoning-hearing-board-meetings/",
+  "title": "ZHB Minutes June 22, 2026",
+  "url": "https://dallastwp.org/wp-content/uploads/2026/12/ZHB-Minutes-June-22-2026.pdf"
+ },
  "minutes25dc09802865": {
   "board": "Zoning Hearing Board",
   "chars": 12939,
@@ -2128,6 +2143,21 @@
   "source_page": "https://dallastwp.org/meetings/supervisor-meetings/",
   "title": "Supervisors Meeting Minutes September 2, 2025",
   "url": "https://dallastwp.org/wp-content/uploads/2025/10/Supervisors-Meeting-Minutes-09_02_2025.pdf"
+ },
+ "minutesbf06c355d2fa": {
+  "board": "Zoning Hearing Board",
+  "chars": 4503,
+  "collected_at": "2026-12-23T12:52:29+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Dallas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://dallastwp.org/meetings/zoning-hearing-board-meetings/",
+  "title": "ZHB Minutes November 16, 2026",
+  "url": "https://dallastwp.org/wp-content/uploads/2026/12/ZHB-Minutes-November-16-2026.pdf"
  },
  "minutesc327ec3a961c": {
   "board": "Board of Supervisors",

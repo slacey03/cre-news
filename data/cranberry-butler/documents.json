@@ -74,6 +74,21 @@
   "title": "38122",
   "url": "https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/file/getfile/38122"
  },
+ "agenda6e83a3dcc933": {
+  "board": "Board of Supervisors",
+  "chars": 5195,
+  "collected_at": "2026-12-23T12:52:51+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Cranberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/meeting/details/916",
+  "title": "38373",
+  "url": "https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/file/getfile/38373"
+ },
  "agenda7c5a55a8c5f0": {
   "board": "Planning Commission",
   "chars": 1900,
