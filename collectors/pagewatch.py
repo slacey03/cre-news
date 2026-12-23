@@ -338,7 +338,10 @@ SITES += [
     ("downingtown-chester-plans", "Downingtown Borough", "Chester", [
         ("https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions", PC, {"undated": True, "keep": True, "row": True, "doc": _CPDOC})]),
     ("limerick-montgomery-plans", "Limerick Township", "Montgomery", [
-        ("https://www.limerickpa.org/437/Conditional-Use-Hearings", "Board of Supervisors", {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\bCU\b"})]),
+        ("https://www.limerickpa.org/437/Conditional-Use-Hearings", "Board of Supervisors", {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\bCU\b"}),
+        # each project's site plan, by application number (Dec 23, 2026); approved ones from 2024 on (24 months of history)
+        ("https://www.limerickpa.org/337/Land-Development-Projects-Under-Review", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT}),
+        ("https://www.limerickpa.org/365/Land-Development-Projects-Approved", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": r"#2[4-9]-"})]),
     ("west-bradford-chester-plans", "West Bradford Township", "Chester", [
         ("https://www.westbradford.org/314/Subdivision-Land-Development-Plans---Und", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
     # Each current project has its own page under Land Development Projects, with its plan sets (Dec 22, 2026)
@@ -347,6 +350,15 @@ SITES += [
          {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT, "undated_pages": 80,
           "follow": r"upperprovmcpa\.gov/(?!(?:474|480|493|503|513|516|517|529)/)(4[7-9]\d|[5-9]\d\d)/",
           "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar)\b)\S"})]),
+    # Found Dec 23, 2026 by scanning CivicPlus site maps for current-project pages that post each project's plans
+    ("whitpain-montgomery-plans", "Whitpain Township", "Montgomery", [
+        ("https://www.whitpaintownship.org/162/PendingActive-Subdivision-and-Land-Devel", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\b(LD|S)-\d+-\d\d"})]),
+    ("bristol-bucks-plans", "Bristol Township", "Bucks", [
+        ("https://www.bristoltwppa.gov/420/Current-Land-Developments", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
+    ("whitemarsh-montgomery-plans", "Whitemarsh Township", "Montgomery", [
+        ("https://www.whitemarshtwp.org/634/2025-Subdivision-Land-Development-List", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
+    ("upper-gwynedd-montgomery-plans", "Upper Gwynedd Township", "Montgomery", [
+        ("https://www.uppergwynedd.org/1217/Subdivision-Land-Development", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
     ("abington-montgomery-plans", "Abington Township", "Montgomery", [
         ("https://www.abingtonpa.gov/landuse", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*guidance).*(application|plan)"})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
