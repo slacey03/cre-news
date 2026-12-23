@@ -59,6 +59,36 @@
   "title": "5140 Lancaster Avenue_1st review December 1, 2026 PDF",
   "url": "https://www.phila.gov/media/20261117101725/5140-Lancaster-Avenue_1st-review-December-1-2026.pdf"
  },
+ "agenda76633d283975": {
+  "board": "Civic Design Review",
+  "chars": 9184,
+  "collected_at": "2026-12-23T12:51:06+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "CDR L&I Findings Letter_December 1,2026 PDF",
+  "url": "https://www.phila.gov/media/20261222143828/CDR-LI-Findings-Letter_December-12026.pdf"
+ },
+ "agenda866628a69399": {
+  "board": "Civic Design Review",
+  "chars": 12496,
+  "collected_at": "2026-12-23T12:51:16+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 47,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "1700 Germantown Avenue_ 2nd Review January 5, 2027 PDF",
+  "url": "https://www.phila.gov/media/20261222143953/1700-Germantown-Avenue_-2nd-Review-January-5-2027.pdf"
+ },
  "agenda90206880edc2": {
   "board": "Civic Design Review",
   "chars": 8892,
@@ -73,6 +103,21 @@
   "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
   "title": "CDR L&I Findings Letter_July 7, 2026 Reviews PDF",
   "url": "https://www.phila.gov/media/20260721105849/CDR-LI-Findings-Letter_July-7-2026-Reviews.pdf"
+ },
+ "agenda997caef18389": {
+  "board": "Civic Design Review",
+  "chars": 112588,
+  "collected_at": "2026-12-23T12:51:21+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 48,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "2225 Shunk Street_2nd Review Janurary 5, 2027 PDF",
+  "url": "https://www.phila.gov/media/20261222144000/2225-Shunk-Street_2nd-Review-Janurary-5-2027.pdf"
  },
  "agenda9e20daa80611": {
   "board": "Civic Design Review",
@@ -118,6 +163,21 @@
   "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
   "title": "5030 Lancaster Avenue_ 1st review December 1, 2026 PDF",
   "url": "https://www.phila.gov/media/20261117101733/5030-Lancaster-Avenue_-1st-review-December-1-2026.pdf"
+ },
+ "agendaa9ea37e94e41": {
+  "board": "Civic Design Review",
+  "chars": 4283,
+  "collected_at": "2026-12-23T12:51:11+00:00",
+  "county": "Philadelphia",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "City of Philadelphia",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.phila.gov/departments/philadelphia-city-planning-commission/public-meetings/",
+  "title": "CDR Agenda_January 2027 PDF",
+  "url": "https://www.phila.gov/media/20261222144022/CDR-Agenda_January-2027.pdf"
  },
  "agendac0029fb49a08": {
   "board": "Planning Commission",
