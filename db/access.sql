@@ -404,3 +404,11 @@ $$;
 revoke all on function public.my_account() from public;
 grant execute on function public.my_account() to authenticated;
 
+-- One login per person (tools/sessions.py): private sign-in notes for the 2-device limit and the owner's weekly report.
+create table if not exists session_seen (user_id uuid not null, day date not null, net text not null, device text not null,
+  primary key (user_id, day, net, device));
+create table if not exists session_limit (id bigserial primary key, user_id uuid not null, at timestamptz default now(), removed int);
+alter table session_seen enable row level security;
+alter table session_limit enable row level security;
+revoke all on session_seen, session_limit from anon, authenticated;
+

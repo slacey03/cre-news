@@ -1,0 +1,29 @@
+name: One login per person
+# 2-device limit every 15 minutes; private weekly sharing report to the owner on Mondays (tools/sessions.py).
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+    - cron: "37 12 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode: { description: "enforce or report", default: "enforce" }
+concurrency: { group: sessions, cancel-in-progress: false }
+jobs:
+  sessions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q "psycopg[binary]"
+      - name: Device limit
+        if: ${{ github.event.inputs.mode != 'report' && github.event.schedule != '37 12 * * 1' }}
+        run: python -u tools/sessions.py enforce
+        env: { SUPABASE_DB_URL: "${{ secrets.SUPABASE_DB_URL }}" }
+      - name: Weekly sharing report to the owner
+        if: ${{ github.event.inputs.mode == 'report' || github.event.schedule == '37 12 * * 1' }}
+        run: python -u tools/sessions.py report
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
