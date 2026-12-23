@@ -1484,6 +1484,21 @@
   "title": "Township Council Minutes",
   "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_11042026-864"
  },
+ "minutes_11182026-868": {
+  "board": "Township Council",
+  "chars": 14748,
+  "collected_at": "2026-12-23T12:51:30+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11182026-868",
+  "kind": "minutes",
+  "meeting_date": "2026-11-18",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Township Council Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_11182026-868"
+ },
  "minutes_11242026-867": {
   "board": "Zoning Hearing Board",
   "chars": 81052,
@@ -1498,5 +1513,35 @@
   "pages": 54,
   "title": "Zoning Hearing Board Minutes",
   "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_11242026-867"
+ },
+ "minutes_12022026-869": {
+  "board": "Township Council",
+  "chars": 9211,
+  "collected_at": "2026-12-23T12:51:20+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_12022026-869",
+  "kind": "minutes",
+  "meeting_date": "2026-12-02",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Township Council Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_12022026-869"
+ },
+ "minutes_12162026-870": {
+  "board": "Township Council",
+  "chars": 18239,
+  "collected_at": "2026-12-23T12:51:10+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_12162026-870",
+  "kind": "minutes",
+  "meeting_date": "2026-12-16",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "title": "Township Council Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_12162026-870"
  }
 }
