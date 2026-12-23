@@ -715,6 +715,17 @@ def collect(site):
                 needs_ocr = len(text.strip()) < 50 * pages_n
                 if needs_ocr:   # plan sets: the cover sheets name the project; the drawings themselves are read by plan_sheets.py
                     text = ocr_text(r.content, 3, 4500) if d["doc_id"] in plan_posts else ocr_text(r.content)
+            elif r.content[:3] == b"\xff\xd8\xff" or r.content[:8] == b"\x89PNG\r\n\x1a\n":
+                # some towns post a project's site plan as a picture (PNG/JPEG); plan_sheets.py turns it into a sheet
+                if d["doc_id"] not in plan_posts:
+                    raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
+                from PIL import Image
+                import pytesseract
+                img = Image.open(io.BytesIO(r.content))
+                if max(img.size) < 2000:   # renderings and photos are smaller; scanned plan sheets run 2500+ px
+                    raise ValueError(f"picture too small to be a plan sheet {img.size}")
+                img.thumbnail((4500, 4500))
+                text, pages_n, needs_ocr = pytesseract.image_to_string(img.convert("RGB")), 1, True
             else:
                 raise ValueError(f"not a PDF or Word file ({r.headers.get('content-type', '?')})")
             if d["doc_id"] in plan_posts:   # the page's own words for the project come first; long note sheets add nothing
@@ -726,7 +737,7 @@ def collect(site):
             open(os.path.join(text_dir, d["doc_id"] + ".txt"), "w").write(text)
         except Exception as e:
             print(f"  ! {d['doc_id']} {d['url']}: {str(e)[:120]}")
-            if re.search(r"\b(404|410) Client Error|robots\.txt disallows", str(e)):
+            if re.search(r"\b(404|410) Client Error|robots\.txt disallows|picture too small", str(e)):
                 dead += 1   # a missing file, or one the file host's robots.txt keeps us from fetching: nothing to fix on our side
             continue
         index[d["doc_id"]] = rec
