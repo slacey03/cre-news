@@ -1289,6 +1289,21 @@
   "title": "Meeting of the Town Council Minutes",
   "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Minutes/_10262026-566"
  },
+ "minutes_10282026-561": {
+  "board": "Zoning Hearing Board",
+  "chars": 3751,
+  "collected_at": "2026-12-23T17:25:56+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_10282026-561",
+  "kind": "minutes",
+  "meeting_date": "2026-10-28",
+  "municipality": "McCandless Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.townofmccandless.org/AgendaCenter/ViewFile/Minutes/_10282026-561"
+ },
  "minutes_11092026-570": {
   "board": "Meeting of the Town Council",
   "chars": 10823,
