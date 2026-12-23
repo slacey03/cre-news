@@ -29,6 +29,21 @@
   "title": "City Council Meeting Agenda (PDF)",
   "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_01022026-657"
  },
+ "agenda_01062027-780": {
+  "board": "Planning Commission",
+  "chars": 1362,
+  "collected_at": "2026-12-23T12:51:08+00:00",
+  "county": "Northampton",
+  "doc_id": "agenda_01062027-780",
+  "kind": "agenda",
+  "meeting_date": "2027-01-06",
+  "municipality": "City of Easton",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Regular Meeting Agenda (PDF)",
+  "url": "https://www.easton-pa.com/AgendaCenter/ViewFile/Agenda/_01062027-780"
+ },
  "agenda_01072026-658": {
   "board": "Planning Commission",
   "chars": 800,
