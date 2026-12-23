@@ -328,5 +328,20 @@
   "pages": 4,
   "title": "Borough Council Minutes",
   "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Minutes/_10142026-26"
+ },
+ "minutes_11112026-27": {
+  "board": "Borough Council",
+  "chars": 13405,
+  "collected_at": "2026-12-23T12:51:13+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_11112026-27",
+  "kind": "minutes",
+  "meeting_date": "2026-11-11",
+  "municipality": "West View Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Borough Council Minutes",
+  "url": "https://www.wvboro.com/AgendaCenter/ViewFile/Minutes/_11112026-27"
  }
 }
