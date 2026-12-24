@@ -11,12 +11,12 @@ q = lambda s, *a: conn.execute(s, a).fetchall()
 print("LINKS", q("select count(*), count(distinct project_id) from plan_links"))
 print("DOCS", q("select status, count(*) from plan_docs group by 1 order by 2 desc limit 8"))
 print("LASTCHECK", q("select max(checked_at) from plan_docs"))
-for r in q("""select p.id, left(p.title,90), d.url, d.pages, d.meeting_date, count(*), min(pl.page), max(pl.page) from plan_links pl join projects p on p.id=pl.project_id
+for r in q("""select p.id, left(p.name,90), d.url, d.pages, d.meeting_date, count(*), min(pl.page), max(pl.page) from plan_links pl join pipeline p on p.id::text=pl.project_id
    join documents d on d.id=pl.document_id where pl.document_id='west-brandywine-chester/agenda679c4f73526a' group by 1,2,3,4,5"""): print("WB", r)
 for r in q("""select pl.page, pl.score, pl.label, left(regexp_replace(coalesce(ps.text,''), '\\s+', ' ', 'g'), 120) from plan_links pl join plan_sheets ps on ps.document_id = pl.document_id and ps.page = pl.page
    where pl.document_id='west-brandywine-chester/agenda679c4f73526a' order by pl.page"""): print("WBP", r)
-for r in q("""select d.id, d.pages, count(distinct pl.page), count(distinct pl.project_id) from plan_links pl join documents d on d.id=pl.document_id
-   where pl.how like 'posted by the town%%' group by 1,2 having count(distinct pl.page) > 40 order by 3 desc limit 15"""): print("BIG", r)
+for r in q("""select d.id, d.pages, d.source_page, count(distinct pl.page), count(distinct pl.project_id) from plan_links pl join documents d on d.id=pl.document_id
+   where pl.how like 'posted by the town%%' group by 1,2,3 having count(distinct pl.page) > 40 order by 3 desc limit 15"""): print("BIG", r)
 PAGES = ["http://northfranklin.org/contact-north-franklin/meetings/", "https://www.lehightonborough.org/council-minutes"]
 for page in PAGES:
     try:
