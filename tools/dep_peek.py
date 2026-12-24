@@ -1,10 +1,21 @@
-"""Probe: plan yield by source (read only)."""
-import os, psycopg
-conn = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-q = lambda s, *a: conn.execute(s, a).fetchall()
-for r in q("""with t as (select split_part(d.id,'/',1) src, d.id, x.document_id chk, x.sheets from documents d left join plan_docs x on x.document_id=d.id
-   where split_part(d.id,'/',1) ~ '^(lvpc|bcpc|cumberland|lancaster|lcpc|adams|chester|ccpc|york|ycpc|dauphin|tcrpc|montco|mcpc|delco|berks)')
-   select src, count(*), count(chk), coalesce(sum(sheets),0), (select count(distinct pl.project_id) from plan_links pl where split_part(pl.document_id,'/',1)=t.src) from t group by src order by 1"""): print("SRC", r)
-for r in q("""select d.id, d.url, d.pages, d.meeting_date, x.status, x.sheets, x.note from documents d left join plan_docs x on x.document_id=d.id
-   where d.id like 'lvpc/%%' order by d.meeting_date desc limit 12"""): print("LV", r)
-print("TOP", q("""select split_part(document_id,'/',1), count(distinct project_id) from plan_links group by 1 order by 2 desc limit 25"""))
+"""Probe: county plan-review pages (read only)."""
+import re, sys
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+PAGES = ["https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/sldplanssubmitted",
+         "https://delcopa.gov/planning/developmentreview",
+         "https://mifflincountypa.gov/planning/subdivision-plan-submission"]
+for page in PAGES:
+    try:
+        host = "/".join(page.split("/")[:3]); s = PoliteSession(host); r = s.get(page)
+        soup = BeautifulSoup(r.text, "html.parser")
+        links = [(a.get_text(" ", strip=True)[:90], urljoin(page, a["href"])) for a in soup.find_all("a", href=True)]
+        print("PG", page, r.status_code, len(r.text), len(links), "links")
+        main = soup.find("main") or soup
+        print("   TEXT", main.get_text(" ", strip=True)[:1500])
+        rx = r"\.pdf|getmedia|plan|review|subdiv|land"
+        for t, u in [l for l in links if re.search(rx, l[0] + l[1], re.I)][:80]: print("   ", repr(t), u[:170])
+    except Exception as e:
+        print("PG", page, "ERR", str(e)[:150])
