@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-730": {
+  "board": "Historic Review Commission",
+  "chars": 736,
+  "collected_at": "2026-12-24T13:17:16+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_01042027-730",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Sewickley Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Meeting agenda",
+  "url": "https://www.sewickleyborough.org/AgendaCenter/ViewFile/Agenda/_01042027-730"
+ },
  "agenda_01052026-667": {
   "board": "Borough Council",
   "chars": 3956,
