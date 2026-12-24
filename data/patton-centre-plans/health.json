@@ -1,0 +1,51 @@
+[
+{
+"run_at": "2026-12-21T15:35:56+00:00",
+"status": "ok",
+"found": 6,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:51:57+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:42+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:38:35+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:48+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://twp.patton.pa.us/172/Land-Development-Plans: HTTPSConnectionPool(host='twp.patton.pa.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='twp.patton.pa.us', port=443) at 0x7fc24d701a90>, 'Connection to twp.patton.pa.us timed out. (c"
+},
+{
+"run_at": "2026-12-23T13:38:56+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:26:11+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+}
+]

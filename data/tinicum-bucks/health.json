@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:19:40+00:00",
+"status": "ok",
+"found": 103,
+"new": 101,
+"error": null
+},
+{
+"run_at": "2026-12-04T19:05:43+00:00",
+"status": "ok",
+"found": 103,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:25:20+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:26:22+00:00",
+"status": "ok",
+"found": 103,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:19:57+00:00",
+"status": "ok",
+"found": 103,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:02:57+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:59:59+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:19:07+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:11:35+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:14:58+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:52:34+00:00",
+"status": "ok",
+"found": 103,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:16+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:54:55+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:21+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:30+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:24:32+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tinicumtownship.org', port=443) at 0x7d01f81e1730>, 'Connection t"
+},
+{
+"run_at": "2026-12-12T03:31:36+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:11:58+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:08:11+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:37:35+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:03:45+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:03:18+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:52:50+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:15:28+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:49+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:34:00+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:49:26+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:48:55+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:52:30+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:48:04+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:21:24+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:01:23+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:15:40+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:44:53+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:55:08+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:24+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:25:52+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:59:13+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:57:21+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:17:34+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:35:12+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:23:15+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:02+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:47:30+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:57:26+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:03+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2025-board-of-supervisors-meetings/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2026-park-rec-ag"
+},
+{
+"run_at": "2026-12-22T17:43:08+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:57:57+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2025-board-of-supervisors-meetings/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2026-park-rec-ag"
+},
+{
+"run_at": "2026-12-23T13:43:11+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2025-board-of-supervisors-meetings/: the site answered with a bot check instead of the page; https://tinicumtownship.org/2026-park-rec-ag"
+},
+{
+"run_at": "2026-12-23T17:30:18+00:00",
+"status": "ok",
+"found": 105,
+"new": 0,
+"error": null
+}
+]

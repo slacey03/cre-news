@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T16:34:24+00:00",
+"status": "ok",
+"found": 95,
+"new": 94,
+"error": null
+},
+{
+"run_at": "2026-12-04T19:02:05+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:24:51+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:32:59+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:36:26+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:01:48+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:53:33+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:04:33+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:08:02+00:00",
+"status": "ok",
+"found": 97,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:02:55+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:46:24+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:39:29+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:12+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:31:40+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:32:42+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:04:53+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:30:06+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:11:11+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:00+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:07+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:06:08+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:02:15+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:52+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:33+00:00",
+"status": "ok",
+"found": 97,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:13:25+00:00",
+"status": "ok",
+"found": 98,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:26+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:36+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:46:20+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:49:25+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:47:36+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:17:34+00:00",
+"status": "ok",
+"found": 98,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:59:47+00:00",
+"status": "ok",
+"found": 99,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:48+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:06+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:01:05+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:29+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:40:05+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://milfordtownship.org/board-of-supervisors-minutes/: 429 Client Error: Too Many Requests for url: https://milfordtownship.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2fboard-of-supervisors-minutes%2f; https://milfordtownship.org/planning-commission/: 429 Client Error: Too Many Requ"
+},
+{
+"run_at": "2026-12-18T23:55:26+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:54:04+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:15:31+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:32:50+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:20:17+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:27+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:07+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:07+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:05+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:43:40+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:54:10+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:41:36+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:36:36+00:00",
+"status": "ok",
+"found": 99,
+"new": 0,
+"error": null
+}
+]

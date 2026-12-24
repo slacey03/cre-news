@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T16:03:43+00:00",
+"status": "ok",
+"found": 104,
+"new": 104,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:48:29+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:19:34+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:19:08+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:13:01+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:57:05+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:52:36+00:00",
+"status": "ok",
+"found": 104,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:05:36+00:00",
+"status": "ok",
+"found": 107,
+"new": 3,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:05:02+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T00:58:58+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:37:48+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:48:06+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:03:03+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:41:32+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:39:31+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:14:28+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:39:41+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:20:15+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:16:21+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:45:18+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:10:49+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:01+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:01:09+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:20:08+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:20:17+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:41:45+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:56:42+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:55:37+00:00",
+"status": "ok",
+"found": 107,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:55:35+00:00",
+"status": "ok",
+"found": 86,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:44:59+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:27:13+00:00",
+"status": "ok",
+"found": 86,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:58:33+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:21:58+00:00",
+"status": "ok",
+"found": 87,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:49:32+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:53:35+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:38:54+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:31:44+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T00:01:28+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:59:52+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:20:41+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:38:27+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:26:12+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:57:07+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:44:14+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T20:00:20+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:47+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://buffalotownship.com/meeting-agendas/: the site answered with a bot check instead of the page; https://buffalotownship.com/2025-agendas/: the site answered with a bot check instead of the page; https://buffalotownship.com/2025-minutes/: the site answered with a bot check instead of the page; "
+},
+{
+"run_at": "2026-12-22T17:47:42+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:59:40+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:47:18+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:34:33+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
+}
+]

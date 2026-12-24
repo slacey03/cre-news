@@ -1,0 +1,413 @@
+Plan posted on the town's current-projects page: Mont Clare Townhomes at Whitaker - 2026-09-23 140 Whitaker - TIS
+
+ 
+ 
+ 
+September 23, 2026 
+TPD# HTOP.00005 
+ 
+Info@TPDinc.com 
+HT 140 Whitaker Development 
+Transportation Impact Study 
+Upper Providence Township, Montgomery County, PA 
+ 
+For Submission To: 
+Upper Providence Township 
+ 
+ 
+ 
+Moving Forward Together®
+
+  
+ 
+HT 140 WHITAKER DEVELOPMENT 
+TRANSPORTATION IMPACT STUDY6 
+FOR SUBMISSION TO: 
+Upper Providence, Montgomery County, PA 
+ 
+ 
+ 
+Prepared For: 
+HT 140 Whitaker LLC 
+1331 S. Juniper Street 
+Philadelphia, Pennsylvania 19147 
+ 
+ 
+ 
+September 23, 2026 
+ 
+TPD # HTOP.00005 
+ 
+ 
+ 
+ 
+Prepared By: 
+TPD 
+2500 East High Street, Suite 650 
+Pottstown, Pennsylvania 19464 
+ 
+Phone:  (610) 326-3100 
+Fax:  (610) 326-9410 
+E-mail:  TPD@TPDinc.com 
+Website:  www.TPDinc.com 
+ 
+Greg Richardson, P.E. 
+Executive Vice President 
+ 
+Pennsylvania License Number PE44727-E 
+ 
+ 
+ 
+
+
+TABLE OF CONTENTS 
+EXECUTIVE SUMMARY ............................................................................................................................................................ I 
+INTRODUCTION ........................................................................................................................................................................ 1 
+EXISTING ROADWAY NETWORK ....................................................................................................................................... 1 
+EXISTING TRAFFIC CONDITIONS ....................................................................................................................................... 2 
+BASE (NO-BUILD) CONDITIONS ........................................................................................................................................ 3 
+SCHEDULED ROADWAY IMPROVEMENTS .................................................................................................................... 4 
+PROPOSED SITE ACCESS ....................................................................................................................................................... 4 
+TRIP GENERATON ..................................................................................................................................................................... 5 
+TRIP DISTRIBUTION ................................................................................................................................................................. 6 
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES .............................................................................................. 7 
+LEVELS OF SERVICE FOR AN INTERSECTION ................................................................................................................ 7 
+CAPACITY ANALYSIS METHODOLOGY ........................................................................................................................... 7 
+LEVELS OF SERVICE IN THE STUDY AREA ...................................................................................................................... 8 
+GAP ANALYSIS ........................................................................................................................................................................ 10 
+95TH PERCENTILE QUEUE ANALYSIS ............................................................................................................................ 11 
+AUXILIARY TURN LANE ANALYSIS ................................................................................................................................. 12 
+ALTERNATE ROUTE EVALUATION .................................................................................................................................. 13 
+RECOMMENDATIONS AND CONCLUSIONS ............................................................................................................. 14 
+ 
+ 
+FIGURES 1 – 10 
+ 
+  
+TECHNICAL APPENDICES  
+Appendix A: Study Area Photographs 
+Appendix B: Manual Traffic Count Printouts 
+Appendix C: Volume Development Worksheets 
+Appendix D: Capacity Analysis Worksheets 
+Appendix E: Traffic Signal Diagram 
+Appendix F: Auxiliary Turn Lane Warrants 
+Appendix G: Gap Study Information 
+Appendix H: Speed Study Data 
+
+   
+ 
+ 
+ 
+Page I 
+ 
+www.TPDinc.com 
+EXECUTIVE SUMMARY 
+The purpose of this study is to examine the potential traffic impact associated with the proposed residential 
+development on the roadway network in Upper Providence Township, Montgomery County, PA.  Based on 
+this evaluation, the following conclusions were reached: 
+1. The study area intersections included in this TIS are as follows: 
+» Bridge Street (S.R. 0029) and Egypt Road (S.R. 4002) 
+» Egypt Road (S.R. 4002) and Whitaker Avenue 
+» Whitaker Avenue and Norwood Street 
+» Bridge Street (S.R. 0029) and Norwood Street 
+» Bridge Street (S.R. 0029) and Grace Street 
+» Whitaker Avenue and Northern Site Driveway 
+» Whitaker Avenue and Southern Site Driveway 
+2. The project site is located on the eastern side of Whitaker Avenue. The proposed site will consist of 
+45 residential townhomes;   
+3. Access to the site is proposed via two (2) full-movement driveways to Whitaker Avenue 
+4. Under the 2029 projected conditions, all approaches and turning movements at the site driveway 
+intersections with the external roadway network will operate at the same overall LOS as in existing 
+conditions during weekday A.M. and P.M. peak hours. 
+5. All proposed driveway location sight distances will exceed PennDOT’s Desirable and Safe Stopping 
+Sight Distance (SSSD) criteria. 
+6. Upon full build-out, the proposed development is expected to generate 21 new vehicle-trips during 
+the weekday A.M. peak hour, and 23 new vehicle-trips during the weekday P.M. peak hour.  
+7. Traffic Planning and Design Inc. (TPD) recommends the following roadway improvements as outlined 
+at the study area intersections:   
+Whitaker Avenue & Proposed Site Driveways 
+» Provide a stop sign (PennDOT designation R1-1) to control exiting traffic. 
+» Design the site driveways in accordance with acceptable municipal requirements. 
+Bridge Street & Norwood Street 
+» Provide “Don’t Block the Box” Signage for northbound Bridge Street vehicles 
+8. Levels of Service (LOS) for the study area intersections have been summarized in matrix form.  Table I 
+details the overall intersection LOS for each study area intersection.   
+
+   
+ 
+ 
+ 
+Page II 
+ 
+www.TPDinc.com 
+TABLE I 
+OVERALL INTERSECTION LEVEL OF SERVICE SUMMARY 
+Intersection 
+Weekday A.M. Peak Hour Weekday P.M. Peak Hour 
+Meets ILOS 
+Requirements? Existing 
+Condition 
+2029 Conditions Existing 
+Condition 
+2029 Conditions 
+Base Projected Base Projected 
+Bridge Street (S.R. 0029)  
+& Egypt Road (S.R. 4002) B (14.8) B (16.8) B (17.9) C (29.1) D (45.7)   D (50.4)   Yes 
+Egypt Road (S.R. 4002) 
+& Whitaker Avenue A (0.5) A (0.5) A (0.7) A (0.5) A (0.5) A (0.6) Yes 
+Whitaker Avenue  
+& Norwood Street A (6.5) A (6.5) A (5.7) A (6.1) A (6.1) A (5.7) Yes 
+Bridge Street (S.R. 0029) 
+& Norwood Street A (0.6) A (0.7) A (1.0) A (0.3) A (0.4) A (0.5) Yes 
+Bridge Street (S.R. 0029) & 
+Grace Street A (0.1) A (0.1)  A (0.3) A (0.0) A (0.0) A (0.1) Yes 
+Whitaker Avenue  
+& Northern Site Driveway -- -- A (1.6) -- -- A (1.4) Yes 
+Whitaker Avenue  
+& Southern Site Driveway -- -- A (1.8) -- -- A (1.4) Yes 
+Base = No-Build scenario 
+Projected = Build scenario 
+
+ 
+ 
+Page 1 www.TPDinc.com 
+INTRODUCTION  
+Traffic Planning and Design, Inc. (TPD) has completed a Transportation Impact Study (TIS) for the proposed 
+HT 140 Whitaker Development in Upper Providence Township, Montgomery County, Pennsylvania.  The 
+project site is located on the eastern side of Whitaker Avenue as shown in Figure 1.  As shown in Figure 2, 
+the proposed site will consist of 45 residential townhomes. 
+This report has been prepared in accordance with PennDOT’s Policies and Procedures for Transportation 
+Impact Studies, found in PennDOT’s Publication 282, Appendix A, dated September 2022.   
+Site Access Locations 
+The proposed site will be served by two (2) full-movement driveways to Whitaker Avenue.  
+Existing Roadway Network 
+A field review of the existing roadway system in the study area was conducted.  The existing roadway 
+characteristics within the study area are summarized in Table 1.  Photographs of the study area intersections 
+are included in Appendix A.   
+TABLE 1 
+ROADWAY CHARACTERISTICS WITHIN STUDY AREA 
+Roadway Ownership 
+Functional 
+Classification/ 
+Roadway Type 
+Predominant 
+Directional 
+Orientation 
+Average 
+Daily 
+Traffic1 
+Posted 
+Speed 
+Limit  
+Bridge Street State  (S.R. 0029) Principal Arterial North-South 10,779 35 mph 
+Egypt Road State  (S.R. 4002) Minor Arterial East-West 20,919 35 mph 
+Whitaker Avenue Local North-South 455 25 mph 
+Norwood Street Local East-West 390 Not Posted 
+Grace Street Local East West 140 25 mph 
+1 = Obtained from PennDOT’s Traffic Information Repository (TIRe) website (accessed March 2026) or calculated based on peak hour 
+turning movement counts and a k-factor 
+Bicycle and Pedestrian Facilities  
+Based on observations during field visits at the study area intersections, there are no pedestrian 
+accommodations present in the vicinity of the proposed development.  Pedestrian activity is currently 
+prohibited via signage at the intersection of Bridge Street (S.R. 0029) and Egypt Road (S.R. 4002).   
+Mass Transit Facilities  
+Montgomery County and the Upper Providence Township area are provided with public transportation by 
+SEPTA.  Several SEPTA bus routes (99, 139) have scheduled routes near the proposed site with the closest 
+bus stop on Bridge Street & Norwood Street (S.R. 0029), approximately 0.2 miles from the proposed site.   
+
+ 
+ 
+Page 2 www.TPDinc.com 
+Crash Data Investigation 
+Crash data were obtained from PennDOT for the study area intersections.  PennDOT defines a reportable 
+crash as follows, “A reportable (crash) is one in which an injury or fatality occurs or if at least one of the 
+vehicles involved requires towing from the scene.”  Reportable crashes were tabulated for the five-year time 
+period beginning 01/01/2020 and ending 12/31/2025.  For a given intersection, PennDOT considers a crash 
+occurrence of 5 reportable, correctable crashes over a continuous twelve-month period during the past five 
+years to be a threshold value, above which the intersection design should be reviewed to examine if 
+corrective measures can be taken to enhance safety.  The number of reportable crashes at the study area 
+intersections is shown in Table 2. 
+TABLE 2 
+PENNDOT REPORTABLE CRASH DATA 
+Study Area Intersection 
+Number of Reportable Crashes 
+2020 2021 2022 2023 2024 2025 
+Bridge Street (S.R. 0029)  
+& Egypt Road (S.R. 4002) 1 1 0 2 1 0 
+Egypt Road (S.R. 4002) 
+& Whitaker Avenue 0 0 0 0 0 1 
+Whitaker Avenue  
+& Norwood Street 0 0 1 0 0 0 
+Bridge Street (S.R. 0029) 
+& Norwood Street 2 0 0 3 0 0 
+Bridge Street (S.R. 0029) &  
+Grace Street 0 0 0 0 1 0 
+Based on a review of the crash data, there were no continuous twelve-month periods during the past five 
+years where 5 or more crashes occurred that were deemed correctable.   
+EXISTING TRAFFIC CONDITIONS 
+Intersection Turning Movement Counts  
+Intersection traffic counts were conducted in 15-minute intervals during the weekday morning (7:00 to 9:00 
+A.M.) and weekday evening (4:00 to 6:00 P.M.) peak periods. Data pertaining to heavy vehicles and 
+pedestrians were observed during the turning movement counts.  Peak hours and count dates for the study 
+area intersections are identified in Table 3. 
+
+ 
+ 
+Page 3 www.TPDinc.com 
+TABLE 3 
+TRAFFIC COUNT INFORMATION 
+Intersection Date of Traffic Counts Time  Period Intersection  Peak Hour1 
+Bridge Street (S.R. 0029)  
+& Egypt Road (S.R. 4002) Wednesday, March 4, 2026 
+Weekday A.M. 7:15 to 8:15 A.M. 
+Weekday P.M. 4:30 to 5:30 P.M. 
+Egypt Road (S.R. 4002) 
+& Whitaker Avenue Wednesday, March 4, 2026 
+Weekday A.M. 7:45 to 8:45 A.M. 
+Weekday P.M. 4:30 to 5:30 P.M. 
+Whitaker Avenue  
+& Norwood Street Wednesday, March 4, 2026 
+Weekday A.M. 7:15 to 8:15 A.M. 
+Weekday P.M. 5:00 to 6:00 P.M. 
+Bridge Street (S.R. 0029) 
+& Norwood Street Wednesday, March 4, 2026 
+Weekday A.M. 7:15 to 8:15 A.M. 
+Weekday P.M. 4:30 to 5:30 P.M. 
+Bridge Street (S.R. 0029)  
+& Grace Street Thursday, September 3, 2026 
+Weekday A.M. 7:15 to 8:15 A.M. 
+Weekday P.M. 4:30 to 5:30 P.M. 
+1 = Peak Hour consists of the four consecutive 15-minute intervals where the highest traffic volumes occur. 
+Existing condition traffic volumes for the weekday A.M. and weekday P.M. peak hours are illustrated in 
+Figures 3 and 4, respectively.  Traffic count data sheets are provided in Appendix B.  
+BASE (NO-BUILD) CONDITIONS 
+Annual Background Growth 
+A background growth factor for the roadways in the study area was developed based on growth factors for 
+August 2024 to July 2025 obtained from the PennDOT Bureau of Planning and Research (BPR).  The PennDOT 
+BPR suggests using a background growth trend factor of 0.13% per year in Montgomery County for urban non-
+interstate roadways.  As such, the background growth factor was applied annually to yield overall growth 
+percentages of 0.39% (0.13% per year, compounded over 3 years) for the 2029 design year.  
+ 
+2029 Base Condition volumes for the weekday A.M. and weekday P.M. peak hours are illustrated in Figures 5 
+and 6, respectively. 
+Nearby Proposed Developments 
+Base (no-build) traffic conditions were calculated to include traffic volumes from proposed developments, 
+which, though not operating under existing conditions, may be operating by the opening year (2029) of the 
+proposed development.  Based on discussions with Upper Providence Township staff, the following nearby 
+planned developments were specifically included in this study:   
+Prosperity Drive Associates/Catalyst Commercial #392 Development is a proposed 124,740 square foot 
+food distribution center within the Providence Business Park, located on the north side of Walnut Street, west 
+of Hollow Road. Access to this site will be provided to Hollow Road which ultimately intersects Egypt Road. 
+Trip distributions for this site were developed based ITE LUC #150 (Warehouse) and distributed through the 
+study area based on existing travel patterns.  
+Quest Redevelopment is a proposed mixed-use redevelopment of the former site of Quest Diagnostics facility 
+located on the northwestern quadrant of the Black Rock Road/Route 29 intersection. The proposed 
+
+ 
+ 
+Page 4 www.TPDinc.com 
+development will consist of a 128,800 sf shopping center and 122 townhomes. Trip generation and distribution 
+of this site were obtained from the 9/22/25 HT 1201 Collegeville TIS prepared by TPD.  
+The additional traffic volumes due to background growth and background developments were added to the 
+existing traffic data to produce 2029 base (no-build) condition traffic volumes.  Base condition volumes for the 
+weekday A.M. and weekday P.M peak hours are illustrated in Figures 7-9 for the 2029 future year conditions. 
+Trip distributions for background developments are provided in Appendix C. 
+ 
+SCHEDULED ROADWAY IMPROVEMENTS 
+Programmed Improvements 
+Based on a review of the Pennsylvania Transportation Improvement Program (TIP), there are no 
+programmed roadway improvements in the vicinity of the proposed site. 
+PROPOSED SITE ACCESS 
+The proposed site will be served by two (2) full-movement driveways to Whitaker Avenue. 
+Sight Distance Analysis 
+A sight distance analysis was prepared for the proposed site driveways.  In general, recommended safe sight 
+distances depend upon the posted speed limit and roadway grades.  The existing sight distances at the 
+proposed driveways were measured in accordance with PennDOT Publication 282 Highway Occupancy Permit 
+Operations Manual and compared to PennDOT’s desirable sight distance standard, which is identified in 67 PA 
+Code Chapter 441.8(h), “Access to and Occupancy of Highways by Driveways and Local Roads.”  In addition, 
+measured sight distances at the proposed driveways were compared to PennDOT’s safe stopping sight distance 
+standard, which is calculated by the following equation:  
+SSSD = 1.47VT + V2/[30(fg)] 
+   SSSD = safe stopping sight distance (acceptable sight distance) 
+   V = Vehicle Speed 
+   T = Perception Reaction Time of Driver (2.5 seconds) 
+   f = Coefficient of Friction for Wet Pavements  
+   g = Percent of Roadway Grade Divided by 100 
+Tables 4-5 show the measured, desirable, acceptable (SSSD), and required sight distances at the site driveways 
+for vehicles entering and exiting the site.   
+  
+
+ 
+ 
+Page 5 www.TPDinc.com 
+TABLE 4 
+SIGHT DISTANCE ANALYSIS  
+NORTHERN SITE DRIVEWAY TO WHITAKER AVENUE 
+ Direction Posted Speed 85th Percentile Speed1  Grade2  Sight Distances (feet) DES3 SSSD4 EXIST 
+Exiting 
+Movements 
+To the left 25 mph 33 mph 2% 250 222 300+ 
+To the right 25 mph 34 mph -2% 195 245 255 
+Entering Left 
+Turns 
+Approaching same direction  25 mph 34 mph -2% 190 1505 2206 
+Approaching opposite direction 25 mph 33 mph 2% 190 222 300+ 
+DES = PennDOT Desirable Sight Distance                                             1 = Determined by speed study conducted by TPD on Whitaker Ave 
+SSSD = PennDOT Acceptable Sight Distance                                         2 = Roadway Grade Approaching Driveway 
+EXIST = Existing (measured) Sight Distance                          3 = Based on posted speed 
+            4 = Based on 85th percentile speed  
+            5 = Based on 25 mph travel speed, due to proximity to T-intersection 
+            6 = Distance to center of T-Intersection of Whitaker Ave/Egypt Rd, 
+            vehicles turning from Egypt Road at lower speeds 
+TABLE 5 
+SIGHT DISTANCE ANALYSIS  
+SOUTHERN SITE DRIVEWAY TO WHITAKER AVENUE 
+ Direction Posted Speed 85th Percentile Speed1  Grade2  Sight Distances (feet) DES3 SSSD4 EXIST 
+Exiting 
+Movements 
+To the left 25 mph 33 mph 2% 250 222 300+ 
+To the right 25 mph 34 mph -2% 195 245 300+ 
+Entering Left 
+Turns 
+Approaching same direction  25 mph 34 mph -2% 190 245 300+ 
+Approaching opposite direction 25 mph 33 mph 2% 190 222 300+ 
+DES = PennDOT Desirable Sight Distance                                                 1 = Determined by speed study conducted by TPD on Whitaker Ave 
+SSSD = PennDOT Acceptable Sight Distance                                             2 = Roadway Grade Approaching Driveway 
+EXIST = Existing (measured) Sight Distance            3 = Based on posted speed 
+                4 = Based on 85th percentile speed    
+   
+As shown in Tables 4 and 5 above, the measured sight distances at the site driveways exceed PennDOT’s 
+desirable sight distance requirements. 
+TRIP GENERATON 
+The trip generation rates for the proposed development were obtained from the Trip Generation Manual, 
+Twelfth Edition, 2025, an Institute of Transportation Engineers (ITE) Informational Report.  The data are 
+categorized by Land Use Codes, with total vehicular trips for a given land use estimated using an independent 
+variable and statistically generated rates or equations. 
+For the proposed residential development, Land Use Code 215 (Single Family Attached Housing) from Trip 
+Generation was used to calculate the number of vehicular trips the development will generate during the 
+following time periods: (1) average weekday; (2) weekday A.M. peak hour; and (3) weekday P.M. peak hour.  
+Table 6 shows the rates/equations and directional percentages for the analyzed time periods. 
+
+ 
+ 
+Page 6 www.TPDinc.com 
+TABLE 6 
+ITE TRIP GENERATION DATA 
+Land Use ITE # Time Period Equations/Rates Entering % Exiting % 
+Single Family Attached 
+Housing 215 
+Weekday A.M. Peak Hour T = 0.59*(X) - 15.25 25% 75% 
+ Weekday P.M. Peak Hour T = 0.57*(X) - 7.84 57% 43% 
+Weekday T = 6.53*(X) + 3.25 50% 50% 
+T = number of site-generated vehicular trips 
+X = independent variable (dwelling units) 
+TABLE 7 
+TRIP GENERATION SUMMARY 
+Time Period 
+New Site Trips 
+Enter Exit Total 
+A.M. Peak Hour 5 16 21 
+P.M. Peak Hour 13 10 23 
+Weekday 149 148 297 
+ 
+Based on the trip generation analysis summarized in Ta

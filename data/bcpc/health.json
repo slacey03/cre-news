@@ -229,5 +229,369 @@
 "found": 21,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-02T20:25:06+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-03T13:04:14+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T01:15:05+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T02:26:20+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T04:37:59+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T05:26:57+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:14:27+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:51:28+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:47:51+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:55:58+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:00:02+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T00:59:37+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:38:13+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:55+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:47+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:31:45+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:32:43+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:05:05+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:29:47+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:37+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:36+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:35:49+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:03:00+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:02:05+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:14+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:02+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:27+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:31:37+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:49:42+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.berkspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.berkspa.gov', port=443) at 0x756ca649e930>, 'Connection to www.berkspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-15T12:45:57+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:34+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:01+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:34+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:58:55+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:34+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:45:01+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.berkspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.berkspa.gov', port=443) at 0x7ca216ca2780>, 'Connection to www.berkspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-18T12:54:32+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:13+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:26:24+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.berkspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.berkspa.gov', port=443) at 0x7fe32ab569c0>, 'Connection to www.berkspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-18T23:53:57+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:52:58+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:53+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:34+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:19:13+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:22+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:00+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:57+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.berkspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.berkspa.gov', port=443) at 0x7fa561b5aa80>, 'Connection to www.berkspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-22T14:47:40+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:38:50+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:52:54+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:40:19+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:48+00:00",
+"status": "ok",
+"found": 21,
+"new": 0,
+"error": null
 }
 ]

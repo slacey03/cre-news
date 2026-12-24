@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T12:26:55+00:00",
+"status": "ok",
+"found": 135,
+"new": 135,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:41:58+00:00",
+"status": "ok",
+"found": 135,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:14:29+00:00",
+"status": "ok",
+"found": 136,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:12:47+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:06:35+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:52:26+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:49:11+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:54:42+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T21:59:34+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:02:29+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:40:53+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:06+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:55:00+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:24+00:00",
+"status": "ok",
+"found": 136,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:18+00:00",
+"status": "ok",
+"found": 137,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:06:41+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:31:27+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:12:05+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:08:19+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:37:35+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:02:54+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:03:29+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:52:06+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:14:41+00:00",
+"status": "ok",
+"found": 137,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:09:01+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:21+00:00",
+"status": "ok",
+"found": 138,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:48:42+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:46+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:50:25+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:47:41+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:42+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:00:31+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:15:03+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:44:17+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:53:35+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:30:59+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:25:15+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:16+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:54:43+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:15:38+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:30:50+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:09+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:49:01+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:51+00:00",
+"status": "ok",
+"found": 138,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:15+00:00",
+"status": "ok",
+"found": 139,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:52+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://carrolltwp.org/agendas-minutes-2025/: the site answered with a bot check instead of the page; https://carrolltwp.org/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-22T17:41:51+00:00",
+"status": "ok",
+"found": 139,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:52+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://carrolltwp.org/agendas-minutes-2025/: the site answered with a bot check instead of the page; https://carrolltwp.org/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T13:39:22+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://carrolltwp.org/agendas-minutes-2025/: the site answered with a bot check instead of the page; https://carrolltwp.org/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T17:29:27+00:00",
+"status": "ok",
+"found": 139,
+"new": 0,
+"error": null
+}
+]

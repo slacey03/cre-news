@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:38:43+00:00",
+"status": "ok",
+"found": 132,
+"new": 43,
+"error": null
+},
+{
+"run_at": "2026-12-04T19:31:51+00:00",
+"status": "ok",
+"found": 132,
+"new": 10,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:48:46+00:00",
+"status": "ok",
+"found": 133,
+"new": 9,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:52:13+00:00",
+"status": "ok",
+"found": 133,
+"new": 10,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:48:22+00:00",
+"status": "ok",
+"found": 133,
+"new": 10,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:25:24+00:00",
+"status": "ok",
+"found": 133,
+"new": 8,
+"error": null
+},
+{
+"run_at": "2026-12-06T19:23:30+00:00",
+"status": "ok",
+"found": 133,
+"new": 8,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:43:29+00:00",
+"status": "ok",
+"found": 133,
+"new": 8,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:35:53+00:00",
+"status": "ok",
+"found": 133,
+"new": 8,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:29:20+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-11T04:09:17+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:57:28+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:11:50+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:50:32+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:48:08+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:23:01+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:48:05+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:28:34+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:24:44+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:54:00+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:21:00+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:20:31+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:10:32+00:00",
+"status": "error",
+"found": 133,
+"new": null,
+"error": "6 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-14T13:32:45+00:00",
+"status": "error",
+"found": 133,
+"new": null,
+"error": "6 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T02:28:51+00:00",
+"status": "error",
+"found": 133,
+"new": null,
+"error": "6 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T02:51:00+00:00",
+"status": "error",
+"found": 133,
+"new": null,
+"error": "6 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T08:07:26+00:00",
+"status": "error",
+"found": 133,
+"new": null,
+"error": "6 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T12:48:29+00:00",
+"status": "ok",
+"found": 133,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:50:39+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:19+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:41+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:06:34+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas: 403 Client Error: Forbidden for url: https://www.turtlecreekborough.us/index.php/government/meeting-agendas; https://www.turtlecreekborough.us/index.php/government/minutes: 403 Client Error: Forbidden for url: https://www.turtle"
+},
+{
+"run_at": "2026-12-17T13:13:43+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:12+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:54:55+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:11+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:24:14+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:24+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:55:34+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:16:08+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:35:08+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:34+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:11+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:45+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:40+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:54:50+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas: 403 Client Error: Forbidden for url: https://www.turtlecreekborough.us/index.php/government/meeting-agendas; https://www.turtlecreekborough.us/index.php/government/minutes: 403 Client Error: Forbidden for url: https://www.turtle"
+},
+{
+"run_at": "2026-12-22T17:41:58+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:58:02+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:43:06+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:29:33+00:00",
+"status": "ok",
+"found": 133,
+"new": 0,
+"error": null
+}
+]

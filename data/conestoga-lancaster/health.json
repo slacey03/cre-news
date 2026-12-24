@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T12:54:23+00:00",
+"status": "ok",
+"found": 332,
+"new": 85,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:42:31+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:16:05+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:13:20+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:07:10+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:51:52+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:48:18+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:57:07+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:01:45+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:01:22+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:39:24+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:01+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:52:57+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:31:18+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:29:06+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:03:44+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:28:58+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:11+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:10+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:34:56+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:00:59+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:00+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:50:08+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:12:20+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:03+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:30:46+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:46:46+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:45:10+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:04+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:45:11+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:17:22+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:59:12+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:09+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:41:54+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:54:22+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://conestogatwp.com/board-of-supervisors/: robots.txt disallows https://conestogatwp.com/board-of-supervisors/; https://conestogatwp.com/planning-commission/: robots.txt disallows https://conestogatwp.com/planning-commission/; https://conestogatwp.com/zoning-hearing-board/: robots.txt disallows"
+},
+{
+"run_at": "2026-12-18T13:31:17+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:22:38+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:53:23+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:52:06+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:09+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:30:57+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:18:40+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:49:52+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:44:17+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:27+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:47:25+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:37:43+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:52:14+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:40:13+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:09+00:00",
+"status": "ok",
+"found": 332,
+"new": 0,
+"error": null
+}
+]

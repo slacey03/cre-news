@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T14:27:23+00:00",
+"status": "ok",
+"found": 1336,
+"new": 168,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:46:08+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:18:03+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:41:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/: HTTPSConnectionPool(host='middlesextwp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='middlesextwp.com', port=443) at 0x77dbb2b22a20>, 'Connection to middle"
+},
+{
+"run_at": "2026-12-05T09:11:29+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:54:53+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:50:39+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:58:55+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:03:58+00:00",
+"status": "ok",
+"found": 1336,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:04:32+00:00",
+"status": "ok",
+"found": 1337,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:41:31+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:21+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:55:25+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:34:13+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:32:31+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:06:05+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:30:51+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:11:58+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:19+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:51+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:02:19+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:02:32+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:34+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:49+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:11:25+00:00",
+"status": "ok",
+"found": 1337,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:32:34+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:48:06+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:01+00:00",
+"status": "ok",
+"found": 1337,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:49:46+00:00",
+"status": "ok",
+"found": 1340,
+"new": 3,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:42+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:19:01+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:02:55+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:14:18+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:15+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:18:48+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/: HTTPSConnectionPool(host='middlesextwp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='middlesextwp.com', port=443) at 0x7f0ab86a4e60>, 'Connection to middle"
+},
+{
+"run_at": "2026-12-18T13:33:09+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:24:00+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:55:45+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:29+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:14:59+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:33:04+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:20:25+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:49+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:22+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:57:37+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:20+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:56+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:54:25+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:41:41+00:00",
+"status": "ok",
+"found": 1340,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:28:47+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://middlesextwp.com/board-of-supervisors/board-of-supervisors-agendas/: the site answered with a bot check instead of the page; https://middlesextwp.com/board-of-supervisors/board-of-supervisor-minutes/: the site answered with a bot check instead of the page; https://middlesextwp.com/planning/p"
+}
+]

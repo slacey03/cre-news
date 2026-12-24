@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T14:23:28+00:00",
+"status": "ok",
+"found": 25,
+"new": 25,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:47:10+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:18:05+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:30:20+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:11:34+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:55:03+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:50:41+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:59:19+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:05:18+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:05:54+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:42:08+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:58+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:55:27+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:59+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:33:07+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:06:05+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:30:53+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:12:35+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:21+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:39+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:02:02+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:03:08+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:36+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:52+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:11:27+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:32:37+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:48:08+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:04+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:50:21+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:45+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:19:00+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:03:15+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:58+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:18+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:02:36+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:55+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:24:02+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:55:44+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:30+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:14:59+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:33:06+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:24:25+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.nlondtwp.com/about/: HTTPSConnectionPool(host='www.nlondtwp.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nlondtwp.com', port=443) at 0x7f50815c6120>, 'Connection to www.nlondtwp.com timed out. (connect timeout=60)')"
+},
+{
+"run_at": "2026-12-20T12:51:51+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:23+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:58:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:11+00:00",
+"status": "ok",
+"found": 25,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:48+00:00",
+"status": "ok",
+"found": 26,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:54:20+00:00",
+"status": "ok",
+"found": 26,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:41:44+00:00",
+"status": "ok",
+"found": 26,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:28:41+00:00",
+"status": "ok",
+"found": 26,
+"new": 0,
+"error": null
+}
+]

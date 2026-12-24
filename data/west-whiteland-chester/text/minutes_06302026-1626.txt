@@ -1,0 +1,200 @@
+WEST WHITELAND TOWNSHIP
+
+PLANNING COMMISSION
+
+MINUTES
+Minutes of the third June meeting June 30, 2026
+Members Present Township Personnel Present
+Keith Choper (via Zoom) John Weller, Planning Director
+Dan Cote Patrick Gorman, Township Planner
+Priyanka Gupta Pam Gural-Bear, Township Manager
+
+Denise Jones
+Virginia Kerslake
+Todd Rouse
+
+CALL TO ORDER
+
+Vice-Chair Denise Jones called the meeting to order at 6:20 p.m. and asked all to rise for
+the pledge to the flag and for a moment of silence in memory of the sacrifices made by our
+military service members and first responders.
+
+PUBLIC COMMENT
+
+There was no public comment on items not on the agenda.
+
+PLANS
+
+None.
+
+OLD BUSINESS
+
+1. Review of the draft ordinance for data centers (continued from June 16")
+
+Mr. Weller noted the principal changes to the previous version of the draft as directed by
+the Commission and indicated by the text in red. The first was an amendment to the Noise
+Disturbance Ordinance to add a sound limit for C-weighted decibels (dBC), which addresses
+the low frequency hum/vibration characteristic of data centers. He noted that it was in a
+different ordinance so that it will apply to all uses, not just data centers. He previously
+recommended a limit of 60 dBC, but the Commission asked if it could be lower. Mr. Weller
+reported that Staff research revealed that, while the range of 50 to 60 decibels is considered
+normal, research by the NOISE Project funded by the National Science Foundation found
+that prolonged exposure to levels above 50 decibels leads to negative impacts on stress
+levels, heart disease, and sleep quality. Mr. Weller said that, based upon this finding, he
+was comfortable with a 50 dBC limit.
+
+Mr. Weller next reviewed three maps illustrating the areas eligible for data center devel-
+opment based upon a separation requirement of 1,000 feet from various sensitive receptors.
+Map 1 is the most restrictive, with the 1,000-foot separation applied to churches and edu-
+cational uses (including the Collegium School athletic fields along Clover Mill Rd.) in addition
+to the R-1 and O/R zoning districts. It leaves about 19 acres eligible for data center devel-
+opment, including 12 acres constrained by floodplain.
+
+
+Map 2 is similar to Map 1, but it excludes the Clover Mill Rd. athletic fields as a sensitive
+receptor. This increases the gross acreage of the eligible area to about 65 acres, but there
+are still extensive floodplains with only about 18.2 acres outside the floodplain area,
+
+Map 3 is the least restrictive, showing the effect of the 1,000-foot separation distance from
+only the R-1 and O/R zoning districts and no consideration of sensitive receptors. This
+increases the total eligible area to about 98 acres, 48 of which are not in the floodplain.
+Mr. Weller noted that the two westernmost eligible lots, with a total area of about 30 acres,
+are mostly occupied by a quarry operation, making redevelopment extremely difficult.
+
+Mr. Weller advised that he is not comfortable with Map 1 as he feels it leaves the Township
+vulnerable to an exclusionary challenge. Ms. Kerslake liked Map 2 noting that it has addi-
+tional separations that Map 3 does not have. Mr. Choper said he liked Map 1 but agreed it
+was more open to a challenge.
+
+MOTION: To adopt Map 2 as the Planning Commission recommendation.
+(Rouse/Kerslake)
+
+ACTION: Passed, 6-0
+
+Discussion then moved to the proposed text of the draft Ordinance. Ms. Kerslake said the
+text looks solid. Mr. Choper suggested that the description of water usage on p.3 should
+include not just the volume of consumption, but also the consumption rate and character-
+istics of wastewater. Regarding the latter, Mr. Weller responded that a data center would
+be considered an industrial user and would be required to satisfy DARA requirements and
+provide pre-treatment if DARA found it necessary. Such users also need to coordinate the
+Township Public Works Department and to comply with DEP regulations. For these reasons,
+addressing wastewater quality in the Zoning Ordinance is unnecessary.
+
+Mr. Choper asked if “data center” refers to just the building(s) or the entire site. Mr. Weller
+said the definition indicates a building but also includes accessory uses (like back-up energy
+sources) that may be in a separate building or buildings. The definition does not include
+the entire site up to the property lines.
+
+Mr. Choper asked if the Township meets the noise limit of 50 dBC now. Mr. Weller responded
+that noise violations are typically enforced in response to complaints. He added that the
+Noise Disturbance Ordinance already includes a number of exceptions to noise limits,
+including things like construction noise, lawn mowers, and emergency sirens. Most of these
+are limited to specific hours.
+
+Mr. Rouse expressed concern over the compliance component and wanted stronger language
+than “operator will bring into compliance.” He suggested a provision to shut down the
+operation until brought into compliance. Mr. Weller said the Township does not have the
+legal authority to do that: we can only impose fines, with the dollar amount limited by the
+state. Ms, Jones suggested establishing a timing limit, but this would still only incur a daily
+fine. Ms. Kerslake noted that this is why separation distance is so important.
+
+Mr. Rouse asked if the Township could hold a bond until the operator comes into compli-
+ance. Mr. Weller responded that the draft ordinance requires data center operators to
+provide financial security for the decommissioning and closure process.
+
+
+Mr. Choper asked if the Use & Occupancy (U&O) permit could be an enforcement tool. Mr.
+Weller said that a U&O is required before occupancy and operations begin to confirm that
+the facility has been built as shown on the approved plan and in compliance with Township
+regulations, Ms. Kerslake suggested a requirement that the U&O not be issued until the
+facility has demonstrated normal operations. Mr. Gorman suggested inspections at more
+than one point in operations similar to other developments that may be inspected at 80%
+occupancy and then again at full occupancy to determine if any modifications are needed
+and require them to be made. Mr. Weller noted that paragraph 5(f) on p.6 of the draft
+requires the data center operator to submit a post-construction report documenting the
+noise and vibration generated, specifically noting the noise and vibration generated during
+testing of back-up power equipment and cooling equipment. This report is to be provided
+within 3 months of the first August 31 that the data center is in operation - as August is
+generally the hottest month of the year so the cooling systems would presumably be running
+at maximum load. Ms. Jones agreed with the deletion of the word “fully” in paragraph 5(f),
+p.6, so an operator could not evade the requirement by claiming that the facility was only
+95% operational, for example.
+
+Ms, Gupta related an incident where a data center received its permit, but the electric
+connection was never made, and the facility has been running on generators for the last 10
+months. Ms. Kerslake responded that this would be a violation of our draft Ordinance, which
+prohibits primary energy sources as part of the facility: back-up generators are only an
+accessory use. Ms. Gural-Bear added that the Township would confirm that everything was
+operational before issuing the U&O permit. Mr. Rouse asked about a provision requiring
+that the facility be connected to permanent power before a permit is issued. It was noted
+that this concern is addressed in sub-section C on p.2, which prohibits primary energy
+sources as an accessory use. Mr. Choper noted that paragraph D(2) on p.4 requires data
+center applications to provide information about both their primary and back-up energy
+sources, He also suggested checking the language in paragraphs D(2)(a) and D(2)(e) where
+it appears that the words “power” and “energy” are used interchangeably.
+
+Mr. Weller suggested a change to paragraph D(3)(b) on p.5, to add the words “property
+accommodating” before the words “church or educational use” to clarify that the separa-
+tion distance is to be measured from the property line and not the building.
+
+Mr, Gorman suggested the Township Solicitor review the definition of “church.” Mr. Weller
+responded that the Township Solicitor will review the entire draft before its adoption.
+
+Referencing p.4, Mr. Choper suggested that we require applicants to provide information
+about atmospheric discharges from the data center, particularly if it will use an evaporative
+cooling system. He noted that vapor produced by these systems is not necessarily pure
+water but may contain chemicals. Mr. Weller said he will add a provision to require this
+information as part of the conditional use submission.
+
+Mr. Choper asked if the term “facility” is defined: does it refer to the building or the entire
+acreage of the site? Mr. Weller said it is understood to refer to the developed portions of a
+property. Mr. Weller said this has not been an issue, but he said that the point is well taken
+and he will research a definition.
+
+Mr. Weller noted that the cost of a professional consultant to review a noise and vibration
+study on behalf of the Township would be borne by the Applicant and is already addressed
+in our standard Reimbursement Agreement.
+
+
+In summary, changes to be made include:
+e Define the term “facility;”
+
+e Require the conditional use application to include information about atmospheric
+discharges;
+
+e Revise the language in paragraph D(2)(b) to define the area shown on Map 2 as
+eligible for development with data centers (the map is not to be included in the
+Ordinance);
+
+e Revise paragraph D(2)(b) to insert the words “property accommodating” before the
+phrase “church or and educational use;” and
+
+e Minor wordsmithing as may be needed.
+
+Mr. Weller said that he will prepare another red-line version of the draft ordinance with the
+changes agreed upon this evening, including implementing the eligible area shown on Map
+2, for a final review by the Commission at the July 14 meeting. He added that the only
+other item on the agenda that evening is a citizens’ petition from the Exton Walk community
+for an amendment to the Zoning Ordinance.
+
+Resident Swati Pradhan of 109 Commerce Dr. asked about the trees in the area. Mr. Weller
+explained that the Township has a compensatory planting requirement that requires devel-
+opers to inventory existing trees and to replace any that are to be removed to accommodate
+a proposed development, based upon the diameter of the tree removed. Developers must
+either accommodate the new trees as part of their project, plant them on Township prop-
+erty, or pay a fee to the Township tree bank equivalent to the installed cost of the required
+trees.
+
+Ms. Kerslake and Mr. Choper thanked Mr. Weller and Mr. Gorman for their work developing
+the maps that were so instrumental in helping the Commission members visualize the impact
+of various scenarios and reach consensus on the best language for the amendment.
+
+V. © ANNOUNCEMENTS
+None.
+
+ADJOURNMENT:
+
+The meeting adjourned at 7:10 p.m.
+
+Weller, AICP
+irector of Planning & Zoning

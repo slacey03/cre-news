@@ -1,0 +1,220 @@
+
+AN ORDINANCE OF THE BOARD OF SUPERVISORS OF WRIGHT TOWNSHIP, LUZERNE COUNTY, PENNSYLVANIA, AMENDING AND UPDATING THE WRIGHT TOWNSHIP ZONING ORDINANCE TO PERMIT DATA CENTERS AND ASSOCIATED FACILITIES WITHIN THE I-1 GENERAL INDUSTRIAL DISTRICT AND ESTABLISHING SUPPLEMENTAL USE REGULATIONS FOR DATA CENTERS UNDER A NEW SECTION § 145802.
+WHEREAS, the Board of Supervisors of Wright Township, Luzerne County, Pennsylvania (the "Township") is authorized by the Pennsylvania Municipalities Planning Code to regulate zoning and land development; and
+WHEREAS, the Board of Supervisors seeks to regulate the development of Data Centers in a manner that supports economic development while preserving the rural and suburban character, environmental quality, public health, safety, and welfare of the Township by establishing clear definitions, permitted locations, and development standards for such uses;
+NOW, THEREFORE, BE IT ORDAINED AND ENACTED by the Board of Supervisors of Wright Township, Luzerne County, Pennsylvania, as follows:
+
+SECTION 1. AMENDMENT TO DEFINITIONS § 145-202
+Section § 145-202 is amended to add the following definitions:
+Adverse Impact. A measurable, demonstrable, and material negative effect on groundwater quantity or quality, off-site well static water levels, neighboring property noise levels, air quality, traffic safety, or public infrastructure. For groundwater, “Adverse Impact” includes measurable drawdown of an off-site well resulting in a reduction in static water level greater than five (5) feet or any material reduction in well yield as verified by a hydrogeologic study.
+Data Center: Facility (a building or buildings or any portion thereof) primarily used for the housing and centralized storage, management, dissemination of digital data and information. Including any place that stores data, provides access to data, processed data, hosts websites, offers cloud computing as a service, networking stores computer and communications equipment, servers, storage, UPS, and disaster recovery functions on a single tract or unified development and similar activities. This definition includes but is not limited to, facilities commonly referred to as server farms, web hosting facilities, cloud computing centers, AI center and crypto-mining centers and it’s specifically characterized by its use of large amounts of electricity and large amounts of water for cooling and operational purposes
+Data Center Accessory Structures & Uses: A structure or portion of a structure on the same lot as a Data Center. This may include, but is not limited to, administrative offices, security buildings, maintenance facilities, cooling towers, generators (excluding power substations defined separately), and fuel storage tanks. Also includes utilities, substations, water towers, mechanical equipment, environmental controls, redundant power/data connections, and security devices located with a Data Center.
+Data Center Campus A contiguous or non-contiguous parcels of land under singe owner control, containing two or more Data Centers, Data Center Accessory Structures and/or Data Center Power Substations, operated as an integrated facility.
+Data Center Substation: Infrastructure converting and distributing electricity to Data Center facilities, either on-site or off-site primarily dedicated to or significantly expanded to serve the power demands of a Data Center. This includes but is not limited to transformers, switchgear, circuit breakers and associated equipment necessary for the transmission and distribution of high-voltage electrical power to a Data Center
+Disaster Recovery Facility: Building used to continue business operations during disasters, including digital storage of records.
+Portable Generator: Engine-driven device for temporary electric power, not permanently installed. Must meet Tier IV diesel standards and noise limits.
+Portable Turbine: Mobile wind-powered device capable of generating electricity, not permanently installed.
+Full Cut-Off Fixture A lighting fixture that is designed and installed in such a way that no light is emitted at or above a horizontal plane running through the lowest point of the fixture’s light emitting source.
+Light Trespass The shining of light produced by a luminaire beyond the boundaries of the property on which it is located.
+Lumen A unit of measurement for the total amount of visible light emitted by a light source.
+Community Incentive Package: Programs or contributions to public safety, health, education, community amenities, or infrastructure enhancements designed to offset project impacts and promote Township welfare. Must be proportional to project impact and enforceable via Developer’s Agreement.
+
+SECTION 2. AMENDMENT TO § 145-508 – I-1 INDUSTRIAL DISTRICT
+A. Permitted Conditional Uses
+1.)The following uses are hereby added to the list of Conditional Uses in the I-1 Industrial District:
+Data Centers
+Data Center Accessory Uses/Structures
+Disaster Recovery Facilities
+Data Center Power Substation
+Data Center Campus
+These uses are permitted only by Conditional Use approval in accordance with § 145-802 JJ.
+B.Required Conditional Use Submission Requirements – DATA CENTER, DATA CENTER ACCESSORY STRUCTURE/USES, DATA CENTER POWER SUBSTATION, DATA CENTER CAMPUS
+This section shall apply to all proposed Data Centers, Data Center Accessory Uses, Disaster Recovery Facilities, and Substations proposed in the I-1 District.
+1. Applicability
+The following submission requirements apply exclusively to Conditional Uses classified as Data Centers under §145-802 JJ. These requirements are in addition to all standard Conditional Use submittals required by this Zoning Ordinance.
+2. Purpose
+These requirements are intended to allow the Township to evaluate the potential impacts of high-intensity industrial uses while supporting economic development and protecting public health, safety, welfare, and the rural-suburban character of the community.
+3. Required Studies and Documentation
+Applicants for Conditional Use approval of a Data Center shall provide, as part of their application:
+a. Site Plan in accordance with the Township’s SALDO requirements.
+b. Traffic Impact Analysis, if applicable, detailing anticipated trips, peak hour impacts, and mitigation measures.
+c. Stormwater and Floodplain Assessment, demonstrating compliance with Township and state regulations.
+d. Noise Analysis, reflecting anticipated operational noise levels and proposed mitigation measures in accordance with the Township Code.
+e. Utility and Infrastructure Report, including water, sewer, electric, and communication systems, and demonstrating capacity to serve the proposed use without adverse impact.
+f. Environmental Impact Assessment, addressing potential impacts on air quality, wildlife, vegetation, and other sensitive resources.
+g. Emergency Management and Fire Safety Plan, including access for emergency vehicles, fire suppression systems, and any special considerations for high-density electrical equipment. 
+h.The Zoning Hearing Board or Township may require additional studies or information in its discretion.
+4. Waiver or Modification of Requirements
+The Zoning Hearing Board may waive or modify any submission requirement under this section if the applicant demonstrates that it is:
+Not applicable to the proposed project, or
+Unnecessary to evaluate the Conditional Use request.
+C. Dimensional Requirement Exceptions DATA CENTER, DATA CENTER ACCESSORY STRUCTURE/USES, DATA CENTER POWER SUBSTATION, DATA CENTER CAMPUS
+Minimum lot size and maximum building height for these uses shall be governed by § 145-802 JJ rather than general I-1 zoning standards.
+
+SECTION 3. ADDITION OF § 145802 JJ – DATA CENTER, DATA CENTER ACCESSORY STRUCTURE/USES, DATA CENTER POWER SUBSTATION, DATA CENTER CAMPUS
+The following new section is added to the Zoning Ordinance:
+A. Applicability
+This section shall apply to all proposed Data Centers, Data Center Accessory Uses, Disaster Recovery Facilities, and Substations proposed in the I-1 District.
+B. Building Restrictions
+Minimum Tract Size: 50 contiguous acres. (adjacent parcels under common ownership may be counted)
+Maximum Floor Area: 500,000 square feet. (multiple buildings may be permitted but each building may not exceed the max. square footage)
+Maximum Height: 45 feet, including rooftop equipment.
+Setbacks:
+No structure within 300 feet of a residential zoning district or existing occupied residential property.
+Loading docks and truck areas must also meet this setback.
+Expansion: Any expansion of over 10% of the originally approved footprint or utility load requires amended Conditional Use approval.
+C. Utility and Infrastructure Requirements
+General
+A utility capacity letter is required from each provider.
+Approval will not be granted unless infrastructure can accommodate the proposed use without adverse impact to the surrounding development.
+Cumulative impacts of existing or proposed data center projects shall be considered during approval.
+Utilities/Power – Feasibility letters from providers; underground lines; document regional impacts. Must demonstrate no adverse impact on local grids.
+Water Supply – Feasibility study required, Township Engineer and PA DEP approval. Must demonstrate no adverse impact on local water supply/quality.
+Wastewater – Adequate disposal for domestic and cooling/industrial; approval by SEO/Township Engineer/ PA DEP. Incudes public sewer capacity verification.
+D. Portable Generators
+Tier IV diesel; muffler/enclosure; limited testing hours; noise <= 65 dBA (day)/ <= 65 (night) measured at property line using ANSI standard meters. Testing to be paid for by owner. Exceptions allowed by EMA approval for emergencies which must be temporary in nature.
+E. Portable Turbines
+Max 2 per parcel; setbacks 75 feet from property line; 10 days/year without Temporary Permit; noise compliant. Must be secured, functional braking.
+
+F. Noise, Sound, and Testing Restrictions
+Noise Levels
+A.) Maximum noise generated shall not exceed the following limits when measured at any property line of the lot.
+  Day (7 am–7 pm):  65 dBA
+ Night (7 pm–7 am): 55 dBA
+24-hour time weighted average noise (twa) shall not exceed the following limits when measured at any property line of the lot
+Any 24-hour period 60 dBA (decibels A- weighted)
+B.) Compliance with these noise standards shall be determined by a qualified acoustical engineer approved by the Township at the expense of the applicant. Measurements shall be taken in the late fall or winter when the leaves are off the trees to accurately reflect the respective noise level requirements have been met.
+C.) The applicant/acoustical engineer shall submit a noise study demonstrating compliance with these standards, both for initial operation and any proposed expansions. The Township may require ongoing noise monitoring and testing.
+2. Noise Attenuation Construction Data Center buildings shall be constructed utilizing materials and design techniques specifically engineered to minimize noise propagation from internal operations to the property lines. Building plans shall include details demonstrating how the building’s construction contributes to meeting the Township’s noise standards, subject to review and approval by the Township engineer.
+3. Post Project As Built Noise Study Upon completion of construction, the applicant shall submit a post project as built noise study prepared by a qualified acoustical engineer. This study shall verify the actual noise levels generated by the Data Center, Data Center Accessory structures and Data center power substations to comply with the established noise limits at the property line.
+Noise monitoring required for generators and turbines, Township may require continuous remote monitoring cost to be borne by owner.
+Violations of noise limits of equipment testing times may result in fines and corrective orders.
+4. Generator Testing:
+Will require a detailed statement of impact including, but not limited to, noise, emissions and vibration. Periodic testing of standby generators shall be conducted exclusively during daytime hours (7:00 AM to 7:00 PM), excluding federal holidays, to minimize disruption to surrounding properties. No overnight testing is permitted. The schedule and duration of such testing shall be submitted to the Township for review and approval.
+Violations are subject to daily fines and potential revocation of permits.
+G. Vibration, Air Quality, and Water Use
+Professional studies required to be submitted by applicant. Peer review at Township discretion.
+Water Supply Requirements:
+The applicant shall submit an analysis of raw water needs (groundwater or surface water) from either private or public sources, indicating quantity of water required.
+If the source is from a municipal system, the applicant shall submit documentation that the public authority will supply the water needed.
+If the data center is to rely upon nonpublic sources of water from the same property, a water feasibility study will be provided. The purpose of the study will be to determine if there is an adequate supply of water for the proposed data center and to estimate the impact of the data center on existing wells in the vicinity. No data center shall be approved without sufficient water and/or for a use that poses adverse impact on existing wells in the vicinity. A water feasibility study shall include the following minimum information:
+Calculations of the projected water needs, including but not limited to, flow rates
+A hydrogeological map of the area with a radius of at least one mile from the site
+The location of all existing and proposed wells within a minimum of 3000 feet from any property line, with a notation of the capacity of all high-yield wells
+The depth of all wells within a minimum of 3000 feet from any property line should be recorded
+A baseline of water quality for all wells within a minimum of 3000 feet from any property line will be recorded
+The location of all streams and other bodies of water within a minimum of 3000 feet from any property line and all known point sources of pollution
+Based on the geologic formation(s) underlying the site, the long-term safe yield shall be determined
+A determination of the effects of the proposed water supply system on the quantity and quality of water in nearby wells, streams, and the groundwater table
+Identification of how water will be recycled and/or released into surrounding water bodies or air
+A determination of how the recycling/release will impact the surrounding areas of the township
+3000-foot minimums above may be extended at the discretion of the township supervisors after review of the initial study.
+d) Any well at a depth which could be considered at risk of adverse impact with the additional water usage will be improved at the expense of the applicant prior to operations.
+e) The Study will be conducted by a qualified firm chosen by the Township; the cost of the study will be borne entirely by the applicant.
+f) The applicant shall provide proof of review and approval from the Susquehanna River Basin Commission (SRBC), Department of Environmental Protection (DEP) and any other applicable authorities.
+g) Quarterly reporting will be required to confirm that the water usage is at or below the stated water needs from the application. Reporting will be done at the expense of the applicant by a third party agreed upon by the Township and the applicant.
+h) Required Bonding: A bond shall be required from the applicant to cover any and all costs associated with the installation and/or upgrade of any necessary water supply infrastructure. The minimum bond amount shall be three million dollars ($3,000,000). The Township, upon review of the water supply impact studies, may require a higher bond amount if deemed necessary to fully cover potential infrastructure costs.
+2.Emissions Compliance All fuel storage facilities shall comply with all applicable federal, state and local regulations including but not limited to those pertaining to air quality, hazardous material and environment protection.
+3.Proof of compliance, necessary permits and renewals from Department of Environmental Protection (DEP), National Fire Protection Association (NFPA) and any other relevant regulatory agency shall be provided to the Township.
+H. Lighting
+Outdoor Lighting Standards
+Purpose  
+To permit the use of outdoor lighting for nighttime safety, utility and enjoyment.
+To minimize light pollution, glare, and light trespass onto adjacent properties
+To conserve energy by promoting efficient lighting design.
+To preserve the nighttime environment and residential character of the Township.
+Applicability – These standards shall apply to all new and replacement outdoor lighting fixtures installed on a property, except for those specifically exempted in this Ordinance.
+General Requirements
+All new and replacement outdoor lighting fixtures shall be full cut-off fixtures.
+All outdoor lighting shall be directed downwards and shielded in such a manner that the light source is not directly visible from any property line or public right of way.
+The total illumination on any adjacent residential property line, measured at ground level shall not exceed .5-foot candles.
+Reflected Light
+The property owner or developer shall take measures to minimize glare and reflected light from any surface within the developed area, including building facades, parking lots and other hardscapes.
+Building materials, particularly for facades with significant surface area facing a public right of way or residential properties, shall be selected to have a low reflectance value to minimize glare from streetlights or other light sources.
+Any proposed high gloss or highly reflective surface materials shall be subject to Township review and may be required to be replaced with a less reflective alternative.
+Prohibited Lighting
+Upward facing spotlights or floodlights, except for temporary, special event lighting with prior approval.
+Searchlights or similar high intensity fixtures used for advertising or attraction.
+Lighting that creates a direct glare source from any public road or adjacent residential approval.
+A lighting plan shall be submitted for review and approval as a part of any land development, subdivision or building permit application for nonresidential uses. The plan shall include fixture specifications, a photometric plan demonstrating compliance with these standards and a description of proposed materials designed to minimize reflective light.
+I. Additional Environmental Standards
+Noise and Vibration: Must not cross property lines.
+Air Quality: Must comply with all state and local emissions standards.
+Water Supply Feasibility Study: Required.
+Wastewater Plan: Required and reviewed by Township Engineer/SEO.
+5. Compliance: with 145-315 Required.
+J. Screening and Buffers
+Setbacks: 300-foot minimum from residential districts.
+Buffers:
+Continuous vegetation buffer, with a width of 50 feet shall be established and maintained along all property lines of any lot contain a Data Center, Data Center Accessory Structure or Data Center Power Station
+Must provide 75% visual opacity year-round within 3 years. 
+Buffer should consist of a mix of native evergreen and deciduous trees and shrubs with a minimum height of 4 feet when plated and designed to provide year-round screening. The planting plan for the buffer shall be subject to review and approval by the Township.
+Buffer areas must not be used for parking, storage or other non-screening purposes.
+Fencing: Solid fencing. No chain link or barbed wire along public roads. Subject to Township inspection.
+Rooftop Equipment: Must be fully screened or hidden.
+Refuse Areas: Must be fully enclosed.
+Working Order:
+1.) Fences, mechanical equipment, and refuse areas must remain properly maintained; failure may result in fines and Township-mandated corrections
+2.) Landscaping buffers must be maintained; replacement of plaints within 6 months is required.
+K. Design Guidelines
+Facade Design: Must include articulation every 150 feet (e.g., fenestration, materials change, green wall).
+Green Wall: May substitute for up to 50% of fenestration.
+Fenestration Coverage: 30% minimum on primary façades.
+L. Traffic Impact
+A study shall be submitted to demonstrate traffic impacts are within tolerances and emergency access is ensured. Traffic must not adversely affect local roads.
+M. Hours of Operation for Ancillary Activities
+Non-essential activities (deliveries, maintenance) must occur between 7:00 AM and 7:00 PM, Monday through Saturday.
+N. Community Incentive Package
+Applicant must submit a binding Community Incentive Package as part of the application.
+The Township may require the terms be recorded in a Developer’s Agreement.
+The community development package should be negotiated, proportional, legally tied to public welfare, education, health or infrastructure improvements.
+O. Emergency Response
+Emergency Response Plan: the applicant shall prepare and submit an Emergency Response Plan (ERP) to the municipality.  This plan shall be subject to review and approval by the Township Supervisors and authorities having jurisdiction designated by the Township. At a minimum the ERP shall include:
+A. Identification of all potential hazards associated with the use
+B. Written procedures for responding to fire, explosion, chemical release, or other emergencies
+C. Contact information for facility representatives available 24 hours a day.
+D. Site layout diagram showing access routes, fire hydrants, utility shutoffs, and emergency equipment locations.
+E. Procedures for evacuation of employees, residents, or the public, if applicable.
+F. Notification protocols for local emergency services, municipal officials, and regulatory agencies.
+G. A schedule for employee training and periodic drills.
+2.Emergency Responder Training: Prior to the issuance of a Certificate of Occupancy, the applicant shall provide and fund specialized training and necessary equipment for the Township’s fire department and other relevant emergency responders regarding the unique hazards and operational characteristics of the Data Center facility. This training shall cover, but not be limited to, emergency shutdown procedures, hazardous materials handling (if applicable), access points, and specific fire suppression system operations. Ongoing training shall be provided by the applicant periodically thereafter as deemed necessary by the Township Supervisors and authority(s) having jurisdiction designated by the township supervisors, to ensure continued preparedness.
+3. Fire Safety Plan: Required and must meet NFPA standards.
+4. Battery Storage: Must comply with NFPA 855.
+5.Hydrants: Storz fittings required.
+6. Knox Box: Required on all structures.
+P. Power Supply, Distribution, and Transmission
+1. Utility Supply Confirmation
+The applicant shall provide a written letter from the primary electric utility confirming the availability of sufficient electrical capacity to serve the proposed Data Center, including peak demand, redundancy, and any anticipated impact on surrounding properties or the local grid.
+The Township may require independent review of the utility confirmation by a qualified engineer at the applicant’s expense.
+Failure to provide satisfactory confirmation may result in denial or suspension of any approval.
+2. Onsite Power Generation
+Onsite power generation (diesel, natural gas, or other sources) shall be strictly limited to emergency backup only and shall not be used for normal operations.
+Backup generation shall comply with all applicable environmental, noise, and emissions standards, and operation shall be restricted to actual emergency events or routine testing as approved by the Township.
+Routine testing of backup generators may occur during daytime hours (7:00 AM–7:00 PM) only, unless otherwise approved by the Township for emergency preparedness.
+3. Transmission and Distribution Infrastructure
+All new or upgraded electrical transmission or distribution infrastructure required to serve the Data Center shall be designed and constructed to minimize visual impacts on surrounding properties and public rights-of-way.
+Undergrounding of lines shall be required where feasible, taking into account soil conditions, utility requirements, right-of-way access, and reasonable cost. If underground installation is impractical, overhead lines may be permitted with justification and Township approval.
+The applicant shall demonstrate that any proposed transmission or distribution upgrades will not adversely affect the reliability or safety of the existing electrical system. An independent engineering review may be required at the applicant’s expense.
+4. Substations
+Any new or expanded electrical substation serving a Data Center shall be sited and designed to minimize impacts on adjacent properties, including visual screening, setbacks, and noise mitigation.
+Substations shall comply with all applicable local, state, and federal safety and environmental regulations.
+5. Compliance and Monitoring
+The Township may require periodic reporting or monitoring to verify that the Data Center’s power use and backup generation comply with this section.
+
+SECTION 5. Land Development Compliance
+All Data Centers, Data Center Accessory Structures, Data Center Power Substations, and Data Center Campuses shall comply with the Wright Township Subdivision and Land Development Ordinance (SALDO). Conditional Use approval under this Section shall not be construed as approval of any subdivision or land development and shall not relieve the applicant from obtaining and complying with all SALDO requirements, permits, or other approvals.
+
+SECTION 6. Applicant
+Any reference to applicant shall mean owner, developer or any other party responsible for the current operation of DATA Center, Data Center Accessory Structure, DATA Center Power Substation or Data Center Campus.
+
+SECTION 7. SEVERABILITY & REPEALER
+If any provision (section, subsection, sentence, clause phrase or portion) of this Ordinance is held to be unconstitutional by a court of competent jurisdiction or invalid for any reason, the remaining provisions shall be considered distinct and separate and remain in full force and effect and such holding shall not affect the validity of the remaining portions.
+All ordinances or parts thereof inconsistent with this Ordinance are hereby repealed to the extent of such inconsistency.
+
+SECTION 6. ENFORCEMENT
+Violations are subject to fines per the Second Township Code, Township may recover legal fees, appeal is per the MPC guidelines. Continuous monitoring is allowed, and corrective measures are enforceable. 
+
+SECTION 9. EFFECTIVE DATE
+This Ordinance shall become effective upon enactment and after the expiration of the appeal period pursuant to the Pennsylvania Municipalities Planning Code.
+
+ORDAINED AND ENACTED this 29 day of December, 2025.

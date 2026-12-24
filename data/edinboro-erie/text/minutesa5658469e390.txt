@@ -1,0 +1,524 @@
+Borough of Edinboro
+Council Meeting Minutes
+May 11, 2026
+
+CALL TO ORDER:
+The meeting was called to order at 6:32 PM.
+
+Pledge of Allegiance
+
+ROLL CALL:
+Council members present were Pat Davis via phone, Amanda Frantz-Mamani, Mark Eisert, Mary Ann
+Horne, Aaron Gast, and Jane Crawford. Junior Council Member Ella Dudinsky was also present.
+
+Also present were Melissa Moreland and Solicitor Tim Wachter. Citizen present was MJ Campbell,
+Mary Ann Mook, Pat Kloskee, Steven Spiller, Lance Welliver, Nancy Crawford, George Gast, and Mary
+Ann Schenck.
+
+Absent was Braydan Hartshorn, Junior Council member.
+
+COUNCIL MEMBER APPOINTMENT:
+George Gast — Appointed 6-0 - Melissa Moreland, public notary giving the borough officers oath of
+office.
+
+APPROVAL OF MINUTES:
+Amanda Frantz-Mamani moved to approve the minutes for April 13, 2026, regular meeting as
+presented. Jane Crawford seconded by, and the motion passed 7-0.
+
+PUBLIC PARTICIPATION: None
+
+MULTI-MUNICIPAL RECREATION & PARK PLAN PRESENTATION:
+
+Lance Welliver, CPRP gave presentation about the possibility of adding parks and rec director.
+
+He suggested that Washington township and the borough could use grants to afford this position.
+
+It was suggested by the solicitor (Tim Wachtor) that we utilize grants from ECGRA to help with funding
+past the DCNR grants.
+
+OLD BUSINESS:
+1) None
+
+COMMITTEE REPORTS:
+1) Finance Committee - Chair Pat Davis
+a) Approve payroll paid: 04/28/2026 totaling $90,637.32 and 04/14/2026 totaling $97,579.58
+~ Pat Davis motioned to approve, seconded by Mary Ann, motion passed 7-0
+b) Approve bills paid: 05/11/2026 totaling $43,592.49 and 04/27/2026 totaling $222,797.18
+- Pat Davis motioned to approve, seconded by Mary Ann, motion passed 7-0
+2) Ordinance Review Committee - Chair Mary Ann Horne — George Gast will be a part of the
+ordinance committee and plan to have a meeting soon.
+3) Personnel Committee - Chair Amanda Frantz-Mamani - none
+
+May 11°, 2026, Council Meeting Minutes
+
+
+4) Public Safety - Jane Crawford - None
+
+5) Recreation / Lake / Environment - Chair Aaron Gast - none
+
+6) Streets, Buildings, and Grounds — Chair Mark Eisert 99 & Normal light/intersection, can we
+make it a blinker light until we can get it updated and properly functioning.
+
+SOLICITOR REPORT: Erie County Gaming Grants for parks and recreation.
+
+MANAGER REPORT:
+
+SCADA Water System
+
+| want to take a few minutes to walk through what’s been going on with the Water Department's
+SCADA system, why I’m moving forward with a replacement, and how we’re paying for it.
+
+Over the past several months, we’ve been dealing with increasing problems with our existing SCADA
+system — that’s the control system that lets our facilities talk to each other and run automatically. At
+first, these were occasional glitches. Lately, they’ve become frequent enough that they’re no longer
+something we can chalk up to normal wear and tear.
+
+What we’re seeing now are failures at the PLC level — the controllers that actually run motors, valves,
+and chemical feed systems. At the Air Stripping Tower, for example, we’ve had motors showing RPMs
+when they’re not running at all, motors stopping without being told to stop, and readings that don’t
+make physical sense. The only way to temporarily fix those issues has been to shut down and reboot
+the SCADA cabinets, and even then, that fix lasts for shorter periods of time.
+
+At the Water Plant, we had an incident where an automatic valve didn’t close when tank levels
+required it, which put us close to an overflow at the Sherrod Hill Tank. Staff had to respond in the field
+to prevent that. During the same event, parts of the chlorine system — including the booster pump
+and flow pacing valve — wouldn't operate until the SCADA system was reset. That’s not a position we
+want our operators to be in, especially when it comes to disinfection and public health.
+
+As a workaround right now, the plant is being run continuously instead of using its normal automatic
+fill-and-stop sequence. That reduces the strain on the failing controllers, but it’s not efficient, and it’s
+not something we can rely on long-term. It also increases the need for constant monitoring, which
+our staff has been doing an excelient job with — but that’s not a sustainable way to run critical
+infrastructure.
+
+At this point, continued patch-and-repair just doesn’t make sense. We’re spending more time
+chasing failures, and the risk of a serious operational issue keeps going up. From a management
+perspective, that’s the point where replacement becomes the responsible option.
+
+Council has received a proposal from Plant-IQ to replace the existing SCADA system and associated
+control equipment. The total cost for that work is $62,488. This isn’t just swapping out a computer —
+it modernizes the PLCs at the plant, the stripping tower, and the tanks, improves communications
+between facilities, and restores reliable automation so operators aren’t forced into constant manual
+intervention.
+
+In terms of funding, | intend to cover this cost using money already budgeted within the Water
+Department — specifically from the potholing line item. Those funds were originally set aside for
+identifying unknown lead service lines. Since then, we’ve gained alternative methods to obtain that
+information, and potholing is no longer necessary for that purpose. Reallocating those dollars lets us
+address a real, immediate infrastructure need without increasing the overall Water budget or taking
+on unnecessary excavation work.
+
+May 11°", 2026, Council Meeting Minutes
+
+
+Bottom line: this is about reliability, safety, and avoiding a bigger problem down the road. The current
+system is no longer dependable, and our operators are spending too much time working around it
+instead of letting it do what it’s supposed to do. Replacing it now puts us back on stable footing and
+reduces the risk of service interruptions or regulatory issues.
+
+The Borough is working with Piant-IQ currently to get a timeline on this project, and | will continue to
+keep Council updated as this replacement project progresses forward.
+
+Techworx & Armstrong IT Project
+
+| wanted to take a moment to close the loop on the technology project we’ve been working through
+with Techworx and Armstrong.
+
+This is a project that actually started about a year ago, and it wrapped up just this past week. It
+involved connecting new computers across all Borough departments, running new internet lines for
+the Police Department, and upgrading our phone system.
+
+Like most technology projects, this one didn’t happen all at once. It was phased, coordinated around
+day-to-day operations, and in some cases had to be worked around people still doing their jobs while
+systems were being changed out. That’s part of why it stretched over a longer period of time, but it
+was done that way intentionally to avoid disruptions to service.
+
+The end result is something staff are already feeling. The new computers are faster and more reliable,
+the Police Department now has improved connectivity with dedicated lines that better support their
+operational needs, and the phone upgrades have made internal and external communication more
+consistent across departments.
+
+This was about bringing our basic infrastructure up to a level that supports how we actually work
+today — fewer workarounds, fewer slowdowns, and less time spent fighting with outdated
+equipment. From an operationat standpoint, that matters more than people sometimes realize.
+
+I’ve heard directly from several departments since this was wrapped up, and the feedback has been
+positive. Things that used to be clunky or frustrating are now just... working the way they should.
+
+| also want to recognize Techworx and Armstrong for sticking with this project over the long haul and
+coordinating across departments to get it finished properly. And | appreciate the patience from staff
+as pieces were being installed, tested, and adjusted along the way.
+
+At this point, the project is complete, systems are live, and departments are up and running with the
+upgrades
+
+Opportunity Zones
+
+| just want to give Council a brief update on Opportunity Zones and explain why this topic keeps
+coming up.
+
+Over the past couple of months, we’ve had conversations with Congressman Kelly’s office, DCED,
+and more recently staff from the Governor’s Office. A few weeks ago, the Mayor and | walked with a
+member of the Governor’s regional team along with a member of DCED through Edinboro and some
+potential development areas, including the Plum Street and Route 6N corridor. The feedback was
+positive and really centered on the fact that the Borough is organized and thinking ahead.
+
+Around the same time, DCED released updated guidance and mapping for what they’re calling
+Opportunity Zones 2.0. That guidance is still rolling out, but it gives us a clearer framework than we’ve
+had in a while.
+
+May 11", 2026, Council Meeting Minutes
+
+
+Opportunity Zones are not a grant program. There’s no funding coming directly to the Borough.
+They’re a federal tax incentive meant to encourage private investment in certain areas. When they
+work, it’s usually because they make a project that already makes sense a little easier to finance.
+
+For Edinboro, the most tangible example is the Plum Street / Route 6N site. It’s roughly 33 acres,
+mosily in the Borough, with Route 6N frontage, walkable access to downtown anc the lake, and
+zoning that already allows for mixed-use development. We’ve put together a prospectus for that site
+so that if a serious conversation starts, we’re not starting from scratch.
+
+The vision there is flexible and phased—commercial along the corridor, residential behind it,
+potentially senior or retirement-oriented housing—nothing locked in, and nothing that bypasses local
+review. Council would retain full authority over any proposal that comes forward.
+
+Right now, there’s nothing being asked of Council for action. This is informational. My goal is simply to
+make sure Council has the context before decisions ever tand in front of you. As more guidance
+comes from DCED, or if something reaches the point where Council involvement is needed, I’tl bring
+it forward early.
+
+Safety Meeting & Emergency Action Planning
+
+! wanted to give Council a quick update on our first Borough-wide safety meeting that included at
+least one employee from each department. The idea wasn’t to create another committee for the sake
+of it, but to get people who do the work in the same room, talking through safety issues that come up
+day to day.
+
+We're still early in the process, but the conversations have been productive. We’ve been touching on
+a range of topics, everything from basic workplace hazards to communication during emergencies, to
+how different departments interact when something unexpected happens. What’s been helpful is
+hearing different perspectives. Police, Streets Department, Water, Wastewater, the office Staff—
+everyone sees the building and our operations a little differently.
+
+One of the first concrete things we’re working on is an Emergency Action Plan for the Borough
+Building. Right now, pieces of that knowledge exist on—who to call, where to go, what to shut down—
+but it’s not consistently documented or shared. The goal is to change that.
+
+The plan we’re developing is meant to be practical. Things like evacuation routes, meeting points,
+roles during an emergency, and how we account for employees and the public if something happens
+during business hours. It’s about making sure people aren’t trying to figure this out for the first time in
+the middle of a stressful situation.
+
+As we work through different topics, we’ll refine procedures, identify gaps, and make adjustments
+where needed. Some changes may be small, some may take more time, but the overall goal is a safer
+workplace and clearer expectations for everyone.
+
+Overall, this is about being proactive instead of reactive and making sure we’re doing right with our
+employees and the public we serve.
+
+Police Negotiations Update
+
+Earlier this week, | formally began negotiations with the Police Union.
+
+From the Borough’s perspective, our goals are pretty consistent. We want to be fair to the officers,
+competitive enough to recruit and retain good people, and at the same time be responsible to
+taxpayers and realistic about the Borough’s long-term financial position. Those things don’t always
+line up neatly, which is why these discussions take time.
+
+May 11%, 2026, Council Meeting Minutes
+
+
+Productive negotiations usually come from clear communication and measured expectations, not
+rushing to conclusions.
+
+At this point, there’s nothing being asked of Council for action. As negotiations progress and we reach
+points where Council input or direction is appropriate, I’ll bring that forward. Until then, my focus is
+on keeping the process moving, keeping communication clear, and making sure Council is not
+surprised later in the process.
+
+Vl continue to provide updates as things develop.
+
+Community Cleanup Day
+
+| wanted to take a moment to update Council on the Community Cleanup Day that we held recently.
+lll start by saying the weather didn’t exactly cooperate. We had rain, it was cold, and it would’ve been
+very easy for people to stay home. But despite that, folks still showed up, which | think says a lot
+about the community and the pride people have in Edinboro.
+
+We had residents, volunteers, and Borough staff out across different areas picking up litter and being
+staged at several garbage drop-off sites. It wasn’t a huge crowd, but it was a committed group, and
+they made a noticeable difference. Sometimes those are the days that matter most, because the
+people who come out are there because they genuinely care.
+
+| do want to give special thanks to Sarah Schoolcraft. Sarah took the lead on organizing this year’s
+cleanup day, and she did a great job coordinating volunteers, supplies, and logistics—even with the
+weather working against us. A lot of that work happens behind the scenes, and it’s easy to overlook,
+but events like this don’t happen without someone taking ownership.
+
+From a Borough perspective, cleanup days like this are about more than just trash pickup. They help
+build connections between residents and the Borough, they reinforce shared responsibility for the
+community, and they show that even small efforts add up over time.
+
+So, | just wanted Council to be aware that the event went well, especially considering the conditions,
+and to publicly acknowledge the volunteers and staff who helped make it happen.
+
+Recycling Containers & Coordination with Tri-County
+
+| wanted to give Council an update on something we’ve been working on with our current garbage
+contractor, Tri-County Industries, specifically related to recycling containers.
+
+Tri-County has transitioned to newer trucks within the Borough that use an automated arm to pick up
+cans. That system works best—and really only works as intended—when standardized containers are
+being used. Right now, there are still some Borough residents who are not using the Tri-County-issued
+cans, which creates inefficiencies and, in some cases, safety concerns for the drivers.
+
+To help address that, the Borough has been working directly with Tri-County to incorporate recycling
+bins for those residents who aren’t currently using their containers. Our office staff has been reaching
+out to residents, answering questions, and helping them understand what their options are. It’s been
+a mix of phone calls, emails, and walk-ins, and overall, the response has been reasonable.
+Tri-County is offering two container sizes—a 96-gallon can and a smaller 36-gallon can—so residents
+can choose what best fits their household and storage situation. That flexibility has helped, especially
+for residents who were concerned about space or the size of the larger containers.
+
+From an operational standpoint, using the Tri-County containers allows their trucks to function the
+way they were designed to. It reduces manual handling, improves efficiency on the routes, and
+ultimately supports safer working conditions for the drivers. Over time, it also helps keep service
+consistent and costs more predictable.
+
+May 11", 2026, Council Meeting Minutes
+
+
+1 do want to recognize the Borough office staff for the outreach work they’ve been doing on this. These
+conversations aren’t always simple, and they’ve done a good job explaining the why behind the
+change, not just the change itself.
+
+Overall, this is about improving efficiency, safety, and consistency while working with our existing
+contractor and helping residents make the transition as smoothly as possible.
+
+Knox Law Symposium
+
+| just wanted to briefly mention that | attended the recent Knox Law Symposium, along with some
+members of Council.
+
+This is an annual event focuses on municipal government, and school districts. The topics are things
+we actually deal with—governance issues, legal trends, and risk management.
+
+Our own Solicitor Tim Wachter was involved again this year. Having someone who understands
+Edinboro and how we operate contributing to those conversations helps keep the information in
+real-world municipal experience.
+
+| will say from my perspective, attending events like this is about staying current and avoiding
+surprises down the road. A lot of municipal issues develop slowly and having that broader context
+helps us make better decisions before something becomes a problem. So Tim, | say to you and the
+Knox Law Firm, thank you for holding these Symposiums every year and including the Borough of
+Edinboro.
+
+PD Grant Meeting
+
+| wanted to take a few minutes to update Council on a conversation that came out of a meeting with
+the Police Chief regarding department equipment, specifically Tasers.
+
+As we discussed, the Tasers currently in use by the Police Department were not purchased new by
+the Borough. They were acquired years ago from another Erie County police department, and the
+units themselves were originally manufactured back in 2011. While they’ve been maintained and are
+still functioning, they are well past the age where most departments would normally be tooking at
+replacement, especially given changes in technology, safety features, and manufacturer support over
+the last decade or so.
+
+Following that discussion, | met with Spark Community Capital, the grant writing service that’s been
+assisting the Borough this year, to see if there were any grant opportunities that might help offset the
+cost of replacing the Tasers rather than relying entirely on Borough funds. Through that process, we
+did identify a funding source that fits this type of equipment purchase and aligns with law
+enforcement safety and modernization goals.
+
+Based on that, we are moving forward with an application to replace all nine Tasers currently issued
+to the department. The grant application is due in June, and we’re in the process now of pulling
+together the required information and documentation. | wanted Council to be aware of this effort,
+both so you understand the condition of the existing equipment and so you know we’re actively
+pursuing outside funding to address it in a responsible way. I’ll keep Council updated as we get closer
+to submission and once, we hear back on the outcome.
+
+May 11", 2026, Council Meeting Minutes
+
+
+Pre-Construction Meeting — Sherrod Hill
+
+Just a quick update for Council—later this week the Borough will be conducting a pre-construction
+meeting for the Sherrod Hill Project. This is the meeting where everyone sits down before work starts
+to make sure, we’re all on the same page as far as schedule, logistics, and expectations in the field.
+The project itself includes installation of a precast concrete meter pit and flow meter, along with a
+hydrant, valves, associated piping, and the construction of a small wood-framed building. There’s
+also site work, restoration, testing, and the other related items that go along with a project like this.
+Ray Showman Jr. Excavating is the contractor for the work. The pre-construction meeting is really the
+last step before mobilization, and it gives us a chance to walk through the scope, coordinate with
+staff, and address any potential issues ahead of time rather than during construction. I'll keep
+Council updated as the project moves forward and once, we have a clearer picture on timing and
+on-site activity.
+
+DCED Upcoming Vist
+
+Just one more quick update for Council—tater this week I’m meeting with the local government policy
+specialist from DCED. The purpose of that meeting is to talk through current and upcoming state
+funding opportunities, as well as some of the broader items and changes that are happening at the
+state level that could affect the Borough.
+
+These meetings are helpful in keeping us plugged in to what funding programs may be opening up,
+what priorities the state is focusing on, and how we can best position ourselves moving forward. I'll
+share anything that comes out of that meeting that’s relevant to Council or could impact future
+projects or budgeting.
+
+Ordinance Committee Request
+
+| also wanted to ask Council if we could schedule an Ordinance Committee meeting sometime this
+month. Through recent zoning reviews and discussions, there are a few existing ordinances that have
+come up that really need a closer look.
+
+These aren’t necessarily urgent in a crisis sense, but they are items where the language may be
+outdated or unclear, and they’re starting to affect how zoning issues are handled day-to-day. Rather
+than trying to address them piecemeal, I think it would be more productive to sit down as a
+committee and walk through them.
+
+My request is simply to get something on the calendar this month so we can start that review process,
+talk through what’s working, what isn’t, and decide how Council wants to proceed. | think having that
+discussion sooner rather than later will put us in a better position moving forward.
+
+May 11°", 2026, Council Meeting Minutes
+
+
+Department Report - Streets / Water Department
+
+As it relates to some other things going on within the Streets and Water Department,
+
+Over at the Lake, the docks are in, the bath house is ready, and the beach itself is ready for the
+season. From an infrastructure and maintenance standpoint, everything is in good shape and
+prepared for public use.
+
+We are still actively looking for lifeguards for the summer months. We’ve advertised the positions and
+have also reached out to the University to try to generate some additional interest. That process is
+ongoing, and we’ll continue to pursue candidates so we can staff the beach appropriately for the
+season.
+
+Lastly, | want to mention the gas line work that’s been taking place throughout the Borough. We’ve
+been in communication with National Fuel regarding their recent installations, and they are aware
+that there are still areas where restoration needs to be completed, including roads and yards where
+excavation occurred. We’ve also communicated that information to our residents, so they know the
+Borough is aware of the situation and is staying on top of it. We'll continue to follow up to make sure
+that restoration work is completed as expected.”
+
+Police Department
+
+At the Police Department, there are a few updates | wanted to share.
+
+First, K9 Amigo was recertified through the North America Police Work Dog Association for the year,
+and that process was completed without any issues. That annual certification is an important
+requirement, and it reflects well on the department and the ongoing training and care that goes into
+the K9 program.
+
+| also want to mention a community-focused effort that took place earlier this month. Members of the
+Edinboro Police Department, along with PennWest PD, partnered with Walmart to host a ‘Stuff a
+Cruiser’ food drive on May 3rd. All the food and proceeds collected through that event will go directly
+to the Edinboro Food Pantry. It was a good turnout and a positive way for the department to stay
+visible and engaged with the community.
+
+Additionally, the department will be participating in the Click It or Ticket enforcement campaign this
+month. There will be extra patrols in place through May 31st, and those patrols are funded through
+PennDOT. This allows the department to focus on seatbelt enforcement and traffic safety without any
+additional cost to the Borough.
+
+Lastly, the new police vehicle is nearing completion and is expected to be placed into service by the
+end of May. Once it’s up and running, it will replace an older unit and help keep the department’s fleet
+reliable for day-to-day operations.”
+
+As it relates to the new police vehicle that will be coming into service, | wanted to bring something to
+Council for discussion and get your thoughts.
+
+The Edinboro Fire Department has expressed interest in acquiring the older police vehicle that’s being
+replaced. As part of the budget, we had anticipated selling that vehicle for approximately five
+thousand dollars.
+
+May 11°, 2026, Council Meeting Minutes '
+
+
+Instead of a cash purchase, the Fire Department has offered to transfer ownership of the southern
+side parking lot to the Borough in exchange for the old cruiser. I’ve had some preliminary
+conversations internally about what that would mean from a practical standpoint. | spoke with the
+Streets Superintendent, and his feedback was that if the Borough were to take ownership of that Lot, it
+would need some level of repair. In the short term, it could potentially be skim-coated to improve the
+surface and make it usable until full paving could be funded down the road. A full repaving of that lot
+would likely be in the range of about sixty thousand dollars.
+
+At this point, | wanted Council to be aware of the request, the budgeted expectation for the vehicle,
+and the potential maintenance considerations tied to the parking lot. I’m looking for Council’s
+thoughts on whether this is something you’d like staff to explore further or if you’d prefer to proceed
+differently.
+
+Arts & Music Festival
+
+Lastly, just as part of my Manager’s Report, | want to remind everyone that this weekend is the Arts
+and Music Festival. This year the event will be taking place downtown, near Nature’s Outlet.
+
+We’re hopeful for good weather and strong attendance, and it’s always a nice weekend for the
+Borough when we can bring people downtown and showcase the community. With that said, Ido
+want to remind everyone to be mindful of some temporary road closures related to the event and to
+drive carefully while traveling through the Borough. There will be more activity than usual, and we
+appreciate everyone’s patience and cooperation.
+
+Community Liaisons
+
+1) Penn West Edinboro Liaison - Pat Davis
+a.) Commencement- Penn West was Saturday May 9, 2026.
+2) Erie County Planning Liaison - Aaron Gast
+3) EVFD Board Liaison —- Mary Ann Horne
+a.) Wainer Park - BBQ June 6"
+b.) New Ambulance
+4) PA Municipal League ~ Mary Ann Horne
+a.) Write a letter to Jake Banta ~ Increasing the service tax
+5) Municipal & Water Authorities —- Aaron Gast
+6) Washington Township — Jane Crawford
+a.) Geese mitigation — 30 to 40 hunters can inquire to hunt the geese. They are actively trying to
+clean up the brush along the lake so they can put up better hunting blinds.
+7) Washington Township Parks & Rec ~ Pat Davis
+a.) Heather Cyler at the Edinboro Arts and Music Festival
+8) Watershed Association - Mary Ann Horne
+a) Community Garden clean up
+9) Boroughs Association - Aaron Gast
+10) Lakeside Association - Pat Davis
+a) Spring Newsletter
+b) Beach concerts - Forth of July gala
+c) Bids for Signs
+d) Rock Gardens to keep all things more uniform
+e) Lakeside Artwork created by Sarah School - When will it be up?
+11) Metropolitan Planning Organization — Aaron Gast
+
+May 11%, 2026, Council Meeting Minutes
+
+
+12) Edinboro Community & Economic Development — Pat Davis
+
+a) Downtown Flowerpots — Donations give to Pat Hargest or Steve Lumber Andover Bank
+13) Erie Area Council of Governments — Pat Davis, alt. Aaron Gast
+14) Edinboro Area Historical Society - Amanda Frantz-Mamani
+
+a) Doucette House Plant Event - May 21* 1-3:00 PM
+
+Communications None
+
+NEW BUSINESS:
+1. Bid Award- 2026 Borough Paving Project- Mary Ann motioned to approve, seconded by Amanda
+Frantz-Mamani, motion passed 7-0 —- Awarded to Hawbaker.
+2. Resolution #5 of 2026 —- Appointment of Borough Liaison to Berkheimer - Lindsay Lewis and Neil
+Fratus - Mary Ann Motioned to approve, seconded by Pat Davis. 7-0
+3. Special Event ~ Concerts on the Beach - Mary Ann Motioned to approve, seconded by Amanda 7-0
+Next Council Meeting -06/08/2026 @ 6:30
+
+ADJOURNMENT: Aaron Gast moved for adjournment, the meeting was adjourned at 7:45 PM.
+
+Executive Session — Hillcrest Park / Property
+
+ATTEST: No.
+se. WestuS bm
+
+Manager Neil Fratus Mayor Aaron Gast
+
+May 11", 2026, Council Meeting Minutes

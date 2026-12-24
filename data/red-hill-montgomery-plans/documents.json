@@ -1,0 +1,34 @@
+{
+ "agenda82d5088842f6": {
+  "board": "Planning Commission",
+  "chars": 8393,
+  "collected_at": "2026-12-21T15:28:40+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Red Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "plan_post": true,
+  "source_page": "https://www.redhillborough.org/1233/Borough-and-Land-Development-Projects",
+  "title": "453 - Project Details: Click here for 400 Main plans .",
+  "url": "https://www.redhillborough.org/DocumentCenter/View/453"
+ },
+ "agendacbf2ab62be2e": {
+  "board": "Planning Commission",
+  "chars": 20155,
+  "collected_at": "2026-12-21T15:29:11+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Red Hill Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "plan_post": true,
+  "source_page": "https://www.redhillborough.org/1233/Borough-and-Land-Development-Projects",
+  "title": "Click to view719 Main Street project plans - Project Plans: Click to view719 Main Street project plans .",
+  "url": "https://www.redhillborough.org/DocumentCenter/View/452"
+ }
+}

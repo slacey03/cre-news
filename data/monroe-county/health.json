@@ -1,0 +1,184 @@
+[
+{
+"run_at": "2026-12-15T02:09:25+00:00",
+"status": "ok",
+"found": 14,
+"new": 9,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:29:57+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:45:30+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:44:21+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:46:59+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:44:18+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:15:19+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:57:10+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:11:39+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:40:53+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:53:15+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:30:44+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:21:52+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:52:52+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:51:18+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:12:18+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:34:17+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes: HTTPConnectionPool(host='www.monroecountypa.gov', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.monroecountypa.gov', port=80) at 0x7fead8ce8440>, 'Connect"
+},
+{
+"run_at": "2026-12-19T21:17:45+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:48:45+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:43:29+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:51:51+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:36+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:38:27+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:51:28+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:38:46+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:25:59+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+}
+]

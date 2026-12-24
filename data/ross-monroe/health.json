@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:05:07+00:00",
+"status": "ok",
+"found": 90,
+"new": 89,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:49:54+00:00",
+"status": "ok",
+"found": 90,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:22:14+00:00",
+"status": "ok",
+"found": 90,
+"new": 26,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:41:59+00:00",
+"status": "ok",
+"found": 90,
+"new": 63,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:13:05+00:00",
+"status": "ok",
+"found": 90,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:56:23+00:00",
+"status": "ok",
+"found": 90,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:51:23+00:00",
+"status": "ok",
+"found": 90,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:03:06+00:00",
+"status": "ok",
+"found": 90,
+"new": 26,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:08:27+00:00",
+"status": "ok",
+"found": 36,
+"new": 10,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:08:37+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:45:47+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:41:54+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:56:15+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:34:30+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:34:00+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:06:37+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:31:25+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:12:58+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:08:04+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:37:06+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:02:36+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:04:42+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:52:22+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:14:37+00:00",
+"status": "ok",
+"found": 36,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:13:07+00:00",
+"status": "ok",
+"found": 37,
+"new": 11,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:07+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:48:33+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:29+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:08+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:47:05+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:19:44+00:00",
+"status": "ok",
+"found": 37,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:06:54+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://rosstwpmcpa.gov/planning-commission: 404 Client Error: Not Found for url: https://rosstwpmcpa.gov/planning-commission"
+},
+{
+"run_at": "2026-12-17T13:17:36+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://rosstwpmcpa.gov/planning-commission: 404 Client Error: Not Found for url: https://rosstwpmcpa.gov/planning-commission"
+},
+{
+"run_at": "2026-12-17T16:47:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://rosstwpmcpa.gov/planning-commission: 404 Client Error: Not Found for url: https://rosstwpmcpa.gov/planning-commission"
+},
+{
+"run_at": "2026-12-18T13:14:14+00:00",
+"status": "ok",
+"found": 91,
+"new": 27,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:33:40+00:00",
+"status": "ok",
+"found": 91,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:25:02+00:00",
+"status": "ok",
+"found": 91,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T00:04:20+00:00",
+"status": "ok",
+"found": 92,
+"new": 28,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:54:13+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:15:47+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:33:46+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:50+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:52:26+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:54+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:59:36+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:51+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:40:28+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:00+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:42:26+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:29:25+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+}
+]

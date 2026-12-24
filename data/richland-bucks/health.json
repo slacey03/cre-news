@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T17:24:04+00:00",
+"status": "ok",
+"found": 10,
+"new": 10,
+"error": null
+},
+{
+"run_at": "2026-12-04T19:10:43+00:00",
+"status": "ok",
+"found": 10,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:29:29+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:41:18+00:00",
+"status": "ok",
+"found": 10,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:45:13+00:00",
+"status": "ok",
+"found": 10,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:06:22+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:58:11+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:09:29+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:12:33+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:08:32+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:57:09+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:44:02+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:57:03+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:35:29+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:38:06+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:09:45+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:35:38+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:16:05+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:11:49+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:40:56+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:11:35+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:07:02+00:00",
+"status": "ok",
+"found": 10,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:56:46+00:00",
+"status": "error",
+"found": 10,
+"new": null,
+"error": "1 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-14T13:18:25+00:00",
+"status": "error",
+"found": 10,
+"new": null,
+"error": "1 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T02:19:09+00:00",
+"status": "error",
+"found": 10,
+"new": null,
+"error": "1 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T02:38:08+00:00",
+"status": "error",
+"found": 10,
+"new": null,
+"error": "1 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T07:53:05+00:00",
+"status": "error",
+"found": 10,
+"new": null,
+"error": "1 new documents listed but none could be saved"
+},
+{
+"run_at": "2026-12-15T12:51:20+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:33+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:54:10+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.richlandtownship.org/bos-minutes.html: HTTPSConnectionPool(host='www.richlandtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.richlandtownship.org', port=443) at 0x7bbfaff4d460>, 'Connection to www.richlandtown"
+},
+{
+"run_at": "2026-12-16T13:19:57+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:01:58+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:15:40+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:45:08+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:04:00+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:34:21+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:32:09+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:11+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:55:47+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:16:56+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:34:47+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:22:00+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:53:09+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:47:50+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:56:50+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:50:52+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:46:11+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:57+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:43:23+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:38:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.richlandtownship.org/bos-minutes.html: the site answered with a bot check instead of the page"
+}
+]

@@ -1,0 +1,4442 @@
+October 4, 2024
+(January 17, 2025)
+TPD#BOHL00188
+Main Line Health - Cain
+Transportation Impact Study
+Cain Township, Chester County, PA
+For Submission To:
+Cain Township & PennDOT District 6-0
+Moving Forward Together'
+
+MAIN LINE HEALTH - CALN
+TRANSPORTATION IMPACT STUDY
+FOR SUBMISSION TO:
+Cain Township, Chester County, PA
+& PennDOT District 6-0
+Prepared For;
+Bohler Engineering
+Lindsey Breylinger
+1515 Market Street, Suite 920
+Philadelphia, Pennsylvania 19102
+October 4, 2024
+(Last Revised January 17, 2025)
+TPD # BOHL00188
+>A
+Prepared By;
+TPD
+2500 East High Street, Suite 650
+Pottstown, Pennsylvania 19464
+Phone:(610)326-3100
+Fax:(610)326-9410
+E-mail: TPD@TPDinc.com
+Website: www.TPDinc.com
+Matthew I. Hammond, P.E.
+Executive Vice President
+Pennsylvania License Number 071037
+
+TABLE OF CONTENTS
+EXECUTIVE SUMMARY.......................,.........................................................................^
+INTRODUCTION....................................................................................................^
+EXISTING ROADWAY NETWORK...............................................................................................^
+EXISTING TRAFFIC CONDITIONS.....,,,.......................................................................................^
+BASE (NO-BUILD)CONDITIONS.................................................................................................^
+SCHEDULED ROADWAY IMPROVEMENTS.............................................................................................^
+PROPOSED SITE ACCESS ....................................................................................................^
+TRIP GENERATION.....................................................................................................^^
+TRIP DISTRIBUTION....................................................................................................^
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES..............................................................................................^
+LEVELS OF SERVICE FOR AN INTERSECTION.....................,............,...........................,.....,...............................^
+CAPACITY ANALYSIS METHODOLOGY ........................................................................................,^^
+LEVELS OF SERVICE IN THE STUDY AREA ......................................................................................................^
+95TH PERCENTILE QUEUE ANALYSIS..................................................................................................^^
+CONFLICT FACTOR ANALYSIS.........,.....................................................................................^
+AUXILIARY TURN LANE ANALYSJS.,.............................................................................................^^
+RECOMMENDATIONS................................................................................................^
+CONCLUSIONS ........................................................................................................^^
+FIGURES 1-24
+TECHNICAL APPENDICES
+Appendix A: Project Correspondence
+Appendix B: Study Area Photographs
+Appendix C: Manual Traffic Count Printouts
+Appendix D: Nearby Developments
+Appendix E: Planned Roadway Projects
+Appendix F: Volume Development Worksheets and Trip Assignment Data
+Appendix G: Critical/Follow-Up Gap Data
+Appendix H: Capacity Analyses
+Appendix I: Traffic Signal Diagrams
+Appendix J: Conflict Factor Warrant Analyses
+Appendix K: Auxiliary Turn Lane Warrant Analyses
+
+EXECUTIVE SUMMARY
+The purpose of this revised study is to examine the potential traffic impact associated with the proposed
+Main Line Health Medical Office Building development on the roadway network in CaSn Township, Chester
+County, PA. Based on this evaluation, the following conclusions were reached:
+)> The project site is located on the southeastern corner of Manor Avenue (SR 0322) and Lloyd Avenue.
+Phase 1 of the proposed development will consist of a 3-story Medical Office Building, totaling 145,000
+square feet (exclusive of loading area and outdoor equipment yard). TPD is aware that a TIS was
+previously completed for a larger development scenario on the property. To be consen/ative, the
+remainder of the property, outside of the area proposed to include the MOB, was included as a "Phase
+2" which was assumed to consist of 50 age-restricted townhomes and 90 age-restricted single-famHy
+homes. It should be noted there is no current proposal for "Phase 2" of the overall property.
+» TPD assumed a 2027 opening year for Phase 1 and a design year of 2032 for the full build-out of the
+site.
+»Under the 2027 conditions, the site will be served by (2) driveways; one (1) ful!-access signalized
+driveway to Manor Avenue (S,R. 0322), forming the 4th leg opposite Rock Raymond Road (S.R. 4017)
+and one (1) left-in/right-in/right-out driveway to Lloyd Avenue.
+» Under the 2032 conditions, the proposed left-in/right-in/right-out driveway to Lloyd Avenue will be
+closed since that section of Lloyd Avenue is expected to be removed as part of the PennDOT planned
+Route 30 By-Pass project Under this condition, there will be two (2) full-access driveways serving the
+proposed development to the proposed GO Carlson Boulevard Extension which will extend from Lloyd
+Avenue to Rock Raymond Road.
+» With the removal of on-site vegetation, the measured sight distances at the Proposed Lloyd Avenue
+Driveway will exceed PennDOT's Desirable and Safe Stopping Sight Distance (SSSD) criteria. The two (2)
+proposed driveways to the GO Carlson Boulevard extension, which is proposed as part of the PennDOT
+planned Route 30 By-Pass project, will be designed to meet PennDOT standards.
+» Upon build-out of Phase 1 (N40B), the proposed development is expected to generate 450 new trips
+during the weekday A.M. peak hour, and 587 new trips during the weekday P.M. peak hour.
+» Upon full build-out (Phase 2), the proposed development is expected to generate 496 new trips during
+the weekday A.M. peak hour, and 641 new trips during the weekday P,M. peak hour.
+» Under all projected (build) conditions with the development of the proposed site and with site-related
+recommendations outlined in Table II, all study area intersections will satisfy PennDOT 1LOS Standards,
+with the exception of the intersection of Manor Avenue (S.R. 0322) & Rock Raymond Road (S.R. 4017),
+which becomes a 4-leg signalized intersection with the Proposed Site and with the future GO Carlson
+Boulevard Extension.
+» Levels of Service (LOS) for the study area intersections have been summarized in matrix form, Table I
+details the overall intersection LOS for each study area intersection,
+Page! i www TPDinc.com
+
+TABLE I
+OVERALL INTERSECTION LEVEL OF SERVICE SUMMARY
+Intersection
+Manor Avenue (SR 0322) &
+Rock Raymond Road (SR 4017)
+Manor Avenue (SR 0322)
+& Lloyd Avenue/
+Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+&
+G 0 Carlson Boulevard
+Manor Avenue (5R 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Lloyd Avenue
+&
+Proposed Site Driveway
+Proposed G 0 Carlson Boulevard
+Extension & Eastern Site
+Driveway
+Proposed G 0 Carlson Boulevard
+Extension & Western Site
+Driveway
+Manor Avenue (SR 0322) &
+Downingtown MS Driveway/
+St. Martha Villa Driveway
+Time
+Period
+A.M.
+P.M.
+A.M.
+P.M.
+A.M.
+P.M.
+A.M.
+P.M.
+A.M.
+P.M,
+A.M.
+P.M.
+A.M.
+P.M.
+A.M.
+P.M.
+AM
+P.M.
+A.M.
+P.M.
+A.M.
+P.M.
+A.M,
+P.M.
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+Peak
+2024
+Exist.
+C (21.4)
+B (10.5)
+D (45.6)
+C (29.0)
+A (3.3)
+A (5.5)
+A (8.6)
+B (14.0)
+A (2.6)
+A (2.2)
+C (26.1)
+C (24.1)
+B (15.8)
+B (15.9)
+C (27.6)
+B (14.9)
+A (3.4)
+A (7.6)
+Ope
+RSH3
+B (14.7)
+B (17.6)
+D (48.4)
+D (37.1)
+A(5.2)
+D (32.6)
+A (8.1)
+B (13.2)
+A (2.6)
+A (2.3)
+C (26.9)
+C (25,4)
+B (18.2)
+B (16.5)
+C (23,2)
+B (15.0)
+A (3.3)
+A (7.5)
+ling Year
+[Phase 1:
+csa
+C (24.5)
+D (41.1)
+E (55.3)
+E (65.3)
+B (14.0)
+F (252.6)
+B (11.7)
+B (15.2)
+A (2.8)
+A (2.5)
+C (30.2)
+C (30.7)
+B (18.7)
+B (20.0)
+C (26.5)
+B (15.8)
+A (1.2)
+A (1.2)
+A (4.0)
+A (6.9)
+2027
+EBB
+C (33.8)
+C (32.3)
+C (22.3)
+B (14.9)
+A (1.2)
+A (1.2)
+A (3.9)
+A (6.9)
+De-
+(Full
+Per
+&GC
+liHBI
+B (16.7)
+B (17.0)
+D (54.1)
+D (35,4)
+A (6.2)
+E (38.9)
+A (8.4)
+B (14.1)
+A (2.7)
+A (2.4)
+C (27.6)
+C (26.2)
+B (18.0)
+B (16.9)
+C (23.5)
+B (15.1)
+A (3.3)
+A (7.5)
+gn Year 2
+Build) WH
+i DOT Pro
+Carlson E
+BE!
+C (34.6)
+D (43.4)
+E (59.4)
+E (63.0)
+B (17.2)
+F*
+B (13.3)
+B (15.5)
+A (2.9)
+A (2.7)
+C (31.8)
+C (33.8)
+B (18.7)
+C (20.8)
+C (26.6)
+B (16.1)
+A (1.3)
+A (1.3)
+A (4.0)
+A (6.9)
+132
+lOUt
+3Ct
+;ten.
+13BflU
+D (37.3)
+C (31.7)
+C (23.3)
+B (13.8)
+A(1.3)
+A (1.3)
+A (3.9)
+A (6.9)
+De
+(Fi
+Pei
+&G<
+liEBa
+C (26.0)
+C (34.9)
+A (4.5)
+A (7.1)
+A (2.0)
+A (3.9)
+B (11.6)
+8(16.3)
+A (8.1)
+A (9.5)
+C (27.6)
+C (26.2)
+B (18,0)
+B( 16.9)
+C (24.5)
+B (15.3)
+A (3.3)
+AC?.5)
+gn Year.
+l-Build)\
+iDOTPn
+Carlson
+EG21
+E (58.4)
+F (113.2)
+A (4,4)
+A (7.4)
+A (2.1)
+A (4.3)
+B (15.6)
+B (18.1)
+A (8.9)
+B (12.2)
+C (30.5)
+C (32.4)
+B (18.4)
+B (19.8)
+C (27.6)
+B (16.9)
+A (1.7)
+E (45.5)
+A (1.6)
+B (11.1)
+A (3.8)
+A (6.9)
+032
+/ith
+ject
+:xten.
+GEM
+D (46.0)
+E (70.6)
+A (4.7)
+A (7.4)
+A (2.1)
+A (4.3)
+B (15.6)
+B (18.1)
+A (8.9)
+B (12.2)
+C (30.5)
+C (32.4)
+B (18.4)
+B (19.8)
+C (27.6)
+B (16.9)
+A (1.7)
+E (45.5)
+A (1.6)
+B(n.D
+A (3.9)
+A (7.0)
+Meets
+LOS
+Requirements?
+NO
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+YES
+Exist = Existing, Base = No-Build scenario, Projected = Build scenario
+'= Projected conditions with implementation of recommended impi'ovemenis
+Page //www.TPDinc.com
+
+» Site-related recommendations are summarized in Table II:
+TABLE II
+RECOMMENDATIONS
+Intersection ! Recommendation
+Manor Avenue (SR 0322) &
+Rock Raymond Road (SR 4017)
+Lloyd Avenue & LI-RI-RO Site
+Driveway
+Manor Avenue (SR 0322) &
+Lloyd Avenue
+Manor Avenue (SR 0322) &
+EB Route 30 Ramps
+(Improvements to be completed by
+PennDOTaspartofthe Route 30 By-
+Pass Project)
+G 0 Carlson Boulevard &
+Lloyd Avenue
+(Improvements to be completed by
+PennDOT as part of 'the Route 30 By-
+Pass Project)
+Manor Avenue (SR 0322) & Lancaster
+Avenue (SR 3070) Corridors
+Future Pedestrian Improvements
+Install a NB Approach consisting of a Left Turn Lane and Thru-Right Turn Lane, to form the
+fourth leg of the existing T-intersection.
+The fourth leg will act as the site driveway under 2027 Conditions and will act as the G 0
+Carlson Boulevard Extension in 2032.
+Widen the SB Approach to provide separate Left, Thru and Right turn lanes.
+Restripe the existing gore area on the WB Approach to provide a 250' dedicated Left-Turn
+Lane followed by the continuation of the existing two-way center left turn lane.
+Add an advance Left turn phase to the WB approach to match the existing EB advance
+phase.
+Provide a 175' deceleration lane on the EB approach to the site driveway.
+Under the 2027 Projected conditions, provide a 75' Southbound Left Turn lane at the Site
+Driveway. The details of this lane will be coordinated with PennDOT and Cain Township.
+As an interim improvement, restripe the NB approach to consist of a NB Left Turn Lane and
+a NB Thru-Right Turn Lane under the 2027 conditions.
+Under 2032 conditions, PennDOT proposes to signalize this intersection based on
+Improvement Alternative A.
+Under 2032 conditions, switch the NB/SB approaches to stop controlled and the EB/WB
+approaches to free.
+TPD suggests the addition of a WB Left Turn Lane and NB Right Turn Lane as part of
+PennDOT's Route 30 By-Pass Project
+Optimize study area traffic signal timings.
+Provide sidewalk along the Manor Avenue (S.R. 0322) and Lloyd Avenue site frontages.
+Provide sidewalk along the site frontage from Manor Avenue (S.R. 0322) to the Proposed
+Driveway along the future GO Carlson Boulevard Extension.
+Provide ADA compliant curb ramps and the associated pedestrian signal equipment at the
+intersection of Manor Avenue (S.R. 0322)/Rock Raymond Road (S,R. 4017)/Proposed
+Driveway.
+Provide internal pedestrian connections from Manor Avenue and Lloyd Avenue to the
+proposed facility.
+Page III-www.TPDinc.com
+
+INTRODUCTION
+TPD, Inc. (TPD) has completed a revised Transportation Impact Study (TIS) for the proposed Main Line Health
+Medical Office Building Development in Cain Township, Chester County, Pennsylvania. The Project Site is
+located on the southeastern corner of Manor Avenue (SR 0322) and Lloyd Avenue, as shown in Figure 1.
+As shown in Figure 2, Phase 1 of the Proposed Development will consist of a 3-story Medical Office Building,
+totaling 145 ksf (exclusive of loading area and outdoor equipment yard). TPD is aware that a TIS was
+previously completed for this property contemplating a larger development scenario. To be conservative,
+the remainder of the property, outside of the area proposed to include the MOB, was included as a Phase
+2 under 2032 Design Year conditions. As such, Phase 2 will consist of 50 age-restricted townhomes and 90
+age-restricted single-family homes. It should be noted there is no current proposal for "Phase 2" of the
+overall property.
+TPD assumed the following future condition:
+• Phase 1 - 2027 opening year;
+• Phase 2 - 2032 design year. Including scenarios with and without the planned extension of GO Carlson
+Boulevard and the PennDOT US 30 Interchange Project (described later in this TIS).
+This report has been prepared in accordance with PennDOT's Policies and Procedures for Transportation
+Impact Studies, found in PennDOT's Publication 282, Appendix A, dated September 2022. The project scope
+and the extent of the study area are consistent with the previous project scoped for this site under EPS
+Application #158882. Additionally, a coordination meeting was held between the Project Team, PennDOT
+6-0, and Cain Township to discuss several review comments from the first submission. All relevant
+correspondence pertaining to this project has been included in Appendix A.
+EXISTING ROADWAY NETWORK
+A field review of the existing roadway system in the study area was conducted. The existing roadway
+characteristics within the study area are summarized in Table 1 . Photographs of the study area intersections
+are included in Appendix B.
+TABLE 1
+ROADWAY CHARACTERISTICS WITHIN STUDY AREA
+Predominant Functional Classification/ j ' ^;^~1'.'_ _'"_',' | Average | Posted
+Roadway j Ownership | ~ 'n~^~i..^-'"T".T-"'"' I Directional | n-:i"Tl3£r;- I r_-^7:~
+Roadway Type j n.^^.l-L"-. I Daily Traffic | Speed Limit
+Manor Avenue
+Rock Raymond Road
+Lancaster Avenue
+Lloyd Avenue
+G 0 Carlson Boulevard
+Pennsylvania Avenue
+State (SR 0322)
+State (SR 4017)
+State (SR 3070)
+Local (G613)
+Township
+Township
+Urban Principal Arterial Highway
+Urban Collector
+Other Principal Arteriai Highway
+Urban Collector
+Local Road
+Local Road
+East-West
+North-South
+East-West
+North-South
+East-West
+East-West
+11,992
+10,196
+10,370
+5,464
+35/45 mph
+35 mph
+25/40 mph
+25/35 mph
+35 mph
+25/35 mph
+Bicycle and Pedestrian Facilities
+Based on observations during field visits at the study area intersections, there are no bicycle specific
+accommodations. The pedestrian accommodations are detailed below per intersection.
+Page 1www.TPDinc.com
+
+» Manor Avenue CSR 0322) & Rock Raymond Road fSR 40171 - The signalized intersection has sidewalk
+along the northern side of Manor Avenue (SR 0322) with pedestrian curb ramps, hand man signals, and
+a crosswalk on the Rock Raymond Road (SR 4017) approach. Pedestrians are prohibited via signage
+from crossing Manor Avenue (SR 0322).
+» Manor Avenue (SR 0322) & Lloyd AvenueVRoyal Farms Access -Thesignalized intersection has sidewalk
+along the northern side of Manor Avenue (SR 0322) with pedestrian curb ramps, hand man signals, and
+a crosswaik on the Royal Farms Access approach. Pedestrians are prohibited via signage from crossing
+the other three legs of the intersection.
+» Manor Avenue fSR 0322) & Route 30 EB Ramps - The un-signalized intersection does not have any
+pedestrian accommodations.
+» Manor Avenue fSR 03221 & Route 30 WB Ramps - The signalized intersection does not have any
+pedestrian accommodations. Pedestrians are prohibited via signage from crossing all three legs of the
+intersection,
+i> Lloyd Avenue & G 0 Carlson Boulevard - The un-signalized intersection does not have any pedestrian
+accommodations.
+» Manor Avenue (Sjt 0322) & Pennsylvania Avenue - The signalized intersection has sidewalks on both
+sides of both approaches, pedestrian curb ramps, and crosswalks on ail four approaches.
+» Manor Avenue (SR 03221 & Lancaster Avenue fSRJiQ70). ~ The signalized intersection has sidewalks on
+both sides of all approaches, pedestrian curb ramps, and crosswalks on the Lancaster Avenue
+approaches.
+» Lancaster Avenue CSR 3070) & Lloyd Avenue - The signalized intersection has sidewalk on the northern
+side of Lancaster Avenue and both sides of the northern leg of Lloyd Avenue. There are pedestrian curb
+ramps, hand man signals, and crosswalks on the northern and western approaches of the intersection.
+Pedestrians are prohibited via signage from crossing the southern and eastern legs of the intersection.
+Future pedestrian facilities will include:
+» Sidewalk along the Manor Avenue (S,R. 0322) and Lloyd Avenue site frontages.
+» Sidewalk along the site frontage from Manor Avenue (S.R. 0322) to the Proposed Driveway along the future
+GO Carlson Boulevard Extension.
+» ADA compliant curb ramps and the associated pedestrian signal equipment at the intersection of Manor
+Avenue (S.R. 0322)/Rock Raymond Road (S,R. 4017)/Proposed Driveway.
+» Internal pedestrian connections from Manor Avenue and Lloyd Avenue to the proposed facility.
+Mass Transit Facilities
+Chester County is provided with public transportation by SEPTA. Public transportation is available in the
+vicinity of the proposed site Bus Route 135 (West Chester to Coatesville) which has a stop at the intersection
+of Lancaster Avenue (SR 3070) and Lloyd Avenue and Lancaster Avenue (SR 3070) and Manor Avenue. Train
+Service is provided by the Downingtown Train Station located less than 1 mile from the Proposed Site.
+Crash Data Investigation
+Crash data were obtained from PennDOT for the study area intersections. PennDOT defines a reportable
+crash as foliows, "A reportable (crash) is one in which an injury or fatality occurs or if at least one of the
+Page 2 ~" " 111-111"1 m wvAv.TPDinc.com
+
+vehicles involved requires towing from the scene." Reportable crashes were tabulated for the five-year time
+period beginning 01/01/2019 and ending 12/31/2023. Fora given intersection, PennDOT considers a crash
+occurrence of 5 reportable, correctable crashes over a continuous twelve-month period during the past five
+years to be a threshold value, above which the intersection design should be reviewed to examine if
+corrective measures can be taken to enhance safety. The number of reportable crashes at the study area
+intersections is shown in Table 2.
+TABLE 2
+PENNDOT REPORTABLE CRASH DATA
+Study Area Intersection
+Number of Reportable Crashes
+2019 I 2020 i 2021 | 2022 | 2023
+Manor Avenue (SR 0322) & Rock Raymond Road (SR 4017)
+Manor Avenue (SR 0322) & Lloyd Avenue/Royal Farms Access
+Manor Avenue (SR 0322) & WB Route 30 Ramps
+Manor Avenue (SR 0322) & EB Route 30 Ramps
+Lloyd Avenue & G 0 Carlson Boulevard
+Manor Avenue (SR 0322) & Pennsylvania Avenue
+Lancaster Avenue (SR 3070) & Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070) & Lloyd Avenue
+2
+3
+0
+0
+0
+2
+0
+1
+0
+1
+1
+0
+0
+1
+0
+0
+0
+2
+0
+0
+0
+4
+2
+4
+1
+2
+1
+1
+0
+1
+0
+4
+0
+1
+0
+0
+0
+1
+1
+3
+Based on a review of the crash data, there were no continuous twelve-month periods during the past five
+years where 5 or more crashes occurred that were deemed correctable.
+EXISTING TRAFFIC CONDITIONS
+Manual Turning Movement Counts
+Manual traffic counts were conducted on 15-minute intervals during the weekday morning (6:00 to 10:00
+A.M.) and weekday evening (3:00 to 7:00 P.M.) peak periods. Data pertaining to heavy vehicles, pedestrians
+and transit vehicles were observed during the turning movement counts. Peak hours and count dates for
+the study area intersections are identified in Table 3.
+Page 3www.TPDinc.com
+
+TABLE 3
+TRAFFIC COUNT INFORMATION
+Intersection I Date of Traffic Counts I Time Period I Intersection Peak Hour1
+Manor Avenue (SR 0322)
+&
+Rock Raymond Road (SR 4017)
+Manor Avenue (SR 0322)
+&
+Lloyd Avenue/Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+8i
+G 0 Carbon Boulevard
+Manor Avenue (SR 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Tuesday, September 10, 2024
+Weekday A.M.
+Weekday PM
+Weekday A.M.
+Weekday P.M,
+Weekday A.M.
+Weekday P.M.
+Weekday A.M.
+Weekday P.M.
+Weekday A.M.
+Weekday P.M.
+Weekday A. M.
+Weekday P.M.
+Weekday A.M.
+Weekday P.M.
+Weekday A.M.
+Weekday P.M.
+7:15to8:15AM
+4:15 to 5:15 PM
+8:00 to 9:00 A.M.
+5:15 to 6:15 P.M.
+8:00 to 9:00 A.M.
+5:00 to 6:00 P.M.
+8:00 to 9:00 A.M.
+5:00 to 6:00 P.M.
+7:15 to 8:15 A.M.
+5:15 to 6:15 P.M.
+7:15 to 8:15 A.M.
+4:15 to 5:15 P.M.
+7:15to8:15A.M.
+4:15 to 5:15 P.M.
+7:15 to 8:15 A.M.
+4:45 to 5:45 P.M.
+Peak Hour consists of the four consecuth'e 15-mmute intet'vats where the highest traffic volumes occur.
+It should also be noted, based on an initial review of the Traffic Study, TPD was requested to add the
+newly signalized intersection of Manor Avenue (S.R. 0322) & St. Martha's Vitla/Downingtown West
+Driveway to the Study Area. Therefore, TPD utilized the turning movements from historical counts
+(2018) at this intersection and balanced thru volumes on Manor Avenue (S.R. 0322) with 2024 counts
+at the adjacent Study Area intersections.
+2024 Existing Condition traffic volumes for the weekday A.M. and weekday P.M. peak hours are illustrated
+in Figures 3-4. Traffic count data sheets are provided in Appendix C.
+BASE (NO-BUILD) CONDITIONS
+Annual Background Growth
+A background growth factor for the roadways in the study area was developed based on growth factors for
+August 2024 to July 2025 obtained from the PennDOT Bureau of Planning and Research (BPR). The PennDOT
+BPR suggests using a background growth trend factor of 0.44% per year in Chester County for urban non-
+interstate roadways. As such, the background growth factor was applied annually to yield overall growth
+percentages of 1.33% (0.44% per year, compounded over 3 years) for the 2027 EhaseJ. opening year, and 3.57%
+(0.44% per year, compounded over 8 years) for the 2032 Phase 2/desiqn year.
+Nearby Proposed Developments
+Base (no-build) traffic conditions were calculated to include traffic volumes from proposed developments,
+which, though not operating under existing conditions, may be operating by the opening year (2027) and
+Page 4www.TPDinc.com
+
+design year (2032) of the proposed development Based on discussions with Cain Township staff, the following
+nearby planned developments were specifically included in this study:
+» Dwell at Cain PRD - A 384-unit residential development located on the southern side of Manor Avenue
+(S.R. 0322), west of Edges Mill Road. TPD generated and distributed for this development based on a TIS
+prepared by McMahon Associates. At the time this TIS was completed, this development was under
+construction. Therefore, TPD assumed full build-out under ail future (base and projected) conditions).
+» Beaver Creek Elementary School Expansion - The project will consist of several small expansions which will
+total approximately 28,100 sf. The current enrollment at the school is 471 students. However, based on
+correspondence with DASD, it is TPD's understanding this expansion does not coincide with any specific
+increase in enrollment or staff. The distributions were referenced from the traffic study dated 10/5/2023,
+completed by TPD. TPD assumed full buiid-out under all future (base and projected) conditions).
+» Hankin Development Mbced Use TOP - is a proposed mixed-use site located on both the east and west
+sides of Brandywine Avenue (SR 0322) in the area of Boot Road. The distributions were referenced from
+the masterpfan traffic study dated 12/18/2019, completed byTPD. It should be noted that a portion of the
+apartment units were occupied at the time the traffic counts were conducted. TPD assumed full build-out
+under all future (base and projected) conditions).
+The additional traffic volumes due to background growth and background developments were added to the
+existing traffic data to produce 2027 and 2032 Base (no-build) Condition traffic volumes, as illustrated in Figures
+5-10. Trip distributions for the background developments are provided in Appendix D.
+SCHEDULED ROADWAY IMPROVEMENTS
+Programmed Improvements
+Based on a review of the PennDOT 12-Year Plan and the DVRPC Transportation Improvement Program (TIP),
+there are two (2) specific planned roadway improvement projects identified in the vicinity of the proposed
+site:
+') US 30: Reeceville to Quarry Rd fProject ID: 87781) - The project includes the reconstruction of US
+Route 30, from the Reeceville Road interchange to the Business US 30 interchange. The project has an
+estimated start date of 02/16/2032 and an estimated completion date of 03/03/2034. TPD assumed
+this project under 2032 Design Year conditions. SpecificalEy, TPD assumed Alternative A as part of this
+TIS, which will include the signalization of Manor Road (S.R. 0322) and the EB Route 30 Ramps.
+)•> GO Carlson Road Extension-As part of the US 30 project above, PennDOT is planning to extend GO
+Carlson Boulevard from Lloyd Avenue, through the subject property connecting with Manor Avenue
+(SR 0322), opposite Rock Raymond Road (SR 4017). TPD assumed this project under 2032 Design Year
+conditions.
+» 6-0 Svstemwide Fed Countdown Signals fPCSKCl fProject ID: 119301^ - The project includes
+installing pedestrian countdown timers throughout PennDOT District 6-0. This includes the signal at
+Lancaster Avenue (SR 3070) and Manor Avenue (SR 0322). The project has a project start date of
+06/24/2024 and an estimated completion date of 12/30/2025.
+The detailed project information sheets are included in Appendix E.
+page 5 ... . ...... . www.TPDinc.com
+
+PROPOSED SITE ACCESS
+Access to/from the Proposed Site will be served as follows;
+» Without the GO Carison Extension
+» One (1) full-access signalized driveway to Manor Avenue (S.R. 0322), forming the 4th leg opposite
+Rock Raymond Road (S.R. 4017).
+•-) One (1) left-in/right-in/right-out driveway to Lloyd Avenue.
+» With the GO Carison Extension
+» Two (2) full-access driveways to the future GO Carlson Boulevard Extension.
+Sight Distance Analysis
+A sight distance analysis was prepared for the proposed site driveways. In general, recommended safe sight
+distances depend upon the posted speed limit and roadway grades. The existing sight distances at the
+proposed driveways were measured in accordance with PennDOT Publication 282 Highway Occupancy Permit
+Operations Manual and compared to PennDOTs desirable sight distance standard, which is identified in 67 PA
+Code Chapter 441.8(h), "Access to and Occupancy of Highways by Driveways and Local Roads." In addition,
+measured sight distances at the proposed driveways were compared to PennDOT's safe stopping sight distance
+standard, which is calculated by the following equation:
+SSSD = 1.47VT + V2/[30(fLi:g)]
+SSSD = safe stopping sight distance (acceptable sight distance)
+V = Vehicle Speed
+T = Perception Reaction Time of Driver (2.5 seconds)
+f = Coeffident of Friction for Wet Pavements
+g = Percent of Roadway Grade Divided by 100
+Table 4 show the measured, desirable, acceptable (SSSD), and required sight distances at the site driveways for
+vehicles entering and exiting the site.
+Direction
+TABLE 4
+SIGHT DISTANCE ANALYSIS
+Speed | Grade1Sight Distances (feet) DES1 I SSSD7 | EXIST3
+Lloyd Avenue R1ROLI Driveway
+Exiting
+Movements
+To the left
+To the rear
+35 mph
+-1%
++1%
+440
+N/A
+252
+245
+380
+310
+GO Carlson Boulevard Extension Driveways (2)4
+Exiting
+Movements
+Entering
+Left Turns
+To the left
+To the right
+Approaching same direction
+Approaching opposite direction
+35 mph
+440
+350
+N/A
+300
+249
+249
+249
+249
+Proposed Driveway/Future GO Carlson Boulevard Extension at Manor Avenue
+Exiting
+Movements
+Entering
+Left Turns
+To the ieft
+To the right
+Approaching same direction
+Approaching opposite direction
+45 mph
+35 mph
+45 mph
+-2%
++4%
++4%
+-2%
+635
+350
+N/A
+445
+398
+236
+236
+398
+700+
+1000+
+1000+
+500+
+DES = PennDOT Desirable Sight Distance
+SSSD = PennDOT Acceptable Sight Distance
+EXIST = Existing (measured) Sight Distance
+1 = Roadway Grade Approaching Dsivewoy
+2 = At Posted Speed Limit
+3 = With HaintenaiKe of On-Site Vegetation
+4 = Roadway Does Not Yet Exist. Requirements Presented
+Page 6www.TPDinc.com
+
+As shown in Table 4 above, the measured sight distances at the site driveways under Phase 1 exceed
+PennDOT's safe stopping sight distance requirements. The design and location of the proposed driveways
+under Phase 2 will be coordinated with PennDOT as part of the GO Carlson Boulevard Extension.
+TRIP GENERATION
+The trip generation rates for the proposed development were obtained from the Trip Generation Manual,
+Eleventh Edition, 2021, an Institute of Transportation Engineers (ITE) Informational Report. The data are
+categorized by Land Use Codes, with total vehicular trips for a given land use estimated using an independent
+variable and statistically generated rates or equations.
+For Phase 1 of the Proposed Site, Land Use Code 720 (Medical-Dental Office Space (Stand Alone)) from Trip
+Generation was used to calculate the number of vehicular trips the development will generate during the
+following time periods: (1) average weekday; (2) weekday A.M. peak hour; and (3) weekday P.M. peak hour.
+Table 5 shows the rates/equations and directional percentages for the analyzed time periods.
+TABLE 5
+ITE TRIP GENERATION DATA - PHASE 1
+Land Use (ITE#)
+Medical-Dental Office Building
+(Stand Alone)
+(ITE #720)
+145 ksf
+Time Period
+Average Weekday
+Weekday A.M. Peak Hour
+Weekday P.M. Peak Hour
+Equations/Rates
+T=42.97*(X)- 108.01
+T=3.10*(X)
+T= 4.07*00-3.17
+Entering %
+50%
+79%
+30%
+T =: number of stte-generated vehicular trips
+X = independent variable (ksf, thousand square feet of gross ieasable area)
+Table 6 summarizes the trip generation for Phase 1 of the Proposed Site.
+TABLE 6
+TRIP GENERATION SUMMARY - PHASE 1
+X = independent Variable (ksf, thousand square feet)
+Based on Table 6, PhaseJ. will generate 450 new trips during the weekday A.M. peak hour and 587 new trips
+during the weekday P.M. peak hour.
+For Phase 2 of the Proposed Site, Land Use Codes 251 (Senior Adult Housing-Single Family) and 252 (Senior
+Adult Housing-Multifamily) from Trip Generation were used to calculate the number of vehicular trips the
+development will generate during the following time periods: (1) average weekday; (2) weekday A.M. peak hour;
+Page 7www.TPDinc.com
+
+and (3) weekday P.M. peak hour. Table 7 shows the equations and directionai percentages for the analyzed
+time periods.
+TABLE 7
+ITE TRIP GENERATION DATA - PHASE 2
+Land Use (ITE #)Size (X) |Time PeriodEquations
+X = independent vaiiable (du = dwelling units)
+Table 8 summarizes the trip generation for Phase 2 of the Proposed Site.
+TABLE 8
+TRIP GENERATION SUMMARY - PHASE 2
+Land UseSize (X)
+Total Trips
+Entering %
+Senior Adult Housing-Single Family
+(ITE#251)
+Senior Adult Housing-Multifamily
+(ITE #252)
+90 du
+50 du
+Average Weekday
+Weekday AM Peak Hour
+Weekday P.M. Peak Hour
+Average Weekday
+Weekday A.M. Peak Hour
+Weekday P.M. Peak Hour
+LnfD = 0.85*ln(X) + 2.47
+Ln(T)=0.76*ln(X}+0.16
+LnCD - 0.78*ln(X) + 0.20
+LnCD = 2.89*ln(X) + 24.82
+LnfT)-0.19*ln(X)+0.90
+LnCD = 0.25*ln(X) + 0.07
+50%
+33%
+61%
+50%
+34%
+56%
+AVERAGE WEEKDAY
+ITE #251
+ITE #252
+90 du
+50 du
+TOTAL
+542
+170
+772
+271
+85
+356
+271
+85
+356
+WEEKDAY AM
+ITE #251
+ITE #252
+90 du
+50 du
+TOTAL
+36
+10
+46
+12
+3
+IS
+24
+7
+31
+WEEKDAY PM
+ITE#251
+ITE#252
+90 du
+50 du
+TOTAL
+41
+13
+54
+25
+7
+32
+16
+6
+22
+Based on Table 8, Phase 2 will generate 46 new trips during the weekday A.M. peak hour and 54 new trips
+during the weekday P.M. peak hour.
+TRIP DISTRIBUTION
+New Trips
+The distribution and assignment of new trips generated by the proposed development were based upon
+existing traffic patterns in the Study Area. Based on this evaluation, the new trips for the proposed
+development were distributed to the local roadway network based on the percentages shown in Table 9.
+Page 8www.TPDinc.com
+
+TABLE 9
+TRIP DISTRIBUTION PERCENTAGES - New Trips
+'r<
+Direction - To/From | Assignment -
+(AM/PM Peak Hours)
+West
+East
+East
+East
+West
+South
+West
+North
+Wast
+West
+via Manor Avenue (SR 0322)
+via Route 30 Bypass
+via Lancaster Avenue (SR 3070)
+via Pennsylvania Avenue
+via Lancaster Avenue (SR 3070)
+via Lloyd Avenue
+via Pennsylvania Avenue
+via Rock Raymond Road
+via Route 30 Bypass
+via GO Carlson Boulevard
+20%
+16%
+15%
+12%
+11%
+8%
+G%
+5%
+4%
+3%
+GO Carlson Boulevard Extension
+In order to account for the Proposed GO Carlson Boulevard Extension that is part of the PennDOT US 30:
+Reeceville to Quarry Rd (Project ID: 87781) (As described earlier in this TIS), TPD developed a redistribution of
+2032 Base Condition traffic to model the extension of GO Carlson Boulevard (from Lloyd Avenue to opposite
+Rock Raymond Road) and the elimination of Lloyd Avenue (from Manor Avenue to GO Cartson Boulevard). This
+redistribution is shown in Figures 11-12.
+The distribution of site-generated trips for the proposed development are shown in Figures 13-18. The trip
+assignment percentage information is included in Appendix F.
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES
+The distribution of site-gene rated trips for the proposed development and the redistribution associated with
+the GO Carlson Boulevard Extension (where applicable), were added to the base (no build) conditions to
+develop 2027 and 2032 Projected Conditions, as shown in Figures 19-24. Volume development spreadsheets
+are also contained En Appendix F.
+LEVELS OF SERVICE FOR AN INTERSECTION
+For analysis of intersections, level of service is defined in terms of delay, which isa measure of driver discomfort
+and frustration, fuel consumption, and lost travel time. LOS criteria is stated in terms of control delay per vehicle
+for a one-hour analysis period. Control delay includes initial deceleration delay, queue move-up time, stopped
+delay, and final acceleration delay. The criteria are shown in Table 10. Delay, as it relates to level of service, is
+a complex measure and is dependent upon a number of variables. For signalized intersections, these variables
+include the quality of vehicle progression, the cycle length, the green time ratio, and thevolume/capacity ratio
+for the lane group in question. For unsignalized intersections, delay is related to the availability of gaps in the
+flow of traffic on the major street and the driver's discretion in selecting an appropriate gap for a particular
+movement from the minor street (straight across, left or right turn).
+Page 9www.TPDinc.com
+
+Level of Service
+TABLE 10
+LEVEL OF SERVICE CRITERIA
+UNSIGNALIZED AND SIGNALIZED INTERSECTIONS1
+Control Delay Per Vehicle (Seconds)
+Ssgnalized | Unsignalized
+A
+B
+c
+D
+E
+F
+< 10
+> 10 and < 20
+> 20 and < 35
+> 35 and < 55
+> 55 and < 80
+> 80 or v/c > 1.0
+< 10
+> 10 and < 15
+> 15 and < 25
+> 25 and < 35
+> 35 and < 50
+> 50orv/c> 1.0
+Obtained from Exhibits 19-8 and 20-2 of the Transportation Research Board's Highway Capacity Hanuot ffh Edition
+CAPACITY ANALYSIS METHODOLOGY
+Capacity analyses were conducted for the weekday A.M. and weekday P.M. peak hours at the study area
+intersections. These analyses were conducted according to the methodologies contained in the Highway
+Capacity Manual 6th Edition (HCM) using Synchro 11 software, a Trafficware product.
+The following conditions were analyzed, as applicable:
+» Existing conditions;
+» 2027 Base conditions (Buiid-out year without development);
+» 2027 Projected conditions (Build-out year with development);
+'> 2032 Base conditions Without PennDOT Project (Bui!d-out year without development);
+» 2032 Base conditions With PennDOT Project fBuild-out year without development);
+.-•> 2032 Projected conditions Without PennDOT Project (Build-out year with development);
+'> 2032 Projected conditions With PennDOT Project (Build-out year with development);
+It should be noted that based on methodologies contained in Chapter 10 of PennDOT's Publication 46,TPD
+adjusted the following 2010 HCM default values in the Synchro 11 capacity analysis. These adjustments
+were made at the signalized intersections within the study area for all time periods based on the study area
+location being classified as Suburban:
+» Base saturation flow rates for signalized intersections. The saturation flow rate was changed from
+the default value of 1 900 to 1800 based on Exhibit 10-9.
+» Start-up lost time and extension of effective green time for signalized intersections. The startup
+lost time was changed from the default value of 2.0 seconds to 2.5 seconds. Based on the total
+clearance time (yellow plus all-red time) being greater than 5 seconds, the extension of green time
+was changed from the default value of 2 seconds to 3.5 seconds. These adjusted values were based
+on Exhibit 10-10.
+)> Critical and Follow-Up Gap times were adjusted relative to the difference between default and PA
+Default values contained in Exhibits 10-11 and 10-12. As requested byPennDOT,worksheets/tables
+showing how these values were calculated are included in Appendix G.
+Page 10www.TPDinc.com
+
+In addition, capacity analyses were conducted at the proposed site driveway intersections under the 2027
+and 2032 projected conditions. The capacity analysis worksheets are included in Appendix H. The
+PennDOT'approved signal plans are included in Appendix I.
+PennDOT's Transportation Impact Study Guidelines outlined in PennDOT's Policies and Procedures for
+Transportation Impact Studies, found in PennDOT's Publication 282, Appendix A, dated September 2022
+contain the following criteria regarding levels of service:
+» Page 29 of the Guidelines state that if evaluation of the With Development Horizon Year Scenario to
+the Without Development Horizon Year Scenario indicates that the overall intersection level of service
+has dropped, the applicant will be required to mitigate the level of service if the increase in overall
+intersection delay is greater than 10-seconds. If the overall intersection delay increase is less than or
+equal to 10-seconds, mitigation of the intersection will not be required,
+» Page 29 of the Guidelines state that for mitigation scenarios, applicants are expected to mitigate the
+overall intersection LOS to the original Without Development LOS; the 10-second delay variance is not
+applied to mitigation scenarios. Applicants may be required to address available storage and queue
+lengths at critical movements or approaches even if the overall LOS requirements are met.
+» Page 31 of the Guidelines state that if signalization is the preferred alternative for mitigation, overall
+intersection LOS C in rural areas and LOS D in urban areas is acceptable.
+» Page 31 of the Guidelines states new signalized or unsignalized intersection established to serve as
+access to the development shall be designed to operate at minimum LOS C for rural areas, and
+minimum LOS D for urban areas.
+LEVELS OF SERVICE IN THE STUDY AREA
+Level of service (LOS) matrices for the study area intersections are shown in Tables 11-12 for the weekday
+A.M. and weekday P.M. peak hours.
+Page 11 " ' www.TPDinc.com
+
+TABLE 11
+LEVEL OF SERVICE DELAY (SECONDS) SUMMARY
+IntersectionMovement! 2024
+Existing
+Opening Year 2027
+(Phase 1)
+Weekday A.M. Peak Hour
+Design Year 2032 | Design Year 2032
+l(Full-Build) Without PennDOTJ (Full-Build) With PennDOT
+Project and GO Carlson Exten.j Project and GO Carison Exten.
+Rffla
+Manor Avenue (SR 0322)
+&
+Rock Raymond Road (SR4017) I
+Manor Avenue (SR 0322)
+&
+Lloyd Avenue/
+Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+&
+G 0 Carlson Boulevard
+EBL
+EBT
+EBR
+WBL
+WBTR
+NBL
+NBT
+NBR
+SB L
+SB T
+SB R
+I LOS
+EBL
+EBT
+EBR
+WBL
+WBT
+WBR
+NBLT
+NBR
+SBLTR
+I LOS
+EBT
+EBR
+WBL
+WBT
+NBL
+NBR
+I LOS
+EBL
+EBT
+WBT
+WBR
+SB L
+SB R
+I LOS
+EBLTR
+WBL
+WBTR
+NBLT
+NBR
+SBLTR
+ILOS
+A
+A
+c
+E (55.6)
+c
+C (21.4)
+B
+c
+B
+B
+A
+A
+F (210.1)
+c
+D
+D (45.6)
+B
+F (92.4)
+B
+A (3.3)
+A
+A
+A
+A
+E (65.5)
+A
+A (8.6)
+B
+A
+A (2.6)
+A
+A
+A
+E (60.2)
+c
+B (14.7)
+B
+c
+B
+B
+A
+A
+F (249.3)
+c
+D
+D (48.4)
+B
+F (249.9)
+B
+A (5.2)
+A
+A
+A
+A
+E (61.9)
+A
+A (8.1)
+B
+A
+A (2.6)
+Prqj.
+A
+A
+c
+D
+D
+E (67.7)
+D
+C (24.5)
+B
+c
+B
+B
+A
+A
+F (298.8)
+c
+D
+E (55.3)
+c
+F*
+c
+B (14.0)
+A
+A
+A
+A
+E (73.2)
+A
+B (11.7)
+B
+A
+A (2.8)
+Proj.1
+B
+D
+c
+c
+A
+D
+D
+E (67.7)
+c
+D
+C (33.8)
+B
+c
+B
+B
+A
+A
+E (56.9)
+D
+D
+C (22.3)
+Base
+A
+A
+B
+E (59.4)
+c
+B (16.7)
+B
+c
+B
+B
+A
+A
+F (253.7)
+c
+D
+D (54.1)
+c
+F (316.8)
+B
+A (6.2)
+A
+A
+A
+A
+E (64.2)
+A
+A (8.4)
+B
+A
+A (2.7)
+Proj.
+A
+A
+F (60.9)
+D
+D
+E (74.6)
+c
+C (34.6)
+B
+c
+B
+B
+A
+A
+F (317.1)
+c
+D
+E (59.4)
+c
+F*
+c
+B (17.2)
+A
+A
+A
+A
+F (91.0)
+A
+B (13.3)
+B
+A
+A (2.9)
+Proj.1
+B
+D
+c
+c
+B
+D
+D
+E (74.6)
+c
+c
+D (37.3)
+B
+c
+B
+B
+A
+A
+E (55.6)
+D
+D
+C (23.3)
+Base
+A
+A
+A
+E (58.9)
+D
+D
+F (84.2)
+D
+D
+C (26.0)
+A
+A
+A
+A
+E (59.1)
+A (4.5)
+A
+A
+A
+A
+E (66.3)
+A
+A (2.0)
+A
+A
+B
+B
+E (59.1)
+A
+B (11.6)
+A
+A
+c
+B
+A
+A (8.1)
+PrqJ.
+A
+A
+F (115.4)
+F (110.3)
+D
+D
+F (99.6)
+D
+D
+E (58.4)
+A
+A
+A
+A
+E (59.1)
+A (4.4)
+A
+A
+A
+A
+E (66.3)
+A
+A (2.1)
+B
+A
+B
+B
+E (67.7)
+A
+B (15.6)
+A
+A
+c
+B
+A
+A (8.9)
+Proj.1
+B
+D
+c
+B
+A
+F (110.1)
+D
+D
+F (99.6)
+D
+D
+D (46.0)
+A
+A
+A
+A
+E (59.1)
+A (4.7)
+A
+A
+A
+A
+E (66.3)
+A
+A (2.1)
+B
+A
+B
+B
+E (67.7)
+A
+B (15.6)
+A
+A
+c
+B
+A
+A (8.9)
+Base = No-Build scenario, Projected = BuHd scenario
+'^ Projected conditions with implesnenwtton of recommended improveiwnts
+^ V/C> 1
+Page 12www.TPDinc.com
+
+TABLE 11 (CONT'D)
+LEVEL OF SERVICE DELAY (SECONDS) SUMMARY
+IntersectionMovement) 2024
+Existing
+Opening Year 2027
+(Phase 1)
+Weekday A.M. Peak Hour
+Design Year 2032 | Design Year 2032
+I (Full-Build) Without PennDOT| (Full-Build) With PennDOT
+Project and GO Carlson Exten. | Project and GO Carlson Exten.
+ESRS
+Manor Avenue (SR 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Lloyd Avenue
+&
+Proposed Site Driveway
+Proposed G 0 Carlson
+Extension
+& Eastern Site Driveway
+Proposed G 0 Carlson
+Extension
+& Western Site Driveway
+Manor Avenue (SR 0322)
+&
+Downingtown HS Driveway/
+St Martha Villa Driveway
+EBL
+EBTR
+WBL
+WBTR
+NBL
+NBTR
+SB L
+SBTR
+ILOS
+EBLT
+WBT
+WBR
+SB L
+SB R
+ILOS
+EBL
+EBTR
+WBL
+WBT
+WBR
+NBLTR
+SBLTR
+I LOS
+WBR
+SB L
+ILOS
+EBLR
+NBLT
+ILOS
+EBLT
+SBLR
+ILOS
+EBL
+EBTR
+WBL
+WBTR
+NBLTR
+SBLTR
+[LOS
+c
+c
+c
+c
+c
+c
+D
+B
+C (26.1)
+A
+A
+A
+D
+D
+B (15.8)
+A
+B
+B
+A
+A
+E (59.8)
+B
+C (27.6)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.4)
+c
+c
+D
+c
+c
+8
+D
+B
+C (26.9)
+B
+A
+A
+D
+c
+B (18.2)
+B
+B
+c
+A
+A
+D
+B
+C (23.2)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.3)
+Proj.
+D
+D
+D
+c
+B
+B
+D
+B
+C (30.2)
+B
+A
+A
+D
+c
+B (18.7)
+B
+c
+c
+A
+A
+D
+B
+C (26.5)
+B
+A
+A (1.2)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (4.0)
+Proj.1
+B
+A
+A (1.2)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.9)
+Base
+c
+c
+D
+c
+c
+B
+D
+B
+C (27.6)
+B
+A
+A
+D
+c
+B (18.0)
+B
+c
+c
+A
+A
+c
+B
+C (23.5)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.3)
+Proj.
+D
+D
+D
+D
+B
+B
+D
+B
+C (31.8)
+B
+A
+A
+D
+c
+B(18.7)
+B
+c
+c
+A
+A
+D
+B
+C (26.6)
+B
+A
+A (1.3)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (4.0)
+Proj.1
+B
+A
+A (1.3)
+A
+A
+A
+A
+E (57.5)
+E (57,7)
+A (3.9)
+Base
+c
+c
+D
+c
+c
+B
+D
+B
+C (27.6)
+B
+A
+A
+D
+c
+B (18.0)
+B
+c
+c
+A
+A
+D
+B
+C (24.5)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.3)
+Proj.
+D
+D
+D
+c
+B
+B
+D
+B
+C (30.5)
+B
+A
+A
+D
+c
+B (18.4)
+B
+c
+c
+A
+A
+D
+B
+C (27.6)
+c
+B
+A (1.7)
+A
+c
+A (1.6)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.8)
+Prop
+D
+D
+D
+c
+B
+B
+D
+B
+C (30.5)
+B
+A
+A
+D
+c
+B (18.4)
+B
+c
+c
+A
+A
+D
+B
+C (27.6)
+c
+B
+A (1.7)
+A
+c
+A (1.6)
+A
+A
+A
+A
+E (57.5)
+E (57.7)
+A (3.9)
+Base = No-Bu'dd scenario, Projected = Build scenario
+'= Projected conditions with imptementation of recommended improvements
+*= V/C> 1
+Page 13www.TPDinc.com
+
+TABLE 12
+LEVEL OF SERVICE DELAY (SECONDS) SUMMARY
+IntersectionMovement I 2024
+Existing
+Opening Year 2027
+(Phase 1)
+Weekday P.M. Peak Hour
+Design Year 2032 | Design Year 2032
+I (Full-Build) Without PennDOT| (Full-BuiId) With PennDOT
+Project and GO Carlson Exten, | Project and GO Carlson Exten.
+Manor Avenue (SR 0322)
+St
+Rock Raymond Road (SR4017)|
+Manor Avenue (SR 0322)
+&
+Lloyd Avenue/
+Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+&
+G 0 Carlson Boulevard
+EBL
+EBT
+EBR
+WBL
+WBTR
+NBL
+NBT
+NBR
+SB L
+SB T
+SB R
+ILOS
+EBL
+EBT
+EBR
+WBL
+WBT
+WBR
+NBLT
+NBR
+SBLTR
+I LOS
+EBT
+EBR
+WBL
+WBT
+NBL
+NBR
+[LOS
+EBL
+EBT
+WBT
+WBR
+SB L
+SB R
+[LOS
+EBLTR
+WBL
+WBTR
+NBLT
+NBR
+SBLTR
+[LOS
+A
+A
+B
+D
+D
+8(10.5)
+A
+A
+A
+B
+c
+B
+F (159.6)
+c
+D
+C (29.0)
+B
+F (360.4)
+B
+A (5.5)
+A
+A
+A
+A
+E (56.1)
+A
+B (14.0)
+c
+B
+A (2.2)
+Base
+B
+A
+c
+D
+D
+B (17.6)
+B
+B
+A
+B
+c
+B
+F (170.4)
+B
+D
+D (37.1)
+c
+F*
+c
+D (32.6)
+A
+A
+A
+A
+D
+A
+B (13.2)
+c
+B
+A (2.3)
+Proj.
+A
+B
+c
+F [83.0)
+F (147.3)
+F (117.2)
+D
+D (41.1)
+c
+B
+A
+B
+c
+B
+F (351.8)
+B
+D
+E (65.3)
+c
+F*
+c
+F (252.6)
+B
+A
+A
+A
+E (57.1)
+A
+B (15.2)
+c
+B
+A (2.5)
+Prop
+B
+A
+A
+A
+B
+D
+F (147.3)
+F (117.2)
+D
+D
+C (32.3)
+A
+B
+A
+B
+A
+A
+D
+c
+c
+B (14.9)
+Base
+B
+A
+c
+D
+D
+B (17.0)
+B
+B
+A
+B
+c
+B
+F (185.1)
+B
+D
+D (35.4)
+c
+F*
+c
+E (38.9)
+A
+A
+A
+A
+D
+A
+B (14.1)
+c
+B
+A (2.4)
+Proj.
+A
+A
+F (58.7)
+E (59.7)
+F (94.2)
+F(m.4)
+D
+D (43.4)
+B
+B
+A
+B
+B
+A
+F (381.0)
+B
+D
+E (63.0)
+c
+F*
+c
+F*
+B
+A
+A
+A
+E (56.3)
+A
+B (15.5)
+c
+B
+A (2.7)
+Proj.1
+B
+A
+A
+A
+c
+D
+F (94.2)
+F (111.4)
+c
+D
+C (31.7)
+A
+B
+A
+B
+A
+A
+D
+c
+c
+B (13.8)
+Base
+A
+A
+F (63.8)
+E (67.0)
+c
+D
+D
+c
+c
+C (34.9)
+A
+A
+A
+A
+D
+A (7.1)
+A
+A
+A
+A
+E (64.5)
+A
+A (3.91
+B
+A
+B
+A
+D
+A
+B (16.3)
+A
+B
+E (46.5)
+B
+A
+A (9.5)
+Proj.
+A
+A
+F (165.3)
+F (327.2)
+c
+F (97.4)
+D
+c
+c
+F (113.2)
+A
+A
+A
+A
+D
+A (7.4)
+A
+A
+A
+A
+E (64.5)
+A
+A (4.3)
+B
+A
+B
+A
+E (56.3)
+A
+B (18.1)
+A
+B
+F (104)
+B
+A
+B (12.2)
+Proj.1
+B
+A
+A
+A
+c
+F (326.3)
+c
+F (97.4)
+D
+c
+c
+E (70.6)
+A
+A
+A
+A
+D
+A (7.4)
+A
+A
+A
+A
+E (64.5)
+A
+A (4.3)
+B
+A
+B
+A
+E (56.3)
+A
+B (18.1)
+A
+B
+F (104)
+B
+A
+B (12.2)
+Base = !\!o-Build scenai io. Pl ejected = Bmtd scennrio
+•'= Projecled condilions \vith iinplemei'italiun of recommended n'nprovemeiits
+'= V/C> i
+Page 14www.TPDinc.coin
+
+TABLE 12 (CONT'D)
+LEVEL OF SERVICE DELAY (SECONDS) SUMMARY
+IntersectionIMovementl 2024Opening Year 2027 (Phase 1)
+Weekday P.M. Peak Hour
+Design Year 2032 | Design Year 2032
+l(Full-Bui)d) Without PennDOT] (Full-Build) With PennDOT
+Project and GO Carlson Exten. | Project and GO Carlson Exten,
+Manor Avenue (SR 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Lioyd Avenue
+&
+Proposed Site Driveway
+Proposed G 0 Carlson
+Extension
+& Eastern Site Driveway
+Proposed G 0 Carlson
+Extension
+& Western Site Driveway
+Manor Avenue (SR 0322)
+&
+Downingtown MS Driveway/
+St Martha Villa Driveway
+EBL
+EBTR
+WBL
+WBTR
+NBL
+NBTR
+SB L
+SBTR
+[LOS
+EBLT
+WBT
+WBR
+SB L
+SB R
+[LOS
+EBL
+EBTR
+WBL
+WBT
+WBR
+NBLTR
+SBLTR
+I LOS
+WBR
+SB L
+I LOS
+EBLR
+NBLT
+I LOS
+EBLT
+S8LR
+I LOS
+EBL
+EBTR
+WBL
+WBTR
+NBLTR
+SBLTR
+I LOS
+c
+B
+B
+c
+c
+c
+D
+c
+C (24.1)
+A
+A
+A
+D
+D
+B (15.9)
+B
+B
+B
+B
+A
+c
+B
+B (14.9)
+A
+A
+A
+A
+D
+D
+A (7.6)
+Base
+D
+B
+B
+c
+c
+c
+D
+c
+C (25.4)
+A
+A
+A
+D
+D
+B (16.5)
+B
+B
+B
+B
+A
+c
+B
+B (15.0)
+A
+A
+A
+A
+D
+D
+A (7.5)
+Proj.
+D
+B
+c
+D
+c
+B
+D
+c
+C (30.7)
+B
+B
+A
+D
+c
+B (20.0)
+B
+B
+B
+B
+A
+c
+B
+B (15.8)
+B
+A
+A (1.2)
+A
+A
+A
+A
+D
+D
+A (6.9)
+Prqj.1
+B
+A
+A (1.2)
+A
+A
+A
+A
+D
+D
+A (6.9)
+Base
+D
+B
+B
+c
+c
+c
+D
+c
+C (26.2)
+A
+A
+A
+D
+c
+B (16.9)
+B
+B
+B
+B
+A
+c
+B
+B (15.1)
+A
+A
+A
+A
+D
+D
+A (7.5)
+Proj.
+E (62.4)
+B
+c
+D
+c
+B
+D
+c
+C (33.8)
+B
+B
+A
+D
+c
+C (20.8)
+B
+B
+B
+B
+A
+c
+B
+B (16.1)
+B
+A
+A (1.3)
+A
+A
+A
+A
+D
+D
+A (6.9)
+Prop
+B
+A
+A (1.3)
+A
+A
+A
+A
+D
+D
+A (6.9)
+Base
+D
+B
+B
+c
+c
+c
+D
+c
+C (26.2)
+A
+A
+A
+D
+c
+B (16.9)
+B
+B
+B
+B
+A
+c
+B
+B (15.3)
+A
+A
+A
+A
+D
+D
+A (7.5)
+Proj.
+E (58.3)
+B
+c
+D
+c
+B
+D
+B
+C (32.4)
+B
+B
+A
+D
+c
+B (19.8)
+B
+B
+B
+B
+A
+c
+B
+B (16.9)
+F (297.8)
+B
+E (45.5)
+B
+F (62,7)
+8(11.1)
+A
+A
+A
+A
+D
+D
+A (6.9)
+Proj.1
+E (58.3)
+B
+c
+D
+c
+B
+D
+B
+C (32.4)
+B
+B
+A
+D
+c
+B (19.8)
+B
+B
+B
+B
+A
+c
+B
+B (16.9)
+F (297,8)
+B
+E (45.5)
+B
+F (62,7)
+B(11.1)
+A
+A
+A
+A
+D
+D
+A P.O)
+Base ^ No-Buiid scenario, Projected = Build scenario
+= Projected conditions with implementation of recommencSed sn'iprovements
+*- V/C> 1
+As shown in Tables 11- 12, under al! projected (build) conditions with the development of the proposed
+site and with site-refated recommendations outlined in Table 16, all study area intersections will satisfy
+Page 15www.TPDinc.com
+
+PennDOT ILOS Standards, with the exception of the intersection of Manor Avenue (S.R. 0322) & Rock
+Raymond Road (S.R. 4017), which becomes a 4-leg signalized intersection with the Proposed Site and with
+the future GO Carlson Boulevard Extension.
+95TH PERCENTILE QUEUE ANALYSIS
+Queue analyses were conducted at the study area intersections using Synchro 11 software. For this analysis,
+the 95th percentile queue is defined as the queue length that is exceeded in 5% of the signal cycles. As an
+example, for a signal with a 90-second cycle, this means that the 95th percentile queue length will be exceeded
+during 2 of the 40 signal cycles that occur during the peak hour. The queue analysis results are summarized in
+Tables 13-14 for the analyzed peak hours.
+Page 16 — wv/w.TPDinc.com
+
+TABLE 13
+95TH PERCENTILE QUEUE (FEET) SUMMARY
+IntersectionMovement
+Available
+StorageExisting
+Opening Year 2027
+(Phase 1)
+Weekday A.M. Peak Hour
+Design Year 2032 | Design Year 2032
+I (Full-Build) Without PennDOT] (Full-Build) With PennDOT
+Project and GO Carlson Exten.l Project and GO Carlsan Exten.
+Manor Avenue (SR 0322)
+&
+Rock Raymond Road (SR4017)|
+Manor Avenue (SR 0322)
+&
+Lloyd Avenue/
+Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+&
+G 0 Carlson Boulevard
+EBL
+EBT
+EBR
+WBL
+WBTR
+NBL
+NBT
+NBR
+SB L
+SB T
+SB R
+EBL
+EBT
+EBR
+WBL
+WBT
+WBR
+NBLT
+NBR
+SBLTR
+EBT
+EBR
+WBL
+WBT
+NBL
+NBR
+EBL
+EBT
+WBT
+WBR
+SB L
+SB R
+EBLTR
+WBL
+WBTR
+NBLT
+NBR
+SBLTR
+180'
+530"'
+175'
+250'
+515'2
+75'
+75'
+230'
+190'
+460'2
+260'2
+150'
+560'2
+150'
+970'2
+150'
+10S'2
+325'2
+200'
+190'
+450'2
+1000'+2
+250'
+60'
+660'2
+255'2
+390'2
+205'
+1000'+2
+535'^
+430'2
+970'2
+30'
+260'
+338'
+320'
+133'
+50'
+500'
+78'
+33'
+8'
+0'
+515'
+105'
+125'
+38'
+33'
+23'
+3'
+125'
+8'
+3'
+215'
+0'
+23'
+0'
+Base
+33'
+68'
+130'
+335'
+143'
+38'
+455'
+73'
+35'
+10'
+0'
+610'
+105'
+120'
+48'
+65'
+28'
+5'
+160'
+8'
+3'
+213'
+0'
+25'
+0'
+Proj.
+38'
+133'
+438'
+33'
+60'
+363'
+80'
+38'
+540'
+123'
+33'
+0'
+0'
+715'
+105'
+120'
+83'
+98'
+48'
+5'
+220'
+10'
+3'
+303'
+0'
+30'
+0'
+Prqj.1
+48'
+715'
+83'
+103'
+165'
+30'
+60'
+363'
+20'
+58'
+35'
+505'
+113'
+40'
+43'
+3'
+323'
+150'
+108'
+Base
+35'
+75'
+263'
+340'
+148'
+55'
+618'
+no'
+38'
+10'
+0'
+628'
+105'
+118'
+S3'
+73'
+33'
+5'
+168'
+8'
+3'
+218'
+0'
+28'
+0'
+Prqj.
+40'
+143'
+765'
+45'
+78'
+385'
+83'
+38'
+585'
+133'
+35'
+0'
+0'
+765'
+105'
+118'
+90'
+105'
+50'
+5'
+215'
+10'
+3'
+343'
+0'
+33'
+0'
+Proj.1
+50'
+725'
+88'
+118'
+288'
+43'
+78'
+385'
+23'
+60'
+38'
+545'
+123'
+45'
+53'
+3'
+330'
+150'
+108'
+Base
+30'
+115'
+158'
+338'
+20'
+165'
+405'
+18'
+43'
+3'
+30'
+13'
+0'
+138'
+15'
+0'
+13'
+8'
+40'
+0'
+10'
+168'
+333'
+83'
+210'
+0'
+0'
+20'
+3'
+48'
+0'
+Proj.
+30'
+155'
+940'
+525'
+28'
+225'
+435'
+43'
+43'
+3'
+45'
+3'
+0'
+138'
+20'
+0'
+15'
+10'
+40'
+0'
+13'
+233'
+360'
+98'
+298'
+0'
+0'
+23'
+3'
+68'
+0'
+Prop
+38'
+590'
+378'
+108'
+123'
+523'
+28'
+225'
+435'
+40'
+43'
+3'
+45'
+13'
+0'
+138'
+20'
+0'
+15'
+10'
+40'
+0'
+13'
+233'
+360'
+98'
+298'
+0'
+0'
+23'
+3'
+68'
+0'
+Base = No- Build scenario
+Projected = Bu'dd scenorio
+- Projected cond'H.'tons with implementatton of recommended improvements
+7- V/C> 1
+Page 17www.TPDinc.coin
+
+TABLE 13 (CONTD)
+95TH PERCENTILE QUEUE (FEET) SUMMARY
+IntersectionMovement
+Available
+Storage
+Opening Year 2027
+(Phase 1}
+Weekday A.M. Peak Hour
+Design Year 2032 | Design Year 2032
+I (Full-Build) Without PennDOTl (Fuil-Build) With PennDOT
+Project and GO Carlson Exten. | Project and GO Carlson Exten.
+Manor Avenue (SR 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Lloyd Avenue
+&
+Proposed Site Driveway
+Proposed G 0 Carlson
+Extension
+& Eastern Site Driveway
+Proposed G 0 Carlson
+Extension
+& Western Site Driveway
+Manor Avenue (SR 0322)
+&
+Downingtown HS Driveway/
+St Martha Villa Driveway
+EBL
+EBTR
+WBL
+WBTR
+NBL
+NBTR
+SB L
+SBTR
+EBLT
+WBT
+WBR
+SB L
+SB R
+EBL
+EBTR
+WBL
+WBT
+WBR
+NBLTR
+SBLTR
+WBR
+SB L
+EBLR
+NBLT
+EBLT
+SBLR
+EBL
+EBTR
+WBL
+WBTR
+NBLTR
+SBLTR
+140'
+425"'
+100'
+1000'+2
+72'
+410'2
+120'
+410';
+760'2
+800'2
+140'
+75'
+390'2
+130'
+6152
+150'
+700'2
+150'
+625'2
+400'2
+75'
+95'
+495"'
+65'
+1000'+2
+55'z
+200'2
+30'
+423'
+25'
+248'
+3'
+198'
+323'
+85'
+310'
+78'
+85'
+273'
+23'
+13'
+230'
+18'
+48'
+0'
+433'
+88'
+30'
+10'
+0'
+120'
+20'
+15'
+Base
+35'
+450'
+28'
+265'
+5'
+200'
+335'
+215'
+348'
+95'
+108'
+318'
+23'
+15'
+283'
+23'
+60'
+0'
+350'
+88'
+30'
+13'
+0'
+128'
+20'
+15'
+Prpj.
+70'
+513'
+30'
+343'
+5'
+233'
+353'
+213'
+390'
+98'
+143'
+313'
+35'
+23'
+298'
+25'
+63'
+0'
+410'
+90'
+3'
+8'
+43'
+10'
+0'
+190'
+20'
+15'
+Prqj.1
+3'
+8'
+43'
+8'
+0'
+185'
+20'
+15'
+Base
+35'
+473'
+30'
+278'
+5'
+203'
+343'
+215'
+353'
+98'
+113'
+313'
+23'
+15'
+318'
+23'
+65'
+0'
+333'
+88'
+30'
+13'
+0'
+130'
+20'
+15'
+Proj.
+75'
+545'
+35'
+363'
+5'
+235'
+370'
+218'
+400'
+103'
+153'
+308'
+40'
+25'
+338'
+28'
+68'
+0'
+390'
+90'
+3'
+8'
+45'
+10'
+0'
+193'
+20'
+15'
+Proj.1
+3'
+8'
+45'
+8'
+0'
+193'
+20'
+15'
+Base
+35'
+475'
+30'
+278'
+5'
+203'
+340'
+213'
+360'
+98'
+113'
+313'
+23'
+15'
+295'
+23'
+60'
+0'
+368'
+90'
+28'
+10'
+0'
+130'
+20'
+15'
+Prpj^
+70'
+523'
+33'
+350'
+5'
+220'
+360'
+213'
+375'
+103'
+153'
+315'
+23'
+30'
+295'
+23'
+60'
+0'
+438'
+105'
+25'
+5'
+5'
+20'
+35'
+10'
+0'
+178'
+20'
+15'
+Proj.1
+70'
+523'
+33'
+350'
+5'
+220'
+360'
+213'
+375'
+103'
+153'
+315'
+23'
+30'
+295'
+23'
+60'
+0'
+438'
+105'
+25'
+5'
+5'
+20'
+35'
+13'
+0'
+178'
+20'
+15'
+Base = No Budd scenario
+Projected = Buitd scenario
+'- Projected conditions \vith implementation of recommended impmvements
+•^ V/C> 1
+Page 18www.TPDinc.com
+
+TABLE 14
+95™ PERCENTILE QUEUE (FEET) SUMMARY
+intersectionMovement
+Available
+StorageExisting
+Opening Year 2027
+(Phase 1)
+Weekday P.M. Peak Hour
+Design Year 2032 | Design Year 2032
+I (Full-Build) Without PennDOT] (Full-Build) With PennDOT
+Project and GO Carlson Exten.| Project and GO Carison Exten,
+ISEB3
+Manor Avenue (SR 0322)
+&
+Rock Raymond Road (SR4017)|
+Manor Avenue (SR 0322)
+&
+Lloyd Avenue/
+Royal Farms Access
+Manor Avenue (SR 0322)
+&
+EB Route 30 Ramps
+Manor Avenue (SR 0322)
+&
+WB Route 30 Ramps
+Lloyd Avenue
+&
+G 0 Carlson Boulevard
+EBL
+EBT
+EBR
+WBL
+WBTR
+NBL
+NBT
+NBR
+SB L
+SB T
+SB R
+EBL
+EBT
+EBR
+WBL
+WBT
+WBR
+NBLT
+NBR
+SBLTR
+EBT
+EBR
+WBL
+WBT
+NBL
+NBR
+EBL
+EBT
+WBT
+WBR
+SB L
+SB R
+EBLTR
+WBL
+WBTR
+NBLT
+NBR
+SBLTR
+180'
+530"'
+175'
+250'
+515'2
+75'
+75'
+230'
+190'
+460'2
+260'2
+150'
+560'2
+150'
+970'2
+150'
+105'2
+32512
+200'
+190'
+450'2
+1000'+3
+250'
+60'
+660'2
+255'2
+390'2
+205'
+1000'+2
+535'2
+430'2
+970'^
+40'
+10'
+322'
+75'
+215'
+15'
+78'
+28'
+75'
+395'
+25'
+458'
+55'
+148'
+33'
+60'
+40'
+3'
+128'
+20'
+3'
+365'
+0'
+25'
+5'
+88'
+90'
+578'
+75'
+225'
+60'
+172'
+58'
+83'
+563'
+38'
+505'
+53'
+138'
+40'
+133'
+48'
+5'
+148'
+28'
+3'
+363'
+0'
+28'
+5'
+Prpj.
+42'
+325'
+638'
+208'
+448'
+143'
+us'
+88'
+203'
+67'
+80'
+528'
+30'
+958'
+53'
+138'
+75'
+148'
+58'
+w
+165'
+117'
+13'
+398'
+0'
+35'
+5'
+Proj.1
+60'
+8'
+0'
+25'
+460'
+145'
+448'
+143'
+10'
+108'
+42'
+137'
+45'
+90'
+173'
+10'
+345'
+83'
+125'
+Base
+88'
+10'
+600'
+75'
+230'
+45'
+165'
+53'
+85'
+472'
+28'
+535'
+55'
+140'
+42'
+138'
+50'
+8'
+155'
+90'
+10'
+368'
+0'
+30'
+5'
+Prqj.
+45'
+w
+983'
+187'
+380'
+140'
+117'
+50'
+198'
+68'
+75'
+315'
+17'
+917'
+55'
+140'
+90'
+68'
+68'
+10'
+178'
+133'
+15'
+408'
+0'
+40'
+5'
+Prof.1
+85'
+10'
+0'
+35'
+670'
+145'
+380'
+140'
+10'
+105'
+42.'
+168'
+53'
+90'
+33'
+0'
+358'
+83'
+122'
+Base
+40'
+33'
+913'
+330'
+30'
+108'
+68'
+33'
+65'
+20'
+270'
+3'
+0'
+170'
+50'
+0'
+50'
+50'
+50'
+0'
+13'
+155'
+255'
+28'
+368'
+0'
+0'
+48'
+38'
+38'
+0'
+Proj.
+40'
+45'
+1623'
+1168'
+55'
+403'
+70'
+43'
+65'
+20'
+320'
+8'
+0'
+170'
+60'
+0'
+90'
+58'
+50'
+0'
+13'
+178'
+318'
+38'
+408'
+0'
+0'
+68'
+68'
+45'
+0'
+Proj.1
+48'
+45'
+53'
+90'
+535'
+1165'
+55'
+403'
+70'
+43'
+65'
+20'
+320'
+8'
+0'
+170'
+60'
+0'
+90'
+58'
+50'
+0'
+13'
+178'
+318'
+38'
+408'
+0'
+0'
+68'
+68'
+45'
+0'
+Base = No-Busid scenano
+Projected = Build scenario
+Projected conditions with implementation of recommended improvements
+^ V/C-> 1
+Page 19www.TPDinc.com
+
+TABLE 14 (CONT'D)
+95TH PERCENTILE QUEUE (FEET) SUMMARY
+IntersectionMovement
+Available
+Storage
+Opening Year 2027
+(Phase 1)
+Weekday P.M. Peak Hour
+Design Year 2032 | Design Year 2032
+l(Full-Build) Without PennDOT] (Full-Build) With PennDOT
+Project and GO Carlson Exten. | Project and GO Carlson Exten,
+Manor Avenue (SR 0322)
+&
+Pennsylvania Avenue
+Lancaster Avenue (SR 3070)
+&
+Manor Avenue (SR 0322)
+Lancaster Avenue (SR 3070)
+&
+Lloyd Avenue
+Lioyd Avenue
+&
+Proposed Site Driveway
+Proposed G 0 Carlson
+Extension
+& Eastern Site Driveway
+Proposed G 0 Carlson
+Extension
+& Western Site Driveway
+Manor Avenue (SR 0322)
+&
+Downingtown HS Driveway/
+St Martha Villa Driveway
+EBL
+EBTR
+WBL
+WBTR
+NBL
+NBTR
+SB L
+SBTR
+EBLT
+WBT
+WBR
+SB L
+SB R
+EBL
+EBTR
+WBL
+WBT
+WBR
+NBLTR
+SBLTR
+WBR
+SB L
+EBLR
+NBLT
+EBLT
+SBLR
+EBL
+EBTR
+WBL
+WBTR
+NBLTR
+SBLTR
+140'
+425'2
+100'
+1000'+2
+72'
+410'2
+120'
+410'2
+760'2
+800'2
+140'
+75'
+390'2
+130'
+615s
+150'
+700'2
+150'
+625'2
+400'2
+75'
+95'
+49 5'2
+65'
+1000'+a
+55'2
+200'2
+20'
+85'
+65'
+405'
+10'
+270'
+190'
+230'
+205'
+190'
+92'
+280'
+98'
+22'
+108'
+33'
+128'
+3'
+203'
+168'
+5'
+10'
+3'
+178'
+38'
+92'
+Base
+25'
+98'
+65'
+458'
+10'
+298'
+198'
+238'
+222'
+208'
+125'
+300'
+98'
+28'
+115'
+40'
+140'
+3'
+198'
+163'
+5'
+15'
+3'
+198'
+38'
+92'
+Proj.
+50'
+113'
+75'
+598'
+10'
+298'
+250'
+322'
+298'
+233'
+158'
+355'
+145'
+38'
+122'
+48'
+165'
+3'
+208'
+175'
+10'
+3'
+5'
+17'
+3'
+208'
+38'
+92'
+Proj.1
+10'
+3'
+5'
+17'
+3'
+208'
+38'
+92'
+Base
+28'
+100'
+68'
+485'
+10'
+300'
+203'
+238'
+228'
+215'
+128'
+308'
+98'
+28'
+122'
+38'
+153'
+3'
+192'
+160'
+5'
+13'
+3'
+200'
+38'
+92'
+Prqj.
+58'
+nr
+78'
+665'
+10'
+302'
+268'
+328'
+320'
+242'
+168'
+370'
+us'
+40'
+133'
+50'
+180'
+3'
+205'
+172'
+13'
+5'
+5'
+17'
+3'
+208'
+38'
+92'
+Prop
+13'
+5'
+5'
+17'
+3'
+208'
+38'
+92'
+Base
+28'
+100'
+68'
+485'
+10'
+303'
+203'
+238'
+230'
+215'
+130'
+308'
+98'
+30'
+120'
+38'
+150'
+3'
+203'
+168'
+5'
+10'
+3'
+200'
+38'
+93'
+Prqj.
+58'
+115'
+75'
+635'
+10'
+295'
+263'
+283'
+280'
+240'
+168'
+373'
+93'
+45'
+128'
+40'
+160'
+3'
+220'
+218'
+380'
+3'
+3'
+180'
+5'
+13'
+3'
+205'
+38'
+93'
+Proj.1
+58'
+115'
+75'
+635'
+10'
+295'
+263'
+283'
+280'
+240'
+168'
+373'
+93'
+45'
+128'
+40'
+160'
+3'
+220'
+218'
+380'
+3'
+3'
+180'
+5'
+18'
+3'
+205'
+38'
+93'
+Base = No- Build scenario
+Projected = Build scenario
+'= Projected conditions wit!} iii'iplenientation of recommended improvements
+1:= V/C> 1
+Queue analysis worksheets are included with the capacity analysis worksheets provided in the Appendix H.
+Page 20www.TPDinc.com
+
+CONFLICT FACTOR ANALYSIS
+TPD evaluated the warrants for advance phases for left turning vehicles at the intersection of Manor Avenue
+(SR 0322) and Rock Raymond Road based upon the methodologies contained in Chapter 3 of PennDOT's
+Publication 149 and Chapter 4 of PennDOT's Publication 46. Under the 2032 conditions, a WB advance
+permitted/protected phase is warranted during the weekday AM and PM peak hours. TPD included this advance
+phase by matching the existing advance phase in the EB direction. The conflict factor worksheet is included in
+Appendix J.
+AUXILIARY TURN LANE ANALYSIS
+Methodology
+TPD evaluated auxiliary turn lane warrants at the site access intersection. The warrant analysis methodology
+contained within Chapter 11 of PennDOT's Publication 46, Section 11.17 and Strike-Off Letter 470-08-07
+was utilized for this evaluation.
+Findings
+Table 15 summarizes the results of the auxiliary turn lane analysis at the site access intersection.
+TABLE 15
+AUXILIARY TURN LANE ANALYSIS SUMMARY
+Warrant I Warranted I Propos<
+Intersection | Auxiliary Lane i /_'^Satisfied? | Length | Length
+Lloyd Avenue
+&
+Proposed Site Driveway
+Manor Avenue (SR 0322)
+&
+Rock Raymond Road
+SB Left-Turn Lane
+NB Right-Turn Lane
+WB Left-Turn Lane
+EB Right-Turn Lane
+Yes
+No
+Yes
+Yes
+75'
+250'
+450'
+75'
+TWLTL
+175'
+As shown in Table 15, there are turn lane warrants satisfied at the proposed site driveway to Lloyd Avenue
+and the proposed additional turn lanes at Manor Avenue (SR 0322) and Rock Raymond Road. The proposed
+Eastbound right turn iane will be maximized along the site frontage. The calculations for the auxiliary turn
+lane warrants are included in Appendix K.
+RECOMMENDATIONS
+TPD has made the following recommendations in relation to the Proposed Medical Office Building
+Development in Cain Township, Chester County, as outlined in Table 16.
+Page 21www.TPDinc.com
+
+u.103 :)U!adl'MMM iZ sGod
+•Aiipe^ pesodojd
+sql 01. snusAV P^o|1 pue anuaAy joue[/\| LUO^ suoip9uuo3 ueu^sspsd |euj3^uj apiAojd
+•ABMBAUQ
+pasodcudA/.LO^ "H'S) peoy puoLuAey >|3oy/(^^£Q 'y'S) snusAy JOUBI/M p uoiposjD^ui
+aq3. ie luaLudmbs |eu6js ueu^sspad pa^EiDosse sqi pue sdmej qjn3 ].uei|dLU03 VQV 9p!Aojd
+•uoisu3p(3 pjBA9]nog uos|je3 09 sjnin^. s^ 6uo|e AeMSAua
+pssodojj a^o^ (ZZ^Q •yg) snuBAVJOue^ LUOJj.sBeiuoj^s^saqi. 6uo|e^||Bm3pjS9piAOJd
+•ssBe^uoj^ oils 3nu3AV pAo|i pue (zz.£0 '^'S) snuaAy JOUB^ sqi. 6uo|e >||eM9p!S spiAOJd
+•s6uiLUj^ |euBis 31^54 esje Apn^s aziujndQ
+pefojd ssed-^3 0£ sinoy s.ioauu^d
+p ijed se eue-i ujn^ iqBiy gN pue aue~i ujni y3~| g/v\ e p uoiijppe sql sissBBns Qdi
+•aaj^ o^ soq^eojdde
+g/V\/93 9LP Pue p9||ojiuo3 dois o^ saq3eojdde gs/SN 3LI:t L|3l!/ws 'suojijpuos Z^QZ JSpun
+•V 3A11BUJ911V ].U9UJ9AOjdLU|
+uo psseq uoipasjai.ui siq^ az!]eu6is 01 sssodojd lOQUUSd 'suoi^ipuoD ^EOZ -19Pun
+•suo);t!puco ^ZOZ 3[JO- -opun aue-| ujni iqBiy-mqi gN e
+pue eue-i ujni ye'| gN <s p ^sisuo^ o^ qDeojdde gN eqi sduissj 'iu9LU9AOjdLui LUUSIUI ue sv
+•diqsuMojL u|e3 pue iQQUued L|I!/V\ pe^euipjoo? aq ujm 3ue| siqi p sjieisp sql -AeMaAUQ
+9^!S s^-fi IE 9ue[ ujniys-i punoqq^nos ,S/. B sp!Aojd 'suojiipuoD pspafojd LZOZ 9L|1J9pun
+•Ae/v\3AUp 9^5 eq^ 01 qseojdde 93 sql uo eue] uo^ej9|339p ,s/_l e apiAojd
+•eseqd
+93ueApe 93 BUIISDO eqi q^euu 01 q^eojdde gM eqi o^ aseqd ujni. ys-] s^ueApe ue pp\/
+•9UB| U.irq ^S| J9^U33 AEM-OMI. Bui^sixs sqi p uojienui3.uo3 sql Aq p3?o|jo; aue-i
+ujnj^:y3i paie3lpsp ,osg e spjAojd o^ qDeojddy SM ^41 uo eeje sjoB 6ujiSjX9 sq^ sduissy
+•seue| ujn^ iqGiy pue mqi '43-1 siejedss apiAOjd o^ qDeojddv gs 34:t U3pi/v\
+'S£OS u! UOJSU91X3 pjeA9|nog uos[je3
+0 9 sql se pe [JIM pue suoiiipuo^ ^Q^ jspun AeMSAUp s^js sq^ SB pe UJM 63| qijno^ eqi
+•uop33SJ3^ui-i Buiisixa 9qi.p B9| Ljijno^
+aqi LUJO^ 01 'sue") ujnj^ ^qGiy-njqi pue aue-| ujni yai e ^o 6ui^sisuo3 q3eojddv gN e [|e:tsul
+siU9LU9AojdLU| ueutsspsd sjni-nj
+sjopu.j03 (OZ.OE ys) snusAV
+J3ise3ue-| ?g {^Q ys) snuaAy joue^
+ft33foJtj SSDd
+-^8 OE ^noy 3^/0 fjod so lOQUuScf
+Aq p3}3]dtuo3 3q 0} S}u3iU3AOjduui)
+9nu9Ay P^O|I
+7g pjeA9|nog uos|je3 Q 9
+(^9{OJcJ SSD(J
+-/Cff Of ^/7oy at/^o ^od SD^OQUUSfj
+Aq p9}9]dujo3 aq o^. 5i.u3LU3Aojdi.uj)
+sdmey Q£ s^noy 93
+?8 (ZZEO ys5 snusAV JOue[A|
+enuBAV P/ton
+% (ZZEO ys) enusAV JOUBIAI
+AG/WBAUQ
+3^s oy-Rj-n TQ snueAv p/^on
+(/.LO^ys) peoy puoLuAey >|3oy
+^ (SS£0 ys) snusAV joue^
+uonepuatuujcoay | uoip9SJ3lu|
+SNOiivaNa^i^oDsy
+9L 319V1
+
+CONCLUSIONS
+» The project site is located on the southeastern comer of Manor Avenue (SR 0322) and Lloyd Avenue.
+Phase 1 of the proposed development will consist of a 3-story Medical Office Building, totaling 145,000
+square feet (exclusive of loading area and outdoor equipment yard). TPD is aware that a TIS was
+previously completed for a larger development scenario on the property. To be conservative, the
+remainder of the property, outside of the area proposed to include the MOB, was included as a Phase
+2" which was assumed to consist of 50 age-restricted townhomes and 90 age-restricted single-family
+homes. It should be noted there is no current proposa! for "Phase 2" of the overall property.
+» TPD assumed a 2027 opening year for Phase 1 and a design year of 2032 for the full buiid-out of the
+site.
+» Under the 2027 conditions, the site will be served by (2) driveways; one (1) full-access signalized
+driveway to Manor Avenue (S.R. 0322), forming the 4th leg opposite Rock Raymond Road (S.R. 4017)
+and one (1) left-in/right-in/right-out driveway to Lloyd Avenue.
+» Under the 2032 conditions, the proposed left-in/right-in/right-out driveway to Lloyd Avenue will be
+closed since that section of Lloyd Avenue is expected to be removed as part of the PennDOT planned
+Route 30 By-Pass project. Under this condition, there will be two (2) full-access driveways serving the
+proposed development to the proposed GO Carlson Boulevard Extension which will extend from Lloyd
+Avenue to Rock Raymond Road.
+» With the removal of on-site vegetation, the measured sight distances at the Proposed Lloyd Avenue
+Driveway will exceed PennDOT's Desirable and Safe Stopping Sight Distance (SSSD) criteria. The two (2)
+proposed driveways to the GO Carlson Boulevard extension, which is proposed as part of the PennDOT
+planned Route 30 By-Pass project, will be designed to meet PennDOT standards.
+» Upon build-out of Phase 1 (MOB), the proposed development is expected to generate 450 new trips
+during the weekday A.M. peak hour, and 587 new trips during the weekday P.M. peak hour.
+» Upon full build-out (Phase 2), the proposed development is expected to generate 496 new trips during
+the weekday A.M. peak hour, and 641 new trips during the weekday P.M. peak hour,
+» Under all projected (build) conditions with the development of the proposed site and with site-related
+recommendations outlined in Table 16, all study area intersections wili satisfy PennDOT ILOS Standards,
+with the exception of the intersection of Manor Avenue (S.R. 0322) & Rock Raymond Road (S.R. 4017),
+which becomes a 4-leg signalized intersection with the Proposed Site and with the future GO Carlson
+Boulevard Extension.
+Page 23 .....—,„„ i ...... . www.TPDinc.com
+
+^\
+_WWPD,nc.com
+1.877.873.&739
+mfo@TPDinc.com
+
+HwisEsf/^/VffE
+t".'tfu"SI'»Sf
+KEY:
+S^Z^m^OT TO SCALE
+www.TPOInc.com
+1.S77.S73.9739
+Jnfo@rpQfnc.com
+_FIGURET
+PROPOSED SITE I
+
+KEY:
+----- PROPOSED ROADWAY
+- PROPOSED DRIVEWAY
+SCHEMATTC D RAWING: NOT TO SCALE
+1.B77.B73.97SS
+2024 EXISTING CONDITIONS
+WEEKDAY A.M, PEAK HOUR
+TRAFFIC VOLUMES
+
+KEY:
+--PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+1.S77.B73.9739
+HGURE4
+2024 EXISTING CONDITIONS
+WEEKDAY P.M. PEAK HOUR
+TRAFFIC VOLUMES
+
+
+
+KEY:
+PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOTTO SCALE
+1.B77.B73.9739
+FIGURE 6
+2027 BASE CONDITIONS
+WEEKDAY P.M. PEAK HOURTRAFFIC VOLUMES
+
+
+
+KEY:
+----- PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+1.B77.B73.9739
+FIGURES
+
+
+
+KEY:
+----- PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+J032 BAEE.CONDSTIQNS.WFTH GO CARL50N BfTENSfON
+WEEKDAY P.M, PEAK HOUR
+TRAFFIC VOLUMES
+
+KEY:
+PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOTTO SCALE
+REDISTRIBUTION GO CARLSON EXTENTION
+WEEKDAY AM PEAK HOUR
+TRIP DiSTRiBUTION
+
+KEY:
+—— PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+FIGURE 12
+REDiSTRIBUTiON GO CARLSON EXTENTION
+WEEKDAVPM PEAK HOUR
+TR!P DISTRIBUTION
+
+
+
+^
+~~> itr
+(SR 3070) ,,^
+KEY:
+PROPOSED ROADWAY
+--PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+www.TPDmt.coi
+1.B77.B73.9739
+FIGURE 14
+PHASE 1
+WEEKDAY P.M. PEAK HOUR
+TRIP DISTRIBUTION
+
+
+
+G 0 CARLSON
+BOULEVARD
+^-.,
+«~^
+n—r-
+~>
+(SR. 3070)
+KEY:
+-—-PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+1.B77.B73.9739
+FIGURE 16
+PHASE 1 AND Z
+WITHOUT..GO CARLSON EXTENSION
+WEEKDAY P,M~?EAKHOTi KTRIP B!STRIBUT10N
+
+SS ! I
+I !f I
+nSfiBs
+s5 !" »"00^ ^0 0
+Wl Ul
+w MB 0
+% 0 V
+0 S i?
+sll
+^wn>
+s
+LLOYD
+Jll
+AVENUE
+1^
+Jl
+itr
+„>
+ROYAL FARMS
+hi
+ACCESS
+IL !^,. Q§§ \^4S ^
+K———^"0"^s"3
+Isg
+
+KEY:
+PROPOSED ROADWAY
+-- PROPOSED DRIVEWAY
+SCHEMATIC DRAWTNG:NOT TO SCALE
+PHASE 1 ANO 1WITH GO CARLSON EOTENSION
+' WE EKOAY PM'PEAK.HOOH
+TRIP DISTRfBUTiON
+
+rs~>
+KEY:
+----- PROPOSED ROADWAY
+PROPOSED DRTVEWAY
+SCHEMATIC DRAWING:NOTTO SCALE
+FIGURE 19
+2027 PROJECTED CONDITIONS
+WEEKDAY A.M. PEAK HOUR
+TRAFFIC VOLUMES
+
+G 0 CARLSON
+BOULEVARD
+^-
+^
+^
+(SR3070) ,_>
+KEY:
+PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+1.G77.B7i.9739
+FIGURE 20
+2027 PROJECTED CONDiTIONS
+WEEKDAY PM PEAK HOUR
+TRAFFIC VOLUMES'
+
+KEY:
+PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+HGURE21
+JO.y. PROJECTED CQNpmoNSWITHOUT 50 CAItLSOM EXTENSiON
+WEEK&AYA.M. PEAK HOUR
+TRAFFIC VOLUMES
+
+G 0 CARLSON
+BOULEVARD
+J1L
+'-)
+(SR 3070)
+KEY;
+PROPOSED ROADWAY
+- PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+1.B77.S73.9739
+..3D32P.SOJEaEDCQND!T!pNS.
+WITHOUT GOCARLSON'EXTENSIOMWE'EKDWPMPEAK HOU KTRAFFK VOLUMES
+
+KEY:
+PROPOSED ROADWAY
+- PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+.??3; reOJECTED COM^tTICiNS,WITH GO CARLEON EXTENSION
+' WEEKDAV_A;M:PEA!<._HdO'R
+TltAFFiC VOLUMES
+
+KEY:
+----- PROPOSED ROADWAY
+PROPOSED DRIVEWAY
+SCHEMATIC DRAWING:NOT TO SCALE
+2032 PROJECTEO CONDiTIONSWITH GOCARLSONj'XTE NSIbM
+' WEEKDAY P:M,-PEAK. HOUR
+TRAFFIC VOLUMES

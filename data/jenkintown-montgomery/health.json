@@ -1,0 +1,51 @@
+[
+{
+"run_at": "2026-12-21T15:37:43+00:00",
+"status": "ok",
+"found": 78,
+"new": 15,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:52:03+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:12+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:41:12+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:51:26+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:38:51+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:26:14+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+}
+]

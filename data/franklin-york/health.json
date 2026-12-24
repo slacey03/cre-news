@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T13:21:35+00:00",
+"status": "ok",
+"found": 120,
+"new": 118,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:43:11+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:17:04+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:14:12+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:07:55+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:53:27+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:49:44+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:57:48+00:00",
+"status": "ok",
+"found": 121,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:02:31+00:00",
+"status": "ok",
+"found": 122,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:02:31+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:40:18+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:38+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:38+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:07+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:20+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:04:27+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:29:31+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:51+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:33+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:35:50+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:01:40+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:43+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:50:41+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:12:58+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:31+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:31:24+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:20+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:46:04+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:40+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:45:50+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:08+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:01:04+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:38+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:42:25+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:56:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://franklintownship.org/meeting-minutes-agendas/: robots.txt disallows https://franklintownship.org/meeting-minutes-agendas/; https://franklintownship.org/planning-commission-meeting-minutesagendas/: robots.txt disallows https://franklintownship.org/planning-commission-meeting-minutesagendas/"
+},
+{
+"run_at": "2026-12-18T13:32:14+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:13+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:54:49+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:52:44+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:56+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:57+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:19:24+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:46+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:19+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:56:24+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:48:30+00:00",
+"status": "ok",
+"found": 123,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:17+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:53:37+00:00",
+"status": "ok",
+"found": 124,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:40:57+00:00",
+"status": "ok",
+"found": 124,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:34+00:00",
+"status": "ok",
+"found": 124,
+"new": 0,
+"error": null
+}
+]

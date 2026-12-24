@@ -1,0 +1,50 @@
+{
+ "agenda498905ce7aef": {
+  "board": "Planning Commission",
+  "chars": 20246,
+  "collected_at": "2026-12-21T15:29:39+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Downingtown Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "plan_post": true,
+  "source_page": "https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions",
+  "title": "Linked Plans - 324 Bradford Avenue Linked Plans 324 Bradford Avenue Downingtown PA 19335 Proposed subdivision turning a single residential lot into two residential lots. The property is approxima",
+  "url": "https://www.downingtown.org/DocumentCenter/View/744/324-Bradford-Ave-Subdivision-Plan-Set_Preliminary-Final"
+ },
+ "agenda9c92ee9acf06": {
+  "board": "Planning Commission",
+  "chars": 1510,
+  "collected_at": "2026-12-21T15:29:35+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Downingtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "plan_post": true,
+  "source_page": "https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions",
+  "title": "Linked Plans - Downingtown Library Expansion Linked Plans 122 Wallace Avenue Downingtown PA 19335 Sketch Plan proposing an addition to the existing Downingtown Library facility at 126 Wallace Ave",
+  "url": "https://www.downingtown.org/DocumentCenter/View/718/122-Wallace-DTown-Library-Sketch-Plan-2026"
+ },
+ "agendab1397c1f1ef6": {
+  "board": "Planning Commission",
+  "chars": 20246,
+  "collected_at": "2026-12-21T15:28:39+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Downingtown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 27,
+  "plan_post": true,
+  "source_page": "https://www.downingtown.org/313/Proposed-Land-Developments-Subdivisions",
+  "title": "Linked Plans - Spotless Car Wash Linked Plans 101 Wallace Avenue, Downingtown PA 19335 Preliminary/final land development and conditional use application proposing the conversion of an existing r",
+  "url": "https://www.downingtown.org/DocumentCenter/View/745/101-Wallace-Ave_Spotless-Plan-Set"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "agenda127807a51be1": {
+  "board": "Board of Supervisors",
+  "chars": 1844,
+  "collected_at": "2026-12-10T00:58:09+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Upper Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://upperberntownship.org/",
+  "title": "Board of Supervisors 12-10-26",
+  "url": "https://upperberntownship.org/wp-content/uploads/BOS-Agenda-12-10-26.pdf"
+ },
+ "agendaa3e08c58d955": {
+  "board": "Planning Commission",
+  "chars": 845,
+  "collected_at": "2026-12-04T04:26:56+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-24",
+  "municipality": "Upper Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://upperberntownship.org/planning-commission/",
+  "title": "Planning Commission Agenda- November 24, 2026",
+  "url": "https://upperberntownship.org/wp-content/uploads/pc-agenda-11-24-26.pdf"
+ },
+ "agendaad95c45c00d3": {
+  "board": "Board of Supervisors",
+  "chars": 1654,
+  "collected_at": "2026-12-04T04:26:49+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-11-12",
+  "municipality": "Upper Bern Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "source_page": "https://upperberntownship.org/",
+  "title": "Board of Supervisors 11-12-26",
+  "url": "https://upperberntownship.org/wp-content/uploads/BOS-Hearing-Agenda-11-12-26_0001.pdf"
+ },
+ "agendaf49b11514bab": {
+  "board": "Board of Supervisors",
+  "chars": 1764,
+  "collected_at": "2026-12-07T23:53:13+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-10",
+  "municipality": "Upper Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://upperberntownship.org/",
+  "title": "Board of Supervisors 12-10-26",
+  "url": "https://upperberntownship.org/wp-content/uploads/BOS-Agenda-12-10-26.docx"
+ }
+}

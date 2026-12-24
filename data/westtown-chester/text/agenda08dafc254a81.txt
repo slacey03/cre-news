@@ -1,0 +1,169 @@
+STORMWATER INFILTRATION REPORT
+
+FOR
+
+February 2025
+
+
+Stormwater Infiltration Test Report
+1001 S. Walnut Street
+Westtown Township
+Chester County
+
+On Friday, February 7, 2025, Howell Engineering performed hydraulic conductivity tests for
+the proposed stormwater management areas for the property located at 1001 S. Walnut Street in
+Westtown Township, Chester County. The purpose of the hydraulic conductivity testing was to
+determine site suitability for the proposed stormwater infiltration areas associated with proposed
+improvements at the site (see development plan).
+
+Testing was conducted in general accordance with the Pennsylvania Department of
+Environmental Protection (PADEP)’s Pennsylvania Stormwater Best Management Practices
+Manual specifications, in a cased, sealed, borehole utilizing the falling head method designed to
+measure the vertical hydraulic conductivity of the soil. An approximate five-inch diameter
+borehole was hand dug to the depth of the proposed bottom elevation of the infiltration structure
+and a 3-inch diameter PVC casing was installed. A mixture of bentonite and soil was placed
+around the annulus of the casing and packed to seal the casing in place. The casing was
+presoaked immediately prior to the start of the test to simulate field saturated conditions. A
+measured amount of water was poured into the sealed casing to begin the 30-minute presoak.
+After the final 30-minute presoaking period, the water in the casing was adjusted to a known
+depth and consecutively re-adjusted after each reading and the drop of the water column is
+measured. The test continued until the readings became stabilized or for a maximum of eight
+readings. A stabilized rate of drop means a difference of % inch or less of drop between the
+highest and lowest readings of four consecutive readings.
+
+Within the site, two hydraulic conductivity tests were conducted at the elevation associated with
+the proposed bottom of the infiltration structure. One deep test pit was excavated at each
+infiltration test to identify limiting conditions such as mottling, depth of bedrock, and depth of
+groundwater. Testing was to be conducted within the footprint of the proposed infiltration
+structure.
+
+e Infiltration Test 2-7-1 was conducted at approximately + 6.5 feet below existing grade,
+which corresponds to an approximate infiltration elevation of 416.5. One deep test pit
+was excavated at this location to a depth of 9.5 feet below existing grade.
+Redoximorphic features were encountered approximately 20-68 inches below the
+existing grade.
+
+e Infiltration Test 2-7-2 was conducted at approximately + 6.5 feet below existing grade,
+which corresponds to an approximate infiltration elevation of 416.5. No deep test pit
+was excavated at this location due to proximity to the underlying test 2-7-1.
+
+1001 S. Walnut Street Page 2 Infiltration Test Report
+Westtown Township February 7, 2025
+Chester County
+
+
+Based on the hydraulic conductivity testing located within the footprint of the infiltration
+structure, Howell Engineering recommends the following infiltration rate for the soils
+underlying Tests 2-7-1 & 2-7-2: an infiltration rate of 0.234 inches per hour shall be used.
+
+Please reference plan drawings for exact locations and visual representation of infiltration tests
+and test pits. Results of the hydraulic conductivity testing and soil horizon descriptions can be
+found in the enclosed attachments.
+
+Hydraulic Conductivity Calculation
+Coefficient of Permeability: K = [A/(F*D*1)] x In (hl /h2)
+
+Where: K = permeability (inches per hour)
+A= cross sectional area of cased hole
+F = shape factor (2.75 constant of flat bottom)
+D = cased hole diameter
+t= time for head change from hl to h2
+hl = initial height of water column in casing
+h2 = final height of water column in casing
+
+*Reference Soil Hydraulic Conductivity Analysis Form for infiltration testing data and Soil
+Morphology Form for soil profile data.
+
+1001 S. Walnut Street Page 3 Infiltration Test Report
+Westtown Township February 7, 2025
+Chester County
+
+
+€006-816 (O19) :4
+
+O8E6L Wd ‘J8}S8UD ISOM
+Z006-816 (O19) ‘d
+
+Sue] S}UBLM OSZL
+
+esie0o — 9 ‘winipew — W ‘aul — J / AUB — WW ‘UOWLUOD — 9 ‘Maj — J — Selod/s}OOY
+yse4]U09/8z|S/eouepuNngy — O/S/¥ (BuloW, eBeulesq) seinjeas a1ydiowAxopey — XOGAY
+
+AN *NOILISOd AdVOSACNV1 NMV1 ‘YaAOD
+uCOL *HLdad NOILVAVOXA ‘ddoO1s
+JOJEACOXA ‘GOHLAN ANNNS .Sv ‘MAHLVAM
+
+peulesq Aloo Ale pauleiq ||8 Ajayesepoyy| 489-02 ‘yjdeq
+peuleig Aji00g PSUIEJQ || Bulyom =y90y aye — cod
+peulesg Aloo }eEYMEWOS peureiq AjeAlsseoxy ‘NOILIGNOS ONILINIT
+
+‘BINJEUBIS }JSUSIDS [10S isse|Q eBeuleig |loSs
+
+“apelb DUNSIXS
+Mo|aq Seyou! BQ-0z Ajayewlxosdde Woy peejUNOoUS aJeM sainjeaj (xOpal) DIYdIOWIXOpeY “|-/-Z }SO] Je payonpuoo sem Ud 1881 deeq SIUL ‘SINAWWOO
+
+AV19 AGNVS | ee uasz |
+
+SMlOS LMHS YALVMIANYOLS ASVMaAS *NOILVNINYALAC SIDOTOHdHOW
+
+LA3YLS LANTVM ‘S LOOL:‘NOILV9O7 ALIS VIN ‘NOISIAIGENS
+. . “pasaauibuy ‘moymouy 10207
+
+SNOAVHO NI1O9 ‘LNAI10 dIHSNMOL NMOLLSAM *ALITVdIOINN
+
+OINIYSANIONGA
+
+UaLSaHO “ALNNOO Vd ‘ALWLS ~ $z0z/Z/e ‘ava
+SUO “YOLVOILSAANI yS0s MASWAN Gor) = T--¢d LL “MSSWNN Lid "2"l = FG acd
+
+wio04 ABojoydioy [los
+
+
+
+HOWELL
+
+ENGINEERING Stormwater Infiltration Testing &
+
+Local Knowhow. Engineered. Hydraulic Conductivity Calculations
+JOBNO.: 5054 DATE: 2/712025
+LOCATION: 1001 S. Walnut Street BY: cs
+
+MUNICIPALITY: Westtown Township, Chester County, Pa.
+DESCRIPTION: Stormwater Infiltration Testin,
+
+Field Test Results
+
+WEATHER CONDITIONS: SUNNY TEMPERATURE: 45 °F
+PRECIPITATION IN LAST 24HOURS: 0.1 in
+
+Depth (Inches
+EC CO
+|_Time(min) [303030 3030303030
+|_Drop(inches) | | 8.50 3.00 T 3.00 [3.00 [3.00 | na [a [n/a [na _|
+
+Initial Water Level Depth (inches'
+
+| eT 8 fT te | te te va Tova [na | va |
+
+Readings
+| oor _| Depth (Inches
+Tp 2r2 [78
+[_Time(min) [3030 30 3030 = 3030 3030
+|_Drop(inches) [250 2.00 [2.00 [175 [1.75 [| na [ona | n/a [na |
+
+Initial Water Level Depth (inches) [ 78 [| 18 [18 | 18 [18 | na | wa [ na |
+
+Detemination of Hydraulic Conductivity (Kv)
+Kv = [ A/F*D*t ] * In(h1/h2)
+
+TP 2-7-1 Results TP 2-7-2 Results
+Kv = Vertical Permeability [037243 ](intnour) [01753 ](innour)
+A= Cross-sectional area of cased hole 7.06858 |(Sq.in.) 7.0686 |(Sq.in.)
+F = shape factor (2.75 constant for flat bottom) 2.75 _|(Units) 2.75 _|(Units)
+D = cased hole diameter 3 (Inches) 3__|(Inches)
+t= time for head to change from h1 to h2 0.5 __|(hrs.) 0.5 _|(hrs.)
+h1 = initial height of water column in casing 18 _|(Inches) 18 _|(Inches)
+
+| h2 = final height of water column in casing 15.00 (Inches) 16.25 |(Inches)
+
+Average Permeability 0.244 (in./hr)

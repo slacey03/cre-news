@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:41:18+00:00",
+"status": "ok",
+"found": 473,
+"new": 43,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:55:46+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:22:51+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:46:47+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:15:17+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:57:25+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:52:36+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:04:54+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:18:37+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://uptownship.org/board-commissions/board-of-commissioners/: HTTPSConnectionPool(host='uptownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='uptownship.org', port=443) at 0x713604ecfb90>, 'Connection to uptownship.org timed "
+},
+{
+"run_at": "2026-12-10T01:10:54+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:48:25+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:43:01+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:56:34+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:35:00+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:34:34+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:06:58+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:31:44+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:13:33+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:08:22+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:37:35+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:03:01+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:05:10+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:52:36+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:14:51+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:13:05+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:29+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:49:05+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:48+00:00",
+"status": "ok",
+"found": 472,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:45+00:00",
+"status": "ok",
+"found": 473,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:47:35+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:19:57+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:04:30+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:15:16+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:44:24+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:14:20+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:33:54+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:25:07+00:00",
+"status": "ok",
+"found": 473,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:18+00:00",
+"status": "ok",
+"found": 474,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:54:24+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:15:55+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:33:56+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:30:19+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://uptownship.org/board-commissions/board-of-commissioners/: HTTPSConnectionPool(host='uptownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='uptownship.org', port=443) at 0x7f5081ddc080>, 'Connection to uptownship.org timed "
+},
+{
+"run_at": "2026-12-20T12:52:46+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:47:11+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T20:00:37+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:50:08+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:40:43+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:24+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:42:40+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:29:50+00:00",
+"status": "ok",
+"found": 474,
+"new": 0,
+"error": null
+}
+]

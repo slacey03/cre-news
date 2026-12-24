@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:16:34+00:00",
+"status": "ok",
+"found": 615,
+"new": 55,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:53:59+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:21:49+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:46:02+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:13:38+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:56:46+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:51:55+00:00",
+"status": "ok",
+"found": 615,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:03:34+00:00",
+"status": "ok",
+"found": 616,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:09:01+00:00",
+"status": "ok",
+"found": 616,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:09:04+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:46:49+00:00",
+"status": "ok",
+"found": 617,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:23+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:37+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:34:02+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:37:18+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:05:04+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:32:10+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:50+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:35+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:15+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:03:08+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:02:39+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:53+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:14:51+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:12:33+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:34:11+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:37+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:12+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:32+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:48:38+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:55+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:00:30+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:14:08+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:45:41+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:55:03+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:07+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:26+00:00",
+"status": "ok",
+"found": 617,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:58:44+00:00",
+"status": "ok",
+"found": 618,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:23+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:51+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:59+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:23+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:44+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:13+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:54:06+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:52:23+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.springfielddelco.org/meeting-agenda-minutes/: the site answered with a bot check instead of the page; https://www.springfielddelco.org/planning-commission-minutes/: the site answered with a bot check instead of the page; https://www.springfielddelco.org/zoning-hearing-board-meetings/: th"
+},
+{
+"run_at": "2026-12-22T17:39:21+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:01+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:43:32+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:36+00:00",
+"status": "ok",
+"found": 618,
+"new": 0,
+"error": null
+}
+]

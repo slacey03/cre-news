@@ -1,0 +1,472 @@
+Plan posted on the town's current-projects page: Parkhouse Residential PLD - Parkhouse PLD -Transpo Impact Study 2026-02-25 (PDF)
+
+ 
+ 
+ 
+Last Revised February 25, 2026  
+TPD# ROYH.00001 
+ 
+Info@TPDinc.com 
+PARKHOUSE RESIDENTIAL DEVELOPMENT 
+Transportation Impact Study 
+Upper Providence Township, Montgomery County, PA 
+ 
+ 
+ 
+ 
+ 
+For Submission To: 
+Upper Providence Township, Montgomery County & PennDOT District 6-0 
+ 
+ 
+Moving  Forward  Together ®
+
+ 
+ 
+  
+ 
+ 
+PARKHOUSE RESIDENTIAL DEVELOPMENT 
+TRANSPORTATION IMPACT STUDY 
+FOR SUBMISSION TO: 
+Upper Providence Township, Montgomery County, PA 
+& 
+PennDOT District 6-0 
+ 
+ 
+ 
+ 
+ 
+ 
+Prepared For: 
+Royersford Holdings, LLC 
+Gary Berman – Controlling Member 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+May 29, 2024 
+(Last Revised February 25, 2026) 
+TPD # ROYH.00001 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Prepared By: 
+TPD 
+2500 East High Street, Suite 650 
+Pottstown, Pennsylvania 19464 
+ 
+Phone:  (610) 326-3100 
+Fax:  (610) 326-9410 
+E-mail:  Info@TPDinc.com 
+Website:  www.TPDinc.com 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Matthew I. Hammond, P.E. 
+Executive Vice President 
+Pennsylvania License Number 071037 
+ 
+
+
+ 
+ 
+ 
+ 
+TABLE OF CONTENTS 
+EXECUTIVE SUMMARY ............................................................................................................................................................ i 
+INTRODUCTION ........................................................................................................................................................................ 1 
+EXISTING ROADWAY NETWORK ....................................................................................................................................... 1 
+EXISTING TRAFFIC CONDITIONS ....................................................................................................................................... 5 
+BASE (NO-BUILD) CONDITIONS ........................................................................................................................................ 6 
+SCHEDULED ROADWAY IMPROVEMENTS .................................................................................................................... 6 
+PROPOSED SITE ACCESS ....................................................................................................................................................... 7 
+TRIP GENERATION ................................................................................................................................................................... 8 
+TRIP DISTRIBUTION .............................................................................................................................................................. 11  
+PROJECTED (BUILD) CONDITION TRAFFIC VOLUMES ........................................................................................... 12  
+LEVELS OF SERVICE FOR AN INTERSECTION ............................................................................................................. 12  
+LEVELS OF SERVICE IN THE STUDY AREA ................................................................................................................... 14  
+95 TH  PERCENTILE QUEUE ANALYSIS .............................................................................................................................. 20  
+AUXILIARY TURN LANE ANALYSIS ................................................................................................................................. 25  
+RECOMMENDATIONS ......................................................................................................................................................... 28  
+CONCLUSIONS ....................................................................................................................................................................... 29  
+ 
+ 
+FIGURES 1 – 16 
+ 
+  
+TECHNICAL APPENDICES 
+Appendix A: Project Correspondence 
+Appendix B: Study Area Photographs 
+Appendix C: Traffic Count Printouts 
+Appendix D: Speed Study Data 
+Appendix E: Scheduled Roadway Improvement 
+Appendix F: Volume Development Spreadsheets & Trip Assignment Data 
+Appendix G: Critical/Follow-Up Gap Data 
+Appendix H: Capacity Analyses 
+Appendix I: Traffic Signal Permit Plans 
+Appendix J: Auxiliary Turn Lane Warrant Analysis 
+Appendix K: Traffic Signal/AWSC Warrant Analysis/Conflict Factor Evaluation 
+
+   
+ 
+Page i 
+ 
+www.TPDinc.com 
+EXECUTIVE SUMMARY 
+The purpose of this study is to examine the potential traffic impact associated with the Proposed Parkhouse 
+Residential Development in Upper Providence Township, Montgomery County, Pennsylvania.  Based on this 
+evaluation, the following conclusions were reached: 
+» The Proposed Site is bound by Black Rock Road (S.R. 0113) to the east, Yeager Road and South Trappe 
+Road to the north, Old State Road to the west, and Second Avenue (S.R. 4015) to the south.  
+» The Proposed Site will consist of the following residential uses: 
+» 46 Single-Family Detached Homes (Market-Rate) – 31 dwelling units will be located within the 
+main body of the Proposed Site, east of Old State Road.  15 dwelling units will be located 
+separately on the west side of Old State Road;  
+» 370 Townhomes (Market-Rate); 
+» 139 Active-Adult Carriage Homes (Townhomes). 
+» The Proposed Site will be served by a total of six (6) full-access driveways, as follows:  
+» Two (2) driveways to Black Rock Road (S.R. 0113); 
+» Three (3) driveways to Old State Road, with one (1) driveway directly opposite Hafner Road; 
+» One (1) driveway to South Trappe Road. 
+» With removal/maintenance of on-site vegetation, the measured sight distances at the site driveways 
+will satisfy all PennDOT Sight Distance Criteria, with the exception of the following: 
+» Proposed Southern Driveway – Black Rock Road (S.R. 0113)  – Sight distance looking to the left for 
+an exiting vehicle is limited due to horizontal curvature and does not satisfy Desirable Sight Distance 
+Criteria at the 85 th  Percentile Speed recorded.  However, this movement does satisfy ISD and SSSD 
+standards.  It should be mentioned that sight distance looking to right for an exiting vehicle and to 
+the rear of a left-turn entering vehicle are limited due to vertical curvature and the proximity of the 
+adjacent intersection which is proposed to be modified to include a roundabout in the future.  It 
+should be noted however, all vehicles leaving this intersection, heading towards the Proposed 
+Driveway, do so from STOP-controlled approaches.  In addition, with a roundabout, these vehicles 
+will be travelling at a design speed of 15 mph thru this intersection.  Therefore, it is TPD’s opinion 
+the sight distance is adequate.   
+» Proposed Northern Driveway – Black Rock Road (S.R. 0113) - Sight distance looking to the left and 
+right for an egressing vehicle does not satisfy Desirable Sight Distance Criteria at the 85 th  Percentile 
+Speed recorded.  However, these movements satisfy ISD and SSSD standards.   
+» Proposed Driveway – South Trappe Road  – Sight distance looking to the left for an exiting vehicle is 
+limited due to curvature and does not satisfy ISD Criteria at the assumed speed.  However, this 
+movement does satisfy DES and SSSD standards.  It should be noted that, sight distance looking to 
+the right for an exiting vehicle and to the rear of a vehicle turning left-in are limited due to the 
+proximity of the intersection with Black Rock Road (SR 0113).  However, sight distance is available 
+to this intersection with S.R. 0113.  It is TPD’s opinion that turning speeds onto South Trappe Road 
+will be significantly lower than 25 mph (9-15mph).  Therefore, it is TPD’s opinion this condition is 
+acceptable. 
+
+   
+ 
+Page ii 
+ 
+www.TPDinc.com 
+» The Active Adult Carriage Home portion of the Proposed Site will generate 27 new trips  during the 
+weekday A.M. peak hour and 35 new trips  during the weekday P.M. peak hour. 
+» The Market Rate East portion of the Proposed Site will generate 229 new trips  during the weekday 
+A.M. peak hour and 236 new trips  during the weekday P.M. peak hour. 
+» The Market Rate West portion of the Proposed Site will generate 16 new trips  during the weekday A.M. 
+peak hour and 17 new trips  during the weekday P.M. peak hour. 
+» The overall Proposed Site will generate a total of 272 new trips  during the weekday A.M. peak hour 
+and 288 new trips  during the weekday P.M. peak hour. 
+» Under all projected (build) conditions with the development of the proposed site and with site-related 
+recommendations outlined in Table II , all of the study area intersections will satisfy PennDOT ILOS 
+Standards.  Additionally, all Proposed Driveway intersections will operate at ILOS A. 
+» Levels of Service (LOS) for the study area intersections have been summarized in matrix form.  Table I 
+details the overall intersection LOS for each study area intersection:   
+TABLE I 
+INTERSECTION LEVEL OF SERVICE DELAY (SECONDS) SUMMARY 
+Intersection Peak Hour  Existing  
+2028 2033 ILOS 
+STANDARDS 
+SATISFIED?  Base  Proj.  1 Proj.  2 Base 3 Base 4 Proj. 1,3  Proj. 1,2,3 Proj. 1,4 
+Black Rock Road (S.R. 0113)  
+& 
+2nd Avenue (S.R. 4015)/  
+Dreibelbis Road 5 
+AM Peak A (7.1) A (7.5) A (7.4) A (7.8) A (7.5) A (5.0) A (7.6) A (8.1)  A (4.2) 
+Yes 
+PM Peak A (7.1) A (7.1) A (8.3) A (7.8) A (7.5) A (4.7) A (9.0) A (7.9)  A (4.4) 
+Black Rock Road (S.R. 0113)  
+& 
+Black Rock Road (S.R. 4003)/ 
+Yeager Road 
+AM Peak C (23.2) C (20.5) C (22.0) C (20.5) C (22.1) 
+Yes 
+PM Peak C (21.9) C (19.5) C (19.7) C (19.6) C (19.8) 
+Trappe Road (S.R. 0113)  
+&  
+Mennonite Road 
+AM Peak B (11.3) B (11.5) B (11.4) B (11.6) B (11.5) 
+Yes 
+PM Peak C (23.7) C (20.3) C (27.4) C (26.1) C (21.0) C (29.0)  C (27.3) 
+Trappe Road (S.R. 0113)  
+& 
+Hopwood Road/Bechtel Road 
+AM Peak B (12.1) B (11.6) B (11.5) B (11.6) B (11.6) B (12.1) 
+Yes 
+PM Peak B (11.0) B (11.2) B (11.4) B (11.3) B (11.5) B (11.0) 
+Old State Road  
+&  
+Yeager Road 
+AM Peak A (9.9) A (10.0) B (10.7) B (10.1) B (10.8) A (9.9) 
+Yes 
+PM Peak A (9.2) A (9.2) A (9.9) A (9.3) B (10.0) A (9.2) 
+Old State Road  
+&  
+Meadowgreen Drive 
+AM Peak A (1.2) A (1.2) A (0.7) A (1.1) A (0.7) A (1.2) 
+Yes 
+PM Peak A (1.0) A (1.0) A (0.5) A (1.0) A (0.5) A (1.0) 
+Old State Road  
+& 
+Hafner Road/ 
+Proposed Site Driveway 
+AM Peak A (1.1) A (1.1) A (3.6) A (1.1) A (3.6) A (1.1) 
+Yes 
+PM Peak A (0.3) A (0.3) A (2.9) A (0.3) A (2.9) A (0.3) 
+2nd  Avenue (S.R. 4015)  
+&  
+Old State Road 
+AM Peak A (1.2) A (1.3) A (2.0) A (1.2) A (2.0) 
+Yes PM Peak A (1.0) A (1.0) A (1.6) A (1.0) A (1.6) 
+Old State Road 
+&  
+Mennonite Road 
+AM Peak A (9.1) A (9.1) A (9.3) A (9.1) A (9.3) 
+Yes PM Peak A (9.4) A (9.4) A (9.6) A (9.5) A (9.7) 
+Exist. = Existing Condition, Base = No-Build scenario, Proj. = Build scenario 
+1 = With Sight-Related Recommendations, 2 = With AWSC, 3 = Without Planned Roundabout,  
+4 = With Planned Roundabout, 5 = Results based on SimTraffic 
+ 
+
+   
+ 
+Page iii 
+ 
+www.TPDinc.com 
+TABLE I (CONTINUED) 
+INTERSECTION LEVEL OF SERVICE DELAY (SECONDS) SUMMARY 
+Intersection Peak Hour  Existing  
+2028 2033 ILOS 
+STANDARDS 
+SATISFIED?  Base  Proj.  1 Proj.  2 Base 3 Base 4 Proj. 1,3  Proj. 1,2,3 Proj. 1,4 
+Old State Road  
+&  
+Bechtel Road 
+AM Peak A (2.1) A (2.1) A (3.4) A (2.1) A (2.4) 
+Yes 
+PM Peak A (2.6) A (2.6) A (2.7) A (2.6) A (2.7) 
+2nd  Avenue (S.R. 4015)  
+&  
+Springertown Road 
+AM Peak A (0.9) A (0.9) A (0.8) A (0.9) A (0.9) 
+Yes PM Peak A (0.8) A (0.8) A (0.8) A (0.8) A (0.8) 
+2nd  Avenue (S.R. 4015)  
+&  
+Vaughn Road 
+AM Peak  A (3.1)  A (3.1)  A (3.1)   A (3.1)   A (3.0)  
+Yes PM Peak A (2.3) A (2.4) A (2.4) A (2.3) A (2.4) 
+Black Rock Road (SR 0113)  
+&  
+Trappe Road/Ramsgate Drive 
+AM Peak A (0.1) A (0.1) A (0.1) A (0.1) A (0.1) 
+Yes PM Peak A (0.2) A (0.2) A (0.2) A (0.2) A (0.2) 
+Collegeville Road (SR 0029)  
+&  
+Black Rock Road (SR 4003) 
+AM Peak  C (33.7)  C (33.0)  C (33.9)  C (33.2)  C (34.1)  
+Yes PM Peak C (34.4) C (34.4) D (35.2) C (34.7) D (35.4) 
+Yeager Road  
+&  
+S. Lewis Road 
+AM Peak B (11.8) B (13.0) B (11.9) B (13.9) B (12.8) 
+Yes PM Peak C (23.9) D (26.5) C (21.2) D (29.0) C (23.6) 
+Black Rock Road (S.R. 0113)  
+&  
+Proposed Southern Driveway 
+AM Peak -- -- A (1.7) -- A (1.7) 
+Yes PM Peak -- -- A (1.0) -- A (1.0) 
+Black Rock Road (S.R. 0113)  
+&  
+Proposed Northern Driveway 
+AM Peak  --  --  A (0.2)  --  A (0.2)  
+Yes PM Peak -- -- A (0.2) -- A (0.2) 
+South Trappe Road  
+& 
+Proposed Driveway                  
+AM Peak -- -- A (7.1) -- A (7.1) 
+Yes PM Peak -- -- A (6.9) -- A (6.9) 
+Old State Road  
+& 
+Proposed Middle Driveway 
+AM Peak  --  --  A (0.9)  --  A (0.9)  
+Yes PM Peak -- -- A (0.7) -- A (0.7) 
+Old State Road 
+& 
+Proposed Southern Driveway 
+AM Peak -- -- A (2.7) -- A (2.6) 
+Yes PM Peak -- -- A (2.0) -- A (2.0) 
+Exist. = Existing Condition, Base = No-Build scenario, Proj. = Build scenario 
+1 = With Sight-Related Recommendations, 2 = With AWSC, 3 = Without Planned Roundabout,  
+4 = With Planned Roundabout, 5 = Results based on SimTraffic 
+ 
+ 
+» Site-related recommendations are summarized in Table II :  
+
+   
+ 
+Page iv 
+ 
+www.TPDinc.com 
+TABLE II 
+RECOMMENDATIONS 
+Intersection Recommendations 
+Proposed Site Driveways (6)  
+Provide adequate turning radii to facilitate ingress/egress 
+Provide a “STOP” sign on the egress approach 
+Provide regrading and removal/maintenance of on-site vegetation to optimize available 
+sight distances 
+Work with PennDOT and Upper Providence Township to provide pedestrian/ADA facilities 
+along the Proposed Site frontage, to the extent feasible 
+Black Rock Road (S.R. 0113)  
+& 
+2nd  Avenue (S.R. 4015)/ 
+Dreibelbis Road 
+As an interim improvement until the Planned Roundabout is built and operational, revise 
+the existing traffic control at this intersection to All-Way Stop-Control (AWSC) to improve 
+the overall operation of the intersection. 
+Yeager Road  
+& 
+S. Lewis Road 
+Widen Yeager Road to provide a 175’ NB right-turn lane with a 75’ taper in order to 
+improve the operation of the NB approach. 
+Black Rock Road (S.R. 0113)  
+&  
+S. Trappe Road 
+Due to sight distance limitations on the EB approach of S. Trappe Road, at the direction of 
+the Township, investigate converting S. Trappe Road to a one-way operation (away from 
+Black Rock Road (SR 0113)) via signage and striping. 
+S. Trappe Road 
+&  
+Proposed Driveway 
+Restrict right-turn egress via signage due to the proposed conversion of S. Trappe Road to 
+a one-way operation (NB) between Black Rock Road (SR 0113) and the first existing 
+residential driveway. 
+Black Rock Road (S.R. 0113)  
+&  
+Mennonite Road 
+Provide signal retiming during the Weekday P.M. Peak Hour. 
+Old State Road 
+Widen Old State Road along the property’s frontage per Township Ordinance.  This 
+widening will equate to approximately 9-10’ of widening along the south side of the 
+roadway for approximately 4,000 linear feet. 
+2nd  Avenue (S.R. 4015)  
+&  
+Old State Road 
+Due to sight distance limitations on the SB approach of Old State Road at 2 nd  Avenue (SR 
+4015), at the direction of the Township, relocate the intersection of 2 nd  Avenue (S.R. 4015) 
+and Old State Road to the east by approximately 385’. 
+Black Rock Road (S.R. 0113)  
+&  
+Northern Proposed Site 
+Driveway 
+Provide sight line profiles to confirm the location for this driveway 
+ 
+ 
+ 
+
+ 
+Page 1 www.TPDinc.com 
+INTRODUCTION  
+Traffic Planning and Design, Inc. (TPD) has completed a Transportation Impact Study (TIS) for the Proposed 
+Parkhouse Residential Development in Upper Providence Township, Montgomery County, Pennsylvania.  
+The Proposed Site is bound by Black Rock Road (S.R. 0113) to the east, Yeager Road and South Trappe Road 
+to the north, Old State Road to the west, and Second Avenue (S.R. 4015) to the south, as shown in Figure 
+1.  As shown in Figure 2 , the Proposed Site will consist of the following residential uses: 
+ 
+» 46 Single-Family Detached Homes (Market-Rate) – 31 dwelling units will be located within the 
+main body of the Proposed Site, east of Old State Road.  15 dwelling units will be located 
+separately on the west side of Old State Road; 
+» 370 Townhomes (Market-Rate); 
+» 139 Active-Adult Carriage Homes (Townhomes). 
+ 
+Access to the Proposed Site will be served by a total of six (6) full-access driveways, as follows:  
+» Two (2) driveways to Black Rock Road (S.R. 0113); 
+» Three (3) driveways to Old State Road with one (1) driveway directly opposite Hafner Road; 
+» One (1) driveway to South Trappe Road. 
+ 
+TPD assumed a full build of 2028 and a design year of 2033.    
+This report has been prepared in accordance with PennDOT’s Policies and Procedures for Transportation 
+Impact Studies , found in PennDOT’s Publication 282, Appendix A, dated July 2017.  A PennDOT Scoping 
+Application dated January 23, 2023 was sent to PennDOT 6-0 and Upper Providence Township Consultants.  
+All Project Correspondence, including subsequent reviews is included in Appendix A .  
+EXISTING ROADWAY NETWORK 
+A field review of the existing roadway system in the study area was conducted.  The existing roadway 
+characteristics within the study area are summarized in Table 1.   
+TABLE 1 
+ROADWAY CHARACTERISTICS WITHIN STUDY AREA 
+Roadway State Route Functional Classification/ Roadway Type Predominant Directional Orientation Average                Daily Traffic 1 Posted Speed Limit  
+Collegeville Road  (SR 0029) Other Principle Arterial Highway  North-South 22,760 45 mph 
+Black Rock Road  (SR 4003) Urban Minor Arterial East-West 8,853  45 mph 
+Black Rock Road/Trappe Road  (SR 0113) Urban Minor Arterial North-South 7,634 40-45 mph 
+2nd  Avenue (SR 4015) Urban Major Collector East-West 3,915 40 mph 
+Yeager Road  N/A  Urban Collector  East -West  3,883  35 mph  
+Mennonite Road  N/A  Urban Collector  East -West  3,866  35 mph  
+Vaughn Road N/A Urban Collector North-South 2,908 35 mph 
+S. Lewis Road (SR 4048) Urban Collector North-South 2,287 40 mph 
+Hafner Road N/A Local Road East-West 278 35 mph 
+Ramsgate Drive N/A Local Road East-West 163 25 2 mph 
+Old State Road  N/A  Local Road  North -South  N/A  35 mph  
+1 = PennDOT TIRe Website (October 2025), 2 = Speed Limit not posted, assumed 25 mph 
+ 
+
+ 
+Page 2 www.TPDinc.com 
+TABLE 1 (CONTINUED) 
+ROADWAY CHARACTERISTICS WITHIN STUDY AREA 
+Roadway State Route Functional Classification/ Roadway Type Predominant Directional Orientation Average                Daily Traffic 1 Posted Speed Limit  
+Hopwood Road N/A Local Road East-West N/A 35 mph 
+Bechtel Road  N/A  Local Road  Varies  N/A  25 mph  
+Meadowgreen Drive  N/A  Local Road  East -West  N/A  25 mph  
+Springertown Road N/A Local Road North-South N/A 25 mph 
+S. Trappe Road N/A Local Road East-West N/A 25 mph 
+1 = PennDOT TIRe Website (October 2025), 2 = Speed Limit not posted, assumed 25 mph 
+ 
+Photographs of the study area intersections are included in Appendix B.   
+Bicycle and Pedestrian Facilities  
+ 
+Existing Facilities 
+Based on field observations, the bicycle and pedestrian facilities in the Study Area are described by 
+intersection below: 
+ 
+» Black Rock Road (S.R. 0113) & 2 nd  Avenue (S.R. 4015) & Dreibelbis Road – The unsignalized intersection 
+has no bicycle or pedestrian facilities.  
+» Black Rock Road (S.R. 0113/S.R. 4003) & Yeager Road – The signalized intersection has no specific 
+bicycle facilities other than paved shoulders.  No ADA ramps or sidewalks exist at the intersection.  All 
+legs have push buttons and crosswalks. 
+» Trappe Road (S.R. 0113) & Mennonite Road – The signalized intersection has no specific bicycle facilities 
+other than paved shoulders.  Partial sidewalks exist on all corners with associated ADA ramps. All legs 
+have push buttons.  No crosswalks exist. 
+» Trappe Road (S.R. 0113) & Hopwood Road/Bechtel Road – The signalized intersection has no specific 
+bicycle facilities other than paved shoulders and paved trails that traverse three of the four corners.  
+Crosswalks exist on the southern and eastern legs of the intersection.  Push buttons exist on three of 
+the four corners. 
+» Old State Road & Yeager Road – The unsignalized intersection has no bicycle or pedestrian facilities 
+other than paved shoulders and a trail that exists on the

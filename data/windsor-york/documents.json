@@ -14,6 +14,36 @@
   "title": "Meeting Agenda 11/19/2026",
   "url": "https://windsortwp.com/wp-content/uploads/Planning-Commission-111926.pdf"
  },
+ "agenda2196f526811d": {
+  "board": "Board of Supervisors",
+  "chars": 2776,
+  "collected_at": "2026-12-18T23:52:35+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Windsor Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
+  "title": "Meeting Agenda",
+  "url": "https://windsortwp.com/wp-content/uploads/Agenda_2026-12-21.pdf"
+ },
+ "agenda84107505f796": {
+  "board": "Planning Commission",
+  "chars": 1816,
+  "collected_at": "2026-12-15T02:08:59+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Windsor Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://windsortwp.com/planning-commission-meeting-minutes-agenda/",
+  "title": "Meeting Agenda",
+  "url": "https://windsortwp.com/wp-content/uploads/Agenda_2026-12-17.pdf"
+ },
  "agenda8aba387ce857": {
   "board": "Board of Supervisors",
   "chars": 2490,

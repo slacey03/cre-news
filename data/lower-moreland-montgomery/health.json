@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T16:08:34+00:00",
+"status": "ok",
+"found": 3,
+"new": 3,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:55:29+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:24:14+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:26:19+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:28:35+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:01:10+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:52:57+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:03:22+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:07:21+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:02:19+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:45:44+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:39:01+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:52:42+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:31:10+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:32:02+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:04:22+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:29:36+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:40+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:31+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:35:38+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting: robots.txt disallows https://www.lowermoreland.org/news/what_s_new/december_3__2026_planning_commission_meeting"
+},
+{
+"run_at": "2026-12-13T13:05:37+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:37+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:22+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:02+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:12:48+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:32:54+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:45:49+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:47+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:47:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:17:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:59:08+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:17+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:42:36+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:00:34+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:31:58+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:27:53+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:54:54+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:34+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:15:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:32:20+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:19:50+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:57+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:39+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:54:26+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:48:35+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:43:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:53:36+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:41:02+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:36:05+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+}
+]

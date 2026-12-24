@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T14:31:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newhollandborough.org/meetings/minutesagendas/: HTTPSConnectionPool(host='newhollandborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='newhollandborough.org', port=443) at 0x7b1870781d00>, 'Connection to newhollandborough"
+},
+{
+"run_at": "2026-12-04T19:00:22+00:00",
+"status": "ok",
+"found": 62,
+"new": 35,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:20:05+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:19:27+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:12:56+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:57:32+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:56:43+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:17:02+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newhollandborough.org/meetings/minutesagendas/: HTTPSConnectionPool(host='newhollandborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='newhollandborough.org', port=443) at 0x779998878350>, 'Connection to newhollandborough"
+},
+{
+"run_at": "2026-12-08T22:06:48+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:08:39+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:47:56+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:55+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:56:10+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:34:05+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:52+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:07:29+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:32:27+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:14:09+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:09:31+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:38:43+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:06:21+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:04:37+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:54:18+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:16:09+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:13:48+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:34:28+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:49:57+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:48:35+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:50:13+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:52+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:19:13+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:03:11+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:14:15+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:46:06+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:56:02+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:33:49+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:24:50+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:56:37+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:54:01+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:18:42+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newhollandborough.org/meetings/minutesagendas/: HTTPSConnectionPool(host='newhollandborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='newhollandborough.org', port=443) at 0x7f0b7c91c530>, 'Connection to newhollandborough"
+},
+{
+"run_at": "2026-12-19T15:33:00+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:20:37+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:20+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:46:03+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:57:22+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:53+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:45:11+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:08+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:47:31+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newhollandborough.org/meetings/minutesagendas/: HTTPSConnectionPool(host='newhollandborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='newhollandborough.org', port=443) at 0x7f81ce963b00>, 'Connection to newhollandborough"
+},
+{
+"run_at": "2026-12-23T17:30:53+00:00",
+"status": "ok",
+"found": 62,
+"new": 0,
+"error": null
+}
+]

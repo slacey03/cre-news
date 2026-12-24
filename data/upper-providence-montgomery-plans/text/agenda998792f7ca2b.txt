@@ -1,0 +1,474 @@
+Plan posted on the town's current-projects page: Parkhouse Residential PLD - Parkhouse -Floodway Restoration Study 2026-08-28
+
+                                                              315 NORTH STREET, LITITZ, PA 17543  |  717 627 4440  |  LANDSTUDIES.COM 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Flood Study Report 
+Unnamed Tributary to 
+Schuylkill River at   
+Parkhouse Development 
+Montgomery County, PA 
+ 
+ 
+August 28, 2026 
+ 
+ 
+—— 
+ 
+ 
+Prepared for: 
+ 
+Royersford Holdings LLC 
+P.O. Box 222 
+Hunt Valley, MD 210030 
+ 
+ 
+Prepared by: 
+ 
+LandStudies 
+315 North Street 
+Lititz, PA 17543 
+717-627-4440 
+ 
+ 
+ 
+
+
+ 
+ 
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development  
+August 28, 2026
+Table of Contents 
+1 Introduction ............................................................................................................ 1 
+2 Hydrology ............................................................................................................... 1 
+3 Hydraulics ............................................................................................................... 2 
+4 Results and Conclusions ...................................................................................... 4 
+ 
+Appendices 
+Appendix A: StreamStats Report 
+Appendix B: Flood Study Figure  
+Appendix C: HEC-RAS Existing & Proposed Conditions Hydraulics 
+- Summary Table 
+- Profile 
+- Existing Cross Sections 
+- Proposed Conditions Cross Sections 
+Appendix D: Manning’s n Values 
+ 
+ 
+Record of Revisions 
+Revision Date 
+Pages/Sections 
+Changed Description     
+0 August 28, 2026 - - - Initial release 
+    
+    
+    
+    
+    
+ 
+ 
+
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development  Page | 1 
+August 28, 2026 
+1 Introduction 
+Royersford Holdings LLC is proposing a residential development on a 180-acre site between 
+Black Rock Road, Old State Road and Yeager Road in Upper Providence Township, 
+Montgomery County. As part of the land development project, a floodplain restoration is 
+proposed to address the existing impaired condition of the unnamed tributary (Tributary) flowing 
+through the site to the Schuylkill River.  Additionally, the proposed restoration provides 
+stormwater infiltration to support meeting Township and NPDES stormwater management 
+requirements.  A floodplain study has been completed for the Tributary to evaluate and identify 
+the existing and proposed conditions 100-year water surface elevation on the project site. 
+ 
+The existing stream is significantly impaired as a result of manipulation from historical farming 
+operations resulting in severe channel incision of up to 6ft depths creating exposed vertical 
+banks and erosive conditions.  A sanitary sewer was installed parallel to the Tributary, including 
+2 stream crossings within the limits of the floodplain restoration.  The stream primarily flows on 
+bedrock for a majority of its length on the property.  As a result of this and its deep incision, the 
+stream meanders laterally causing erosion of the embankments and potentially impacting the 
+existing sanitary sewer line in 1 location and the associated easement in 2 other locations.   
+ 
+The floodplain restoration project proposes restoring approximately 2,000 linear feet of the 
+Tributary, covering roughly 4.8 acres. The restoration begins approximately 100 feet upstream 
+from the Black Rock Road bridge over the Tributary and extends roughly 2,000 feet upstream to 
+an existing farm lane bridge located at the project’s upstream tie in.  In an effort to achieve the 
+approximate historical floodplain elevation, the floodplain restoration proposes filling the existing 
+channel and excavating existing overbank areas to create a wide and stable floodplain with an 
+anastomosing channel system (no main channel).  The primary purpose of the floodplain 
+restoration is restore natural aquatic resources within the floodplain of the UNT in conjunction 
+with the Parkhouse residential land development plan. The restored aquatic resources will 
+replicate as much of the natural conditions as possible using the evidence of the stable 
+historical floodplain present on site. This will also restore natural riparian processes to the 
+maximum extent possible given modern constraints (infrastructure, property limitations, 
+sediment regime, etc.). 
+ 
+The Tributary does not have a mapped FEMA 100-year floodplain boundary.  However, a 100-
+year FEMA Flood boundary does exist for the Schuylkill River.  The Schuylkill River 100-year 
+FEMA floodplain extends onto the lower portion of the project site as a result of backwater 
+conditions. 
+2 Hydrology 
+The 100-year peak flow for the existing and proposed conditions HEC-RAS models was 
+obtained from the USGS StreamStats version 6.3.1 report using the Black Rock Road Culvert 
+
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development  Page | 2 
+August 28, 2026 
+as the point of interest. The peak flow at this location was used throughout the entire length of 
+the flood study.  Since no FEMA data is available, the StreamStats reported 100 year peak flow 
+was used to generate the flood study results. StreamStats data utilized in the models is 
+provided in Appendix A. 
+3 Hydraulics 
+The US Army Corps of Engineers HEC-RAS Version 6.6 software (US Army Corps of 
+Engineers, 2023) was used for the hydraulic analysis. HEC-RAS is intended for calculating 
+water-surface profiles for steady or unsteady flow in natural or man-made channels. The 
+computational procedure is based on the solution of the one-dimensional energy equation with 
+energy loss due to friction computed using Manning’s equation. The computational procedure is 
+generally known as the Standard Step Method and can be used for subcritical as well as 
+supercritical flow conditions. For this project, the water-surface profile was calculated using the 
+1D steady flow, subcritical flow regime. The effects of obstructions in the floodplain, notably the 
+existing on-site farm bridge crossing and culvert at Black Rock Road, were incorporated into the 
+models. 
+ 
+3.1 Existing Conditions 
+An Existing Conditions model was developed to reflect existing conditions site data. The 
+modeled reach of the Tributary on the main project parcel is approximately 2,300 linear 
+feet, before flowing under the Black Rock Road Culvert. Field surveyed topography on 
+the project site was provided by Howell Engineering. The Control Point survey was 
+based on NAVD 88 benchmarks.  
+ 
+The Schuylkill River 100 year water surface elevation is reported as 103 in the FEMA 
+Flood Insurance Study.  However, the peak flow in the tributary will occur hours before 
+the Schuylkill River peak flow.  So while the 100 year flood boundary in the downstream 
+cross sections is mapped as 103, the HECRAS model uses a normal depth slope of 0.01 
+ft/ft as the downstream boundary condition for the Tributary which is based on the 
+general slope of the reach downstream of Black Rock Road. Manning’s ‘n’ values are 
+based on the HEC-RAS Hydraulic Reference Manual values when comparing to existing 
+site conditions. Selected Manning’s ‘n’ values used in the study are identified on the 
+Manning’s n table from the HEC-RAS Hydraulic Reference Manual which is provided in 
+Appendix D. Manning’s values of 0.05 were used for the overbank sections of the project 
+site, consisting mostly of meadow grasses. Manning’s n values of 0.035 were used in 
+the existing channel.  Wooded overbank areas are represented with Manning’s n-values 
+of 0.07. 
+ 
+The existing farm bridge and Black Rock Road culvert were both incorporated with 
+expansion and contraction coefficients and ineffective flow areas based on Reference 
+Manual guidance. Ineffective flow areas at cross sections 316 and 346 are projected 
+from the Black Rock Road culvert, with elevations based on roadway elevations and 
+
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development  Page | 3 
+August 28, 2026 
+lateral position projected from the opening location based on Reference Manual 
+guidance. The existing conditions HEC-RAS data, including cross sections and profile 
+results for the existing analysis, can be found in Appendix C.  
+ 
+ 
+3.2 Proposed Conditions 
+The proposed condition reflects a restored, vegetated wide floodplain without a main 
+channel. The existing channel has been filled and the overbank areas excavated to 
+create the proposed wide and flat floodplain.  The proposed grading plan was used to 
+generate cross-sections and profiles for the proposed condition geometry data in HEC-
+RAS. The proposed floodplain bottom and side slope Manning’s ‘n’ value was selected 
+as 0.05 to represent the native vegetation expected to grow within the boundary of the 
+floodplain. Proposed vegetation is intended to replicate what may have existed in the 
+pre-settlement bottomland herbaceous meadow.  Manning’s n values of 0.05 and 0.07 
+were used for existing meadow and wooded areas, respectively, at the edges of the 
+floodplain restoration. 
+ 
+While velocity and shear stress values within the restored floodplain are significantly 
+lower than existing velocities and shear stresses, 11 sections of surface wood have 
+been incorporated into the floodplain restoration to create backwater conditions, further 
+reducing velocities and shear stresses.  The sections of surface wood span across the 
+entire floodplain, are 30 feet wide, roughly 2 feet high and held in place by 4 foot high 
+vertical snags spaced 15 feet apart.  LandStudies has successfully incorporated surface 
+wood in other floodplain restorations with a higher wood density and larger stream 
+system. 
+ 
+Incorporating surface wood forces baseflow and low flow in multiple directions and 
+further stabilizes the floodplain restoration creating a more sustainable system.  During 
+high flows, the surface wood creates backwater conditions thereby minimizing velocities 
+and shear stresses.  Additionally, incorporating surface wood is encouraged by DEP due 
+to the immediate and long term habitat created.  The surface wood is very conservatively 
+modeled in HEC-RAS as a blocked obstruction for the entire floodplain width to a height 
+of 1.5 feet.  The surface wood detail shows a not to exceed height of 2 feet but actual 
+installation height will be lower in many areas and there will be flow through the surface 
+wood.  Also, over time vegetation and shrubs will grow through the surface wood further 
+anchoring it in place. 
+ 
+Additionally, woody debris will be placed throughout the floodplain to provide roughness, 
+habitat, and organic matter into the floodplain. The existing farm bridge and Black Rock 
+Road culvert crossings are not being modified as part of the floodplain restoration and 
+were unchanged between the Existing and Proposed Conditions.  
+
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development  Page | 4 
+August 28, 2026 
+4 Results and Conclusions 
+In existing conditions, the results of the HEC-RAS analysis indicate that the existing 100-
+year flood elevations for this reach of the UNT rarely overtop the stream banks and 
+extend into overbank areas. In many locations, nearly all flow is confined within the 
+existing channel, creating erosive velocities frequently over 10 ft/sec and as high as 17 
+ft/sec. 
+ 
+As a result of filling the channel by 2 – 6 feet and incorporating 11 sections of surface 
+wood, in many locations the proposed 100-year flood elevations are higher than the 
+existing 100-year flood elevations along the restored floodplain reach.  However, all 
+instances of the proposed floodplain elevations exceeding the existing floodplain 
+elevations are located on the project site, are located a minimum of 200 feet from 
+property boundaries and have no impact on off-site properties.  Proposed conditions 
+velocities within the floodplain restoration are substantially reduced compared to existing 
+conditions thereby mitigating erosive flow conditions for multiple storm events. 
+ 
+Proposed 100-yr flood elevations match the existing 100-yr flood elevations from the 
+downstream end of the model to where the floodplain restoration begins as there is no 
+change to these cross sections. The HEC-RAS cross sections and existing and 
+proposed 100-year floodplain extents are shown on the Floodplain Map in Appendix B. 
+ 
+The proposed project is estimated to remove roughly 8,000 cubic yards of legacy 
+sediment from the reach and use roughly 5,600 cubic yards to fill the existing channel in 
+order to create a flat floodplain bottom (no proposed channel). The removal of the legacy 
+sediment will also eliminate a substantial sediment and nutrient source from within the 
+Tributary watershed by preventing bank erosion and promoting a retentive system, 
+similar to the historical condition.  
+ 
+Restored floodplain functions are anticipated to include removing and processing 
+sediment and nutrients transported from the upstream watershed. In addition, 
+reconnecting the floodplain areas with both surface water and groundwater will restore 
+peak rate attenuation during storm events which has not been factored into stormwater 
+management calculations.  Further, hyporheic exchange and other natural 
+biogeochemical processes that improve water quality will be restored.  
+ 
+The restored natural aquatic resources will provide important secondary benefits 
+including aquatic habitat restoration, creating critical wetland and stream habitats that 
+support indigenous flora and fauna. Overall, the project is anticipated to provide 
+significant systemic ecological uplift by restoring natural aquatic resources and the 
+processes they provide. 
+
+ 
+ 
+Flood Study Report  LandStudies  
+UNT to Schuylkill River at Parkhouse Development 
+August 28, 2026
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Appendix A 
+StreamStats Data 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+StreamStats Report - Schuylkill River UNT at Black Rock Road
+ Collapse All
+Region ID: PA
+Workspace ID: PA20250527144707830000
+Clicked Point (Latitude, Longitude): 40.16228, -75.51165
+NHD Stream GNIS Name of Click Point: 
+Time: 2025-05-27 10:47:33 -0400
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 1/11
+
+  Basin Characteristics
+Parameter Code Parameter Description Value Unit
+BSLOPD Mean basin slope measured in degrees 3.1471 degrees
+CARBON Percentage of area of carbonate rock 0 percent
+DRNAREA Area that drains to a point on a stream 0.83 square miles
+ELEV Mean Basin Elevation 240 feet
+FOREST Percentage of area covered by forest 14.2777 percent
+PRECIP Mean Annual Precipitation 43 inches
+ROCKDEP Depth to rock 4 feet
+URBAN Percentage of basin with urban development 7.3023 percent
+  Peak-Flow Statistics
+Peak-Flow Statistics Parameters   [Peak Flow Region 4 SIR 2019 5094]
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+CARBON Percent Carbonate 0 percent 0 68.5
+DRNAREA Drainage Area 0.83 square miles 1.2 512
+Peak-Flow Statistics Disclaimers   [Peak Flow Region 4 SIR 2019 5094]
+One or more of the parameters is outside the suggested range. Estimates were extrapolated with unknown errors.
+
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 2/11
+
+Peak-Flow Statistics Flow Report   [Peak Flow Region 4 SIR 2019 5094]
+Statistic Value Unit
+50-percent AEP flood 201 ft^3/s
+20-percent AEP flood 359 ft^3/s
+10-percent AEP flood 493 ft^3/s
+4-percent AEP flood 691 ft^3/s
+2-percent AEP flood 858 ft^3/s
+1-percent AEP flood 1040 ft^3/s
+0.5-percent AEP flood 1240 ft^3/s
+0.2-percent AEP flood 1540 ft^3/s
+Peak-Flow Statistics Citations
+Roland, M.A., and Stuckey, M.H.,2019, Development of regression equations for the estimation of flood flows at ungaged
+streams in Pennsylvania: U.S. Geological Survey Scientific Investigations Report 2019–5094, 36 p.
+(https://doi.org/10.3133/sir20195094)
+  Low-Flow Statistics
+Low-Flow Statistics Parameters   [Low Flow Region 1]
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+BSLOPD Mean Basin Slope degrees 3.1471 degrees 1.7 6.4
+DRNAREA Drainage Area 0.83 square miles 4.78 1150
+ROCKDEP Depth to Rock 4 feet 4.13 5.21
+URBAN Percent Urban 7.3023 percent 0 89
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 3/11
+
+Low-Flow Statistics Disclaimers   [Low Flow Region 1]
+One or more of the parameters is outside the suggested range. Estimates were extrapolated with unknown errors.
+Low-Flow Statistics Flow Report   [Low Flow Region 1]
+Statistic Value Unit
+7 Day 2 Year Low Flow 0.0545 ft^3/s
+30 Day 2 Year Low Flow 0.0866 ft^3/s
+7 Day 10 Year Low Flow 0.0173 ft^3/s
+30 Day 10 Year Low Flow 0.0297 ft^3/s
+90 Day 10 Year Low Flow 0.065 ft^3/s
+Low-Flow Statistics Citations
+Stuckey, M.H.,2006, Low-flow, base-flow, and mean-flow regression equations for Pennsylvania streams: U.S. Geological
+Survey Scientific Investigations Report 2006-5130, 84 p. (http://pubs.usgs.gov/sir/2006/5130/)
+  Annual Flow Statistics
+Annual Flow Statistics Parameters   [Statewide Mean and Base Flow]
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+DRNAREA Drainage Area 0.83 square miles 2.26 1720
+ELEV Mean Basin Elevation 240 feet 130 2700
+FOREST Percent Forest 14.2777 percent 5.1 100
+PRECIP Mean Annual Precipitation 43 inches 33.1 50.4
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 4/11
+
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+URBAN Percent Urban 7.3023 percent 0 89
+Annual Flow Statistics Disclaimers   [Statewide Mean and Base Flow]
+One or more of the parameters is outside the suggested range. Estimates were extrapolated with unknown errors.
+Annual Flow Statistics Flow Report   [Statewide Mean and Base Flow]
+Statistic Value Unit
+Mean Annual Flow 0.903 ft^3/s
+Annual Flow Statistics Citations
+Stuckey, M.H.,2006, Low-flow, base-flow, and mean-flow regression equations for Pennsylvania streams: U.S. Geological
+Survey Scientific Investigations Report 2006-5130, 84 p. (http://pubs.usgs.gov/sir/2006/5130/)
+  General Flow Statistics
+General Flow Statistics Parameters   [Statewide Mean and Base Flow]
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+CARBON Percent Carbonate 0 percent 0 99
+DRNAREA Drainage Area 0.83 square miles 2.26 1720
+FOREST Percent Forest 14.2777 percent 5.1 100
+PRECIP Mean Annual Precipitation 43 inches 33.1 50.4
+URBAN Percent Urban 7.3023 percent 0 89
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 5/11
+
+General Flow Statistics Disclaimers   [Statewide Mean and Base Flow]
+One or more of the parameters is outside the suggested range. Estimates were extrapolated with unknown errors.
+General Flow Statistics Flow Report   [Statewide Mean and Base Flow]
+Statistic Value Unit
+Harmonic Mean Streamflow adjusted for proportion of zero flow days 0.181 ft^3/s
+General Flow Statistics Citations
+Stuckey, M.H.,2006, Low-flow, base-flow, and mean-flow regression equations for Pennsylvania streams: U.S. Geological
+Survey Scientific Investigations Report 2006-5130, 84 p. (http://pubs.usgs.gov/sir/2006/5130/)
+  Base Flow Statistics
+Base Flow Statistics Parameters   [Statewide Mean and Base Flow]
+Parameter Code Parameter Name Value Units Min Limit Max Limit
+CARBON Percent Carbonate 0 percent 0 99
+DRNAREA Drainage Area 0.83 square miles 2.26 1720
+FOREST Percent Forest 14.2777 percent 5.1 100
+PRECIP Mean Annual Precipitation 43 inches 33.1 50.4
+URBAN Percent Urban 7.3023 percent 0 89
+
+5/27/25, 10:49 AM StreamStats
+https://streamstats.usgs.gov/ss/ 6/11
+
+Base Flow Statistics Disclaimers   [Statewide Mean and Base Flow]
+One or more of the parameters is outside the suggested range. Estimates were extrapolated with unknown errors.
+Base Flow Statistics Flow Report   [Statewide Mean and Base Flow]
+Statistic Value Unit
+Base Flow 10 Year Recurrence Interval 0.299 ft^3/s
+Base Flow 25 Year Recurrence Interval 0.256 ft^3/s
+Base Flow 50 Year Recurrence Interval 0.232 ft^3/s
+Base Flow Statistics Citations
+Stuckey, M.H.,2006, Low-flow, base-flow, and mean-flow regression equations for Pennsylvania streams: U.S. Geological
+Surv

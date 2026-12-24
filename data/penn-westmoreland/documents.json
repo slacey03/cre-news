@@ -1,0 +1,62 @@
+{
+ "agenda1ae87c7b1a6d": {
+  "board": "Planning Commission",
+  "chars": 43722,
+  "collected_at": "2026-12-04T17:12:34+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2025-02-12",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 18,
+  "source_page": "https://penntwp.org/proposed-zoning-changes/",
+  "title": "FINAL DRAFT \u2013 RR Text Amendment",
+  "url": "https://penntwp.org/wp-content/uploads/2025/02/FINAL-DRAFT-RR-Text-Amendment-2-12-2025.pdf"
+ },
+ "agenda353269b924f1": {
+  "board": "Planning Commission",
+  "chars": 37430,
+  "collected_at": "2026-12-04T17:12:50+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2025-09-02",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 22,
+  "source_page": "https://penntwp.org/proposed-zoning-changes/",
+  "title": "FINAL DRAFT \u2013 Industrial Zoning Districts Amendment",
+  "url": "https://penntwp.org/wp-content/uploads/2025/09/FINAL-Industrial-Zoning-Districts-Amendment-9.2.25.pdf"
+ },
+ "agenda4bdb87a1dbdb": {
+  "board": "Planning Commission",
+  "chars": 12179,
+  "collected_at": "2026-12-04T17:12:40+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2025-03-24",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://penntwp.org/proposed-zoning-changes/",
+  "title": "Westmoreland County Department of Planning and Development \u2013 Industrial Zoning District Review Comments",
+  "url": "https://penntwp.org/wp-content/uploads/2025/03/PennTWP-Industrial-Zoning-Amendments-_FINAL_20250324.pdf"
+ },
+ "agenda82bc59f65495": {
+  "board": "Planning Commission",
+  "chars": 2205,
+  "collected_at": "2026-12-04T17:12:45+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2025-03-26",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penntwp.org/proposed-zoning-changes/",
+  "title": "Public Notice Zoning Ordinance Amendment",
+  "url": "https://penntwp.org/wp-content/uploads/2025/03/Public-Notice-Zoning-Ordinance-Amendment-3.26.2025.pdf"
+ }
+}

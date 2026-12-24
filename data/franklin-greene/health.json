@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T13:07:30+00:00",
+"status": "ok",
+"found": 6,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:42:55+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:16:48+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:13:56+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:07:34+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:53:20+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:49:38+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:57:38+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:02:18+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:02:19+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:40:11+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:33+00:00",
+"status": "ok",
+"found": 6,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:33+00:00",
+"status": "ok",
+"found": 7,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:02+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:15+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:04:22+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:29:26+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:46+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:28+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:35:45+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:01:34+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:38+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:50:36+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:12:53+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:26+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:31:19+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:15+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:45:59+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:35+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:45:45+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:03+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:00:59+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:32+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:42:19+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:56:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://franklintownshipgreenecounty.com/agendas/: robots.txt disallows https://franklintownshipgreenecounty.com/agendas/"
+},
+{
+"run_at": "2026-12-18T13:32:08+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:08+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:54:44+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:52:39+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:51+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:52+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:19:19+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:41+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:13+00:00",
+"status": "ok",
+"found": 7,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:56:19+00:00",
+"status": "ok",
+"found": 8,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:48:19+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:12+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:53:27+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:40:52+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:29+00:00",
+"status": "ok",
+"found": 8,
+"new": 0,
+"error": null
+}
+]

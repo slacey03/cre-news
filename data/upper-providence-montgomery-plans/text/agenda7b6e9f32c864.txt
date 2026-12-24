@@ -1,0 +1,381 @@
+Plan posted on the town's current-projects page: Mont Clare Townhomes at Whitaker - MC Towns at Whitaker -PCSM REPORT 2026-09-10
+
+ 
+ 
+  
+POST -CONSTRUCTION STORMWATER 
+MANAGEMENT REPORT  
+Mont Clare Residential Townhome Development   
+140 Whitaker Avenue 
+Upper Providence, Montgomery County, Pennsylvania  
+Prepared for  
+HT 140 Whitaker, LLC  
+101 W Elm St, Suite 610 
+Conshohocken, PA, 19428-2015 
+Prepared By:  
+ 
+Landcore Engineering Consultants, P.C. 
+580 Virginia Drive 
+Suite 340 
+Fort Washington, PA 19034  
+LEC Project No:  2500 16  
+Steve McBrearty, P.E. 
+Date:  March 2 7th , 202 6 
+Revised: September 10 th , 2026 
+  
+Page 1
+Steve McBrearty, P.E. 
+
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 3 
+ Table of Contents  
+1.0  Project Description ...................................................................................................................... 5 
+2.0  Site Characteristics ..................................................................................................................... 5 
+2.1  Existing Conditions ................................................................................................................ 5 
+2.2  Proposed Conditions ............................................................................................................. 5 
+2.3  Receiving Waters ................................................................................................................... 6 
+2.4  Project Area Soils .................................................................................................................. 6 
+2.5  Floodplains............................................................................................................................. 6 
+2.6  Wetlands ................................................................................................................................ 6 
+3.0  Design Criteria ............................................................................................................................. 7 
+3.1  Upper Providence Stormwater Ordinance.…………………………………………………………………………….6  
+3.2  NDPES Permit Requirements (25 Pa. Code §102.8) .......................................................... 8 
+4.0  Methodology ................................................................................................................................ 8 
+4.1  Runoff Curve Number (CN) ................................................................................................... 9 
+4.2  Rational Coefficient (c) ......................................................................................................... 9 
+4.3  Time of Concentration (TOC) ............................................................................................... 9 
+4.4  Design Storm Rainfall .......................................................................................................... 10  
+4.5  Runoff Hydrograph .............................................................................................................. 10  
+5.0  Analysis ...................................................................................................................................... 10  
+5.1  Peak Rate Analysis .............................................................................................................. 10  
+5.2  Volume Control/Recharge Volume .................................................................................... 11  
+5.3 Conveyance Design ............................................................................................................. 12  
+5.4 Downstream Analysis ......................................................................................................... 12  
+6.0  Conclusions ............................................................................................................................... 12  
+7.0  References ................................................................................................................................. 12  
+ 
+ 
+ 
+ 
+ 
+Page 2
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 4 
+ Supporting Documents  
+A.1  Project Location Map  
+A.2  FEMA Flood Insurance Rate Map  
+A.3  Precipitation Frequency Data  
+ Site Investigation and Reports  
+B.1  USDA NRCS Web Soil Survey  
+B.2  Soils Testing Report(s)  
+ Peak Rate Analysis  
+C.1  Drainage Area Summary & Ground Cover Conditions  
+C.2  Pre Development Peak Rate Hydrographs  
+C.3  Post Development Peak Rate Hydrographs  
+ SCM Design  
+D.1  Emergency Spillway Calculations  
+D.2  Anti-Seep Collar Calculations  
+ Managed Release Concept (MRC)  
+ DEP PCSM Spreadsheets  
+F.1  DEP PCSM Spreadsheets  
+ Conveyance Design  
+G.1  Storm Sewer Designs  
+G.2  Channel Designs  
+G.3  Rip-Rap Apron Design  
+ references  
+ DRAINAGE AREA MAPS  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 3
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 5 
+ 
+ 
+ 
+1.0  PROJECT DESCRIPTION  
+Hightop Real Estate & Development, LLC is proposing the development of the property located at 140 
+Whitaker Avenue (SITE) in Upper Providence Township, Delaware County, Pennsylvania. The parcel 
+is located between Whitaker Avenue and Meadowview Lane. The project proposes the construction 
+of townhouse units approximately 960sf per unit. An additional 750sf of impervious per townhome 
+was added to calculations for Post and Inlet DA’s per township request. All with associated 
+driveways, utilities and stormwater management systems.  Two access points to the site from 
+Whitaker Avenue are proposed.   
+The property in questions is further identified as parcel number No. 61-00-05551-00-4. A project 
+location map can be found in the Appendix. 
+Tract Area:  6.78 acres 
+Limit of Disturbance:  6.20 acres 
+NPDES Project Site Area: 6.86 acres 
+2.0  SITE CHARACTERISTICS  
+2.1  EXISTING CONDITIONS  
+The site currently contains a 2-story brick building “Mont Clare School” with parking. The site is 
+gradually sloping in the northwest direction. Surface runoff is generally sheet flow or shallow 
+concentrated flow intercepted in a conveyance channel on the parking lot boundary and eventually 
+ending up in a conveyance system at the corner of the site. Therefore, a single point of interest will 
+be utilized for regulatory requirements.  
+2.2  PROPOSED CONDITIONS  
+The project proposes the construction of 45 residential townhomes with driveways attached on each 
+unit. In addition to the structures, the project will install sidewalks and walking paths, and utility 
+services. The site has been designed with an above ground detention basin, an above ground 
+managed release rain garden and, 2 small rate control basins. The proposed areas will receive pre-
+treatment with the installation of inlet protection. Conveyance design has been provided along Road 
+A to convey stormwater runoff to SCM’s. Finally, the project will install landscaping and soil 
+amendments to further address increases in stormwater runoff. 
+Page 4
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 6 
+2.3  RECEIVING WATERS  
+The SITE is within the Schuylkill River watershed. Runoff from the site is intercepted to nearby 
+unnamed tributaries. This section of the watercourse is classified as a Warm Water Fishery (WWF), 
+Migratory Fishery (MF) on the Pennsylvania Department of Environmental Protection (PADEP) 
+Chapter 93 classification list.  
+2.4  PROJECT AREA SOILS  
+The site was evaluated using the latest soil survey information and mapped accordingly. The soil 
+types for this site were obtained from the United States Department of Agriculture NRCS Web Soil 
+Survey and a custom report generated (see Appendix). The mapped area extended beyond the 
+property boundary line to ensure adequate coverage of the site.  
+Table 1: Site Soils 
+Soil ID Description Slopes Hydrologic Soil Group  
+PeB Penn Silt Loam 3-8% B 
+PlC Penn-Lansdale Complex 8-15% B 
+UrxB  Urban Land -Penn Complex  0-8%  B 
+UrxD  Urban Land -Penn Complex  8-25%  B 
+UusD Urban Land-Uthorthents, Shale and Sandstone Complex 8-25% B 
+Soil Infiltration Characteristics: Soils investigations were performed on site in accordance with a 
+concept sketch for the proposed development.  
+2.5  FLOODPLAINS  
+The site does NOT lie within a regulated flood area. FEMA’s Flood Insurance Rate Map for Upper 
+Providence Township, PA, map numbers “42091C0219G & 42091C0238G”, effective on 1/22/2026, 
+designates the site and surrounding area as “Zone X” or “Areas determined to be outside the 0.2% 
+(500-year) annual chance floodplain” (see Map in Appendix). 
+2.6  WETLANDS  
+There are no wetlands located on site 
+ 
+Page 5
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 7 
+3.0  DESIGN CRITERIA  
+The stormwater design standards for the development are set forth by Upper Providence Township 
+“Stormwater Management” ordinance, PADEP’s NPDES 25 Pa. Code “Article III Stormwater 
+Management” and PADEP’s Erosion and Sediment Pollution Control Program regulations. Specific 
+design standards and project site conditions are as follows: 
+3.1  UPPER PROVIDENCE TOWNSHIP STORMWATER ORDINANCE  
+1.  §258-11(C)(1): Any stormwater runoff calculation involving a project with 1.0 acre or 
+greater of earth disturbance, including on- and off-site areas, that will require an NPDES 
+permit shall use an accepted calculation technique that is based on the NRCS soil cover 
+complex method. For project with less than 1.0 acre of earth disturbance, the rational 
+method with a minimum ascending limb factor of three and a minimum receding limb 
+multiplier of seven, universal rational method or other accepted similar method selected 
+by the design professional that is based on the limitations and suitability of the method 
+for a particular site. All stormwater runoff calculation methods are subject to 
+authorization by the Township Engineer. All runoff hydrographs shall take into 
+consideration the duration of the storm event to compute the runoff volume and routing. 
+2.  Development sites must control proposed conditions runoff rates to the existing 
+conditions as follows: 
+Table 2: Allowable Post Development Release Rates 
+Design Storm Pre -Developed Release Rate 
+2-yr 2-yr 
+5-yr 2-yr 
+10 -yr  2-yr  
+25 -yr  2-yr  
+50-yr 2-yr 
+100-yr 100-yr 
+ 
+ 
+ 
+Page 6
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 8 
+3.2  NDPES  PERMIT REQUIREMENTS (25  PA. CODE §102.8) 
+The project shall meet the guidelines of the NPDES permit process and will address rate, volume and 
+quality in accordance with the Pennsylvania SCM manual CG1 process. The following is a summary 
+of the permit requirements. 
+1.  §258-11 (D)(10)  Emergency overflow facilities shall be provided for detention facilities to 
+accommodate runoff in excess of design flows. Whenever possible, emergency spillway 
+for the detention basins shall be constructed on undisturbed ground. Emergency spillways 
+shall be constructed of concrete pavers, gabions or other similar materials approved by 
+the Township Engineer. All emergency spillways shall be constructed so that the detention 
+basin berm is protected against erosion. The minimum capacity of all emergency spillway 
+shall be the flow rate of the 100-year design storm after development. The construction 
+material of the emergency spillway shall extend along the upstream and downstream 
+berm embankment slopes. The upstream edge of the emergency spillway shall be a 
+minimum of three feet below the spillway crest elevation. The downstream slope of the 
+spillway shall, as a minimum, extend to the top of the berm embankment. The emergency 
+spillway shall not discharge over earthen fill or easily erodible material. 
+2.  When the existing project site contains impervious area, 20% of the existing impervious 
+area to be disturbed must be considered meadow in good condition or better, except for 
+repair, reconstruction or restoration of roadways or rail lines, or construction, repair, 
+reconstruction, or restoration of utility infrastructure when the site will be returned to 
+existing condition. 
+3.  Analysis demonstrating that the PCSM SCMs will meet the rate requirements specified in 
+an applicable Department approved and current Act 167 stormwater management 
+watershed plan ; or manage the net change in peak rate for the 2, 10, 50, and 100-year/24-
+hour storm events in a manner not to exceed preconstruction rates. 
+4.0  METHODOLOGY  
+The SCS Method was utilized to analyze the pre-development and post-development stormwater 
+flows.  The computer program “Hydrocad” Ver. 10.20-7a by “Hydrocad Software Solutions LLC” was 
+used to calculate and plot the runoff hydrographs.  The SCS Method incorporates the time of 
+concentration, CN values, 24-hour rainfall and associated drainage area to calculate the runoff rates.  
+Input values were obtained from: existing and proposed site conditions, PennDOT Design Manual No. 
+2, PADEP Erosion and Sediment Pollution Control Program Manual, PA DEP SCM Manual and the 
+Stormwater Management requirements of the Township of Upper Providence. 
+Page 7
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 9 
+4.1  RUNOFF CURVE NUMBER (CN)   
+To determine the existing and proposed conditions weighted runoff curve numbers, the drainage 
+areas were broken down into the various land cover types for each hydrological soil group as obtained 
+by the NRCS Soils map. CN values for pre-development and post development conditions were taken 
+from TR-55 Runoff Curve Numbers. See the Runoff Calculations CN Worksheet in the Appendix of 
+this report. 
+As mentioned above, due to the similarity of the soils distribution throughout the site as shown in the 
+Geotechnical Report and Stormwater infiltration Testing Report, for the purpose of the hydrological 
+study, all soils type will be considered belong to Hydrologic Group “B”. 
+4.2  RATIONAL COEFFICIENT (C) 
+The conveyance systems have been designed using the rational equations to determine peak runoff 
+rates within the systems. The cover conditions within the respective structure/systems drainage area 
+was evaluated in accordance with the following coefficients: 
+Table 3: Rational Equation Coefficients 
+Cover Type  Coefficient (c)  
+Impervious 0.95 
+Grass (Good) 0.26 
+ 
+4.3  TIME OF CONCENTRATION (TOC) 
+Time of concentrations where determined based on the methodology specified in the USDA Urban 
+Hydrology for Small Watersheds (TR55) manual. A minimum time of concentration of 5 minutes has 
+been utilized.  Time of concentration calculations for each drainage area are shown in the pre and 
+post-development HydroCAD model which is provided in appendix B.2 and B.3 respectively.   
+ 
+ 
+ 
+ 
+Page 8
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 10 
+ 
+4.4  DESIGN STORM RAINFALL  
+Design storm rainfall values were taken from NOAA Atlas 14, Volume 2, Version 3, location Upper 
+Providence Township, PA. See Appendix for NOAA rainfall report. 
+Table 4: 24-hr Design Storm Rainfall Depths (inches) 
+Design Storm Rainfall 
+2-yr 3.21 
+5-yr  4.02  
+10 -yr  4.70  
+25-yr 5.67 
+50-yr 6.48 
+100-yr 7.36 
+4.5  RUNOFF HYDROGRAPH  
+Hydrographs for the 2-yr through 100-yr storms were computed with the SCS TR-55 Method utilizing 
+Hydrocad version 10.0.20-7a software and the weighted CN’s and time of concentration values 
+computed as mentioned above. See the runoff hydrograph in the Appendix of this report for details. 
+5.0  ANALYSIS  
+5.1  PEAK RATE ANALYSIS  
+Pre-Development: Runoff from the project site flows via shallow concentrated flow to the perimeter 
+of the site.  The existing basin, located plan east of the existing building, collects water and is included 
+in the pre-development model.  Stormwater runoff flowing to and leaving the existing basin as well 
+as flows from bypass areas ultimately discharge to an existing inlet within Whitaker Avenue.  This 
+existing inlet is Point of Analysis 1 (POA-001), which is the basis of the peak rate comparison between 
+pre and post-development.  Disturbed runoff to POA-001 has the peak rate reductions applied to them 
+in accordance with the Upper Providence Township Stormwater Management Ordinance.  These 
+reductions are not applied to undisturbed/offsite area flowing to POA-001 (see table 5 below).    
+Post-Development: The overall runoff pattern of the site is generally maintained in the post-
+development condition.  Specifically, stormwater flows from the plan northwest toward the plan 
+southeast. The proposed stormwater management system consists of a series of terraced basins.  
+Basin 3 flows into Basin 4 which in turn drains to a diversion structure which distributes flow to both 
+Page 9
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 11 
+Basin 1 and Basin 2.  Basin 1 outlet structure and spillway discharge into Basin 2.  Bypass areas and 
+overflow of Basin 2 ultimate collect in the existing inlet which is labeled as POA-001.  Peak rates are 
+compared for the flow reaching POA-001 in the pre- and post-development conditions.  The following 
+table summarizes the peak rate analysis for the project.  
+Table 5: Peak Discharge Summary 
+Design 
+Storm 
+Storm 
+Allowable  
+Pre-Dev Basin 
+& Disturbed 
+Bypass (cfs) 
+Pre-Dev 
+Undisturbed 
+Bypass (cfs) 
+Allowable 
+Post 
+Dev 
+(cfs) 
+Net 
+Change 
+(cfs) 
+2-yr  2-yr  5.30  0.96  6.26  1. 29  -4. 97 
+5-yr 2-yr 8.35 1.56 6.86 1.89 -4.97 
+10-yr 2-yr 10.80 2.10 7.40 2.42 -4.98 
+25-yr 2-yr 14.22 2.92 8.22 3.59 -4.63 
+50 -yr  2-yr  17.11  3. 65  8. 95  8.8 9 -0.0 6 
+100 -yr  100 -yr  20.27  4.45  24.72  16.6 9 -8.0 3 
+* Allowable Rate is based on the 2-yr Pre-Development Basin routing and Disturbed bypass runoff + 
+the associated storm event for the Pre-Development Undisturbed bypass runoff. 
+5.2  VOLUME CONTROL  
+In accordance with NPDES Permit requirements, the design evaluated the net increase in runoff from 
+the site. The table below summarizes the volume calculations. 
+Table 6: Recharge Volume Control Summary 
+Description Volume (CF) 
+Pre-Development 17,972 
+Post-Development 37,749 
+Required Control Volume  19,777  
+Managed Release Credit  22,796  
+Total Volume Credits  22,796 
+Difference  3,019 
+To generate the volume credits for the site, the volume extractions equations of the SCM manual 
+were utilized (refer to the Appendix). 
+ 
+ 
+Page 10
+
+ 
+Post-Construction Stormwater Management Report 
+Mont Clare Residential Townhome Development 12 
+ 
+5.3  CONVEYANCE DESIGN  
+Storm sewers have been designed for of the 100-yr storm design storm.  Inlet capacity has been 
+designed for 25-year storm in accordance with the Upper Providence Stormwater Management 
+Ordinance.   The Rational Method was utilized to analyze the stormwater flows. The rainfall intensities 
+are taken from NOAA Atlas 14, Volume 2, Version 3. The “Hydraflow Storm Sewers” design data is 
+located in the Appendix of the report. 
+The computer program “Hydraflow Storm Sewers Extension for Autocad Civil 3D” Ver. 2014 by 
+Autodesk is utilized to design the proposed storm sewer conveyance system. 
+5.4  DOWNSTREAM ANALYSIS  
+As shown above, the peak rates for the 2 - 100 year storms have been reduced when compared to 
+pre-development rates. Erosion potential is a function of velocity of flow, which is directly 
+proportional to flow rate. Therefore a reduction in the overall rate from the development areas will 
+correspond to a similar reduction is velocity, thereby reducing erosion of the downstream channel. 
+6.0  CONCLUSIONS  
+The stormwater management facility design detailed within this Stormwater Management Report 
+meets or exceeds the standards set forth by Upper Providence Township Stormwater Management 
+Ordinance and the PADEP’s NPDES 25 Pa. Code “§102.8 PCSM Requirements.   It will also meet the 
+requirements as set forth in the PADEP Erosion and Sedimentation Control Regulations. 
+7.0  REFERENCE

@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T13:59:16+00:00",
+"status": "ok",
+"found": 120,
+"new": 81,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:45:35+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:17:37+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:17:49+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:11:05+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:54:17+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:50:12+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:58:28+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:03:23+00:00",
+"status": "ok",
+"found": 120,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:03:37+00:00",
+"status": "ok",
+"found": 121,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:41:11+00:00",
+"status": "ok",
+"found": 122,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:39:54+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:54:56+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:46+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:32:06+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:05:37+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:30:31+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:11:27+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:00+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:28+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:01:58+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:02:09+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:12+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:27+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:56+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:32:07+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:45+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:46:39+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:49:04+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:17+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:36+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:09:48+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://lebanonpa.org/government/city-council/meeting-agendas: HTTPSConnectionPool(host='lebanonpa.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='lebanonpa.org', port=443) at 0x7a0a8b2513a0>, 'Connection to lebanonpa.org timed out. ("
+},
+{
+"run_at": "2026-12-17T13:13:56+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:42:54+00:00",
+"status": "ok",
+"found": 122,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:58:10+00:00",
+"status": "ok",
+"found": 123,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:46+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:36+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:55:19+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:08+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:14:35+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:32:43+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:20:09+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:51:24+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:59+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:57:14+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:48:56+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:35+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:54:01+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:41:21+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:28:01+00:00",
+"status": "ok",
+"found": 123,
+"new": 0,
+"error": null
+}
+]

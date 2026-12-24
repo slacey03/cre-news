@@ -1,0 +1,62 @@
+{
+ "agendacc8d645c847c": {
+  "board": "Planning Commission",
+  "chars": 5119,
+  "collected_at": "2026-12-04T12:12:46+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2026-05-14",
+  "municipality": "Benner Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://bennertownship.org/planning-zoning/planning-commission/",
+  "title": "Benner Township Planning Commission May 14 2026",
+  "url": "https://bennertownship.org/download/18/planning-commission/3939/benner-township-planning-commission-may-14-2026.pdf"
+ },
+ "minutes3f1d68036020": {
+  "board": "Planning Commission",
+  "chars": 4057,
+  "collected_at": "2026-12-04T12:12:40+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-04-09",
+  "municipality": "Benner Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://bennertownship.org/planning-zoning/planning-commission/",
+  "title": "Planning Commission April 9 2026 Minutes",
+  "url": "https://bennertownship.org/download/18/planning-commission/3869/planning-commission-april-9-2026-minutes.pdf"
+ },
+ "minutes48762959a051": {
+  "board": "Planning Commission",
+  "chars": 9399,
+  "collected_at": "2026-12-04T12:12:58+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-07-23",
+  "municipality": "Benner Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://bennertownship.org/planning-zoning/planning-commission/",
+  "title": "PC Minutes 072326",
+  "url": "https://bennertownship.org/download/18/planning-commission/4091/pc-minutes-072326.pdf"
+ },
+ "minutesa51357a22e98": {
+  "board": "Planning Commission",
+  "chars": 5118,
+  "collected_at": "2026-12-04T12:12:52+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-06-25",
+  "municipality": "Benner Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://bennertownship.org/planning-zoning/planning-commission/",
+  "title": "Planning Commission June 25 2026 minutes",
+  "url": "https://bennertownship.org/download/18/planning-commission/4014/planning-commission-june-25-2026-minutes.pdf"
+ }
+}

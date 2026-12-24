@@ -299,5 +299,47 @@
 "found": 15,
 "new": 4,
 "error": null
+},
+{
+"run_at": "2026-12-21T19:51:54+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:06+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:41:58+00:00",
+"status": "ok",
+"found": 16,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:51:24+00:00",
+"status": "ok",
+"found": 16,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:38:47+00:00",
+"status": "ok",
+"found": 16,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:26:10+00:00",
+"status": "ok",
+"found": 16,
+"new": 0,
+"error": null
 }
 ]

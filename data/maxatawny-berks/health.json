@@ -145,5 +145,369 @@
 "found": 14,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-02T15:13:46+00:00",
+"status": "ok",
+"found": 14,
+"new": 6,
+"error": null
+},
+{
+"run_at": "2026-12-03T12:49:25+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T00:59:40+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T02:26:13+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T04:28:12+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:13:53+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:50:51+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:47:27+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-07T23:54:30+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:00:12+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T00:59:45+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:38:18+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:15+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:24+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:30:54+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:36:17+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.maxatawny.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.maxatawny.org', port=443) at 0x777714fb1820>, 'Connection to www.maxatawny.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-12T01:04:45+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:29:07+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:10+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:35+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:35:35+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:01:09+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:01:51+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:50:40+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:13:05+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:10:30+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:31:19+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:46:36+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:45:07+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:48:25+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:44:43+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:17:17+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:59:16+00:00",
+"status": "ok",
+"found": 15,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:31+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:13+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:54:35+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:31:47+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:26+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:54:11+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:52:44+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:14:00+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:49+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:23:57+00:00",
+"status": "ok",
+"found": 16,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-20T00:51:45+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:58:18+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.maxatawny.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.maxatawny.org', port=443) at 0x7fd1f515c950>, 'Connection to www.maxatawny.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-20T15:49:34+00:00",
+"status": "ok",
+"found": 15,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T20:11:33+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:51:48+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:42:15+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:11:46+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:44:37+00:00",
+"status": "ok",
+"found": 3,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:45:55+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
 }
 ]

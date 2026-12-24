@@ -1,0 +1,2555 @@
+ 
+ 
+Cumberland County  
+Subdivision and Land Development  
+Review Report 
+Cumberland County Planning Department 
+310 Allen Road, Suite 101 
+Carlisle, PA  17013 
+Telephone:  (717) 240-5362 
+  
+ 
+ 
+ 
+Page 1 of 3 
+ 
+Plan Title: 
+Old Stonehouse Road 
+Plan Status: Plan Type: 
+Final Subdivision Plan 
+Project Description: 
+The purpose of the plan is the consolidation of 2 existing tracts which will then be subdivided into 3 single 
+family residential lots.  
+Project Location: 
+ 
+  
+
+
+ 
+ 
+ 
+ 
+ 
+Page 2 of 3 
+ 
+Municipality: Date Received: Date 
+Reviewed: 
+Reviewed By: Plan Number: 
+Monroe Township 11/19/2026 12/4/2026 NB, SH P26-834 
+Comments and Recommendations: 
+1. The proposed dwelling units are in the FEMA annual 1% chance (100-year) floodplain (see below). 
+ 
+a. General note 6 should be changed (SLDO 306.3.3.4.B). 
+b. The floodplain overlay zone should be included in the zoning information on the cover 
+sheet (zoning 2.12). 
+c. The plan should note the requirements for dwellings in the floodplain based on the 
+Monroe Township Floodplain Ordinance (zoning 2.12 and SLDO 616). 
+2. The site includes National Wetlands as designated by the US Fish and Wildlife Service.  It appears 
+that these could be designated as exceptional value (EV) wetlands per 25 Pa Code 105.17(iii). 
+ 
+a. General note 7 should reflect the presence of these wetlands (SLDO 306.3.3.4.B). 
+b. Wetland areas should be shown on the plan (SLDO 306.3.3.4.B). 
+c. The township should verify compliance (SLDO 617). 
+3. This project appears to be a common plan of development or sale based on PA DEP’s “Common 
+Plan of Development or Sale National Pollutant Discharge Elimination System (NPDES) Permits for 
+Stormwater Associated with Construction Activities Frequently Asked Questions (FAQ)”.  An NPDES 
+permit may be required under 25 Pa Code §102.5(a).  The Cumberland County Conservation District 
+should be contacted. 
+4. Providing complete and accurate addressing information to Cumberland County GIS when plans are 
+finalized, but before construction, ensures that they can be added to the Master Street Address 
+
+
+ 
+ 
+ 
+ 
+ 
+Page 3 of 3 
+ 
+Guide (MSAG).  An up-to-date MSAG is critical to ensuring that addresses validate in the 9-1-1 
+system.  Other utility providers also depend on the MSAG to validate installations in new 
+developments.  If you have any questions regarding addressing or the MSAG, please contact 
+Garrett McKinney, MSAG Coordinator, at (717)240-6418 or 
+ghmckinney@cumberlandcountypa.gov.    
+5. Cumberland County strives to create the most accurate public records possible.  The following 
+electronic AutoCAD files (.dwg) are required by the Planning Department prior to or at the time of 
+recording any plan.  Please note that the Planning Department will not sign the plan for recording 
+until this information is emailed to planningreviews@cumberlandcountypa.gov.  Links to online 
+file downloads are acceptable.  Applicants are required to provide the following information: 
+a. Parcel boundaries 
+b. Lot lines 
+c. Building footprints 
+d. Road rights-of-ways 
+e. Edge of pavement 
+f. Declaration of planned communities/condominiums documents (including amendments) 
+ 
+
+© 2026 Microsoft Corporation © Maxar ©CNES (2026) Distribution Airbus DS © 2026 TMAP MOBILITY Earthstar Geographics  SIO © Mapbox 
+DATE JASON MARQUISS, PLS
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+01 - SDP COVERSHEET
+11/19/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-9V7H2T4\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0642 FOX STONEHOUSE SDP\DWG\LD\01 - SDP COVERSHEET.DWG.COVER SHEET.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+JM
+AJB
+AS NOTED
+26-0642
+of 04
+10/29/2026
+WEST TRINDLE ROAD AND OLD STONEHOUSE ROAD
+PROPOSED SUBDIVISION
+AT
+DATE ZANE GEIST, P.E. No. 93557
+I HEREBY CERTIFY THAT, TO THE BEST OF MY KNOWLEDGE, THIS PLAN IS ACCURATE AND CORRECT AS INDICATED.COVER SHEET
+01
+1.INFORMATION ON EXISTING UTILITIES AND STORM DRAINAGE SYSTEMS HAS BEEN COMPILED FROM AVAILABLE INFORMATION INCLUDING UTILITY COMPANY AND MUNICIPAL OR COUNTY OR STATE RECORD MAPS
+AND/OR FIELD SURVEY AND IS NOT GUARANTEED CORRECT OR COMPLETE.  UTILITIES AND STORM DRAINAGE SYSTEMS ARE SHOWN TO ALERT THE CONTRACTOR TO THEIR PRESENCE AND THE CONTRACTOR IS
+SOLELY RESPONSIBLE FOR DETERMINING ACTUAL LOCATIONS AND ELEVATIONS OF ALL UNDERGROUND AND OVERHEAD UTILITIES AND STORM DRAINAGE SYSTEMS INCLUDING SERVICES. PRIOR TO DEMOLITION OR
+CONSTRUCTION, THE CONTRACTOR SHALL CONTACT PA PENNSYLVANIA811 72 HOURS BEFORE COMMENCEMENT OF WORK AT PA (800) 242-1776 OR AT 811 AND VERIFY ALL UTILITY AND STORM DRAINAGE SYSTEM
+LOCATIONS. THE CONTRACTOR SHALL EMPLOY THE USE OF A UTILITY LOCATING COMPANY TO PROVIDE SUBSURFACE UTILITY ENGINEERING CONSISTING OF DESIGNATING UTILITIES AND STORM PIPING ON PRIVATE
+PROPERTY WITHIN THE CONTRACT LIMIT AND CONSISTING OF DESIGNATING AND LOCATING WHERE PROPOSED UTILITIES AND STORM PIPING CROSS EXISTING UTILITIES AND STORM PIPING WITHIN THE CONTRACT
+LIMITS. SHOULD ANY UNCHARTED OR INCORRECTLY CHARTED, EXISTING PIPING OR OTHER UTILITY BE UNCOVERED DURING EXCAVATION, CONSULT THE CIVIL ENGINEER IMMEDIATELY FOR DIRECTIONS BEFORE
+PROCEEDING FURTHER WITH WORK IN THIS AREA.
+2.IF PLANS AND OR SPECIFICATIONS ARE IN CONFLICT, THE MOST STRINGENT SHALL APPLY.
+3.ALL NOTES AND DIMENSIONS DESIGNATED “TYPICAL” APPLY TO ALL LIKE OR SIMILAR CONDITIONS THROUGHOUT THE PROJECT.
+4.THE OWNER IS RESPONSIBLE FOR OBTAINING ALL NECESSARY ZONING PERMITS REQUIRED BY GOVERNMENT AGENCIES PRIOR TO CONSTRUCTION. THE CONTRACTOR SHALL CONTACT AND OBTAIN FROM
+CUMBERLAND COUNTY AND MONROE TOWNSHIP ALL CONSTRUCTION PERMITS, INCLUDING ANY PENNDOT PERMITS, SEWER AND WATER CONNECTION PERMITS, AND ROADWAY CONSTRUCTION PERMITS. THE
+CONTRACTOR SHALL POST ALL BONDS, PAY ALL FEES, PROVIDE PROOF OF INSURANCE AND PROVIDE TRAFFIC CONTROL NECESSARY FOR THIS WORK.
+5.THE SITE IS NOT CURRENTLY SERVICED BY PUBLIC WATER AND PUBLIC SEWER.
+6.NO PART OF THE PROJECT PARCEL IS LOCATED WITHIN ANY FEMA DESIGNATED FLOOD HAZARD AREAS.
+7.THERE ARE NO WETLANDS LOCATED ON THE SITE AS INDICATED BY FIELD SURVEY.
+8.THERE WILL BE NO EARTH DISTURBANCE PERMITTED IN THE DESIGNATED STEEP SLOPE AREA IN THE ABSENCE OF AN APPROVED STEEP SLOPE REPORT. IF ANY CONSTRUCTION AND/OR MODIFICATION IS PROPOSED
+TO THE EXISTING TOPOGRAPHY AND/OR VEGETATIVE COVER WITHIN STEEP SLOPE AREAS BY ANY SUBSEQUENT PROPERTY OWNER, A STEEP SLOPE REPORT MUST FIRST BE SUBMITTED TO, AND APPROVED BY, THE
+TOWNSHIP.
+9. PRIOR TO CONSTRUCTION OF ANY PROPOSED IMPROVEMENTS, EACH LOT MUST FIRST APPLY FOR AND OBTAIN A BUILDING/ZONING PERMIT AND PROVIDE STORMWATER MANAGEMENT PLAN FOR REVIEW AND 
+APPROVAL BY THE TOWNSHIP.
+10.     ALL CONSTRUCTION WITHIN A PENNDOT RIGHT OF WAY SHALL COMPLY WITH ALL DEPARTMENT OF TRANSPORTATION STANDARDS AND SPECIFICATIONS.
+11.    A HIGHWAY OCCUPANCY PERMIT IS REQUIRED PURSUANT TO §420 OF THE ACT OF JUNE 1, 1945 (P.L. 1242, NO. 428), AS AMENDED, BEFORE ANY IMPROVEMENTS ARE INITIATED WITHIN A STATE HIGHWAY, OR STREET,
+ACCESS DRIVE, OR DRIVEWAY INTERSECTION TO A STATE HIGHWAY IS PERMITTED.
+LAND SURVEYOR'S CERTIFICATION
+CIVIL ENGINEER'S CERTIFICATION
+GENERAL NOTES
+RECORDER OF DEEDS
+VICINITY MAP
+SCALE = 1" = 800'
+LOCATION MAP
+SCALE = 1" = 2,000'
+THE PURPOSE OF THIS PLAN IS TO PROPOSE THE CONSOLIDATION OF TWO (2) EXISTING TRACTS AND RE-SUBDIVIDE INTO THREE (3)
+PROPOSED SINGLE FAMILY RESIDENTIAL LOTS.
+PLAN PURPOSE
+I HEREBY CERTIFY THAT, TO THE BEST OF MY KNOWLEDGE, THIS PLAN IS ACCURATE AND CORRECT AS INDICATED.
+FINAL SUBDIVISION PLAN
+MONROE TOWNSHIP
+CUMBERLAND COUNTY, PENNSYLVANIA
+PROPOSED SUBDIVISION
+AT
+OLD STONEHOUSE ROAD
+SITE
+LOCATION
+SITE
+LOCATION
+OLD STONEHOUSE ROAD
+UTILITIES:
+THE CONTRACTOR SHALL COMPLY WITH THE PROVISIONS OF ACT 287 OF 1974 AS AMENDED BY ACT 187 OF 1996 FOR NOTIFICATION OF
+UTILITIES BEFORE EXCAVATION IN CONTRACT AREA. THE ONE UNDERGROUND UTILITIES LOCATION CALL NUMBER IS 1-800-242-1776.  DESIGN
+SERIAL NUMBER IS 20262780352, SUBMITTED ON 10/05/2026.
+ISSUE DATE: NOVEMBER 20, 2026
+HARRY H. FOX JR. LAND
+45 JUNCTION ROAD
+DILLSBURG, PA 17019
+CONTACT:HARRY H. FOX JR.
+TELEPHONE:717-773-6362
+EMAIL ADDRESS:hfoxre@comcast.net
+COMPANY:METROPOLITAN EDISON CO/FIRSTENERGY
+ADDRESS:341 WHITE POND DR
+AKRON, OH. 44320
+CONTACT:MELLYSSA ADAMS
+EMAIL: MADAMS@FIRSTENERGYCORP.COM
+PHONE:330-252-4013
+COMPANY:MONROE TOWNSHIP CUMBERLAND CO
+ADDRESS:1220 BOILING SPRINGS RD
+MECHANICSBURG, PA. 17055
+CONTACT:KAREN LOWERY
+EMAIL:KLOWERY@MONROETWP.NET
+PHONE:717-697-4613 EXT. 223
+COMPANY:MONROE TOWNSHIP
+ADDRESS:1220 BOILING SPRINGS RD
+MECHANICSBURG, PA. 170559794
+CONTACT:OFFICE PERSONNEL
+EMAIL:MONROETWP@MONROETWP.NET
+PHONE:717-258-6642
+EQUITABLE LANDOWNER AND DEVELOPER
+ACT 287 LIST OF UTILITIES
+PLAN DATE
+SHEET INDEX
+SITE
+LOCATION
+INTEGRATED CONSULTING
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+CONTACT:JUSTIN KUHN
+TELEPHONE:717-386-1362
+EMAIL ADDRESS:JUSTIN@INTEGRATEDDP.COM
+PLAN PREPARERS
+SCALE: 1"=
+0'
+2,000'
+2,000' 2,000'1,000'
+SCALE: 1"=
+0'
+800'
+800' 800'400'
+REVIEWED BY THE CUMBERLAND COUNTY PLANNING COMMISSION THIS ________ DAY OF ___________, 20___.
+COUNTY PLANNING COMMISSION
+DIRECTOR OF PLANNING:                                                                      (PRINT)
+RECORDED IN THE OFFICE FOR RECORDING OF DEEDS, IN AND FOR CUMBERLAND COUNTY, PENNSYLVANIA, IN
+PLAN BOOK _________, PAGE _________, THIS __________DAY OF____________, 20_____.
+#SHEET TITLE
+01COVER SHEET
+02EXISTING CONDITIONS PLAN
+03DEMOLITION PLAN
+CERTIFICATION OF OWNERSHIP,
+ACKNOWLEDGEMENT OF PLAN
+OWNER:                                                                                               (PRINT)
+ON THIS, THE________ DAY OF ____________, 20____, BEFORE ME, THE UNDERSIGNED OFFICER, PERSONALLY APPEARED
+_____________________, WHO BEING DULY SWORN ACCORDING TO LAW, DEPOSES AND SAYS THAT HE/SHE IS THE OWNER OF THE PROPERTY
+SHOWN ON THIS PLAN, THAT THE PLAN THEREOF WAS MADE AT HIS/HER DIRECTION, THAT HE/SHE ACKNOWLEDGES THE SAME TO BE HIS/HER
+ACT AND PLAN, THAT HE/SHE DESIRES THE SAME TO BE RECORDED.
+MY COMMISSION EXPIRES , 20 ______.
+STATE OF _____________________
+COUNTY OF _____________________
+OWNER:                                                                                               (PRINT)
+NOTARY PUBLIC:                                                                                (PRINT)
+RECOMMENDED FOR APPROVAL BY THE MONROE TOWNSHIP PLANNING COMMISSION THIS ________ DAY OF ___________, 20___.
+REVIEWED BY MONROE TOWNSHIP ENGINEER THIS ____________ DAY OF ___________, 20___.
+APPROVED BY THE MONROE TOWNSHIP BOARD OF SUPERVISORS AT A MEETING HELD ON ________ DAY OF ___________, 20___.
+TOWNSHIP PLANNING COMMISSION
+TOWNSHIP BOARD OF SUPERVISORS
+TOWNSHIP ENGINEER
+CHAIRMAN:                                                                      (PRINT)
+CHAIRMAN:                                                                      (PRINT)SECRETARY:                                                                   (PRINT)
+TWP. ENGINEER:                                                                      (PRINT)
+AND ALL CONDITIONS IMPOSED WITH RESPECT TO SUCH APPROVAL WERE COMPLETED ON ________ DAY OF ___________, 20___.
+WEST TRINDLE ROAD
+04SUBDIVISION PLAN
+* - ADDITIONAL 10% IMPERVIOUS ADDED TO EACH LOT BEYOND WHAT IS DEPICTED ON SHEET 4 OF 4 TO ALLOW FOR HOME FOOTPRINT VARIATIONS.
+**- PROPOSED LOTS 1 & 3 HAVE NON-CONFORMING BUILDINGS WITHIN THE SETBACK THAT ARE TO REMAIN.
+
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Barn
+Ex. Dwelling
+Ex. Dwelling
+Macadam
+Driveway
+Macadam
+Driveway
+Macadam
+Driveway
+Rebar (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pipe (Fnd)
+Rebar (Fnd)
+Steel Pin (Fnd)
+Bent Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar & Cap (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Bent Rebar (Fnd)
+Conc.
+Driveway
+Utility PoleUtility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Poles
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+"Speed Limit 45" Sign
+"Cross Road" Sign
+"Speed Limit 45" Sign
+"Do Not Pass" Sign
+"Speed Limit 35" Sign "Street" Sign
+"Stop" Sign
+Ex. Shed
+Ex. Barn
+Mb
+Mb
+Mb
+Mb
+Mb
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OETOETOET
+OET
+OET
+OET
+OET
+OET
+N/F
+C. Dean and Alice E. Nailor
+Deed Book 25, Volume E, Page 199
+Tax Parcel 22-24-0771-011
+N/F Agnes B. Deel
+Tax Parcel No. 22-09-0537-002
+Deed Book 260, Page 1723
+Plan Book 34, Page 13
+N/F
+John S. Krum and Linda F. Thompson
+Deed Book 103, Page 559
+Plan Book 34, Page 13, Lot No. 1
+Tax Parcel 22-09-0537-017 N/F Agnes Barye Deel& Lydia W. L. Goldsmith
+Tax Parcel No. 22-09-0537-016
+Deed Book 267, Page 866
+Plan Book 34, Page 13
+N/F Cody L. & Davidiene L. HairTax Parcel No. 22-24-0771-017
+Deed Inst. No. 2017018888
+Plan Book 37, Page 46
+N/F Robert L. & Dixie A KoserTax Parcel No. 22-24-0771-015
+Deed Book 32, Page 125Plan Book 32, Page 125
+N/F Eduardo Muro & Brianna MurTax Parcel No. 22-24-0771-014A
+Deed Inst. No. 202502837Plan Book 41, Page 131
+N/F Trent C. Bond
+Tax Parcel No. 22-24-0771-014
+Deed Inst. No. 20191089Plan Book 41, Page 131 N/F Carlisle Fish & Game
+Tax Parcel No. 22-09-0535-036
+Deed Book 263, Page 1119
+Plan Book 89, Page 9
+Gravel
+Driveway
+Gravel
+Driveway
+Gravel Driveway
+Gravel
+16.5'
+25'
+29' ± Cartway
+50' Wide PENNDOT
+Right-of-Way
+33' Wide PENNDOT
+Right-of-Way
+23' ± Cartway
+OLD   STONEHOUSE   ROAD       (S.R. 2002)
+(Public Road)   (33' Legal/50' to 60' Dedicated Right-of-Way)(22' Cartway)
+West Trindle Road - S.R. 0641 (50' Right-of-Way)
+Storm CulvertInv. = 436.85
+Storm CulvertInv. = 437.00
+(((( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((
+((
+((((((((((((((((
+(
+(
+((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((( ( ( (
+(
+(
+(
+(
+(
+(
+(
+((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((
+(
+(
+(( ( ( ( ( ( ( ( ( ( (( (
+(
+(
+(
+(
+(((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((
+((((((((((((((((((( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+Steel Pipe Post
+Steel Fence Post
+Steel Fence Post
+Fence Post
+Fence Post
+Steel Fence Post
+Well
+Probe #4
+Probe #3
+Probe #5
+Probe #2
+Probe #1
+Probe #8
+Probe #7
+Probe #6
+GMK
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+Gv GMK
+o
+o
+oo
+o
+o
+o o
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Tree Row
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+24" Deciduous
+24" Evergreen30" Evergreen
+24" Deciduous
+24" Deciduous
+24" Deciduous
+30" Deciduous
+30" Deciduous
+36" Deciduous
+36" Deciduous
+Stone Wall
+Wooden Fence
+N/F Harry H. Fox, Jr.
+Tax Parcel No. 22-24-0771-016
+Deed Inst. No. 202215860
+Plan Book 90, Page 10 - Lot No. 4
+Containing: 340,637 S.F. ≈ 7.8199 Acres
+N/F Harry H. Fox, Jr.
+Tax Parcel 22-24-0771-036Deed Inst. No. 202215860 Plan Book 90, Page 10 - Lot No. 5
+Containing: 176,759 S.F. ≈ 4.0578 Acres
+N/F Harry H. Fox, Jr.
+Tax Parcel No. 22-24-0771-016
+Deed Inst. No. 202215860
+Plan Book 90, Page 10 - Lot No. 4
+Containing: 340,637 S.F. ≈ 7.8199 Acres
+Me
+Me
+HuA
+HuA
+HuA
+HaB
+HcC
+HaB
+HaB Me
+Me
+HaB
+HaB
+HaB
+HaB
+HaB
+HcC
+HcC
+HcC
+HcC
+HcC
+HuA
+HcC
+HcC
+HaB
+HaB HdD
+HdD
+HaB
+Me
+Me
+HuA
+442
+444
+448
+452
+442
+442
+444
+446
+448
+444
+440
+444
+462
+458
+456
+440
+440
+440
+440
+444
+442
+446
+442
+APPROXIMATE 100 YR
+FEMA FLOOD PLAIN
+"Unnamed Tributary 63740" to Hogestown Run (CWF)
+N83° 01' 37"E
+25.48'
+N81° 53' 14"E
+94.93'
+N79° 13' 45"E
+73.38'
+N71° 58' 46"E
+45.63'
+N53° 30' 28"E
+81.18'
+N50° 03' 59"E
+98.59'
+N55° 54' 56"E
+102.27'
+N50° 42' 17"E
+122.10'
+N43° 17' 25"E
+107.02'
+N35° 44' 03"E
+108.26'
+N39° 53' 31"E
+102.73'
+N34° 39' 57"E
+104.32'
+N38° 12' 08"E
+114.37'
+N39° 10' 50"E
+101.59'
+"Unnamed Tributary 63740" to Hogestown Run (CWF)
+25' Proposed DrainageEasement
+25' Proposed Drainage
+Easement
+25' Proposed Drainage
+Easement
+PercProbe
+EXISTING PROPERTY LINE
+EXISTING EDGE OF MACADAM
+GEXISTING GAS LINE
+EXISTING SIGN
+EXISTING CURB
+EXISTING EDGE OF CONCRETE
+EXISTING UTILITY POLE
+OEEXISTING OVERHEAD ELECTRIC
+EXISTING PROPERTY CORNER
+SOIL TYPE BOUNDARY LINE
+HaBSOIL OR GEOLOGY TYPE
+EXISTING TRACT LINE
+o
+o
+oEXISTING EDGE OF GUIDERAIL
+EXISTING STRIPING
+XEXISTING FENCE
+EXISTING GUY WIRE
+EXISTING GAS VALVE
+EXISTING GAS METER
+EXISTING TREE LINE
+EXISTING RIGHT-OF-WAY LINE
+SOILS INFORMATION
+HAGERSTOWN SILT LOAM, 3-8% SLOPES, HSA, NON-HYDRIC
+HaBMe
+MELVIN SILT LOAM, 0-2% SLOPES, HSG-B/D, HYDRIC, 0-12" TO SEASONAL HIGH
+WATER TABLE
+SURVEY NOTES
+LEGEND
+1.THIS SURVEY WAS PERFORMED AND MAPPING PREPARED WITHOUT THE BENEFIT OF A
+TITLE SEARCH.
+2.BOUNDARY AND TOPOGRAPHIC INFORMATION SHOWN ARE BASED ON A FIELD SURVEY
+PERFORMED BY INTEGRATED CONSULTING, COMPLETED IN OCTOBER, 2026
+3.PROPERTY LINES SHOWN ARE BASED ON PROPERTY CORNER MARKERS AND OTHER
+EVIDENCE FOUND AND CURRENT DEEDS OF RECORD.
+4.CONTOURS AND ELEVATIONS ARE BASED ON NORTH AMERICAN VERTICAL DATUM OF
+1988 (NAVD 88).
+5.BEARINGS ARE BASED ON PENNSYLVANIA STATE PLANE COORDINATES, SOUTH ZONE,
+NORTH AMERICAN DATUM OF 1983 - (NAD83).
+6.UNDERGROUND UTILITIES ARE SHOWN BASED UPON SURFACE INDICATIONS, PRIOR
+PLAN PREPARED BY OTHERS, UTILITY INFORMATION AND RECORDED INFORMATION.  AS
+SUCH, THESE LOCATIONS MUST BE CONSIDERED APPROXIMATE ONLY, AND MUST BE
+FIELD VERIFIED PRIOR TO ANY CONSTRUCTION ACTIVITY ON THIS SITE.  INFORMATION
+GATHERED FOR THIS SITE WAS BASED ON PENNSYLVANIA ONE-CALL MARKINGS
+EVIDENT AT THE TIME OF THE FIELD SURVEY. PA ONE-CALL SERIAL NO. 20262780351 WAS
+ASSIGNED ON OCTOBER 5, 2026.
+7.PORTIONS OF THE SUBJECT PROPERTY DESCRIBED AND SHOWN ON THIS SURVEY LIE
+WITHIN THE SPECIAL FLOOD HAZARD AREA KNOWN AS ZONE A AS DEFINED BY THE
+FEDERAL EMERGENCY MANAGEMENT AGENCY (FEMA) AND SHOWN ON THE FLOOD
+INSURANCE RATE MAP (FIRM) FOR TOWNSHIP OF SILVER SPRING & TOWNSHIP OF
+MONROE, COMMUNITY PANEL NO. 42041C0254F & 42041C0253F, BOTH MAP HAVE AN
+EFFECTIVE DATE OF SEPTEMBER 7, 2023.
+EXISTING LIDAR CONTOUR
+OETEXISTING OVERHEAD ELECTRIC & TELEPHONE
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+EXISTING TREE OR SHRUB
+EXISTING PERC LOCATION
+EXISTING PROBE LOCATION
+EXISTING ADJOINER LINE
+GvGm
+HUNTINGTON SILT LOAM, 0-5% SLOPES, HSA, NON-HYDRIC
+HuAHcCHAGERSTOWN SILT LOAM, 8-15% SLOPES, HSA, NON-HYDRIC
+EXISTING GAS PIPE LINE MARKER
+GMK
+100 YEAR FLOODPLAIN
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+02 - EXISTING CONDITIONS
+11/19/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-9V7H2T4\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0642 FOX STONEHOUSE SDP\DWG\LD\02 - EXISTING CONDITIONS.DWG.EXISTING CONDITIONS PLAN.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+JM
+AJB
+AS NOTED
+26-0642
+of 04
+10/29/2026
+WEST TRINDLE ROAD AND OLD STONEHOUSE ROAD
+PROPOSED SUBDIVISION
+AT
+EXISTING
+CONDITIONS
+PLAN
+02
+SCALE: 1"=
+0'
+50'
+50' 50'25'
+
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Barn
+Ex. Dwelling
+Ex. Dwelling
+Macadam
+Driveway
+Macadam
+Driveway
+Rebar (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pipe (Fnd)
+Rebar (Fnd)
+Steel Pin (Fnd)
+Bent Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar & Cap (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Bent Rebar (Fnd)
+Conc.
+Driveway
+Utility PoleUtility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Poles
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+Utility Pole
+"Speed Limit 45" Sign
+"Cross Road" Sign
+"Speed Limit 45" Sign
+"Do Not Pass" Sign
+"Speed Limit 35" Sign "Street" Sign
+"Stop" Sign
+"Stop" Sign
+Ex. Shed
+Ex. Barn
+Mb
+Mb
+Mb
+Mb
+Mb
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OETOETOET
+OET
+OET
+OET
+OET
+OET
+Gravel
+Driveway
+Gravel
+Driveway
+Gravel Driveway
+Gravel
+OLD   STONEHOUSE   ROAD       (S.R. 2002)
+(Public Road)   (33' Legal/50' to 60' Dedicated Right-of-Way)(22' Cartway)
+West Trindle Road - S.R. 0641 (50' Right-of-Way)
+Storm CulvertInv. = 436.85
+Storm CulvertInv. = 437.00 15" SLCPP PipeInv. = 438.31
+(((( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((((((((((((
+((
+(((((((((((((((
+((
+((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((( ( ( (
+(
+(
+(
+(
+(
+(
+(
+((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((
+(
+(
+(( ( ( ( ( ( ( ( ( ( (( (
+(
+(
+(
+(
+(((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((((((((((((((((((( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+Steel Pipe Post
+Steel Fence Post
+Steel Fence Post
+Fence Post
+Fence Post
+Steel Fence Post
+Well
+GMK
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+Gv GMK
+o
+o
+oo
+o
+o
+o o
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Tree Row
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+24" Deciduous
+24" Evergreen30" Evergreen
+24" Deciduous
+24" Deciduous
+24" Deciduous
+30" Deciduous
+30" Deciduous
+36" Deciduous
+36" Deciduous
+Stone Wall
+Wooden Fence
+N/F Harry H. Fox, Jr.
+Tax Parcel No. 22-24-0771-016
+Deed Inst. No. 202215860
+Plan Book 90, Page 10 - Lot No. 4
+Containing: 340,637 S.F. ≈ 7.8199 Acres
+N/F Harry H. Fox, Jr.
+Tax Parcel 22-24-0771-036Deed Inst. No. 202215860 Plan Book 90, Page 10 - Lot No. 5
+Containing: 176,759 S.F. ≈ 4.0578 Acres
+N/F Harry H. Fox, Jr.
+Tax Parcel No. 22-24-0771-016
+Deed Inst. No. 202215860
+Plan Book 90, Page 10 - Lot No. 4
+Containing: 340,637 S.F. ≈ 7.8199 Acres
+Macadam
+Driveway
+442
+444
+448
+452
+444
+446
+448
+442
+442
+444
+440
+440
+440
+440
+440
+440
+25' Proposed DrainageEasement
+25' Proposed Drainage
+Easement
+PROPERTY LINE TO BE EXTINGUISHED
+PROPOSED LANDHOOK
+EXISTING PROPERTY LINE
+LEGEND
+EXISTING RIGHT-OF-WAY LINE
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+03 - DEMOLITION PLAN
+11/19/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-9V7H2T4\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0642 FOX STONEHOUSE SDP\DWG\LD\03 - DEMOLITION PLAN.DWG.DEMOLITION PLAN.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+JM
+AJB
+AS NOTED
+26-0642
+of 04
+10/29/2026
+WEST TRINDLE ROAD AND OLD STONEHOUSE ROAD
+PROPOSED SUBDIVISION
+AT
+DEMOLITION
+PLAN
+03
+SCALE: 1"=
+0'
+50'
+50' 50'25'
+
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Dwelling
+Ex. Barn
+Ex. Dwelling
+Ex. Dwelling
+Macadam
+Driveway
+Macadam
+Driveway
+Rebar (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pin (Fnd)
+Steel Pipe (Fnd)
+Rebar (Fnd)
+Steel Pin (Fnd)
+Bent Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar (Fnd)
+Rebar & Cap (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Rebar in
+Concrete (Fnd)
+Bent Rebar (Fnd)
+Conc.
+Driveway
+Ex. Shed
+Ex. Barn
+Mb
+Mb
+Mb
+Mb
+Mb
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OET
+OETOETOET
+OET
+OET
+OET
+OET
+OET
+N/F
+C. Dean and Alice E. Nailor
+Deed Book 25, Volume E, Page 199
+Tax Parcel 22-24-0771-011
+N/F Agnes B. Deel
+Tax Parcel No. 22-09-0537-002
+Deed Book 260, Page 1723
+Plan Book 34, Page 13
+N/F
+John S. Krum and Linda F. Thompson
+Deed Book 103, Page 559
+Plan Book 34, Page 13, Lot No. 1
+Tax Parcel 22-09-0537-017 N/F Agnes Barye Deel& Lydia W. L. Goldsmith
+Tax Parcel No. 22-09-0537-016
+Deed Book 267, Page 866
+Plan Book 34, Page 13
+N/F Cody L. & Davidiene L. HairTax Parcel No. 22-24-0771-017
+Deed Inst. No. 2017018888
+Plan Book 37, Page 46
+N/F Robert L. & Dixie A KoserTax Parcel No. 22-24-0771-015
+Deed Book 32, Page 125Plan Book 32, Page 125
+N/F Eduardo Muro & Brianna MurTax Parcel No. 22-24-0771-014A
+Deed Inst. No. 202502837Plan Book 41, Page 131
+N/F Trent C. Bond
+Tax Parcel No. 22-24-0771-014
+Deed Inst. No. 20191089Plan Book 41, Page 131 N/F Carlisle Fish & Game
+Tax Parcel No. 22-09-0535-036
+Deed Book 263, Page 1119
+Plan Book 89, Page 9
+Gravel
+Driveway
+Gravel
+Driveway
+Gravel Driveway
+Gravel
+16.5'
+25'
+29' ± Cartway
+50' Wide PENNDOT
+Right-of-Way
+33' Wide PENNDOT
+Right-of-Way
+23' ± Cartway
+OLD   STONEHOUSE   ROAD       (S.R. 2002)
+(Public Road)   (33' Legal/50' to 60' Dedicated Right-of-Way)(22' Cartway)
+West Trindle Road - S.R. 0641 (50' Right-of-Way)
+Storm CulvertInv. = 436.85
+Storm CulvertInv. = 437.00
+(((( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((
+((
+(((((((((((((((
+(
+(
+(((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((( ( ( (
+(
+(
+(
+(
+(
+(
+(
+((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((
+(
+(
+(( ( ( ( ( ( ( ( ( ( (( (
+(
+(
+(
+(
+(((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((
+(
+(
+(
+(
+(
+(
+(
+((((((((((((
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+( ( ( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+((
+((((((((((((((((((( ( ( ( ( (
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(
+(((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (
+(
+Steel Pipe Post
+Steel Fence Post
+Fence Post
+Fence Post
+Steel Fence Post
+Well
+Probe #4
+Probe #3
+Probe #5
+Probe #2
+Probe #1
+Probe #8
+Probe #7
+Probe #6
+GMK
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+Gv GMK
+o
+o
+oo
+o
+o
+o o
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Cultivated Field
+Tree Row
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+Trees & Brush
+24" Deciduous
+24" Evergreen30" Evergreen
+24" Deciduous
+24" Deciduous
+24" Deciduous
+30" Deciduous
+30" Deciduous
+36" Deciduous
+36" Deciduous
+Stone Wall
+Wooden Fence
+Macadam
+Driveway
+442
+444
+448
+452
+444
+446
+448
+442
+442
+444
+440
+440
+440
+440
+440
+440
+25' Proposed DrainageEasement
+25' Proposed Drainage
+Easement S82° 09' 48"W 187.77
+N08° 10' 55"W
+220.20
+N17° 57' 49"W
+160.97
+N26° 41' 53"W
+63.00
+N80° 22' 24"E
+236.82
+N82° 09' 48"E
+373.97
+N07° 58' 23"W
+445.68
+N80° 22' 24"E
+200.08
+S07° 57' 52"E
+466.55
+S75° 21' 20"W
+122.88
+S25° 36' 20"W
+133.05
+S43° 51' 11"W511.50
+N27° 40' 39"W
+486.16
+N80° 22' 24"E
+236.82
+N80° 22' 24"E
+435.83
+S08° 40' 36"E
+308.37
+S58° 44' 06"W414.52
+S75° 21' 20"W
+59.16
+LOT 2
+256,265 SF
+5.88 ACRES
+LOT 3
+173,216 SF
+3.98 ACRES
+LOT 1
+87,915 SF
+2.02 ACRES
+75'
+75'
+40'
+75'
+40'
+75'
+40'
+75'
+40'
+40'
+75'
+40'
+75'
+40'
+75'
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDINGSETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACKMINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+MINIMUM BUILDING SETBACK
+LOT #2
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (45 MPH)
+415' REQ'D. (L -4.0%)
+>415' PROVIDED (L -4.0%)
+370' REQ'D. (R +2.0%)
+>370' PROVIDED (R +4.0%)
+APPROX.
+SINGLE FAMILY
+RESIDENCE R15'
+APPROX.
+SINGLE FAMILY
+RESIDENCE
+APPROXIMATESTORMWATER
+LOCATION
+(TYP)
+APPROXIMATESTORMWATERLOCATION(TYP)
+12'
+12'
+LOT #3
+DRIVEWAY REQUIRED SIGHT
+DISTANCE (35 MPH)
+245' REQ'D. (L +1.0%)
+>245' PROVIDED (L +1.0%)
+286' REQ'D. (R -8.0%)
+>286' PROVIDED (R -8.0%)
+W
+W
+CONCRETE
+MONUMENT
+WELL HEAD WITH 100'
+ISOLATION DISTANCE (TYP.)
+PROPOSED PROPERTY LINE
+PROPOSED YARD SETBACK LINE
+PROPOSED BUILDING
+PROPOSED STANDARD DUTY
+PAVEMENT
+PROPOSED IRON PIN
+PROPERTY CORNER MARKER
+PROPOSED CONCRETE MONUMENT
+PROPERTY CORNER MARKER
+LEGEND
+PROPOSED CLEAR SIGHT TRIANGLE
+EXISTING PROPERTY LINE
+EXISTING RIGHT-OF-WAY LINE
+REVIEWED
+PROJECT NO.
+SCALE
+DRAWN
+DESCRIPTION
+REVISIONS
+DATENO.
+TITLE
+SHEET NO.
+CAD FILE:
+05 - SUBD PLAN
+11/19/2026, DEFAULT, C:\USERS\DEFAULT.DESKTOP-9V7H2T4\INTEGRATED DEVELOPMENT PARTNERS, LLC\IDP - DATA\PROJECTS\2026\26-0642 FOX STONEHOUSE SDP\DWG\LD\05 - SUBD PLAN.DWG.SUBDIVISION PLAN.
+2026  INTEGRATED CONSULTING (IC).  THESE DRAWINGS SHALL NOT BE UTILIZED BY ANY PERSON, FIRM OR CORPORATION WITHOUT THE SPECIFIC WRITTEN PERMISSION OF IC.C
+4 KACEY COURT
+MECHANICSBURG | PA | 17055
+717.386.1362
+www.IntegratedConsultingLLC.com
+FINAL SUBDIVISION PLAN
+PROFESSIONAL SEAL
+FOR PERMITTING PURPOSES ONLY. NOT FOR CONSTRUCTION.
+DATE
+MONROE TOWNSHIP CUMBERLAND COUNTY
+JM
+AJB
+AS NOTED
+26-0642
+of 04
+10/29/2026
+WEST TRINDLE ROAD AND OLD STONEHOUSE ROAD
+PROPOSED SUBDIVISION
+AT
+SUBDIVISION
+PLAN
+04
+SCALE: 1"=
+0'
+50'
+50' 50'25'

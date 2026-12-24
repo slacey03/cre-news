@@ -1,0 +1,37 @@
+[
+{
+"run_at": "2026-12-22T15:49:03+00:00",
+"status": "ok",
+"found": 204,
+"new": 173,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:49:08+00:00",
+"status": "ok",
+"found": 204,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:59:06+00:00",
+"status": "ok",
+"found": 204,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:42:49+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.upperprovmcpa.gov/474/Planning-and-Land-Development-Projects: HTTPSConnectionPool(host='www.upperprovmcpa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.upperprovmcpa.gov', port=443) at 0x7f81c4f9e360>, 'Connection to"
+},
+{
+"run_at": "2026-12-23T17:33:54+00:00",
+"status": "ok",
+"found": 204,
+"new": 0,
+"error": null
+}
+]

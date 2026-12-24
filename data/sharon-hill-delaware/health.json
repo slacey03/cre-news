@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T17:32:22+00:00",
+"status": "ok",
+"found": 170,
+"new": 73,
+"error": null
+},
+{
+"run_at": "2026-12-04T20:37:23+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:35:44+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:47:33+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:52:31+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:12:37+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-06T19:04:27+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:15:47+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:18:50+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:14:47+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T04:03:24+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:44:14+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:58:51+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:37:12+00:00",
+"status": "ok",
+"found": 170,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:37:28+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:07:50+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:34:31+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:14:13+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:10:08+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:39:05+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:10:38+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:05:14+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:54:51+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:16:32+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:18:08+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:36:41+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:52:01+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:49:26+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:59+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:54:50+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://sharonhillboro.com/council-meeting-minutes-agendas/: HTTPSConnectionPool(host='sharonhillboro.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sharonhillboro.com', port=443) at 0x7bbfafd61e50>, 'Connection to sharonhillboro.com"
+},
+{
+"run_at": "2026-12-16T13:20:11+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:02:39+00:00",
+"status": "ok",
+"found": 170,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:16:26+00:00",
+"status": "ok",
+"found": 171,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:45:16+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:04:20+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:34:29+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:32:15+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:15+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:55:52+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:17:06+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:34:49+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:22:04+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:53:14+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:47:57+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:56:57+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:50:57+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:46:18+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:56:02+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:43:25+00:00",
+"status": "ok",
+"found": 171,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:39:34+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://sharonhillboro.com/council-meeting-minutes-agendas/: the site answered with a bot check instead of the page"
+}
+]

@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:29:51+00:00",
+"status": "ok",
+"found": 78,
+"new": 77,
+"error": null
+},
+{
+"run_at": "2026-12-04T19:05:45+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:25:49+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:28:52+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:22:17+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T19:03:25+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T19:00:28+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:19:35+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:12:42+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:15:28+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:53:08+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:38:50+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:37+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:32:07+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:31:20+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:05:09+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:31:15+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:48+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:06:45+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:37:18+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:03:17+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:03:31+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:52:18+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:14:54+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:11:15+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:29+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:48:50+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:52:16+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: HTTPSConnectionPool(host='warwick-bucks.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='warwick-bucks.com', port=443) at 0x7134305bacc0>, 'Connection to warwick-bucks.com timed out. (connect timeout"
+},
+{
+"run_at": "2026-12-16T04:50:42+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:46:42+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:43+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:00:41+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:14:07+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:43:40+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:54:59+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:32:25+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:24:37+00:00",
+"status": "ok",
+"found": 78,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:57:31+00:00",
+"status": "ok",
+"found": 79,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:55:36+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:16:11+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:35:12+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:36+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:55:12+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: HTTPSConnectionPool(host='warwick-bucks.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='warwick-bucks.com', port=443) at 0x7f88e871bad0>, 'Connection to warwick-bucks.com timed out. (connect timeout"
+},
+{
+"run_at": "2026-12-20T15:46:08+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:55:53+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:49:04+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-22T17:42:04+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:57:58+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T13:43:11+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-23T17:29:55+00:00",
+"status": "ok",
+"found": 79,
+"new": 0,
+"error": null
+}
+]

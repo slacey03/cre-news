@@ -89,5 +89,355 @@
 "found": 65,
 "new": 2,
 "error": null
+},
+{
+"run_at": "2026-12-02T12:56:34+00:00",
+"status": "ok",
+"found": 65,
+"new": 32,
+"error": null
+},
+{
+"run_at": "2026-12-03T12:42:18+00:00",
+"status": "ok",
+"found": 66,
+"new": 3,
+"error": null
+},
+{
+"run_at": "2026-12-04T00:52:01+00:00",
+"status": "ok",
+"found": 66,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-04T04:26:26+00:00",
+"status": "ok",
+"found": 66,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:12:30+00:00",
+"status": "ok",
+"found": 67,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:49:47+00:00",
+"status": "ok",
+"found": 67,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:50:06+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.emmauspa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.emmauspa.gov', port=443) at 0x70d4b3368b30>, 'Connection to www.emmauspa.gov timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-07T23:53:20+00:00",
+"status": "ok",
+"found": 67,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-08T21:58:45+00:00",
+"status": "ok",
+"found": 68,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-10T00:58:26+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:36:34+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:36:54+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:51:59+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:30:15+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:30:13+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:03:01+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:28:16+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:08:57+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:05:02+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:34:13+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:00:17+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:00:09+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:48:56+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:11:32+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:08:44+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:30:02+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:45:29+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:44:31+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:47:24+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:44:40+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:15:34+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:57:22+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:11:40+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:41:50+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:52:55+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:30:27+00:00",
+"status": "ok",
+"found": 68,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:22:04+00:00",
+"status": "ok",
+"found": 69,
+"new": 2,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:52:18+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:51:41+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:12:12+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:30:20+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:17:51+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:48:49+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:43:25+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:51:43+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:47:13+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:36:49+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:51:18+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:38:44+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:26:19+00:00",
+"status": "ok",
+"found": 69,
+"new": 1,
+"error": null
 }
 ]

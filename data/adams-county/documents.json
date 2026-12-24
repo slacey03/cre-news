@@ -1,0 +1,62 @@
+{
+ "agenda2e43bd1567ef": {
+  "board": "County Planning Commission",
+  "chars": 18416,
+  "collected_at": "2026-12-16T13:35:47+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-04-01",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Packet",
+  "url": "https://www.adamscountypa.gov/getmedia/e5194a9d-2f77-4fec-939d-e50045d5d9bc/ACPC_Packet_April_2026.pdf"
+ },
+ "agenda48d5cd450502": {
+  "board": "County Planning Commission",
+  "chars": 735,
+  "collected_at": "2026-12-16T13:16:10+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-10-01",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Agenda",
+  "url": "https://www.adamscountypa.gov/getmedia/adba916c-27d6-41f4-8c05-552e63f86f36/ACPC-Agenda-October-2026.pdf"
+ },
+ "minutes296e317cb280": {
+  "board": "County Planning Commission",
+  "chars": 2872,
+  "collected_at": "2026-12-16T13:35:53+00:00",
+  "county": "Adams",
+  "kind": "minutes",
+  "meeting_date": "2026-04-01",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Minutes",
+  "url": "https://www.adamscountypa.gov/getmedia/40864881-8645-4029-bf15-a51d0e191ed3/April-2026-Minutes.pdf"
+ },
+ "minutes9f7e73d16538": {
+  "board": "County Planning Commission",
+  "chars": 2242,
+  "collected_at": "2026-12-16T13:35:42+00:00",
+  "county": "Adams",
+  "kind": "minutes",
+  "meeting_date": "2026-03-01",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Minutes",
+  "url": "https://www.adamscountypa.gov/getmedia/3c000dc5-a6a0-4c53-974d-c91df9b944fd/March-2026-Minutes.pdf"
+ }
+}

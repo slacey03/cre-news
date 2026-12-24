@@ -1,0 +1,51 @@
+[
+{
+"run_at": "2026-12-21T15:34:32+00:00",
+"status": "ok",
+"found": 14,
+"new": 7,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:51:57+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:46:41+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:38:34+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:55:41+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.uwchlan.com/311/Proposed-Subdivision-and-Land-Developmen: HTTPSConnectionPool(host='www.uwchlan.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uwchlan.com', port=443) at 0x7fc244357e60>, 'Connection to www.uwchlan.com"
+},
+{
+"run_at": "2026-12-23T13:38:56+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:26:10+00:00",
+"status": "ok",
+"found": 14,
+"new": 0,
+"error": null
+}
+]

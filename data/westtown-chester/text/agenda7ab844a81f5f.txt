@@ -1,0 +1,742 @@
+Engineering and Surveying Excellence Since 1973 
+Corporate Office: 101 Larry Holmes Drive 433 Lancaster Avenue 2173 Embassy Drive 105 Raider Boulevard 
+949 Easton Road Suite 201 Suite 200 Fourth Floor Suite 206 
+Warrington, PA 18976 Easton, PA 18042 Malvern, PA  19355 Lancaster, PA 17603 Hillsborough, NJ 08844 
+215.343.5700 610.989.4940 610.489.5100 717.997.4750 908.874.7500 
+ 
+ www.carrollengineering.com 
+20-5758_PS Review 001.docx 
+ 
+ 
+ 
+ 
+ 
+ 
+August 17, 2026           
+ 
+ 
+Mila Carter, Township Manager 
+Westtown Township  
+P.O. Box 79  
+Westtown, PA 19395 
+ 
+Subject: 1013 Shiloh Road (Stokes Property) - Sanitary Sewer Pumping Station Design 
+ 
+Dear Mila: 
+ 
+This office has reviewed plans for the above subject project. This is the first submission to Carroll 
+Engineering Corporation for the pump station plans. We offer the following comments: 
+ 
+A. SUBMISSION 
+ 
+1. “Shiloh Road Pump Station – Stokes Property” prepared by Hydraterra Professionals. 
+The current plan submission consists of 7 sheets dated May 4, 2026, with no revisions.  
+ 
+2. “Design Calculations for the Shiloh Road Pump Station” prepared by Hydraterra 
+Professionals dated May 5, 2026. 
+ 
+B. GENERAL 
+ 
+1. The plan proposes the construction of 76 new single-family homes on four existing 
+parcels (UPI 67-2-23, 67-2-9, 67-2-8, 67-2.7.1) and the connection of two existing 
+dwellings. There is a 2-story stone/stucco building (STA 9+00 of Road D) that is to be 
+connected, and a 2-story frame/stone dwelling (O’Brien Property) is being connected. 
+There are also four (4) open space parcels to be created. 
+ 
+2. The project is located at 1013 Shiloh Road in the R1 Residential District. 
+
+
+Mila Carter, Township Manager 
+Westtown Township  
+Page 2 
+August 17, 2026 
+ 
+ 
+20-5758_PS Review 001.docx 
+3. Sanitary sewer service will be provided by a new sewer collection system and pump 
+station in the development, located adjacent to Lot No. 16. Wastewater will be pumped 
+from Proposed Road A to Shiloh Road (S.R. 2005), and then south on Shiloh Road to 
+Plumly Road and a gravity sewer extension to the Township’s existing sewer system in 
+Farm Lane.  Wastewater will be conveyed by the Bayard Rustin Pump Station to the 
+Chester Creek Wastewater Treatment Plant for treatment. Lots 29 – 35 will be served by 
+a pressure sewer system with individual grinder pumps for each dwelling unit. The 
+pressure sewer discharges into the proposed gravity sewer system to the proposed pump 
+station. Lot 38 will be served by an individual grinder pump and pressure service 
+connected to a gravity lateral. The remaining lots will be served by the gravity sewer to 
+the proposed pump station. 
+ 
+4. As noted in our review of the Land Development Plans, the Department of Environmental 
+Protection previously approved a planning module for the development plan of 68 units. 
+The applicant drafted an updated planning module package reflecting the current design 
+of 78 units. Our previous comments on the planning module package have been 
+addressed. Approval of the revision to the planning module is required prior to 
+submission of the Water Quality Management Permit. 
+ 
+C. PUMP STATION DESIGN 
+ 
+1. The alignment and details of the gravity sewer into the wet well should be revised to 
+match what is shown on the Land Development Plans.  
+ 
+a. Verify invert elevations between the pump station and the plan set. The plan set 
+indicates MH S2 invert out = 318.00 and MH S1 invert in = 314.00, whereas the 
+pump station plan shows an invert out of 318.38 from MH S2 to MH S1 and invert 
+in of 317.65.  
+ 
+b. Based on the provided invert elevations and a sewer length of 53 LF, the slope 
+shown as 0.05% is incorrect. Using the pump station plan inverts, the slope is 
+approximately 1.38%; using the plan set inverts, the slope is approximately 
+6.35%. Verify the correct elevations and revise the plans to show an accurate 
+slope.  
+ 
+c. The pump station plan set indicates ductile iron pipe for the sewer run between 
+MH S2 and MH S1, while the pump station plan indicates SDR-26. The pipe 
+material should be confirmed and consistent on both plan sets.  
+ 
+2. A corner of the proposed Control Building will encroach into the reinforced soil zone for 
+the retaining wall. The location of the Control Building should be adjusted to avoid the 
+conflict, or the retaining wall design will need to include a surcharge for the additional 
+soil pressure from the Control Building foundations.  
+ 
+  
+
+Mila Carter, Township Manager 
+Westtown Township  
+Page 3 
+August 17, 2026 
+ 
+ 
+20-5758_PS Review 001.docx 
+3. The exterior doors and frame for the Control Building shall be painted steel. The paint 
+shall be selected by the Owner. 
+ 
+4. Add the following Note 6: “The design and construction of the pump station shall 
+conform to the latest edition of the Pennsylvania Uniform Construction Code.” 
+ 
+5. The applicant should demonstrate that there is sufficient space for a vacuum truck to reach 
+the proposed wet well. To provide sufficient space, the control building should be moved 
+to the northeast corner of the fenced in area, and the door can be rotated to the southern 
+side of the building. 
+ 
+6. A sink and water heater are not required inside of the control building. They should be 
+removed from the plan set. 
+ 
+7. The selected pump should be revised to an appropriate model from either Hydromatic or 
+Xylem for consistency with equipment in other Township-owned stations.  
+ 
+8. The flap valve and trap shown in the plans shall be removed and replaced with a Tideflex 
+Check Valve.  
+ 
+9. Revise the plans to specify a Thern 5PT30J-E2 davit crane and hoist.  
+ 
+10. The pipe support detail identifies a C 6x13. Revise to specify stainless steel construction. 
+ 
+11. The plans indicate an air release manhole on the force main immediately outside of the 
+valve vault. However, this does not appear to be required at this location and should be 
+removed.  
+ 
+12. The 4-inch gate valve on the discharge line downstream of the valve vault should be 
+revised to a 4-inch plug valve.  
+ 
+13. The sewage grinder is identified as both hydraulic and as having an immersible motor. 
+Please revise the specifications to indicate hydraulic power only.  
+ 
+14. The plans show the proposed 4-inch lateral from the control building connecting between 
+MH S1 and the wet well. Revise to connect the lateral between MH S2 and MH S1.  
+ 
+15. The wall-mounted yard hydrant should be relocated to the corner of the control building 
+nearest to the wet well.  
+ 
+16. Revise the control building to provide metal roofing for durability and consistency with 
+typical standards.  
+ 
+  
+
+Mila Carter, Township Manager 
+Westtown Township  
+Page 4 
+August 17, 2026 
+ 
+ 
+20-5758_PS Review 001.docx 
+17. A Crystal Ball dialer/recorder is not required for this installation. References to one 
+should be removed from the plan set, and a Ramco Verbatim Auto-Dialer should be 
+specified in its place. A chart recorder should be provided to record flows. Verizon service 
+should be provided to the control building for the dialer. 
+ 
+18. Solids handling pumps require a force main with an inside diameter of at least 4 inches. 
+The 4-inch HDPE indicated on the plans does not meet this requirement. The force main 
+material should be revised. 5-inch HDPE, 4-inch DIP, or 4-inch C-900 PVC would be 
+accepted. 
+ 
+19. Refer to the attached Keystone Engineering Group review letter and marked-up plan for 
+all electrical comments and revisions.  
+ 
+D. PUMP STATION DESIGN REPORT 
+ 
+1. The design flow rate of 155 gpm is more than required for this site. Minimal future growth 
+is expected to be tributary to this station. The flow rate should be revised to the minimum 
+rate required to provide a scouring velocity of 2 feet/second. In a 4-inch force main, this 
+is 80 gpm. 
+ 
+2. The pump station design calculations must be reviewed for consistency with the Land 
+Development Plans. The last submission of the Land Development Plans (Rev May 29, 
+2026) did not include a profile of the force main from its exit from the site to the discharge 
+manhole in Shiloh Road. The complete plan and profile for the force main should be 
+provided to review the calculations for consistency with the plans.  
+ 
+3. On page 1, the design calculations indicate a total of 80 units (78 proposed single-family 
+homes, plus two existing single-family homes). The latest plans show a total of 78 units 
+(76 proposed homes, plus 2 existing).  Revise and provide updated design calculations to 
+reflect the correct number of proposed units.  
+ 
+4. On page 2, there appears to be a mathematical error calculating the velocity in the 5” pipe 
+at 165 gpm. Please revise the calculations.  
+ 
+5. The wet well sizing and cycle times should be calculated using the average daily flow of 
+13.89 gpm instead of the Maximum Monthly Flow Rate. The pump on/off elevations will 
+need to be revised to reduce the holding time per DEP requirements. 
+ 
+6. The pressure zones indicated in the Pressure Sewer Sizing and Branch Analysis should 
+be shown on the Low-Pressure Sewer Plan.  
+ 
+  
+
+Mila Carter, Township Manager 
+Westtown Township  
+Page 5 
+August 17, 2026 
+ 
+ 
+20-5758_PS Review 001.docx 
+Should you have any questions or require additional information, please feel free to contact this office. 
+ 
+Very truly yours, 
+ 
+CARROLL ENGINEERING CORPORATION 
+ 
+Mark T. Yoder 
+ 
+MTY/WNM:cam 
+Enclosures 
+cc: Mark Gross, Director of Public Works, Westtown Township (w/Enclosures) 
+ Mickey Thompson, Keystone Custom Homes (w/Enclosures) 
+ Robert F. Preston, Jr., Hydroterra Professional (w/Enclosures) 
+ Jeremy Maduras, MSc, P.E., DL Howell & Associates (w/Enclosures) 
+ William N. Malin, P.E., Senior Vice President, CEC (w/Enclosures) 
+ 
+
+
+             
+ 
+ Keystone Corporate Headquarters 
+590 Lancaster Ave, Suite 200 
+Frazer, PA 19355 
+ 
+Keystone Branch Offices 
+Lewes, DE | Seaford, DE 
+Hamilton, NJ | Clarks Summit, PA 
+ 
+(610) 407-4100 
+ 
+sales@kegi.net 
+ 
+ 
+May 19, 2026 
+ 
+Carroll Engineering Corporation 
+949 Easton Rd, 
+Warrington, PA 18976 
+ 
+Attn: Mark Yoder 
+ 
+Re: Stokes Property Shiloh Road Pump Station, Westtown Township, PA - KEGI Review Letter 
+ 
+Dear Mark, 
+ 
+Keystone Engineering Group, Inc. (Keystone) has conducted a review of the Stokes Property Shiloh Road 
+Pump Station drawing set dated 5/4/2026. The drawing set was reviewed for compliance with the NEC and 
+NFPA 820, good engineering practice, and Keystone’s experience with pump station designs. This letter is a 
+summary of Keystone’s comments: 
+ 
+Sheet 1 of 7 – Cover Sheet 
+1. No comments. 
+Sheet 2 of 7 – Site Plan 
+1. Where are the ground triads? I only see ground rings - Coordinate with single line and clarify. 
+2. Is the 6” conduit hydraulic supply for grinder true? Coordinate with other drawing sheets. Building 
+plan only shows a grinder control panel and no hydraulic power pack or motor.  
+3. Coordinate all conduit routes to wet well, site light, and valve vault with electrical design. 
+4. Site light circuit does not fully continue to building. Clarify where it leads. 
+5. Coordinate disconnects and junction boxes with electrical design. 
+6. Confirm Natural Gas line is available and show connection to building for generator. 
+ 
+Sheet 3 of 7 – Pump Station Details 
+1. Clarify if grinder is hydraulicly driven or if the motor is immersible. 
+2. Plan view of wet well and section view of wet well show conflict in muffin monster conduit size. 
+Clarify if the conduit is for electrical cable or for hydraulic lines. 
+3. Revise all Class I, Div 1 or 2 callouts to Roman numeral 1 per NFPA 820. Typical on drawing. 
+Sheet 4 of 7 – Electrical Details 
+1. Single line diagram is incredibly confusing and difficult to follow. Expect multiple questions for 
+contractor. Recommend redesign to exclude building boundary and show a more top down 
+approach, particularly as it relates to the Power distribution panel. Also recommend showing a 
+separate interconnection diagram for control circuits.  
+2. Revise all Class I, Div 1 or 2 callouts to Roman numeral 1 per NFPA 820. Typical on drawing. 
+3. Electrical Notes #7 – Revise generator manufacturer to MTU per township request. Generac is 
+unacceptable. Confirm if natural gas is available at the site and revise to natural gas.  
+
+             
+ 
+ Keystone Corporate Headquarters 
+590 Lancaster Ave, Suite 200 
+Frazer, PA 19355 
+ 
+Keystone Branch Offices 
+Lewes, DE | Seaford, DE 
+Hamilton, NJ | Clarks Summit, PA 
+ 
+(610) 407-4100 
+ 
+sales@kegi.net 
+ 
+ 
+4. Electrical Notes #8 – A two-hour load test on the generator is acceptable. 
+5. Electrical Notes #10 – calls for 200A ATS, single line calls for 225A. Coordinate. 
+6. Electrical Notes #14 – Clarify voltage. Coordinate with transformer on SLD and LP schedule.  
+7. Electrical Notes #17 – There are 12 signals listed. If truly 8 min, which signals take priority over the 
+others? Revise. 
+8. Electrical Notes #17 – There are 12 signals listed. If truly 8 min, which signals take priority over the 
+others? Revise 
+9. Electrical Notes #22 – Why is Square “D” in quotations?  
+10. Electrical Notes #26 – Revise “A” to “AN”. 
+11. Electrical Notes #28 – Remove period after emergency stop.  
+12. Electrical Notes #30 – Revise panel rating to NEMA 1 and stainless steel to painted steel. Add line 
+item for pump motor relays for seal leak and thermal. Revise solid state starts to “starters”. Delete 
+power to crystall ball, it is powered from LP. Add control power transformer for 120V loads. 
+13. Electrical Notes #33 – Coordinate with specified grinder on sheet 3. 
+14. Electrical Notes #34 – Revise “switcher” to "switches". 
+15. PECO does not require a disconnect switch ahead of the MCB.  
+16. Add tag for MCB.  
+17. Why are only 3 wires shown from MCB to ATS to generator to PDP? Service says 480/277V, 4W. 
+Clarify.  
+18. There is a circuit call out above ATS that does not point to anything. Clarify.  
+19. None of the circuits on the single line have the ground wire specified. Revise to tell contractor 
+what size to use. 
+20. Multiple ground triads are called out on the single line diagram but the site plan shows a ground 
+ring. Coordinate and clarify.  
+21. TVSS and Lightning Arrestor: this is not how this works. Lightning arrestor is not need. Power 
+cannot go through the TVSS as if the TVSS is a feeder. Delete and revise so TVSS has a feeder 
+breaker off of PDP. Recommend installing 30A breaker to feed TVSS. 
+22. Specify breaker size for generator. 
+23. Clarify what FIR is for. Sheet 3 says the record should be the crystal ball. 
+24. Clarify conduit seal or air gap for flowmeter in meter fault. Sheet 3 is generic with disconnects and 
+j-boxes and should be specific if relying on that to give contractor direction. 
+25. Specify conduit to flowmeter with CBM. E&H flowmeter requires two separate conduit for power 
+and control. 
+26. Can revise circuit conductors to #12 for 5kW unit heater.  
+27. Muffin monster control panel is currently not powered on single line.  
+28. Revise voltage on PDP schedule to "480/277V" since the panel is 4W. 
+29. Feeder circuit to pump control panel is shown as #3 which is good for 90A. PDP panel schedule 
+shows 60A. Clarify feeder and breaker size needed. 15HP = 21A. 21 + 21(1.25) = 47.25A so a 50A 
+can work but that neglects the CPT. 
+30. Clarify what is meant by T-box on air gap section of single line. Should this be J-box with 
+disconnects. Correct spelling of “disconnects”. No disconnects are required for the instruments.  
+
+             
+ 
+ Keystone Corporate Headquarters 
+590 Lancaster Ave, Suite 200 
+Frazer, PA 19355 
+ 
+Keystone Branch Offices 
+Lewes, DE | Seaford, DE 
+Hamilton, NJ | Clarks Summit, PA 
+ 
+(610) 407-4100 
+ 
+sales@kegi.net 
+ 
+ 
+31. Revise breaker feeding 15kVA transformer to 40A. 15kva @480V 1P = 31.25A *1.25 = 39.1A 
+32. Lighting Fixture Schedule – fix spelling of “centrally”.  
+33. Lighting Panel Schedule: Clarify voltage and coordinate with transformer on SLD and notes 14 and 
+22. 
+ 
+Sheet 5 of 7 – Control Building 
+1. Pump Control Building Plan requires a scale. Otherwise, it is not possible to ensure clearances are 
+met for NEC.  
+2. Show only one emergency stop for generator. The other is mounted on the generator. If outside, 
+confirm it is safe from vandalism. 
+3. Missing exterior light above door. 
+4. Missing egress light and exit sign. 
+5. Light switch for interior lights needs to be shown at building door. What is the other light switch 
+next to the interior light switch? 
+6. Missing required disconnect switch for water heater.  
+7. Revise all equipment in space to be shown to scale. MCB is shown as a working space clearance 
+violation of NEC. 
+8. Delete utility disconnect switch. 
+9. Battery charger should be mounted on generator. 
+10. Confirm conduit out to site plan match site plan drawing.  
+11. Light switch for outside site light should probably be mounted inside the building to avoid 
+vandalism.  
+12. What is a light control panel and where is the pump control panel? 
+ 
+Sheet 6 of 7 – Control Building Details 
+1. No comments. 
+Sheet 7 of 7 – General Details 
+1. No comments. 
+ 
+If you should have any questions, please do not hesitate to reach out. 
+ 
+Sincerely, 
+ 
+Kerstin M. Hezek, P.E.  
+Associate/Senior Project Manager 
+Tel: 610.295.1241  
+Email: khezek@kegi.net 
+
+LOCATION MAP
+SHILOH ROAD PUMP STATION
+WESTTOWN TOWNSHIP, CHESTER COUNTY, PA
+STOKES PROPERTY
+COVER SHEET
+LANCASTER, PA, 17601
+LIST OF DRAWINGS:
+KEYSTONE CUSTOM HOMES
+227 GRANITE RUN DRIVE, #100
+SITE PLAN
+ELECTRICAL DETAILS (OMNI ENGINEERING)
+PUMP STATION DETAILS
+CONTROL BUILDING
+PREPARED FOR:
+5 OF 7
+6 OF 7
+3 OF 7
+1 OF 7
+2 OF 7
+SHEETTITLE
+SITE
+GENERAL DETAILS7 OF 7
+PREPARED BY:
+CONTROL BUILDING DETAILS
+4 OF 7
+REVISION DATE
+5/4/2026
+5/4/2026
+5/4/2026
+5/4/2026
+5/4/2026
+5/4/2026
+5/4/2026
+
+PROPOSED
+CONTROL BUILDING
+FF 332.50'
+PROPOSEDWET WELL
+TOC 333.00'(6' x 6' ID)
+PROPOSEDVALVE  VAULT
+TOC 333.00'(6' x 8' x ID)
+ROAD A
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+ 2  of  7 
+Sheet
+Number
+1" = 5'
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+SITE PLAN
+5/4/2026
+5/4/2026
+
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+ 
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+ 3  of  7 
+Sheet
+Number
+AS NOTED
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+PUMP STATION DETAILS
+5/4/2026
+5/4/2026
+
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+ 4  of  7 
+Sheet
+Number
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+AS NOTED
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+ELECTRICAL DETAILS
+5/4/2026
+5/4/2026
+
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION DATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION DATE
+Sheet
+Number DWN BY:
+SCALE:
+ 5  of  7 
+Sheet
+Number
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+AS NOTED
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+CONTROL BUILDING
+BY
+5/4/2026
+5/4/2026
+
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION DATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION DATE
+Sheet
+Number DWN BY:
+SCALE:
+ 6  of  7 
+Sheet
+Number
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+AS NOTED
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+CONTROL BUILDING DETAILS
+BY
+5/4/2026
+5/4/2026
+
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+Sheet
+Number
+DESIGNED BY: 
+CKD BY:
+SUBMITTED BY:
+PLOT DATE:
+FILE NAME:
+PROJECT NO.:
+DATE: REV. DESCRIPTION BYDATE
+Sheet
+Number DWN BY:
+SCALE:
+ 7  of  7 
+Sheet
+Number
+R. PRESTON
+J. NEWMAN R. PRESTON
+R. PRESTON
+AS NOTED
+KEYS42500
+P:\KEYS42500 - SHILOH ROAD PUMP STATION
+5/4/2026
+5/4/2026
+KEYSTONE CUSTOM HOMES
+STOKES PROPERTY
+WESTTOWN TOWNSHIP
+CHESTER COUNTY, PA
+SHILOH ROAD PUMP STATION
+GENERAL DETAILS
+PROVIDE A FULL BED OF CLASS "A"
+CONCRETE UNDER FRAME AND 
+SUITABLE FOR USE IN OFF STREET
+LOCATION WHERE NOT SUBJECTED
+TO HIGH DENSITY TRAFFIC.
+1)
+SUPPORT ANGLES.
+2)
+NOTES:
+STANDARD SIZES
+·
+·
+·
+·
+·
+·
+·
+·
+·
+SERIES L1B AND L1D LADDERS
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+(ADVISE) (ADVISE)
+L1D (FLOOR AND WALL
+MOUNT)
+L1B (WALL MOUNT)
+HALLIDAY PRODUCTS
+SERIES L1E LADDER EXTENSION
+·
+·
+·
+·
+·
+·
+INSTALLATION & OPERATION INSTRUCTIONS
+INSTALLATION:
+A) PLACE LADDER FLAT ON THE GROUND WITH STANDOFFS UP.
+B) PLACE 2"  (51 MM) SQUARE ALUMINUM TUBE IN CENTER OF RUNGS WITH THE "T"
+SHAPED SLOT BELOW THIRD RUNG AS SHOWN  (MODEL A) OR SECOND RUNG
+(MODEL B).
+C) PLACE STAINLESS STEEL CHANNEL CLAMP OVER SQUARE ALUMINUM TUBE SO
+"U" BOLT HOLES LINE UP ON EITHER SIDE OF RUNGS AS SHOWN.
+D) INSERT STAINLESS STEEL "U" BOLTS OVER RUNG AND THROUGH HOLES IN
+STAINLESS STEEL CHANNEL CLAMP AS SHOWN.
+E) APPLY 10-15 FOOT POUNDS (1.3-2.1 KG/M) OF TORQUE TO ALL "U" BOLT NUTS.
+F) VERIFY THAT SQUARE ALUMINUM TUBE IS SECURED TO LADDER RUNGS.
+OPERATION:
+A) TO ENGAGE LADDER EXTENSION, GRASP ALUMINUM POST ABOVE THE TOP
+STAINLESS STEEL CHANNEL CLAMP, AND PULL STRAIGHT UP UNTIL LOWER
+STAINLESS STEEL PIN IS SEATED.
+B) ROTATE ALUMINUM POST 1/4 TURN IN EITHER DIRECTION TO SECURE PIN IN
+SLOT AS SHOWN IN DETAIL.
+HALLIDAY PRODUCTS

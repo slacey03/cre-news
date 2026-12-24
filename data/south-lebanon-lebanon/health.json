@@ -1,0 +1,352 @@
+[
+{
+"run_at": "2026-12-04T15:11:38+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-04T18:53:47+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:21:36+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T02:45:49+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T09:13:26+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:56:37+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-06T18:51:43+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:03:16+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:08:49+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:08:53+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:46:31+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:40:10+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:53:24+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:33:51+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:37:06+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:04:51+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:32:00+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:10:38+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:07:23+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:36:02+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T13:09:13+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://twp.south-lebanon.pa.us/1033/Board-of-Supervisors: HTTPConnectionPool(host='twp.south-lebanon.pa.us', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='twp.south-lebanon.pa.us', port=80) at 0x7d953c9a3560>, 'Connection to twp.south-leban"
+},
+{
+"run_at": "2026-12-14T02:02:27+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:51:40+00:00",
+"status": "ok",
+"found": 0,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:17:06+00:00",
+"status": "ok",
+"found": 92,
+"new": 16,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:12:20+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:33:59+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:47:24+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:47:00+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:51:20+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:48:27+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:18:45+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T20:00:17+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:13:55+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:45:32+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:54:51+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:31:55+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:23:22+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:58:26+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:53:16+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:13:41+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:31:46+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:21:11+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:50:40+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:45:01+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:53:54+00:00",
+"status": "ok",
+"found": 92,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:52:12+00:00",
+"status": "ok",
+"found": 93,
+"new": 1,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:39:09+00:00",
+"status": "ok",
+"found": 93,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:54:49+00:00",
+"status": "ok",
+"found": 93,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:43:19+00:00",
+"status": "ok",
+"found": 93,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:27:33+00:00",
+"status": "ok",
+"found": 93,
+"new": 0,
+"error": null
+}
+]

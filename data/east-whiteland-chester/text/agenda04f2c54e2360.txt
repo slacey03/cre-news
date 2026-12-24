@@ -1,0 +1,527 @@
+1 
+ 
+ 
+WATER SUPPLY AGREEMENT 
+ 
+THIS AGREEMENT (this “Agreement”) is entered into effective as of this 2nd day of 
+October, 2026 (“Effective Date”), by and between Aqua Pennsylvania, Inc., a Pennsylvania 
+corporation with a business address of 762 W. Lancaster Ave., Bryn Mawr, Pennsylvania 19010 
+(“Aqua”), and Sentinel Green Fig, LLC (“Customer”) a limited liability company organized and 
+operating under the laws of Delaware (hereinafter individually a “Party” and collectively the 
+“Parties”). 
+ 
+WHEREAS, Aqua is a public utility regulated by the Pennsylvania Public Utility 
+Commission (the “PUC”), which supplies water to customers located within its service area under 
+the terms and provisions of Aqua’s tariff on file with the PUC as amended from time to time 
+(“Aqua’s Tariff”); and 
+ 
+WHEREAS, Customer is proposing to develop a site for a data center located at 13 South 
+Bacton Hill Road, Exton, Pennsylvania 19341 (East Whiteland Township) (the “Customer’s Data 
+Center”); and 
+ 
+WHEREAS, the Parties desire to establish a contract for bulk service of water to the 
+Customer’s Data Center. 
+ 
+NOW THEREFORE, in consideration of the mutual promises contained herein and 
+intending to be legally bound hereby, the Parties covenant and agree to the following terms and 
+conditions of service: 
+ 
+1. Price.  Aqua agrees to charge and Customer agrees to pay monthly for all applicable 
+Customer Charges under Rate Zone 1 as set forth in Aqua’s Tariff (“Customer Charge”) and all 
+water supplied or contracted for under this Agreement at Aqua’s Rate Zone 1 Industrial Rate as 
+set forth in Aqua’s Tariff (“Volumetric Rate”).  The Parties agree that such Customer Charge and 
+Volumetric Rate shall be amended from time-to-time which amendment shall be subject to 
+approval by the PUC. 
+ 
+2. Project; Design; Contractor(s). 
+ 
+2.1. Project.  Aqua has adequate supply to service Customers Data Center as 
+required by the Customer and East Whiteland Township (the “Township”).  To bring that supply 
+to Customers Data Center, Aqua will, pursuant to the terms of this Agreement, increase the 
+transmission capacity including, but not limited to, upsizing water mains and installing a pump 
+station (the “Project”).  Aqua shall design and construct the Project as outlined in this Section 2, 
+subject to the Customer paying the Actual Project Costs (as defined in Section 3.1) pursuant to the 
+terms of Section 3.  Aqua has engaged a design engineer (“Design Engineer”) to complete the 
+design engineering, estimating, scheduling, and related pre-construction services which proposal 
+was provided to Customer. 
+2.2. Design and Pre-Construction Services.  Aqua shall cause the Design 
+Engineer to prepare drawings and specifications for the permitting and construction of the Project, 
+
+2 
+ 
+ 
+and perform its professional services, in accordance with all applicable laws, including (without 
+limitation) any PUC regulatory requirements, Aqua’s Tarriff, state and local building codes, and 
+orders of governmental authorities with jurisdiction over the Project (“Design Standards”), and the 
+Design Engineer shall also prepare a Project schedule including milestones for design completion, 
+permit submissions, permit receipt, procurement, and construction of the Project (the “Project 
+Schedule” and collectively with the Design Standards, the “Construction Documents”).  After 
+preparation by the Design Engineer of the Construction Documents, Aqua will deliver copies of 
+the Construction Documents to Customer for Customer’s comment and review.   
+2.3. Project Bid; Engagement of Contractor(s).  Aqua shall release a request 
+for proposals (“RFP”) for a construction manager at risk (“CMAR”) structure with one or more 
+maximum guaranteed prices to construct the Project to a group of qualified general contractors.  
+The qualified general contractors shall prepare their proposals based on the conceptual design and 
+Aqua’s requirements as stated in the RFP.  Aqua in its sole discretion, subject to Customer’s review 
+and comment (though Aqua is under no obligation to implement any of Customer’s comments), 
+shall select the qualified contractor(s) to construct the Project based on the evaluation criteria stated 
+in the RFP (“Contractor(s)”) and notify Customer of such selection.  Upon the first Release of 
+Work (defined below), Customer shall become liable for all Actual Project Costs required to finish 
+the design, permitting and construction of the Project and shall provide a letter of credit described 
+in Section 3.3, except as expressly limited by Customer's termination right under Section 12.  
+Following the selection the Contractor(s), Aqua shall provide the rates and costs for the 
+Contractor(s)’s scope of services to the Customer at each release of work to which Customer must 
+reasonably approve before Aqua issues a release of work (a “Release of Work”).  Each Release of 
+Work shall be provided upon the execution of each contract associated with a guaranteed 
+maximum price for such work.  Each Release of Work will be accompanied by a guaranteed 
+maximum price generated on an open-book basis. The guaranteed maximum prices will be locked 
+in as lump sum contracts, and may be subject to change based on modifications or shifts in strategy 
+of the Project as requested by Aqua and reasonably approved by Customer.  Aqua shall enter into 
+written contracts with the Contractor(s) selected to construct the Project, using Aqua’s own form 
+of contract (collectively, the “Construction Contracts”).  Aqua retains the discretion (and 
+responsibility) to determine all terms and conditions that the Construction Contracts will include, 
+subject to Customer’s review and comment (though Aqua is under no obligation to implement any 
+of Customer’s comments). The Construction Documents shall provide that the timing of the 
+Project completion shall coincide with Customer’s projected occupancy of the served buildings 
+within Customer’s Data Center. 
+2.4. Construction Contracts.  The Contractor(s) shall prepare and submit for 
+Aqua’s and Customer’s reasonable approval, a construction schedule in industry-standard, critical 
+path format (Primavera, Microsoft Project, or equivalent) showing the time requirements for the 
+work required to construct the Project, which, once approved, shall be made a Contract Document, 
+which Aqua shall provide to the Customer.  Aqua shall require Contractor(s) under the 
+Construction Contracts to notify Aqua in writing of any delay to the Project caused by any 
+circumstance, whether within or outside of the Contractor(s)’ reasonable control, which notice 
+shall be delivered within ten (10) days after the delay-causing circumstance begins, and Aqua shall 
+provide such information to the Customer within a reasonable period of time.  To the extent that 
+
+3 
+ 
+ 
+Contractor(s) default under the Construction Contracts, Aqua shall pursue all legal and equitable 
+remedies to enforce its rights under such contracts. 
+ 
+3. Payment of Project Costs.  The Customer agrees to pay the Actual Project Costs, 
+as provided in this Section 3. 
+3.1. Actual Project Costs.  As used in this Agreement, “Actual Project Costs” 
+means all costs actually and necessarily incurred by Aqua in designing, permitting and 
+constructing the Project, including, in addition to the costs incurred by the Contractor(s), Aqua’s 
+administrative and overhead costs (not to exceed 15% of the total Actual Project Costs other than 
+such administrative and overhead costs).  To the extent that Actual Project Costs exceed any 
+Project cost estimates, Customer shall pay Aqua for the difference.  To the extent that the Actual 
+Project Costs are less than the Project cost estimates, Customer shall only be responsible for the 
+Actual Project Costs. Project cost estimates are not an implied cap, and Customer remains 
+responsible for all Actual Project Costs regardless of whether such costs exceed the Project cost 
+estimates. 
+ 
+3.2. Design Cost Payment.  Within thirty (30) days of the Effective Date, 
+Customer shall pay to Aqua One Million Five Hundred Thousand U.S. Dollars and Zero Cents 
+($1,500,000.00) for the Design Engineer’s work.  This payment will be credited against the Actual 
+Project Costs.  
+ 
+3.3. Letter of Credit.  Prior to the first Release of Work, Customer shall provide 
+an irrevocable standby letter of credit in the amount of Twenty-Five Million and 00/100 Dollars 
+($25,000,000.00), issued by a nationally recognized and creditworthy financial institution 
+reasonably acceptable to Aqua. Aqua may draw upon the letter of credit (i) for amounts due and 
+owing under this Agreement that remain unpaid for more than thirty (30) days after written notice 
+to Customer, or (ii) in an amount required to finish the Project, determined in Aqua’s reasonable 
+discretion, upon Customer’s material default authorizing Aqua to terminate this Agreement and 
+Customer’s failure to cure such default within thirty (30) days after receipt of written notice from 
+Aqua, whether or not Aqua also elects to terminate this Agreement. In addition, if at any time the 
+financial institution issuing the letter of credit ceases to be a creditworthy financial institution, in 
+Aqua’s reasonable discretion, or such financial institution notifies Aqua pursuant to the terms of 
+the letter of credit that such financial institution has decided not to extend the letter of credit beyond 
+the then current expiration date (to the extent such expiration date occurs prior to payment in full 
+of all Actual Project Costs) and Customer has not, at least thirty (30) days before the then current 
+expiration date, delivered to Aqua a replacement letter of credit substantially identical to the letter 
+of credit previously provided from another nationally recognized and creditworthy financial 
+institution reasonably acceptable to Aqua, Aqua shall have the right to draw or collect against the 
+letter of credit for all remaining funds and hold them as security in lieu of the letter of credit until 
+Customer replaces the letter of credit with an equivalent instrument issued by a nationally 
+recognized and creditworthy financial institution reasonably acceptable to Aqua. Upon 
+confirmation of the total Actual Project Costs, amount of the letter of credit shall be adjusted to be 
+the total Actual Project Costs less the amounts funded under Section 3.4.  On a quarterly basis, 
+Aqua shall grant partial reductions in the letter of credit in the amounts equal to the amounts funded 
+under Section 3.4 during such quarter.  Upon such partial reduction, Aqua shall deliver a written 
+
+4 
+ 
+ 
+notice to the financial institution that issued the letter of credit advising it of such partial release.  
+Upon completion of the Project and payment in full of all Actual Project Costs, Aqua shall 
+promptly deliver written authorization permitting termination and release of the letter of credit.  
+3.4. Cash Pool Process.  Within thirty (30) days of the Effective date of this 
+Agreement, Customer shall provide initial cash pool payment of Five Million U.S. Dollars and 
+Zero Cents ($5,000,000.00) to Aqua.  Actual Project Costs will be funded through a cash pool of 
+Five Million U.S. Dollars and Zero Cents ($5,000,000.00) which Aqua shall draw upon for the 
+Actual Project Costs incurred.  The Customer shall replenish the cash pool as within fifteen (15) 
+days following receipt of supporting invoices, whenever the balance falls below Two Million U.S. 
+Dollars and Zero Cents ($2,000,000.00).  Customer and its representatives may, upon reasonable 
+notice to be provided in no less than five (5) business days prior to such requested inspection, 
+inspect and audit during business hours at Aqua’s offices, Aqua’s books, contracts, invoices, and 
+other records directly relating to Actual Project Costs charged to Customer during the Project and 
+for two (2) years after completion of the Project, subject to Aqua’s right to redact any commercially 
+sensitive or confidential information not required to ascertain the accurateness and validity of 
+Actual Project Costs charged to Customer. Aqua will maintain a reconciliation to show deposits, 
+withdrawals, and remaining balances of the cash pool. Aqua will provide a report of the 
+reconciliation to the Customer upon request, but in no case more frequently than on a quarterly 
+basis.  Within ninety (90) days following the completion of the Project, Aqua shall provide a final 
+accounting of Actual Project Costs. Any amount owed by Customer shall be paid within thirty (30) 
+days after receipt of the final accounting. Any excess funds remaining in the cash pool shall be 
+returned to Customer within thirty (30) days after completion of the final reconciliation. 
+4. Maximum Purchases.  The Customer agrees to purchase from Aqua its full 
+requirement for water supply during the term of this Agreement.  Aqua shall provide an initial 
+flow rate of 500 gallons per minute (“gpm”) to the Customer until the Project is completed (“Initial 
+Flow Rate”).  Following the completion of the Project, Aqua will supply the Customer up to 
+2,800,000 gallons per day (“gpd”), and Aqua shall not require Customer to pay any additional 
+capital contribution (outside of what is recovered in Aqua’s Tariff rates) to provide service to the 
+Customer’s Data Center beyond the amounts paid under this Agreement for the amount of flow 
+contemplated in this Section; any service above the Maximum Flow Rate (as defined below) may 
+be conditioned on additional capital contributions or charges as permitted under Aqua's Tariff and 
+applicable law.  Customer shall take the water at a flow rate not to exceed 1,950 gpm (“Maximum 
+Flow Rate”).  Customer shall pay for water actually supplied by Aqua at the Volumetric Rate set 
+forth in Section 1 (as determined by the meter to be installed pursuant to Section 8) in accordance 
+with this Agreement.  Any increase from the Maximum Flow Rate on a gpm basis shall be subject 
+to preapproval by Aqua, which shall not be unreasonably withheld, conditioned, or delayed.  If 
+Customer exceeds the Maximum Flow Rate, Aqua reserves the right to install flow restriction 
+devices to ensure compliance with this Agreement.  
+ 
+5. Anticipated Water Usage.  Customer shall provide Aqua, no later than October 1 
+of each year, the anticipated amount of water it expects to take in the following calendar year. 
+Aqua will use Customer’s anticipated demand of water use provided pursuant to this Section 5 for 
+reporting and planning purposes. 
+ 
+
+5 
+ 
+ 
+6. Billing and Payment.  Aqua shall bill for such water in arrears on a monthly basis 
+at the rates described in Section 1.  Aqua shall furnish to the Customer a monthly statement in 
+Aqua’s standard form billing showing the total quantity of water delivered and metered to the 
+Customer during the preceding billing period.  Time for payment, any late charges, penalties, 
+and/or interest shall be governed by Aqua’s Tariff. 
+ 
+7. Water Quality.  Aqua shall supply the Customer with water that is within the 
+quality standards established by the Pennsylvania Department of Environmental Protection 
+(“DEP”).  If the water supplied by Aqua at the metering point does not meet the aforesaid standard, 
+then it shall be the responsibility of Aqua to take such steps, as may be necessary, to bring the 
+water supplied into compliance with said standards within a reasonable period of time. 
+ 
+8. Metering.  Aqua shall install appropriate meter(s) to measure the Customer’s 
+consumption and for fire flow service.  Aqua shall also install meter pits/vaults that will be 
+dedicated to the Customer after installation, and the Customer shall own, maintain, and repair the 
+meter pit/vault after dedication.  Aqua shall test the meters in compliance with the PUC’s 
+regulations or upon request, which request shall occur no more than once per calendar year.  Aqua 
+shall maintain the meters in accordance with good practice and PUC regulations.  Aqua shall not 
+be responsible for any lost water supplied after it passes through Aqua’s meter at the point(s) of 
+connection to the Customer’s property. 
+ 
+9. Aqua’s System.  Aqua shall maintain its system in good condition with prudent 
+water utility practice.  Aqua shall use all reasonable efforts to supply the Customer with water at 
+such flow and in such quantities subject to such interruptions and fluctuations in service as may 
+arise from time to time as a result of, or arising out of, the operation and maintenance of Aqua’s 
+water supply and/or distribution system.  Aqua shall use reasonable care and diligence to avoid 
+interruptions and fluctuations in its service to the Customer.  Aqua will use commercially 
+reasonable efforts to restore service during any period of interruption of service through Aqua’s 
+normal practice. 
+ 
+10. Customer’s System.  The Customer shall maintain all its distribution related 
+equipment including pipes throughout its property in good condition, including finding and 
+repairing leaking service lines.  The Customer shall maintain backflow prevention equipment in 
+accordance with Aqua’s Tariff at each connection point with Aqua’s system.  The Customer shall 
+test the backflow prevention equipment in accordance with Aqua’s Tariff at the Customer’s cost. 
+ 
+11. Term.  The initial term of this Agreement shall be twenty (20) years from the 
+Effective Date.  This Agreement shall automatically renew year to year, unless otherwise 
+terminated in accordance with Section 12.  
+ 
+12. Termination.  Customer may terminate this Agreement (a) no later than the second 
+Release of Work, by delivering to Aqua written notice, which notice shall be provided in 
+accordance with Section 16 of this Agreement, and Customer shall pay to or reimburse to Aqua 
+any and all Actual Project Costs incurred to date, including a payment equal to the costs related to 
+demobilizing; upon receipt of such payment, Aqua shall release to Customer the letter of credit 
+and (b) if after the completion of the Project by giving two (2) years prior written notice to the 
+
+6 
+ 
+ 
+expiration of the initial term of this Agreement, and six (6) months prior written notice to the 
+expiration of any subsequent term of this Agreement, which notice shall be provided in accordance 
+with Section 16 of this Agreement.  Aqua may terminate this Agreement upon ninety (90) days 
+written notice if the Customer fails to comply with material provision of this Agreement provisions 
+of this Agreement, and Customer does not cure such failure within such ninety (90) day period. 
+ 
+13. Service Area.  Aqua shall be the exclusive provider of water to the Customer for 
+the term of this Agreement and any extensions of the initial term. 
+ 
+14. Aqua’s Tariff.  The terms and conditions for service to Customer shall be in 
+accordance with Aqua’s Tariff, on file with the PUC and as amended from time to time, except as 
+specifically modified by this Agreement. 
+ 
+15. Force Majeure. 
+ 
+15.1. Definition.  The term “Force Majeure”, as employed herein, shall mean all 
+events not within the reasonable control of the Party claiming Force Majeure, including, but not 
+limited to:  (i) physical events such as acts of God, landslides, lightning, earthquakes, fires, storms, 
+or storm warnings which result in the evacuation of the affected area, floods, washouts, explosions, 
+breakage or accident or necessity of repairs to lines of pipe, or weather-related events such as 
+hurricanes or freezing of lines of pipe in the region; (ii) acts of others such as strikes, lockouts, or 
+other industrial disturbances, riots, terrorism, accident, sabotage, insurrections or wars; (iii) 
+governmental actions such as necessity for compliance with any court order, law, statute, ordinance, 
+or regulation promulgated by governmental authority having jurisdiction, provided that such 
+governmental action was not requested or applied for by the Party claiming the benefit of Force 
+Majeure.  Neither the Customer nor Aqua shall be entitled to the benefit of the provisions of Force 
+Majeure to the extent performance is affected from any or all of the following circumstances:  (a) 
+the sole causal negligence of the Party claiming the benefit of the Force Majeure; (b) the Party 
+claiming the benefit of the Force Majeure fails to use reasonable efforts to remedy the condition 
+and to resume performance of such covenants or obligations with reasonable dispatch; or (c) 
+economic hardship, including the non-availability or lack of funds or failure to pay money when 
+due. 
+ 
+15.2. Invocation.  If either Party is rendered unable, wholly or in part, by Force 
+Majeure to carry out its obligations under this Agreement, then on such Party giving notice and 
+reasonably full particulars of such Force Majeure in writing to the other Party within a reasonable 
+time period after the Force Majeure event, the obligations of the Party giving such notice, so far 
+as they are affected by Force Majeure shall be suspended during the continuance of any inability 
+so caused, but for no longer a period, and such cause shall be remedied by such Party with all 
+reasonable dispatch. 
+ 
+16. Addresses.  All notices or other communications required or permitted to be given 
+hereunder shall be in writing and shall be sent by overnight courier (i.e., Fed Ex, UPS) or certified 
+United States mail, with a copy by electronic transmission, or its equivalent, addressed directly to 
+the other Party at the addresses stated below or to such other addresses as they respectively may 
+designate subsequently in writing. 
+
+7 
+ 
+ 
+ 
+To Aqua: 
+ 
+Aqua Pennsylvania, Inc. 
+762 W. Lancaster Avenue 
+Bryn Mawr, PA 19010 
+Attention:  President 
+E-Mail: malucca@aquaamerica.com 
+ 
+With Required Copy to: 
+ 
+Aqua Pennsylvania, Inc. 
+762 W. Lancaster Avenue 
+Bryn Mawr, PA 19010 
+Attention:  General Counsel 
+E-Mail: fporth@essential.co 
+ 
+To Customer: 
+ 
+Sentinel Green Fig, LLC 
+505 Fifth Ave, NY, NY 10017 
+Attention:  Joshua B. Rabina 
+E-Mail: josh@rabina.com 
+ 
+With Required Copy to: 
+ 
+Troutman, Pepper Locke 
+3000 Two Logan Square, Eighteenth and Arch Streets, Philadelphia, PA 19103 
+Attention: David Tshudy 
+Email: David.tshudy@troutman.com 
+ 
+With Required Copy to: 
+ 
+Riley, Riper, Hollin & Collagreco 
+717 Constitution Drive, Suite 201, Exton, PA 19341 
+Attention: Lou Colagreco 
+Email: lou@rrhc.com 
+ 
+ 
+17. Representations.  Each Party represents and warrants to the other that it is fully 
+authorized to enter into this Agreement and perform pursuant to the terms hereunder, and that to 
+the best of its knowledge and belief, each and every provision of this Agreement shall be valid and 
+enforceable upon agreement, execution and thereafter for the term of the Agreement. 
+ 
+ 
+ 
+
+8 
+ 
+ 
+18. Indemnification. 
+ 
+18.1. To the extent allowed by law, Aqua shall defend, indemnify and hold 
+harmless the Customer, its officers, directors, employees and agents from and against any and all 
+liability, including liability to third parties, for personal injury, including death, property damage, 
+or other injury, actions, damages, fines, penalties, claims, demands, judgments, losses, costs, 
+expenses, suit and actions (including reasonable attorney’s fees), to the extent caused by or arising 
+out of gross negligence or willful misconduct on the part of Aqua or its officers, employees, agents, 
+contractors and subcontractors in connection with the provision of water service provided up to 
+the point of the meter pursuant to the terms of this Agreement. 
+ 
+18.2. To the extent allowed by law, the Customer shall defend, indemnify and 
+hold harmless Aqua, its officers, directors, employees and agents from and against any and all 
+liability, including liability to third parties, for personal injury, including death, property damage, 
+or other injury, actions, damages, fines, penalties, claims, demands, judgments, losses, costs, 
+expenses, suit and actions (including reasonable attorney’s fees) to the extent caused by or arising 
+out of gross negligence or willful misconduct on the part of the Customer or its officers, employees, 
+agents, contractors and subcontractors in connection with receiving water service provided from 
+the point of the meter onward pursuant to the terms of this Agreement. 
+ 
+19. Limitation of Liability.  Except for losses attributable to the gross negligence or 
+willful misconduct of Aqua, Aqua shall not be liable to Customer for any damages, claims, 
+demands, suits, causes of action, losses, costs expenses and/or liabilities caused by service 
+interruptions in accordance with Aqua’s Tariff, including damages caused by interruptions, 
+fluctuations, or curtailments of water service. 
+ 
+20. Limitation on Consequential, Punitive, Etc. Damages.  Neither Party (or any of 
+its agents, affiliates, contractors, subcontractors or vendors) shall not be liable to the other Party 
+(or any person claiming through such other Party or under this Agreement) for any loss, damage 
+or other liability otherwise equivalent to or in the nature of indirect, consequential, exemplary, 
+punitive or special damages arising from performing or a failure to perform any obligation under 
+this Agreement, whether such liability arises in contract (including breach, indemnity or warranty), 
+tort (including fault, negligence or strict liability), or otherwise; provided that, notwithstanding the 
+foregoing, the limitation of liability set forth in this Section 20 shall not apply to: (i) damages 
+claimed by third parties for which a Party has a duty to indemnify under Section 18.1 and are 
+consequential in nature; and (ii) losses attributable to the gross negligence or willful misconduct 
+of the non-claiming Party. 
+ 
+21. Assignment.  Aqua may assign this Agreement to an affiliated company upon prior 
+written notice to Customer and without Customer’s consent.  Except as provided in the preceding 
+sentence, neither Party may assign this Agreement without the prior written consent of the other 
+Party.  After completion of the Project, Customer may assign its rights and obligations under this 
+Agreement to one or more successors in interest to the property upon which the Customer’s Data 
+Center is developed. 
+ 
+
+9 
+ 
+ 
+22. Confidentiality.  Neither Party (the “Receiving Party”) shall use for any purpose 
+other than performing its obligations under this Agreement or owning and operating the Project, 
+as applicable, divulge, disclose, produce, publish, or permit access to, without the prior written 
+consent of the other Party (the “Disclosing Party”), any confidential information of the Disclosing 
+Party.  Confidential information includes, without limitation, this Agreement and exhibits hereto, 
+all information or materials prepared in connection with the services performed under this 
+Agreement or any related subsequent agreement, designs, drawings, specifications, techniques, 
+models, data, documentation, source code, object code, diagrams, flow charts, research, 
+development, processes, procedures, know-how, manufacturing, development or marketing 
+techniques and materials, development or marketing timetables, strategies and development plans, 
+customer or supplier or personnel names and other information related to customers or suppliers 
+or personnel, pricing policies and financial information, and other information of a similar nature, 
+whether or not reduced to writing or other tangible form, and any other trade secrets, in each case 
+where such information or material is clearly marked as confidential or where the Receiving Party 
+reasonably assumes under the circumstances that such information or material is considered 
+confidential information of the Disclosing Party.  The Receiving Party may grant access to such 
+documentation and information to its respective employees and authorized contractors, 
+subcontractors and agents whose access is necessary to fulfill the terms of this Agreement.  
+Confidential information does not include (i) information known to the Receiving Party prior to 
+obtaining the same from the Disclosing Party; (ii) information in the public domain at the time of 
+disclosure by the Receiving Party; or (iii) information obtained by the Receiving Party from a third 
+party who did not receive same, directly or indirectly, from the Disclosing Party or otherwise had 
+an unrestricted right to disclose such information.  The Receiving Party shall use the higher of the 
+standard of care that the Receiving Party uses to preserve its own confidential information and a 
+reasonable standard of care to prevent unauthorized use or disclosure of such confidential 
+information.  Notwithstanding anything herein to the contrary, the Receiving Party has the right to 
+disclose confidential information without the prior written consent of the Disclosing Party:  (a) as 
+required by any court or other governmental authority, or by any stock exchange the shares of any 
+Party are listed on, (b) as otherwise required by law, (c) as advisable or required in connection 
+with any government or regulatory filings, including without limitation filings with any regulating 
+authorities covering the relevant financial markets, (d) to its attorneys, accountants, financial 
+advisors, subcontractors, vendors or other agents, in each case bound by confidentiality 
+obligations, (e) to banks, investors and other financing sources and their advisors, in each case if 
+the party receiving the confidential information is bound by the same or similar confidentiality 
+obligations, or (f) in connection with an actual or prospective merger or acquisition or similar 
+transaction where the party receiving the confidential information is bound by the same or similar 
+confidentiality obligations.  If a Receiving Party believes that it will be compelled by a court or 
+other governmental authority to disclose confidential information of the Disclosing Party, it shall 
+give the Disclosing Party prompt written notice so that the Disclosing Party may determine 
+whether to take steps to oppose such disclosure. Notwithstanding the above, Customer is 
+authorized to provide a copy of this Agreement and documents related thereto to the Township to 
+evidence compliance with its land use approvals and agreements regarding the same. 
+ 
+23. Waiver.  No waiver by the Customer or Aqua of any default of the other Party 
+under this Agreement shall operate as a waiver of any subsequent default, whether of a like or a 
+
+10 
+ 
+ 
+different character.  No delay in asserting or enforcing any right hereunder shall be deemed a 
+waiver of or limitation on such right. 
+ 
+24. Specific Performance.  The Parties agree that irreparable damage would occur if 
+any provision of this Agreement were not performed in accordance with the terms hereof and that 
+the Parties are entitled to specific performance of the terms hereof, in addition to any other remedy 
+to which they are entitled at law or in equity. 
+ 
+25. Severability.  If any provision of this Agreement or its application is found to be 
+invalid, void, or unenforceable, the remainder of the provisions contained in this Agreement shall 
+remain in full force and effect and shall in no way be affected, impaired or invalidated. 
+ 
+26. Entire Agreement.  This Agreement supersedes all prior oral or written 
+agreements between the Parties concerning the subject matter thereof.  This Agreement may not 
+be modified or amended in whole or in part except by a writing executed by both Parties. 
+ 
+27. Governing Law and Jurisdiction.  This Agreement shall be governed and 
+construed in accordance with the laws of the Commonwealth of Pennsylvania.  Except for 
+regulatory matters which are subject to the jurisdiction of the PUC, either the Chester County Court 
+of Common Pleas, Chester County, Pennsylvania, or the United States District Court for the 
+Eastern District of Pennsylvania, shall have exclusive jurisdiction to decide any litigation arising 
+as a consequence of this Agreement and any suit filed by either Party shall be filed only in either 
+such court. 
+ 
+28. Titles and Headings.  Titles and headings to sections or paragraphs herein are 
+inserted merely for convenience of reference and are not intended to be part of or to affect the 
+meaning or interpretation of this Agreement. 
+ 
+29. Counterparts.  This Agreement may be executed by facsimile, electronically or by 
+exchange of documents in PDF format, and in any number of counterparts, each of which shall be 
+properly executed by Aqua and the Customer, and all of which together shall be regarded for all 
+purposes as a single original agreement. 
+ 
+[The remainder of this page was intentionally left blank.  Signatures on next page]
+ 
+ 
+
+
+
+ 
+ 
+IN WITNESS WHEREOF, the Parties hereto have duly executed this Agreement on the 
+date first written above. 
+ 
+ 
+Attest: 
+ 
+ 
+________________________________ 
+ AQUA PENNSYLVANIA, INC. 
+ 
+ 
+By: ______________________________ 
+ 
+ 
+Printed: Marc A. Lucca 
+ 
+ 
+Title: President 
+ 
+ 
+Date:  
+   
+ 
+Attest: 
+ 
+ 
+Jaclyn Fritzky 
+ SENTINEL GREEN FIG, LLC 
+ 
+ 
+By: ______________________________ 
+ 
+ 
+Printed: Joshua Rabina 
+ 
+ 
+Title: Authorized Signatory 
+ 
+ 
+Date: 10/02/2026 
+   
+ 

@@ -1,0 +1,338 @@
+[
+{
+"run_at": "2026-12-04T04:59:09+00:00",
+"status": "ok",
+"found": 143,
+"new": 72,
+"error": null
+},
+{
+"run_at": "2026-12-04T06:00:56+00:00",
+"status": "ok",
+"found": 143,
+"new": 79,
+"error": null
+},
+{
+"run_at": "2026-12-05T00:28:03+00:00",
+"status": "ok",
+"found": 146,
+"new": 15,
+"error": null
+},
+{
+"run_at": "2026-12-05T18:57:40+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.westwhiteland.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westwhiteland.org', port=443) at 0x7bd232d61dc0>, 'Connection to www.westwhiteland.org timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-06T18:54:10+00:00",
+"status": "ok",
+"found": 146,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-08T00:00:34+00:00",
+"status": "ok",
+"found": 146,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-08T22:07:56+00:00",
+"status": "ok",
+"found": 146,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-10T01:04:39+00:00",
+"status": "ok",
+"found": 146,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-11T03:43:23+00:00",
+"status": "ok",
+"found": 147,
+"new": 14,
+"error": null
+},
+{
+"run_at": "2026-12-11T05:42:55+00:00",
+"status": "ok",
+"found": 147,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-11T12:57:34+00:00",
+"status": "ok",
+"found": 147,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-11T13:38:09+00:00",
+"status": "ok",
+"found": 147,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-12T00:41:19+00:00",
+"status": "ok",
+"found": 149,
+"new": 15,
+"error": null
+},
+{
+"run_at": "2026-12-12T01:11:23+00:00",
+"status": "ok",
+"found": 149,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-12T03:34:02+00:00",
+"status": "ok",
+"found": 149,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-12T13:32:10+00:00",
+"status": "ok",
+"found": 149,
+"new": 13,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:04:57+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T02:33:59+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-13T12:59:32+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T02:00:21+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T12:48:51+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-14T13:11:25+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:08:49+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T02:30:23+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T07:45:20+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-15T12:44:16+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T04:47:00+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T12:44:14+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T13:16:17+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-16T19:57:16+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T13:11:35+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-17T16:40:51+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T12:52:46+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T13:30:44+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T16:21:49+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-18T23:52:13+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T12:51:21+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T13:12:13+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T15:29:56+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-19T21:17:33+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T12:48:53+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-20T15:43:09+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-21T19:51:27+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T14:45:52+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-22T17:36:20+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T12:51:13+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T13:38:36+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-23T17:25:57+00:00",
+"status": "ok",
+"found": 149,
+"new": 0,
+"error": null
+}
+]
