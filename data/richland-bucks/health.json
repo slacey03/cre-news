@@ -348,5 +348,12 @@
 "found": null,
 "new": null,
 "error": "https://www.richlandtownship.org/bos-minutes.html: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-24T13:21:58+00:00",
+"status": "ok",
+"found": 10,
+"new": 0,
+"error": null
 }
 ]

@@ -348,5 +348,12 @@
 "found": null,
 "new": null,
 "error": "https://harrisontwp.com/planning-commission-meeting-documents/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-24T13:18:55+00:00",
+"status": "ok",
+"found": 63,
+"new": 0,
+"error": null
 }
 ]

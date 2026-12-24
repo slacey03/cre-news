@@ -824,6 +824,21 @@
   "title": "View Minutes",
   "url": "https://scott-twp.com/wp-content/uploads/2026/09/4-28-26-Minutes-Stamped.pdf"
  },
+ "minutes087f25767bf6": {
+  "board": "Township Meetings",
+  "chars": 16962,
+  "collected_at": "2026-12-24T13:26:05+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Scott Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://scott-twp.com/government/agendas-and-minutes/",
+  "title": "View Minutes",
+  "url": "https://scott-twp.com/wp-content/uploads/2026/11/Signed-11-24-26-Minutes.pdf"
+ },
  "minutes089448a47574": {
   "board": "Township Meetings",
   "chars": 46551,
@@ -958,6 +973,21 @@
   "source_page": "https://scott-twp.com/government/agendas-and-minutes/",
   "title": "View Minutes",
   "url": "https://scott-twp.com/wp-content/uploads/2026/09/8-25-26-minutes-stamped.pdf"
+ },
+ "minutes39735a89f626": {
+  "board": "Township Meetings",
+  "chars": 9541,
+  "collected_at": "2026-12-24T13:27:21+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-12-08",
+  "municipality": "Scott Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://scott-twp.com/government/agendas-and-minutes/",
+  "title": "View Minutes",
+  "url": "https://scott-twp.com/wp-content/uploads/2026/12/Signed-12-8-26-Minutes.pdf"
  },
  "minutes3a882247ba46": {
   "board": "Township Meetings",

@@ -1,4 +1,19 @@
 {
+ "minutes07473ca61f9d": {
+  "board": "Borough Council",
+  "chars": 6621,
+  "collected_at": "2026-12-24T13:19:33+00:00",
+  "county": "Mifflin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "Lewistown Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://lewistownborough.com/meeting-minutes/",
+  "title": "11.23.2026",
+  "url": "https://lewistownborough.com/wp-content/uploads/2026/12/11.23.2026.pdf"
+ },
  "minutes0a51e2371f5f": {
   "board": "Borough Council",
   "chars": 11634,
@@ -163,6 +178,21 @@
   "source_page": "https://lewistownborough.com/meeting-minutes/",
   "title": "4-7-2025",
   "url": "https://lewistownborough.com/wp-content/uploads/2025/05/Borough-Council-Meeting-Minutes-4.7.25.pdf"
+ },
+ "minutes60ee14cfcb9a": {
+  "board": "Borough Council",
+  "chars": 6734,
+  "collected_at": "2026-12-24T13:19:08+00:00",
+  "county": "Mifflin",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Lewistown Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://lewistownborough.com/meeting-minutes/",
+  "title": "10.13.2026",
+  "url": "https://lewistownborough.com/wp-content/uploads/2026/12/10.13.2026-meeting-minutes.pdf"
  },
  "minutes66e427b953ef": {
   "board": "Borough Council",
@@ -508,5 +538,20 @@
   "source_page": "https://lewistownborough.com/meeting-minutes/",
   "title": "9.28.2026",
   "url": "https://lewistownborough.com/wp-content/uploads/2026/10/9.28.2026.pdf"
+ },
+ "minutesf66fd10e0727": {
+  "board": "Borough Council",
+  "chars": 11699,
+  "collected_at": "2026-12-24T13:19:21+00:00",
+  "county": "Mifflin",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Lewistown Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://lewistownborough.com/meeting-minutes/",
+  "title": "11.9.2026",
+  "url": "https://lewistownborough.com/wp-content/uploads/2026/12/11.9.2026.pdf"
  }
 }

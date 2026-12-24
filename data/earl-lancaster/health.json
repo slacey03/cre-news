@@ -348,5 +348,12 @@
 "found": null,
 "new": null,
 "error": "https://earltownship.com/minutes/: the site answered with a bot check instead of the page; https://earltownship.com/earl-township-minutes/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-24T13:18:41+00:00",
+"status": "ok",
+"found": 115,
+"new": 0,
+"error": null
 }
 ]
