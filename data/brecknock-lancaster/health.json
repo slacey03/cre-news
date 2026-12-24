@@ -362,5 +362,12 @@
 "found": null,
 "new": null,
 "error": "https://www.brecknocktownship.us/boards-and-commissions/board-of-supervisors/: the site answered with a bot check instead of the page; https://www.brecknocktownship.us/boards-and-commissions/planning-commission/: the site answered with a bot check instead of the page; https://www.brecknocktownship.u"
+},
+{
+"run_at": "2026-12-24T13:19:25+00:00",
+"status": "ok",
+"found": 109,
+"new": 0,
+"error": null
 }
 ]

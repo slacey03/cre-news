@@ -314,6 +314,21 @@
   "title": "Meeting Packet",
   "url": "https://www.plymouthtownship.org/download/Plymouth%20Council/2026/business_meeting_agenda/2026_0511_Council_BusinessMeeting_Packet.pdf"
  },
+ "agendab98039380854": {
+  "board": "Zoning Hearing Board",
+  "chars": 3225,
+  "collected_at": "2026-12-24T13:19:04+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2026-12-21",
+  "municipality": "Plymouth Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.plymouthtownship.org/videos/2026-zoning-hearing-board-videos/",
+  "title": "Agenda",
+  "url": "https://www.plymouthtownship.org/download/Citizen%20Boards/zoning_hearing_board/2026/agendas/2026_1221_Zoning-Hearing-Board-Agenda.pdf"
+ },
  "agendac46e8e7d4a54": {
   "board": "Zoning Hearing Board",
   "chars": 9751,

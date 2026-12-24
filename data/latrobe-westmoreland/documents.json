@@ -1904,6 +1904,21 @@
   "title": "Regular Meeting 11.10.25",
   "url": "https://cityoflatrobe.com/November 10 Meeting Minutes.pdf?t=202512171438020"
  },
+ "minutesab29386c235f": {
+  "board": "Borough Council",
+  "chars": 1516,
+  "collected_at": "2026-12-24T13:20:19+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of Latrobe",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
+  "title": "December 28, 2026 Special Council Meeting",
+  "url": "https://cityoflatrobe.com/December 28, 2026 Special Council Meeting.pdf?t=202612231617220"
+ },
  "minutesad54433c67ec": {
   "board": "Borough Council",
   "chars": 1398,
@@ -2143,6 +2158,21 @@
   "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
   "title": "January 12, 2026 Council Meeting",
   "url": "https://cityoflatrobe.com/Jan 12 2026 Meeting.pdf?t=202602111416040"
+ },
+ "minutesdc742ac927ac": {
+  "board": "Borough Council",
+  "chars": 776,
+  "collected_at": "2026-12-24T13:20:14+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of Latrobe",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
+  "title": "December 28, 2026 Workshop Meeting",
+  "url": "https://cityoflatrobe.com/December 28, 2026 Workshop Meeting.pdf?t=202612231615230"
  },
  "minutesdce33e92fa35": {
   "board": "Borough Council",

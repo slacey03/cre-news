@@ -348,5 +348,12 @@
 "found": null,
 "new": null,
 "error": "https://www.carrolltownship.com/bos-agenda-2026/: the site answered with a bot check instead of the page; https://www.carrolltownship.com/bos-agendas-2/: the site answered with a bot check instead of the page; https://www.carrolltownship.com/bos-minutes/: the site answered with a bot check instead o"
+},
+{
+"run_at": "2026-12-24T13:19:45+00:00",
+"status": "ok",
+"found": 129,
+"new": 0,
+"error": null
 }
 ]
