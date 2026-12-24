@@ -1124,6 +1124,21 @@
   "title": "Regular Meeting 6-10-2026",
   "url": "https://tildentownship.com/wp-content/uploads/6-10-2026-BOS-Reg-Mtg-Min.pdf"
  },
+ "minutes4acb794955c3": {
+  "board": "Board of Supervisors",
+  "chars": 10389,
+  "collected_at": "2026-12-24T13:17:29+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-12",
+  "municipality": "Tilden Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://tildentownship.com/category/minutes/",
+  "title": "Regular Meeting 11-12-2026",
+  "url": "https://tildentownship.com/wp-content/uploads/11-12-2026-BOS-Reg-Mtg-Min.pdf"
+ },
  "minutes4bde0b0d54ef": {
   "board": "Planning Commission",
   "chars": 2698,
@@ -1738,6 +1753,21 @@
   "source_page": "https://tildentownship.com/category/planning-commission-minutes",
   "title": "PC MINUTES 10-20-2026",
   "url": "https://tildentownship.com/wp-content/uploads/PC-Minutes-10-20-2026.pdf"
+ },
+ "minutesecc210f12207": {
+  "board": "Planning Commission",
+  "chars": 7055,
+  "collected_at": "2026-12-24T13:17:43+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "Tilden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://tildentownship.com/category/planning-commission-minutes",
+  "title": "PC MINUTES 11-17-2026",
+  "url": "https://tildentownship.com/wp-content/uploads/PC-Minutes-11-17-2026.pdf"
  },
  "minutesefef88aaaf7e": {
   "board": "Board of Supervisors",
