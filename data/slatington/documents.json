@@ -673,5 +673,20 @@
   "pages": 7,
   "title": "Finance Planning/Zoning, Public Safety, and Human/Community Services Committee Minutes",
   "url": "https://www.slatington.org/AgendaCenter/ViewFile/Minutes/_10192026-220"
+ },
+ "minutes_11092026-222": {
+  "board": "Borough Council",
+  "chars": 31535,
+  "collected_at": "2026-12-24T17:20:21+00:00",
+  "county": "Lehigh",
+  "doc_id": "minutes_11092026-222",
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Slatington Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 11,
+  "title": "Borough Council Minutes",
+  "url": "https://www.slatington.org/AgendaCenter/ViewFile/Minutes/_11092026-222"
  }
 }

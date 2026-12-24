@@ -688,5 +688,50 @@
   "pages": 5,
   "title": "Board of Supervisors Minutes",
   "url": "https://westhanover.com/AgendaCenter/ViewFile/Minutes/_09172026-451"
+ },
+ "minutes_10152026-455": {
+  "board": "Board of Supervisors",
+  "chars": 9930,
+  "collected_at": "2026-12-24T17:20:56+00:00",
+  "county": "Dauphin",
+  "doc_id": "minutes_10152026-455",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "West Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://westhanover.com/AgendaCenter/ViewFile/Minutes/_10152026-455"
+ },
+ "minutes_11052026-459": {
+  "board": "Board of Supervisors",
+  "chars": 1869,
+  "collected_at": "2026-12-24T17:20:46+00:00",
+  "county": "Dauphin",
+  "doc_id": "minutes_11052026-459",
+  "kind": "minutes",
+  "meeting_date": "2026-11-05",
+  "municipality": "West Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://westhanover.com/AgendaCenter/ViewFile/Minutes/_11052026-459"
+ },
+ "minutes_11192026-461": {
+  "board": "Board of Supervisors",
+  "chars": 9846,
+  "collected_at": "2026-12-24T17:20:35+00:00",
+  "county": "Dauphin",
+  "doc_id": "minutes_11192026-461",
+  "kind": "minutes",
+  "meeting_date": "2026-11-19",
+  "municipality": "West Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors Minutes",
+  "url": "https://westhanover.com/AgendaCenter/ViewFile/Minutes/_11192026-461"
  }
 }
