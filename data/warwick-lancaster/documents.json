@@ -1123,5 +1123,20 @@
   "pages": 5,
   "title": "Board of Supervisors Minutes",
   "url": "https://www.warwicktownship.org/AgendaCenter/ViewFile/Minutes/_11182026-103"
+ },
+ "minutes_11242026-104": {
+  "board": "Planning",
+  "chars": 18384,
+  "collected_at": "2026-12-24T13:17:02+00:00",
+  "county": "Lancaster",
+  "doc_id": "minutes_11242026-104",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Warwick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 17,
+  "title": "Planning Minutes",
+  "url": "https://www.warwicktownship.org/AgendaCenter/ViewFile/Minutes/_11242026-104"
  }
 }
