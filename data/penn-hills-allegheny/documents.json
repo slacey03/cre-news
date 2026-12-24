@@ -238,5 +238,20 @@
   "source_page": "https://pennhillspa.gov/bulletin-board/",
   "title": "Agenda",
   "url": "https://pennhillspa.gov/wp-content/uploads/2026/10/ZHB-Agenda-November-18-2026.pdf"
+ },
+ "agendad813c77b0314": {
+  "board": "Planning Commission",
+  "chars": 35559,
+  "collected_at": "2026-12-24T17:25:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "Penn Hills Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 20,
+  "source_page": "https://pennhillspa.gov/bulletin-board/",
+  "title": "Agenda",
+  "url": "https://pennhillspa.gov/wp-content/uploads/2022/10/12-28-26-Council-Meeting-Agenda-Materials.pdf"
  }
 }

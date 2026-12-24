@@ -355,5 +355,12 @@
 "found": null,
 "new": null,
 "error": "https://pennhillspa.gov/agendas-minutes/: the site answered with a bot check instead of the page; https://pennhillspa.gov/bulletin-board/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-24T17:26:11+00:00",
+"status": "ok",
+"found": 43,
+"new": 1,
+"error": null
 }
 ]

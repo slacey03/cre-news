@@ -854,6 +854,21 @@
   "title": "Nom & Appts Committee 3/2/2026",
   "url": "https://www.readingpa.gov/images/council_noms_appts_summary/Nom__Appts_Report_03-02-26.pdf"
  },
+ "agenda2a09b34f2f57": {
+  "board": "City Council",
+  "chars": 742,
+  "collected_at": "2026-12-24T17:20:43+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Committee of the Whole Agenda 12/28/2026",
+  "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_12-28-26.pdf"
+ },
  "agenda2c068d5096ff": {
   "board": "City Council",
   "chars": 1121,
@@ -2803,6 +2818,21 @@
   "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
   "title": "Committee of the Whole Agenda 10/19/2026",
   "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_10-19-26.pdf"
+ },
+ "agendaa644a791c5a3": {
+  "board": "City Council",
+  "chars": 182680,
+  "collected_at": "2026-12-24T17:20:35+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 78,
+  "source_page": "https://www.readingpa.gov/council-meeting-minutes-and-agendas",
+  "title": "Regular Council Meeting Agenda 12/28/2026",
+  "url": "https://www.readingpa.gov/images/City_Council_regular_agenda/12-28-26.pdf"
  },
  "agendaa73dbba272fd": {
   "board": "City Council",
