@@ -1,4 +1,19 @@
 {
+ "agenda14a99f62d639": {
+  "board": "Borough Council",
+  "chars": 977,
+  "collected_at": "2026-12-24T13:17:20+00:00",
+  "county": "Clinton",
+  "kind": "agenda",
+  "meeting_date": "2026-12-23",
+  "municipality": "City of Lock Haven",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.lockhavenpa.gov/government/city-council/agenda-minutes",
+  "title": "Special meeting of Council Dec 23, 2026",
+  "url": "https://www.lockhavenpa.gov/public/download/files/370568"
+ },
  "agenda268115d77daa": {
   "board": "Borough Council",
   "chars": 852,
