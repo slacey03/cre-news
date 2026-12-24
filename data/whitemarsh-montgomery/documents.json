@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-1484": {
+  "board": "Board of Supervisors",
+  "chars": 951257,
+  "collected_at": "2026-12-24T13:17:11+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_01042027-1484",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Whitemarsh Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 649,
+  "title": "1/4/27 BOS Agendas and Supporting Documents",
+  "url": "https://www.whitemarshtwp.org/AgendaCenter/ViewFile/Agenda/_01042027-1484"
+ },
  "agenda_01052026-1369": {
   "board": "Board of Supervisors",
   "chars": 70655,
