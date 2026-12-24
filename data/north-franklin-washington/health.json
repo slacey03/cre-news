@@ -355,5 +355,12 @@
 "found": null,
 "new": null,
 "error": "https://northfranklin.org/2025-meeting-minutes/: 404 Client Error: Not Found for url: https://northfranklin.org/2025-meeting-minutes/; https://northfranklin.org/2026-meeting-minutes/: 404 Client Error: Not Found for url: https://northfranklin.org/2026-meeting-minutes/"
+},
+{
+"run_at": "2026-12-24T17:28:22+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://northfranklin.org/2025-meeting-minutes/: 404 Client Error: Not Found for url: https://northfranklin.org/2025-meeting-minutes/; https://northfranklin.org/2026-meeting-minutes/: 404 Client Error: Not Found for url: https://northfranklin.org/2026-meeting-minutes/"
 }
 ]
