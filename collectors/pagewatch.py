@@ -352,7 +352,7 @@ SITES += [
           "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar)\b)\S"})]),
     # Found Dec 23, 2026 by scanning CivicPlus site maps for current-project pages that post each project's plans
     ("whitpain-montgomery-plans", "Whitpain Township", "Montgomery", [
-        ("https://www.whitpaintownship.org/162/PendingActive-Subdivision-and-Land-Devel", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\b(LD|S)-\d+-\d\d"})]),
+        ("https://www.whitpaintownship.org/162/PendingActive-Subdivision-and-Land-Devel", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\b(LD|S)-\d+-(19|2\d)\b"})]),
     ("bristol-bucks-plans", "Bristol Township", "Bucks", [
         ("https://www.bristoltwppa.gov/420/Current-Land-Developments", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT})]),
     ("whitemarsh-montgomery-plans", "Whitemarsh Township", "Montgomery", [
