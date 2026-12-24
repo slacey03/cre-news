@@ -1664,6 +1664,21 @@
   "title": "Packet",
   "url": "https://harrisburgpa.gov/HPC Website Packet (04.01.2026).pdf?t=202603311626080"
  },
+ "agendaf400086e8681": {
+  "board": "Architectural Review Board",
+  "chars": 1186,
+  "collected_at": "2026-12-24T17:22:31+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "City of Harrisburg",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://harrisburgpa.gov/government/boards_commissions/architectural_review_board.php",
+  "title": "Agenda",
+  "url": "https://harrisburgpa.gov/HARB Agenda (01.04.2027).pdf?t=202612240920520"
+ },
  "agendaf42a62117e45": {
   "board": "Architectural Review Board",
   "chars": 961,
