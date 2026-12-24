@@ -59,6 +59,21 @@
   "title": "December 2, 2026",
   "url": "https://warwick-bucks.com/wp-content/uploads/2026/11/PC-Agenda-December-2-2026.pdf"
  },
+ "agenda0e8807074fc4": {
+  "board": "Planning Commission",
+  "chars": 1179,
+  "collected_at": "2026-12-24T13:20:29+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Warwick Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://warwick-bucks.com/agendas/",
+  "title": "January 4, 2027",
+  "url": "https://warwick-bucks.com/wp-content/uploads/2026/12/Agenda_Reorg-1.4.27.pdf"
+ },
  "agenda13ba332f4d14": {
   "board": "Planning Commission",
   "chars": 745,
@@ -1093,6 +1108,21 @@
   "source_page": "https://warwick-bucks.com/agendas/",
   "title": "June 3, 2026",
   "url": "https://warwick-bucks.com/wp-content/uploads/2026/07/PC-Minutes-6.3.26.pdf"
+ },
+ "minutesae472d35c464": {
+  "board": "Planning Commission",
+  "chars": 9218,
+  "collected_at": "2026-12-24T13:20:18+00:00",
+  "county": "Bucks",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Warwick Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://warwick-bucks.com/agendas/",
+  "title": "November 16, 2026",
+  "url": "https://warwick-bucks.com/wp-content/uploads/2026/12/Nov-16-2026.pdf"
  },
  "minutesb6d656896907": {
   "board": "Planning Commission",

@@ -194,6 +194,21 @@
   "title": "Council Meeting Agenda \u2013 October 5th, 2026",
   "url": "https://www.fountainhill.org/document/council-meeting-agenda-october-5th-2026/"
  },
+ "agendabfdd49824ced": {
+  "board": "Borough Council",
+  "chars": 72,
+  "collected_at": "2026-12-24T13:17:25+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2026-12-23",
+  "municipality": "Fountain Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.fountainhill.org/government/council-minutes/",
+  "title": "Council Meeting Agenda \u2013 December 23rd, 2026",
+  "url": "https://www.fountainhill.org/document/council-meeting-agenda-december-23rd-2026/"
+ },
  "agendac962c06421cb": {
   "board": "Borough Council",
   "chars": 1093,
@@ -269,6 +284,21 @@
   "title": "Council Meeting Minutes \u2013 August 3rd, 2026",
   "url": "https://www.fountainhill.org/document/council-meeting-minutes-august-3rd-2026/"
  },
+ "minutes396e7a2763cb": {
+  "board": "Borough Council",
+  "chars": 9114,
+  "collected_at": "2026-12-24T13:17:19+00:00",
+  "county": "Lehigh",
+  "kind": "minutes",
+  "meeting_date": "2026-11-02",
+  "municipality": "Fountain Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://www.fountainhill.org/government/council-minutes/",
+  "title": "Council Meeting Minutes \u2013 November 2nd, 2026",
+  "url": "https://www.fountainhill.org/document/council-meeting-minutes-november-2nd-2026/"
+ },
  "minutes3adce29f68c4": {
   "board": "Borough Council",
   "chars": 17059,
@@ -343,6 +373,21 @@
   "source_page": "https://www.fountainhill.org/government/council-minutes/",
   "title": "Council Meeting Minutes \u2013 August 19th, 2026",
   "url": "https://www.fountainhill.org/document/council-meeting-minutes-august-19th-2026/"
+ },
+ "minuteseea5023c31d0": {
+  "board": "Borough Council",
+  "chars": 9134,
+  "collected_at": "2026-12-24T13:17:12+00:00",
+  "county": "Lehigh",
+  "kind": "minutes",
+  "meeting_date": "2026-10-21",
+  "municipality": "Fountain Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.fountainhill.org/government/council-minutes/",
+  "title": "Council Meeting Minutes \u2013 October 21st, 2026",
+  "url": "https://www.fountainhill.org/document/council-meeting-minutes-october-21st-2026/"
  },
  "minutesfd2f7e9ba317": {
   "board": "Borough Council",
