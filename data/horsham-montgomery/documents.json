@@ -359,6 +359,21 @@
   "title": "Agenda",
   "url": "https://files.municipalone.com/horsham-pa/agenda-07-14-26-11553607142026781.pdf"
  },
+ "agendad954be263d73": {
+  "board": "Township Meetings",
+  "chars": 1381,
+  "collected_at": "2026-12-24T17:20:32+00:00",
+  "county": "Montgomery",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "Horsham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.horsham.org/list.aspx?categoryid=11803",
+  "title": "Agenda",
+  "url": "https://files.municipalone.com/horsham-pa/agenda-01-05-27-09054512242026781.pdf"
+ },
  "agendaf12fd4d80c98": {
   "board": "Township Meetings",
   "chars": 2844,
