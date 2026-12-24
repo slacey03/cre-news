@@ -412,3 +412,26 @@ alter table session_seen enable row level security;
 alter table session_limit enable row level security;
 revoke all on session_seen, session_limit from anon, authenticated;
 
+
+-- Give feedback (feedback.html): signed-in members send a message; it is emailed to hello@zoningtrack.com (tools/feedback.py).
+-- Members can add feedback but never read it back; no one else can see it. At most 10 messages per member per day.
+create table if not exists feedback (
+  id bigserial primary key,
+  user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  page text check (char_length(page) <= 300),
+  message text not null check (char_length(message) between 1 and 4000),
+  created_at timestamptz default now(),
+  sent_at timestamptz);
+alter table feedback enable row level security;
+revoke all on feedback from anon, authenticated;
+grant insert (page, message) on feedback to authenticated;
+grant usage on sequence feedback_id_seq to authenticated;
+create or replace function public.feedback_today() returns int
+  language sql stable security definer set search_path = public as $$
+  select count(*)::int from feedback where user_id = auth.uid() and created_at > now() - interval '1 day'
+$$;
+revoke all on function public.feedback_today() from public;
+grant execute on function public.feedback_today() to authenticated;
+drop policy if exists send_feedback on feedback;
+create policy send_feedback on feedback for insert to authenticated
+  with check (user_id = (select auth.uid()) and (select public.is_member()) and (select public.feedback_today()) < 10);

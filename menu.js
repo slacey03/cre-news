@@ -8,7 +8,8 @@
   ];
   // Signed in (the sign-in library keeps its session here): show Manage account and Log out instead of Sign up / Log in
   const SIGNED_IN = (() => { try { return !!localStorage.getItem('sb-jrlircehkzivwkcauzdt-auth-token'); } catch (e) { return false; } })();
-  if (SIGNED_IN) ITEMS.push(['/account', 'Manage account', 'Plan, billing, emails and password']);
+  if (SIGNED_IN) ITEMS.push(['/account', 'Manage account', 'Plan, billing, emails and password'],
+                            ['/feedback', 'Give feedback', 'Tell us what to fix, add or improve']);
   function build() {
     const nav = document.querySelector('.brand-nav');
     if (!nav || nav.querySelector('.zt-more')) return;

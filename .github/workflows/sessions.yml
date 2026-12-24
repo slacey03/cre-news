@@ -21,6 +21,12 @@ jobs:
         if: ${{ github.event.inputs.mode != 'report' && github.event.schedule != '37 12 * * 1' }}
         run: python -u tools/sessions.py enforce
         env: { SUPABASE_DB_URL: "${{ secrets.SUPABASE_DB_URL }}" }
+      - name: Email new member feedback to hello@zoningtrack.com
+        if: ${{ github.event.inputs.mode != 'report' && github.event.schedule != '37 12 * * 1' }}
+        run: python -u tools/feedback.py
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
       - name: Weekly sharing report to the owner
         if: ${{ github.event.inputs.mode == 'report' || github.event.schedule == '37 12 * * 1' }}
         run: python -u tools/sessions.py report
