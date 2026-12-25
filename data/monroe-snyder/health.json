@@ -369,5 +369,12 @@
 "found": null,
 "new": null,
 "error": "https://monroetwpsnydercopa.com/meeting-archive/: the site answered with a bot check instead of the page; https://monroetwpsnydercopa.com/meeting-documents/: the site answered with a bot check instead of the page; https://monroetwpsnydercopa.com/businesszoning/: the site answered with a bot check in"
+},
+{
+"run_at": "2026-12-25T13:41:12+00:00",
+"status": "ok",
+"found": 216,
+"new": 0,
+"error": null
 }
 ]
