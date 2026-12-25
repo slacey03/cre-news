@@ -8,7 +8,6 @@ from civicplus import UA
 
 conn = psycopg.connect(os.environ["SUPABASE_DB_URL"])
 q = lambda s, *a: conn.execute(s, a).fetchall()
-print("PROJ", [str(x)[:500] for x in q("select to_jsonb(p) - 'embedding' from projects p where p.id in ('960e52a91fd7af99','75fc12915038a21b')")])
 print("WCLINKS", q("select project_id, page, score, how from plan_links where document_id='west-chester-chester/packet_general_2026-02-18_f8be3044c1' order by page"))
 print("WCSHEETS", q("select page, label, left(regexp_replace(coalesce(text,''),'\\s+',' ','g'),120) from plan_sheets where document_id='west-chester-chester/packet_general_2026-02-18_f8be3044c1' order by page"))
 print("COST", q("""select to_char(date_trunc('month', submitted_at),'YYYY-MM'), count(*), sum(cost), sum(jsonb_array_length(doc_ids)) from extract_batches where cost is not null group by 1 order by 1"""))
