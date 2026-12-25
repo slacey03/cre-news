@@ -1,14 +1,14 @@
-"""Probe: North Franklin minutes moved (read only)."""
-import re, sys, requests
-sys.path.insert(0, "collectors")
-from civicplus import UA
-H = {"User-Agent": UA}
-print("ROBOTS", requests.get("https://northfranklin.org/robots.txt", headers=H, timeout=30).text[:800])
-for sm in ["https://northfranklin.org/wp-sitemap.xml", "https://northfranklin.org/sitemap_index.xml", "https://northfranklin.org/wp-sitemap-posts-page-1.xml", "https://northfranklin.org/page-sitemap.xml"]:
-    r = requests.get(sm, headers=H, timeout=30)
-    locs = re.findall(r"<loc>([^<]+)</loc>", r.text)
-    print("SM", sm, r.status_code, len(locs))
-    for u in locs:
-        if re.search(r"minute|meeting|agenda|20\d\d|sitemap", u, re.I): print("   ", u)
-r = requests.get("https://northfranklin.org/wp-json/wp/v2/pages?search=minutes&per_page=50&_fields=link,modified", headers=H, timeout=30)
-print("API", r.status_code, r.text[:2500])
+"""Probe: plan yield by source (read only)."""
+import os, psycopg
+conn = psycopg.connect(os.environ["SUPABASE_DB_URL"])
+q = lambda s, *a: conn.execute(s, a).fetchall()
+for r in q("""select split_part(d.id,'/',1) src, count(*) docs, count(x.document_id) checked, coalesce(sum(x.sheets),0) sheets,
+     (select count(distinct pl.project_id) from plan_links pl where split_part(pl.document_id,'/',1)=split_part(d.id,'/',1)) projs
+   from documents d left join plan_docs x on x.document_id=d.id
+   where split_part(d.id,'/',1) ~ '^(lvpc|bcpc|cumberland|lancaster|lcpc|adams|chester|ccpc|york|ycpc|dauphin|tcrpc|montco|mcpc|delco|berks)' group by 1 order by 1"""): print("SRC", r)
+for r in q("""select d.id, d.url, d.pages, d.meeting_date, x.status, x.sheets, x.note from documents d left join plan_docs x on x.document_id=d.id
+   where d.id like 'lvpc/%%' order by d.meeting_date desc limit 12"""): print("LV", r)
+print("TOP", q("""select split_part(document_id,'/',1), count(distinct project_id) from plan_links group by 1 order by 2 desc limit 25"""))
+print("PLANSRC", q("""select split_part(document_id,'/',1), count(distinct project_id) from plan_links where split_part(document_id,'/',1) like '%%-plans' group by 1 order by 2 desc"""))
+print("LEFT", q("""select split_part(d.id,'/',1), count(*) from documents d where d.meeting_date >= current_date - 730 and coalesce(d.kind,'')<>'minutes' and d.url like 'http%%'
+   and not exists (select 1 from plan_docs x where x.document_id=d.id) and (d.pages >= 3 or d.meta->>'plan_post'='true') group by 1 order by 2 desc limit 15"""))
