@@ -376,5 +376,12 @@
 "found": 414,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T17:18:07+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://whitehallboro.gov/agendas-meeting-minutes/zhb/: the site answered with a bot check instead of the page; https://whitehallboro.gov/agendas-meeting-minutes/planning-commission/: the site answered with a bot check instead of the page; https://whitehallboro.gov/agendas-meeting-minutes/council/: "
 }
 ]

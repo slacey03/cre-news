@@ -376,5 +376,12 @@
 "found": 41,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T17:17:00+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://grovecityonline.com/documents/: the site answered with a bot check instead of the page"
 }
 ]

@@ -376,5 +376,12 @@
 "found": 55,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T17:17:05+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.hazletownship.com/municipal-government/cass-township-public-meeting-dates: the site answered with a bot check instead of the page; https://www.hazletownship.com/municipal-government/meeting-minutes: the site answered with a bot check instead of the page"
 }
 ]
