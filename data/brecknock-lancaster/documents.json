@@ -1,4 +1,34 @@
 {
+ "agenda2724fc163f8a": {
+  "board": "Board of Supervisors",
+  "chars": 187,
+  "collected_at": "2026-12-25T13:11:25+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-10-29",
+  "municipality": "Brecknock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.brecknocktownship.us/bos-draft-agenda-9/",
+  "title": "Click here to view the agenda for the BOS worship regarding the 2027 budget.",
+  "url": "http://www.brecknocktownship.us/wp-content/uploads/2026/12/102926-WORKSHOP-AGENDA-1.pdf"
+ },
+ "agenda7d5652f4ec85": {
+  "board": "Board of Supervisors",
+  "chars": 622,
+  "collected_at": "2026-12-25T13:11:35+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-12-08",
+  "municipality": "Brecknock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.brecknocktownship.us/bos-draft-agenda-11/",
+  "title": "Click here to view a draft copy of the 12/08/26 BOS Agenda.",
+  "url": "http://www.brecknocktownship.us/wp-content/uploads/2026/12/120826-Agenda-1.pdf"
+ },
  "agenda81781076aada": {
   "board": "Board of Supervisors",
   "chars": 622,
@@ -58,6 +88,36 @@
   "source_page": "https://www.brecknocktownship.us/bos-draft-agenda-10/",
   "title": "Click here to view a copy of the draft agenda for the BOS meeting for 11/10/2026.",
   "url": "http://www.brecknocktownship.us/wp-content/uploads/2026/11/111026-Agenda.pdf"
+ },
+ "agendac3edc16a6e4f": {
+  "board": "Board of Supervisors",
+  "chars": 779,
+  "collected_at": "2026-12-25T13:11:25+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-10-13",
+  "municipality": "Brecknock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.brecknocktownship.us/346431-2/",
+  "title": "Click here to view a draft agenda for the BOS meeting for 10/13/26.",
+  "url": "http://www.brecknocktownship.us/wp-content/uploads/2026/12/101326-Agenda.pdf"
+ },
+ "agendaf4aad2237b27": {
+  "board": "Board of Supervisors",
+  "chars": 679,
+  "collected_at": "2026-12-25T13:11:30+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2026-11-10",
+  "municipality": "Brecknock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.brecknocktownship.us/bos-draft-agenda-10/",
+  "title": "Click here to view a copy of the draft agenda for the BOS meeting for 11/10/2026.",
+  "url": "http://www.brecknocktownship.us/wp-content/uploads/2026/12/111026-Agenda.pdf"
  },
  "minutes0d4506ac0953": {
   "board": "Board of Supervisors",
