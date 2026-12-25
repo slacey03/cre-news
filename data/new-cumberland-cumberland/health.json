@@ -376,5 +376,12 @@
 "found": null,
 "new": null,
 "error": "https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-agendas/: the site answered with a bot check instead of the page; https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-minutes/: the site answered with a bot check i"
+},
+{
+"run_at": "2026-12-25T17:29:35+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-agendas/: the site answered with a bot check instead of the page; https://newcumberlandborough.com/government/borough-council-meetings/borough-council-meetings-minutes/: the site answered with a bot check i"
 }
 ]

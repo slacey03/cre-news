@@ -376,5 +376,12 @@
 "found": null,
 "new": null,
 "error": "https://brightontwp.org/departments/board-of-supervisors/: HTTPSConnectionPool(host='brightontwp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='brightontwp.org', port=443) at 0x7fb6242697f0>, 'Connection to brightontwp.org timed out."
+},
+{
+"run_at": "2026-12-25T17:29:27+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://brightontwp.org/departments/board-of-supervisors/: HTTPSConnectionPool(host='brightontwp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='brightontwp.org', port=443) at 0x7f745c26eb10>, 'Connection to brightontwp.org timed out."
 }
 ]

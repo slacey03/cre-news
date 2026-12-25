@@ -369,5 +369,12 @@
 "found": null,
 "new": null,
 "error": "https://westcocalicotownship.com/supervisors-minutes-11-05-26/: the site answered with a bot check instead of the page; https://westcocalicotownship.com/supervisors-minutes-10-28-26/: the site answered with a bot check instead of the page; https://westcocalicotownship.com/supervisors-minutes-10-20-2"
+},
+{
+"run_at": "2026-12-25T17:31:27+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://westcocalicotownship.com/supervisors-minutes-11-05-26/: the site answered with a bot check instead of the page; https://westcocalicotownship.com/supervisors-minutes-10-28-26/: the site answered with a bot check instead of the page; https://westcocalicotownship.com/supervisors-minutes-10-20-2"
 }
 ]
