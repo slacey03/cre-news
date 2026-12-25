@@ -363,6 +363,11 @@ SITES += [
         ("https://www.abingtonpa.gov/landuse", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*guidance).*(application|plan)"})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
         ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
+    # Upper Allen (Cumberland): one panel per current project, each listing its site plan versions (Dec 25, 2026)
+    ("upper-allen-cumberland-plans", "Upper Allen Township", "Cumberland", [
+        ("https://www.uatwp.org/departments/community_development/development_projects.php", PC,
+         {"undated": True, "keep": True, "heading": r"#collapse",
+          "match": r"^(?!.*(traffic|parking.study|ordinance|notice|petition)).*(site.?plan|master.?plan|phasing.?plan|truck.?turning|fa.ade|height.drawing|sketch|subdivision.?plan)"})]),
 ]
 
 # Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.
@@ -539,7 +544,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     # Use it only where it changes the path, so links on other sites keep the same URL (and the same doc_id).
     base_tag = soup.find("base", href=True)
     base = urljoin(page_url, base_tag["href"].strip()) if base_tag else None
-    best, rows = {}, {}
+    best, rows, heads = {}, {}, {}
     for a in soup.find_all("a", href=True):
         # browsers read "\" as "/" in web links (Turtle Creek: images\pdfs\2026\...) and forgive a doubled
         # scheme typo (East Franklin: "hhttps://"); do the same so those files download
@@ -557,6 +562,10 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
             if opts.get("row"):   # plan tables: links just say "Plan"; the row names the project and its submission date
                 tr = a.find_parent(["tr", "li", "p"])
                 rows[url] = " ".join(tr.get_text(" ", strip=True).replace("\xa0", " ").split())[:180] if tr else ""
+            if opts.get("heading"):   # accordion pages: the project's name is the panel heading above its files
+                hd = a.find_previous("a", href=re.compile(opts["heading"]))
+                if hd:
+                    heads[url] = " ".join(hd.get_text(" ", strip=True).replace("\xa0", " ").split())[:120]
     docs = []
     for url, text in best.items():
         if url in skip_urls:
@@ -582,6 +591,8 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         title = (fname if GENERIC_LINK.fullmatch(text) else text) or fname
         if rows.get(url) and rows[url] != text:
             title = f"{title} - {rows[url]}"
+        if heads.get(url) and heads[url].lower() not in title.lower():
+            title = f"{heads[url]} - {title}"
         docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
                      "board": board, "kind": kind, "title": title,
                      "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
