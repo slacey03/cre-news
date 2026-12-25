@@ -376,5 +376,12 @@
 "found": 21,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T17:26:14+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.peachbottomtownship.org/meeting-minutes: HTTPSConnectionPool(host='www.peachbottomtownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.peachbottomtownship.org', port=443) at 0x7fd1e8cb8f20>, 'Connection to www.peac"
 }
 ]
