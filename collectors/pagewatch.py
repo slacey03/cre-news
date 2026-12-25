@@ -363,6 +363,10 @@ SITES += [
         ("https://www.abingtonpa.gov/landuse", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*guidance).*(application|plan)"})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
         ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
+    # Upper Allen (Cumberland): one panel per current project, each listing its site plan versions (Dec 25, 2026)
+    ("upper-allen-cumberland-plans", "Upper Allen Township", "Cumberland", [
+        ("https://www.uatwp.org/departments/community_development/development_projects.php", PC,
+         {"undated": True, "keep": True, "match": r"^(?!.*(traffic|parking.study|ordinance|notice|petition)).*(site.?plan|master.?plan|phasing.?plan|truck.?turning|fa.ade|height.drawing|sketch|subdivision.?plan)"})]),
 ]
 
 # Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.

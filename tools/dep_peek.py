@@ -1,20 +1,13 @@
-"""Probe: Upper Allen development projects page + NY/VA parcel servers (read only)."""
-import re, sys, requests
+"""Probe: test the Upper Allen plan-page entry (lists only, no downloads)."""
+import sys
+from datetime import date, timedelta
 sys.path.insert(0, "collectors")
-from civicplus import PoliteSession, UA
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-page = "https://www.uatwp.org/departments/community_development/development_projects.php"
-s = PoliteSession("https://www.uatwp.org"); r = s.get(page)
-print("ROBOTS", s.rp.can_fetch(UA, page))
-soup = BeautifulSoup(r.text, "html.parser")
-main = soup.find("main") or soup.find(id=re.compile("content", re.I)) or soup
-print("TEXT", main.get_text(" ", strip=True)[:2500])
-for a in main.find_all("a", href=True):
-    row = a.find_parent(["li", "tr", "p"])
-    print("A", repr(a.get_text(" ", strip=True)[:70]), urljoin(page, a["href"])[:150], "|", (row.get_text(" ", strip=True)[:100] if row else ""))
-for u in ["https://gisservices.its.ny.gov/arcgis/rest/services/NYS_Tax_Parcels_Public/MapServer?f=json",
-          "https://vginmaps.vdem.virginia.gov/arcgis/rest/services/VA_Base_Layers/VA_Parcels/FeatureServer?f=json"]:
-    try:
-        x = requests.get(u, headers={"User-Agent": UA}, timeout=40); print("GIS", u.split("/")[2], x.status_code, x.text[:200].replace("\n", " "))
-    except Exception as e: print("GIS", u.split("/")[2], "ERR", str(e)[:160])
+import pagewatch
+from civicplus import PoliteSession
+site = next(s for s in pagewatch.SITES if s[0] == "upper-allen-cumberland-plans")
+url, board, opts = site[3][0]
+html = PoliteSession("https://www.uatwp.org").get(url).text
+docs = pagewatch.find_docs(html, url, board, opts, fallback_date=date.today())
+cut = (date.today() - timedelta(days=pagewatch.PLAN_POST_DAYS)).isoformat()
+print("FOUND", len(docs), "within 24 months", sum(d["meeting_date"] >= cut for d in docs))
+for d in sorted(docs, key=lambda d: d["meeting_date"]): print("D", d["meeting_date"], d["kind"], d["title"][:70], d["url"][-60:])
