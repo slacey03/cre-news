@@ -369,5 +369,12 @@
 "found": 136,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T13:41:12+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://beaverfallspa.org/government/council-and-administration/: the site answered with a bot check instead of the page"
 }
 ]

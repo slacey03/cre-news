@@ -369,5 +369,12 @@
 "found": 230,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T13:42:43+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.derrytownship.com/meetingminutes.php: the site answered with a bot check instead of the page"
 }
 ]

@@ -369,5 +369,12 @@
 "found": 193,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-25T13:51:52+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://springfieldyork.org/meeting-agendas/: the site answered with a bot check instead of the page; https://springfieldyork.org/meeting-minutes/: the site answered with a bot check instead of the page"
 }
 ]
