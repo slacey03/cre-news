@@ -366,7 +366,7 @@ SITES += [
     # Monroe Township (Cumberland): pending subdivision plans, each followed by its review letters (Dec 25, 2026)
     ("monroe-cumberland-plans", "Monroe Township", "Cumberland", [
         ("https://monroetwp.net/departments/planning_commission/pending_subdivision.php", PC,
-         {"undated": True, "keep": True, "match": r"^(?!.*(review|comment|letter|report)).*"})]),
+         {"undated": True, "keep": True, "match": r"for.website\.pdf"})]),
     # Upper Allen (Cumberland): one panel per current project, each listing its site plan versions (Dec 25, 2026)
     ("upper-allen-cumberland-plans", "Upper Allen Township", "Cumberland", [
         ("https://www.uatwp.org/departments/community_development/development_projects.php", PC,
