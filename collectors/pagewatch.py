@@ -164,9 +164,9 @@ SITES = [
     ("chester-county", "Chester County Planning", "Chester", [
         ("https://www.chescoplanning.org/PlanReview/Reports.cfm", "County Planning Review",
          {"match": r"/reports/20\d\d/\d\d-(SLDR|SDLD|Ordinances)", "ym": r"(?i)/reports/(20\d\d)/(0[1-9]|1[0-2])-", "kind": "review"})]),
-    # Delaware County Planning Commission: monthly agendas of Act 247 reviews
+    # Delaware County Planning Commission: monthly agendas of Act 247 reviews (page moved Dec 2026 from /planning/dev/agendas)
     ("delaware-county", "Delaware County Planning", "Delaware", [
-        ("https://delcopa.gov/planning/dev/agendas", "County Planning Commission",
+        ("https://delcopa.gov/planning-department/planning-commission-agendas", "County Planning Commission",
          {"match": r"Agenda20\d{4}", "ym": r"(?i)agenda(20\d\d)(0[1-9]|1[0-2])", "kind": "agenda"})]),
     # County planning commissions (Dec 2026): each monthly agenda/minutes lists every subdivision and land development
     # plan the county reviews, including towns with no website. Projects are filed under their own town (link_projects).
