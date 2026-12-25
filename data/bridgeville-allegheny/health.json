@@ -362,5 +362,12 @@
 "found": null,
 "new": null,
 "error": "https://bridgevilleboro.com/council-meeting/: robots.txt disallows https://bridgevilleboro.com/council-meeting/; https://bridgevilleboro.com/planning-commission/: robots.txt disallows https://bridgevilleboro.com/planning-commission/"
+},
+{
+"run_at": "2026-12-25T13:10:26+00:00",
+"status": "ok",
+"found": 315,
+"new": 0,
+"error": null
 }
 ]
