@@ -383,5 +383,12 @@
 "found": 268,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:11:38+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://alleghenytownship.net/agendas-minutes/bos/: the site answered with a bot check instead of the page; https://alleghenytownship.net/agendas-minutes/pc/: the site answered with a bot check instead of the page"
 }
 ]

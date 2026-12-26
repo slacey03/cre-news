@@ -383,5 +383,12 @@
 "found": 424,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:12:04+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://dunmorepa.gov/meeting-minutes/: the site answered with a bot check instead of the page"
 }
 ]

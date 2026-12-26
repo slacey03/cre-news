@@ -383,5 +383,12 @@
 "found": 60,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:16:02+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://swataratwp.com/all-board-of-commissioners-meeting-audios/2026-board-of-commissioners-meeting-agendas/: the site answered with a bot check instead of the page; https://swataratwp.com/all-board-of-commissioners-meeting-audios/2025-board-of-commissioners-meeting-agendas/: the site answered with"
 }
 ]

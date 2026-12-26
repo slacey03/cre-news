@@ -404,5 +404,12 @@
 "found": 120,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:11:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://penntwp.com/directory/meeting-agendas/: the site answered with a bot check instead of the page; https://penntwp.com/board-of-commissioners-meeting-minutes/: the site answered with a bot check instead of the page; https://penntwp.com/commissions/planning-commission/: the site answered with a "
 }
 ]
