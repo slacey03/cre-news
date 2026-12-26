@@ -390,5 +390,12 @@
 "found": null,
 "new": null,
 "error": "https://newsewickley.com/legislative-center/meeting-agendas/: the site answered with a bot check instead of the page; https://newsewickley.com/legislative-center/reports-minutes/: the site answered with a bot check instead of the page; https://newsewickley.com/meetings/: the site answered with a bot"
+},
+{
+"run_at": "2026-12-26T13:55:18+00:00",
+"status": "ok",
+"found": 87,
+"new": 0,
+"error": null
 }
 ]

@@ -376,5 +376,12 @@
 "found": null,
 "new": null,
 "error": "https://tildentownship.com/category/agendas: the site answered with a bot check instead of the page; https://tildentownship.com/category/minutes/: the site answered with a bot check instead of the page; https://tildentownship.com/category/planning-commission-minutes: the site answered with a bot che"
+},
+{
+"run_at": "2026-12-26T13:53:12+00:00",
+"status": "ok",
+"found": 512,
+"new": 0,
+"error": null
 }
 ]

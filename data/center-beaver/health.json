@@ -390,5 +390,12 @@
 "found": null,
 "new": null,
 "error": "https://ctbos.com/agendas-and-minutes/: HTTPSConnectionPool(host='ctbos.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ctbos.com', port=443) at 0x7fe72091fb00>, 'Connection to ctbos.com timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-26T13:53:47+00:00",
+"status": "ok",
+"found": 17,
+"new": 0,
+"error": null
 }
 ]
