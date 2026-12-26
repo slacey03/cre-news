@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "https://tyroneboropa.com/agendas-minutes/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T16:30:29+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tyroneboropa.com/agendas-minutes/: the site answered with a bot check instead of the page"
 }
 ]

@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "http://www.cumberlandtownship.com/departments/bosmeetings/bosmeetings2025: HTTPConnectionPool(host='www.cumberlandtownship.com', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.cumberlandtownship.com', port=80) at 0x7f5ee2fbcc80>, 'Connec"
+},
+{
+"run_at": "2026-12-26T16:29:51+00:00",
+"status": "ok",
+"found": 106,
+"new": 0,
+"error": null
 }
 ]

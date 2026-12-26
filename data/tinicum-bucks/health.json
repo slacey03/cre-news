@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Read timed out. (read timeout=60); https://tinicumtownship.org/2025-board-of-supervisors-meetings/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Rea"
+},
+{
+"run_at": "2026-12-26T17:09:13+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tinicumtownship.org/2026-board-of-supervisor-meeting-agendas-minutes/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Read timed out. (read timeout=60); https://tinicumtownship.org/2025-board-of-supervisors-meetings/: HTTPSConnectionPool(host='tinicumtownship.org', port=443): Rea"
 }
 ]
