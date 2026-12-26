@@ -530,5 +530,12 @@
 "found": null,
 "new": null,
 "error": "https://birdsboropa.org/council/: 500 Server Error: Internal Server Error for url: https://birdsboropa.org/council/; https://birdsboropa.org/planning-commission/: 500 Server Error: Internal Server Error for url: https://birdsboropa.org/planning-commission/"
+},
+{
+"run_at": "2026-12-26T13:53:30+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://birdsboropa.org/council/: the site answered with a bot check instead of the page; https://birdsboropa.org/planning-commission/: the site answered with a bot check instead of the page"
 }
 ]

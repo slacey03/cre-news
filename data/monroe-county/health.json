@@ -222,5 +222,12 @@
 "found": 14,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:57:23+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.monroecountypa.gov/departments/planning/resources/agendas-and-minutes: HTTPConnectionPool(host='www.monroecountypa.gov', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.monroecountypa.gov', port=80) at 0x7f5ee2fbda00>, 'Connect"
 }
 ]
