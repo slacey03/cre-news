@@ -390,5 +390,12 @@
 "found": 665,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:58:10+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://claytwp.com/agenda-board-of-supervisors/: the site answered with a bot check instead of the page; https://claytwp.com/meeting-minutes-board-of-supervisors/: the site answered with a bot check instead of the page; https://claytwp.com/agenda-planning-commission/: the site answered with a bot c"
 }
 ]

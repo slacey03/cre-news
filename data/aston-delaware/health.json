@@ -390,5 +390,12 @@
 "found": 24,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:56:35+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://astontownship.net/government/committees-boards-commissions/zoning-hearing-board/: the site answered with a bot check instead of the page; https://astontownship.net/government/committees-boards-commissions/aston-township-board-of-commissioners-2/: the site answered with a bot check instead of"
 }
 ]

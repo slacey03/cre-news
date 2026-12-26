@@ -404,5 +404,12 @@
 "found": 4,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T14:02:37+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://bennertownship.org/planning-zoning/planning-commission/: 401 Client Error: Unauthorized for url: https://bennertownship.org/planning-zoning/planning-commission/; https://bennertownship.org/resources/meetings-events/: 401 Client Error: Unauthorized for url: https://bennertownship.org/resource"
 }
 ]

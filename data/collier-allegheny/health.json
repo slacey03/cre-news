@@ -390,5 +390,12 @@
 "found": 133,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:58:10+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://colliertownship.net/minutes-agendas/: the site answered with a bot check instead of the page"
 }
 ]
