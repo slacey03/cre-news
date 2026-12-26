@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://waterfordtownship.net/agenda-2/: the site answered with a bot check instead of the page; https://waterfordtownship.net/meeting-minutes/2025-meeting-minutes/: the site answered with a bot check instead of the page; https://waterfordtownship.net/meeting-minutes/meeting_minutes/: the site answe"
+},
+{
+"run_at": "2026-12-26T13:16:58+00:00",
+"status": "ok",
+"found": 160,
+"new": 0,
+"error": null
 }
 ]
