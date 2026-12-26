@@ -1,0 +1,34 @@
+{
+ "agendaa42b46482d79": {
+  "board": "Planning Commission",
+  "chars": 7834,
+  "collected_at": "2026-12-26T13:53:23+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-26",
+  "municipality": "Schuylkill Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 28,
+  "plan_post": true,
+  "source_page": "https://schuylkilltwp.org/199/Current-Projects",
+  "title": "Alloy 5 Conceptual Design",
+  "url": "https://schuylkilltwp.org/DocumentCenter/View/442"
+ },
+ "agendaddd4b77452b7": {
+  "board": "Planning Commission",
+  "chars": 20082,
+  "collected_at": "2026-12-26T13:53:09+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2026-12-26",
+  "municipality": "Schuylkill Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 32,
+  "plan_post": true,
+  "source_page": "https://schuylkilltwp.org/199/Current-Projects",
+  "title": "Alloy 5 Feasibility Presentation",
+  "url": "https://schuylkilltwp.org/DocumentCenter/View/397"
+ }
+}
