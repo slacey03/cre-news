@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://www.fleetwoodboro.com/officials-minutes/: HTTPSConnectionPool(host='www.fleetwoodboro.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fleetwoodboro.com', port=443) at 0x7fd1e8f7aab0>, 'Connection to www.fleetwoodboro.com t"
+},
+{
+"run_at": "2026-12-26T13:10:46+00:00",
+"status": "ok",
+"found": 27,
+"new": 0,
+"error": null
 }
 ]

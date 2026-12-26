@@ -383,5 +383,12 @@
 "found": 123,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:21:50+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://lebanonpa.org/government/city-council/meeting-agendas: HTTPSConnectionPool(host='lebanonpa.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='lebanonpa.org', port=443) at 0x7f8153b68890>, 'Connection to lebanonpa.org timed out. ("
 }
 ]

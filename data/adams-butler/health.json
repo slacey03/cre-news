@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://adamstwp.org/township-meeting-minutes-and-agendas/: the site answered with a bot check instead of the page; https://adamstwp.org/archived-agendas-and-meeting-minutes/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T13:11:38+00:00",
+"status": "ok",
+"found": 101,
+"new": 0,
+"error": null
 }
 ]

@@ -180,5 +180,12 @@
 "found": 17,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:15:00+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission: HTTPSConnectionPool(host='www.adamscountypa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.adamscountypa.gov', port=443) at 0x7f815191b4d"
 }
 ]

@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://ridleyparkborough.org/ridley-park-government/council-meeting-minutes-2017-present/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T13:16:05+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://ridleyparkborough.org/ridley-park-government/council-meeting-minutes-2017-present/: the site answered with a bot check instead of the page"
 }
 ]

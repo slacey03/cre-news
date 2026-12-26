@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/: the site answered with a bot check instead of the page; https://ebtwp.org/departments/planning-and-zoning/planning-commission/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T13:12:49+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/: the site answered with a bot check instead of the page; https://ebtwp.org/departments/planning-and-zoning/planning-commission/: the site answered with a bot check instead of the page"
 }
 ]
