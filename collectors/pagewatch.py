@@ -303,6 +303,8 @@ SITES = [
         ("https://www.manheimtownship.org/Archive.aspx", None, {"archive": True})]),
     ("swarthmore-delaware", "Swarthmore Borough", "Delaware", [
         ("https://www.swarthmorepa.org/archive.aspx", None, {"archive": True})]),
+    ("upper-uwchlan-chester", "Upper Uwchlan Township", "Chester", [   # Dec 26, 2026: Supervisors + Planning Commission
+        ("https://www.upperuwchlan-pa.gov/Archive.aspx", None, {"archive": True})]),
     # Agenda Center is empty, but the Land Development page posts each current project's plans (undated: first-seen date)
     ("west-brandywine-chester", "West Brandywine Township", "Chester", [
         ("https://www.wbrandywine.org/254/Land-Development-Updates", PC,

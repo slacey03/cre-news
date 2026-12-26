@@ -26,7 +26,7 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 #   catasauqua -> Diligent Community portal; pennsburg-montgomery, harmar-allegheny (since 2025) -> eCode360;
 #   peters-washington, west-brandywine-chester, manheim-lancaster, swarthmore-delaware -> pagewatch.py;
 #   marshall-allegheny -> Document Center folders, whose file lists load from /admin/..., which its robots.txt
-#   disallows (not collected). upper-uwchlan-chester: Archive.aspx?AMID=56 holds only one 2021-23 project.
+#   disallows (not collected). upper-uwchlan-chester -> pagewatch.py (Archive Center; moved Dec 26, 2026).
 #   When a site moves to a portal, its Agendas & Minutes page names it: look for {"tenant": "..."} (civicclerk.py).
 # Removed Dec 21, 2026: plum-venango and pine-armstrong pointed at the websites of Plum Borough and Pine Township in
 #   Allegheny County (same name, other county), so Plum's projects showed up twice, once in the wrong county.
@@ -98,7 +98,6 @@ MUNICIPALITIES = [
     {"key": "elizabethtown-lancaster", "name": "Elizabethtown Borough", "county": "Lancaster", "base": "https://www.etownonline.com"},
     # Girard moved from a WordPress site to CivicPlus in Dec 2026; earlier meetings were already collected from the old pages
     {"key": "girard-erie", "name": "Girard Township", "county": "Erie", "base": "https://www.girardtownship.com", "since": "2026-12-10"},
-    {"key": "upper-uwchlan-chester", "name": "Upper Uwchlan Township", "county": "Chester", "base": "https://www.upperuwchlan-pa.gov"},
     {"key": "north-middleton-cumberland", "name": "North Middleton Township", "county": "Cumberland", "base": "https://www.nmiddleton.com"},
     {"key": "lansdowne-delaware", "name": "Lansdowne Borough", "county": "Delaware", "base": "https://www.lansdowneborough.com"},
     {"key": "willistown-chester", "name": "Willistown Township", "county": "Chester", "base": "https://www.willistown.pa.us"},
