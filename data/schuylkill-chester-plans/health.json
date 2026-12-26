@@ -5,5 +5,12 @@
 "found": 3,
 "new": 2,
 "error": null
+},
+{
+"run_at": "2026-12-26T16:37:33+00:00",
+"status": "error",
+"found": 3,
+"new": null,
+"error": "1 new documents listed but none could be saved"
 }
 ]
