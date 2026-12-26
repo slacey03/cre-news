@@ -365,6 +365,10 @@ SITES += [
         ("https://www.abingtonpa.gov/landuse", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*guidance).*(application|plan)"})]),
     ("jenkintown-montgomery", "Jenkintown Borough", "Montgomery", [
         ("https://jenkintownboro.com/zoning-and-land-development-applications/", PC, {"undated": True, "keep": True, "match": r"^(?!.*(dropbox|photo|traffic|report|letter|review|stormwater|will-serve|calculation)).*(plan|sketch|drawing|application|hearing-request)"})]),
+    # Schuylkill Township (Chester): Current Projects page with each project's concept design / presentation (Dec 26, 2026)
+    ("schuylkill-chester-plans", "Schuylkill Township", "Chester", [
+        ("https://schuylkilltwp.org/199/Current-Projects", PC,
+         {"undated": True, "keep": True, "doc": _CPDOC, "match": r"^(?!.*(transportation|bridge|resolution|sedgley|final report)).*(design|presentation|plan)"})]),
     # Monroe Township (Cumberland): pending subdivision plans, each followed by its review letters (Dec 25, 2026)
     ("monroe-cumberland-plans", "Monroe Township", "Cumberland", [
         ("https://monroetwp.net/departments/planning_commission/pending_subdivision.php", PC,
