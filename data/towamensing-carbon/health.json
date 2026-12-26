@@ -390,5 +390,12 @@
 "found": null,
 "new": null,
 "error": "https://www.towamensingtownship.com/bos-archive-minutes.html: the site answered with a bot check instead of the page; https://www.towamensingtownship.com/bos-minutes.html: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T13:57:15+00:00",
+"status": "ok",
+"found": 115,
+"new": 0,
+"error": null
 }
 ]
