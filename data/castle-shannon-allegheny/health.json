@@ -383,5 +383,12 @@
 "found": null,
 "new": null,
 "error": "https://www.csboro.org/planning-commission/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T13:11:41+00:00",
+"status": "ok",
+"found": 26,
+"new": 0,
+"error": null
 }
 ]

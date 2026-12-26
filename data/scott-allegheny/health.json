@@ -376,5 +376,12 @@
 "found": null,
 "new": null,
 "error": "https://scott-twp.com/government/agendas-and-minutes/?meeting_year=2025: the site answered with a bot check instead of the page; https://scott-twp.com/government/agendas-and-minutes/: the site answered with a bot check instead of the page; https://scott-twp.com/government/planning-commission/: the s"
+},
+{
+"run_at": "2026-12-26T13:15:59+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://scott-twp.com/government/agendas-and-minutes/?meeting_year=2025: the site answered with a bot check instead of the page; https://scott-twp.com/government/agendas-and-minutes/: the site answered with a bot check instead of the page; https://scott-twp.com/government/planning-commission/: the s"
 }
 ]
