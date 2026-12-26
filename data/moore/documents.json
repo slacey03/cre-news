@@ -304,5 +304,23 @@
   "source_page": "https://mooretownship.org/minutes.html",
   "text": "October 6, 2026",
   "url": "https://mooretownship.org/minutes/06oct26.pdf"
+ },
+ "minutes_governing-body_2026-11-09_a09385d078": {
+  "board": "Governing Body",
+  "chars": 10631,
+  "collected_at": "2026-12-26T13:16:51+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-11-09",
+  "municipality": "Moore Township",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 5,
+  "rolling": false,
+  "sha256": "a09385d07817cab8585af2917017b9a36eebc4bc894910f21619dd0198e1d4ec",
+  "source_page": "https://mooretownship.org/2026minutes.html",
+  "text": "November 9, 2026",
+  "url": "https://mooretownship.org/minutes/09nov26.pdf"
  }
 }

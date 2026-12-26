@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-13T01:47:22+00:00",
-"status": "ok",
-"found": 48,
-"new": 0,
-"error": null
-},
-{
 "run_at": "2026-11-13T17:51:53+00:00",
 "status": "ok",
 "found": 48,
@@ -626,6 +619,13 @@
 "run_at": "2026-12-25T17:17:40+00:00",
 "status": "ok",
 "found": 11,
+"new": 0,
+"error": null
+},
+{
+"run_at": "2026-12-26T13:13:29+00:00",
+"status": "ok",
+"found": 58,
 "new": 0,
 "error": null
 }
