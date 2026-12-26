@@ -383,5 +383,12 @@
 "found": 422,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T13:12:21+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://hopewelltwp.com/document-tag/zoning/: the site answered with a bot check instead of the page; https://hopewelltwp.com/document-category/workshop-agendas/: the site answered with a bot check instead of the page; https://hopewelltwp.com/document-category/workshop-minutes/: the site answered wi"
 }
 ]
