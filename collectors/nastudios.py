@@ -27,7 +27,7 @@ from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
-from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health  # shared helpers
+from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health, year_archive_pages  # shared helpers
 
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
 ARCHIVE_DAYS = int(os.environ.get("ARCHIVE_DAYS", "75"))
@@ -219,11 +219,21 @@ def collect(site):
         if urlparse(u).netloc == host and not re.search(r"\.pdf|zoning-map|scrollto=", u, re.I) \
                 and re.search(PAGE_RX, u + " " + a.get_text(" ", strip=True), re.I) and u not in pages:
             pages.append(u)
+    extra = []
     for p in pages[:6]:
         try:
-            docs += find_docs(sess.get(p).text, p, False)
+            html = sess.get(p).text
+            docs += find_docs(html, p, False)
+            # when next year's schedule goes up, the year's minutes move to a year page ('2026council_minutes.html')
+            extra += [u for u in year_archive_pages(html, p) if u not in pages and u not in extra]
         except Exception as e:
             print(f"  [{key}] page skipped {p}: {e}")
+    for p in extra[:6]:
+        try:
+            docs += find_docs(sess.get(p).text, p, False)
+            print(f"  [{key}] also read year page {p}")
+        except Exception as e:
+            print(f"  [{key}] year page skipped {p}: {e}")
 
     try:
         docs += hidden_archive(sess, home.url, key, index, seen_url | {d["url"] for d in docs})

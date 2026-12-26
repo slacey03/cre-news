@@ -164,6 +164,28 @@ SKIP_BOARD = re.compile(r"park|recreation|library|shade tree|pension|police|fire
 FOUND = {}  # source key -> documents found on its listing page this run (filled by every collector)
 
 
+def year_archive_pages(html, page_url, years=None):
+    """Some town sites, when they post next year's meeting schedule, move the year's minutes off the main page to a
+    year page reached only from a drop-down menu ('council_minutes.html' -> '2026council_minutes.html'). Return the
+    same-site addresses of this year's and last year's copies that the page links to (as links or menu options)."""
+    from urllib.parse import urlparse
+    years = years or [str(date.today().year), str(date.today().year - 1)]
+    stem = page_url.split("?")[0].split("#")[0].rstrip("/").rsplit("/", 1)[-1]
+    name = os.path.splitext(stem)[0].lower()
+    if not name:
+        return []
+    want = {f"{y}{sep}{name}" for y in years for sep in ("", "-", "_")} | {f"{name}{sep}{y}" for y in years for sep in ("", "-", "_")}
+    host, out = urlparse(page_url).netloc, []
+    for v in re.findall(r"""(?:value|href)\s*=\s*["']([^"'#<>\s]+)["']""", html, re.I):
+        u = urljoin(page_url, v.strip())
+        if urlparse(u).netloc != host:
+            continue
+        last = os.path.splitext(u.split("?")[0].rstrip("/").rsplit("/", 1)[-1])[0].lower()
+        if last in want and u != page_url and u not in out:
+            out.append(u)
+    return out
+
+
 def record_health(key, new=None, error=None):
     """Append this run's outcome for one source to data/<key>/health.json (last 90 runs) for the health check."""
     path = os.path.join(DATA_DIR, key, "health.json")
