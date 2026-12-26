@@ -17,7 +17,7 @@ from urllib.parse import urljoin, urlparse, unquote
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
-from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health
+from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health, year_archive_pages
 
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
@@ -704,6 +704,11 @@ def collect(site):
             first_seen = date.today() if (opts or {}).get("undated") else None
             found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
                 find_docs(resp.text, page_url, board, opts, fallback_date=first_seen)
+            # the year's minutes moved to a year page ('2026boc-minutes') when next year's schedule went up: read it too
+            if not (opts or {}).get("follow") and not (opts or {}).get("year_page"):
+                for extra in year_archive_pages(resp.text, page_url):
+                    if extra not in have:
+                        have.add(extra); expanded.append((extra, board, dict(opts or {}, guess=True, year_page=True)))
             for d in found:
                 if (opts or {}).get("undated"):
                     plan_posts.add(d["doc_id"])
