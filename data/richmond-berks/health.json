@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "https://www.richmond-township.org/bos-minutes.html: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T16:29:17+00:00",
+"status": "ok",
+"found": 26,
+"new": 0,
+"error": null
 }
 ]

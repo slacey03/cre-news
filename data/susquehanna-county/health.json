@@ -229,5 +229,12 @@
 "found": 2,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-26T16:33:20+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.susqco.com/departments/planning-and-development/meetings-and-agendas: HTTPConnectionPool(host='www.susqco.com', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.susqco.com', port=80) at 0x7f75f8339ac0>, 'Connection to www.susqco"
 }
 ]

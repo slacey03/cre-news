@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "https://netherprovidence.org/township-boards-committees/meeting-agendas-minutes/: the site answered with a bot check instead of the page; https://netherprovidence.org/township-boards-committees/environmental-advisory-committee/eac-agenda-and-minutes/: the site answered with a bot check instead of th"
+},
+{
+"run_at": "2026-12-26T16:38:03+00:00",
+"status": "ok",
+"found": 374,
+"new": 0,
+"error": null
 }
 ]

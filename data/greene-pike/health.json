@@ -397,5 +397,12 @@
 "found": null,
 "new": null,
 "error": "https://greenetownship.org/meetings/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-26T16:37:32+00:00",
+"status": "ok",
+"found": 70,
+"new": 0,
+"error": null
 }
 ]
