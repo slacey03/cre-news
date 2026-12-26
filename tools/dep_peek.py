@@ -1,9 +1,23 @@
-"""Probe: AI cost per document (last 30/60 days) and PA document volume."""
-import os, psycopg
-c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-q = lambda s: c.execute(s).fetchall()
-print("BATCH30", q("select count(*), sum(cost), sum(input_tokens), sum(output_tokens) from extract_batches where submitted_at > now() - interval '30 days'"))
-print("COLS", q("select column_name from information_schema.columns where table_name='extract_batches'"))
-print("EXTRACTED30", q("select count(*) from documents where extracted_at > now() - interval '30 days'"))
-print("DOCS12MO", q("select count(*) from documents where meeting_date >= current_date - 365"))
-print("NEWDOCS30", q("select count(*) from documents where meeting_date >= current_date - 30"))
+"""Probe: candidate plan pages."""
+import sys, re
+sys.path.insert(0, "collectors")
+from civicplus import PoliteSession
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
+urls = ["https://penntwplanco.org/government/departments-information/community-development/development-projects/",
+ "https://millcreektwp.org/boards/community-development/development-projects", "https://franconiatownship.org/details/land-development",
+ "https://www.tredyffrin.org/Projects", "https://umtownship.org/?p=401388", "https://towamencin.org/information/land-development/",
+ "https://www.cranberrytownship.org/610", "https://www.plumstead.org/plan-development.html", "https://schuylkilltwp.org/199/Current-Projects"]
+for u in urls:
+    try:
+        r = PoliteSession(u).get(u)
+        soup = BeautifulSoup(r.text, "html.parser")
+        docs = []
+        for a in soup.find_all("a", href=True):
+            h = urljoin(r.url, a["href"]); t = " ".join(a.get_text(" ", strip=True).split())[:70]
+            if re.search(r"\.pdf|DocumentCenter/View|/download|drive\.google|dropbox|wp-content/uploads|/media/file|ViewFile|showpublisheddocument", h, re.I): docs.append((t, h))
+        print("U", u, r.status_code, r.url, len(r.text), "docs", len(docs))
+        for t, h in docs[:25]: print("   D", t, "->", h[:140])
+        sub = [a["href"] for a in soup.find_all("a", href=True) if re.search(r"project|develop|plan", a["href"], re.I)]
+        print("   SUB", len(sub), sub[:15])
+    except Exception as e: print("U", u, "ERR", str(e)[:200])
