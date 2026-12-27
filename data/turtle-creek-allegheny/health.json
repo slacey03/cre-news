@@ -411,5 +411,12 @@
 "found": 133,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-27T17:09:48+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.turtlecreekborough.us/index.php/government/meeting-agendas: HTTPSConnectionPool(host='www.turtlecreekborough.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.turtlecreekborough.us', port=443) at 0x7fbafd623110>, 'Connect"
 }
 ]

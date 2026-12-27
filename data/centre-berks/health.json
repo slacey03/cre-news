@@ -537,5 +537,12 @@
 "found": 8,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-27T17:04:22+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://centretownship.com/meetings/: HTTPSConnectionPool(host='centretownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='centretownship.com', port=443) at 0x7fbafd622ea0>, 'Connection to centretownship.com timed out. (connect ti"
 }
 ]

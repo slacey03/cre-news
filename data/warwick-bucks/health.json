@@ -411,5 +411,12 @@
 "found": null,
 "new": null,
 "error": "https://warwick-bucks.com/agendas/: HTTPSConnectionPool(host='warwick-bucks.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='warwick-bucks.com', port=443) at 0x7f9a56cabb60>, 'Connection to warwick-bucks.com timed out. (connect timeout"
+},
+{
+"run_at": "2026-12-27T17:02:25+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://warwick-bucks.com/agendas/: the site answered with a bot check instead of the page"
 }
 ]
