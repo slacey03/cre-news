@@ -404,5 +404,12 @@
 "found": 20,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-27T13:14:56+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.eastearltwp.org/index.php?option=com_edocman&view=category&id=1&Itemid=1087: HTTPSConnectionPool(host='www.eastearltwp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.eastearltwp.org', port=443): Failed to establish a n"
 }
 ]

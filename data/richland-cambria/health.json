@@ -404,5 +404,12 @@
 "found": 34,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-27T13:00:51+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.richlandtwp.com/about/planning-commission/: the site answered with a bot check instead of the page; https://www.richlandtwp.com/about/board-of-supervisors/: the site answered with a bot check instead of the page; https://www.richlandtwp.com/about/zoning-hearing-board/: the site answered "
 }
 ]
