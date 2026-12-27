@@ -482,8 +482,17 @@ def parse_date(*texts):
 
 
 def docx_text(content):
-    """Plain text of a Word .docx: paragraphs from word/document.xml."""
-    xml = zipfile.ZipFile(io.BytesIO(content)).read("word/document.xml").decode("utf8", "ignore")
+    """Plain text of a Word .docx (paragraphs from word/document.xml) or a PowerPoint .pptx (each slide's text,
+    in slide order; Schuylkill Twp posts concept-design presentations as .pptx)."""
+    z = zipfile.ZipFile(io.BytesIO(content))
+    names = z.namelist()
+    if "word/document.xml" not in names:
+        slides = sorted((n for n in names if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)), key=lambda n: int(re.sub(r"\D", "", n)))
+        if not slides:
+            raise ValueError("not a PDF, Word or PowerPoint file (zip)")
+        xml = "\n".join(re.sub(r"</a:p>", "\n", z.read(n).decode("utf8", "ignore")) for n in slides)
+        return htmllib.unescape(re.sub(r"<[^>]+>", " ", xml))
+    xml = z.read("word/document.xml").decode("utf8", "ignore")
     xml = re.sub(r"</w:p>|<w:br/>|<w:tab/>", "\n", xml)
     return htmllib.unescape(re.sub(r"<[^>]+>", "", xml))
 
@@ -746,7 +755,7 @@ def collect(site):
             if m:
                 real = htmllib.unescape(m.group(1).decode())
                 r = session_for(real).get(real)
-            if r.content.startswith(b"PK"):          # Word (.docx)
+            if r.content.startswith(b"PK"):          # Word (.docx) or PowerPoint (.pptx)
                 text, pages_n, needs_ocr = docx_text(r.content), 1, False
             elif r.content.startswith(b"%PDF"):
                 text, pages_n = pdf_text(r.content)
