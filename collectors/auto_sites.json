@@ -4598,23 +4598,19 @@
     }
    ],
    [
-    "https://tinicumtownship.org/2026-park-rec-agendas-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
+    "https://tinicumtownship.org/2026-planning-commission-meeting-agendas-minutes-2/",
+    "Planning Commission",
+    {}
+   ],
+   [
+    "https://tinicumtownship.org/2025-planning-commission-meeting-agendas-minutes/",
+    "Planning Commission",
+    {}
    ],
    [
     "https://tinicumtownship.org/2026-zoning-hearing-board-agendas/",
     "Zoning Hearing Board",
     {}
-   ],
-   [
-    "https://tinicumtownship.org/lpc-agendas-minutes/",
-    "Township Meetings",
-    {
-     "kind": "minutes"
-    }
    ]
   ]
  },
