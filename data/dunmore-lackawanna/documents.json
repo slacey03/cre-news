@@ -239,6 +239,21 @@
   "title": "26 October 2026 Council Agenda",
   "url": "https://dunmorepa.gov/wp-content/uploads/2026/10/26-October-2026-Council-Agenda.pdf"
  },
+ "agenda6abdbbd3a223": {
+  "board": "Borough Council",
+  "chars": 650,
+  "collected_at": "2026-12-27T17:01:02+00:00",
+  "county": "Lackawanna",
+  "kind": "agenda",
+  "meeting_date": "2026-12-28",
+  "municipality": "Dunmore Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://dunmorepa.gov/meeting-minutes/",
+  "title": "28 December 2026 Council Agenda",
+  "url": "https://dunmorepa.gov/wp-content/uploads/2026/12/28-December-2026-Council-Agenda.pdf"
+ },
  "agenda6f8c42012495": {
   "board": "Borough Council",
   "chars": 974,
