@@ -1,0 +1,922 @@
+12/18/2026 DRAFT 
+MONROE TOWNSHIP 
+CUMBERLAND COUNTY, PENNSYLVANIA 
+ 
+ORDINANCE NO. 2027-0X 
+ 
+AN ORDINANCE OF MONROE TOWNSHIP, CUMBERLAND 
+COUNTY, PENNSYLVANIA, AMENDING SECTIONS 305(1), 
+3.06(B), 6.02(A) AND TABLE 3.01 OF THE ZONING ORDINANCE 
+ADOPTED ON SEPTEMBER 12, 2024, REGARDING DATA 
+CENTERS AS CONDITIONAL USES AND PERMITTED 
+ACCESSORY USES FOR DATA CENTERS IN THE 
+HIGHWAY COMMERCIAL AND INDUSTRIAL ZONES 
+ 
+WHEREAS, the Board of Supervisors of Monroe Township has determined that it is appropriate 
+to amend the Township's Zoning Ordinance; and 
+WHEREAS, the Board of Supervisors of Monroe Township is empowered to enact and amend 
+zoning provisions under the grant of powers by the General Assembly of the Commonwealth of 
+Pennsylvania, Act 247, "The Pennsylvania Municipalities Planning Code," July 31, 1968, as amended, 
+hereinafter referred to as "MPC".; and 
+WHEREAS, this Ordinance is intended to guide future growth and development by regulating 
+land uses within Monroe Township for the improvement of the health, safety, and general welfare of its 
+citizens. It is therefore enacted and ordained by the Board of Supervisors of Monroe Township, 
+Cumberland County, Pennsylvania, as follows: 
+ 
+Article I. Add New Definitions to Section 6.02(A) as follows: 
+Backup Generator: Natural Gas, diesel, hydrogen fuel cells, Power Storage System, or other non-
+coal equipment used to generate electricity during a power outage or similar emergency. Backup 
+generators are only to be used during periods of outages, natural disasters, or similar “emergency 
+events” for power generation and for regular reliability testing and exercising. 
+ 
+Data Center: A facility or group of facilities, including its ancillary uses or associated structures 
+located on the same tract or parcel of land, that is predominantly used to house working servers or 
+similar data storage systems and has uninterruptible energy supply or generator backup power, or 
+both, cooling systems, towers, and other temperature control infrastructure, consist of a building 
+or buildings which are occupied primarily by computers and/or telecommunications and related 
+equipment where digital information and/or data is processed, transferred, and/or stored, primarily 
+to and from offsite locations. This use does not include computers or telecommunications related 
+equipment that is secondary and customarily incidental to an otherwise permitted use on the 
+property, such as servers associated with an office building. This use shall also include 
+cryptocurrency mining, blockchain transaction processing, and server farms. A Data Center may 
+
+12/18/2026 DRAFT 
+include limited office space associated with facility operations but does not include general 
+business offices or call centers. 
+ 
+Data Center Accessory Use: Ancillary uses or structures secondary and incidental to a Data Center 
+use, including but not limited to: administrative, logistical, fiber optic, office and security buildings 
+or structures; storage, renewable energy systems; sources of electrical power such as generators 
+used to provide temporary power when the main source of power is interrupted, electrical 
+substations; utility lines; domestic and non-contact cooling water and wastewater treatment 
+facilities; water cooling or holding facilities; pump stations; water towers; external environmental 
+controls (emission controls, noise pollution controls, environmental impact monitoring); internal 
+environmental controls (air conditioning or cooling towers, fire suppression, and related 
+equipment); security features, provided such data center accessory uses/structures are located on 
+the same tract or assemblage of adjacent parcels developed as a unified development with a Data 
+Center. 
+ 
+Data Center Equipment: The necessary items housed in a Data Center or associated structures 
+located on the same tract or parcel of land for the use including, but not limited to, working servers 
+or similar data storage systems, generators, cooling systems, towers, and other temperature control 
+infrastructure, computers and/or telecommunications and related items where digital information 
+is processed, transferred and/or stored, primarily to and from offsite locations, and e-Waste. This 
+does not include computers or telecommunications related equipment that is secondary and 
+customarily incidental to an otherwise permitted use on the property, such as servers associated 
+with an office building. Data Center Equipment does not include the building shell, lighting, access 
+drive, landscaping, or buffering. 
+ 
+Demand Response: Demand response programs are incentive-based programs that encourage 
+electric power customers to temporarily reduce their demand for power at certain times in 
+exchange for a reduction in their electricity bills. 
+ 
+Emergency Power Outage: "Emergency,"' as used herein, is defined as an unexpected inadequate 
+supply of electric energy which may result from the unexpected outage or breakdown of facilities 
+for the generation, transmission or distribution of electric power. Such events may be the result of 
+weather conditions, acts of God, or unforeseen occurrences not reasonably within the power of the 
+affected "entity" to prevent. 
+ 
+For the purposes of this Ordinance, an emergency does not occur from a sudden increase in 
+customer demand, an inability to obtain adequate amounts of the necessary fuels to generate 
+electricity, or a regulatory action which prohibits the use of certain electric power supply facilities. 
+Extended periods of insufficient power supply as the result of inadequate planning or the failure 
+to construct necessary facilities does not qualify as an emergency herein. Situations where a 
+shortage of electric energy is projected due solely to the failure of parties to agree to terms, 
+conditions or other economic factors relating to service, will not be considered as emergencies. 
+ 
+Peak Shaving: An energy management strategy that involves reducing electricity use by using 
+alternative power sources during periods of highest demand to avoid peak charges or alleviate 
+stress on the grid. 
+ 
+
+12/18/2026 DRAFT 
+Operator: The person or entity responsible for the post-construction operation of a Data Center. 
+ 
+Sensitive Receptors: A land use, facility, or population group particularly vulnerable to the negative 
+impacts of noise, vibration, air pollution, and light pollution. For the purposes of this Chapter, 
+Sensitive Receptors shall include, but are not limited to: residential uses, public and private 
+schools, preschools, all day care facilities, health facilities such as hospitals and clinics, nursing, 
+rest or retirement home, or medical residential campus, church or religious institution, 
+playgrounds, parks (including trails), campgrounds, prisons, dormitories, kennels, veterinary 
+office, animal rescues, wildlife rehabilitation centers, community centers, cemeteries, historical 
+sites, recreational facilities, campgrounds, farms with livestock, wetlands, perennial or intermittent 
+streams (i.e. Yellow Breeches Creek), PA Fish and Boat Commission “Class A” and “Exceptional 
+Value (EV)” waters, and any residence where such residence is not located on a parcel within an 
+existing industrial, commercial, or unpermitted use as determined by the zoning officer. 
+Furthermore, these protections shall not apply to any Sensitive Receptor established adjacent to an 
+approved Data Center after the date of issuance of the Data Center's certificate of occupancy. 
+ 
+Article II. Add Subsection 10 to Section 3.05(1) as follows: 
+Data Centers under Industrial and Commercial uses shall comply with the following regulations: 
+ 
+a. Pre-Application Review: The pre-application review requirements specified in 
+section 302 of the Monroe Township Subdivision and Land Development 
+Ordinance shall be required for a data center. 
+ 
+b. Phased Data Centers: All multi-phase Data Center Land Developments shall be 
+depicted on a Master Plan prepared and submitted pursuant to the Plan Processing 
+Procedures specified in the Monroe Township Subdivision and Land Development 
+Ordinance. 
+ 
+c. Lot Area Requirements: Data Centers shall meet the minimum lot size required by 
+the underlying zoning district. 
+ 
+d. Minimum Setback Requirements: The following minimum setback standards are 
+required for all Data Centers and Data Center Accessory Uses. These requirements 
+supersede the requirements of the underlying zoning district and only apply to the 
+building or buildings. The buffer yard setback in section 3.05(1).h applies to all 
+other onsite uses including but not limited to parking areas, access drives, staging 
+areas, loading/unloading areas, utility substations, backup generators, cooling 
+towers and other incidental uses.  
+ 
+Yard 
+Setback from Nonresidential uses 
+or parcels that do not contain 
+Sensitive Receptors 
+Setback from Sensitive Receptors 
+Gross Building Floor Area  
+Front 100 Feet 300 Feet 
+Side 60 Feet 300 Feet 
+Rear 100 Feet 300 Feet 
+Building to Building 50 Feet 
+
+12/18/2026 DRAFT 
+e.  Street Frontage: The minimum street frontage shall be determined based on the 
+requirements in the underlying zoning district. 
+ 
+f.  Lot Coverage: The maximum lot coverage shall be determined based on the 
+requirements in the underlying zoning district.  
+ 
+g.  Height Limitations: The maximum building height shall be determined based on 
+the requirements in the underlying zoning district. 
+ 
+h.  Screening: All screening shall be in accordance with Section 4.13 of this Ordinance 
+and the following requirements: 
+ 
+(1) Location and Screening of Mechanical Equipment: All ground level and 
+roof top mechanical equipment shall meet the following standards in 
+addition to those required by Section 4.29 of this Ordinance: 
+ 
+(2) Mechanical equipment shall be fully screened on all sides with acoustical 
+screening, whether the mechanical equipment is located on the roof of any 
+structure. All rooftop equipment that produces sound (e.g., HVAC, cooling 
+towers, generators, and the like) shall be fully screened from view and the 
+screening shall be placed to shield the direction of emitted sound. Such 
+visually solid screen shall be constructed with a design, materials, details, 
+and treatment compatible with those used on the nearest principal facade of 
+the building. 
+ 
+(3) Perforation for Ventilated Screening: Acoustical screening for mechanical 
+equipment may incorporate perforated surfaces on screening walls as 
+necessary to permit ventilation of mechanical equipment. 
+ 
+(4) Height of Screening of Principal and Accessory Structures:  
+An earthen berm averaging a minimum of fifteen (15) feet in height above 
+the adjacent average ground level with a maximum side slope of 3:1, 
+provided that the berm shall be covered by a well-maintained all-season 
+natural ground cover and any required screening plantings shall be arranged 
+on the outside and top of the berm.  Vegetative screening materials shall be 
+selected based on mature plant heights in relation to the height of the 
+principal or accessory structure and separation distance to provide full 
+visual screening of the use. A plan prepared by a Registered Landscape 
+Architect shall be submitted with Conditional Use application. 
+ 
+(5) Composition of Screening: Vegetated earth berms with a minimum height 
+of 15 feet shall be incorporated into the screening design. 
+ 
+(6) Truck loading and/or maneuvering areas and dock doors shall not face a 
+residential use or district or a public street. 
+ 
+
+12/18/2026 DRAFT 
+i. Buffer Yard: A buffer yard of 300 feet shall be required between parking areas, 
+access drives, staging areas, loading/unloading areas, utility substations, backup 
+generators, cooling towers and other uses incidental to Data Centers or Data Center 
+Accessory uses  as measured from the property line of adjacent parcels containing 
+Sensitive Receptors. Vegetative screening shall be placed in the buffer yard. 
+ 
+(2) Within the required buffer yard, a fifty-foot-wide landscape screen is 
+required and an earthen berm having a maximum slope three feet 
+horizontal to one foot vertical (3:1) and a minimum height of 15 feet 
+above grade. The berm shall be covered by a well-maintained all-season 
+natural ground cover and any required screening plantings shall be 
+arranged on the outside and top of the berm.  
+ 
+(3) Stormwater management facilities may be located within the buffer yard but 
+not within the required landscape screen.  
+ 
+(4) The landscape screening may be located within the required building 
+setback lines.  
+ 
+(5) No impervious surface is permitted within the landscape screening aside 
+from access drives, sidewalks, and associated improvements.  
+ 
+(6) Utilities located inside the property shall not be permitted to be located 
+within the landscape screening in order to maintain a cohesive landscape 
+screening, protect landscaping, and preserve open space. Utilities should be 
+co-located when feasible to minimize the number of utility crossings 
+through the required landscape screening, particularly when such crossings 
+cannot be avoided.  
+ 
+(7) Where a lot line drainage or utility easement is required, the screening yard 
+shall be measured from the inside edge of the easement.  
+ 
+(8) Landscape screening shall not include environmental encumbrances such 
+as, but not limited to, wetlands, wetland transition areas, streams, riparian 
+buffers, and flood hazard areas.  
+ 
+(9) Plantings in the landscape screening shall include a minimum of two rows 
+of dense screens of evergreen and deciduous trees having a minimum height 
+of 8 feet above the top of the berm.  
+ 
+(10) Plant material within landscape screening plantings shall meet the following 
+requirements: 
+ 
+a. Shall be arranged in groupings to allow for ease of maintenance and to 
+provide a natural appearance.  
+  
+b. Shall be chosen to ensure year-round vegetation. 
+
+12/18/2026 DRAFT 
+ 
+j. Noise: In addition to the standards of Section 4.17(A).2, Data Centers shall comply 
+with the following regulations. Where a conflict exists between Section 4.17 and 
+this section, the more stringent regulation shall apply. 
+ 
+(1) A noise reduction barrier or device shall be required when it is inconclusive 
+that noise level tests do not conform to acceptable noise levels.  
+ 
+(2) The limitations herein shall not apply to any Sensitive Receptor that is 
+established adjacent to the Data Center after the date of issuance of a 
+certificate of completion or occupancy for the applicant’s operation.  
+ 
+(3) The applicant shall conduct multiple phased sound and vibration studies 
+conducted by a 3rd party professional acoustical expert to evaluate both 
+low-frequency and high-frequency ranges to ensure comprehensive 
+assessment of potential noise impacts on surrounding properties and 
+wildlife. The studies shall examine all exterior utility functions of the 
+building (rooftop and ground-mounted) that produce sound. The studies 
+shall evaluate and report anticipated decibel levels when all emergency 
+power generation equipment is running, including backup generators. Study 
+reports shall be submitted to the Township within 14 days of performed 
+studies. The studies shall be conducted at the following phases:  
+ 
+a. Preliminary Study: Conducted as part of the Conditional Use process 
+and shall include recommended mitigation materials or systems as 
+needed to meet the aforesaid sound and vibration limits.  
+ 
+b. Pre-Construction Study: Conducted immediately prior to the zoning 
+permit submission based upon the proposed user or users of the Data 
+Center and Data Center Accessory Uses depicted on the Land 
+Development Plan. Any mitigation materials or systems recommended 
+by the interim sound study shall be incorporated into the construction 
+plans for the use.  
+ 
+c. As-built Study:  
+ 
+i. Conducted six (6) months after issuance of the certificate of 
+occupancy and prior to the final escrow release for any land 
+development phase.  
+ 
+ii. Conducted every 5 years after issuance of the certificate of 
+occupancy.  
+ 
+iii. The Township may require additional testing, at the Applicant’s 
+expense, whenever substantial modifications are made to the 
+
+12/18/2026 DRAFT 
+facility or whenever a documented noise complaint indicates 
+potential noncompliance..  
+ 
+(4) The above requirements also apply to all Data Center Accessory Uses. 
+  
+k.   Aesthetic Treatments: 
+ 
+(1) All principal and accessory structures associated with a Data Center shall 
+be arranged, designed, and constructed to be harmonious and compatible 
+with the site and with the surrounding properties. 
+ 
+(2) Data Center campuses containing more than one building are encouraged to 
+provide a variety in building size, massing, siting, and appearance by 
+transitioning from smaller or lower buildings along street frontages to larger 
+and taller structures on the interior of the site. Consideration of topography 
+should be given to avoid placement of larger, taller, or more massive 
+buildings in a prominent location on the property or along a public street. 
+ 
+(3) External building materials shall be of colors that are low-reflective, subtle, 
+or earth tone. Fluorescent and metallic colors shall be prohibited on exterior 
+walls. 
+ 
+l. Energy:  
+ 
+(1) Electrical Grid Impact and Capacity Certification: Any application for a 
+Data Center that proposes connecting to the electric grid shall include 
+written documentation from the applicable electric service provider 
+confirming that sufficient electrical capacity is available to support the 
+proposed Data Center at full build-out and that the electric service provider 
+has agreed to provide such service. 
+ 
+The Capacity Certification documentation shall identify the anticipated 
+electrical load of the Data Center, including peak demand; the distribution 
+or transmission upgrades, if any, required to serve the facility; and the 
+expected schedule for providing service.  
+ 
+The applicant shall submit a statement identifying any known or reasonably 
+foreseeable impacts to electric rates; service quality, or power availability 
+for other users that are directly attributable to the Data Center project, 
+including any impacts disclosed by the electric service provider. 
+ 
+Any identified impacts shall be mitigated to the satisfaction of the 
+Township. Mitigation may include, but is not limited to:  
+ 
+a) infrastructure upgrades,  
+b) financial contributions,  
+c) load-management strategies, 
+
+12/18/2026 DRAFT 
+d) on-site generation or storage systems, or  
+e) operational modifications necessary to avoid adverse effects on 
+other ratepayers or users of the electric grid  
+ 
+(2) Independent Energy Generation Systems: Independent energy generation 
+systems shall be considered for the site with a feasibility report provided to 
+the Township. Any energy generation system designed or used to supply 
+power directly to a Data Center during normal operations, including solar, 
+wind, fossil fuel, or nuclear energy generating systems but excluding 
+Accessory Solar Energy Systems, shall meet the requirements in this 
+Ordinance as though such system is the principal use on the property, 
+regardless of whether such system is on the same property as the Data 
+Center principal structure.  
+ 
+(3) Power Lines and Data Center Electric Utility Substations:  
+ 
+a) Data Center Electric Utility Substations must include year-round 
+opaque landscaping or a screen wall a minimum of 10 feet in height 
+to minimize visual impact. 
+ 
+b) Electric Utility Substations on the same property as the Data Center 
+they serve must be located on the side or rear of a Data Center 
+Principal Building so they are screened from public view and must 
+not be located in a required front yard. On-site substations do not 
+require a buffer or screening between the Data Center Principal 
+Building and the substation.  
+ 
+c) Burying power lines serving the property is strongly encouraged. 
+On-site power lines of 34.5 kV and below must be buried.  
+ 
+d) The Data Center Electric Utility Substation shall be subject to 
+applicable zoning district setback requirements. Setbacks shall be 
+measured from the edge of the compound containing the substation 
+to the property boundary of the lot it occupies.  
+ 
+(4) Back-up Generators:  
+ 
+a) Testing/running back-up generators to ensure they are in good 
+operating order shall only be conducted on weekdays between 9:00 
+AM and 3:00 PM. 
+  
+b) Back-up Generators shall be screened and within a secure area.  
+ 
+c) Air Quality Restrictions on Backup Power Use. No Data Center 
+shall operate or test any backup power system when the Air Quality 
+Index (AQI) exceeds 70 (“Moderate”), as measured by the nearest 
+
+12/18/2026 DRAFT 
+official monitoring station operated by the Pennsylvania 
+Department of Environmental Protection (DEP) or the United States 
+Environmental Protection Agency (EPA) unless the system is a zero-
+emission device. AQI shall be determined using data from the 
+nearest state and federal monitoring stations. 
+ 
+(5) Lithium Batteries: Disclose location and quantity of lithium battery usage, 
+and safety precautions to prevent fire/explosions.  
+ 
+(6) All electric lines serving the facility shall be placed underground. 
+ 
+m.  Water and Wastewater. 
+ 
+(1) Data Centers and Data Center Accessory Uses shall connect to and be 
+served exclusively by a public water supply and public wastewater 
+collection and treatment systems. Applicants shall provide will serve letters 
+from the applicable wastewater and water suppliers. 
+ 
+(2) Water Conservation efforts such as reuse, recycling, or alternative cooling 
+for the facility shall be utilized in the facility. 
+ 
+(3) The applicant shall supply a water resources study that includes:  
+ 
+a. The projected water demands of the Data Center,  
+ 
+b. A description of how water will be used, including the amount or 
+proportion of water to be used for each purpose (e.g. cooling, 
+humidity control, fire suppression, and domestic usage), and  
+ 
+c. A description of the amount or portion of water that will be recycled, 
+reused or discharged and by what means and rate.  
+ 
+(4) The applicant shall demonstrate that there will be adequate means of 
+wastewater disposal, including domestic wastewater and wastewater used 
+for cooling or industrial purposes. Wastewater discharge or disposal shall 
+be approved by the public sewer provider and Department of Environmental 
+Protection. 
+ 
+n. Cooling System Requirements.  
+ 
+(1) Once-through cooling systems and high-loss evaporative cooling systems 
+that use potable water as the primary source are prohibited. 
+ 
+(2) Data centers shall utilize one or more of the following to minimize water 
+usage demand:  
+ 
+
+12/18/2026 DRAFT 
+a. Air-cooled systems;  
+b. Closed-loop liquid cooling;  
+c. Direct-to-chip cooling;  
+d. Immersion cooling;  
+e. Two-Phase liquid cooling;  
+f. Hybrid systems designed to minimize water loss;  
+g. Or other emerging technologies that minimize water loss and thermal 
+impacts.  
+ 
+o. Safety: 
+ 
+(1) Any Data Center use proposing battery storage or any other device or group 
+of devices capable of storing energy in order to supply electrical energy at 
+a later time, whether the energy is stored for use on-site or off-site, shall 
+demonstrate compliance with National Fire Protection Association (NFPA) 
+Standard 855, Installation of Stationary Energy Storage Systems, or similar 
+standards and must include fire suppression systems designed specifically 
+for battery storage.  
+ 
+p. Emergency Management and Response. 
+ 
+(1) Owners of the Data Center shall submit an Emergency Response Plan (ERP) 
+that shall be prepared by an independent, qualified professional at the 
+Applicant’s expense and reviewed and approved by the Township's Fire 
+Chief and Emergency Management Coordinator. The plan shall include:  
+ 
+(a) The name, address and telephone number of a 24-hour local emergency 
+contact; signage visible at the access entrance. Signs shall include the 
+company name (if applicable), the owner/representative's name, the 
+telephone number, and the corresponding local power company's name 
+and telephone number.  
+ 
+(b) Document compliance with NFPA 1, NFPA 72, NFPA 75, NFPA 855 
+and all other applicable guidelines for fire safety.  
+ 
+(c) Include detailed procedures for fire suppression, containment, 
+ventilation, and evacuation; 
+ 
+(d) An evaluation of the access roads and hydrant locations within the site 
+to ensure suitable access for emergency equipment within the site; 
+ 
+(e) Ensure that all first responders receive training specific to the installed 
+system. Training shall be provided by the Applicant of the Data Center 
+and/or Commercial-Scale or Utility-Scale BESS on an annual basis or 
+as system upgrades or changes occur. 
+ 
+
+12/18/2026 DRAFT 
+(f) Provisions for annual fire safety inspections demonstrating compliance 
+with fire safety standards to be performed by a qualified professional 
+on behalf of the Data Center. 
+ 
+(g) The applicant shall coordinate with the Cumberland County Department 
+of Emergency Services 911 Coordinator to ensure there is adequate radio 
+coverage for emergency responders within the building based upon the 
+existing coverage levels of the Public Safety Radio Communications 
+System at the building exterior and shall install enhancement systems as 
+needed to meet compliance.  
+ 
+(h) Submit a plan and schedule to the Township for routine testing of 
+backup systems. Submit the testing results to the Township every six 
+(6) months. 
+ 
+(i) Include provision for a community evacuation and shelter in place plan.  
+ 
+(j) Include provisions for the 24-hour monitoring of systems within the 
+facility.  
+ 
+(2) A note shall be added to the land development plan that states, "Monroe 
+Township shall not assume liability for the adequacy of the ERP and 
+reserves the right to require additional documentation or certifications to 
+confirm compliance with national standards." 
+ 
+q. Environmental and Community Impact Analysis (ECIA). 
+ 
+Prior to the commencement of the conditional use hearing, the applicant shall 
+provide an environmental and community impact analysis. The environmental and 
+community impact analysis shall include:  
+ 
+(1) A narrative description of the nature of the on-site activities and operations, 
+including the market area served by the facility, the hours of operation of 
+the facility, the total number of employees on each shift, number of daily 
+client or vendor visits, the times, frequencies, and types of vehicle trips 
+generated, the types of materials stored and the duration period of storage 
+of materials.  
+ 
+(2) A site plan of the property indicating the location of proposed 
+improvements, flood plains, wetlands, waters of the Commonwealth and 
+cultural and historic resources on the property and within 500 feet of the 
+boundaries of the property.  
+ 
+(3) An evaluation of the potential impacts of the proposed use, both positive 
+and negative, upon:  
+ 
+(a) Emergency services and fire protection,  
+
+12/18/2026 DRAFT 
+(b) Water supply 
+(c) Sewage disposal,  
+(d) Solid waste disposal,  
+(e) School facilities and school district budget, and  
+(f) Municipal revenues and expenses.  
+(g) Electrical capacity and alternatives, and  
+(h) Broadband connectivity and capacity  
+ 
+(4) Environmental impacts that are likely to be generated (e.g., odor, noise, 
+smoke, dust, litter, glare, heat islands, vibration, electrical disturbance, 
+wastewater, stormwater, solid waste, drought etc.) and specific measures 
+employed to mitigate or eliminate any negative impacts. The applicant shall 
+further furnish evidence that the impacts generated by the proposed use fall 
+within acceptable levels, as regulated by applicable laws and ordinances.  
+ 
+r. Environmental Impact Assessment (EIS).  
+ 
+An Environmental Impact Assessment shall be performed. The assessment shall be 
+prepared by a professional engineer, ecologist, environmental planner, or other 
+qualified individual. An assessment shall include a description of the proposed use, 
+including location, relationship to other projects or proposals, with adequate data 
+and detail for the Township to assess the environmental impact. The assessment 
+shall also include a comprehensive description of the existing environment and 
+probable future effects of the proposal. The description shall focus on the elements 
+of the environment most likely to be affected as well as potential regional effects 
+and ecological interrelationships. At a minimum, the assessment shall include an 
+analysis of the items listed below regarding the impact of the proposed use and the 
+mitigation of any such impacts. The assessment shall also include a detailed 
+examination of public resources most likely impacted by the development plan and 
+include the following focus areas: 
+ 
+1. Air pollution impacts due to emissions from vehicles (including during idle 
+times), backup generators and equipment operations. The applicant shall 
+identify all stationery and mobile sources of fine particulate matter (PM2.5), 
+volatile organic compounds, and nitrogen oxides at the site. The applicant 
+shall specify best management practices for preventing and reducing the 
+concentration of air-polluting emissions at the site.  
+ 
+2. The potential for public nuisance to residents resulting from operations and 
+truck traffic, including noise, glare, light, heat island and visual obstacles, 
+exists.  
+ 
+3. Consistency with the municipal and county comprehensive plan. The 
+applicant shall submit an assessment report of the impact of the proposed 
+
+12/18/2026 DRAFT 
+use on the goals of the respective plans. Where the proposed use conflicts 
+with the comprehensive plan, the assessment report shall identify mitigation 
+measures that may be undertaken to offset any degradation, diminution, or 
+depletion of public natural resources.  
+ 
+4. Additional considerations. The following shall also be addressed:  
+ 
+a. Alternative analysis. A description of alternatives to the impacts.  
+ 
+b. Adverse impacts. A statement of any adverse impacts that cannot be 
+avoided.  
+ 
+c. Impact minimization. Environmental protection measures, procedures, 
+and schedules to minimize damage to critical impact areas during and 
+after construction, including design considerations.  
+ 
+d. Mitigation steps. A listing of steps/structural controls proposed to 
+minimize damage to the site before and after construction.  
+ 
+5. Critical impact areas. In addition to the above, plans should include any 
+area, condition, or feature that is environmentally sensitive or that, if 
+disturbed during construction, would have an adverse impact on the 
+environment.  
+ 
+a. Critical impact areas include, but are not limited to, floodplains, 
+riparian buffers, streams, wetlands, slopes greater than 15%, highly 
+acid or highly erodible soils, hydric soils, hydrologic soil groups, areas 
+of high-water table, and mature stands of native vegetation and aquifer 
+recharge and discharge areas.  
+ 
+b. A statement of impact upon critical areas and of adverse impacts that 
+cannot be avoided.  
+ 
+c. Environmental protection measures, procedures, and schedules to 
+minimize damage to critical impact areas during and after construction.  
+ 
+6. Evidence that the disposal of materials will be accomplished in a manner 
+that complies with local, state and federal regulations.  
+ 
+ 
+ 
+
+12/18/2026 DRAFT 
+s. Threatened & Endangered Species.  
+ 
+1. PNDI: A Pennsylvania Natural Heritage Program study (PNDI Receipt) 
+dated within two years of the submission of an application for conditional 
+use/special exception or subdivision and land development, whichever is 
+first, as well as any state agency clearance letters required thereby, shall be 
+provided to the municipality.  
+ 
+2. Compliance: The applicant shall comply with all measures directed by the 
+clearance letters to avoid, minimize, or mitigate impacts to endangered, 
+threatened, and special concern species and their habitat.  
+ 
+t. Riparian Forest Buffer Area.  
+ 
+Data Centers subject to the requirements of this Section must satisfy the stricter of 
+the requirements of the Township’s Stormwater Management Ordinance No. 2002-
+01 Section 305 Riparian Buffers, or of 25 Pa. Code 102.14, Riparian Buffer 
+Requirements. 
+ 
+1. For purposes of this Section, a riparian buffer is an area of permanent 
+vegetation along a waterway that is left undisturbed to allow for the natural 
+succession of native vegetation. A riparian forest buffer is a type of riparian 
+buffer that consists predominantly of native trees, shrubs, and forbs, 
+providing at least 60% uniform canopy cover.  
+ 
+2. Where the project site contains, is along, or is within 150 feet of a perennial 
+or intermittent river, stream, or creek, lake, wetland, floodplain, pond, or 
+reservoir, whether natural or artificial, the use will be subject to the 
+requirements of this Section and shall, in accordance with the requirements 
+of this subsection, do one of the following:  
+ 
+a. Protect an existing riparian forest buffer.  
+ 
+b. Convert an existing riparian buffer to a riparian forest buffer.  
+ 
+c. Establish a new riparian forest buffer.  
+ 
+3. Where a riparian forest buffer exists, it shall be left intact to meet the width 
+requirements in subsections (6) and (7). An existing riparian forest buffer 
+need not be altered to establish individual Zones I and 2 under subsection 
+(9).  
+ 
+4. Riparian buffers that consist predominantly of native woody vegetation that 
+do not satisfy the composition requirements for a riparian forest buffer in 
+subsection (1) or the width requirements in subsections (6) and (7) shall be 
+
+12/18/2026 DRAFT 
+enhanced or widened, or both, by additional plantings in open spaces around 
+existing native trees and shrubs to provide at least 60% uniform canopy 
+cover for the required width and shall be composed of zones in accordance 
+with subsection (9).  
+ 
+5. On sites without native woody vegetation, a riparian forest buffer providing 
+at least 60% uniform canopy cover shall be established to meet the width 
+requirements in subsections (6) and (7) and be composed of zones in 
+accordance with subsection (9).  
+ 
+6. The width of the riparian forest buffer shall be a minimum of 100 feet on 
+each side of the water body as measured from the top of the bank. The 
+boundary of the buffer shall follow the natural streambank or shoreline.  
+ 
+7. Measured within the 100-foot buffer, the following additional distances 
+shall be added to the minimum width of the riparian forest buffer:  
+ 
+a. 10 feet if the average slope is 10-15%,  
+b. 20 feet if the average slope is 16-17%,  
+c. 30 feet if the average slope is 18-20%,  
+d. 50 feet if the average slope is 21-23%,  
+e. 60 feet if the average slope is 24-25%, or  
+f. 70 feet if the average slope exceeds 25%. 
+  
+8. In the case or the presence of a nontidal wetland or vernal pond wholly or 
+partially within the riparian buffer area, an additional 25 feet shall be added 
+to the width of the riparian forest buffer area for that portion of the buffer 
+area along the wetland, floodplain, or pond.  
+ 
+9. A new riparian forest buffer or a converted riparian forest buffer shall be 
+composed of zones as follows:  
+ 
+a. Zone 1 shall begin at the top of the streambank or normal pool elevation 
+of a lake, pond, or reservoir and occupy a strip of land 50 feet in width, 
+measured horizontally on a line perpendicular from the top of the 
+streambank or normal pool elevation of a lake, pond, or reservoir. 
+Predominant vegetation must be composed of a variety of native 
+riparian tree species identified in Appendix C. I of the PA Department 
+of Environmental Protection Guidance Document 394-5600-001, 
+entitled Riparian Forest Buffer Guidance.  
+ 
+b. Zone 2 shall begin at the landward edge of Zone 1 and occupy an 
+additional strip of land a minimum of 50 feet in width, measured 
+horizontally on a line perpendicular from the top of the streambank or 
+normal pool elevation of a lake, pond, or reservoir. Predominant 
+
+12/18/2026 DRAFT 
+vegetation must be composed of a variety of native riparian trees and 
+small tree/shrub species identified in Appendix C.1 of the PA 
+Department of Environmental Protection Guidance Document, 394-
+5600-001, entitled Riparian Forest Buffer Guidance.  
+ 
+10. No earth disturbance, land development, or storing or stockpiling of 
+materials shall occur within the riparian forest buffer area.  
+ 
+11. In the management of riparian buffers, noxious weeds and invasive species 
+shall be removed or controlled to the greatest extent possible.  
+ 
+12. Existing, converted, and newly established riparian buffers, including 
+access easements, must be protected in perpetuity through deed description, 
+conservation casement, permit conditions, or any other mechanisms that 
+ensure the long-term functioning and integrity of the riparian buffer.  
+ 
+13. The riparian buffer shall be designated on the final subdivision and/or land 
+development plan.  
+ 
+u.  Parking. 
+ 
+1. One (1) parking space per employee on the largest shift is required, plus an 
+additional 3 visitor spaces or spaces to accommodate the maximum number 
+of daily client and vendor / visitors, whichever is greater. 
+ 
+v. Expansion Cap. 
+ 
+1. Approval of a Data Center conditional use shall not create a vested right to 
+expand or modify the facility beyond the scope expressly authorized.  
+2. Any expansion, intensification, or modification of an approved Data Center 
+facility in the original conditional use approval shall require a new 
+conditional use application if it results in any of the following:  
+ 
+a. An increase in total building square footage exceeding 10% of the 
+approved conditional use.  
+ 
+b. An increase in approved electrical load exceeding 10% of the load 
+authorized in the original conditional use approval.  
+ 
+c. Installation of generators exceeding the number disclosed and 
+approved during the original approval process.  
+ 
+d. A change in cooling technology from the system approved as part of 
+the original application.  
+
+12/18/2026 DRAFT 
+ 
+e. An increase in water withdrawal or consumptive use beyond the levels 
+identified in the approved water feasibility study.  
+f. Operational intensification includes, but is not limited to, replacement 
+or installation of information technology equipment, cooling systems, 
+electrical equipment, or other infrastructure that increases approved 
+power demand, cooling demand, water consumption, generator 
+capacity, or environmental impacts.  
+ 
+w. Decommissioning/Removal. 
+ 
+1. Applicants shall submit a decommissioning plan for removal of obsolete 
+equipment and site restoration at the end of the facility’s operational life. 
+Such plan shall address dismantling and removal of all equipment and 
+appurtenances related thereto, including but not limited to special cabling 
+and electrical components, electronic equipment, special cooling 
+equipment, special power generation, batteries and other associated 
+facilities from the property to a condition where the building and property 
+may be reused for another purpose. These provisions are intended to ensure 
+compatibility with surrounding land uses, maintain long-term land use 
+flexibility, and promote the orderly reuse or redevelopment of the property.  
+ 
+2. Prior to issuance of a certificate of occupancy for a Data Center, the owner 
+shall provide financial security, in the form and amount of a bond, 
+irrevocable letter of credit, or other financial security acceptable to the 
+Township, to secure the expense of decommissioning, dismantling, 
+removing and disposal of the Data Center specific components and 
+equipment, in the amount of 110% of the estimated decommissioning cost 
+minus the salvageable value of the Data Center. The Township reserves the 
+right to review once every five (5) years an engineer’s new estimate of 
+probable cost of decommissioning, which shall be submitted for approval 
+in the same manner as the initial submission. The bond, letter of credit, or 
+other financial security acceptable to the Township shall be increased or 
+decreased, as appropriate, upon a finding by the Board of Supervisors that 
+the new estimate appropriately addresses the probable cost of 
+decommissioning. The owner of the Data Center shall pay for all fees 
+associated with the review and approval of each such decommissioning cost 
+estimate by the Township Engineer.  
+ 
+3. The owner of the Data Center shall have twelve (12) months from the 
+cessation or abandonment of the operation of the Data Center in which to 
+implement the decommissioning plan. If the owner of the Data Center fails 
+to dismantle and remove components within the established timeframes, the 
+Township may complete the dismantling and removal at the expense of the 
+owner of the Data Center and/or the owner(s) of the lot(s), regardless of 
+whether such expense exceeds the financial security provided in accordance 
+
+12/18/2026 DRAFT 
+with Subsection w.2 above. For work performed by the Township and/or at 
+the Township’s expense for the dismantling and/or removal in excess of the 
+financial security, the Township may place one or more liens against the 
+lot(s) occupied by any component of the Data Center as permitted by the 
+laws of the Commonwealth of Pennsylvania and each lot shall be jointly 
+and severally liable for the same to the extent allowed by the laws of the 
+Commonwealth of Pennsylvania. The Township may authorize one twelve 
+(12) month extension of such time for cause shown by the owner of the Data 
+Center.  
+ 
+4. The owner of the Data Center is required to notify the Township 
+immediately upon cessation or abandonment of the operation of the Data 
+Center. If the Data Center does not operate for six (6) months continuously 
+(exclusive of initial construction), operations shall be deemed to have 
+ceased. If the owner of the Data Center notifies the Township with a written 
+plan to bring the system back into operation, the Township may toll this six 
+(6) month period and shall notify the Data Center owner of its decision 
+within forty-five (45) business days of receipt of the Data Center owner's 
+notice.  
+ 
+y.  Community Benefits Agreement (CBA) – SOLICITOR TO REVIEW  
+ 
+The Township and developer shall enter into a Community Benefits Agreement. 
+The purpose of this Agreement is: for the developer, in conjunction with the 
+Township, to provide for a concerted and coordinated effort to maximize the 
+design, economic and educational benefits of the Project for the Township and its 
+residents, businesses and community stakeholders; to minimize the environmental 
+impact of the Project on the community; and to assist the Township and community 
+in their efforts related to environmental sustainability, workforce development and 
+local job growth, business development and technical assistance, infrastructure 
+improvements and other similar matters as identified within the agreement. 
+  
+1. The CBA shall also establish terms relating to financial reimbursement for 
+regular 3rd party compliance inspections and reporting.  
+ 
+z. Performance and Mitigation. 
+  
+The developer is required to meet the following Performance and Mitigation 
+requirements. 
+ 
+1. Infrastructure loading and mitigation: The developer will provide for the mitigation 
+of physical burdens on the Township’s public works and safety systems, as 
+identified in the ECIA, including: 
+ 
+a. Transportation Systems: Improvements to road geometry or signalization to 
+accommodate heavy-vehicle trips during construction and operational 
+shifts. 
+
+12/18/2026 DRAFT 
+b. Public Safety Utility Support: Implementation of building-wide signal 
+enhancement systems for emergency responder radio coverage and 
+specialized fire protection systems for electrical high—load environments. 
+c. Site Environmental Controls: Physical mitigation measures for noise 
+attenuation (acoustical barriers), Vibrations, air quality management (PM 
+2.5 and nitrogen dioxide mitigation), and heat island reduction through 
+enhanced landscaping and stormwater heat dissipation. 
+ 
+2. Utility Capacity Caps and Operational Limits. To maintain the integrity of regional 
+utility networks and ensure service reliability for existing residential and 
+commercial users, the maximum allowable service loads are: 
+ 
+a. Hydraulic Capacity Limits: If the ECIA indicates that cooling demands 
+exceed available public capacity, the Developer shall be required to 
+implement emerging technologies that minimize water loss/over-
+consumption. 
+ 
+3. Reconciliation and Engineering Standards: All mitigation measures and service 
+caps must be supported by the technical data provided in the ECIA. 
+ 
+a.  Fiscal mitigation steps shall be calculated based on the actual cost of service 
+provision for any identified deficits in municipal, emergency services or 
+school district budgets. 
+ 
+Article III.  Update to Table 3.01, Permissible Uses. 
+ 
+Table 3.01, Permissible Uses shall be updated to include "Data Center and Data Center 
+Accessory Uses" as a Conditional Use in the "Industrial" (I) and "Highway Commercial" 
+(HC) zoning districts. 
+ 
+Article IV. Add Subsection 23 to Section 3.06(A) as follows: 
+ 
+i. Accessories to Data Centers. On lots where Data Centers have been permitted as 
+Conditional Uses, the following supplemental Use regulations apply: 
+ 
+1. Utilities serving the Data Center.  
+ 
+2. Utility lines serving the Data Center.  
+ 
+3. Electrical substations serving the Data Center.  
+ 
+4. Energy generation facilities serving the Data Center.  
+ 
+5. Pump stations serving the Data Center.  
+ 
+6. Water towers, mechanical equipment and environmental controls (air conditioners 
+or cooling towers, fire suppression, etc.) serving the Data Center.  
+
+12/18/2026 DRAFT 
+ 
+7. Redundant/backup power supplies serving the Data Center.  
+ 
+8. Redundant data communications connections Serving the Data Center.  
+ 
+i.  High security when located on the same tract or assemblage of adjacent parcels 
+developed as a unified development for a Data Center including, but not limited to, 
+perimeter security fencing, monitored security cameras covering the perimeter 
+security fencing and exterior property, and licensed security guards. 
+ 
+Article V.  Effective Date. 
+ 
+This Ordinance shall be effective immediately upon enactment. 
+ 
+Article VI.  Relationship to Other Ordinances 
+ 
+All other Ordinances, parts of Ordinances or parts of Resolutions inconsistent herewith 
+shall be and the same expressly are repealed. 
