@@ -106,8 +106,14 @@ SITES = [
     ("pittsburgh-allegheny", "City of Pittsburgh", "Allegheny", [
         ("https://www.pittsburghpa.gov/sitemap.xml", "Zoning Board of Adjustment",
          {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/ZBA-Agendas/"}),
+        # Dec 28, 2026: Planning Commission meeting pages sit under /PC-Agendas/ (the old pattern matched none of them).
+        # Council public hearings filed there concern zoning text bills, not sites: left out.
         ("https://www.pittsburghpa.gov/sitemap.xml", "Planning Commission",
-         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/Planning-Commission"})]),
+         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/(PC-Agendas|Planning-Commission)/(?!City-Council)"}),
+        # Development Activities Meetings: the developer's presentation (site plan, renderings) shown to the neighborhood
+        # before a Planning Commission / ZBA / HRC filing; one page per meeting, presentations and staff reports beneath it
+        ("https://www.pittsburghpa.gov/sitemap.xml", "Development Activities Meeting",
+         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/DAM-agendas/"})]),
     # Philadelphia (Dec 2026): City Planning Commission public-meetings page. Civic Design Review packets (the developer's
     # full design submission for large projects, "<address>_1st review <date>") stay up only for the current month, so
     # they must be caught each month; findings letters and PCPC agendas stay up longer. Zoning board cases and permits
