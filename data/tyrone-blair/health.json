@@ -425,5 +425,12 @@
 "found": 127,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-28T21:02:49+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://tyroneboropa.com/agendas-minutes/: HTTPSConnectionPool(host='tyroneboropa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='tyroneboropa.com', port=443) at 0x7fc664915df0>, 'Connection to tyroneboropa.com timed out. (connect tim"
 }
 ]
