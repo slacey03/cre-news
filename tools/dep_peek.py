@@ -1,20 +1,23 @@
-"""Probe (read only): plan coverage, recent sheets, North Franklin pages."""
+"""Probe (read only): check suspect plan links; Upper Uwchlan AMID=56; North Franklin meetings."""
 import os, re, psycopg, requests
+from bs4 import BeautifulSoup
 c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-print("LINKS", c.execute("select count(*), count(distinct project_id) from plan_links").fetchone())
-print("DOCS", c.execute("select count(*), count(*) filter (where sheets>0) from plan_docs").fetchone())
-for r in c.execute("""select s.document_id, s.page, round(s.w), round(s.h), round(s.score::numeric,2), s.label, left(regexp_replace(coalesce(s.text,''),'\\s+',' ','g'),140), d.url,
-  (select string_agg(project_id, ',') from plan_links l where l.document_id=s.document_id and l.page=s.page)
-  from plan_sheets s join plan_docs x on x.document_id=s.document_id join documents d on d.id=s.document_id
-  where x.checked_at > now() - interval '30 hours' order by s.document_id, s.page""").fetchall():
-    print("SHEET", r)
+cols = [r[0] for r in c.execute("select column_name from information_schema.columns where table_name='projects'").fetchall()]
+print("PCOLS", cols)
+for pid in ["78ecb86187810727", "10ac4b2d849ad1cc", "530413311735a02e", "75c5b3d536ad8dd7"]:
+    r = c.execute("select * from projects where id=%s", (pid,)).fetchone()
+    print("PROJ", pid, str(r)[:300])
+    print("  LINKS", c.execute("select document_id, page, how, label from plan_links where project_id=%s", (pid,)).fetchall())
 UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"
-for u in ["https://northfranklin.org/", "https://northfranklin.org/robots.txt"]:
-    try:
-        r = requests.get(u, timeout=30, headers={"User-Agent": UA})
-        print("NF", u, r.status_code, len(r.text))
-        if u.endswith("/"):
-            for h in sorted(set(re.findall(r'href="([^"]+)"', r.text))):
-                if re.search(r'minute|agenda|meeting|plan|zoning|news|202', h, re.I): print("NFLINK", h)
-        else: print(r.text[:400])
-    except Exception as e: print("NF", u, e)
+s = requests.Session(); s.headers["User-Agent"] = UA
+print(s.get("https://www.upperuwchlan-pa.gov/robots.txt", timeout=30).text[:600])
+for u in ["https://www.upperuwchlan-pa.gov/Archive.aspx?AMID=56", "http://northfranklin.org/contact-north-franklin/meetings/"]:
+    r = s.get(u, timeout=30); print("PAGE", u, r.status_code, len(r.text))
+    soup = BeautifulSoup(r.text, "html.parser")
+    for sel in soup.find_all("select"):
+        lab = sel.find_previous("label")
+        print(" SELECT", sel.get("id"), lab.get_text(" ", strip=True) if lab else None)
+        for o in sel.find_all("option")[:60]: print("   OPT", o.get("value"), o.get_text(" ", strip=True)[:100])
+    for a in soup.find_all("a", href=True):
+        h = a["href"]
+        if re.search(r"ViewFile|\.pdf|minute|agenda|meeting|20\d\d", h, re.I): print(" A", h, a.get_text(" ", strip=True)[:80])
