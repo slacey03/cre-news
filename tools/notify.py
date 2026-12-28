@@ -308,9 +308,80 @@ def digest(conn, preview=False, owner_only=False):
     print(f"digest: sent={sent} opted_out={skipped} {'(dry run: no RESEND_API_KEY)' if not KEY else ''}")
 
 
+# ---------- weekly digest, sectioned layout (Dec 28 draft; sent only as an owner test until Seth approves) ----------
+SECTIONS = [("Retail, restaurants & hospitality", ["retail", "restaurant", "hotel/hospitality"], "commercial"),
+            ("Multifamily & residential", ["multifamily", "residential subdivision"], "residential"),
+            ("Industrial, warehouse, data centers & energy", ["industrial/warehouse"], "industrial"),
+            ("Office & medical", ["office", "medical"], "commercial"),
+            ("Mixed-use & redevelopment", ["mixed-use", "redevelopment property"], "commercial"),
+            ("Zoning changes", ["zoning text or map amendment"], "zoning")]
+SHORT = {"Retail, restaurants & hospitality": "Retail", "Multifamily & residential": "Residential",
+         "Industrial, warehouse, data centers & energy": "Industrial", "Office & medical": "Office/medical",
+         "Mixed-use & redevelopment": "Mixed-use", "Zoning changes": "Zoning changes"}
+# Paperwork, not a project: kept in the counts, left out of the top lists
+PAPERWORK = re.compile(r"financial security|letter of credit|escrow|improvement (guarantee|security)|maintenance (guarantee|bond)"
+                       r"|bond (release|reduction)|(security|guarantee) (release|reduction)|time extension|extension of time"
+                       r"|request(s|ed)? (for )?(an )?extension|deadline extension", re.I)
+
+
+def paperwork(r):
+    return bool(PAPERWORK.search(" ".join(str(x or "") for x in [r["name"], r["request"]])))
+
+
+def digest_v2_html(rows, token=None):
+    week = TODAY - timedelta(days=7)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+    new = [r for r in rows if r["found_at"] and r["found_at"] >= cutoff and r["last_seen"] and r["last_seen"] >= TODAY - timedelta(days=RECENT_DAYS)
+           and r["category"] not in ("residential minor", "property maintenance")]
+    decided = [r for r in rows if r["status"] in ("approved", "denied", "withdrawn") and r["last_seen"] and r["last_seen"] >= week]
+    def weight(r): return (float(r["square_feet"] or 0) + float(r["acres"] or 0) * 20000, r["last_seen"])
+    counties = {}
+    for r in new:
+        counties[r["county"] or "Other"] = counties.get(r["county"] or "Other", 0) + 1
+    ctext = ", ".join(f"{c} {n}" for c, n in sorted(counties.items(), key=lambda x: -x[1])[:6])
+    counts = [(name, sum(r["category"] in cats for r in new)) for name, cats, _ in SECTIONS]
+    glance = " &nbsp;·&nbsp; ".join(f"<b style='color:{INK}'>{SHORT[n]}</b> {c}" for n, c in counts)
+    intro = (f"<b>{len(new):,} new projects</b> surfaced in Pennsylvania municipal records this week, and {len(decided)} got a decision."
+             + (f"<br>Most active counties: {e(ctext)}." if ctext else "")
+             + f'<div style="margin-top:12px;padding:10px 12px;background:#f4f6f8;border:1px solid {RULE};font:13px/1.7 Arial,sans-serif;color:{SOFT}">{glance}</div>')
+    sec = lambda t, n: (f'<tr><td style="padding:26px 0 6px;border-bottom:2px solid {NAVY}">'
+                        f'<span style="font:700 13px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:{NAVY}">{e(t)}</span>'
+                        f'<span style="font:13px Arial,sans-serif;color:{SOFT}"> &nbsp;{n} new</span></td></tr>')
+    more = lambda g, label: (f'<tr><td style="padding:10px 0 0;font:13px Arial,sans-serif"><a href="{e(SITE + "/dashboard?" + urllib.parse.urlencode({"f": json.dumps({"group": g, "range": "90"}, separators=(",", ":"))}))}" '
+                             f'style="color:{NAVY};font-weight:600">See all {e(label)} on the dashboard &rarr;</a></td></tr>')
+    body = ""
+    for (name, cats, g), (_, n) in zip(SECTIONS, counts):
+        top = sorted([r for r in new if r["category"] in cats and not paperwork(r)], key=weight, reverse=True)[:5]
+        if not top:
+            continue
+        label = {"commercial": "commercial projects", "residential": "residential projects", "industrial": "industrial projects", "zoning": "zoning changes"}[g]
+        body += sec(name, n) + "".join(card(r) for r in top) + more(g, label)
+    top_dec = sorted([r for r in decided if r["category"] in BIG and not paperwork(r)], key=weight, reverse=True)[:8]
+    if top_dec:
+        body += sec("Decisions this week", len(decided)) + "".join(card(r, (r["status"] or "").title()) for r in top_dec)
+    body += f'<tr><td style="padding:22px 0 0;font:14px Arial,sans-serif"><a href="{SITE}/dashboard" style="color:{NAVY};font-weight:600">Open the full dashboard &rarr;</a></td></tr>'
+    title = f"Pennsylvania development, week of {week.strftime('%b %-d')}"
+    return title, wrap(title, intro, body, footer(token, "digest")), len(new)
+
+
+def digest_v2_test(conn):
+    """Owner-only test send of the sectioned layout. Members keep getting the current digest."""
+    import hashlib
+    rows = load(conn)
+    owner = {h for (h,) in conn.execute("select email_hash from members where note ilike '%(owner)%'")}
+    sent = 0
+    for uid, email, on, tok in recipients(conn, "digest"):
+        if hashlib.sha256(email.strip().lower().encode()).hexdigest() not in owner:
+            continue
+        tok = token_for(conn, uid, tok); conn.commit()
+        title, doc, n = digest_v2_html(rows, tok)
+        sent += send(email, f"[Preview] ZoningTrack weekly: {n:,} new PA projects", doc, tok, "digest")
+    print(f"digest v2 test: sent={sent}")
+
+
 if __name__ == "__main__":
     conn = connect()
     OWNER.update(h for (h,) in conn.execute("select email_hash from members where note ilike '%(owner)%'"))
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
     {"alerts": alerts, "digest": digest, "preview": lambda c: digest(c, preview=True),
-     "test-digest": lambda c: digest(c, owner_only=True)}[mode](conn)
+     "test-digest": lambda c: digest(c, owner_only=True), "test-digest-v2": digest_v2_test}[mode](conn)
