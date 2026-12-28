@@ -5,7 +5,7 @@ c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
 cols = [r[0] for r in c.execute("select column_name from information_schema.columns where table_name='projects'").fetchall()]
 print("PCOLS", cols)
 for pid in ["78ecb86187810727", "10ac4b2d849ad1cc", "530413311735a02e", "75c5b3d536ad8dd7"]:
-    r = c.execute("select * from projects where id=%s", (pid,)).fetchone()
+    r = c.execute("select id, name, address, applicant from pipeline where id::text=%s", (pid,)).fetchone()
     print("PROJ", pid, str(r)[:300])
     print("  LINKS", c.execute("select document_id, page, how, label from plan_links where project_id=%s", (pid,)).fetchall())
 UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"
