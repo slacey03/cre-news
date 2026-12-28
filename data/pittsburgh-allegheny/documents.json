@@ -44,6 +44,21 @@
   "title": "Download PDF (71KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/309-greenfield-avenue-109-of-2026.pdf"
  },
+ "agenda0186eeb1ec14": {
+  "board": "Development Activities Meeting",
+  "chars": 4770,
+  "collected_at": "2026-12-28T15:17:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-19",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-BGC-November-19-2026",
+  "title": "408_n_pacific_dam_board.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/dam-presentations/408_n_pacific_dam_board.pdf"
+ },
  "agenda01c9de36c0f0": {
   "board": "Zoning Board of Adjustment",
   "chars": 3995,
@@ -104,6 +119,21 @@
   "title": "Download pdf (160KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-8-6-zba-agenda-updated.pdf"
  },
+ "agenda0582f7067692": {
+  "board": "Planning Commission",
+  "chars": 2523,
+  "collected_at": "2026-12-28T15:19:32+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-15-2026",
+  "title": "Download Agenda (PDF, 440KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/planning-commission-2026-12-15-agenda-updated.pdf"
+ },
  "agenda068373e0ec25": {
   "board": "Zoning Board of Adjustment",
   "chars": 973,
@@ -133,6 +163,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-October-15-2026/Applications/BDA-2026-07250-5401-Centre-Avenue",
   "title": "Download pdf (7MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-07250_5401-centre-ave_zba-2026-10-15.pdf"
+ },
+ "agenda08db0ec270da": {
+  "board": "Development Activities Meeting",
+  "chars": 5268,
+  "collected_at": "2026-12-28T15:15:33+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-South-Side-Flats-October-15-2026/DAM-Report-2018-East-Carson-St-Windows",
+  "title": "ss-flats-2026-10-15-2018-e-carson-st-windows-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/south-side-flats/ss-flats-2026-10-15-2018-e-carson-st-windows-hrc.pdf"
  },
  "agenda0addd0de4d36": {
   "board": "Zoning Board of Adjustment",
@@ -299,6 +344,36 @@
   "title": "Download PDF (378KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-02055_rockland-ave_zba-2026-7-16.pdf"
  },
+ "agenda193e7c72c548": {
+  "board": "Development Activities Meeting",
+  "chars": 1678,
+  "collected_at": "2026-12-28T15:18:53+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-CASGED-December-3-2026",
+  "title": "casged-dam-_-20261203.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/casged-dam-_-20261203.pdf"
+ },
+ "agenda1b4be8eff4f5": {
+  "board": "Development Activities Meeting",
+  "chars": 2102,
+  "collected_at": "2026-12-28T15:15:51+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-28",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-October-28-2026/DAM-Notice-by-ACCA",
+  "title": "acca-dam_20261028.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/acca-dam_20261028.pdf"
+ },
  "agenda1c9184bce019": {
   "board": "Zoning Board of Adjustment",
   "chars": 2834,
@@ -313,6 +388,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-September-10-2026/September-10-2026-ZBA-Agenda",
   "title": "Download pdf (123KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-9-10-zba-agenda.pdf"
+ },
+ "agenda1db723edbb21": {
+  "board": "Development Activities Meeting",
+  "chars": 4145,
+  "collected_at": "2026-12-28T15:18:06+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-November-23-2026",
+  "title": "central-northside-2026-11-23-\u2013-1321-reddour-st-\u2013-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/central-northside-2026-11-23-\u2013-1321-reddour-st-\u2013-hrc.pdf"
  },
  "agenda1e990efb3d01": {
   "board": "Zoning Board of Adjustment",
@@ -509,6 +599,21 @@
   "title": "Download PDF (154KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/322-4th-avenue-117-of-2026.pdf"
  },
+ "agenda2c4d386daf19": {
+  "board": "Planning Commission",
+  "chars": 3059,
+  "collected_at": "2026-12-28T15:16:20+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-3-2026/Agenda",
+  "title": "planning-commission-2026-11-03-agenda.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-3-2026/planning-commission-2026-11-03-agenda.pdf"
+ },
  "agenda2c9096745f0f": {
   "board": "Zoning Board of Adjustment",
   "chars": 2349,
@@ -689,6 +794,21 @@
   "title": "Download pdf (170KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/3101-liberty-penn-avenue-84-of-2026.pdf"
  },
+ "agenda37a07cada65a": {
+  "board": "Development Activities Meeting",
+  "chars": 4226,
+  "collected_at": "2026-12-28T15:18:40+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Manchester-Development-Activities-Meeting-December-2-2026/Staff-Report",
+  "title": "2026-12-02-manchester-dam-fence-1100-1102-liverpool-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/manchester/2026-12-02-manchester-dam-fence-1100-1102-liverpool-hrc.pdf"
+ },
  "agenda38957df2c4eb": {
   "board": "Zoning Board of Adjustment",
   "chars": 1168,
@@ -749,6 +869,21 @@
   "title": "Download pdf (117KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/4506-penn-avenue-129-of-2026.pdf"
  },
+ "agenda3cc337fc0731": {
+  "board": "Planning Commission",
+  "chars": 2714,
+  "collected_at": "2026-12-28T15:17:20+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-17-2026/Agenda",
+  "title": "planning-commission-2026-11-17-agenda_revised.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-17-2026/planning-commission-2026-11-17-agenda_revised.pdf"
+ },
  "agenda3ed5e49b1ccf": {
   "board": "Zoning Board of Adjustment",
   "chars": 1349,
@@ -778,6 +913,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-September-17-2026/Decisions/BDA-2026-05040-425-Catoma-St-Decision",
   "title": "Download pdf (105KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/425-catoma-street-112-of-2026.pdf"
+ },
+ "agenda4076eb77959e": {
+  "board": "Planning Commission",
+  "chars": 953,
+  "collected_at": "2026-12-28T15:16:08+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-3-2026/Presentations/Presentation-for-DCP-ZDR-2025-05734-1100-5th-Ave",
+  "title": "presentation-for-dcp-zdr-2025-05734-1100-5th-ave-2026-11-03.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-3-2026/presentation-for-dcp-zdr-2025-05734-1100-5th-ave-2026-11-03.pdf"
  },
  "agenda4082fc85138f": {
   "board": "Zoning Board of Adjustment",
@@ -1064,6 +1214,51 @@
   "title": "Download PDF (422KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/dcp-zdr-2020-13045-1418-termon-ave-zba-2026-08-20.pdf"
  },
+ "agenda5380079b4560": {
+  "board": "Planning Commission",
+  "chars": 2391,
+  "collected_at": "2026-12-28T15:19:40+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 15,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-15-2026",
+  "title": "presentation-for-dcp-zdr-2025-05734-1100-5th-ave-2026-12-15.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/presentation-for-dcp-zdr-2025-05734-1100-5th-ave-2026-12-15.pdf"
+ },
+ "agenda543fb99c7156": {
+  "board": "Development Activities Meeting",
+  "chars": 3801,
+  "collected_at": "2026-12-28T15:15:56+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-28",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-October-28-2026/DAM-Report-Central-Northside-1222-Palo-Alto-St-HRC",
+  "title": "central-northside-2026-10-28-\u2013-1222-palo-alto-st-\u2013-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/central-northside-2026-10-28-\u2013-1222-palo-alto-st-\u2013-hrc.pdf"
+ },
+ "agenda565860d8a8e6": {
+  "board": "Development Activities Meeting",
+  "chars": 2079,
+  "collected_at": "2026-12-28T15:16:59+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Oakland-November-9-2026",
+  "title": "DAM Notice Flyer (PDF, 99KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/oakland/11-09-26-oakland-dam-notice-flyer.pdf"
+ },
  "agenda57e24ed17e82": {
   "board": "Zoning Board of Adjustment",
   "chars": 919,
@@ -1094,6 +1289,36 @@
   "title": "Download pdf (1MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-03534_1345-windermere-dr_zba-2026-6-11.pdf"
  },
+ "agenda58b1e126630d": {
+  "board": "Development Activities Meeting",
+  "chars": 11871,
+  "collected_at": "2026-12-28T15:15:45+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 25,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-South-Side-Flats-October-15-2026",
+  "title": "ss-flats-1100-bingham-st-multi-suite-residential-dam-slide-deck-presentation.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/south-side-flats/ss-flats-1100-bingham-st-multi-suite-residential-dam-slide-deck-presentation.pdf"
+ },
+ "agenda5aa15be6aa04": {
+  "board": "Development Activities Meeting",
+  "chars": 532,
+  "collected_at": "2026-12-28T15:16:02+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-28",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-October-28-2026",
+  "title": "presentation-central-northside-1220-palo-alto-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation-central-northside-1220-palo-alto-hrc.pdf"
+ },
  "agenda5ad1a664cca9": {
   "board": "Zoning Board of Adjustment",
   "chars": 944,
@@ -1123,6 +1348,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-January-14-2027",
   "title": "Download PDF (3MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-09932_4765-liberty-ave_zba-2027-1-14.pdf"
+ },
+ "agenda5cc6bc5098e7": {
+  "board": "Planning Commission",
+  "chars": 5323,
+  "collected_at": "2026-12-28T15:17:15+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-17-2026/Plan-of-Lots",
+  "title": "11-17-2026-plan-of-lots-plans.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-17-2026/11-17-2026-plan-of-lots-plans.pdf"
  },
  "agenda5ea2580331ee": {
   "board": "Zoning Board of Adjustment",
@@ -1168,6 +1408,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-July-2-2026",
   "title": "Download PDF (775KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/dcp-lot-2026-00132-411-taylor-street-zba-2026-07-02.pdf"
+ },
+ "agenda61229815a194": {
+  "board": "Planning Commission",
+  "chars": 55028,
+  "collected_at": "2026-12-28T15:19:33+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 53,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-15-2026",
+  "title": "pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf"
  },
  "agenda64a592c38987": {
   "board": "Zoning Board of Adjustment",
@@ -1244,6 +1499,51 @@
   "title": "Download PDF (182KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-01379_5742-holden_zba-2026-6-11.pdf"
  },
+ "agenda668ba0fb67f8": {
+  "board": "Planning Commission",
+  "chars": 2203,
+  "collected_at": "2026-12-28T15:18:17+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 26,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026/New-page/Presentation-for-BDA-2026-02153-\u2013-2560-Smallman-St.",
+  "title": "bda-2026-02153-2560-smallman_pc-hearing-presentation-2026-12-01.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/bda-2026-02153-2560-smallman_pc-hearing-presentation-2026-12-01.pdf"
+ },
+ "agenda66c779d4684e": {
+  "board": "Development Activities Meeting",
+  "chars": 1161,
+  "collected_at": "2026-12-28T15:18:58+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 12,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-CASGED-December-3-2026",
+  "title": "presentation-east-allegheny-frontage-on-eagle-way-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation-east-allegheny-frontage-on-eagle-way-zba.pdf"
+ },
+ "agenda6797c3e12b98": {
+  "board": "Development Activities Meeting",
+  "chars": 7345,
+  "collected_at": "2026-12-28T15:14:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-29",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-1-ACCA-September-29-2026/DAM-Report-Central-Northside-113-\u2013-119-Guadalupe-Place-ZBA",
+  "title": "central-northside-2026-09-29-guadalupe-pl-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/central-northside-2026-09-29-guadalupe-pl-zba.pdf"
+ },
  "agenda68a558402a15": {
   "board": "Zoning Board of Adjustment",
   "chars": 3570,
@@ -1258,6 +1558,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-August-20-2026",
   "title": "Download PDF (147KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-8-20-zba-agenda-updated.pdf"
+ },
+ "agenda69a57a9b480d": {
+  "board": "Development Activities Meeting",
+  "chars": 4629,
+  "collected_at": "2026-12-28T15:19:05+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-December-9-2026/DAM-Report-Central-Northside-1511-Buena-Vista-St-HRC",
+  "title": "central-northside-2026-12-09-\u2013-1511-buena-vista-st-\u2013-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/central-northside-2026-12-09-\u2013-1511-buena-vista-st-\u2013-hrc.pdf"
  },
  "agenda6a4991fa1c6c": {
   "board": "Zoning Board of Adjustment",
@@ -1439,6 +1754,36 @@
   "title": "Download PDF (109KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/36-bascom-avenue-116-of-2026.pdf"
  },
+ "agenda7b7d5a0c6b94": {
+  "board": "Planning Commission",
+  "chars": 3208,
+  "collected_at": "2026-12-28T15:14:53+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-October-06-2026/Presentations/Presentation-for-DCP-MPZC-2025-00219-Zoning-Map-Amendment",
+  "title": "dcp-mpzc-2026-00219_1070-banksville-zoning-change-presentation-2026-10-06-updated.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-october-6-2026/dcp-mpzc-2026-00219_1070-banksville-zoning-change-presentation-2026-10-06-updated.pdf"
+ },
+ "agenda7baac92f4267": {
+  "board": "Development Activities Meeting",
+  "chars": 7095,
+  "collected_at": "2026-12-28T15:14:26+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-29",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-2-ACCA-September-29-2026",
+  "title": "central-northside-2026-09-29-1500-1502-monterey-st-zba-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/central-northside-2026-09-29-1500-1502-monterey-st-zba-hrc.pdf"
+ },
  "agenda7c3da2fee09d": {
   "board": "Zoning Board of Adjustment",
   "chars": 3228,
@@ -1484,6 +1829,21 @@
   "title": "Download PDF (480KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2025-01786_3412-ligonier-st_zba-2026-06-18.pdf"
  },
+ "agenda7d9c14dbca50": {
+  "board": "Development Activities Meeting",
+  "chars": 2664,
+  "collected_at": "2026-12-28T15:14:42+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-05",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-Greenfield-October-5-2026/DAM-Report-Greenfield-4255-Bristol-Street",
+  "title": "greenfield-2026-10-05-variance-for-2-unit-residential-4255-bristol-street-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/greenfield-2026-10-05-variance-for-2-unit-residential-4255-bristol-street-zba.pdf"
+ },
  "agenda7dd4b8b54b0d": {
   "board": "Zoning Board of Adjustment",
   "chars": 7193,
@@ -1498,6 +1858,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-November-12-2026",
   "title": "Download PDF (7MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-08398-7230-mcpherson-blvd-zba-2026-11-12.pdf"
+ },
+ "agenda811d98122b59": {
+  "board": "Planning Commission",
+  "chars": 2838,
+  "collected_at": "2026-12-28T15:14:07+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-22",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-September-22-2026",
+  "title": "council-bill-2026-0714-uc-e-pc-hearing-presentation-2026-09-22.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-sept-22-2026/council-bill-2026-0714-uc-e-pc-hearing-presentation-2026-09-22.pdf"
  },
  "agenda831ef6f5f0e2": {
   "board": "Zoning Board of Adjustment",
@@ -1589,6 +1964,21 @@
   "title": "Download pdf (642KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-09226_215-lelial-st_zba-request_c-1-1.pdf"
  },
+ "agenda8aec29aa3314": {
+  "board": "Development Activities Meeting",
+  "chars": 2241,
+  "collected_at": "2026-12-28T15:17:49+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-November-23-2026/DAM-Notice-by-ACCA",
+  "title": "acca-dam-notice-_-20261123-_-1321-redour.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/acca-dam-notice-_-20261123-_-1321-redour.pdf"
+ },
  "agenda8bfa22d2e0f2": {
   "board": "Zoning Board of Adjustment",
   "chars": 4466,
@@ -1603,6 +1993,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-November-12-2026",
   "title": "Download PDF (2MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-08471_6031-bunkerhill_zba-2026-11-12.pdf"
+ },
+ "agenda8cfc1dd9c173": {
+  "board": "Planning Commission",
+  "chars": 10200,
+  "collected_at": "2026-12-28T15:19:22+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-15-2026/Presentations/Presentation-for-BDA-2026-05516-Herrs-Island-Townhomes",
+  "title": "bda-2026-05516-700-waterfront_pc-hearing-pres-2026-12-15.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/bda-2026-05516-700-waterfront_pc-hearing-pres-2026-12-15.pdf"
  },
  "agenda8eb2aa3cf109": {
   "board": "Zoning Board of Adjustment",
@@ -1633,6 +2038,36 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-October-15-2026/Applications/BDA-2026-06054-808-Brookline-Boulevard",
   "title": "Download pdf (183KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-06054_808-brookline-blvd_zba-2026-10-15.pdf"
+ },
+ "agenda90347a942b0c": {
+  "board": "Planning Commission",
+  "chars": 18060,
+  "collected_at": "2026-12-28T15:17:10+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 39,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-17-2026/Presentations/PGH2050-PC-Briefing-Presentation-Section-1",
+  "title": "pgh2050-pc-briefing-presentation-section-1-2026-11-17.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-17-2026/pgh2050-pc-briefing-presentation-section-1-2026-11-17.pdf"
+ },
+ "agenda905f037f7c0e": {
+  "board": "Development Activities Meeting",
+  "chars": 1937,
+  "collected_at": "2026-12-28T15:18:42+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-02",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Manchester-Development-Activities-Meeting-December-2-2026/December-2-2026-DAM-Flyer",
+  "title": "12226-manchester-dam.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/manchester/12226-manchester-dam.pdf"
  },
  "agenda92d5832001fe": {
   "board": "Zoning Board of Adjustment",
@@ -1724,6 +2159,21 @@
   "title": "Download PDF (104KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/2618-brereton-street-125-of-2026.pdf"
  },
+ "agenda98b334a3f28b": {
+  "board": "Development Activities Meeting",
+  "chars": 1860,
+  "collected_at": "2026-12-28T15:19:17+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-December-9-2026/DAM-notice-by-ACCA",
+  "title": "acca-dam-notice-_-20261209-_-1511-buena-vista.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/acca-dam-notice-_-20261209-_-1511-buena-vista.pdf"
+ },
  "agenda9ac83292b08f": {
   "board": "Zoning Board of Adjustment",
   "chars": 7144,
@@ -1739,6 +2189,21 @@
   "title": "Download PDF (116KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/113-guadalupe-street-133-of-2026.pdf"
  },
+ "agenda9f7d2bd1a936": {
+  "board": "Development Activities Meeting",
+  "chars": 4749,
+  "collected_at": "2026-12-28T15:14:19+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-29",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 19,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-2-ACCA-September-29-2026",
+  "title": "presentation_central-northside_1500-1502-monterey-st_hrc_v03.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/3/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation_central-northside_1500-1502-monterey-st_hrc_v03.pdf"
+ },
  "agenda9f8ee12749de": {
   "board": "Zoning Board of Adjustment",
   "chars": 6239,
@@ -1753,6 +2218,36 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-December-10-2026",
   "title": "Download PDF (1MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-06813_4745-modoc-st_zba-2026-12-10.pdf"
+ },
+ "agendaa005f36df998": {
+  "board": "Planning Commission",
+  "chars": 9953,
+  "collected_at": "2026-12-28T15:18:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026",
+  "title": "bda-2026-05516-700-waterfront_pc-briefing-pres-2026-12-01.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/bda-2026-05516-700-waterfront_pc-briefing-pres-2026-12-01.pdf"
+ },
+ "agendaa0a649c64781": {
+  "board": "Development Activities Meeting",
+  "chars": 6707,
+  "collected_at": "2026-12-28T15:14:36+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-29",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-1-ACCA-September-29-2026",
+  "title": "presentation_central-northside_guadalupe-pl_zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/2/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation_central-northside_guadalupe-pl_zba.pdf"
  },
  "agendaa0e36f8437e5": {
   "board": "Zoning Board of Adjustment",
@@ -1799,6 +2294,21 @@
   "title": "Download PDF (132KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/49th-street-38-of-2026.pdf"
  },
+ "agendaa4fadf42056f": {
+  "board": "Development Activities Meeting",
+  "chars": 5570,
+  "collected_at": "2026-12-28T15:17:42+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-November-23-2026/Presentation-Central-Northside-1321-Reddour-St-HRC",
+  "title": "presentation-central-northside-1321-reddour-st-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation-central-northside-1321-reddour-st-hrc.pdf"
+ },
  "agendaa6e7265b7cf3": {
   "board": "Zoning Board of Adjustment",
   "chars": 900,
@@ -1844,6 +2354,21 @@
   "title": "Download PDF (594KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-11573_5507-dunmoyle-st_zba-2027-1-14.pdf"
  },
+ "agendaabe5d7b9c2dc": {
+  "board": "Planning Commission",
+  "chars": 32694,
+  "collected_at": "2026-12-28T15:18:24+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 54,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026",
+  "title": "pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01-revised.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01-revised.pdf"
+ },
  "agendaacbbd240d739": {
   "board": "Zoning Board of Adjustment",
   "chars": 937,
@@ -1873,6 +2398,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-October-15-2026",
   "title": "Download PDF (874KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-07730_43-paul-st_zba-2026-10-15.pdf"
+ },
+ "agendaad40cf308771": {
+  "board": "Development Activities Meeting",
+  "chars": 2482,
+  "collected_at": "2026-12-28T15:15:23+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-12",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-October-12-2026/DAM-Notice-by-ACCA",
+  "title": "acca-dam_20261012.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/2/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/acca-dam_20261012.pdf"
  },
  "agendaad61e0d1aeb1": {
   "board": "Zoning Board of Adjustment",
@@ -1948,6 +2488,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-November-12-2026",
   "title": "Download PDF (3MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-08082-2201-groveland-street-zba-2026-11-12.pdf"
+ },
+ "agendab53c378580d2": {
+  "board": "Development Activities Meeting",
+  "chars": 20128,
+  "collected_at": "2026-12-28T15:15:39+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-15",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-South-Side-Flats-October-15-2026/DAM-Report-1100-Bingham-St-Multi-Suite-Residential",
+  "title": "ss-flats-2026-10-15-1100-bingham-st-multi-suite-residential-zba-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/south-side-flats/ss-flats-2026-10-15-1100-bingham-st-multi-suite-residential-zba-hrc.pdf"
  },
  "agendab754335b7249": {
   "board": "Zoning Board of Adjustment",
@@ -2084,6 +2639,21 @@
   "title": "Download pdf (163KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/1639-denniston-street-72-of-2026.pdf"
  },
+ "agendabfc3d1e939aa": {
+  "board": "Development Activities Meeting",
+  "chars": 2066,
+  "collected_at": "2026-12-28T15:16:31+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-05",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-Bloomfield-November-5-2026",
+  "title": "bloomfield-dam_20261105.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/dam-notices/bloomfield-dam_20261105.pdf"
+ },
  "agendac07801de285b": {
   "board": "Zoning Board of Adjustment",
   "chars": 6239,
@@ -2144,6 +2714,21 @@
   "title": "Download pdf (133KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-6-11-zba-agenda.pdf"
  },
+ "agendac2bb6ec05341": {
+  "board": "Planning Commission",
+  "chars": 38963,
+  "collected_at": "2026-12-28T15:16:25+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-3-2026/Plan-of-Lots",
+  "title": "plan-of-lots-plans-2026-11-03.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-3-2026/plan-of-lots-plans-2026-11-03.pdf"
+ },
  "agendac2c554c0a83c": {
   "board": "Zoning Board of Adjustment",
   "chars": 2879,
@@ -2173,6 +2758,36 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-August-6-2026/Decisions/BDA-2026-05380-2739-Churchview-Avenue-Decision",
   "title": "Download pdf (71KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2739-churchview-avenue-102-of-2026.pdf"
+ },
+ "agendac3bb11dc5cc5": {
+  "board": "Development Activities Meeting",
+  "chars": 1902,
+  "collected_at": "2026-12-28T15:15:17+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-07",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Manchester-Development-Activities-Meeting-October-7-2026/October-7-2026-DAM-Flyer",
+  "title": "10726-manchester-dam.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/manchester/10726-manchester-dam.pdf"
+ },
+ "agendac44ac1a80df3": {
+  "board": "Development Activities Meeting",
+  "chars": 6539,
+  "collected_at": "2026-12-28T15:16:54+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Oakland-November-9-2026",
+  "title": "oakland-2026-11-09-\u00a0100-n-bellefield-ave-facade-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/oakland/oakland-2026-11-09-\u00a0100-n-bellefield-ave-facade-hrc.pdf"
  },
  "agendac45a9bd909f4": {
   "board": "Zoning Board of Adjustment",
@@ -2234,6 +2849,36 @@
   "title": "Download PDF (108KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2560-smallman-street-101-of-2026.pdf"
  },
+ "agendacaffb1d28481": {
+  "board": "Development Activities Meeting",
+  "chars": 1814,
+  "collected_at": "2026-12-28T15:19:44+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Allentown-Development-Activities-Meeting-January-5-2027",
+  "title": "1526-allentown-dam.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/allentown/1526-allentown-dam.pdf"
+ },
+ "agendacc79fe57c797": {
+  "board": "Development Activities Meeting",
+  "chars": 1627,
+  "collected_at": "2026-12-28T15:19:10+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 18,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-ACCA-December-9-2026/Presentation-Central-Northside-1511-Buena-Vista-HRC",
+  "title": "presentation-central-northside-1511-buena-vista-hrc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation-central-northside-1511-buena-vista-hrc.pdf"
+ },
  "agendacca796eb1013": {
   "board": "Zoning Board of Adjustment",
   "chars": 5046,
@@ -2294,6 +2939,21 @@
   "title": "Download PDF (190KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/4411-howley-street-74-of-2026.pdf"
  },
+ "agendad23344380de7": {
+  "board": "Development Activities Meeting",
+  "chars": 8384,
+  "collected_at": "2026-12-28T15:18:47+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-CASGED-December-3-2026/DAM-Report-East-Allegheny-Eagle-Wy-Suismon-St-ZBA",
+  "title": "east-allegheny-2026-12-03-\u2013-eagle-wy-suismon-st-\u2013-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/east-allegheny-2026-12-03-\u2013-eagle-wy-suismon-st-\u2013-zba.pdf"
+ },
  "agendad3c8fdd98d82": {
   "board": "Zoning Board of Adjustment",
   "chars": 9115,
@@ -2308,6 +2968,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-January-14-2027/Applications/EP-2026-07168-1345-Inverness-Avenue",
   "title": "Download pdf (1MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/ep-2026-07168_1345-inverness-ave_zba-2027-1-14.pdf"
+ },
+ "agendad3dfad26aaa8": {
+  "board": "Development Activities Meeting",
+  "chars": 2096,
+  "collected_at": "2026-12-28T15:15:28+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-12",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-Oakland-Squirrel-Hill-October-12-2026",
+  "title": "DAM Flyer (PDF, 97KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/squirrel-hill/10-12-26-oakland-squirrel-hill-dam-notice-flyer.pdf"
  },
  "agendad522c5825b0e": {
   "board": "Zoning Board of Adjustment",
@@ -2384,6 +3059,51 @@
   "title": "Download pdf (183KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-06054_808-brookline-blvd_zba-2026-11-19.pdf"
  },
+ "agendad8fa62cfc63d": {
+  "board": "Planning Commission",
+  "chars": 2554,
+  "collected_at": "2026-12-28T15:18:12+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026/Agenda",
+  "title": "planning-commission-agenda-2026-12-01.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/planning-commission-agenda-2026-12-01.pdf"
+ },
+ "agendada688319549a": {
+  "board": "Development Activities Meeting",
+  "chars": 4866,
+  "collected_at": "2026-12-28T15:14:13+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-09-29",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-2-ACCA-September-29-2026/DAM-Notice-by-ACCA",
+  "title": "acca-dam_20260929.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/acca-dam_20260929.pdf"
+ },
+ "agendadebf215c0fa6": {
+  "board": "Development Activities Meeting",
+  "chars": 11789,
+  "collected_at": "2026-12-28T15:17:37+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-19",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-BGC-November-19-2026",
+  "title": "garfield-2026-11-19-new-construction-408-n-pacific-ave-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/3/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/garfield-2026-11-19-new-construction-408-n-pacific-ave-zba.pdf"
+ },
  "agendadf7d166022ab": {
   "board": "Zoning Board of Adjustment",
   "chars": 4711,
@@ -2459,6 +3179,36 @@
   "title": "Download PDF (1MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-06177-113-guadalupe-pl-zba-2026-11-5.pdf"
  },
+ "agendae33f491483ff": {
+  "board": "Development Activities Meeting",
+  "chars": 10073,
+  "collected_at": "2026-12-28T15:18:01+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-AWCC-November-23-2026/DAM-Report-Allegheny-West-901-Behan-St-ZBA",
+  "title": "allegheny-west-2026-11-23-\u2013-901-behan-st-\u2013-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/allegheny-west-2026-11-23-\u2013-901-behan-st-\u2013-zba.pdf"
+ },
+ "agendae4c6b6f30893": {
+  "board": "Development Activities Meeting",
+  "chars": 1985,
+  "collected_at": "2026-12-28T15:16:48+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-09",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-BGC-November-19-2026/DAM-Notice",
+  "title": "bgc-dam_20261109.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/2/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/dam-notices/bgc-dam_20261109.pdf"
+ },
  "agendae5927eeb6eec": {
   "board": "Zoning Board of Adjustment",
   "chars": 5243,
@@ -2489,6 +3239,21 @@
   "title": "Download pdf (185KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-03929_penn-ave_zba-2026-08-06.pdf"
  },
+ "agendae5b85149dca5": {
+  "board": "Planning Commission",
+  "chars": 38964,
+  "collected_at": "2026-12-28T15:15:00+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-October-06-2026/Plan-of-Lots",
+  "title": "plan-of-lots-plans-2026-10-06.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-october-6-2026/plan-of-lots-plans-2026-10-06.pdf"
+ },
  "agendae5d74a38bd9b": {
   "board": "Zoning Board of Adjustment",
   "chars": 11008,
@@ -2503,6 +3268,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-August-6-2026/Applications/BDA-2025-01398-3101-Liberty-Avenue",
   "title": "Download pdf (10MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2024-07291-3101-liberty-ave-zba-2026-08-06-v2.pdf"
+ },
+ "agendae63b99d7c241": {
+  "board": "Planning Commission",
+  "chars": 2939,
+  "collected_at": "2026-12-28T15:14:48+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-October-06-2026/Agenda",
+  "title": "planning-commission-2026-10-06-agenda.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-october-6-2026/planning-commission-2026-10-06-agenda.pdf"
  },
  "agendae7330903d487": {
   "board": "Zoning Board of Adjustment",
@@ -2594,6 +3374,21 @@
   "title": "Download pdf (137KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-11-5-zba-agenda-updated.pdf"
  },
+ "agendaf01687d8a6f4": {
+  "board": "Development Activities Meeting",
+  "chars": 20432,
+  "collected_at": "2026-12-28T15:16:42+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-05",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-Bloomfield-November-5-2026",
+  "title": "bloomfield-2026-11-05-institutional-master-plan-5324-penn-ave-pc.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/bloomfield-2026-11-05-institutional-master-plan-5324-penn-ave-pc.pdf"
+ },
  "agendaf0dbdf9a41f8": {
   "board": "Zoning Board of Adjustment",
   "chars": 6219,
@@ -2623,6 +3418,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-July-9-2026",
   "title": "Download PDF (303KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/dcp-lot-2026-00134-shadycrest-court-zba-2026-7-9.pdf"
+ },
+ "agendaf22ce77d009e": {
+  "board": "Planning Commission",
+  "chars": 6387,
+  "collected_at": "2026-12-28T15:17:04+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 15,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-17-2026/Presentations/Presentation-for-DCP-HN-2026-00212-624-East-Ohio-Street",
+  "title": "dcp-hn-2026-00212-624-east-ohio-street-11.17.26-pc-hearing.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-17-2026/dcp-hn-2026-00212-624-east-ohio-street-11.17.26-pc-hearing.pdf"
  },
  "agendaf27ff128fa17": {
   "board": "Zoning Board of Adjustment",
@@ -2668,6 +3478,36 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-August-13-2026",
   "title": "Download PDF (234KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/12-federal-street-107-of-2026.pdf"
+ },
+ "agendaf7b384d43263": {
+  "board": "Planning Commission",
+  "chars": 2401,
+  "collected_at": "2026-12-28T15:15:12+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-10-06",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-October-06-2026",
+  "title": "Link to Public Notice for DCP-MPZC-2026-00219 (PDF, 251KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-october-6-2026/dcp-mpzc-2026-00219_1070-banksville-zoning-change-notice_2026-10-06.pdf"
+ },
+ "agendaf891c0f0f4dc": {
+  "board": "Development Activities Meeting",
+  "chars": 8430,
+  "collected_at": "2026-12-28T15:17:55+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-23",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 21,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-AWCC-November-23-2026/Presentation-Allegheny-West-901-Behan-St-ZBA",
+  "title": "presentation-allegheny-west-901-behan-st-zba.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-presentations/presentation-allegheny-west-901-behan-st-zba.pdf"
  },
  "agendaf9a18582782f": {
   "board": "Zoning Board of Adjustment",
@@ -2729,6 +3569,21 @@
   "title": "Download PDF (135KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-11-12-zba-agenda.pdf"
  },
+ "agendafc7f7bd78120": {
+  "board": "Development Activities Meeting",
+  "chars": 20078,
+  "collected_at": "2026-12-28T15:16:37+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2026-11-05",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 15,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/DAM-Bloomfield-November-5-2026",
+  "title": "chop-2026-imp-dam-presentation-2026-11-05.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/garfieldfriendshipbloomfield/dam-presentations/chop-2026-imp-dam-presentation-2026-11-05.pdf"
+ },
  "agendafd4887bd9288": {
   "board": "Zoning Board of Adjustment",
   "chars": 3333,
@@ -2758,5 +3613,50 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-July-16-2026/Applications/BDA-2026-05012-802-Chestnut-Street",
   "title": "Download pdf (186KB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-05012_802-chestnut-street_zba-2026-7-16.pdf"
+ },
+ "minutes1b04c5261734": {
+  "board": "Planning Commission",
+  "chars": 5734,
+  "collected_at": "2026-12-28T15:15:08+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-10-06",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-October-06-2026/Minutes",
+  "title": "pc-minutes-2026-10-06-approved.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-october-6-2026/pc-minutes-2026-10-06-approved.pdf"
+ },
+ "minutesd54ed2ffc77b": {
+  "board": "Planning Commission",
+  "chars": 3297,
+  "collected_at": "2026-12-28T15:17:25+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-17-2026",
+  "title": "Download Minutes (PDF, 259KB)",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-17-2026/pc-minutes-2026-11-17-approved.pdf"
+ },
+ "minutesfc464d38a77d": {
+  "board": "Planning Commission",
+  "chars": 7116,
+  "collected_at": "2026-12-28T15:16:14+00:00",
+  "county": "Allegheny",
+  "kind": "minutes",
+  "meeting_date": "2026-11-03",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-November-3-2026/Minutes",
+  "title": "pc-minutes-2026-11-03-approved.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-november-3-2026/pc-minutes-2026-11-03-approved.pdf"
  }
 }
