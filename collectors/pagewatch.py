@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from civicplus import PoliteSession, pdf_text, ocr_text, FOUND, record_health, year_archive_pages
 
 LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "190"))
+MAX_NEW = int(os.environ.get("MAX_NEW", "60"))   # new files fetched per town per run
 DATA_DIR = os.path.join(os.path.dirname(__file__), "..", "data")
 
 PC, ZHB = "Planning Commission", "Zoning Hearing Board"
@@ -106,8 +107,14 @@ SITES = [
     ("pittsburgh-allegheny", "City of Pittsburgh", "Allegheny", [
         ("https://www.pittsburghpa.gov/sitemap.xml", "Zoning Board of Adjustment",
          {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/ZBA-Agendas/"}),
+        # Dec 28, 2026: Planning Commission meeting pages sit under /PC-Agendas/ (the old pattern matched none of them).
+        # Council public hearings filed there concern zoning text bills, not sites: left out.
         ("https://www.pittsburghpa.gov/sitemap.xml", "Planning Commission",
-         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/Planning-Commission"})]),
+         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/(PC-Agendas|Planning-Commission)/(?!City-Council)"}),
+        # Development Activities Meetings: the developer's presentation (site plan, renderings) shown to the neighborhood
+        # before a Planning Commission / ZBA / HRC filing; one page per meeting, presentations and staff reports beneath it
+        ("https://www.pittsburghpa.gov/sitemap.xml", "Development Activities Meeting",
+         {"sitemap": True, "follow": r"/City-Planning-Meeting-Calendar/DAM-agendas/"})]),
     # Philadelphia (Dec 2026): City Planning Commission public-meetings page. Civic Design Review packets (the developer's
     # full design submission for large projects, "<address>_1st review <date>") stay up only for the current month, so
     # they must be caught each month; findings letters and PCPC agendas stay up longer. Zoning board cases and permits
@@ -509,7 +516,8 @@ def kind_of(text, fname):
 
 
 # link text that says nothing ("Click here to view the plans."): the file name is the better title
-GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?", re.I)
+GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?"
+                          r"|download\s+(pdf|file)\s*(\([^)]*\))?", re.I)   # Pittsburgh: "Download pdf (455KB)"
 
 
 ARCHIVE_SKIP = re.compile(r"recording|video|audio|advisory|re-?write|ordinance update|implementation|comprehensive plan|finance|personnel|public safety|public works|general government", re.I)
@@ -697,7 +705,18 @@ def collect(site):
             inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap", "follow_text")}
             # one page per current project ("undated" plan pages): its files take the day we first see them
             fallback = when or (date.today() if opts.get("undated") else None)
-            html = session_for(link).get(link).text
+            try:
+                try:
+                    html = session_for(link).get(link).text
+                except Exception as e:   # Pittsburgh's sitemap lists some pages with a stray trailing period
+                    if not (link.endswith(".") and re.search(r"\b404 Client Error", str(e))):
+                        raise
+                    html = session_for(link).get(link.rstrip(".")).text
+            except Exception as e:   # one meeting page taken down (404) shouldn't hide the rest of the calendar
+                if re.search(r"\b(404|410) Client Error", str(e)):
+                    print(f"  ! {link}: {str(e)[:80]}")
+                    continue
+                raise
             docs = find_docs(html, link, board, inner, fallback_date=fallback, skip_urls=site_files)
             if opts.get("undated"):   # a project's own page: its name (the page title) leads each file's title
                 t = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
@@ -744,6 +763,11 @@ def collect(site):
     print(f"[{key}] {len(listing)} dated documents listed, {len(todo)} new within {LOOKBACK_DAYS} days")
     saved = dead = 0
 
+    # a town added or fixed with months of files waiting (Pittsburgh, Dec 2026: ~140 large PDFs) would run past the
+    # job's time limit: take the newest MAX_NEW per run, the rest follow on the next days
+    if len(todo) > MAX_NEW:
+        print(f"  ({len(todo) - MAX_NEW} older files left for the next run)")
+        todo = sorted(todo, key=lambda x: x["meeting_date"])[-MAX_NEW:]
     for d in sorted(todo, key=lambda x: x["meeting_date"]):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         rec.pop("doc_id")
