@@ -425,5 +425,12 @@
 "found": null,
 "new": null,
 "error": "https://www.altoonapa.gov/government/city-council/meeting-minutes: HTTPSConnectionPool(host='www.altoonapa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired "
+},
+{
+"run_at": "2026-12-28T20:57:17+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.altoonapa.gov/government/city-council/meeting-minutes: 404 Client Error: Not Found for url: https://altoonapa.gov/government/city-council/meeting-minutes"
 }
 ]

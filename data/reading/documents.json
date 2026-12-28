@@ -2414,6 +2414,21 @@
   "title": "Committee of the Whole Agenda 10/21/2026",
   "url": "https://www.readingpa.gov/images/council_cow_agenda/2026/COW_agenda_10-21-26v2.pdf"
  },
+ "agenda8e352972e602": {
+  "board": "Zoning Hearing Board",
+  "chars": 2662,
+  "collected_at": "2026-12-28T20:56:38+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-13",
+  "municipality": "City of Reading",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.readingpa.gov/zoning-hearing-board",
+  "title": "Notice of Public Hearings 01/13/2027",
+  "url": "https://www.readingpa.gov/images/ZHB_decisions_agendas/Reading_ZHB_January_2027_Agenda.pdf?6b32a4b3"
+ },
  "agenda8e5ef8fee7b0": {
   "board": "City Council",
   "chars": 215063,
