@@ -1,15 +1,10 @@
-"""Probe (read only): archive centers / planning pages."""
+"""Probe (read only): Pittsburgh Development Activities Meeting pages."""
 import re, requests
-from bs4 import BeautifulSoup
 UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"
 s = requests.Session(); s.headers["User-Agent"] = UA
-for u in ["https://www.kennett.pa.us/Archive.aspx", "https://www.ebrandywine.org/Archive.aspx", "https://lowernazareth.com/departments/planning_zoning_permitting/planning.php"]:
-    try:
-        r = s.get(u, timeout=40); print("PAGE", u, r.status_code, len(r.text))
-        soup = BeautifulSoup(r.text, "html.parser")
-        for a in soup.find_all("a", href=True):
-            h = a["href"]; t = a.get_text(" ", strip=True)[:90]
-            if re.search(r"AMID=|ADID=|\.pdf|uploads|plan|develop", h + " " + t, re.I): print(" A", h, "|", t)
-        for sel in soup.find_all("select"):
-            lab = sel.find_previous("label"); print(" SEL", sel.get("id"), lab.get_text(" ", strip=True) if lab else "", len(sel.find_all("option")))
-    except Exception as e: print("ERR", u, e)
+rb = s.get("https://www.pittsburghpa.gov/robots.txt", timeout=30).text
+print("ROBOTS", rb[:800].replace("\n", " ; "))
+sm = s.get("https://www.pittsburghpa.gov/sitemap.xml", timeout=60).text
+locs = re.findall(r"<loc>([^<]+)</loc>", sm); print("LOCS", len(locs))
+for l in locs:
+    if re.search(r"develop|rco|activit|PC-Agendas", l, re.I): print(" LOC", l)
