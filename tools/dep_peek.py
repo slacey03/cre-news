@@ -1,5 +1,9 @@
-"""Probe: test Pittsburgh collector fix (no commit of data)."""
-import subprocess, sys
-r = subprocess.run([sys.executable, "-u", "collectors/pagewatch.py", "pittsburgh-allegheny"], capture_output=True, text=True, timeout=3000)
-out = r.stdout + r.stderr
-print("\n".join(l for l in out.splitlines() if "Planning Commission" in l or "Development Activities" in l or "[pittsburgh" in l or "!" in l)[:20000])
+"""Probe: test Pittsburgh Planning Commission entry only."""
+import sys, os
+sys.path.insert(0, "collectors")
+os.environ.setdefault("LOOKBACK_DAYS", "190")
+import pagewatch
+site = next(x for x in pagewatch.SITES if x[0] == "pittsburgh-allegheny")
+site = (site[0], site[1], site[2], [p for p in site[3] if p[1] == "Planning Commission"])
+print("PAGES", site[3])
+print("SAVED", pagewatch.collect(site))

@@ -703,7 +703,13 @@ def collect(site):
             inner = {k: v for k, v in opts.items() if k not in ("follow", "sitemap", "follow_text")}
             # one page per current project ("undated" plan pages): its files take the day we first see them
             fallback = when or (date.today() if opts.get("undated") else None)
-            html = session_for(link).get(link).text
+            try:
+                html = session_for(link).get(link).text
+            except Exception as e:   # one meeting page taken down (404) shouldn't hide the rest of the calendar
+                if re.search(r"\b(404|410) Client Error", str(e)):
+                    print(f"  ! {link}: {str(e)[:80]}")
+                    continue
+                raise
             docs = find_docs(html, link, board, inner, fallback_date=fallback, skip_urls=site_files)
             if opts.get("undated"):   # a project's own page: its name (the page title) leads each file's title
                 t = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
