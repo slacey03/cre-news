@@ -285,10 +285,10 @@ def digest_html(rows, token=None):
     return title, wrap(title, intro, body, footer(token, "digest")), len(new)
 
 
-def digest(conn, preview=False, owner_only=False):
+def digest(conn, preview=False, owner_only=False, corrected=False):
     rows = load(conn)
     if preview:
-        title, doc, n = digest_html(rows)
+        title, doc, n = digest_v2_html(rows)
         os.makedirs("out", exist_ok=True)
         open("out/digest_preview.html", "w").write(doc)
         print(f"preview written: {title} ({n} new projects)")
@@ -303,8 +303,12 @@ def digest(conn, preview=False, owner_only=False):
         if not on:
             skipped += 1; continue
         tok = token_for(conn, uid, tok); conn.commit()
-        title, doc, n = digest_html(rows, tok)
-        sent += send(email, f"ZoningTrack weekly: {n:,} new PA projects", doc, tok, "digest", also=DIGEST_ALSO)
+        # Sectioned layout (Seth approved Dec 28, 2026); the older digest_html stays below for an easy revert
+        note = ("<b>Corrected edition.</b> This replaces this morning's newsletter, now organized by property type so it's easier to scan."
+                if corrected else "")
+        title, doc, n = digest_v2_html(rows, tok, note)
+        subj = f"ZoningTrack weekly: {n:,} new PA projects"
+        sent += send(email, ("Corrected: " + subj) if corrected else subj, doc, tok, "digest", also=DIGEST_ALSO)
     print(f"digest: sent={sent} opted_out={skipped} {'(dry run: no RESEND_API_KEY)' if not KEY else ''}")
 
 
@@ -328,7 +332,7 @@ def paperwork(r):
     return bool(PAPERWORK.search(" ".join(str(x or "") for x in [r["name"], r["request"]])))
 
 
-def digest_v2_html(rows, token=None):
+def digest_v2_html(rows, token=None, note=""):
     week = TODAY - timedelta(days=7)
     cutoff = datetime.now(timezone.utc) - timedelta(days=7)
     new = [r for r in rows if r["found_at"] and r["found_at"] >= cutoff and r["last_seen"] and r["last_seen"] >= TODAY - timedelta(days=RECENT_DAYS)
@@ -341,7 +345,8 @@ def digest_v2_html(rows, token=None):
     ctext = ", ".join(f"{c} {n}" for c, n in sorted(counties.items(), key=lambda x: -x[1])[:6])
     counts = [(name, sum(r["category"] in cats for r in new)) for name, cats, _ in SECTIONS]
     glance = " &nbsp;·&nbsp; ".join(f"<b style='color:{INK}'>{SHORT[n]}</b> {c}" for n, c in counts)
-    intro = (f"<b>{len(new):,} new projects</b> surfaced in Pennsylvania municipal records this week, and {len(decided)} got a decision."
+    intro = ((f'<div style="margin:0 0 12px;padding:10px 12px;background:#FFF4D6;border:1px solid #f0d58a;font:13px/1.5 Arial,sans-serif;color:#7a5a00">{note}</div>' if note else "")
+             + f"<b>{len(new):,} new projects</b> surfaced in Pennsylvania municipal records this week, and {len(decided)} got a decision."
              + (f"<br>Most active counties: {e(ctext)}." if ctext else "")
              + f'<div style="margin-top:12px;padding:10px 12px;background:#f4f6f8;border:1px solid {RULE};font:13px/1.7 Arial,sans-serif;color:{SOFT}">{glance}</div>')
     sec = lambda t, n: (f'<tr><td style="padding:26px 0 6px;border-bottom:2px solid {NAVY}">'
@@ -384,4 +389,5 @@ if __name__ == "__main__":
     OWNER.update(h for (h,) in conn.execute("select email_hash from members where note ilike '%(owner)%'"))
     mode = sys.argv[1] if len(sys.argv) > 1 else "alerts"
     {"alerts": alerts, "digest": digest, "preview": lambda c: digest(c, preview=True),
-     "test-digest": lambda c: digest(c, owner_only=True), "test-digest-v2": digest_v2_test}[mode](conn)
+     "test-digest": lambda c: digest(c, owner_only=True), "test-digest-v2": digest_v2_test,
+     "digest-corrected": lambda c: digest(c, corrected=True)}[mode](conn)
