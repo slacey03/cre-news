@@ -1,23 +1,25 @@
-"""Probe (read only): check suspect plan links; Upper Uwchlan AMID=56; North Franklin meetings."""
-import os, re, psycopg, requests
+"""Probe (read only): Upper Uwchlan AMID=56 listing; North Franklin sitemap."""
+import re, requests
 from bs4 import BeautifulSoup
-c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-cols = [r[0] for r in c.execute("select column_name from information_schema.columns where table_name='projects'").fetchall()]
-print("PCOLS", cols)
-for pid in ["78ecb86187810727", "10ac4b2d849ad1cc", "530413311735a02e", "75c5b3d536ad8dd7"]:
-    r = c.execute("select id, name, address, applicant from pipeline where id::text=%s", (pid,)).fetchone()
-    print("PROJ", pid, str(r)[:300])
-    print("  LINKS", c.execute("select document_id, page, how, label from plan_links where project_id=%s", (pid,)).fetchall())
 UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"
 s = requests.Session(); s.headers["User-Agent"] = UA
-print(s.get("https://www.upperuwchlan-pa.gov/robots.txt", timeout=30).text[:600])
-for u in ["https://www.upperuwchlan-pa.gov/Archive.aspx?AMID=56", "http://northfranklin.org/contact-north-franklin/meetings/"]:
-    r = s.get(u, timeout=30); print("PAGE", u, r.status_code, len(r.text))
-    soup = BeautifulSoup(r.text, "html.parser")
-    for sel in soup.find_all("select"):
-        lab = sel.find_previous("label")
-        print(" SELECT", sel.get("id"), lab.get_text(" ", strip=True) if lab else None)
-        for o in sel.find_all("option")[:60]: print("   OPT", o.get("value"), o.get_text(" ", strip=True)[:100])
-    for a in soup.find_all("a", href=True):
-        h = a["href"]
-        if re.search(r"ViewFile|\.pdf|minute|agenda|meeting|20\d\d", h, re.I): print(" A", h, a.get_text(" ", strip=True)[:80])
+r = s.get("https://www.upperuwchlan-pa.gov/Archive.aspx?AMID=56", timeout=30)
+soup = BeautifulSoup(r.text, "html.parser")
+main = soup.find(id=re.compile("modulecontent|archive", re.I)) or soup
+n = 0
+for el in soup.find_all(["h2", "h3", "h4", "a", "span"]):
+    if el.name == "a" and "ADID=" in el.get("href", ""):
+        n += 1; print(" A", el["href"], "|", el.get_text(" ", strip=True)[:120])
+    elif el.name in ("h2", "h3", "h4"): print(" H", el.name, el.get_text(" ", strip=True)[:100])
+print("TOTAL", n)
+r2 = s.get("https://www.upperuwchlan-pa.gov/Archive.aspx?ADID=2073", timeout=30, allow_redirects=False)
+print("ADID", r2.status_code, r2.headers.get("location"), r2.headers.get("content-type"))
+for u in ["https://northfranklin.org/wp-sitemap.xml", "https://northfranklin.org/sitemap.xml", "https://northfranklin.org/sitemap_index.xml", "https://northfranklin.org/page-sitemap.xml", "https://northfranklin.org/wp-sitemap-posts-page-1.xml"]:
+    try:
+        x = s.get(u, timeout=30); print("SM", u, x.status_code)
+        for loc in re.findall(r"<loc>([^<]+)</loc>", x.text):
+            if re.search(r"minute|agenda|meeting|planning|zoning|sitemap", loc, re.I): print("  LOC", loc)
+    except Exception as e: print("SM", u, e)
+x = s.get("https://northfranklin.org/", timeout=30)
+for a in BeautifulSoup(x.text, "html.parser").find_all("a", href=True):
+    print(" NFA", a["href"], "|", a.get_text(" ", strip=True)[:50])
