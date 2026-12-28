@@ -411,5 +411,12 @@
 "found": 64,
 "new": 1,
 "error": null
+},
+{
+"run_at": "2026-12-28T21:01:17+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.middlesextownship.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.middlesextownship.org', port=443) at 0x7f0288971e50>, 'Connection to www.middlesextownship.org timed out. (connect timeout=60)'))"
 }
 ]

@@ -411,5 +411,12 @@
 "found": 48,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-28T21:05:18+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.millvalepa.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.millvalepa.com', port=443) at 0x7f0265ead400>, 'Connection to www.millvalepa.com timed out. (connect timeout=60)'))"
 }
 ]

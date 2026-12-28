@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-124": {
+  "board": "Board of Supervisors",
+  "chars": 12256,
+  "collected_at": "2026-12-28T20:57:16+00:00",
+  "county": "Dauphin",
+  "doc_id": "agenda_01042027-124",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Hanover Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "title": "Board of Supervisors Meeting Agenda",
+  "url": "https://www.easthanovertwpdcpa.org/AgendaCenter/ViewFile/Agenda/_01042027-124"
+ },
  "agenda_01052026-37": {
   "board": "Board of Supervisors",
   "chars": 8569,
