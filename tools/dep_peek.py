@@ -1,10 +1,15 @@
-"""Probe (read only): towns with most recent projects lacking plans."""
-import os, psycopg
-c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-pc = [r[0] for r in c.execute("select column_name from information_schema.columns where table_name='pipeline'").fetchall()]
-print("PIPECOLS", pc)
-q = """select * from (select p.municipality_key, max(p.municipality) m, count(*) n, count(*) filter (where exists (select 1 from plan_links l where l.project_id = p.id::text)) wp
-  from pipeline p where coalesce(p.category,'') <> 'residential' and p.last_seen::date >= current_date - 365 group by 1) t order by n - wp desc limit 40"""
-try:
-    for r in c.execute(q).fetchall(): print("TOWN", r)
-except Exception as e: print("ERR", e)
+"""Probe (read only): archive centers / planning pages."""
+import re, requests
+from bs4 import BeautifulSoup
+UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"
+s = requests.Session(); s.headers["User-Agent"] = UA
+for u in ["https://www.kennett.pa.us/Archive.aspx", "https://www.ebrandywine.org/Archive.aspx", "https://lowernazareth.com/departments/planning_zoning_permitting/planning.php"]:
+    try:
+        r = s.get(u, timeout=40); print("PAGE", u, r.status_code, len(r.text))
+        soup = BeautifulSoup(r.text, "html.parser")
+        for a in soup.find_all("a", href=True):
+            h = a["href"]; t = a.get_text(" ", strip=True)[:90]
+            if re.search(r"AMID=|ADID=|\.pdf|uploads|plan|develop", h + " " + t, re.I): print(" A", h, "|", t)
+        for sel in soup.find_all("select"):
+            lab = sel.find_previous("label"); print(" SEL", sel.get("id"), lab.get_text(" ", strip=True) if lab else "", len(sel.find_all("option")))
+    except Exception as e: print("ERR", u, e)
