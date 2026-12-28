@@ -411,5 +411,12 @@
 "found": 66,
 "new": 1,
 "error": null
+},
+{
+"run_at": "2026-12-28T20:57:15+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.millcreektownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.millcreektownship.com', port=443) at 0x7fb9645e40e0>, 'Connection to www.millcreektownship.com timed out. (connect timeout=60)'))"
 }
 ]
