@@ -8,5 +8,7 @@ for key in ["kennett-chester-plans", "middle-smithfield-monroe-plans"]:
     print("SAVED", key, pagewatch.collect(site))
     p = os.path.join("data", key, "documents.json")
     if os.path.exists(p):
-        j = json.load(open(p)); j = j.get("documents", j) if isinstance(j, dict) else j
-        for d in (j.values() if isinstance(j, dict) else j): if isinstance(d, dict): print("DOC", key, d.get("meeting_date"), d.get("pages"), d.get("title"), d.get("url"))
+        j = json.load(open(p))
+        j = j.get("documents", j) if isinstance(j, dict) else j
+        for d in (j.values() if isinstance(j, dict) else j):
+            if isinstance(d, dict): print("DOC", key, d.get("meeting_date"), d.get("pages"), d.get("title"), d.get("url"))
