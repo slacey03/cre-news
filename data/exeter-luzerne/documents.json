@@ -689,6 +689,21 @@
   "title": "January 5th",
   "url": "https://exeterborough.com/wp-content/uploads/2026/02/Jan-5-2026-Biennial-Reorganization-Meeting-Minutes.pdf"
  },
+ "minutes6c3eb596aa47": {
+  "board": "Borough Council",
+  "chars": 2637,
+  "collected_at": "2026-12-29T13:22:45+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-12-11",
+  "municipality": "Exeter Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://exeterborough.com/meeting-minutes/",
+  "title": "December 11 (Special)",
+  "url": "https://exeterborough.com/wp-content/uploads/2026/12/Exeter-Borough-Special-Council-Meeting-Minutes-Dec-11-2026-with-Abstention-Memo-1.pdf"
+ },
  "minutes7343410716ba": {
   "board": "Borough Council",
   "chars": 683,
@@ -718,6 +733,21 @@
   "source_page": "https://exeterborough.com/meeting-minutes/",
   "title": "January 6th",
   "url": "https://exeterborough.com/wp-content/uploads/2026/02/Jan-6-2026-Regular-Council-Meeting-Minutes-1.pdf"
+ },
+ "minutes8147aa366595": {
+  "board": "Borough Council",
+  "chars": 1785,
+  "collected_at": "2026-12-29T13:22:40+00:00",
+  "county": "Luzerne",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "Exeter Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://exeterborough.com/meeting-minutes/",
+  "title": "Finance Committee",
+  "url": "https://exeterborough.com/wp-content/uploads/2026/12/December-1-2026-Finance-Committee-Meeting-Minutes-1.pdf"
  },
  "minutes8ea8c06231e0": {
   "board": "Borough Council",
