@@ -644,6 +644,21 @@
   "title": "Regular meeting of the Borough of Hanover Council",
   "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Agenda/_12232026-1030"
  },
+ "agenda_12302026-1031": {
+  "board": "1 Hanover Borough Council",
+  "chars": 1910,
+  "collected_at": "2026-12-29T13:26:17+00:00",
+  "county": "York",
+  "doc_id": "agenda_12302026-1031",
+  "kind": "agenda",
+  "meeting_date": "2026-12-30",
+  "municipality": "Hanover Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Special meeting of the Borough of Hanover Council",
+  "url": "https://hanoverboroughpa.gov/AgendaCenter/ViewFile/Agenda/_12302026-1031"
+ },
  "minutes_01052026-817": {
   "board": "1 Hanover Borough Council",
   "chars": 11815,
