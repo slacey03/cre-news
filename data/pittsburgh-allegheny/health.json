@@ -334,5 +334,12 @@
 "found": 308,
 "new": 60,
 "error": null
+},
+{
+"run_at": "2026-12-29T14:23:44+00:00",
+"status": "ok",
+"found": 308,
+"new": 23,
+"error": null
 }
 ]
