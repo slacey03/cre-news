@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-321": {
+  "board": "Board of Supervisors",
+  "chars": 11888,
+  "collected_at": "2026-12-29T18:08:02+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-321",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Schuylkill Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Board of Supervisors Annual Reorganization Meeting Agendas (PDF)",
+  "url": "https://schuylkilltwp.org/AgendaCenter/ViewFile/Agenda/_01042027-321"
+ },
  "agenda_01052026-257": {
   "board": "Board of Supervisors",
   "chars": 13782,

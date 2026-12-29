@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-92": {
+  "board": "Board of Supervisors",
+  "chars": 335,
+  "collected_at": "2026-12-29T18:08:01+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-92",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Birmingham Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Regular Board of Supervisors Meeting",
+  "url": "https://www.birminghamtownship.org/AgendaCenter/ViewFile/Agenda/_01042027-92"
+ },
  "agenda_01052026-19": {
   "board": "Board of Supervisors",
   "chars": 86,
