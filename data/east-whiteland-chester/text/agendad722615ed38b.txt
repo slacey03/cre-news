@@ -1,0 +1,31 @@
+confidential
+campus water distribution schematicWU.1
+Nov 2026
+ Bldg 1 Bldg 2
+Swedesford Road water main
+Metered
+Vault 1
+Metered
+Vault 2
+Optional Tie (TBD)
+Fire
+Process
+Legend:
+Domestic
+control
+pit
+control
+pit
+Aqua
+Customer
+property boundary
+Valve
+Campus Hydrant Fire Loop
+Storage
+& Pump
+(if req'd)
+Notes:
+1. Fire hydrants shall be
+installed within 400 feet of
+all existing and proposed
+structures

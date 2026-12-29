@@ -209,6 +209,21 @@
   "title": "March 11, 2026 RMM Agenda",
   "url": "https://buffalotownship.com/wp-content/uploads/2026/03/03.11.26-RMM-Agenda-1.pdf"
  },
+ "agenda4a8d21184581": {
+  "board": "Planning Commission",
+  "chars": 3581,
+  "collected_at": "2026-12-29T18:18:51+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://buffalotownship.com/meeting-agendas/",
+  "title": "January 4, 2027 Re-Organization Agenda",
+  "url": "https://buffalotownship.com/wp-content/uploads/2026/12/2027-BOS-Re-Organization-Agenda.pdf"
+ },
  "agenda4b57c723e28a": {
   "board": "Planning Commission",
   "chars": 3364,
@@ -718,6 +733,21 @@
   "source_page": "https://buffalotownship.com/meeting-agendas/",
   "title": "December 2, 2026 PC Meeting Agenda",
   "url": "https://buffalotownship.com/wp-content/uploads/2026/11/12.02.26-PC-Meeting-Agenda.pdf"
+ },
+ "agendabbd71c3e6ed7": {
+  "board": "Planning Commission",
+  "chars": 3207,
+  "collected_at": "2026-12-29T18:20:51+00:00",
+  "county": "Butler",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://buffalotownship.com/meeting-agendas/",
+  "title": "January 4, 2027 RMM Agenda",
+  "url": "https://buffalotownship.com/wp-content/uploads/2026/12/01.04.2027-BOS-RMM-Agenda.pdf"
  },
  "agendac65140273ccc": {
   "board": "Planning Commission",
