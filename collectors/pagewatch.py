@@ -385,6 +385,19 @@ SITES += [
         ("https://www.uatwp.org/departments/community_development/development_projects.php", PC,
          {"undated": True, "keep": True, "heading": r"#collapse",
           "match": r"^(?!.*(traffic|parking.study|ordinance|notice|petition)).*(site.?plan|master.?plan|phasing.?plan|truck.?turning|fa.ade|height.drawing|sketch|subdivision.?plan)"})]),
+    # Kennett Township (Chester): one page per current project under Subdivision & Land Developments, each with its
+    # plan submittals (Dec 29, 2026)
+    ("kennett-chester-plans", "Kennett Township", "Chester", [
+        ("https://www.kennett.pa.us/233/Subdivision-Land-Developments", PC,
+         {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*(report|letter|narrative|study|minutes|email|decision))", "undated_pages": 40,
+          "follow": r"kennett\.pa\.us/(?!(?:422|428)/)(3[89]\d|4\d\d)/",
+          "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar|recycling|proposed police|subdivision &)\b)\S"})]),
+    # Middle Smithfield (Monroe): Plans & Projects lists current land development / subdivision plan sets (Dec 29, 2026);
+    # files from 2025 on only (older plan sets on the page are long-settled projects)
+    ("middle-smithfield-monroe-plans", "Middle Smithfield Township", "Monroe", [
+        ("https://www.middlesmithfieldtownship.com/326/Plans-Projects", PC,
+         {"undated": True, "keep": True, "row": True, "doc": r"/DocumentCenter/View/(2[0-9]{3}|[3-9]\d{3})\b",
+          "match": r"^(?!.*(minutes|review letter|zoning change|right to know)).*(plan|map)"})]),
 ]
 
 # Towns set up automatically by tools/auto_pages.py (reviewed, then copied here); hand-made entries above win.
