@@ -1874,6 +1874,21 @@
   "title": "Council Meeting Minutes.05072025",
   "url": "https://bellefonte.net/wp-content/uploads/2025/06/Council-Meeting-Minutes.05072025-1.pdf"
  },
+ "minutes90b11bb3bd56": {
+  "board": "Borough Council",
+  "chars": 14227,
+  "collected_at": "2026-12-29T18:08:40+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "Council Meeting Minutes 11162026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Meeting-Minutes-11162026.pdf"
+ },
  "minutes93620fdaa04a": {
   "board": "Borough Council",
   "chars": 52683,
@@ -2353,6 +2368,21 @@
   "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
   "title": "Council Meeting Minutes 07202026",
   "url": "https://bellefonte.net/wp-content/uploads/2026/09/Council-Meeting-Minutes-07202026.pdf"
+ },
+ "minutesd52a6e9decab": {
+  "board": "Borough Council",
+  "chars": 19957,
+  "collected_at": "2026-12-29T18:08:45+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "Council Meeting Minutes 12072026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Meeting-Minutes-12072026.pdf"
  },
  "minutesd674476df1b9": {
   "board": "Borough Council",

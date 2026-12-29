@@ -149,6 +149,21 @@
   "title": "November 10, 2025 ATPC Agenda",
   "url": "https://athenstownship.org/wp-content/uploads/2025/11/2025-11-10ATPCagenda-1.pdf"
  },
+ "agenda2d8fa771abb6": {
+  "board": "Board of Supervisors",
+  "chars": 3623,
+  "collected_at": "2026-12-29T18:08:29+00:00",
+  "county": "Bradford",
+  "kind": "agenda",
+  "meeting_date": "2026-12-30",
+  "municipality": "Athens Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://athenstownship.org/agendas/",
+  "title": "December 30, 2026 Supervisors Agenda",
+  "url": "https://athenstownship.org/wp-content/uploads/2026/12/Athens-Township-Supervisors-Agenda-12-30-26.pdf"
+ },
  "agenda2f595a769e00": {
   "board": "Board of Supervisors",
   "chars": 455,
