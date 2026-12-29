@@ -899,6 +899,21 @@
   "title": "04.01.2026 Agenda.pdf",
   "url": "https://www.jessupborough.com/app/download/769964046/04.01.2026+Agenda.pdf"
  },
+ "agendad609abe95a16": {
+  "board": "Borough Council",
+  "chars": 3298,
+  "collected_at": "2026-12-29T18:11:07+00:00",
+  "county": "Lackawanna",
+  "kind": "agenda",
+  "meeting_date": "2026-12-30",
+  "municipality": "Jessup Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 8,
+  "source_page": "https://www.jessupborough.com/government/council/council-meetings/",
+  "title": "12.30.2026 Special Meeting Agenda.pdf",
+  "url": "https://www.jessupborough.com/app/download/770072817/12.30.2026+Special+Meeting+Agenda.pdf"
+ },
  "agendad71118ee9db2": {
   "board": "Borough Council",
   "chars": 907,
