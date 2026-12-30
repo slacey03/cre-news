@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-1690": {
+  "board": "Board of Supervisors",
+  "chars": 224084,
+  "collected_at": "2026-12-30T23:22:31+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-1690",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 131,
+  "title": "2027-01-04 Meeting Packet - Organization",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_01042027-1690"
+ },
  "agenda_01052026-1552": {
   "board": "Board of Supervisors",
   "chars": 86603,

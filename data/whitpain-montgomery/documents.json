@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-790": {
+  "board": "Board of Supervisors",
+  "chars": 8679,
+  "collected_at": "2026-12-30T23:22:29+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_01042027-790",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Whitpain Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Board of Supervisors WS Agenda - January 4, 2027",
+  "url": "https://www.whitpaintownship.org/AgendaCenter/ViewFile/Agenda/_01042027-790"
+ },
  "agenda_01052026-704": {
   "board": "Board of Supervisors",
   "chars": 12618,
