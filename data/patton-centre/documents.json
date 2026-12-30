@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-271": {
+  "board": "Board of Supervisors",
+  "chars": 15929,
+  "collected_at": "2026-12-30T23:22:44+00:00",
+  "county": "Centre",
+  "doc_id": "agenda_01042027-271",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Patton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "title": "Board of Supervisors Regular Meeting Agenda (PDF)",
+  "url": "https://twp.patton.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-271"
+ },
  "agenda_01052026-231": {
   "board": "Board of Supervisors",
   "chars": 15273,

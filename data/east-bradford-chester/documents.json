@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-710": {
+  "board": "Board of Supervisors",
+  "chars": 2109,
+  "collected_at": "2026-12-30T23:22:55+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-710",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Bradford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Organization and Regular Agenda",
+  "url": "https://www.eastbradford.org/AgendaCenter/ViewFile/Agenda/_01042027-710"
+ },
  "agenda_01052026-626": {
   "board": "Board of Supervisors",
   "chars": 2194,
