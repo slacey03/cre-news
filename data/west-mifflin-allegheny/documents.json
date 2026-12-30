@@ -1,4 +1,19 @@
 {
+ "agenda_01012027-339": {
+  "board": "Borough Council",
+  "chars": 1177,
+  "collected_at": "2026-12-30T17:44:37+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_01012027-339",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "West Mifflin Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Special Meeting: West Mifflin Borough Council",
+  "url": "https://www.westmifflin.gov/AgendaCenter/ViewFile/Agenda/_01012027-339"
+ },
  "agenda_01042027-338": {
   "board": "Planning Commission",
   "chars": 1292,

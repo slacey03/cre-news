@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-1001": {
+  "board": "Township Council",
+  "chars": 3705,
+  "collected_at": "2026-12-30T17:44:59+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_01042027-1001",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Upper Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Reorganization Agenda",
+  "url": "https://www.upperprovidence.org/AgendaCenter/ViewFile/Agenda/_01042027-1001"
+ },
  "agenda_01052026-928": {
   "board": "Township Council",
   "chars": 3814,
