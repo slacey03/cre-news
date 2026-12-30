@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-441": {
+  "board": "Board of Supervisors",
+  "chars": 14385,
+  "collected_at": "2026-12-30T12:52:29+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-441",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "New Garden Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 12,
+  "title": "2027 Organization Meeting",
+  "url": "https://www.newgarden.org/AgendaCenter/ViewFile/Agenda/_01042027-441"
+ },
  "agenda_01052026-366": {
   "board": "Board of Supervisors",
   "chars": 5022,
