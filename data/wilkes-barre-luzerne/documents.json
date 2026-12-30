@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-126": {
+  "board": "City Council",
+  "chars": 3164,
+  "collected_at": "2026-12-30T17:45:01+00:00",
+  "county": "Luzerne",
+  "doc_id": "agenda_01042027-126",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "City of Wilkes-Barre",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "1/4/27 City Council Reorganization Meeting",
+  "url": "https://www.wilkes-barre.city/AgendaCenter/ViewFile/Agenda/_01042027-126"
+ },
  "agenda_01052026-62": {
   "board": "City Council",
   "chars": 3181,

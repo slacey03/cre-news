@@ -1409,6 +1409,21 @@
   "title": "Planning Commission Minutes",
   "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_09142026-857"
  },
+ "minutes_09222026-859": {
+  "board": "Zoning Hearing Board",
+  "chars": 55170,
+  "collected_at": "2026-12-30T17:45:01+00:00",
+  "county": "Allegheny",
+  "doc_id": "minutes_09222026-859",
+  "kind": "minutes",
+  "meeting_date": "2026-09-22",
+  "municipality": "Hampton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 40,
+  "title": "Zoning Hearing Board Minutes",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Minutes/_09222026-859"
+ },
  "minutes_09232026-858": {
   "board": "Township Council",
   "chars": 15711,
