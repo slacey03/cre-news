@@ -23,6 +23,13 @@
       }
     }
     const path = location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
+    // Pricing in the top bar on every page, after About (added Dec 30, 2026 for launch)
+    if (!nav.querySelector('a[href="/pricing"]')) {
+      const pr = document.createElement('a'); pr.href = '/pricing'; pr.textContent = 'Pricing';
+      if (path === '/pricing') pr.classList.add('active');
+      const about = nav.querySelector('a[href="/about"]');
+      about ? about.after(pr) : nav.insertBefore(pr, nav.querySelector('#nav-login') || null);
+    }
     const tidy = () => nav.querySelectorAll('a').forEach(a => {
       if (!a.closest('.zt-more') && !a.classList.contains('nav-account') && ITEMS.some(([h]) => a.getAttribute('href') === h)) a.remove();
     });

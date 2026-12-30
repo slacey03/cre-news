@@ -69,7 +69,7 @@
       <a href="/dashboard">Dashboard</a>
       <a href="/about">About</a>
       <a href="/login" class="nav-login" id="nav-login">Log in</a>
-      <a href="/signup" class="nav-signup active">Sign up</a>
+      <a href="/signup" class="nav-signup">Sign up</a>
     </nav>
   </div>
 
@@ -80,7 +80,7 @@
     <div class="stats" id="stats"></div>
   </section>
 
-  <p class="trial-note">Every plan starts with a <strong>free 7-day trial</strong> of everything. No card needed. <a href="/signup">Start free trial</a></p>
+  <p class="trial-note">Every plan starts with a <strong>free 7-day trial</strong> of everything. No card needed to try it. <a href="/signup">Start free trial</a></p>
   <section class="plans">
     <div class="plan">
       <h2>NewsTracker</h2>
@@ -93,11 +93,11 @@
         <li>Early signals: "proposed," "plans filed," "seeks approval"</li>
         <li class="muted">Project database and agenda tracking</li>
       </ul>
-      <a class="cta" data-plan="news" href="/signup">Start NewsTracker</a>
+      <a class="cta" data-plan="news" href="/signup">Choose NewsTracker</a>
     </div>
     <div class="plan">
       <h2>ZoningTrack</h2>
-      <div class="price">$49<small> / month</small></div>
+      <div class="price">$59<small> / month</small></div>
       <p class="who">Every project in front of a township, statewide.</p>
       <ul>
         <li>Every tracked project with 24 months of history</li>
@@ -107,38 +107,49 @@
         <li>Saved copies of source agendas and minutes</li>
         <li class="muted">NewsTracker</li>
       </ul>
-      <a class="cta" data-plan="zoning" href="/signup">Start ZoningTrack</a>
+      <a class="cta" data-plan="zoning" href="/signup">Choose ZoningTrack</a>
     </div>
     <div class="plan best">
       <h2>Bundle</h2>
-      <div class="price">$59<small> / month</small></div>
+      <div class="price">$69<small> / month</small></div>
       <p class="who">Both, for one person. Save $9 a month.</p>
       <ul>
         <li>Everything in ZoningTrack</li>
         <li>Everything in NewsTracker</li>
         <li>News stories linked to the projects they're about</li>
       </ul>
-      <a class="cta primary" data-plan="bundle" href="/signup">Start the bundle</a>
+      <a class="cta primary" data-plan="bundle" href="/signup">Choose the bundle</a>
     </div>
   </section>
+  <p class="trial-note" id="pay-note">Prices are per month, plus sales tax where it applies. Pay with the email you log in with, and your access turns on within a few minutes. Have a code? Enter it at checkout.</p>
 
   <section class="faq">
     <h3>Questions</h3>
     <details><summary>Where does the data come from?</summary><p>Public meeting agendas, minutes and packets posted by Pennsylvania townships, boroughs, cities and county planning commissions, plus state permit filings. We read every document and link each mention to the project it's about, so you see one project's full history in one place.</p></details>
     <details><summary>How current is it?</summary><p>Towns are checked every day. New agendas usually show up within a day of being posted.</p></details>
     <details><summary>Which towns are covered?</summary><p>Hundreds of municipalities across Pennsylvania and growing every week. Need a specific town? Tell us at <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a>.</p></details>
-    <details><summary>Can I cancel anytime?</summary><p>Yes. Plans are month to month. Cancel and you keep access through the end of the month you paid for.</p></details>
-    <details><summary>How do I sign in after I subscribe?</summary><p>Use the same email you paid with on the <a href="/login">log in</a> page. We email you a sign-in link; there's no password to remember.</p></details>
+    <details><summary>Can I cancel anytime?</summary><p>Yes. Plans are month to month. Cancel anytime from <a href="/account">Manage account</a> → Manage billing, and you keep access through the end of the month you paid for.</p></details>
+    <details><summary>How do I sign in after I subscribe?</summary><p>Nothing changes: <a href="/login">log in</a> with your email and password as usual. As long as you paid with the same email, your plan turns on within a few minutes.</p></details>
   </section>
 </div>
 <footer>ZoningTrack · <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a></footer>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
-// Stripe Payment Links go here once Stripe is set up; until then the buttons go to the waitlist.
-const CHECKOUT = { news: '', zoning: '', bundle: '', firm: '' };
-document.querySelectorAll('[data-plan]').forEach(a => { const u = CHECKOUT[a.dataset.plan]; if (u) a.href = u; });
 const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
+// Stripe Payment Links (ZoningTrack LLC). Signed-in members go straight to checkout with their login email filled in,
+// so the payment matches their account; everyone else creates an account first.
+const CHECKOUT = { news: 'https://buy.stripe.com/fZu14galf9TT4Xw9tIao800',
+                   zoning: 'https://buy.stripe.com/5kQ14g64Z8PPgGebBQao801',
+                   bundle: 'https://buy.stripe.com/fZu6oAdxr4zz9dM9tIao802' };
+sb.auth.getSession().then(({ data }) => {
+  const email = data.session && data.session.user && data.session.user.email;
+  if (!email) return;
+  document.querySelectorAll('[data-plan]').forEach(a => {
+    const u = CHECKOUT[a.dataset.plan];
+    if (u) a.href = u + '?prefilled_email=' + encodeURIComponent(email);
+  });
+});
 sb.from('pipeline_stats').select('*').single().then(({ data }) => {
   if (!data) return;
   const f = n => Number(n).toLocaleString('en-US');

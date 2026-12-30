@@ -136,7 +136,7 @@
 // Public project URL and publishable key (safe in a web page): the database only returns the signed-in member's own account.
 const sb = supabase.createClient('https://jrlircehkzivwkcauzdt.supabase.co', 'sb_publishable_BwmJpTu23Omlk5F8ZfXW7A__UnnnEyX');
 // Stripe's customer portal link goes here once billing is live (Stripe > Settings > Billing > Customer portal).
-const BILLING_URL = '';
+const BILLING_URL = 'https://billing.stripe.com/p/login/fZu14galf9TT4Xw9tIao800';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = d => { if (!d) return ''; const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); };
 const PLAN = { bundle: 'ZoningTrack + NewsTracker', zoning: 'ZoningTrack', news: 'NewsTracker' };
@@ -158,11 +158,15 @@ async function start() {
   else if (a.kind === 'trial') status = `<span class="pill">Free trial · ends ${esc(fmt(a.ends))}</span>`;
   else if (a.kind === 'paid') status = `<span class="pill">Active · renews ${esc(fmt(a.ends))}</span>`;
   else status = `<span class="pill">Active${a.ends ? ' through ' + esc(fmt(a.ends)) : ''}</span>`;
-  const billing = BILLING_URL
-    ? `<div class="row-btns"><a class="btn" href="${esc(BILLING_URL)}" target="_blank" rel="noopener">Manage billing</a></div>
+  // Manage billing (Stripe's customer portal) only means something for a paid plan; trials and complimentary access
+  // pick a plan on the plans page instead. The login email is filled in so Stripe finds the right subscription.
+  const billing = a.kind === 'paid' && BILLING_URL
+    ? `<div class="row-btns"><a class="btn" href="${esc(BILLING_URL + '?prefilled_email=' + encodeURIComponent(session.user.email))}" target="_blank" rel="noopener">Manage billing</a></div>
        <p class="soon">Change plans (for example, drop NewsTracker), update your card, see invoices or cancel. Billing is handled securely by Stripe. If you cancel, access continues to the end of the month you paid for.</p>`
-    : `<div class="row-btns"><button class="btn" disabled>Manage billing</button></div>
-       <p class="soon">Online billing opens soon. You'll be able to change plans, update your card, see invoices or cancel here. Until then, email <a href="mailto:hello@zoningtrack.com">hello@zoningtrack.com</a> with any change.</p>`;
+    : a.kind === 'trial'
+    ? `<div class="row-btns"><a class="btn" href="/pricing">Choose a plan</a></div>
+       <p class="soon">Pick a plan any time before your trial ends to keep full access. Billing is handled securely by Stripe.</p>`
+    : '';
   const p = prefs || { digest: true, alerts: true };
   app.innerHTML = `
     <div class="head"><div><div class="kicker">Your account</div><h1>Manage <span>account</span></h1>
@@ -172,7 +176,7 @@ async function start() {
         <div class="kv"><span>Plan</span><b>${esc(PLAN[a.plan] || 'None')}</b></div>
         <div class="kv"><span>Status</span><b>${status}</b></div>
         ${billing}
-        ${(!a.plan || !a.active) ? '<div class="row-btns"><a class="btn ghost" href="/signup">See plans</a></div>' : ''}
+        ${(!a.plan || !a.active) ? '<div class="row-btns"><a class="btn" href="/pricing">See plans</a></div>' : ''}
       </section>
       <section class="box"><h2>Emails</h2><p class="sub">Sent to ${esc(session.user.email)}.</p>
         <div class="checks">
