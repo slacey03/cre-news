@@ -446,5 +446,12 @@
 "found": null,
 "new": null,
 "error": "https://www.altoonapa.gov/government/city-council/meeting-minutes: 404 Client Error: Not Found for url: https://altoonapa.gov/government/city-council/meeting-minutes"
+},
+{
+"run_at": "2026-12-30T12:54:32+00:00",
+"status": "ok",
+"found": 22,
+"new": 10,
+"error": null
 }
 ]
