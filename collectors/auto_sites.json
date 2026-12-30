@@ -65,10 +65,10 @@
   "population": "44728",
   "pages": [
    [
-    "https://www.altoonapa.gov/government/city-council/meeting-minutes",
-    "Borough Council",
+    "https://altoonapa.gov/city-council/",
+    "City Council",
     {
-     "kind": "minutes"
+     "match": "/download/\\d+/(council-meeting-agendas|20\\d\\d-meeting-minutes)/"
     }
    ]
   ]
