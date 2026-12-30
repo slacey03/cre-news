@@ -59,6 +59,21 @@
   "title": "Agenda Meeting",
   "url": "https://newsewickley.com/wp-content/uploads/2026/05/5-26-26-Agenda-Mtg.pdf"
  },
+ "agenda1d680486e941": {
+  "board": "Township Meetings",
+  "chars": 27847,
+  "collected_at": "2026-12-30T23:26:14+00:00",
+  "county": "Beaver",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "New Sewickley Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 18,
+  "source_page": "https://newsewickley.com/meetings/",
+  "title": "Download",
+  "url": "https://newsewickley.com/wp-content/uploads/2026/12/12-1-26-Reg-Mtg.pdf"
+ },
  "agenda1d8ce4a00442": {
   "board": "Township Meetings",
   "chars": 2179,

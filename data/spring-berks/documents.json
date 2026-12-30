@@ -464,6 +464,21 @@
   "title": "May 12, 2025",
   "url": "https://www.springtwpberks.org/wp-content/uploads/2025/05/5-12-25-Regular-Mtg-Agenda.pdf"
  },
+ "agenda4386ae3dfa73": {
+  "board": "Board of Supervisors",
+  "chars": 1414,
+  "collected_at": "2026-12-30T23:22:54+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.springtwpberks.org/board-of-supervisors",
+  "title": "Regular Meeting Agenda",
+  "url": "https://www.springtwpberks.org/wp-content/uploads/2026/12/1-4-27-Regular-Mtg.pdf"
+ },
  "agenda47b088d0dad9": {
   "board": "Board of Supervisors",
   "chars": 2436,
@@ -778,6 +793,21 @@
   "source_page": "https://www.springtwpberks.org/zoning-hearing-board",
   "title": "August 27, 2025",
   "url": "https://www.springtwpberks.org/wp-content/uploads/2025/08/Zoning-Hearing-Board-Agenda-August-27-2025.pdf"
+ },
+ "agenda6770dba08bdb": {
+  "board": "Board of Supervisors",
+  "chars": 4758,
+  "collected_at": "2026-12-30T23:22:48+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Spring Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.springtwpberks.org/board-of-supervisors",
+  "title": "Reorganization Agenda",
+  "url": "https://www.springtwpberks.org/wp-content/uploads/2026/12/01-4-27-Reorganization.pdf"
  },
  "agenda67a180c25262": {
   "board": "Zoning Hearing Board",
