@@ -389,7 +389,7 @@ SITES += [
     # plan submittals (Dec 29, 2026)
     ("kennett-chester-plans", "Kennett Township", "Chester", [
         ("https://www.kennett.pa.us/233/Subdivision-Land-Developments", PC,
-         {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*(report|letter|narrative|study))", "undated_pages": 40,
+         {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*(report|letter|narrative|study|minutes|email|decision))", "undated_pages": 40,
           "follow": r"kennett\.pa\.us/(?!(?:422|428)/)(3[89]\d|4\d\d)/",
           "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar|recycling|proposed police|subdivision &)\b)\S"})]),
     # Middle Smithfield (Monroe): Plans & Projects lists current land development / subdivision plan sets (Dec 29, 2026);
