@@ -1,4 +1,34 @@
 {
+ "agenda_01042027-672": {
+  "board": "Board of Supervisors",
+  "chars": 2455,
+  "collected_at": "2026-12-30T12:52:42+00:00",
+  "county": "Erie",
+  "doc_id": "agenda_01042027-672",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Millcreek Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "January 4, 2027 Board of Supervisors Organizational Meeting - 9:00 AM",
+  "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Agenda/_01042027-672"
+ },
+ "agenda_01042027-673": {
+  "board": "Board of Supervisors",
+  "chars": 2051,
+  "collected_at": "2026-12-30T12:52:53+00:00",
+  "county": "Erie",
+  "doc_id": "agenda_01042027-673",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Millcreek Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "January 4, 2027 Board of Supervisors Regular Meeting - 9:30 AM",
+  "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Agenda/_01042027-673"
+ },
  "agenda_01052026-562": {
   "board": "Board of Supervisors",
   "chars": 7222,
@@ -28,6 +58,21 @@
   "pages": 2,
   "title": "01/05/2027 Planning Commission Agenda",
   "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Agenda/_01052027-671"
+ },
+ "agenda_01052027-674": {
+  "board": "Board of Supervisors",
+  "chars": 981,
+  "collected_at": "2026-12-30T12:52:33+00:00",
+  "county": "Erie",
+  "doc_id": "agenda_01052027-674",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "Millcreek Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "2027 AUDITORS' MEETING -  January 5, 2027 at 1:00 p.m.",
+  "url": "https://www.millcreektownship.com/AgendaCenter/ViewFile/Agenda/_01052027-674"
  },
  "agenda_01062026-561": {
   "board": "Planning Commission",
