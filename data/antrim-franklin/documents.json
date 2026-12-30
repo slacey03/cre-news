@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-133": {
+  "board": "Board of Supervisors",
+  "chars": 9194,
+  "collected_at": "2026-12-30T17:44:42+00:00",
+  "county": "Franklin",
+  "doc_id": "agenda_01042027-133",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Antrim Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Board of Supervisors Annual Organization Meeting Agenda",
+  "url": "https://www.twp.antrim.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-133"
+ },
  "agenda_01052026-35": {
   "board": "Board of Supervisors",
   "chars": 7084,

@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-694": {
+  "board": "Planning Commission",
+  "chars": 898,
+  "collected_at": "2026-12-30T17:44:43+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_01042027-694",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Huntingdon Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting January PDF",
+  "url": "https://www.township.north-huntingdon.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-694"
+ },
  "agenda_01052026-638": {
   "board": "Planning Commission",
   "chars": 696,
