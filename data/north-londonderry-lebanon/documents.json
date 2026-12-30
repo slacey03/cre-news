@@ -104,6 +104,21 @@
   "title": "October 2026",
   "url": "https://www.nlondtwp.com/wp-content/uploads/2026/11/2026-October.pdf"
  },
+ "agenda633de0fecd55": {
+  "board": "Township Meetings",
+  "chars": 665,
+  "collected_at": "2026-12-30T23:28:22+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.nlondtwp.com/about/",
+  "title": "Meeting Agenda \u2013 January 4, 2027",
+  "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/Authority-Agenda.pdf"
+ },
  "agenda6bf313d9e39c": {
   "board": "Township Meetings",
   "chars": 3032,
@@ -179,6 +194,21 @@
   "title": "September 2026",
   "url": "https://www.nlondtwp.com/wp-content/uploads/2026/11/2026-September.pdf"
  },
+ "agendabb2156c761c1": {
+  "board": "Township Meetings",
+  "chars": 533,
+  "collected_at": "2026-12-30T23:28:27+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.nlondtwp.com/about/",
+  "title": "Meeting Agenda \u2013 January 4, 2027",
+  "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/AgendaPlanReorg.pdf"
+ },
  "agendac5021f555bf5": {
   "board": "Township Meetings",
   "chars": 2860,
@@ -223,6 +253,21 @@
   "source_page": "https://www.nlondtwp.com/about/",
   "title": "Meeting Agenda \u2013 December 21, 2026",
   "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/AgendaSupvDec.pdf"
+ },
+ "agendaf1c896ae11ca": {
+  "board": "Township Meetings",
+  "chars": 1445,
+  "collected_at": "2026-12-30T23:28:17+00:00",
+  "county": "Lebanon",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Londonderry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.nlondtwp.com/about/",
+  "title": "Meeting Agenda \u2013 January 4, 2027",
+  "url": "https://www.nlondtwp.com/wp-content/uploads/2026/12/AgendaSupvReorg.pdf"
  },
  "agendaf416c85eb3c3": {
   "board": "Township Meetings",
