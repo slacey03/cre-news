@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-19T19:03:33+00:00",
-"status": "ok",
-"found": 58,
-"new": 4,
-"error": null
-},
-{
 "run_at": "2026-11-20T18:44:05+00:00",
 "status": "ok",
 "found": 58,
@@ -628,5 +621,12 @@
 "found": 53,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-30T12:56:40+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.shtwp.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shtwp.org', port=443) at 0x7ff1d5e22300>, 'Connection to www.shtwp.org timed out. (connect timeout=60)'))"
 }
 ]
