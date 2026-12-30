@@ -1709,6 +1709,21 @@
   "title": "View",
   "url": "https://summittownship.com/wp-content/uploads/2026/01/1-5-26-Org.pdf"
  },
+ "agendad94e5f4f05e5": {
+  "board": "Board of Supervisors",
+  "chars": 3934,
+  "collected_at": "2026-12-30T12:59:14+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Summit Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://summittownship.com/boardofsupervisors/",
+  "title": "View",
+  "url": "https://summittownship.com/wp-content/uploads/2026/12/1-4-27-Org.pdf"
+ },
  "agendad9948c3b4a18": {
   "board": "Board of Supervisors",
   "chars": 1806,
@@ -1798,6 +1813,21 @@
   "source_page": "https://summittownship.com/boardofsupervisors/",
   "title": "View",
   "url": "https://summittownship.com/wp-content/uploads/2025/02/3-3-25.pdf"
+ },
+ "agendaedd7615ea128": {
+  "board": "Planning Commission",
+  "chars": 1375,
+  "collected_at": "2026-12-30T12:59:51+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2027-01-11",
+  "municipality": "Summit Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://summittownship.com/planningcommission/",
+  "title": "View",
+  "url": "https://summittownship.com/wp-content/uploads/2026/12/2027-01-11-PC-Agenda.pdf"
  },
  "agendaee388f6c2a84": {
   "board": "Board of Supervisors",
