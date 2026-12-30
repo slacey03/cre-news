@@ -254,6 +254,21 @@
   "title": "August",
   "url": "https://delawaretownship.org/wp-content/uploads/2026/07/Agenda_03AUG26.pdf"
  },
+ "agendaaecf238d2053": {
+  "board": "Township Meetings",
+  "chars": 4101,
+  "collected_at": "2026-12-30T17:46:33+00:00",
+  "county": "Northumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Delaware Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://delawaretownship.org/agendas",
+  "title": "January",
+  "url": "https://delawaretownship.org/wp-content/uploads/2026/12/Agenda_04JAN27.pdf"
+ },
  "agendab9dfeb7566c7": {
   "board": "Township Meetings",
   "chars": 1605,
