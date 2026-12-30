@@ -884,6 +884,36 @@
   "title": "April 7, 2025",
   "url": "https://www.girardtownship.com/wp-content/uploads/2025/05/PC-agenda-4-7-25.docx"
  },
+ "agenda_01042027-147": {
+  "board": "Board of Supervisors",
+  "chars": 10216,
+  "collected_at": "2026-12-30T12:52:44+00:00",
+  "county": "Erie",
+  "doc_id": "agenda_01042027-147",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Girard Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "title": "Supervisors Board Organizational Meeting Agenda (PDF)",
+  "url": "https://www.girardtownship.com/AgendaCenter/ViewFile/Agenda/_01042027-147"
+ },
+ "agenda_01042027-148": {
+  "board": "Board of Supervisors",
+  "chars": 1545,
+  "collected_at": "2026-12-30T12:53:00+00:00",
+  "county": "Erie",
+  "doc_id": "agenda_01042027-148",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Girard Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Supervisors Board Regular Meeting Agenda (PDF)",
+  "url": "https://www.girardtownship.com/AgendaCenter/ViewFile/Agenda/_01042027-148"
+ },
  "agenda_12222026-146": {
   "board": "Board of Supervisors",
   "chars": 1457,
