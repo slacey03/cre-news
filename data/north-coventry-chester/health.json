@@ -453,5 +453,12 @@
 "found": 54,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-30T17:48:07+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://northcoventrytownship.com/meeting-minutes/: HTTPSConnectionPool(host='northcoventrytownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate "
 }
 ]

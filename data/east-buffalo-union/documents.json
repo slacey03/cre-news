@@ -209,6 +209,21 @@
   "title": "2026-12-14 Agenda",
   "url": "https://ebtwp.org/wp-content/uploads/2026/12/00-26-12-14-Agenda.pdf"
  },
+ "agendabd0daa950fc4": {
+  "board": "Board of Supervisors",
+  "chars": 1400,
+  "collected_at": "2026-12-30T17:48:21+00:00",
+  "county": "Union",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/",
+  "title": "2027-01-04 Agenda",
+  "url": "https://ebtwp.org/wp-content/uploads/2026/12/00-27-01-04-Agenda.pdf"
+ },
  "agendac6c2e6a8cb4b": {
   "board": "Board of Supervisors",
   "chars": 1543,
@@ -268,6 +283,21 @@
   "source_page": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/",
   "title": "26 01 05 Organization Agenda",
   "url": "https://ebtwp.org/wp-content/uploads/2025/12/00-2026-01-05-Organization-Agenda.pdf"
+ },
+ "agendade7892511437": {
+  "board": "Board of Supervisors",
+  "chars": 673,
+  "collected_at": "2026-12-30T17:48:16+00:00",
+  "county": "Union",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Buffalo Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://ebtwp.org/government/meeting-minutes-and-agenda-2/",
+  "title": "27 01 04 Organization Agenda",
+  "url": "https://ebtwp.org/wp-content/uploads/2026/12/00-2027-01-04-Organization-Agenda-1.pdf"
  },
  "agendae02a22ff751e": {
   "board": "Board of Supervisors",
