@@ -89,6 +89,21 @@
   "title": "November 24, 2026",
   "url": "https://www.eastfranklintownship.com/wp-content/uploads/2026/11/November242026-1.pdf"
  },
+ "agenda9fbd11c24dfb": {
+  "board": "Township Meetings",
+  "chars": 5093,
+  "collected_at": "2026-12-30T12:53:45+00:00",
+  "county": "Armstrong",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Franklin Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.eastfranklintownship.com/government/",
+  "title": "January 4, 2027",
+  "url": "https://www.eastfranklintownship.com/wp-content/uploads/2026/12/ReorgAgendaJanuary42027Residents.pdf"
+ },
  "agendab7ddff766ca6": {
   "board": "Township Meetings",
   "chars": 204,
