@@ -704,6 +704,21 @@
   "title": "August 12, 2025",
   "url": "https://carrolltwp.org/wp-content/uploads/2025/08/08122025-BOS-MEETING-AGENDA.pdf"
  },
+ "agendaae172f897dc8": {
+  "board": "Board of Supervisors",
+  "chars": 1845,
+  "collected_at": "2026-12-30T17:45:12+00:00",
+  "county": "Perry",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Carroll Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://carrolltwp.org/agendas/",
+  "title": "January 4, 2027",
+  "url": "https://carrolltwp.org/wp-content/uploads/2026/12/01042027-BOS-Reorg-Meeting-Agenda.pdf"
+ },
  "agendab65ffd41cdc0": {
   "board": "Board of Supervisors",
   "chars": 1852,
