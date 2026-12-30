@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-73": {
+  "board": "Board of Supervisors",
+  "chars": 1616,
+  "collected_at": "2026-12-30T17:44:58+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_01042027-73",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Leacock Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Leacock Township Board of Supervisors Reorganizational",
+  "url": "https://www.leacocktwp.com/AgendaCenter/ViewFile/Agenda/_01042027-73"
+ },
  "agenda_01052026-19": {
   "board": "Board of Supervisors",
   "chars": 1525,

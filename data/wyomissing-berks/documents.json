@@ -1,4 +1,34 @@
 {
+ "agenda_01042027-1123": {
+  "board": "Planning Commission",
+  "chars": 1092,
+  "collected_at": "2026-12-30T17:44:55+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_01042027-1123",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Wyomissing Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting Agenda (PDF)",
+  "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Agenda/_01042027-1123"
+ },
+ "agenda_01042027-1124": {
+  "board": "Planning Commission",
+  "chars": 138556,
+  "collected_at": "2026-12-30T17:45:05+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_01042027-1124",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Wyomissing Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 153,
+  "title": "Planning Commission Meeting Documents (PDF)",
+  "url": "https://wyomissingboro.org/AgendaCenter/ViewFile/Agenda/_01042027-1124"
+ },
  "agenda_01052026-964": {
   "board": "Borough Council",
   "chars": 4414,
