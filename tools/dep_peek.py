@@ -1,25 +1,30 @@
-"""Probe: find moved minutes pages."""
-import os, re, requests, psycopg
+"""Probe: Altoona fix test; North Franklin / Upper Uwchlan pages."""
+import sys, os, json, re, requests
+sys.path.insert(0, "collectors")
+os.environ.setdefault("LOOKBACK_DAYS", "190")
+import pagewatch
 from bs4 import BeautifulSoup
 UA = "Mozilla/5.0 (compatible; ZoningTrackBot/1.0)"
-c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-for r in c.execute("""select date_trunc('month', submitted_at)::date, count(*), sum(input_tokens), sum(output_tokens), round(sum(cost)::numeric,2) from extract_batches group by 1 order by 1""").fetchall(): print("COST", r)
-for r in c.execute("""select date_trunc('month', extracted_at)::date, count(*) from documents where extracted_at is not null group by 1 order by 1""").fetchall(): print("EXDOCS", r)
-def links(url, pat):
+site = next(x for x in pagewatch.SITES if x[0] == "altoona-blair")
+print("SAVED altoona", pagewatch.collect(site))
+j = json.load(open("data/altoona-blair/documents.json"))
+for d in (j.values() if isinstance(j, dict) else j):
+    print("DOC", d.get("meeting_date"), d.get("kind"), d.get("board"), d.get("title"))
+def get(url):
     try:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
-        print("GET", url, r.status_code, r.url, len(r.text))
-        s = BeautifulSoup(r.text, "html.parser")
-        seen = set()
-        for a in s.find_all("a", href=True):
-            t = (a.get_text(" ", strip=True) + " " + a["href"])
-            if re.search(pat, t, re.I) and a["href"] not in seen:
-                seen.add(a["href"]); print("  A", a.get_text(" ", strip=True)[:70], "|", a["href"][:160])
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=30); print("GET", url, r.status_code, r.url, len(r.text)); return r.text
     except Exception as e:
-        print("GET", url, "ERR", str(e)[:200])
-print("ROBOTS", requests.get("https://altoonapa.gov/robots.txt", headers={"User-Agent": UA}, timeout=30).text[:400])
-links("https://altoonapa.gov/city-council/", r"minute|agenda|planning|\.pdf")
-links("https://altoonapa.gov/planning-development/", r"minute|agenda|planning commission|\.pdf")
-links("http://northfranklin.org/contact-north-franklin/meetings/", r"minute|agenda|20\d\d|\.pdf")
-links("https://www.cityofarnoldpa.org/agenda-and-meeting-minutes", r"minute|agenda|\.pdf")
-links("https://www.dicksoncityborough.org/en-US", r"minute|agenda|\.pdf|meeting")
+        print("GET", url, "ERR", str(e)[:150]); return ""
+print("DRIVE", get("https://drive.google.com/robots.txt")[:300])
+for u in ["https://northfranklin.org/wp-sitemap.xml", "https://northfranklin.org/sitemap_index.xml", "https://northfranklin.org/page-sitemap.xml"]:
+    t = get(u)
+    for m in re.findall(r"<loc>([^<]+)</loc>", t): print("  LOC", m)
+t = get("https://www.upperuwchlan-pa.gov/Archive.aspx?AMID=56")
+s = BeautifulSoup(t, "html.parser")
+for sel in s.find_all("select"): print("  SEL", sel.get("id"), len(sel.find_all("option")))
+n = 0
+for a in s.find_all("a", href=True):
+    if re.search(r"Archive|ViewFile|ADID", a["href"]):
+        n += 1
+        if n < 60: print("  A", a.get_text(" ", strip=True)[:80], "|", a["href"][:120])
+print("ARCH links", n)
