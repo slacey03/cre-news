@@ -524,6 +524,21 @@
   "title": "Agenda",
   "url": "https://www.twp.lancaster.pa.us/3-25-25 ZHB Agenda For Website.pdf?t=202503041546130"
  },
+ "agendab4da75960950": {
+  "board": "Planning Commission",
+  "chars": 733,
+  "collected_at": "2026-12-30T17:46:46+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-19",
+  "municipality": "Lancaster Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.twp.lancaster.pa.us/government/boards___commissions/planning_commission/agendas___minutes.php",
+  "title": "Agenda",
+  "url": "https://www.twp.lancaster.pa.us/1-19-27 LTPC Agenda.pdf?t=202612301101440"
+ },
  "agendabe6b26a939cb": {
   "board": "Board of Supervisors",
   "chars": 2570,
@@ -823,6 +838,21 @@
   "source_page": "https://www.twp.lancaster.pa.us/government/elected_officials/board_of_supervisors/agendas___minutes.php",
   "title": "Agenda",
   "url": "https://www.twp.lancaster.pa.us/09-08-2025 BoS Public Mtg Agenda.pdf?t=202510140931330"
+ },
+ "agendaff5d2c07bcff": {
+  "board": "Zoning Hearing Board",
+  "chars": 981,
+  "collected_at": "2026-12-30T17:46:51+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-26",
+  "municipality": "Lancaster Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.twp.lancaster.pa.us/government/boards___commissions/zoning_hearing_board/agendas___minutes.php",
+  "title": "Agenda",
+  "url": "https://www.twp.lancaster.pa.us/1-26-27 ZHB Agenda.pdf?t=202612301107000"
  },
  "minutes033b7e09b182": {
   "board": "Board of Supervisors",
