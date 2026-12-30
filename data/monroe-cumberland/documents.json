@@ -1247,6 +1247,21 @@
   "title": "October 9, 2025 - Regular Meeting",
   "url": "https://monroetwp.net/BOS Agendas/Agenda Overviews/Agenda2 - 10-9-25.pdf?t=202510101625280"
  },
+ "agendaa1354f2c6cc4": {
+  "board": "Planning Commission",
+  "chars": 718,
+  "collected_at": "2026-12-30T23:27:52+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-06",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://monroetwp.net/planning_commission/index.php",
+  "title": "January 6, 2027 - Regular Meeting",
+  "url": "https://monroetwp.net/2027 PC agendas/PCAGENDA-reorg 2027.pdf?t=202612301444220"
+ },
  "agendaa9bc6be17e0a": {
   "board": "Planning Commission",
   "chars": 884,
@@ -1336,6 +1351,21 @@
   "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
   "title": "December 11, 2025 - Regular Meeting",
   "url": "https://monroetwp.net/BOS Agendas/Agenda Overviews/Agenda2 - 12-11-25 overview.pdf?t=202512161450320"
+ },
+ "agendab0c802de16c5": {
+  "board": "Board of Supervisors",
+  "chars": 4406,
+  "collected_at": "2026-12-30T23:27:47+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
+  "title": "January 4, 2027 - Reorganization Meeting",
+  "url": "https://monroetwp.net/2027 BOS Agendas/BOS REORG AGENDA - 1-4-2027.pdf?t=202612301450500"
  },
  "agendab17779507f1c": {
   "board": "Planning Commission",
@@ -1802,6 +1832,21 @@
   "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
   "title": "January 6, 2025 - Regular Meeting",
   "url": "https://monroetwp.net/2025 BOS Agendas/Agenda2 - January 2025.pdf?t=202412301159280"
+ },
+ "agendaf9ed9cd31eeb": {
+  "board": "Board of Supervisors",
+  "chars": 1347,
+  "collected_at": "2026-12-30T23:27:42+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Monroe Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://monroetwp.net/government/board_of_supervisors/index.php",
+  "title": "January 4, 2027 - Regular Meeting",
+  "url": "https://monroetwp.net/2027 BOS Agendas/BOS REG AGENDA - 1-4-2027.pdf?t=202612301452080"
  },
  "agendafbafe30c0aee": {
   "board": "Planning Commission",

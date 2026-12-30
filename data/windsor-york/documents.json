@@ -58,5 +58,20 @@
   "source_page": "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
   "title": "Meeting Agenda",
   "url": "https://windsortwp.com/wp-content/uploads/Agenda_2026-11-16.pdf"
+ },
+ "agendaca895f87fbf9": {
+  "board": "Board of Supervisors",
+  "chars": 3960,
+  "collected_at": "2026-12-30T23:22:12+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Windsor Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://windsortwp.com/board-of-supervisors-meeting-minutes-agenda/",
+  "title": "Meeting Agenda",
+  "url": "https://windsortwp.com/wp-content/uploads/Agenda_2027-01-04.pdf"
  }
 }

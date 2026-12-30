@@ -569,6 +569,21 @@
   "title": "Agenda",
   "url": "https://www.southhanover.org/2-4-25 PC Agenda.pdf?t=202501310913430"
  },
+ "agenda66714fa795a5": {
+  "board": "Board of Supervisors",
+  "chars": 4312,
+  "collected_at": "2026-12-30T23:28:18+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
+  "title": "Agenda",
+  "url": "https://www.southhanover.org/BOS AGENDA 01-04-27 Reorg.pdf?t=202612301423260"
+ },
  "agenda67b7b1b73242": {
   "board": "Board of Supervisors",
   "chars": 287,
@@ -913,6 +928,21 @@
   "source_page": "https://www.southhanover.org/government/boards_and_commissions/board_of_supervisors/index.php",
   "title": "Agenda",
   "url": "https://www.southhanover.org/BOS AGENDA 12-22-26.docx?t=202612180546190"
+ },
+ "agendaa04d79cf0b58": {
+  "board": "Planning Commission",
+  "chars": 972,
+  "collected_at": "2026-12-30T23:28:24+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "South Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.southhanover.org/government/boards_and_commissions/planning_commission/index.php",
+  "title": "Agenda",
+  "url": "https://www.southhanover.org/01-05-27 PC Agenda.pdf?t=202612301425490"
  },
  "agendaa6312596fa63": {
   "board": "Board of Supervisors",
