@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-84": {
+  "board": "Board of Supervisors",
+  "chars": 12621,
+  "collected_at": "2026-12-30T17:44:42+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_01042027-84",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Sewickley Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "title": "Board of Supervisors Reorganization Meeting Agenda",
+  "url": "https://www.sewickleytownship.org/AgendaCenter/ViewFile/Agenda/_01042027-84"
+ },
  "agenda_01052026-22": {
   "board": "Board of Supervisors",
   "chars": 11563,

@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-424": {
+  "board": "Borough Council",
+  "chars": 999,
+  "collected_at": "2026-12-30T17:44:53+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-424",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Oxford Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Rescheduled Meeting",
+  "url": "https://www.oxfordboro.org/AgendaCenter/ViewFile/Agenda/_01042027-424"
+ },
  "agenda_01052026-343": {
   "board": "Borough Council",
   "chars": 2022,
