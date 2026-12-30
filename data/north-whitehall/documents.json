@@ -67,6 +67,23 @@
   "text": "View Current Agenda - December 14, 2026",
   "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Board of Supervisors/12-14-26  prelim agenda.pdf?t=202612101139450"
  },
+ "agenda_governing-body_2027-01-04_42ecb6c334": {
+  "board": "Governing Body",
+  "chars": 1416,
+  "collected_at": "2026-12-30T23:22:15+00:00",
+  "context": "",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Whitehall Township",
+  "ocr": false,
+  "pages": 1,
+  "rolling": false,
+  "sha256": "42ecb6c3344009bb0eb63132e36ad980bd92ca026249a99d96e2596f21207af8",
+  "source_page": "https://www.northwhitehall.org/boards_commissions/agendas_and_minutes.php",
+  "text": "View Current Agenda - January 4, 2027 Organization Meeting",
+  "url": "https://www.northwhitehall.org/Documents/Agenda and Minutes/Board of Supervisors/1-4-27  prelim agenda Reorg.pdf?t=202612301428020"
+ },
  "agenda_planning-commission_2026-08-25_d05c6c7ba0": {
   "board": "Planning Commission",
   "chars": 2559,
