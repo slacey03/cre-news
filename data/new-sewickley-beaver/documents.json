@@ -674,6 +674,21 @@
   "title": "Download",
   "url": "https://newsewickley.com/wp-content/uploads/2026/01/PCMin-5-15-25.pdf"
  },
+ "minutes1d680486e941": {
+  "board": "Township Meetings",
+  "chars": 27847,
+  "collected_at": "2026-12-30T17:48:13+00:00",
+  "county": "Beaver",
+  "kind": "minutes",
+  "meeting_date": "2026-12-01",
+  "municipality": "New Sewickley Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 18,
+  "source_page": "https://newsewickley.com/legislative-center/reports-minutes/",
+  "title": "Download",
+  "url": "https://newsewickley.com/wp-content/uploads/2026/12/12-1-26-Reg-Mtg.pdf"
+ },
  "minutes20cfd71780b0": {
   "board": "Township Meetings",
   "chars": 3965,
