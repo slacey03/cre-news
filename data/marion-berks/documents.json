@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-68": {
+  "board": "Board of Supervisors",
+  "chars": 2743,
+  "collected_at": "2026-12-30T23:21:59+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_01042027-68",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Marion Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Re-Organization Meeting",
+  "url": "https://www.mariontwpberks.com/AgendaCenter/ViewFile/Agenda/_01042027-68"
+ },
  "agenda_01052026-34": {
   "board": "Board of Supervisors",
   "chars": 2757,
