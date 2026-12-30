@@ -125,6 +125,24 @@
   "text": "Zoning Hearing Board",
   "url": "https://washington-township.com/agendas/zoneagenda.pdf"
  },
+ "agenda_zoning-hearing-board_2027-01-04_81623496cc": {
+  "board": "Zoning Hearing Board",
+  "chars": 86,
+  "collected_at": "2026-12-30T17:55:36+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Washington Township (Northampton)",
+  "ocr": false,
+  "on_home_page": true,
+  "pages": 1,
+  "rolling": true,
+  "sha256": "81623496cc6984a8698abba76379f38300f90d0b6cae8c69e6072d81919c208f",
+  "source_page": "https://washington-township.com/",
+  "text": "Zoning Hearing Board",
+  "url": "https://washington-township.com/agendas/zoneagenda.pdf"
+ },
  "minutes_governing-body_2026-01-05_f134d36bdb": {
   "board": "Governing Body",
   "chars": 15946,
