@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-232": {
+  "board": "Board of Supervisors",
+  "chars": 5539,
+  "collected_at": "2026-12-30T23:22:08+00:00",
+  "county": "Montgomery",
+  "doc_id": "agenda_01042027-232",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Lower Providence Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors Reorganization Meeting Agenda",
+  "url": "https://www.lowerprovidence.org/AgendaCenter/ViewFile/Agenda/_01042027-232"
+ },
  "agenda_01152026-127": {
   "board": "Board of Supervisors",
   "chars": 103,

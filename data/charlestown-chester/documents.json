@@ -1,4 +1,34 @@
 {
+ "agenda_01042027-256": {
+  "board": "Board of Supervisors",
+  "chars": 975,
+  "collected_at": "2026-12-30T23:22:16+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-256",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Regular Meeting Agenda (PDF)",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Agenda/_01042027-256"
+ },
+ "agenda_01042027-257": {
+  "board": "Board of Supervisors",
+  "chars": 2941,
+  "collected_at": "2026-12-30T23:22:26+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-257",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Reorganization Meeting Agenda (PDF)",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Agenda/_01042027-257"
+ },
  "agenda_01052026-199": {
   "board": "Board of Supervisors",
   "chars": 1045,

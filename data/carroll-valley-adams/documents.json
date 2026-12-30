@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-101": {
+  "board": "Planning Commission",
+  "chars": 497,
+  "collected_at": "2026-12-30T23:22:20+00:00",
+  "county": "Adams",
+  "doc_id": "agenda_01042027-101",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Carroll Valley Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission Meeting Agenda - January 4, 2027",
+  "url": "https://www.carrollvalley.gov/AgendaCenter/ViewFile/Agenda/_01042027-101"
+ },
  "agenda_01052026-2": {
   "board": "Borough Council",
   "chars": 842,

@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-528": {
+  "board": "Board of Supervisors",
+  "chars": 7271,
+  "collected_at": "2026-12-30T23:22:08+00:00",
+  "county": "Berks",
+  "doc_id": "agenda_01042027-528",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "South Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Reorganization and General Business Meeting (PDF)",
+  "url": "https://www.shtwp.org/AgendaCenter/ViewFile/Agenda/_01042027-528"
+ },
  "agenda_01052026-480": {
   "board": "Board of Supervisors",
   "chars": 8859,

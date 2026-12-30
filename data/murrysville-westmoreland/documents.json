@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-406": {
+  "board": "Council of the Municipality of Murrysville",
+  "chars": 6215,
+  "collected_at": "2026-12-30T23:22:09+00:00",
+  "county": "Westmoreland",
+  "doc_id": "agenda_01042027-406",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Murrysville Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "title": "Council of the Municipality of Murrysville Reorganizational Meeting",
+  "url": "https://www.murrysville.com/AgendaCenter/ViewFile/Agenda/_01042027-406"
+ },
  "agenda_01052026-369": {
   "board": "Council of the Municipality of Murrysville",
   "chars": 2932,
