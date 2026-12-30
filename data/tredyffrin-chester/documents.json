@@ -329,6 +329,21 @@
   "title": "Download PDF (15MB)",
   "url": "https://www.tredyffrin.gov/files/assets/township/v/1/document-central/meeting-agendas/board-of-supervisors-agendas/2026-bos-agendas/11162026-bos-public-meeting-agenda-materials.pdf"
  },
+ "agendad0c84fe0d33a": {
+  "board": "Board of Supervisors",
+  "chars": 32163,
+  "collected_at": "2026-12-30T23:26:36+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Tredyffrin Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 27,
+  "source_page": "https://www.tredyffrin.gov/Minutes-and-agenda/2027-Board-of-Supervisors/01042027-BOS-Meeting",
+  "title": "01042027-bos-organization-meeting-agenda-and-materials.pdf",
+  "url": "https://www.tredyffrin.gov/files/assets/township/v/1/document-central/meeting-agendas/board-of-supervisors-agendas/2027-bos-agendas/01042027-bos-organization-meeting-agenda-and-materials.pdf"
+ },
  "agendadbce58b01d4e": {
   "board": "Zoning Hearing Board",
   "chars": 2908,

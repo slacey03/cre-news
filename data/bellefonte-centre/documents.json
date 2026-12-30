@@ -2638,5 +2638,20 @@
   "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
   "title": "Bellefonte Borough Council Packet October 20, 2025",
   "url": "https://bellefonte.net/wp-content/uploads/2025/10/Bellefonte-Borough-Council-Packet-October-20-2025.pdf"
+ },
+ "minutesff97f850f658": {
+  "board": "Borough Council",
+  "chars": 14216,
+  "collected_at": "2026-12-30T23:22:13+00:00",
+  "county": "Centre",
+  "kind": "minutes",
+  "meeting_date": "2026-11-16",
+  "municipality": "Bellefonte Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://bellefonte.net/government/mayor-borough-council/council-minutes/",
+  "title": "Council Meeting Minutes 11162026",
+  "url": "https://bellefonte.net/wp-content/uploads/2026/12/Council-Meeting-Minutes-11162026-1.pdf"
  }
 }
