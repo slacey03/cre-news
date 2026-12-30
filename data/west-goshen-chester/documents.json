@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-725": {
+  "board": "Board of Supervisors",
+  "chars": 685,
+  "collected_at": "2026-12-30T23:23:22+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-725",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Goshen Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "January 4, 2027 Board of Supervisors Organizational Meeting",
+  "url": "https://www.westgoshen.org/AgendaCenter/ViewFile/Agenda/_01042027-725"
+ },
  "agenda_01052026-630": {
   "board": "Board of Supervisors",
   "chars": 650,
