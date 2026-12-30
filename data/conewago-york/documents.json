@@ -719,6 +719,21 @@
   "title": "Amended Agenda",
   "url": "http://conewagotwp.com/wp-content/uploads/August-5-2026-BOS-Agenda-Amended.pdf"
  },
+ "agendafe40d7546779": {
+  "board": "Board of Supervisors",
+  "chars": 5443,
+  "collected_at": "2026-12-30T23:22:31+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Conewago Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.conewagotwp.com/bos-agendas-minutes-archive/",
+  "title": "Agenda",
+  "url": "http://conewagotwp.com/wp-content/uploads/01.04.2027-Agenda-1.pdf"
+ },
  "minutes04cefa9faf8d": {
   "board": "Planning Commission",
   "chars": 5938,
@@ -1273,6 +1288,21 @@
   "source_page": "https://www.conewagotwp.com/bos-agendas-minutes-archive/",
   "title": "Minutes",
   "url": "https://www.conewagotwp.com/wp-content/uploads/BOS-Minutes-October-6-2026.pdf"
+ },
+ "minutesf3876eb0acf1": {
+  "board": "Board of Supervisors",
+  "chars": 15286,
+  "collected_at": "2026-12-30T23:22:29+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-04",
+  "municipality": "Conewago Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.conewagotwp.com/bos-agendas-minutes-archive/",
+  "title": "Minutes",
+  "url": "http://conewagotwp.com/wp-content/uploads/BOS-Meeting-Minutes-November-4-2026.pdf"
  },
  "minutesf4fd43965227": {
   "board": "Planning Commission",
