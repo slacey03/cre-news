@@ -74,6 +74,21 @@
   "title": "View Agenda",
   "url": "https://penntwplanco.org/wp-content/uploads/2026/05/5.21.26-agenda.pdf"
  },
+ "agenda68a51a084931": {
+  "board": "Board of Supervisors",
+  "chars": 3760,
+  "collected_at": "2026-12-31T15:43:45+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Penn Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://penntwplanco.org/agendas-minutes/",
+  "title": "View Agenda",
+  "url": "https://penntwplanco.org/wp-content/uploads/2026/12/1-4-27-Reorganization-Agenda.pdf"
+ },
  "agenda6dc7755e8d18": {
   "board": "Board of Supervisors",
   "chars": 790,
