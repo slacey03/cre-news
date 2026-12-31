@@ -413,6 +413,24 @@
   "text": "November 23, 2026 7:00 PM Borough Hall",
   "url": "https://www.alburtis.org/minutes/23nov26.pdf"
  },
+ "minutes_governing-body_2026-12-09_8c7a32bfc4": {
+  "board": "Governing Body",
+  "chars": 7779,
+  "collected_at": "2026-12-31T14:18:09+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2026-12-09",
+  "municipality": "Alburtis Borough",
+  "ocr": false,
+  "on_home_page": false,
+  "pages": 3,
+  "rolling": false,
+  "sha256": "8c7a32bfc436024443994858dec18bafe97cc06431203109eea38f0976028360",
+  "source_page": "https://www.alburtis.org/2026minutes.html",
+  "text": "December 9, 2026 7:00 PM Borough Hall",
+  "url": "https://www.alburtis.org/minutes/9dec26.pdf"
+ },
  "minutes_planning-commission_2025-01-21_f72ccbb345": {
   "board": "Planning Commission",
   "board_from_text": false,
