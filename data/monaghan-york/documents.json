@@ -1,4 +1,34 @@
 {
+ "agenda_01042027-52": {
+  "board": "Board of Supervisors",
+  "chars": 666,
+  "collected_at": "2026-12-31T17:58:12+00:00",
+  "county": "York",
+  "doc_id": "agenda_01042027-52",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Monaghan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Reorganization Meeting",
+  "url": "https://www.monaghantownship.com/AgendaCenter/ViewFile/Agenda/_01042027-52"
+ },
+ "agenda_01042027-53": {
+  "board": "Board of Supervisors",
+  "chars": 964,
+  "collected_at": "2026-12-31T17:58:22+00:00",
+  "county": "York",
+  "doc_id": "agenda_01042027-53",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Monaghan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Meeting",
+  "url": "https://www.monaghantownship.com/AgendaCenter/ViewFile/Agenda/_01042027-53"
+ },
  "agenda_01272026-25": {
   "board": "Planning Commission",
   "chars": 401,

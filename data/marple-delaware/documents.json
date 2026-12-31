@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-292": {
+  "board": "Board of Commissioners",
+  "chars": 117117,
+  "collected_at": "2026-12-31T17:57:34+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_01042027-292",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Marple Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 63,
+  "title": "1/4/2027 BOC Reorganization, Work Session & Regular Meeting Agenda's and supporting documents/backup",
+  "url": "https://www.marpletwp.com/AgendaCenter/ViewFile/Agenda/_01042027-292"
+ },
  "agenda_01052026-255": {
   "board": "Board of Commissioners",
   "chars": 3641,

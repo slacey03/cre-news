@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-467": {
+  "board": "Board of Supervisors",
+  "chars": 3245,
+  "collected_at": "2026-12-31T17:57:58+00:00",
+  "county": "Dauphin",
+  "doc_id": "agenda_01042027-467",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Hanover Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Reorganization Meeting (PDF)",
+  "url": "https://westhanover.com/AgendaCenter/ViewFile/Agenda/_01042027-467"
+ },
  "agenda_01052026-410": {
   "board": "Board of Supervisors",
   "chars": 3849,

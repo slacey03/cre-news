@@ -1094,6 +1094,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Minutes/_09232026-166"
  },
+ "minutes_10152026-170": {
+  "board": "Historic Commission",
+  "chars": 4706,
+  "collected_at": "2026-12-31T17:57:33+00:00",
+  "county": "Bucks",
+  "doc_id": "minutes_10152026-170",
+  "kind": "minutes",
+  "meeting_date": "2026-10-15",
+  "municipality": "Buckingham Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 2,
+  "title": "Historic Commission Minutes",
+  "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Minutes/_10152026-170"
+ },
  "minutes_10152026-172": {
   "board": "Board of Supervisors",
   "chars": 21388,
