@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-980": {
+  "board": "Board of Supervisors",
+  "chars": 0,
+  "collected_at": "2026-12-31T17:57:51+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_01042027-980",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Findlay Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Board of Supervisors Reorganization Meeting",
+  "url": "https://www.findlay.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-980"
+ },
  "agenda_01052026-916": {
   "board": "Board of Supervisors",
   "chars": 4274,

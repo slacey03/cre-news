@@ -14,6 +14,21 @@
   "title": "Borough Council Meeting Agenda (PDF)",
   "url": "https://www.malvern.org/AgendaCenter/ViewFile/Agenda/_01052026-185"
  },
+ "agenda_01072027-425": {
+  "board": "Planning Commission",
+  "chars": 4388,
+  "collected_at": "2026-12-31T17:58:00+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01072027-425",
+  "kind": "agenda",
+  "meeting_date": "2027-01-07",
+  "municipality": "Malvern Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Planning Commission Agenda",
+  "url": "https://www.malvern.org/AgendaCenter/ViewFile/Agenda/_01072027-425"
+ },
  "agenda_01092026-214": {
   "board": "Zoning and Subdivision and Land Development Task Force",
   "chars": 789277,
