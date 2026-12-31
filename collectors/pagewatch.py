@@ -208,14 +208,15 @@ SITES = [
     # Adams County Planning Commission: monthly agendas, minutes and meeting packets (packets carry plan sheets)
     ("adams-county", "Adams County Planning", "Adams", [
         ("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", "County Planning Commission", {})]),
-    # Lock Haven and North Coventry link files without a .pdf ending (checked Dec 16, 2026)
+    # Lock Haven links files without a .pdf ending (checked Dec 16, 2026)
     ("lock-haven-clinton", "City of Lock Haven", "Clinton", [
         ("https://www.lockhavenpa.gov/government/city-council/agenda-minutes", "Borough Council", {"doc": r"/public/download/files/\d+$"})]),
     ("north-coventry-chester", "North Coventry Township", "Chester", [
-        ("https://northcoventrytownship.com/meeting-minutes/", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
-        ("https://northcoventrytownship.com/meeting-minutes/?cp=2", "Board of Supervisors", {"doc": r"/download/bos-[0-9-]+/?$", "kind": "minutes"}),
-        ("https://northcoventrytownship.com/meeting-minutes/", PC, {"doc": r"/download/pc-[a-z0-9-]+/?$", "kind": "minutes",
-                                                                    "ym": r"/download/pc-(20\d\d)-(0[1-9]|1[0-2])"})]),
+        # moved to a Revize site Dec 30, 2026 (old /meeting-minutes/ pages now 404)
+        ("https://northcoventrytownship.com/government/board_of_supervisors/agendas_minutes.php", "Board of Supervisors", {}),
+        ("https://northcoventrytownship.com/government/boards_commissions/planning_commission/agendas_minutes.php", PC,
+         {"kind": "minutes", "ym": r"PC(?:%20| |-)(20\d\d)-(0[1-9]|1[0-2])"}),
+        ("https://northcoventrytownship.com/government/boards_commissions/zoning_hearing_board/agendas_minutes.php", ZHB, {})]),
     # State College left CivicClerk mid-2026; its board pages now link files on CivicPlus's content server (no .pdf ending)
     ("state-college-centre", "State College Borough", "Centre", [
         ("https://www.statecollegepa.us/531/Planning-Commission-Agendas-Minutes", PC, {"doc": r"content\.civicplus\.com/api/assets/pa-statecollege/[0-9a-f-]{36}"}),
@@ -536,7 +537,7 @@ def kind_of(text, fname):
 
 # link text that says nothing ("Click here to view the plans."): the file name is the better title
 GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+(the\s+)?(plans?|file|document)\.?"
-                          r"|download\s+(pdf|file)\s*(\([^)]*\))?", re.I)   # Pittsburgh: "Download pdf (455KB)"
+                          r"|download\s+(pdf|file)\s*(\([^)]*\))?|copy\s+document\s+link", re.I)   # Pittsburgh: "Download pdf (455KB)"; Revize: "Copy document link"
 
 
 ARCHIVE_SKIP = re.compile(r"recording|video|audio|advisory|re-?write|ordinance update|implementation|comprehensive plan|finance|personnel|public safety|public works|general government", re.I)
