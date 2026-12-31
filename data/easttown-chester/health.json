@@ -173,5 +173,12 @@
 "found": 314,
 "new": 229,
 "error": null
+},
+{
+"run_at": "2026-12-31T13:13:10+00:00",
+"status": "ok",
+"found": 80,
+"new": 0,
+"error": null
 }
 ]
