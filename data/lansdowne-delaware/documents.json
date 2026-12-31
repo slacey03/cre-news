@@ -254,6 +254,21 @@
   "title": "Economic Development, Planning and Technology",
   "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_02112026-708"
  },
+ "agenda_02122026-709": {
+  "board": "Borough Council Committee Meetings",
+  "chars": 799,
+  "collected_at": "2026-12-31T02:39:43+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_02122026-709",
+  "kind": "agenda",
+  "meeting_date": "2026-02-12",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Infrastructure, Codes & Public Works",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_02122026-709"
+ },
  "agenda_02192026-713": {
   "board": "Borough Council Meetings",
   "chars": 3424,
@@ -448,6 +463,36 @@
   "pages": 1,
   "title": "Economic Development, Planning and Technology",
   "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_04082026-735"
+ },
+ "agenda_04082026-736": {
+  "board": "Borough Council Committee Meetings",
+  "chars": 718,
+  "collected_at": "2026-12-31T02:39:33+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_04082026-736",
+  "kind": "agenda",
+  "meeting_date": "2026-04-08",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Infrastructure, Codes & Public Works",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_04082026-736"
+ },
+ "agenda_04142026-738": {
+  "board": "Borough Council Committee Meetings",
+  "chars": 664,
+  "collected_at": "2026-12-31T02:39:13+00:00",
+  "county": "Delaware",
+  "doc_id": "agenda_04142026-738",
+  "kind": "agenda",
+  "meeting_date": "2026-04-14",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Finance & Administration Committee",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Agenda/_04142026-738"
  },
  "agenda_04142026-739": {
   "board": "Borough Council Committee Meetings",
@@ -1604,6 +1649,21 @@
   "title": "Borough Council Committee Meetings Minutes",
   "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Minutes/_04082026-735"
  },
+ "minutes_04142026-738": {
+  "board": "Borough Council Committee Meetings",
+  "chars": 2109,
+  "collected_at": "2026-12-31T02:39:23+00:00",
+  "county": "Delaware",
+  "doc_id": "minutes_04142026-738",
+  "kind": "minutes",
+  "meeting_date": "2026-04-14",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Borough Council Committee Meetings Minutes",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Minutes/_04142026-738"
+ },
  "minutes_04142026-739": {
   "board": "Borough Council Committee Meetings",
   "chars": 5603,
@@ -1663,6 +1723,21 @@
   "pages": 5,
   "title": "Borough Council Meetings Minutes",
   "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Minutes/_05062026-763"
+ },
+ "minutes_05122026-765": {
+  "board": "Borough Council Committee Meetings",
+  "chars": 3195,
+  "collected_at": "2026-12-31T02:39:03+00:00",
+  "county": "Delaware",
+  "doc_id": "minutes_05122026-765",
+  "kind": "minutes",
+  "meeting_date": "2026-05-12",
+  "municipality": "Lansdowne Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Borough Council Committee Meetings Minutes",
+  "url": "https://www.lansdowneborough.com/AgendaCenter/ViewFile/Minutes/_05122026-765"
  },
  "minutes_05122026-769": {
   "board": "Borough Council Committee Meetings",
