@@ -13,7 +13,8 @@ jobs:
           S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
           R = "http://cedatareporting.pa.gov/Reportserver?/Public/DEP/CW/SSRS/"
           for rep, col in [("WMS_Applications_NOIS", "AUTH_TYPE"), ("WMS_Final_NPDES_WQM_Actions", "PERMIT_TYPE")]:
-              t = S.get(R + rep + "&rs:Format=CSV", timeout=120).content.decode("utf-8-sig", "ignore")
+              r = S.get(R + rep + "&rs:Format=CSV", timeout=300); t = r.content.decode("utf-8-sig", "ignore")
+              print(rep, r.status_code, r.headers.get("content-type"), r.url[:120]); print(" ".join(t[:600].split()))
               rows = list(csv.DictReader(io.StringIO(t)))
               print("==", rep, len(rows), "rows; columns:", list(rows[0].keys()) if rows else None)
               for k, n in collections.Counter(r.get(col, "") for r in rows).most_common(40): print(f"  {n:5} {k}")
