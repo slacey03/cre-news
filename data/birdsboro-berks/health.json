@@ -621,5 +621,12 @@
 "found": 199,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-31T15:39:03+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://birdsboropa.org/council/: the site answered with a bot check instead of the page; https://birdsboropa.org/planning-commission/: the site answered with a bot check instead of the page"
 }
 ]
