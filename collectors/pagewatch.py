@@ -590,7 +590,8 @@ def archive_docs(html, page_url, only=None):
             url = urljoin(page_url, f"/ArchiveCenter/ViewFile/Item/{m.group(1)}")
             kind = "report" if engineer else (kind_of(text, "") or kind_of(head, "") or "agenda")
             docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12], "board": board, "kind": kind,
-                         "title": text, "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
+                         "title": f"{head} - {text}" if engineer and head else text, "meeting_date": meeting.isoformat(),
+                         "url": url, "source_page": page_url})
     return docs
 
 
