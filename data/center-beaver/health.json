@@ -488,5 +488,12 @@
 "found": null,
 "new": null,
 "error": "https://ctbos.com/agendas-and-minutes/: 504 Server Error: Gateway Time-out for url: https://ctbos.com/agendas-and-minutes/"
+},
+{
+"run_at": "2026-12-31T17:58:45+00:00",
+"status": "ok",
+"found": 18,
+"new": 0,
+"error": null
 }
 ]

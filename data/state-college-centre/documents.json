@@ -89,6 +89,21 @@
   "title": "ZHB Full Agenda Packet 12-08-2026",
   "url": "https://content.civicplus.com/api/assets/pa-statecollege/768d8f82-c06d-4775-a1ff-56f49fb97823?cache=1800"
  },
+ "agenda30541a462a15": {
+  "board": "Borough Council",
+  "chars": 11900,
+  "collected_at": "2026-12-31T17:58:33+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "State College Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 10,
+  "source_page": "https://www.statecollegepa.us/606/Borough-Council-Agendas-Minutes",
+  "title": "1-4-27 Agenda Packet",
+  "url": "https://content.civicplus.com/api/assets/pa-statecollege/bc7d87a1-f236-486d-b8a5-e4bce97dc640?cache=1800"
+ },
  "agenda33e67451d1f5": {
   "board": "Borough Council",
   "chars": 966,
@@ -388,6 +403,21 @@
   "source_page": "https://www.statecollegepa.us/531/Planning-Commission-Agendas-Minutes",
   "title": "PC Full Agenda Packet 11-12-2026",
   "url": "https://content.civicplus.com/api/assets/pa-statecollege/9786a83f-366f-4843-b551-6d3440730303?cache=1800"
+ },
+ "agendac0933972d70f": {
+  "board": "Borough Council",
+  "chars": 3549,
+  "collected_at": "2026-12-31T17:58:32+00:00",
+  "county": "Centre",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "State College Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.statecollegepa.us/606/Borough-Council-Agendas-Minutes",
+  "title": "1-4-27 Agenda",
+  "url": "https://content.civicplus.com/api/assets/pa-statecollege/f2844e5c-f4d5-4b5f-824b-e253a7b1dddd?cache=1800"
  },
  "agendac1eab263523e": {
   "board": "Zoning Hearing Board",
