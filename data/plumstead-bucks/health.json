@@ -474,5 +474,12 @@
 "found": null,
 "new": null,
 "error": "https://www.plumstead.org/bos-minutes.html: the site answered with a bot check instead of the page; https://www.plumstead.org/index.html?scrollto=agendas: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2026-12-31T13:17:50+00:00",
+"status": "ok",
+"found": 52,
+"new": 0,
+"error": null
 }
 ]
