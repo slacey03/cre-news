@@ -1,0 +1,23 @@
+name: DEP probe
+on: { workflow_dispatch: {}, push: { branches: [dep-probe] } }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: |
+          python - <<'PY'
+          import csv, io, requests, collections
+          S = requests.Session(); S.headers["User-Agent"] = "ZoningTrack/0.1 (+https://zoningtrack.com; public-records collector)"
+          R = "http://cedatareporting.pa.gov/Reportserver?/Public/DEP/CW/SSRS/"
+          for rep, col in [("WMS_Applications_NOIS", "AUTH_TYPE"), ("WMS_Final_NPDES_WQM_Actions", "PERMIT_TYPE")]:
+              t = S.get(R + rep + "&rs:Format=CSV", timeout=120).content.decode("utf-8-sig", "ignore")
+              rows = list(csv.DictReader(io.StringIO(t)))
+              print("==", rep, len(rows), "rows; columns:", list(rows[0].keys()) if rows else None)
+              for k, n in collections.Counter(r.get(col, "") for r in rows).most_common(40): print(f"  {n:5} {k}")
+              se = [r for r in rows if r.get("COUNTY", "").strip().lower() in ("bucks", "montgomery")]
+              print("  Bucks/Montgomery rows:", len(se))
+              for k, n in collections.Counter(r.get(col, "") for r in se).most_common(15): print(f"     {n:5} {k}")
+          PY
