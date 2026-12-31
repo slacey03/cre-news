@@ -30,6 +30,22 @@
   "title": "Steelton Terminal",
   "url": "https://swataratwp.com/wp-content/uploads/2026/01/Subdivision-Plan-01-12-2026.pdf"
  },
+ "agenda04be06f2dccd": {
+  "board": "Planning Commission",
+  "chars": 20107,
+  "collected_at": "2026-12-31T15:48:04+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Swatara Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 73,
+  "plan_post": true,
+  "source_page": "https://swataratwp.com/active-land-development-subdivision-plans/",
+  "title": "Swatara Township Public Safety Facility Land Development",
+  "url": "https://swataratwp.com/wp-content/uploads/2026/12/Public-Safety-Facility-LDP.pdf"
+ },
  "agenda07d9e4bcd780": {
   "board": "Board of Commissioners",
   "chars": 2375,
@@ -442,6 +458,22 @@
   "title": "Commissioners Regular Meeting II",
   "url": "https://swataratwp.com/wp-content/uploads/2026/10/10-14-26-BOC-AGENDA.pdf"
  },
+ "agenda84772f527a64": {
+  "board": "Planning Commission",
+  "chars": 5447,
+  "collected_at": "2026-12-31T15:48:36+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Swatara Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 9,
+  "plan_post": true,
+  "source_page": "https://swataratwp.com/active-land-development-subdivision-plans/",
+  "title": "MER Properties Land Development",
+  "url": "https://swataratwp.com/wp-content/uploads/2026/12/MER-Properties-LDP.pdf"
+ },
  "agenda84dee39431f8": {
   "board": "Board of Commissioners",
   "chars": 2663,
@@ -609,6 +641,22 @@
   "source_page": "https://swataratwp.com/active-land-development-subdivision-plans/",
   "title": "Wawa Food Market & Fueling Station",
   "url": "https://swataratwp.com/wp-content/uploads/2026/09/Rev-4-Combined-Set-Signed.pdf"
+ },
+ "agendab11e76181734": {
+  "board": "Planning Commission",
+  "chars": 20102,
+  "collected_at": "2026-12-31T15:48:37+00:00",
+  "county": "Dauphin",
+  "kind": "agenda",
+  "meeting_date": "2026-12-01",
+  "municipality": "Swatara Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 25,
+  "plan_post": true,
+  "source_page": "https://swataratwp.com/active-land-development-subdivision-plans/",
+  "title": "Faulkner Subaru Lot Consolidation & Land Development",
+  "url": "https://swataratwp.com/wp-content/uploads/2026/12/Faulkner-Subaru-LDP.pdf"
  },
  "agendab131bc549b6c": {
   "board": "Board of Commissioners",

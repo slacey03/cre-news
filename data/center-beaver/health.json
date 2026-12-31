@@ -481,5 +481,12 @@
 "found": null,
 "new": null,
 "error": "https://ctbos.com/agendas-and-minutes/: HTTPSConnectionPool(host='ctbos.com', port=443): Read timed out. (read timeout=60)"
+},
+{
+"run_at": "2026-12-31T15:47:25+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://ctbos.com/agendas-and-minutes/: 504 Server Error: Gateway Time-out for url: https://ctbos.com/agendas-and-minutes/"
 }
 ]
