@@ -644,6 +644,21 @@
   "title": "Board of Supervisors Minutes",
   "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Minutes/_05042026-221"
  },
+ "minutes_05122026-222": {
+  "board": "Planning Commission",
+  "chars": 6285,
+  "collected_at": "2026-12-31T12:25:26+00:00",
+  "county": "Chester",
+  "doc_id": "minutes_05122026-222",
+  "kind": "minutes",
+  "meeting_date": "2026-05-12",
+  "municipality": "Charlestown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Planning Commission Minutes",
+  "url": "https://www.charlestowntwp.org/AgendaCenter/ViewFile/Minutes/_05122026-222"
+ },
  "minutes_06012026-225": {
   "board": "Board of Supervisors",
   "chars": 18120,
