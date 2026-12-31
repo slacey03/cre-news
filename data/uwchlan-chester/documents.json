@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-814": {
+  "board": "Board of Supervisors",
+  "chars": 4405,
+  "collected_at": "2026-12-31T14:15:41+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-814",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors - Reorganization & Meeting",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_01042027-814"
+ },
  "agenda_01052026-732": {
   "board": "Board of Supervisors",
   "chars": 4775,
@@ -13,6 +28,21 @@
   "pages": 3,
   "title": "Board of Supervisors Reorganization & Meeting",
   "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_01052026-732"
+ },
+ "agenda_01062027-817": {
+  "board": "Planning Commission",
+  "chars": 986,
+  "collected_at": "2026-12-31T14:15:51+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01062027-817",
+  "kind": "agenda",
+  "meeting_date": "2027-01-06",
+  "municipality": "Uwchlan Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Planning Commission - Reoganizatin & Meeting",
+  "url": "https://www.uwchlan.com/AgendaCenter/ViewFile/Agenda/_01062027-817"
  },
  "agenda_01072026-720": {
   "board": "Planning Commission",
