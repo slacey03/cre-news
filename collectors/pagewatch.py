@@ -405,6 +405,13 @@ SITES += [
         ("https://www.hampdentownship.us/government/planning_commission/current_plans_and_proposed_text_amendments.php", PC,
          {"undated": True, "keep": True, "row": True, "row_chars": 200,
           "match": r"^(?!.*(cover l|amendment|ordinance|application\.pdf|request|chapter 22|exhibit 10|comprehensive)).*(site|plan|layout|grading|proposed development|rendering|sketch|subdivision|existing conditions|presentation)"})]),
+    # Lower Allen and Silver Spring (Cumberland): plan pages listing each project's plan set (Revize). Found Dec 31, 2026.
+    ("lower-allen-cumberland-plans", "Lower Allen Township", "Cumberland", [
+        ("https://www.latwp.org/departments/community_development/subdivision_land_development_plans.php", PC,
+         {"undated": True, "keep": True, "row": True, "row_chars": 200, "match": r"SLD \d{4}-\d+"})]),
+    ("silver-spring-cumberland-plans", "Silver Spring Township", "Cumberland", [
+        ("https://www.sstwp.org/departments/community_development/current_plans.php", PC,
+         {"undated": True, "keep": True, "match": r"^(?!.*(agreement|decision|map of)).*(plan|sd\b|ld\b|submission|rev |proposed|development|subdivision)"})]),
     # Mount Joy Township (Lancaster): each big project gets a post under Development with its plan sheets and renderings;
     # meeting agendas sit on each event page (minutes are on eCode360). Added Dec 31, 2026.
     ("mount-joy-lancaster", "Mount Joy Township", "Lancaster", [
