@@ -524,6 +524,21 @@
   "title": "October 6, 2026",
   "url": "https://westhempfield.org/ckfinder/userfiles/files/2026-10%20BOS%20AGENDA.pdf"
  },
+ "agendaa7e8ab208136": {
+  "board": "Board of Supervisors",
+  "chars": 4073,
+  "collected_at": "2026-12-31T14:32:20+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Hempfield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "http://www.westhempfield.org/subpage.php?link=agendas_bos",
+  "title": "MONDAY, January 4, 2027",
+  "url": "https://westhempfield.org/ckfinder/userfiles/files/2027-1%20BOS%20AGENDA(1).pdf"
+ },
  "agendaae48751f4785": {
   "board": "Board of Supervisors",
   "chars": 1097,

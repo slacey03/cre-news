@@ -474,5 +474,12 @@
 "found": 290,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-31T14:23:56+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.ligoniertownship.com/minutes.php: HTTPSConnectionPool(host='www.ligoniertownship.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ligoniertownship.com', port=443) at 0x7f7714c34680>, 'Connection to www.ligoniertownship."
 }
 ]
