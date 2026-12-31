@@ -88,15 +88,18 @@ def num(x):
         return None
 
 
-def request_for(d, model):
+def request_for(d, model, max_tokens=16000):
     header = (f"Municipality: {d['municipality']} ({d['county']} County)\nBoard: {d['board']}\nDocument type: {d['kind']}\n"
               f"Meeting date: {d['meeting_date']}\nSource: {d['url']}\n\n--- DOCUMENT TEXT ---\n")
-    return dict(model=model, max_tokens=8000, system=SYSTEM, tools=[TOOL], tool_choice={"type": "auto"},
+    # long reports list dozens of applications: 8,000 output tokens cut those replies off mid-list (Dec 31, 2026)
+    return dict(model=model, max_tokens=max_tokens, system=SYSTEM, tools=[TOOL], tool_choice={"type": "auto"},
                 messages=[{"role": "user", "content": header + d["body"][:MAX_CHARS]}])
 
 
-def save(conn, d, content, usage):
+def save(conn, d, content, usage, stop=None):
     """Write the projects found in one model reply; returns number of projects or None if unusable."""
+    if stop == "max_tokens":   # reply cut off: its list is incomplete, so leave the document pending rather than save a partial
+        print(f"  ! {d['id']}: reply hit the output limit; left for retry"); return None
     out = next((b.input for b in content if b.type == "tool_use"), None)
     if out is None:
         print(f"  ! {d['id']}: model did not call the tool; skipped"); return None
@@ -154,7 +157,7 @@ def run_standard(conn, client, mode, limit):
         except anthropic.APIError as e:
             print(f"  ! {d['id']}: {e}"); continue
         tin += msg.usage.input_tokens; tout += msg.usage.output_tokens
-        nproj += save(conn, d, msg.content, msg.usage) or 0
+        nproj += save(conn, d, msg.content, msg.usage, msg.stop_reason) or 0
     print(f"\nTOTAL: {len(docs)} documents, {nproj} project records, {tin} in + {tout} out tokens = "
           f"${tin/1e6*PRICE_IN + tout/1e6*PRICE_OUT:.2f} (standard pricing)")
 
@@ -183,7 +186,7 @@ def collect_batches(conn, client):
                 print(f"  ! {d['id']}: {res.result.type}"); continue
             m = res.result.message
             tin += m.usage.input_tokens; tout += m.usage.output_tokens
-            n = save(conn, d, m.content, m.usage)
+            n = save(conn, d, m.content, m.usage, m.stop_reason)
             if n is not None:
                 nproj += n; ok += 1
         cost = (tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT) / 2
@@ -207,7 +210,7 @@ def run_batch(conn, client, limit):
     conn.commit()
     if docs:
         ids = {f"d{i}": d["id"] for i, d in enumerate(docs)}
-        reqs = [{"custom_id": cid, "params": request_for(d, model)} for cid, d in zip(ids, docs)]
+        reqs = [{"custom_id": cid, "params": request_for(d, model, 32000)} for cid, d in zip(ids, docs)]
         batch = client.messages.batches.create(requests=reqs)
         conn.execute("insert into extract_batches (id, model, status, doc_ids) values (%s,%s,'submitted',%s)",
                      (batch.id, model, Jsonb(ids))); conn.commit()
@@ -234,6 +237,11 @@ def main(mode="trial", limit="20"):
     if mode == "redo-all":
         n = conn.execute("update documents set extracted_at = null, extract_version = null where extracted_at is not null").rowcount
         conn.commit(); print(f"{n} documents marked for re-extraction"); return
+    if mode == "redo-zero":   # re-read documents (address matching the pattern) that came back with no projects
+        n = conn.execute("""update documents set extracted_at = null, extract_version = null where url ilike %s
+                            and extracted_at is not null and not exists (select 1 from projects p where p.document_id = documents.id)""",
+                         (limit,)).rowcount
+        conn.commit(); print(f"{n} documents marked for re-extraction"); limit = "1000"; mode = "batch"
     if mode == "batch":
         run_batch(conn, client, limit)
     else:
