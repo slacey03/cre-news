@@ -449,6 +449,21 @@
   "title": "April 2026 Agenda",
   "url": "https://elizabethtownship.net/wp-content/uploads/2026/03/ETPC-APR-2026-agenda-1.pdf"
  },
+ "agenda7b107562a05c": {
+  "board": "Board of Supervisors",
+  "chars": 4633,
+  "collected_at": "2026-12-31T18:00:01+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Elizabeth Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://elizabethtownship.net/meeting-information/",
+  "title": "January 2027",
+  "url": "https://elizabethtownship.net/wp-content/uploads/2026/12/JAN-4-2027.pdf"
+ },
  "agenda7b1bf7ac3a94": {
   "board": "Board of Supervisors",
   "chars": 2183,

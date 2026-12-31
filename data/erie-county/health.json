@@ -320,5 +320,12 @@
 "found": 9,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-31T18:02:09+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://eriecountypa.gov/open-government/boards-and-authorities/planning-commission/: HTTPSConnectionPool(host='eriecountypa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='eriecountypa.gov', port=443) at 0x7f4a103c9280>, 'Connection "
 }
 ]

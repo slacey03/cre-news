@@ -1,4 +1,19 @@
 {
+ "agenda01191908eeb6": {
+  "board": "Board of Supervisors",
+  "chars": 8951,
+  "collected_at": "2026-12-31T17:59:50+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-11-24",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "November 24, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/4e7e2c3e-582b-4148-83f5-4223e6e13979/November%2024%2C%202026%20Meeting%20Agenda.pdf?ver=1798735958870"
+ },
  "agenda0158fb4f141b": {
   "board": "Board of Supervisors",
   "chars": 4209,
@@ -58,6 +73,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "November 24, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/4e7e2c3e-582b-4148-83f5-4223e6e13979/November%2024%2C%202026%20Meeting%20Agenda.pdf?ver=1797884269749"
+ },
+ "agenda069b3dfbf776": {
+  "board": "Board of Supervisors",
+  "chars": 5186,
+  "collected_at": "2026-12-31T17:59:39+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-10-27",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 27, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/bd79fa02-1112-4f12-aadb-bea9fd80bbe3/October%2027%2C%202026%20Meeting%20Agenda.pdf?ver=1798735958918"
  },
  "agenda073cc23c9157": {
   "board": "Board of Supervisors",
@@ -434,6 +464,21 @@
   "title": "October 13, 2026 Special Meeting and Public Hearings Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/88aef93f-130c-417a-91fe-6090ca9785ad/October%2013%2C%202026%20Special%20Meeting%20and%20Public%20He.pdf?ver=1798578421831"
  },
+ "agenda224d4bd4f1f8": {
+  "board": "Board of Supervisors",
+  "chars": 1167,
+  "collected_at": "2026-12-31T17:58:27+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-09-08",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "September 8, 2026 Workshop Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/48447fcc-2dc1-4851-98bf-f5078aa9c688/September%208%2C%202026%20Workshop%20Meeting%20Agenda.pdf?ver=1798735958918"
+ },
  "agenda22ad713f802d": {
   "board": "Board of Supervisors",
   "chars": 1228,
@@ -523,6 +568,36 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "September 8, 2026 Workshop Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/48447fcc-2dc1-4851-98bf-f5078aa9c688/September%208%2C%202026%20Workshop%20Meeting%20Agenda.pdf?ver=1796402111884"
+ },
+ "agenda260babc1f257": {
+  "board": "Board of Supervisors",
+  "chars": 1228,
+  "collected_at": "2026-12-31T17:59:50+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-11-10",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "November 10, 2026 Workshop Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/e3ab7634-9ace-4561-89ba-ede243e93dfe/November%2010%2C%202026%20Workshop%20Meeting%20Agenda.pdf?ver=1798735958918"
+ },
+ "agenda2691125f8563": {
+  "board": "Board of Supervisors",
+  "chars": 1231,
+  "collected_at": "2026-12-31T17:59:06+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-10-13",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 13, 2026 Workshop Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/1d38552f-a443-4ffe-9532-6242f899040b/October%2013%2C%202026%20Workshop%20Meeting%20Agenda.pdf?ver=1798735958918"
  },
  "agenda2784d698ad43": {
   "board": "Board of Supervisors",
@@ -1214,6 +1289,21 @@
   "title": "October 13, 2026 Special Meeting and Public Hearings Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/88aef93f-130c-417a-91fe-6090ca9785ad/October%2013%2C%202026%20Special%20Meeting%20and%20Public%20He.pdf?ver=1797448932416"
  },
+ "agenda506f2da06123": {
+  "board": "Board of Supervisors",
+  "chars": 4891,
+  "collected_at": "2026-12-31T17:58:12+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-07-28",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "July 28, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/9d7d75eb-3283-4682-ad50-6b6cfb163562/July%2028%2C%202026%20Meeting%20Agenda.pdf?ver=1798735959006"
+ },
  "agenda50c0b2faf412": {
   "board": "Board of Supervisors",
   "chars": 1228,
@@ -1288,6 +1378,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "December 15, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/f675d634-6f1a-4d37-a083-f839afcc4f7d/December%2015%2C%202026%20Meeting%20Agenda.pdf?ver=1798729448778"
+ },
+ "agenda53a0bac8f266": {
+  "board": "Board of Supervisors",
+  "chars": 4365,
+  "collected_at": "2026-12-31T18:00:14+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-15",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "December 15, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/f675d634-6f1a-4d37-a083-f839afcc4f7d/December%2015%2C%202026%20Meeting%20Agenda.pdf?ver=1798735958870"
  },
  "agenda5593303728af": {
   "board": "Board of Supervisors",
@@ -1874,6 +1979,21 @@
   "title": "August 25, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/66e540b8-3d16-4773-9a58-8d207322dd91/August%2025%2C%202026%20Meeting%20Agenda.pdf?ver=1796681184286"
  },
+ "agenda7b5e9aec0462": {
+  "board": "Board of Supervisors",
+  "chars": 3266,
+  "collected_at": "2026-12-31T17:59:06+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-10-13",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 13, 2026 Special Meeting and Public Hearings Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/88aef93f-130c-417a-91fe-6090ca9785ad/October%2013%2C%202026%20Special%20Meeting%20and%20Public%20He.pdf?ver=1798735958918"
+ },
  "agenda7c23f18190f0": {
   "board": "Board of Supervisors",
   "chars": 4365,
@@ -2068,6 +2188,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "November 24, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/4e7e2c3e-582b-4148-83f5-4223e6e13979/November%2024%2C%202026%20Meeting%20Agenda.pdf?ver=1797971923981"
+ },
+ "agenda86d2630c8e6c": {
+  "board": "Board of Supervisors",
+  "chars": 2737,
+  "collected_at": "2026-12-31T18:00:19+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "January 4, 2027 Reorganization Meeting Agenda WS (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/2b8324ea-11c1-4d15-a5be-ee7a7cb72305/January%204%2C%202027%20Reorganization%20Meeting%20Agenda%20.pdf?ver=1798735958800"
  },
  "agenda8999311a717d": {
   "board": "Board of Supervisors",
@@ -2293,6 +2428,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "January 27, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/6b901ac3-755f-4418-975a-f709511275af/January%2027%2C%202026%20Meeting%20Agenda.pdf?ver=1796221321276"
+ },
+ "agenda972e56dadda7": {
+  "board": "Board of Supervisors",
+  "chars": 4209,
+  "collected_at": "2026-12-31T17:58:47+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-09-22",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "September 22, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/5485c6d9-20a8-4fca-97bd-5763577aa9c7/September%2022%2C%202026%20Meeting%20Agenda.pdf?ver=1798735958918"
  },
  "agenda977455f7ab8b": {
   "board": "Board of Supervisors",
@@ -2608,6 +2758,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "August 25, 2026 Meeting Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/66e540b8-3d16-4773-9a58-8d207322dd91/August%2025%2C%202026%20Meeting%20Agenda.pdf?ver=1798722670003"
+ },
+ "agendaa9f0a0c7570e": {
+  "board": "Board of Supervisors",
+  "chars": 1159,
+  "collected_at": "2026-12-31T18:00:14+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-12-30",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "December 30, 2026 Special Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/163b1e0b-f231-4457-a99f-5dbd2a452c2f/December%2030%2C%202026%20Special%20Meeting%20Agenda.pdf?ver=1798735958870"
  },
  "agendaab5f11e95b11": {
   "board": "Board of Supervisors",
@@ -3689,6 +3854,21 @@
   "title": "October 13, 2026 Special Meeting and Public Hearings Agenda (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/88aef93f-130c-417a-91fe-6090ca9785ad/October%2013%2C%202026%20Special%20Meeting%20and%20Public%20He.pdf?ver=1798550411257"
  },
+ "agendaeb435f38a1ca": {
+  "board": "Board of Supervisors",
+  "chars": 6206,
+  "collected_at": "2026-12-31T17:58:27+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2026-08-25",
+  "municipality": "Newberry Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "August 25, 2026 Meeting Agenda (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/66e540b8-3d16-4773-9a58-8d207322dd91/August%2025%2C%202026%20Meeting%20Agenda.pdf?ver=1798735959006"
+ },
  "agendaed1211ffea46": {
   "board": "Board of Supervisors",
   "chars": 5186,
@@ -4574,6 +4754,21 @@
   "title": "November 10, 2026 BOS Workshop Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/b983a15e-ac22-49a1-8dbf-915389a0f178/November%2010%2C%202026%20BOS%20Workshop%20Meeting%20Minutes.pdf?ver=1798578421753"
  },
+ "minutes27d1400f28f7": {
+  "board": "Board of Supervisors",
+  "chars": 26306,
+  "collected_at": "2026-12-31T17:58:12+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-08-25",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 8,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "August 25, 2026 BOS Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/3073b25f-dd3b-41d6-aa68-50412c4f1739/August%2025%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798735958918"
+ },
  "minutes28cae5cc7962": {
   "board": "Board of Supervisors",
   "chars": 27811,
@@ -5024,6 +5219,21 @@
   "title": "September 22, 2026 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/8c5b7b79-e076-4e40-a249-c7f13b95247e/September%2022%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798550411257"
  },
+ "minutes460e9f2f9ebd": {
+  "board": "Board of Supervisors",
+  "chars": 23170,
+  "collected_at": "2026-12-31T17:58:02+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-07-28",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "July 28, 2026 BOS Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/0ae25210-93a5-43cd-a6ec-c5fb022a1418/July%2028%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798735958918"
+ },
  "minutes46913d28015f": {
   "board": "Board of Supervisors",
   "chars": 14236,
@@ -5159,6 +5369,21 @@
   "title": "October 27, 2026 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/6b991407-f686-4fe6-b34c-b1a9f2059dfa/October%2027%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798560081207"
  },
+ "minutes4e61c1d20ea8": {
+  "board": "Board of Supervisors",
+  "chars": 35746,
+  "collected_at": "2026-12-31T17:58:47+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-09-22",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "September 22, 2026 BOS Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/8c5b7b79-e076-4e40-a249-c7f13b95247e/September%2022%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798735958918"
+ },
  "minutes4ea9a32bdad2": {
   "board": "Board of Supervisors",
   "chars": 14236,
@@ -5263,6 +5488,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "September 8, 2026 BOS Workshop Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/3b5c4547-fdcb-4ea3-9399-880f2d9ce52c/September%208%2C%202026%20BOS%20Workshop%20Meeting%20Minutes.pdf?ver=1798724357547"
+ },
+ "minutes56ee65bc7791": {
+  "board": "Board of Supervisors",
+  "chars": 20538,
+  "collected_at": "2026-12-31T17:59:11+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 13, 2026 BOS Special Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/9bdb26cf-0259-4d1f-8d8c-aeada2ede545/October%2013%2C%202026%20BOS%20Special%20Meeting%20Minutes%20S.pdf?ver=1798735958918"
  },
  "minutes597f9165df73": {
   "board": "Board of Supervisors",
@@ -6209,6 +6449,21 @@
   "title": "June 23, 2026 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/c87a91ba-0550-4f87-bb79-5e051e8ed84c/June%2023%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1796402112027"
  },
+ "minutes99e5860066d0": {
+  "board": "Board of Supervisors",
+  "chars": 32036,
+  "collected_at": "2026-12-31T17:59:56+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-24",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "November 24, 2026 BOS Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/d41e240a-9568-4586-8345-569419f94157/November%2024%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798735958870"
+ },
  "minutes9b7a69546b99": {
   "board": "Board of Supervisors",
   "chars": 14236,
@@ -6314,6 +6569,21 @@
   "title": "August 25, 2026 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/3073b25f-dd3b-41d6-aa68-50412c4f1739/August%2025%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798489444026"
  },
+ "minutesa806718be076": {
+  "board": "Board of Supervisors",
+  "chars": 27818,
+  "collected_at": "2026-12-31T17:58:32+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-09-08",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "September 8, 2026 BOS Workshop Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/3b5c4547-fdcb-4ea3-9399-880f2d9ce52c/September%208%2C%202026%20BOS%20Workshop%20Meeting%20Minutes.pdf?ver=1798735958918"
+ },
  "minutesac4b1cd28f81": {
   "board": "Board of Supervisors",
   "chars": 35746,
@@ -6358,6 +6628,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "March 25, 2025 Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/569a9afa-cf01-4820-987b-965902a47418/March%2025%2C%202025%20Meeting%20Minutes%20Signed.pdf?ver=1796221321737"
+ },
+ "minutesb87faab9aab1": {
+  "board": "Board of Supervisors",
+  "chars": 14236,
+  "collected_at": "2026-12-31T17:59:39+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-11-10",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "November 10, 2026 BOS Workshop Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/b983a15e-ac22-49a1-8dbf-915389a0f178/November%2010%2C%202026%20BOS%20Workshop%20Meeting%20Minutes.pdf?ver=1798735958870"
  },
  "minutesb880bb0bd9e4": {
   "board": "Board of Supervisors",
@@ -6734,6 +7019,21 @@
   "title": "May 27, 2025 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/825550d0-a2ef-41f7-8535-74bf188ba46d/May%2027%2C%202025%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1796221321610"
  },
+ "minutesd59f627e2d56": {
+  "board": "Board of Supervisors",
+  "chars": 21818,
+  "collected_at": "2026-12-31T17:59:30+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-10-27",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 7,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 27, 2026 BOS Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/6b991407-f686-4fe6-b34c-b1a9f2059dfa/October%2027%2C%202026%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1798735958870"
+ },
  "minutesd62998c5fab7": {
   "board": "Board of Supervisors",
   "chars": 23170,
@@ -6868,6 +7168,21 @@
   "source_page": "https://newberrytwp.com/board-of-supervisors-info",
   "title": "September 9, 2025 BOS Meeting Minutes Signed (pdf) Download",
   "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/66d99494-e7e9-44f7-9d01-110c42421408/September%209%2C%202025%20BOS%20Meeting%20Minutes%20Signed.pdf?ver=1796221321427"
+ },
+ "minutesdbea4dad9d07": {
+  "board": "Board of Supervisors",
+  "chars": 14082,
+  "collected_at": "2026-12-31T17:59:24+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-10-13",
+  "municipality": "Newberry Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://newberrytwp.com/board-of-supervisors-info",
+  "title": "October 13, 2026 BOS Workshop Meeting Minutes Signed (pdf) Download",
+  "url": "https://img1.wsimg.com/blobby/go/e13634fb-c3b1-4828-9059-1a4c3ae7f36c/downloads/c237e788-cee9-4113-a7f5-f614cdba4220/October%2013%2C%202026%20BOS%20Workshop%20Meeting%20Minutes%20.pdf?ver=1798735958918"
  },
  "minutesde45226e8e06": {
   "board": "Board of Supervisors",
