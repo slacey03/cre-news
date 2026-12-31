@@ -119,6 +119,21 @@
   "title": "Board of Supervisor Meeting - Public Hearing",
   "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_02122026-458"
  },
+ "agenda_02182026-460": {
+  "board": "Planning Commission",
+  "chars": 36896,
+  "collected_at": "2026-12-31T12:25:25+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_02182026-460",
+  "kind": "agenda",
+  "meeting_date": "2026-02-18",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 20,
+  "title": "Planning Commission Meeting Packet",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_02182026-460"
+ },
  "agenda_02232026-462": {
   "board": "Board of Supervisors",
   "chars": 237803,
@@ -208,6 +223,36 @@
   "pages": 20,
   "title": "Planning Commission Meeting Packet",
   "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_03182026-468"
+ },
+ "agenda_03232026-471": {
+  "board": "Board of Supervisors",
+  "chars": 52855,
+  "collected_at": "2026-12-31T12:24:49+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_03232026-471",
+  "kind": "agenda",
+  "meeting_date": "2026-03-23",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 22,
+  "title": "Board of Supervisors Agenda and Meeting Packet",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_03232026-471"
+ },
+ "agenda_04072026-473": {
+  "board": "Historical Commission",
+  "chars": 13543,
+  "collected_at": "2026-12-31T12:25:04+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_04072026-473",
+  "kind": "agenda",
+  "meeting_date": "2026-04-07",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 37,
+  "title": "Historical Commission Agenda",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_04072026-473"
  },
  "agenda_04132026-474": {
   "board": "Board of Supervisors",
