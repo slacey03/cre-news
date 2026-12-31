@@ -914,6 +914,21 @@
   "title": "ZHB Agenda March 16, 2026",
   "url": "https://dallastwp.org/wp-content/uploads/2026/03/ZHB-AGENGA-MARCH-16-2026-1.pdf"
  },
+ "agendab340e3479672": {
+  "board": "Board of Supervisors",
+  "chars": 2767,
+  "collected_at": "2026-12-31T17:59:19+00:00",
+  "county": "Luzerne",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Dallas Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://dallastwp.org/meetings/supervisor-meetings/",
+  "title": "Supervisor Agenda Regular meeting Jan 4 2027",
+  "url": "https://dallastwp.org/wp-content/uploads/2026/12/Supervisor-Agenda-Regular-meeting-Jan-4-2027-1.pdf"
+ },
  "agendab383507d696c": {
   "board": "Zoning Hearing Board",
   "chars": 922,

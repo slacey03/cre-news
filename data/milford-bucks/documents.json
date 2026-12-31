@@ -314,6 +314,21 @@
   "title": "Agenda",
   "url": "https://milfordtownship.org/wp-content/uploads/2025/08/BOS09022025Agenda1.pdf"
  },
+ "agenda5bc02ac53363": {
+  "board": "Board of Supervisors",
+  "chars": 2481,
+  "collected_at": "2026-12-31T18:01:39+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Milford Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://milfordtownship.org/board-of-supervisors-minutes/",
+  "title": "Agenda",
+  "url": "https://milfordtownship.org/wp-content/uploads/2026/12/BOS01042027Agenda.pdf"
+ },
  "agenda67b9da3af5d0": {
   "board": "Board of Supervisors",
   "chars": 2416,

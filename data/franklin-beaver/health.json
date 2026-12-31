@@ -488,5 +488,12 @@
 "found": 88,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-31T18:00:33+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://franklintwpbeavercopa.gov/minutes-agendas/: the site answered with a bot check instead of the page"
 }
 ]
