@@ -629,6 +629,21 @@
   "title": "6-16-2026 PC Agenda",
   "url": "https://codorustownship.org/wp-content/uploads/2026/06/20260616-June-Planning-Commission-Agenda.pdf"
  },
+ "agendaf550174989fc": {
+  "board": "Board of Supervisors",
+  "chars": 4076,
+  "collected_at": "2026-12-31T18:00:03+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Codorus Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://codorustownship.org/meeting-minutes/",
+  "title": "1-4-2027 Reorganization Meeting",
+  "url": "https://codorustownship.org/wp-content/uploads/2026/12/1.4.2027-BOS-Agenda-1.pdf"
+ },
  "agendafc3d3e092260": {
   "board": "Board of Supervisors",
   "chars": 795,
