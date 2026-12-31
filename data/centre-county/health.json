@@ -530,5 +530,12 @@
 "found": 23,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2026-12-31T14:27:08+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "HTTPSConnectionPool(host='www.centrecountypa.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.centrecountypa.gov', port=443) at 0x7f49b270e0f0>, 'Connection to www.centrecountypa.gov timed out. (connect timeout=60)'))"
 }
 ]
