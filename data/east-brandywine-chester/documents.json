@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-1450": {
+  "board": "Board of Supervisors",
+  "chars": 67,
+  "collected_at": "2026-12-31T17:57:57+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-1450",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Brandywine Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "January Reorganizational meeting of the Board of Supervisors",
+  "url": "https://www.ebrandywine.org/AgendaCenter/ViewFile/Agenda/_01042027-1450"
+ },
  "agenda_01052026-1357": {
   "board": "Board of Supervisors",
   "chars": 316,
