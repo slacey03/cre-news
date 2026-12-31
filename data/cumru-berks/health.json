@@ -621,5 +621,12 @@
 "found": null,
 "new": null,
 "error": "http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html: 404 Client Error: Not Found for url: https://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html; http://www.cumrutownship.com/boardscommissions/planningcommission.html: 404 Client Error: Not Found for url: https://www"
+},
+{
+"run_at": "2026-12-31T13:18:40+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html: 404 Client Error: Not Found for url: https://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html; http://www.cumrutownship.com/boardscommissions/planningcommission.html: 404 Client Error: Not Found for url: https://www"
 }
 ]
