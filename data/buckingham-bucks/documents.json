@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-200": {
+  "board": "Board of Supervisors",
+  "chars": 4890,
+  "collected_at": "2026-12-31T15:38:23+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_01042027-200",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Buckingham Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "Board of Supervisors Reorganization and Regular Business Meeting (PDF)",
+  "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Agenda/_01042027-200"
+ },
  "agenda_01052026-93": {
   "board": "Board of Supervisors",
   "chars": 4801,
@@ -13,6 +28,21 @@
   "pages": 3,
   "title": "Board of Supervisors Reorganization and Regular Business Meeting Agenda (PDF)",
   "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Agenda/_01052026-93"
+ },
+ "agenda_01062027-201": {
+  "board": "Planning Commission",
+  "chars": 925,
+  "collected_at": "2026-12-31T15:38:38+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_01062027-201",
+  "kind": "agenda",
+  "meeting_date": "2027-01-06",
+  "municipality": "Buckingham Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "title": "Planning Commission Reorganization and Regular Meeting (PDF)",
+  "url": "https://www.buckinghampa.org/AgendaCenter/ViewFile/Agenda/_01062027-201"
  },
  "agenda_01192026-95": {
   "board": "Zoning Hearing Board",
