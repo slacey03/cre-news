@@ -1,4 +1,19 @@
 {
+ "agendaa794964ca3e3": {
+  "board": "Borough Council",
+  "chars": 1490,
+  "collected_at": "2026-12-31T15:42:46+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "New Holland Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://newhollandborough.org/meetings/minutesagendas/",
+  "title": "Council\u2019s January Agenda",
+  "url": "https://newhollandborough.org/wp-content/uploads/2026/12/AGENDA-1-5-27.pdf"
+ },
  "minutes0c656b3066da": {
   "board": "Borough Council",
   "chars": 1000,

@@ -1,0 +1,280 @@
+Plan posted on the town's current-projects page: Hasson Rd. 14 - lot SD TLD - CPSM UPT Fire Assessment Report
+
+  
+CENTER FOR PUBLIC SAFETY MANAGEMENT, LLC 
+475 K STREET NW, STE. 702 • WASHINGTON, DC 20001 
+WWW.CPSM.US • 716-969-1360 
+Upper Providence Fire and 
+Emergency Services 
+Upper Providence Township, PA
+ 
+ 
+ 
+Title 
+Final Report-Month, Year 
+ 
+Exclusive Provider of Public Safety Technical Services for 
+International City/County Management Association 
+C E N T E R  F O R  P U B L I C  S A F E T Y  M A N A G E M E N T ,  L L C 
+ 
+ 
+ 
+
+
+ 
+i 
+ 
+THE ASSOCIATION & THE COMPANY 
+International City/County Management Association (ICMA) 
+The International City/County Management Association (ICMA) is a 110-year-old, non-profit 
+professional association of local government administrators and managers, with approximately 
+13,000 members located in 32 countries. 
+Since its inception in 1914, ICMA has been dedicated to assisting local governments and their 
+managers in providing services to their citizens in an efficient and effective manner. ICMA 
+advances the knowledge of local government best practices with its website, www.icma.org, 
+publications, research, professional development, and membership.  
+ 
+Center for Public Safety Management 
+The ICMA Center for Public Safety Management (ICMA/CPSM) was launched by ICMA to 
+provide support to local governments in the areas of law enforcement, fire, Emergency Medical 
+Services (EMS), emergency management, and 911-Communication Centers.  CPSM also 
+represents local governments at the federal level and has been involved in numerous projects 
+with the Department of Justice and the Department of Homeland Security. Further, CPSM 
+provides training and research for ICMA members and represents ICMA in its dealings with public 
+safety professional associations such as CALEA, PERF, IACP, IAFC, PSHRA, DOJ, BJA, COPS, and 
+NFPA. 
+In 2014 as part of a restructuring at ICMA, CPSM spun out of ICMA as a separate company and 
+is now the exclusive provider of public safety technical assistance for ICMA. The Center for Public 
+Safety Management, LLC, maintains the same team of individuals performing the same level of 
+service that it had as an ICMA internal program.  
+ 
+As an organization, CPSM has more than 15 years of experience performing fire, EMS, law 
+enforcement, and 911 Communication Center agencies nationwide using our unique 
+methodology of aligning our comprehensive workload and response analysis with industry 
+standards and best practices, and our client’s issues and challenges. Our overall experience 
+includes more than 500 such public safety studies in 46 states and provinces and 450+ 
+communities ranging in population size from 269 (Bald Head, NC) to 4.4 million (Maricopa 
+County, AZ). 
+ 
+The CPSM project teams offer years of practitioner, first line supervisory, middle management, 
+and senior leadership experience in the fire, rescue, EMS, emergency management, law 
+enforcement, and 911-Center disciplines; and a record of research, academic, teaching, and 
+training. Our team comprises true industry subject matter experts, not research assistants, interns, 
+or generic management consultants. 
+ 
+ 
+www.cpsm.us 
+ 
+
+
+ 
+ii 
+PROJECT CONTRIBUTORS 
+Center for Public Safety Management 
+ 
+Thomas J. Wieczorek, Director  
+Dov Chelst, Ph.D., Director of Quantitative Analysis 
+Joseph E. Pozzo, Senior Manager 
+Peter J. Finley, Jr., Senior Associate  
+Donald S. Collins, Associate 
+Xianfeng Li, Data Analyst 
+Monicque Lee, GIS Specialist 
+ 
+The Center for Public Safety Management (CPSM) extends its sincere appreciation to Upper 
+Providence Township, Township leadership, the Upper Providence Township Fire and Emergency 
+Services Department, and the personnel who serve the community for their cooperation, 
+professionalism, and assistance throughout the completion of this Fire Services Assessment. The 
+willingness of Township officials  at every level of the organization to provide information, 
+participate in discussions, share their operational experience, and candidly discuss both the 
+strengths and challenges of the current fire service delivery system was invaluable to CPSM’s 
+assessment. 
+This undertaking represents a significant commitment to the continued effectiveness and 
+sustainability of fire and emergency services in Upper Providence Township. A Fire Services 
+Assessment extends beyond an evaluation of current operations; it provides a comprehensive 
+examination of organizational structure, staffing and deployment practices, community risk, 
+response performance, facilities and apparatus, administrative and support functions, and the 
+current and future service demands of the community. Most importantly, the assessment 
+provides a foundation for ensuring that personnel, apparatus, facilities, and other resources 
+remain appropriately aligned with community needs and that fire and emergency services are 
+delivered effectively, efficiently, and safely. 
+The successful completion of this effort reflects a shared commitment to excellence, 
+transparency, collaboration, and continuous improvement on the part of Upper Providence 
+Township, its leadership, and the personnel responsible for delivering fire and emergency 
+services. The participation of Fire and Emergency Services staff was particularly important, as 
+their experience and perspectives provided CPSM with a greater understanding of the 
+operational realities, organizational traditions, opportunities, and challenges associated with 
+providing emergency services in a system that includes volunteer fire companies responding 
+within and into Upper Providence Township. 
+By undertaking this assessment, Upper Providence Township and its leadership have 
+demonstrated a proactive approach to safeguarding the community, supporting its firefighters, 
+strengthening emergency response capabilities, and preparing the fire service for future needs. 
+Equally important, the participation of fire staff and regional representatives demonstrates a 
+collective commitment to evaluating how the organization can continue to evolve while 
+preserving the strengths of the existing system and maintaining the quality, reliability, and 
+responsiveness of services expected by the community. 
+  
+ 
+
+
+ 
+iii 
+CONTENTS 
+Section 1. Executive Summary .................................................................................................................. 4 
+Recommendations ................................................................................................................................ 15 
+ Section 2. Community and Fire Protection Overview .......................................................................... 21 
+Upper Providence Township Community Overview .......................................................................... 21 
+Upper Providence Township Fire and Emergency Services Overview ......................................... 23 
+Township Volunteer Fire Department Overview  ............................................................................. 27 
+Township Fire Service Area and Levels of Service .............................................................................. 30 
+Mutual and Automatic Aid Agreement Analysis ............................................................................. 32 
+Township ISO-PPC Analysis .................................................................................................................... 36 
+Current Station Distribution Analysis  .................................................................................................... 43 
+Response Time Analysis  ...................................................................................................................... 46 
+Township Community Risk Assessment ................................................................................................ 55 
+Nexus Between Community Risk and Staffing and Deployment of Resources ........................... 56 
+Population and Growth Analysis ....................................................................................................... 57 
+Environmental Risk  .............................................................................................................................. 76 
+Transportation Risk ............................................................................................................................... 91 
+Building and Target Hazard Risk ....................................................................................................... 101 
+Fire Demand Analysis ........................................................................................................................ 105 
+Section 3. Fire Department Overview ................................................................................................... 117 
+Upper Providence Township Fire Department  ................................................................................. 117 
+Community Risk Reduction............................................................................................................... 119 
+Training and Education ..................................................................................................................... 128 
+Facility Analysis ................................................................................................................................... 137 
+Fleet Analysis ...................................................................................................................................... 140 
+Section 5. Staffing and Deployment Analysis ...................................................................................... 147 
+Staffing Analysis .................................................................................................................................... 147 
+UPTFD Staffing Matrix  ........................................................................................................................ 151 
+Fire and EMS Critical Tasking  .............................................................................................................. 152 
+Building the Effective Response Force  ........................................................................................... 159 
+Township Volunteer Fire Departments ………………………………………………………………….170 
+Township Volunteer Companies’ Integration in Response  .......................................................... 175 
+Black Rock Volunteer Fire Company ……………………………………………………………………180 
+Recruitment and Retention of Operational Members ………………………………………………191 
+The Need for a UPT DFES Ladder Truck …………………………………………………………………198 
+Regional Deployment Solutions ………………………………………………………………………….206 
+
+ 
+4 
+SECTION 1. EXECUTIVE SUMMARY 
+The Center for Public Safety Management, LLC (CPSM) has completed a comprehensive 
+assessment of fire and emergency services provided to Upper Prodence Township, Montgomery 
+County, Pennsylvania. This assessment examines the Township's existing fire protection and 
+emergency response system, organizational structure, staffing and deployment practices, 
+operational performance, community risks, facilities and apparatus, volunteer fire service 
+sustainability, community risk reduction, training, and opportunities for improving the 
+effectiveness and efficiency of fire and emergency services. 
+The primary objective of this assessment is to provide Township elected officials, municipal 
+leadership, and the Upper Providence Township Department of Fire and Emergency Services 
+(DFES) with an independent, data-driven evaluation of the current fire service delivery system 
+and a strategic framework for addressing both immediate operational needs and longer-term 
+organizational challenges. 
+Upper Providence Township has undergone a significant transformation over the past several 
+decades, evolving from a predominantly rural community dependent upon volunteer fire 
+protection into a growing suburban municipality with increasingly complex residential, 
+commercial, industrial, institutional, and assembly occupancies. The Township encompasses 
+approximately 18.2 square miles and had an estimated 2025 population of 24,963 residents. 
+Continued residential and commercial development, increasing building density, changing 
+demographics, and an expanding inventory of higher-risk occupancies will continue to 
+influence the demand for fire protection, rescue, and emergency medical services. 
+These changes have been accompanied by a corresponding evolution in the Township's fire 
+service delivery system. Historically, four volunteer fire companies provided fire protection 
+primarily: Black Rock Volunteer Fire Company, Collegeville Fire Company, Royersford Fire 
+Department, and Trappe Fire Company. Over time, the Township has progressively developed a 
+municipal career fire department, culminating in the establishment of around-the-clock career 
+staffing in September 2022. 
+Today, the DFES provides a guaranteed, immediate-response capability from its centrally 
+located headquarters station, supported by volunteer fire companies and a regional automatic 
+and mutual aid network. This transition represents a significant improvement in the reliability and 
+consistency of emergency response. However, CPSM assesses that the Township's operational 
+deployment model, resource allocation practices, volunteer support structure, and long-term 
+staffing strategy have not fully evolved to reflect the capabilities and responsibilities of its now-
+established career fire department. 
+The central finding of this assessment is that Upper Providence Township has reached an 
+important decision point in the continued development of its fire and emergency services 
+system. The Township has invested substantially in career staffing, facilities, apparatus, and 
+professional leadership. The next phase should focus on optimizing these investments, 
+strengthening operational capabilities, addressing limitations in the volunteer response system, 
+and establishing a sustainable staffing and deployment model that reflects current and 
+anticipated community risks. 
+CPSM's assessment identifies several significant opportunities to improve fire service delivery. 
+These include revising the existing emergency response matrix, establishing more realistic and 
+measurable response performance objectives, enhancing the reliability of fireground staffing, 
+addressing the long-term viability of volunteer response resources, acquiring, and staffing an 
+
+ 
+5 
+aerial ladder apparatus, strengthening volunteer recruitment and retention, and continuing to 
+explore regional collaboration and shared services opportunities. 
+Principal Assessment Findings 
+Organizational Development and Fire Service Delivery 
+The Upper Providence Township DFES has developed into a professional combination fire 
+department that provides fire suppression, rescue, emergency medical first response, 
+community risk reduction, and emergency management services. The Department is led by a 
+Fire Chief and supported by a Deputy Fire Chief, three platoon Captains, and firefighters, a 
+Deputy Fire Marshal, an Emergency Management Coordinator, and administrative support staff. 
+The Department's career operational component currently provides 24-hour coverage with a 
+minimum staffing level of three personnel assigned to an engine company. This provides the 
+Township with a dependable initial response capability that did not exist under its historical 
+volunteer-dependent system. 
+CPSM assesses that the development of the career component has been a positive and 
+necessary response to changing community conditions and the increasing challenges 
+associated with maintaining sufficient volunteer firefighter availability. However, a single three-
+person career engine company has inherent limitations, particularly when responding to 
+structure fires, serious rescue incidents, and other emergencies requiring multiple critical tasks to 
+be completed simultaneously. 
+The Department therefore remains dependent upon volunteer and mutual aid resources to 
+assemble an Effective Response Force (ERF)1 for more complex emergencies. This reliance is not 
+unusual for a suburban combination fire department; however, the timeliness, availability, 
+qualifications, and reliability of responding personnel must be considered when evaluating the 
+overall effectiveness of the system. 
+Emergency Response Performance 
+CPSM's analysis of 2024 and 2025 emergency response data identified several areas where 
+current performance falls outside nationally recognized response time benchmarks. 
+For 2025, the Department's overall 90th percentile total response time was 12.5 minutes, 
+compared with 11.3 minutes in 2024. The 2025 response time components included a 90th 
+percentile dispatch time of 4.0 minutes, turnout time of 2.5 minutes, and travel time of 7.3 
+minutes. 
+These findings indicate that opportunities exist to improve both emergency communications 
+processing and operational turnout performance. Although dispatch processing is primarily a 
+function of the Montgomery County emergency communications system, the DFES has greater 
+direct influence over turnout procedures, station readiness, and personnel response practices. 
+Station location and the Township's roadway network also influence travel time performance. 
+Geographic Information Systems analysis determined that approximately 25.74 percent of the 
+Township falls within a 240-second travel-time area from the existing career station. Expanding 
+ 
+1 Under NFPA 1750 (Standard for the Organization and Deployment of Fire Suppression Operations, 
+Emergency Medical Services, Special Operations, and Fire Prevention Activities), an effective response 
+force (ERF) is the minimum number of personnel, apparatus, and capabilities needed on scene within a 
+target timeframe to safely and simultaneously perform critical tasks at an emergency. 
+
+ 
+6 
+the travel-time analysis to 360 seconds increases geographic coverage to approximately 62.1 
+percent. 
+CPSM assesses that the existing single career-staffed station cannot reasonably achieve the 
+NFPA 1710 first-arriving unit travel-time benchmark throughout the Township. Accordingly, CPSM 
+recommends adopting a 360-second travel-time performance objective at the 90th percentile 
+for the first-arriving unit to low- and medium-hazard incidents, while continuing to pursue 
+improvements in dispatch and turnout performance. 
+This objective provides a more realistic benchmark for measuring performance under the 
+Township's current station configuration while recognizing that future development and changes 
+in service demand may warrant additional deployment analysis. 
+Community Risk and Future Development 
+Upper Providence Township contains a diverse and increasingly complex built environment. 
+While single-family residential properties represent a substantial portion of the community's 
+building inventory, the Township also includes multifamily residential buildings, commercial and 
+retail developments, industrial facilities, schools, healthcare occupancies, hotels, and large 
+assembly facilities. 
+The presence of the Greater Philadelphia Expo Center, major commercial corridors, and U.S. 
+Route 422 introduces additional risks involving large occupant populations, transportation 
+incidents, hazardous materials, and emergencies requiring specialized response capabilities. 
+CPSM assesses that continued development and redevelopment will increase the importance of 
+aligning fire department staffing, apparatus capabilities, training, and deployment practices 
+with the Township's evolving risk profile. 
+Future fire service planning should therefore be based not solely on historical incident frequency, 
+but also on the potential consequences of incidents occurring within medium- and high-risk 
+occupancies, the number of personnel required to complete critical fireground tasks, and the 
+time necessary to assemble an adequate Effective Response Force. 
+Fireground Staff
