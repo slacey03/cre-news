@@ -284,6 +284,12 @@ SITES = [
         # Approved Plans page posts each approved plan set (checked Dec 17, 2026)
         ("https://newhanoverpa.gov/departments/planning/approved_plans.php", PC,
          {"undated": True, "match": r"approved plan"})]),
+    # Warrington Township, Bucks (Dec 2026): the Proposed Subdivision page is one table, a row per project with its
+    # location, applicant and description; most plan sets are OneDrive folders (kept as the page's own description)
+    ("warrington-bucks", "Warrington Township", "Bucks", [
+        ("https://warringtontownship.org/departments/planning_development_zoning/proposed_subdivision.php", PC,
+         {"undated": True, "keep": True, "row": True, "row_chars": 600, "doc": r"\.pdf$|1drv\.ms/|onedrive\.live\.com/",
+          "link_only": r"1drv\.ms/|onedrive\.live\.com/", "match": r"^(?!.*(npdes|new resident|faq|waste management))"})]),
     ("bethel-delaware", "Bethel Township", "Delaware", [
         ("https://www.betheltwp.com/currentpcprojects", PC, {"undated": True})]),
     # Middletown Township, Bucks (Dec 2026): Kentico site; agenda links are file pages that serve the PDF (no .pdf in the URL).
@@ -601,7 +607,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
             best[url] = text
             if opts.get("row"):   # plan tables: links just say "Plan"; the row names the project and its submission date
                 tr = a.find_parent(["tr", "li", "p"])
-                rows[url] = " ".join(tr.get_text(" ", strip=True).replace("\xa0", " ").split())[:180] if tr else ""
+                rows[url] = " ".join(tr.get_text(" ", strip=True).replace("\xa0", " ").split())[:opts.get("row_chars", 180)] if tr else ""
             if opts.get("heading"):   # accordion pages: the project's name is the panel heading above its files
                 hd = a.find_previous("a", href=re.compile(opts["heading"]))
                 if hd:
@@ -633,9 +639,14 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
             title = f"{title} - {rows[url]}"
         if heads.get(url) and heads[url].lower() not in title.lower():
             title = f"{heads[url]} - {title}"
-        docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
-                     "board": board, "kind": kind, "title": title,
-                     "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
+        doc = {"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12],
+               "board": board, "kind": kind, "title": title,
+               "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url}
+        # "link_only": plan links we can't read (a town's OneDrive folders): keep the project as the page describes it,
+        # without fetching the folder
+        if opts.get("link_only") and re.search(opts["link_only"], url, re.I):
+            doc["link_only"] = True
+        docs.append(doc)
     return docs
 
 
@@ -784,6 +795,15 @@ def collect(site):
     for d in sorted(todo, key=lambda x: x["meeting_date"]):
         rec = dict(d, municipality=name, county=county, collected_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
         rec.pop("doc_id")
+        if rec.pop("link_only", None):
+            text = f"Plan posted on the town's current-projects page: {d['title']}"
+            rec.update(pages=0, chars=len(text), needs_ocr=False, ocr=False, plan_post=True)
+            open(os.path.join(text_dir, d["doc_id"] + ".txt"), "w").write(text)
+            index[d["doc_id"]] = rec
+            saved += 1
+            print(f"  + {d['meeting_date']} {d['board']} {d['kind']} (page text only) {d['title'][:60]}")
+            json.dump(index, open(index_path, "w"), indent=1, sort_keys=True)
+            continue
         try:
             r = session_for(d["url"]).get(d["url"])
             # WordPress Download Manager links open a small page whose Download button carries the file's address
