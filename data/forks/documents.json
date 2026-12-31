@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-371": {
+  "board": "Board of Supervisors",
+  "chars": 924,
+  "collected_at": "2026-12-31T13:12:21+00:00",
+  "county": "Northampton",
+  "doc_id": "agenda_01042027-371",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Forks Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Reorganization Meeting Agenda (PDF)",
+  "url": "https://www.forkstownship.org/AgendaCenter/ViewFile/Agenda/_01042027-371"
+ },
  "agenda_01052026-318": {
   "board": "Board of Supervisors",
   "chars": 1111,
