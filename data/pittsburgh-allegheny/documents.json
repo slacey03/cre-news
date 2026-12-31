@@ -449,6 +449,21 @@
   "title": "casged-dam-_-20261203.pdf",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/north-side-_-nt/dam-flyers/casged-dam-_-20261203.pdf"
  },
+ "agenda1a360e0240f0": {
+  "board": "Development Activities Meeting",
+  "chars": 1829,
+  "collected_at": "2026-12-31T14:14:16+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2027-01-14",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/DAM-agendas/Downtown-Development-Activities-Meeting-January-14-2027",
+  "title": "11427-downtown-dam.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/downtown/11427-downtown-dam.pdf"
+ },
  "agenda1b4be8eff4f5": {
   "board": "Development Activities Meeting",
   "chars": 2102,
@@ -3358,6 +3373,21 @@
   "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-November-12-2026",
   "title": "Download PDF (3MB)",
   "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-08082-2201-groveland-street-zba-2026-11-12.pdf"
+ },
+ "agendab46122cb063d": {
+  "board": "Zoning Board of Adjustment",
+  "chars": 2609,
+  "collected_at": "2026-12-31T14:14:21+00:00",
+  "county": "Allegheny",
+  "kind": "agenda",
+  "meeting_date": "2027-01-21",
+  "municipality": "City of Pittsburgh",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/ZBA-Agendas/ZBA-January-21-2027",
+  "title": "2027-1-21-zba-agenda.pdf",
+  "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2027-1-21-zba-agenda.pdf"
  },
  "agendab53c378580d2": {
   "board": "Development Activities Meeting",
