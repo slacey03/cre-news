@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-769": {
+  "board": "New Hope Borough Council",
+  "chars": 581,
+  "collected_at": "2026-12-31T15:38:21+00:00",
+  "county": "Bucks",
+  "doc_id": "agenda_01042027-769",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "New Hope Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "New Hope Borough Council January Workshop Meeting",
+  "url": "https://www.newhopeborough.org/AgendaCenter/ViewFile/Agenda/_01042027-769"
+ },
  "agenda_01052026-670": {
   "board": "New Hope Borough Council",
   "chars": 601,
