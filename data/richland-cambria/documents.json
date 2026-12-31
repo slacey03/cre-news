@@ -239,6 +239,21 @@
   "title": "11.09.2026 Feichtel Notice",
   "url": "https://www.richlandtwp.com/wp-content/uploads/2026/10/Website-3.pdf"
  },
+ "agenda99fc1c8aa013": {
+  "board": "Board of Supervisors",
+  "chars": 2800,
+  "collected_at": "2026-12-31T14:19:08+00:00",
+  "county": "Cambria",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Richland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.richlandtwp.com/about/board-of-supervisors/",
+  "title": "January 4, 2027",
+  "url": "https://www.richlandtwp.com/wp-content/uploads/2026/12/Reorganization-Agenda-January-2027.pdf"
+ },
  "agendabb936a6f1969": {
   "board": "Planning Commission",
   "chars": 812,

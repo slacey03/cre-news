@@ -1,4 +1,19 @@
 {
+ "agenda0360a973a946": {
+  "board": "Borough Council",
+  "chars": 702,
+  "collected_at": "2026-12-31T14:16:43+00:00",
+  "county": "Venango",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "City of Franklin",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://franklinpa.gov/index.asp?SEC=A4B66567-0382-4071-AD51-3220768DD70C",
+  "title": "Agenda - 1-04-27",
+  "url": "https://franklinpa.gov/vertical/sites/%7BF77C763A-0B03-4958-9700-0CD5AF92AB14%7D/uploads/Agenda_-_1-04-27(1).pdf"
+ },
  "agenda0be14c804793": {
   "board": "Borough Council",
   "chars": 469,
