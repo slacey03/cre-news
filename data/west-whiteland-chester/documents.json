@@ -74,6 +74,21 @@
   "title": "PC Meeting 1/20/26 - Canceled",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_01202026-1560"
  },
+ "agenda_01222026-1559": {
+  "board": "Zoning Hearing Board",
+  "chars": 78341,
+  "collected_at": "2026-12-31T12:37:33+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01222026-1559",
+  "kind": "agenda",
+  "meeting_date": "2026-01-22",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 54,
+  "title": "ZHB Agenda - 1/22/26",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_01222026-1559"
+ },
  "agenda_01282026-1563": {
   "board": "Board of Supervisors",
   "chars": 245042,
@@ -119,6 +134,21 @@
   "title": "PC Meeting Packet 2/3/26",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_02032026-1567"
  },
+ "agenda_02032026-1568": {
+  "board": "Planning Commission",
+  "chars": 19390,
+  "collected_at": "2026-12-31T12:36:55+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_02032026-1568",
+  "kind": "agenda",
+  "meeting_date": "2026-02-03",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "title": "Green Fig Land LD -Data Center- Strom Basin Plan Set",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_02032026-1568"
+ },
  "agenda_02092026-1570": {
   "board": "Historical Commission",
   "chars": 73141,
@@ -148,6 +178,21 @@
   "pages": 101,
   "title": "2026-02-11 Meeting Packet",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_02112026-1571"
+ },
+ "agenda_02172026-1574": {
+  "board": "Planning Commission",
+  "chars": 19444,
+  "collected_at": "2026-12-31T12:36:15+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_02172026-1574",
+  "kind": "agenda",
+  "meeting_date": "2026-02-17",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 13,
+  "title": "Green Fig Land (Data Center -Storm Basin)- Amended Plan Set",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_02172026-1574"
  },
  "agenda_02172026-1575": {
   "board": "Planning Commission",
@@ -464,6 +509,21 @@
   "title": "PC Meeting Packet 5/5/26",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05052026-1604"
  },
+ "agenda_05052026-1605": {
+  "board": "Planning Commission",
+  "chars": 25312,
+  "collected_at": "2026-12-31T12:35:32+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_05052026-1605",
+  "kind": "agenda",
+  "meeting_date": "2026-05-05",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 16,
+  "title": "Willow Hill Development Group  (Weston Tract) CU - Revised Plan set",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05052026-1605"
+ },
  "agenda_05052026-1606": {
   "board": "Planning Commission",
   "chars": 3082,
@@ -478,6 +538,21 @@
   "pages": 2,
   "title": "Proposed Amendment to Cluster Regulations",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05052026-1606"
+ },
+ "agenda_05112026-1607": {
+  "board": "Historical Commission",
+  "chars": 57094,
+  "collected_at": "2026-12-31T12:24:57+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_05112026-1607",
+  "kind": "agenda",
+  "meeting_date": "2026-05-11",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 24,
+  "title": "HC Packet 5/11/2026",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05112026-1607"
  },
  "agenda_05132026-1608": {
   "board": "Board of Supervisors",
@@ -508,6 +583,21 @@
   "pages": 20,
   "title": "PC Meeting Packet 5/21/26",
   "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05212026-1610"
+ },
+ "agenda_05212026-1611": {
+  "board": "Planning Commission",
+  "chars": 125396,
+  "collected_at": "2026-12-31T12:26:59+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_05212026-1611",
+  "kind": "agenda",
+  "meeting_date": "2026-05-21",
+  "municipality": "West Whiteland Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "title": "Whitford Mill Properties, LLC. LD - Revised Plan Set",
+  "url": "https://www.westwhiteland.org/AgendaCenter/ViewFile/Agenda/_05212026-1611"
  },
  "agenda_05272026-1613": {
   "board": "Board of Supervisors",
