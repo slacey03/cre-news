@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-24T04:53:29+00:00",
-"status": "ok",
-"found": 1037,
-"new": 0,
-"error": null
-},
-{
 "run_at": "2026-11-24T05:37:33+00:00",
 "status": "ok",
 "found": 1037,
@@ -628,5 +621,12 @@
 "found": null,
 "new": null,
 "error": "https://www.readingpa.gov/planning-commission-1: the site answered with a bot check instead of the page; https://www.readingpa.gov/zoning-hearing-board: the site answered with a bot check instead of the page; https://www.readingpa.gov/council-meeting-minutes-and-agendas: the site answered with a bot"
+},
+{
+"run_at": "2026-12-31T17:57:46+00:00",
+"status": "ok",
+"found": 1055,
+"new": 0,
+"error": null
 }
 ]

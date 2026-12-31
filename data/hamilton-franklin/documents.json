@@ -1,4 +1,19 @@
 {
+ "agenda42bd74cdaba2": {
+  "board": "Planning Commission",
+  "chars": 1681,
+  "collected_at": "2026-12-31T18:01:52+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Hamilton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://twphamiltonfranklinpa.org/meetings/",
+  "title": "Board of Supervisor\u2019s Organization Meeting Agenda January 4, 2027",
+  "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/agenda-organizational-1.04.27.pdf"
+ },
  "agenda553bab0e5449": {
   "board": "Planning Commission",
   "chars": 1590,
@@ -28,6 +43,21 @@
   "source_page": "https://twphamiltonfranklinpa.org/meetings/",
   "title": "Planning Commission Agenda December 15, 2026",
   "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/htpc-agenda-12.15.26.pdf"
+ },
+ "agendaac7dc7343b34": {
+  "board": "Planning Commission",
+  "chars": 802,
+  "collected_at": "2026-12-31T18:01:57+00:00",
+  "county": "Franklin",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Hamilton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://twphamiltonfranklinpa.org/meetings/",
+  "title": "Board of Supervisor\u2019s Meeting Agenda January 4, 2027",
+  "url": "https://twphamiltonfranklinpa.org/wp-content/uploads/2026/12/agenda-1.4.27.pdf"
  },
  "minutes056230057baf": {
   "board": "Planning Commission",

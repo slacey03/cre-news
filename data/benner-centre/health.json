@@ -502,5 +502,12 @@
 "found": null,
 "new": null,
 "error": "https://bennertownship.org/planning-zoning/planning-commission/: robots.txt disallows https://bennertownship.org/planning-zoning/planning-commission/; https://bennertownship.org/resources/meetings-events/: robots.txt disallows https://bennertownship.org/resources/meetings-events/"
+},
+{
+"run_at": "2026-12-31T17:59:27+00:00",
+"status": "ok",
+"found": 4,
+"new": 0,
+"error": null
 }
 ]
