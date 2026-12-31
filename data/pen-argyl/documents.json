@@ -1,4 +1,19 @@
 {
+ "agenda1266a711b36b": {
+  "board": "Borough Council",
+  "chars": 2723,
+  "collected_at": "2026-12-30T23:22:11+00:00",
+  "county": "Northampton",
+  "kind": "agenda",
+  "meeting_date": "2027-01-05",
+  "municipality": "Pen Argyl Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://penargylborough.com/forms-documents/agendas-minutes/",
+  "title": "Council Agenda \u2013 January 5th, 2027",
+  "url": "https://penargylborough.com/document/council-agenda-january-5th-2027/"
+ },
  "agenda36b28d2ac007": {
   "board": "Borough Council",
   "chars": 2234,

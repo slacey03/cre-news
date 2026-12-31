@@ -209,6 +209,21 @@
   "title": "Agenda",
   "url": "https://www.twp.lancaster.pa.us/3-24-26 ZHB Agenda.pdf?t=202603061245220"
  },
+ "agenda41f94691816f": {
+  "board": "Board of Supervisors",
+  "chars": 7618,
+  "collected_at": "2026-12-30T23:25:20+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Lancaster Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://www.twp.lancaster.pa.us/government/elected_officials/board_of_supervisors/agendas___minutes.php",
+  "title": "Agenda",
+  "url": "https://www.twp.lancaster.pa.us/01-04-2027 BoS Reorganization & Regular Public Meeting Agenda.pdf?t=202612301512340"
+ },
  "agenda464785f46bea": {
   "board": "Board of Supervisors",
   "chars": 3244,
