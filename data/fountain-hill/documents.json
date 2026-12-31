@@ -254,6 +254,21 @@
   "title": "Council Meeting Agenda \u2013 September 9th, 2026",
   "url": "https://www.fountainhill.org/document/council-meeting-agenda-september-9th-2026/"
  },
+ "agendaf5a7a6bc8c83": {
+  "board": "Borough Council",
+  "chars": 2279,
+  "collected_at": "2026-12-31T17:57:46+00:00",
+  "county": "Lehigh",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Fountain Hill Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.fountainhill.org/government/council-minutes/",
+  "title": "Council Meeting Agenda \u2013 January 4th, 2027",
+  "url": "https://www.fountainhill.org/document/council-meeting-agenda-january-4th-2027/"
+ },
  "minutes216a323da787": {
   "board": "Borough Council",
   "chars": 15045,
