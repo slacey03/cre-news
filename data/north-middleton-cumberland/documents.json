@@ -1,4 +1,34 @@
 {
+ "agenda_01042027-234": {
+  "board": "Board of Supervisors",
+  "chars": 4283,
+  "collected_at": "2026-12-31T15:38:26+00:00",
+  "county": "Cumberland",
+  "doc_id": "agenda_01042027-234",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Middleton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "title": "Board of Supervisors Reorganizational Meeting Agenda (PDF)",
+  "url": "https://www.nmiddleton.com/AgendaCenter/ViewFile/Agenda/_01042027-234"
+ },
+ "agenda_01042027-235": {
+  "board": "Board of Supervisors",
+  "chars": 1853,
+  "collected_at": "2026-12-31T15:38:36+00:00",
+  "county": "Cumberland",
+  "doc_id": "agenda_01042027-235",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Middleton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "title": "Board of Supervisors Meeting Agenda (PDF)",
+  "url": "https://www.nmiddleton.com/AgendaCenter/ViewFile/Agenda/_01042027-235"
+ },
  "agenda_01052026-202": {
   "board": "Board of Supervisors",
   "chars": 3824,
