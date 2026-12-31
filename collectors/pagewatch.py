@@ -399,6 +399,19 @@ SITES += [
          {"undated": True, "keep": True, "doc": _CPDOC, "match": _NOT_REPORT + r"(?!.*(report|letter|narrative|study|minutes|email|decision))", "undated_pages": 40,
           "follow": r"kennett\.pa\.us/(?!(?:422|428)/)(3[89]\d|4\d\d)/",
           "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar|recycling|proposed police|subdivision &)\b)\S"})]),
+    # Hampden Township (Cumberland): Current Plans page links each project's site plan (Revize; posted dates in the
+    # file address). Meetings come from CivicClerk. Found Dec 31, 2026 by scanning town home pages for project pages.
+    ("hampden-cumberland-plans", "Hampden Township", "Cumberland", [
+        ("https://www.hampdentownship.us/government/planning_commission/current_plans_and_proposed_text_amendments.php", PC,
+         {"undated": True, "keep": True, "row": True, "row_chars": 200,
+          "match": r"^(?!.*(cover l|amendment|ordinance|application\.pdf|request|chapter 22|exhibit 10|comprehensive)).*(site|plan|layout|grading|proposed development|rendering|sketch|subdivision|existing conditions|presentation)"})]),
+    # Mount Joy Township (Lancaster): each big project gets a post under Development with its plan sheets and renderings;
+    # meeting agendas sit on each event page (minutes are on eCode360). Added Dec 31, 2026.
+    ("mount-joy-lancaster", "Mount Joy Township", "Lancaster", [
+        ("https://www.mtjoytwp.org/events/", None, {"follow": r"mtjoytwp\.org/events/(?!list|category|month|today|page|holiday)[a-z0-9-]+/?$", "undated_pages": 30}),
+        ("https://www.mtjoytwp.org/category/development/", PC,
+         {"undated": True, "keep": True, "heading": r"mtjoytwp\.org/(?!events|category|our-township|wp-)[a-z0-9-]+/?$",
+          "match": r"^(?!.*(minutes|review|letter|study|deed|petition|amendment|approval|traffic|report|memorandum|delineation|certification|owners|trip|volume|roadway|sound|electrical|application|scheduling|notice|limit.trucks|zoning.data)).*(plan|rendering|drawing)"})]),
     # Middle Smithfield (Monroe): Plans & Projects lists current land development / subdivision plan sets (Dec 29, 2026);
     # files from 2025 on only (older plan sets on the page are long-settled projects)
     ("middle-smithfield-monroe-plans", "Middle Smithfield Township", "Monroe", [
