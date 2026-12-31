@@ -89,6 +89,24 @@
   "text": "HERE",
   "url": "https://www.lowermtbethel.org/bosagenda.pdf"
  },
+ "agenda_governing-body_2027-01-04_eb57a01461": {
+  "board": "Governing Body",
+  "chars": 7313,
+  "collected_at": "2026-12-31T18:03:08+00:00",
+  "county": "Northampton",
+  "drive_id": null,
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Lower Mount Bethel Township",
+  "ocr": true,
+  "on_home_page": true,
+  "pages": 4,
+  "rolling": true,
+  "sha256": "eb57a0146124f1d9d360687956c73cf71a7b941e1ec2833803bbba10657d0a84",
+  "source_page": "https://www.lowermtbethel.org/",
+  "text": "HERE",
+  "url": "https://www.lowermtbethel.org/bosagenda.pdf"
+ },
  "agenda_planning-commission_2026-08-14_e4ba66207b": {
   "board": "Planning Commission",
   "chars": 14030,
