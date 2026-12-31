@@ -222,5 +222,12 @@
 "found": null,
 "new": null,
 "error": "https://bangorborough.org/government/borough-council-agenda/: HTTPSConnectionPool(host='bangorborough.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='bangorborough.org', port=443) at 0x7f62785d8470>, 'Connection to bangorborough.org t"
+},
+{
+"run_at": "2026-12-31T14:15:44+00:00",
+"status": "ok",
+"found": 404,
+"new": 0,
+"error": null
 }
 ]
