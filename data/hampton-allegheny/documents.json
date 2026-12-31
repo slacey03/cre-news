@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-873": {
+  "board": "Township Council",
+  "chars": 4168,
+  "collected_at": "2026-12-31T15:38:22+00:00",
+  "county": "Allegheny",
+  "doc_id": "agenda_01042027-873",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Hampton Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "title": "January 4, 2027 Organizational Meeting",
+  "url": "https://www.hampton-pa.gov/AgendaCenter/ViewFile/Agenda/_01042027-873"
+ },
  "agenda_01052026-810": {
   "board": "Township Council",
   "chars": 4115,
