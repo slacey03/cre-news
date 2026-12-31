@@ -460,5 +460,12 @@
 "found": null,
 "new": null,
 "error": "HTTPSConnectionPool(host='www.findlay.pa.us', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.findlay.pa.us', port=443) at 0x7fd328db85f0>, 'Connection to www.findlay.pa.us timed out. (connect timeout=60)'))"
+},
+{
+"run_at": "2026-12-31T14:15:36+00:00",
+"status": "ok",
+"found": 95,
+"new": 0,
+"error": null
 }
 ]
