@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-691": {
+  "board": "College Township Council Meeting Agendas & Minutes",
+  "chars": 54315,
+  "collected_at": "2027-01-01T12:53:06+00:00",
+  "county": "Centre",
+  "doc_id": "agenda_01042027-691",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "College Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 32,
+  "title": "CT Council 1/4/27 Reorganization Meeting Agenda Packet (PDF)",
+  "url": "https://www.collegetownship.org/AgendaCenter/ViewFile/Agenda/_01042027-691"
+ },
  "agenda_01052026-594": {
   "board": "College Township Council Meeting Agendas & Minutes",
   "chars": 203243,

@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-114": {
+  "board": "Board of Supervisors",
+  "chars": 2140,
+  "collected_at": "2027-01-01T12:53:14+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_01042027-114",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Earl Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Reorganizational Meeting and Regular Board of Supervisor 1.4.27",
+  "url": "https://www.westearltwp.org/AgendaCenter/ViewFile/Agenda/_01042027-114"
+ },
  "agenda_01052026-26": {
   "board": "Board of Supervisors",
   "chars": 2332,

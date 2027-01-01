@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-1557": {
+  "board": "Board of Supervisors Agendas",
+  "chars": 13822,
+  "collected_at": "2027-01-01T12:53:03+00:00",
+  "county": "Dauphin",
+  "doc_id": "agenda_01042027-1557",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Lower Paxton Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "Board of Supervisors Annual Reorganization & Business Meeting",
+  "url": "https://www.lowerpaxton-pa.gov/AgendaCenter/ViewFile/Agenda/_01042027-1557"
+ },
  "agenda_01052026-1344": {
   "board": "Board of Supervisors Agendas",
   "chars": 16902,

@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-540": {
+  "board": "Board of Supervisors",
+  "chars": 222204,
+  "collected_at": "2027-01-01T12:53:06+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-540",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Willistown Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 136,
+  "title": "Board of Supervisors Meeting Agenda and Packet",
+  "url": "https://www.willistown.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-540"
+ },
  "agenda_01052026-445": {
   "board": "Board of Supervisors",
   "chars": 239985,
