@@ -207,7 +207,8 @@ SITES = [
         ("http://www.beavercountypa.gov/departments/planning-commission/planning-commission", "County Planning Commission", {"match": r"agenda"})]),
     # Adams County Planning Commission: monthly agendas, minutes and meeting packets (packets carry plan sheets)
     ("adams-county", "Adams County Planning", "Adams", [
-        ("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", "County Planning Commission", {})]),
+        ("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", "County Planning Commission",
+         {"line_date": True})]),   # links say only "Packet": the date starts the line, the year is the heading above
     # Lock Haven links files without a .pdf ending (checked Dec 16, 2026)
     ("lock-haven-clinton", "City of Lock Haven", "Clinton", [
         ("https://www.lockhavenpa.gov/government/city-council/agenda-minutes", "Borough Council", {"doc": r"/public/download/files/\d+$"})]),
@@ -635,6 +636,22 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
         if not doc_rx.search(url):
             continue
         text = " ".join(a.get_text(" ", strip=True).replace("\xa0", " ").split())
+        if opts.get("line_date") and not rows.get(url):   # "May 20 - Packet | Minutes" lines under a "2026 Packets and Minutes" heading
+            bits = []
+            for el in a.previous_elements:
+                if getattr(el, "name", None) in ("br", "p", "li", "h2", "h3", "h4", "div"):
+                    break
+                if isinstance(el, str):
+                    bits.append(el)
+            line = " ".join("".join(reversed(bits)).split()).strip(" -|")
+            hd = a.find_previous(["h2", "h3", "h4", "h5"])   # the nearest heading only: no year there, no date
+            yr = re.search(r"20\d\d", hd.get_text(" ", strip=True)) if hd else None
+            fy = re.search(r"(?<![\da-f])(20[0-3]\d)(?![\d])", unquote(urlparse(url).path.rsplit("/", 1)[-1]))
+            if yr and fy and fy.group(1) != yr.group(0):   # the file name's year disagrees: trust neither
+                yr = None
+            line = re.sub(r"\s*\|.*$", "", line.split(" - ")[0] if " - " in line else line).strip()
+            if yr and re.fullmatch(r"[A-Za-z]{3,9}\.? \d{1,2}", line):
+                rows[url] = f"{line}, {yr.group(0)}"
         if url not in best or len(text) > len(best[url]):
             best[url] = text
             if opts.get("row"):   # plan tables: links just say "Plan"; the row names the project and its submission date
