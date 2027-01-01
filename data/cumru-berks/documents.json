@@ -1,4 +1,20 @@
 {
+ "agenda2febb1bec261": {
+  "board": "Planning Commission",
+  "chars": 291,
+  "collected_at": "2027-01-01T12:55:12+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Cumru Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "plan_post": true,
+  "source_page": "https://www.cumrutownship.org/government/boards_commissions/planning_commission.php#plans",
+  "title": "Route 10 TND - second revised sketch drawing",
+  "url": "https://www.cumrutownship.org/Documents/Planning Commission/Route 10 TND land development/Route 10 Color 261112.pdf?t=202612171657450"
+ },
  "agenda7ec079a944b9": {
   "board": "Planning Commission",
   "chars": 7558,
@@ -13,6 +29,22 @@
   "source_page": "http://www.cumrutownship.com/boardscommissions/planningcommission.html",
   "title": "2387 Welsh Rd Subdivision",
   "url": "http://www.cumrutownship.com/images/2387.WELSH_RD_SUB_SET_06-09-26.pdf"
+ },
+ "agenda85efee9e6f6f": {
+  "board": "Planning Commission",
+  "chars": 7076,
+  "collected_at": "2027-01-01T12:55:17+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2026-12-17",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 9,
+  "plan_post": true,
+  "source_page": "https://www.cumrutownship.org/government/boards_commissions/planning_commission.php#plans",
+  "title": "Route 10 TND - GVC review letter",
+  "url": "https://www.cumrutownship.org/Documents/Planning Commission/Route 10 TND land development/Route 10 TND- GVC Sketch plan Review Letter- September 11 26.pdf?t=202612171659130"
  },
  "minutes05fa50979c37": {
   "board": "Board of Commissioners",
@@ -134,6 +166,21 @@
   "title": "June 17, 2025",
   "url": "http://www.cumrutownship.com/images/BOC_06172025_minutes_signed.pdf"
  },
+ "minutes307181c1b008": {
+  "board": "Board of Commissioners",
+  "chars": 22915,
+  "collected_at": "2027-01-01T12:54:53+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-10-20",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 10,
+  "source_page": "https://www.cumrutownship.org/government/board_of_commissioners/agendas_minutes.php",
+  "title": "BOC 10202026 Regular meeting minutes -signed  pdf.pdf",
+  "url": "https://www.cumrutownship.org/Documents/ BOC Minutes/2026/BOC 10202026 Regular meeting minutes -signed  pdf.pdf?t=202612292105300"
+ },
  "minutes3384712f8e27": {
   "board": "Planning Commission",
   "chars": 10466,
@@ -148,6 +195,21 @@
   "source_page": "http://www.cumrutownship.com/boardscommissions/planningcommission.html",
   "title": "May 4, 2026",
   "url": "http://www.cumrutownship.com/images/PC_05042026_signed_minutes.pdf"
+ },
+ "minutes3481941bd6dc": {
+  "board": "Board of Commissioners",
+  "chars": 32389,
+  "collected_at": "2027-01-01T12:53:56+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-07-21",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 12,
+  "source_page": "https://www.cumrutownship.org/government/board_of_commissioners/agendas_minutes.php",
+  "title": "BOC 07212026 signed minutes.pdf",
+  "url": "https://www.cumrutownship.org/Documents/ BOC Minutes/2026/BOC 07212026 signed minutes.pdf?t=202612292059410"
  },
  "minutes368ee24e9499": {
   "board": "Planning Commission",
@@ -224,6 +286,21 @@
   "title": "December 16, 2025",
   "url": "http://www.cumrutownship.com/images/BOC_12162025_signed_minutes.pdf"
  },
+ "minutes424444c2b98f": {
+  "board": "Planning Commission",
+  "chars": 5784,
+  "collected_at": "2027-01-01T12:54:21+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-08-03",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://www.cumrutownship.org/government/boards_commissions/planning_commission.php",
+  "title": "PC 08032026 REGULAR MEETING",
+  "url": "https://www.cumrutownship.org/Documents/Planning Commission/MINUTES/2026/PC 08032026 signed minutes.pdf?t=202612221944240"
+ },
  "minutes440382cef669": {
   "board": "Board of Commissioners",
   "chars": 30700,
@@ -299,6 +376,21 @@
   "title": "September 14, 2026",
   "url": "http://www.cumrutownship.com/images/PC_09142026_-_signed_minutes.pdf"
  },
+ "minutes590102ebde31": {
+  "board": "Planning Commission",
+  "chars": 12852,
+  "collected_at": "2027-01-01T12:54:43+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-09-14",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.cumrutownship.org/government/boards_commissions/planning_commission.php",
+  "title": "PC 09142026 REGULAR MEETING",
+  "url": "https://www.cumrutownship.org/Documents/Planning Commission/MINUTES/2026/PC 09142026 - signed minutes.pdf?t=202612292031210"
+ },
  "minutes5acb4cb44d5f": {
   "board": "Planning Commission",
   "chars": 7102,
@@ -343,6 +435,21 @@
   "source_page": "http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html",
   "title": "November 24, 2025",
   "url": "http://www.cumrutownship.com/images/BOC_11242025_signed_budget_minutes.pdf"
+ },
+ "minutes5e717fe8e06c": {
+  "board": "Board of Commissioners",
+  "chars": 11802,
+  "collected_at": "2027-01-01T12:53:34+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-06-30",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 5,
+  "source_page": "https://www.cumrutownship.org/government/board_of_commissioners/agendas_minutes.php",
+  "title": "BOC 06302026 - Signed 5th Tuesday minutes.pdf",
+  "url": "https://www.cumrutownship.org/Documents/ BOC Minutes/2026/BOC 06302026 - Signed 5th Tuesday minutes.pdf?t=202612292057530"
  },
  "minutes60b6fe56afca": {
   "board": "Board of Commissioners",
@@ -659,6 +766,21 @@
   "title": "March 18, 2025",
   "url": "http://www.cumrutownship.com/images/BOC_03182025_minutes_signed.pdf"
  },
+ "minutesadffb50c414f": {
+  "board": "Planning Commission",
+  "chars": 9453,
+  "collected_at": "2027-01-01T12:53:48+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-07-06",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://www.cumrutownship.org/government/boards_commissions/planning_commission.php",
+  "title": "PC 07062026 REGULAR MEETING",
+  "url": "https://www.cumrutownship.org/Documents/Planning Commission/MINUTES/2026/PC 07062026 signed minutes.pdf?t=202612221943450"
+ },
  "minutesaf109fe3eab6": {
   "board": "Board of Commissioners",
   "chars": 7626,
@@ -688,6 +810,21 @@
   "source_page": "http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html",
   "title": "June 1, 2026",
   "url": "http://www.cumrutownship.com/images/BOC_06012026_Special_Meeting_signed_minutes.pdf"
+ },
+ "minutesb7b50dc16c8b": {
+  "board": "Board of Commissioners",
+  "chars": 19066,
+  "collected_at": "2027-01-01T12:54:26+00:00",
+  "county": "Berks",
+  "kind": "minutes",
+  "meeting_date": "2026-08-18",
+  "municipality": "Cumru Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 9,
+  "source_page": "https://www.cumrutownship.org/government/board_of_commissioners/agendas_minutes.php",
+  "title": "BOC 08182026 - signed minutes.pdf",
+  "url": "https://www.cumrutownship.org/Documents/ BOC Minutes/2026/BOC 08182026 - signed minutes.pdf?t=202612292100510"
  },
  "minutesba7d11721a1e": {
   "board": "Board of Commissioners",

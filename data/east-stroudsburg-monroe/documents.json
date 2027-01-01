@@ -1679,6 +1679,21 @@
   "title": "February 18, 2025",
   "url": "https://eaststroudsburgboro.org/wp-content/uploads/2025/02/2.18.25-Agenda-Council.pdf"
  },
+ "agendad44d8b08b611": {
+  "board": "Borough Council",
+  "chars": 201448,
+  "collected_at": "2027-01-01T12:55:59+00:00",
+  "county": "Monroe",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Stroudsburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 98,
+  "source_page": "https://eaststroudsburgboro.org/borough-council-agendas/",
+  "title": "January 4, 2027 Organizational & Regular Council Meeting",
+  "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/12/1.4.27-Council-Agenda-w.ppacket.pdf"
+ },
  "agendad4be1fe2a08f": {
   "board": "Borough Council",
   "chars": 12080,
@@ -2219,6 +2234,21 @@
   "title": "March 18, 2025",
   "url": "https://eaststroudsburgboro.org/wp-content/uploads/2025/05/3.18.25-Council-FINAL-Minutes-w.docs_.pdf"
  },
+ "minutes18552f2b2d0d": {
+  "board": "Borough Council",
+  "chars": 17249,
+  "collected_at": "2027-01-01T12:55:53+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-23",
+  "municipality": "East Stroudsburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://eaststroudsburgboro.org/council-meeting-minutes/",
+  "title": "November 23, 2026 Special Business Meeting",
+  "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/12/11.23.26-Council-Special-Meeting-FINAL-Minutes.pdf"
+ },
  "minutes1b19fd6a9fc9": {
   "board": "Borough Council",
   "chars": 7056,
@@ -2488,6 +2518,21 @@
   "source_page": "https://eaststroudsburgboro.org/council-meeting-minutes/",
   "title": "January 5, 2026 Reorganizational Meeting & Regular Meeting",
   "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/03/1.5.26-Council-FINAL-Minutes-w.attachments.pdf"
+ },
+ "minutes5aa69a337c4b": {
+  "board": "Borough Council",
+  "chars": 20132,
+  "collected_at": "2027-01-01T12:55:43+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-03",
+  "municipality": "East Stroudsburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 6,
+  "source_page": "https://eaststroudsburgboro.org/council-meeting-minutes/",
+  "title": "November 3, 2026",
+  "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/12/11.3.26-Council-FINAL-Minutes-JCP-Edits.pdf"
  },
  "minutes5bcac3f358cb": {
   "board": "Borough Council",
@@ -2818,6 +2863,21 @@
   "source_page": "https://eaststroudsburgboro.org/council-meeting-minutes/",
   "title": "April 28, 2025 Work Session/Special Business Meeting",
   "url": "https://eaststroudsburgboro.org/wp-content/uploads/2025/05/4.28.25-Council-Special-Meeting-FINAL-Minutes.pdf"
+ },
+ "minutesc09b2454569c": {
+  "board": "Borough Council",
+  "chars": 18304,
+  "collected_at": "2027-01-01T12:55:48+00:00",
+  "county": "Monroe",
+  "kind": "minutes",
+  "meeting_date": "2026-11-17",
+  "municipality": "East Stroudsburg Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 5,
+  "source_page": "https://eaststroudsburgboro.org/council-meeting-minutes/",
+  "title": "November 17, 2026",
+  "url": "https://eaststroudsburgboro.org/wp-content/uploads/2026/12/11.17.26-Council-FINAL-Minutes-.pdf"
  },
  "minutesc9504ca27b77": {
   "board": "Borough Council",

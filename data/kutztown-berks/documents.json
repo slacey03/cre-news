@@ -404,6 +404,36 @@
   "title": "April 2026 Agenda",
   "url": "https://www.kutztownboro.org/wp-content/uploads/committees/CDPSAgendaApril2026.pdf"
  },
+ "agendad181115726f4": {
+  "board": "Planning Commission",
+  "chars": 1246,
+  "collected_at": "2027-01-01T12:53:50+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Kutztown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.kutztownboro.org/commissions/pc/",
+  "title": "January 2027 Agenda",
+  "url": "https://www.kutztownboro.org/wp-content/uploads/pc/PCAgendaJanuary2027.pdf"
+ },
+ "agendad516e986c7f0": {
+  "board": "Community Development & Public Safety Committee",
+  "chars": 841,
+  "collected_at": "2027-01-01T12:53:56+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Kutztown Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.kutztownboro.org/elected-officials/committees/",
+  "title": "January 2027 Agenda",
+  "url": "https://www.kutztownboro.org/wp-content/uploads/committees/CDPSAgendaJanuary2027.pdf"
+ },
  "agendadd511fea62fe": {
   "board": "Planning Commission",
   "chars": 1153,
