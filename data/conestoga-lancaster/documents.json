@@ -524,6 +524,21 @@
   "title": "Planning Commission Agenda September 2026",
   "url": "https://conestogatwp.com/wp-content/uploads/2026/09/Planning-Commission-Agenda-September-2026.pdf"
  },
+ "agendabdf558547927": {
+  "board": "Board of Supervisors",
+  "chars": 2513,
+  "collected_at": "2027-01-01T18:22:19+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Conestoga Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://conestogatwp.com/board-of-supervisors/",
+  "title": "JANUARY 2027 ORGANIZATION Agenda",
+  "url": "https://conestogatwp.com/wp-content/uploads/2027/01/JANUARY-2027-ORGANIZATION-Agenda.pdf"
+ },
  "agendabf5a8b4ba0e7": {
   "board": "Board of Supervisors",
   "chars": 2803,
@@ -628,6 +643,21 @@
   "source_page": "https://conestogatwp.com/board-of-supervisors/",
   "title": "NOVEMBER 2025 Agenda",
   "url": "https://conestogatwp.com/wp-content/uploads/2025/10/NOVEMBER-2025-Agenda.pdf"
+ },
+ "agendae541d5ef6de6": {
+  "board": "Board of Supervisors",
+  "chars": 2179,
+  "collected_at": "2027-01-01T18:22:14+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Conestoga Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://conestogatwp.com/board-of-supervisors/",
+  "title": "JANUARY 2027 Agenda",
+  "url": "https://conestogatwp.com/wp-content/uploads/2027/01/JANUARY-2027-Agenda.pdf"
  },
  "agendaea9396611d88": {
   "board": "Zoning Hearing Board",

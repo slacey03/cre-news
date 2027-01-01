@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-24T22:47:39+00:00",
-"status": "ok",
-"found": 1,
-"new": 0,
-"error": null
-},
-{
 "run_at": "2026-11-25T04:18:27+00:00",
 "status": "ok",
 "found": 1,
@@ -624,6 +617,13 @@
 },
 {
 "run_at": "2027-01-01T13:59:55+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://northheidelbergtwp.org/board-of-supervisors-agenda/: 404 Client Error: Not Found for url: https://northheidelbergtwp.org/board-of-supervisors-agenda/"
+},
+{
+"run_at": "2027-01-01T18:23:02+00:00",
 "status": "error",
 "found": null,
 "new": null,
