@@ -75,7 +75,12 @@ def d(s):
 
 def filings(conn):
     rows = []
-    for r in csv_rows("WMS_Applications_NOIS"):
+    apps, finals = csv_rows("WMS_Applications_NOIS"), csv_rows("WMS_Final_NPDES_WQM_Actions")
+    # which permit types the reports carry (looking for PAG-02 general permit approvals; Dec 31, 2026)
+    from collections import Counter
+    for name, rs, col in (("applications", apps, "AUTH_TYPE"), ("final actions", finals, "PERMIT_TYPE")):
+        print(f"{name}: " + "; ".join(f"{k or '?'} x{n}" for k, n in Counter(r.get(col, "") for r in rs).most_common(25)))
+    for r in apps:
         if "chapter 102" not in r.get("AUTH_TYPE", "").lower():
             continue
         rows.append(dict(permit_no=r["APPLICATION_NO"], report="application", permit_type=r["AUTH_TYPE"],
@@ -84,7 +89,7 @@ def filings(conn):
                          received=d(r["DATE_RECEIVED"]), posted=d(r["DATE_POSTED"]), comment_end=d(r["COMMENT_PERIOD_END_DATE"]),
                          final_action=None, applicant_address=r["APPLICANT_ADDRESS"], region=r["REGION"], comment=r.get("COMMENT"),
                          raw={k: v for k, v in r.items() if "PHONE" not in k and "EMAIL" not in k and "CONTACT" not in k}))
-    for r in csv_rows("WMS_Final_NPDES_WQM_Actions"):
+    for r in finals:
         if "chapter 102" not in r.get("PERMIT_TYPE", "").lower():
             continue
         rows.append(dict(permit_no=r["PERMIT_NO"], report="final", permit_type=r["PERMIT_TYPE"],

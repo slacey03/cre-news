@@ -367,6 +367,9 @@ SITES += [
           "follow": r"upperprovmcpa\.gov/(?!(?:474|480|493|503|513|516|517|529)/)(4[7-9]\d|[5-9]\d\d)/",
           "follow_text": r"^\s*(?!(about|permits|forms|fee|planning|zoning|departments|government|contact|home|news|calendar)\b)\S"})]),
     # Found Dec 23, 2026 by scanning CivicPlus site maps for current-project pages that post each project's plans
+    # Whitpain's Archive Center: the Township Engineer's monthly report of pending applications (Dec 31, 2026)
+    ("whitpain-montgomery-engineer", "Whitpain Township", "Montgomery", [
+        ("https://www.whitpaintownship.org/Archive.aspx", None, {"archive": True, "archive_only": r"engineer"})]),
     ("whitpain-montgomery-plans", "Whitpain Township", "Montgomery", [
         ("https://www.whitpaintownship.org/162/PendingActive-Subdivision-and-Land-Devel", PC, {"undated": True, "keep": True, "doc": _CPDOC, "match": r"\b(LD|S)-\d+-(19|2\d)\b"})]),
     ("bristol-bucks-plans", "Bristol Township", "Bucks", [
@@ -563,7 +566,7 @@ GENERIC_LINK = re.compile(r"(please\s+)?click\s+here\b.{0,40}|(view|download)\s+
 ARCHIVE_SKIP = re.compile(r"recording|video|audio|advisory|re-?write|ordinance update|implementation|comprehensive plan|finance|personnel|public safety|public works|general government", re.I)
 
 
-def archive_docs(html, page_url):
+def archive_docs(html, page_url, only=None):
     """CivicPlus "Archive Center" (/Archive.aspx): one drop-down per board, one option per document. The heading above
     the drop-down names the board; the option's number is the file's address."""
     docs = []
@@ -574,16 +577,21 @@ def archive_docs(html, page_url):
             m = re.fullmatch(r"\d+_\d+_0_(\d+)", (o.get("value") or "").strip())
             text = " ".join(o.get_text(" ", strip=True).split())
             label = f"{head} {text}"
-            if not m or OFF_BOARD.search(label) or ARCHIVE_SKIP.search(label):
+            if not m or OFF_BOARD.search(label) or ARCHIVE_SKIP.search(label) or (only and not re.search(only, head, re.I)):
                 continue
-            board = next((b for b, rx in BOARD_FROM_TEXT if rx.search(head)), None) or next((b for b, rx in BOARD_FROM_TEXT if rx.search(text)), None)
+            # the township engineer's monthly report (Whitpain) lists every pending subdivision and land development
+            # application, often weeks before it reaches a Planning Commission agenda
+            engineer = re.search(r"engineer", head, re.I) is not None
+            board = "Township Engineer" if engineer else (next((b for b, rx in BOARD_FROM_TEXT if rx.search(head)), None)
+                                                         or next((b for b, rx in BOARD_FROM_TEXT if rx.search(text)), None))
             meeting = parse_date(text)
             if not board or not meeting:
                 continue
             url = urljoin(page_url, f"/ArchiveCenter/ViewFile/Item/{m.group(1)}")
-            kind = kind_of(text, "") or kind_of(head, "") or "agenda"
+            kind = "report" if engineer else (kind_of(text, "") or kind_of(head, "") or "agenda")
             docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12], "board": board, "kind": kind,
-                         "title": text, "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
+                         "title": f"{head} - {text}" if engineer and head else text, "meeting_date": meeting.isoformat(),
+                         "url": url, "source_page": page_url})
     return docs
 
 
@@ -603,7 +611,7 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
     """One record per dated development-board document linked from a page (duplicate links merged)."""
     opts = opts or {}
     if opts.get("archive"):
-        return archive_docs(html, page_url)
+        return archive_docs(html, page_url, opts.get("archive_only"))
     doc_rx = re.compile(opts["doc"], re.I) if opts.get("doc") else DOC
     match_rx = re.compile(opts["match"], re.I) if opts.get("match") else None
     soup = BeautifulSoup(html, "html.parser")
