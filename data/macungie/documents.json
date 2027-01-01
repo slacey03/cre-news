@@ -504,5 +504,23 @@
   "source_page": "https://www.macungie.pa.us/council_minutes.html",
   "text": "December 21, 2026",
   "url": "https://www.macungie.pa.us/council/21dec26.pdf"
+ },
+ "minutes_governing-body_2027-01-04_2bdac98b0e": {
+  "board": "Governing Body",
+  "chars": 17892,
+  "collected_at": "2027-01-01T12:59:53+00:00",
+  "county": "Lehigh",
+  "drive_id": null,
+  "kind": "minutes",
+  "meeting_date": "2027-01-04",
+  "municipality": "Macungie Borough",
+  "ocr": true,
+  "on_home_page": false,
+  "pages": 16,
+  "rolling": false,
+  "sha256": "2bdac98b0e5873844cd6728113344c67f4e826d23b9b5653a5ed5cb60eed6fba",
+  "source_page": "https://www.macungie.pa.us/council_minutes.html",
+  "text": "January 4, 2027",
+  "url": "https://www.macungie.pa.us/council/04jan27.pdf"
  }
 }
