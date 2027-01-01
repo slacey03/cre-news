@@ -479,6 +479,21 @@
   "title": "Agenda",
   "url": "https://www.eastwhiteland.org/PC Agenda 5.28.25_Final.docx?t=202509191252120"
  },
+ "agenda4d860af3b368": {
+  "board": "Board of Supervisors",
+  "chars": 3991,
+  "collected_at": "2027-01-01T13:57:08+00:00",
+  "county": "Chester",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Whiteland Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.eastwhiteland.org/government/agenda_minutes/board_of_supervisors.php",
+  "title": "Agenda",
+  "url": "https://www.eastwhiteland.org/Documents/Agenda And Minutes/Board of Supervisors/2027/1. 2027 Reorg AGENDA 1.4.27dw.pdf?t=202701010810320"
+ },
  "agenda4e96a97d3eeb": {
   "board": "Board of Supervisors",
   "chars": 856,
