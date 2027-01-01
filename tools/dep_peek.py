@@ -14,6 +14,10 @@ def ls(u, pat=r"subdivision|land.?dev|review|plan|sld|agenda|packet"):
             if h in seen or not t or not re.search(pat, t + " " + h, re.I): continue
             seen.add(h); print("   ", t[:70], "|", h[:140])
     except Exception as e: print("ERR", u, e)
-for u in ["https://lancastercountyplanning.org/101/Plan-Review", "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment",
-          "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission"]:
-    ls(u, r"subdivision|land.?dev|review|sld|agenda|packet|\.pdf|DocumentCenter|/files?/")
+r = requests.get("https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission", headers=H, timeout=30)
+soup = BeautifulSoup(r.text, "html.parser")
+a = soup.find("a", href=re.compile("ACPC_Packet_Jan"))
+par = a
+for _ in range(4): par = par.parent
+print(str(par)[:3000])
+ls("https://lancastercountyplanning.org/140/Subdivision-Land-Development-Reviews", r"review|\.pdf|DocumentCenter|subdivision|land")
