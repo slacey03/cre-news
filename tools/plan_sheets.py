@@ -130,10 +130,25 @@ def rank(page):
 STATUS_TABLE = re.compile(r"plans in process|project tracking updated|app(?:lication)?\.? ?no\.?.{0,120}?expir\w+/extension", re.I | re.S)
 
 
+# Consultant reports and forms printed on 11x17 (campus master plans, park plans, "Complete Streets" checklists,
+# ordinance text): paragraphs of prose with no title block and none of the notes a plan set's text sheets carry.
+TITLE_BLOCK = re.compile(r"\bscale\b|\bnorth\b|sheet\s*(no\.?\s*)?\d|\blegend\b|drawn by|checked by|\bdwg\b", re.I)
+PLAN_TEXT = re.compile(r"notes?\b|sequence|specification|\bpart \d|engineer|surveyor|tax parcel|deed|\bbmp|erosion|"
+                       r"stormwater|planting|seeding|\binv\.|elev", re.I)
+
+
+def is_report_page(text):
+    words = len(text.split())
+    sentences = len(re.findall(r"[a-z]{3,}[.] +[A-Z][a-z]", text))
+    return sentences >= 4 and 200 <= words < 1000 and not TITLE_BLOCK.search(text) and not PLAN_TEXT.search(text)
+
+
 def is_drawing(page):
     text = page.get_text()
     if STATUS_TABLE.search(text):
         return False, "status table"
+    if is_report_page(text):
+        return False, "report page"
     words = len(text.split())
     dollars = text.count("$")
     kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
@@ -158,6 +173,8 @@ def is_reduced_plan(page):
     words = len(text.split())
     if text.count("$") >= 5:
         return False, "table ($)"
+    if is_report_page(text):
+        return False, "report page"
     kw = sum(1 for rx in PLAN_WORDS if rx.search(text))
     strong = len(set(m.group(0).lower() for m in STRONG.finditer(text)))
     if not strong:
