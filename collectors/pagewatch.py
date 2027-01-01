@@ -227,8 +227,11 @@ SITES = [
         ("https://www.cumberlandcountypa.gov/4891/SubdivisionLand-Development-Comments-Pla", "County Planning Review",
          {"doc": r"DocumentCenter/View/\d+", "match": r"Review[- ]Report", "kind": "review"})]),
     ("cumru-berks", "Cumru Township", "Berks", [
-        ("http://www.cumrutownship.com/boardscommissions/bocmeetingminutes.html", "Board of Commissioners"),
-        ("http://www.cumrutownship.com/boardscommissions/planningcommission.html", PC)]),
+        # site moved to cumrutownship.org (Revize) in Dec 2026; the PC page also posts sketch plans and review letters
+        ("https://www.cumrutownship.org/government/board_of_commissioners/agendas_minutes.php", "Board of Commissioners"),
+        ("https://www.cumrutownship.org/government/boards_commissions/planning_commission.php", PC),
+        ("https://www.cumrutownship.org/government/boards_commissions/planning_commission.php#plans", PC,
+         {"undated": True, "keep": True, "match": r"sketch|drawing|review letter|site plan|land development plan"})]),
     ("spring-berks", "Spring Township", "Berks", [
         ("https://www.springtwpberks.org/planning-commission", PC),
         ("https://www.springtwpberks.org/zoning-hearing-board", ZHB),
