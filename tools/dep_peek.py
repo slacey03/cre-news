@@ -4,11 +4,14 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 H = {"User-Agent": "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"}
 c = psycopg.connect(os.environ["SUPABASE_DB_URL"])
-q = lambda s, a=(): c.execute(s, a).fetchall()
 REPORT = r"[a-z]{3,}[.] +[A-Z][a-z]"
+q = lambda s, a=(): c.execute(s, a).fetchall()
 print("EWING", q("select count(*), count(distinct document_id) from plan_sheets where text ~* 'ewingcole|campus master plan'"))
 print("EWING linked", q("select l.project_id, count(*) from plan_links l join plan_sheets s using (document_id, page) where s.text ~* 'ewingcole|campus master plan' group by 1"))
-print("EWING proj", q("select p.id, left(p.name,80) from projects p where p.id in (select l.project_id from plan_links l join plan_sheets s using (document_id, page) where s.text ~* 'ewingcole|campus master plan')"))
+ew = q("select document_id, page, text from plan_sheets where text ~* 'ewingcole|campus master plan'")
+from collections import Counter
+print("EWING sentences", sorted(Counter(min(len(re.findall(REPORT, t or '')),12) for d,p,t in ew).items()))
+for d,p,t in ew[:200:12]: print("   ", len(re.findall(REPORT, t or '')), len((t or '').split()), (t or '')[:120].replace("\n"," "))
 # prose-heavy pages without title-block words
 rows = q("select document_id, page, text from plan_sheets")
 hits = []
