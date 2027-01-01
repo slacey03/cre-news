@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-660": {
+  "board": "Board of Supervisors",
+  "chars": 3075,
+  "collected_at": "2027-01-01T12:53:03+00:00",
+  "county": "Lancaster",
+  "doc_id": "agenda_01042027-660",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "West Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "Board of Supervisors Annual Reorganization & Regular Public Meeting",
+  "url": "https://www.westlampeter.com/AgendaCenter/ViewFile/Agenda/_01042027-660"
+ },
  "agenda_01052026-587": {
   "board": "Board of Supervisors",
   "chars": 3029,
