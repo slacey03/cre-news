@@ -29,6 +29,21 @@
   "title": "Agenda",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/07/7-1-26-BOS-Approved-Agenda.pdf"
  },
+ "agenda0b3988b7cce6": {
+  "board": "Board of Supervisors",
+  "chars": 5968,
+  "collected_at": "2027-01-01T12:55:17+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "ReOrg Draft Agenda",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/1-4-2027-BOS-DRAFT-ORG-AGENDA.pdf"
+ },
  "agenda0bc39153a2f6": {
   "board": "Board of Supervisors",
   "chars": 4013,
@@ -614,6 +629,21 @@
   "title": "Agenda",
   "url": "https://dickinsontownship.org/wp-content/uploads/2026/08/8-5-26-BOS-Approved-Agena.pdf"
  },
+ "agendaa1334e93ee52": {
+  "board": "Board of Supervisors",
+  "chars": 3647,
+  "collected_at": "2027-01-01T12:55:22+00:00",
+  "county": "Cumberland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Draft Agenda",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/1-4-2027-BOS-DRAFT-AGENDA.pdf"
+ },
  "agendaa35971c6b714": {
   "board": "Board of Supervisors",
   "chars": 5951,
@@ -1033,6 +1063,21 @@
   "source_page": "https://dickinsontownship.org/planning-commission/planning-commission-meetings-minutes/",
   "title": "Minutes",
   "url": "https://dickinsontownship.org/wp-content/uploads/2025/09/August-13-2025-Approved-Minutes.pdf"
+ },
+ "minutes0ddd53bb18a1": {
+  "board": "Board of Supervisors",
+  "chars": 20913,
+  "collected_at": "2027-01-01T12:55:12+00:00",
+  "county": "Cumberland",
+  "kind": "minutes",
+  "meeting_date": "2026-12-16",
+  "municipality": "Dickinson Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 7,
+  "source_page": "https://dickinsontownship.org/boards-of-supervisors/boards-of-supervisors-meetings-minutes/",
+  "title": "Draft Minutes",
+  "url": "https://dickinsontownship.org/wp-content/uploads/2026/12/December-16-2026-Draft-Mins.pdf"
  },
  "minutes12663c9884ab": {
   "board": "Planning Commission",

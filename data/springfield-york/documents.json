@@ -164,6 +164,21 @@
   "title": "July 21, 2025",
   "url": "https://springfieldyork.org/wp-content/uploads/2025/07/STPC-Agenda-7.21.25-07172025092445.pdf"
  },
+ "agenda4735a921cc62": {
+  "board": "Planning Commission",
+  "chars": 5195,
+  "collected_at": "2027-01-01T12:58:07+00:00",
+  "county": "York",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Springfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 4,
+  "source_page": "https://springfieldyork.org/meeting-agendas/",
+  "title": "January 4, 2027",
+  "url": "https://springfieldyork.org/wp-content/uploads/2026/12/Agenda-1.4.27-12312026162146.pdf"
+ },
  "agenda491a2a7cc661": {
   "board": "Planning Commission",
   "chars": 1397,
@@ -898,6 +913,21 @@
   "source_page": "https://springfieldyork.org/meeting-agendas/",
   "title": "September 14, 2026",
   "url": "https://springfieldyork.org/wp-content/uploads/2026/09/BOS-Agenda-9.14.26-09112026165214.pdf"
+ },
+ "minutes067532b7103f": {
+  "board": "Board of Supervisors",
+  "chars": 12395,
+  "collected_at": "2027-01-01T12:57:56+00:00",
+  "county": "York",
+  "kind": "minutes",
+  "meeting_date": "2026-12-07",
+  "municipality": "Springfield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 6,
+  "source_page": "https://springfieldyork.org/meeting-minutes/",
+  "title": "December 7, 2026",
+  "url": "https://springfieldyork.org/wp-content/uploads/2026/12/BOS-Minutes-12.7.26-12282026120324.pdf"
  },
  "minutes101b7c263097": {
   "board": "Board of Supervisors",

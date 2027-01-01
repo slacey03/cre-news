@@ -614,6 +614,21 @@
   "title": "Agenda",
   "url": "https://bensalempa.gov/wp-content/uploads/2026/11/ZHB-SM-AGENDA-NOVEMBER-19-2026-SPECIAL-MEETING.pdf"
  },
+ "agendadd614de43026": {
+  "board": "Township Council",
+  "chars": 5279,
+  "collected_at": "2027-01-01T12:53:15+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Bensalem Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://bensalempa.gov/meeting-agendas-and-minutes/council/",
+  "title": "Council Agenda 010427 NN Reorganization",
+  "url": "https://bensalempa.gov/wp-content/uploads/2026/12/Council-Agenda-010427-NN-Reorganization.pdf"
+ },
  "agendae4cb02ae95ab": {
   "board": "Zoning Hearing Board",
   "chars": 4171,
