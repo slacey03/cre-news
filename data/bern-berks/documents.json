@@ -299,6 +299,21 @@
   "title": "12_2026",
   "url": "http://www.berntownship.org/newsite/wp-content/uploads/PC-agenda-12-8-26-REV-20261202.pdf"
  },
+ "agenda7ce600ddd841": {
+  "board": "Board of Supervisors",
+  "chars": 2377,
+  "collected_at": "2027-01-01T13:55:20+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Bern Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "http://www.berntownship.org/newsite/board-of-supervisors/",
+  "title": "01_2027_A",
+  "url": "http://www.berntownship.org/newsite/wp-content/uploads/01_2027_Supervisors_Agenda.pdf"
+ },
  "agendaab42cbfad6bb": {
   "board": "Planning Commission",
   "chars": 353,

@@ -254,6 +254,21 @@
   "title": "August 13, 2025 Supervisor Agenda",
   "url": "https://athenstownship.org/wp-content/uploads/2025/08/2025-08-13Supervisoragenda.pdf"
  },
+ "agenda3b03c69f5dd4": {
+  "board": "Board of Supervisors",
+  "chars": 7773,
+  "collected_at": "2027-01-01T13:55:23+00:00",
+  "county": "Bradford",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Athens Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://athenstownship.org/agendas/",
+  "title": "January 4, 2027 Organization (BOS) Agenda",
+  "url": "https://athenstownship.org/wp-content/uploads/2026/12/Organization-Agenda-1-4-27.pdf"
+ },
  "agenda40bf747f6e66": {
   "board": "Board of Supervisors",
   "chars": 660,
