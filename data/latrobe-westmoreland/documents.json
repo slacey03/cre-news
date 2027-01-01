@@ -404,6 +404,21 @@
   "title": "August 24, 2026 Special Council Meeting",
   "url": "https://cityoflatrobe.com/Special Council Meeting Agenda August 24.docx?t=202608211616120"
  },
+ "agenda6b5828f798f9": {
+  "board": "Borough Council",
+  "chars": 660,
+  "collected_at": "2027-01-01T13:01:22+00:00",
+  "county": "Westmoreland",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "City of Latrobe",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
+  "title": "January 4, 2027 Planning Commission Meeting",
+  "url": "https://cityoflatrobe.com/Planning Commission Agenda 1-4-2027.pdf?t=202612311305580"
+ },
  "agenda6c5e0dcf9f1a": {
   "board": "Borough Council",
   "chars": 1433,
@@ -2458,5 +2473,20 @@
   "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
   "title": "May 4, 2026 Planning Commission",
   "url": "https://cityoflatrobe.com/5.4.2026.pdf?t=202604281002440"
+ },
+ "minutesfdb34522d809": {
+  "board": "Borough Council",
+  "chars": 2164,
+  "collected_at": "2027-01-01T13:01:27+00:00",
+  "county": "Westmoreland",
+  "kind": "minutes",
+  "meeting_date": "2027-01-04",
+  "municipality": "City of Latrobe",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://cityoflatrobe.com/governments/agendas___minutes_.php",
+  "title": "January 4, 2027 Reorganization Meeting",
+  "url": "https://cityoflatrobe.com/Council Reorganization Meeting 142027.pdf?t=202612311303470"
  }
 }

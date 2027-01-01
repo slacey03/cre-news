@@ -403,5 +403,20 @@
   "source_page": "https://www.towamensingtownship.com/bos-minutes.html",
   "title": "January 5, 2026 - Reorg",
   "url": "https://www.towamensingtownship.com/minutes/05jan26reorg.pdf"
+ },
+ "minutesfdc856ebcfa9": {
+  "board": "Board of Supervisors",
+  "chars": 6987,
+  "collected_at": "2027-01-01T13:09:46+00:00",
+  "county": "Carbon",
+  "kind": "minutes",
+  "meeting_date": "2026-12-03",
+  "municipality": "Towamensing Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 3,
+  "source_page": "https://www.towamensingtownship.com/bos-archive-minutes.html",
+  "title": "December 3, 2026",
+  "url": "https://www.towamensingtownship.com/minutes/03dec26.pdf"
  }
 }

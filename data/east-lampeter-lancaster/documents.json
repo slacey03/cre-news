@@ -1619,6 +1619,21 @@
   "title": "View Agenda",
   "url": "https://eastlampetertownship.org/wp-content/uploads/2026/04/supervisors-04-6-2026-agenda.pdf"
  },
+ "agendadc7d055abf1b": {
+  "board": "Board of Supervisors",
+  "chars": 2917,
+  "collected_at": "2027-01-01T13:00:08+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "East Lampeter Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://eastlampetertownship.org/2026-meeting-archives/",
+  "title": "View Agenda",
+  "url": "https://eastlampetertownship.org/wp-content/uploads/2026/12/supervisors-01-04-2027-agenda.pdf"
+ },
  "agendaddbdcfcf0dd1": {
   "board": "Board of Supervisors",
   "chars": 3337,
