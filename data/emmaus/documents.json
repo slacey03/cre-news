@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-179": {
+  "board": "Borough Council Meetings",
+  "chars": 2000,
+  "collected_at": "2027-01-01T12:53:04+00:00",
+  "county": "Lehigh",
+  "doc_id": "agenda_01042027-179",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Emmaus Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "title": "1/4/2027 Agenda",
+  "url": "https://www.emmauspa.gov/AgendaCenter/ViewFile/Agenda/_01042027-179"
+ },
  "agenda_01052026-141": {
   "board": "Borough Council Meetings",
   "chars": 4168,
