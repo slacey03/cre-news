@@ -104,6 +104,21 @@
   "title": "October 2026 Agenda",
   "url": "https://luzernetownship.com/wp-content/uploads/2026/10/October-Agenda-26.pdf"
  },
+ "agenda3f074312d920": {
+  "board": "Township Meetings",
+  "chars": 4250,
+  "collected_at": "2027-01-01T12:53:54+00:00",
+  "county": "Fayette",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Luzerne Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://luzernetownship.com/meetings/",
+  "title": "January 2027 Agenda",
+  "url": "https://luzernetownship.com/wp-content/uploads/2026/12/JANUARY-AGENDA-2027.pdf"
+ },
  "agenda4661f8d17020": {
   "board": "Township Meetings",
   "chars": 787,
