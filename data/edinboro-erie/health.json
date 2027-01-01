@@ -502,5 +502,12 @@
 "found": 110,
 "new": 2,
 "error": null
+},
+{
+"run_at": "2027-01-01T13:59:32+00:00",
+"status": "ok",
+"found": 110,
+"new": 0,
+"error": null
 }
 ]
