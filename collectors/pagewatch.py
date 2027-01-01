@@ -649,8 +649,11 @@ def find_docs(html, page_url, page_board, opts=None, fallback_date=None, skip_ur
                     if isinstance(el, str):
                         bits.append(el)
                 line = " ".join("".join(reversed(bits)).split()).strip(" -|")
-                hd = a.find_previous(["h2", "h3", "h4", "strong"], string=re.compile(r"20\d\d")) or a.find_previous(["h2", "h3", "h4"])
+                hd = a.find_previous(["h2", "h3", "h4", "h5"])   # the nearest heading only: no year there, no date
                 yr = re.search(r"20\d\d", hd.get_text(" ", strip=True)) if hd else None
+                fy = re.search(r"(?<!\d)(20\d\d)(?!\d)", unquote(urlparse(url).path))
+                if yr and fy and fy.group(1) != yr.group(0):   # the file name's year disagrees: trust neither
+                    yr = None
                 line = re.sub(r"\s*\|.*$", "", line.split(" - ")[0] if " - " in line else line).strip()
                 if yr and re.fullmatch(r"[A-Za-z]{3,9}\.? \d{1,2}", line):
                     rows[url] = f"{line}, {yr.group(0)}"
