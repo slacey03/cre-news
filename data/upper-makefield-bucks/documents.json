@@ -854,6 +854,36 @@
   "title": "January 21, 2025 \u2013 Agenda",
   "url": "http://uppermakefield.org/wp-content/uploads/2025/01/January-21-2025-Agenda-Vol-Interviews.pdf"
  },
+ "agenda62e9d7bc97ed": {
+  "board": "Board of Supervisors",
+  "chars": 2771,
+  "collected_at": "2027-01-01T12:59:44+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Upper Makefield Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
+  "title": "January 4, 2027 \u2013 Agenda",
+  "url": "http://uppermakefield.org/wp-content/uploads/2026/12/Agenda-January-4-2027.pdf"
+ },
+ "agenda6352c40b496e": {
+  "board": "Board of Supervisors",
+  "chars": 1372,
+  "collected_at": "2027-01-01T12:59:43+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Upper Makefield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
+  "title": "DRAFT \u2013 Resolution No. 2027-01 \u2013 Appoint Bucks County Tax Collection Committee Delegates",
+  "url": "http://uppermakefield.org/wp-content/uploads/2026/12/DRAFT-Res.-No.-2027-01.pdf"
+ },
  "agenda64908b6e94cf": {
   "board": "Zoning Hearing Board",
   "chars": 421,
@@ -1693,6 +1723,21 @@
   "source_page": "https://uppermakefield.org/reports/boards-commissions/",
   "title": "Planning Commission Agenda \u2013 December 16, 2026",
   "url": "http://uppermakefield.org/wp-content/uploads/2026/12/December-2026-Final-PC-Agenda-REV.pdf"
+ },
+ "agendacc7506763c27": {
+  "board": "Board of Supervisors",
+  "chars": 1778,
+  "collected_at": "2027-01-01T12:59:49+00:00",
+  "county": "Bucks",
+  "kind": "agenda",
+  "meeting_date": "2027-02-01",
+  "municipality": "Upper Makefield Township",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 1,
+  "source_page": "https://uppermakefield.org/reports/board-of-supervisors/",
+  "title": "DRAFT \u2013 Resolution No. 2027-02 \u2013 Authorizing Payments of Certain Operating Disbursements",
+  "url": "http://uppermakefield.org/wp-content/uploads/2026/12/DRAFT-Res.-No.-2027-02.pdf"
  },
  "agendacefdb24a1d91": {
   "board": "Zoning Hearing Board",

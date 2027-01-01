@@ -104,6 +104,21 @@
   "title": "February 10, 2025 Regular Meeting",
   "url": "https://www.edinboro.net/_files/ugd/b5ad2a_113ab74cdc154eb782ec5d010afe6b69.pdf"
  },
+ "agenda2cdab74e900d": {
+  "board": "Borough Council",
+  "chars": 1232,
+  "collected_at": "2027-01-01T12:56:57+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Edinboro Borough",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.edinboro.net/meetings",
+  "title": "January 4, 2027 Reorganizational Meeting",
+  "url": "https://www.edinboro.net/_files/ugd/07ffe4_9ec739b5cdaa4b59a06e20a451455a70.docx?dn=2027%20Reorganizational%20Meeting.docx"
+ },
  "agenda3018a97184a8": {
   "board": "Borough Council",
   "chars": 1103,
@@ -328,6 +343,21 @@
   "source_page": "https://www.edinboro.net/meetings",
   "title": "October 13, 2025 Regular Meeting",
   "url": "https://www.edinboro.net/_files/ugd/07ffe4_a5822982f6c048f1a71ee96f916a9fa5.pdf"
+ },
+ "agendae5bd4af9a7a6": {
+  "board": "Borough Council",
+  "chars": 2370,
+  "collected_at": "2027-01-01T12:57:02+00:00",
+  "county": "Erie",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Edinboro Borough",
+  "needs_ocr": true,
+  "ocr": true,
+  "pages": 3,
+  "source_page": "https://www.edinboro.net/meetings",
+  "title": "January 4, 2027 Regular Meeting",
+  "url": "https://www.edinboro.net/_files/ugd/07ffe4_4a507a47373b4090b3ce89a0ca91d605.pdf"
  },
  "agendaee58e1ee521a": {
   "board": "Borough Council",
