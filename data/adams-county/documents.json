@@ -1,4 +1,19 @@
 {
+ "agenda14c59352dd77": {
+  "board": "County Planning Commission",
+  "chars": 664,
+  "collected_at": "2027-01-01T13:55:32+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-07-15",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Packet - July 15, 2026",
+  "url": "https://www.adamscountypa.gov/getmedia/c6b29aa5-9e5e-49aa-8ef0-ef8e2088de4a/ACPC_Packet_July26.pdf"
+ },
  "agenda2e43bd1567ef": {
   "board": "County Planning Commission",
   "chars": 18416,
@@ -28,6 +43,51 @@
   "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
   "title": "Agenda",
   "url": "https://www.adamscountypa.gov/getmedia/adba916c-27d6-41f4-8c05-552e63f86f36/ACPC-Agenda-October-2026.pdf"
+ },
+ "agendaa7eb96f5d216": {
+  "board": "County Planning Commission",
+  "chars": 695,
+  "collected_at": "2027-01-01T13:55:48+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-12-16",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Agenda - Dec 16, 2026",
+  "url": "https://www.adamscountypa.gov/getmedia/be33962f-ac63-444e-8ac6-39a864b661e0/ACPC-Agenda-December-16.pdf"
+ },
+ "agendabb9ced832636": {
+  "board": "County Planning Commission",
+  "chars": 69000,
+  "collected_at": "2027-01-01T13:55:42+00:00",
+  "county": "Adams",
+  "kind": "agenda",
+  "meeting_date": "2026-08-19",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 12,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Packet - Aug 19, 2026",
+  "url": "https://www.adamscountypa.gov/getmedia/f9f21133-b950-47ce-9fdf-fb3091e077e2/ACPC-Packet-August-26.pdf"
+ },
+ "minutes0761d2ee185b": {
+  "board": "County Planning Commission",
+  "chars": 2654,
+  "collected_at": "2027-01-01T13:55:37+00:00",
+  "county": "Adams",
+  "kind": "minutes",
+  "meeting_date": "2026-07-15",
+  "municipality": "Adams County Planning",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission",
+  "title": "Minutes - July 15, 2026",
+  "url": "https://www.adamscountypa.gov/getmedia/a465481b-fb7a-41ec-935b-415fdaacf7b3/ACPC_Minutes_July06.pdf"
  },
  "minutes296e317cb280": {
   "board": "County Planning Commission",
