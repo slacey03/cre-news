@@ -14,6 +14,6 @@ def ls(u, pat=r"subdivision|land.?dev|review|plan|sld|agenda|packet"):
             if h in seen or not t or not re.search(pat, t + " " + h, re.I): continue
             seen.add(h); print("   ", t[:70], "|", h[:140])
     except Exception as e: print("ERR", u, e)
-for u in ["https://lancastercountyplanning.org/", "https://lancastercountyplanning.org/149/Subdivision-Land-Development",
-          "https://www.adamscountypa.gov/departments/planning", "https://www.adamscountypa.gov/"]:
-    ls(u)
+for u in ["https://lancastercountyplanning.org/101/Plan-Review", "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment",
+          "https://www.adamscountypa.gov/departments/officeofplanninganddevelopment/panningcommission"]:
+    ls(u, r"subdivision|land.?dev|review|sld|agenda|packet|\.pdf|DocumentCenter|/files?/")
