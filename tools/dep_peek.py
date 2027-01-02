@@ -1,15 +1,12 @@
-"""Probe: East Coventry new site structure."""
+"""Probe: East Coventry Munibit resources."""
 import re, requests
-from bs4 import BeautifulSoup
 H = {"User-Agent": "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"}
-for u in ["https://eastcoventry-pa.gov/agendasandminutes", "https://eastcoventry-pa.gov/planningcommission"]:
-    r = requests.get(u, headers=H, timeout=30)
-    s = BeautifulSoup(r.text, "html.parser")
-    print("PAGE", u)
-    for f in s.find_all(["iframe", "embed", "object"]): print("   IF", f.get("src") or f.get("data"))
-    for sc in s.find_all("script", src=True): print("   SC", sc["src"][:120])
-    for m in re.finditer(r".{0,200}\.pdf.{0,120}", r.text, re.I): print("   PDF", m.group(0)[:330])
-    for m in re.finditer(r"(https?://[^\"' ]*(api|agenda|document|meeting|municode|civic|granicus|boarddocs|ecode)[^\"' ]*)", r.text, re.I): print("   URL", m.group(1)[:150])
-    main = s.find("main") or s.body
-    print("   TEXT", main.get_text(" ", strip=True)[:1500])
-print("ROBOTS", requests.get("https://eastcoventry-pa.gov/robots.txt", headers=H, timeout=30).status_code)
+print("ROBOTS", requests.get("https://app.membershipware.com/robots.txt", headers=H, timeout=30).text[:500])
+r = requests.get("https://eastcoventry-pa.gov/agendasandminutes", headers=H, timeout=30)
+urls = list(dict.fromkeys(re.findall(r'"(https://app\.membershipware\.com/api/public/mwjsResources\?[^"]+)"', r.text)))
+names = re.findall(r'([A-Z][A-Za-z &]+?) <mwjsresources-obj>', re.sub(r"<[^m][^>]*>", " ", r.text))
+print("N", len(urls))
+x = requests.get(urls[0], headers=H, timeout=30)
+print("CT", x.status_code, x.headers.get("content-type"), len(x.text))
+print(x.text[:2500])
+for m in re.finditer(r"(fetch\(|https?://)[^\"'`\s]{0,160}", x.text): print("F", m.group(0)[:170])
