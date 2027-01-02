@@ -1,4 +1,19 @@
 {
+ "agenda_01042027-938": {
+  "board": "Board of Supervisors",
+  "chars": 5804,
+  "collected_at": "2027-01-02T13:09:21+00:00",
+  "county": "Chester",
+  "doc_id": "agenda_01042027-938",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "Kennett Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 4,
+  "title": "This is a hybrid meeting in which you can attend in person at the Township Building or virtually via Zoom. There is a new process for attending via Zoom. Please refer to the bottom of the agenda for additional details on how to register.",
+  "url": "https://www.kennett.pa.us/AgendaCenter/ViewFile/Agenda/_01042027-938"
+ },
  "agenda_01052026-856": {
   "board": "Board of Supervisors",
   "chars": 5805,
