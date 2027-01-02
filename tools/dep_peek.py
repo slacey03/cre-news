@@ -1,16 +1,16 @@
-"""Probe: Chester County plan review reports + maps."""
-import re, requests
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
+"""Probe: Chester County SLD activity map layers (attachments? plan links?)."""
+import json, requests
 H = {"User-Agent": "Mozilla/5.0 (compatible; ZoningTrackBot/1.0; +https://zoningtrack.com)"}
-for u in ["https://www.chescoplanning.org/PlanReview/Reports.cfm", "https://www.chescoplanning.org/PlanReview/Maps.cfm"]:
-    r = requests.get(u, headers=H, timeout=30)
-    print("GET", u, r.status_code, len(r.text))
-    s = BeautifulSoup(r.text, "html.parser")
-    body = s.get_text(" ", strip=True)
-    i = body.find("Plan Review")
-    print("   TXT", body[body.find("Home", 2000):][:1500])
-    for f in s.find_all(["iframe", "form"]): print("   F", f.name, f.get("src") or f.get("action"), [i.get("name") for i in f.find_all(["input", "select"])][:10])
-    for a in s.find_all("a", href=True):
-        h = urljoin(u, a["href"])
-        if re.search(r"report|\.pdf|review|arcgis|map", h, re.I) and "chescoplanning.org/PlanReview/Introduction" not in h: print("   A", a.get_text(" ", strip=True)[:60], "|", h[:140])
+g = lambda u, **p: requests.get(u, params=dict(f="json", **p), headers=H, timeout=60).json()
+app = g("https://www.arcgis.com/sharing/rest/content/items/d66b7a5803184f20bff2eb70e9c5a0ce/data")
+wm = (app.get("values") or {}).get("webmap") or app.get("map", {}).get("itemId")
+print("WEBMAP", wm, str(app)[:300])
+data = g(f"https://www.arcgis.com/sharing/rest/content/items/{wm}/data")
+for l in data.get("operationalLayers", []):
+    u = l.get("url"); print("LAYER", l.get("title"), u)
+    if not u: continue
+    meta = g(u)
+    print("   META hasAttachments", meta.get("hasAttachments"), "fields", [f["name"] for f in meta.get("fields", [])][:40])
+    q = g(u + "/query", where="1=1", outFields="*", resultRecordCount=3, orderByFields="OBJECTID DESC", returnGeometry="false")
+    for f in q.get("features", []): print("   ROW", json.dumps(f["attributes"])[:600])
+    print("   COUNT", g(u + "/query", where="1=1", returnCountOnly="true"))
