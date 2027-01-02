@@ -1,4 +1,19 @@
 {
+ "agenda1262b8f57b0c": {
+  "board": "Governing Body",
+  "chars": 1119,
+  "collected_at": "2027-01-02T13:11:24+00:00",
+  "county": "Berks",
+  "kind": "agenda",
+  "meeting_date": "2027-01-04",
+  "municipality": "North Heidelberg Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 2,
+  "source_page": "https://northheidelbergtwp.org/reorganization-agenda/",
+  "title": "BOS Reorg 1-4-27 Agenda",
+  "url": "https://northheidelbergtwp.org/wp-content/uploads/2026/12/BOS-Reorg-1-4-27-Agenda.pdf"
+ },
  "agendabd545241a6ac": {
   "board": "Governing Body",
   "chars": 718,
