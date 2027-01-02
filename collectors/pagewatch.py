@@ -275,7 +275,10 @@ SITES = [
     ("jefferson-berks", "Jefferson Township", "Berks", [
         ("https://jeffersontwpbc.com/meet-dates/", None, {"default": "Board of Supervisors"})]),
     ("north-heidelberg-berks", "North Heidelberg Township", "Berks", [
-        ("https://northheidelbergtwp.org/board-of-supervisors-agenda/", None, {"default": "Board of Supervisors"}),   # back since Dec 2026
+        # the agenda page comes and goes (404 again Jan 1, 2027); each agenda is also posted on the home page as its own
+        # post ("Reorganization Agenda"), whose file carries the meeting date
+        ("https://northheidelbergtwp.org/", None, {"default": "Board of Supervisors",
+                                                   "follow": r"northheidelbergtwp\.org/[a-z0-9-]*agenda[a-z0-9-]*/?$", "undated_pages": 5}),
         ("https://northheidelbergtwp.org/board-of-supervisors-meetings/", None, {"default": "Board of Supervisors"}),   # old agenda page 404s (Dec 2026)
         ("https://northheidelbergtwp.org/planning-commission/", PC),
         ("https://northheidelbergtwp.org/zoning-hearing-board/", ZHB)]),
@@ -854,7 +857,8 @@ def collect(site):
                 raise RuntimeError("the site answered with a bot check instead of the page")
             # "undated": plan postings (pending-plans pages) often carry no date; they take the day we first see them
             first_seen = date.today() if (opts or {}).get("undated") else None
-            if (opts or {}).get("munibit"):
+            if (opts or {}).get("munibit"):   # its file server sends the PDF only to a visitor coming from the town's page
+                session_for(page_url).s.headers["Referer"] = page_url
                 found = munibit_docs(resp.text, page_url, lambda u: session_for(u).get(u), opts.get("boards"), opts.get("since"))
             else:
                 found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
