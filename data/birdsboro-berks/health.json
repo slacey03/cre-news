@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-24T20:54:08+00:00",
-"status": "ok",
-"found": 197,
-"new": 0,
-"error": null
-},
-{
 "run_at": "2026-11-24T22:47:06+00:00",
 "status": "ok",
 "found": 197,
@@ -628,5 +621,12 @@
 "found": null,
 "new": null,
 "error": "https://birdsboropa.org/council/: the site answered with a bot check instead of the page; https://birdsboropa.org/planning-commission/: the site answered with a bot check instead of the page"
+},
+{
+"run_at": "2027-01-02T13:08:54+00:00",
+"status": "ok",
+"found": 150,
+"new": 0,
+"error": null
 }
 ]
