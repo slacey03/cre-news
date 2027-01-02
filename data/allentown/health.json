@@ -1,12 +1,5 @@
 [
 {
-"run_at": "2026-11-24T20:46:45+00:00",
-"status": "ok",
-"found": 67,
-"new": 0,
-"error": null
-},
-{
 "run_at": "2026-11-24T22:30:05+00:00",
 "status": "ok",
 "found": 67,
@@ -628,5 +621,12 @@
 "found": null,
 "new": null,
 "error": "robots.txt disallows https://webapi.legistar.com/v1/allentownpa/events?%24filter=EventDate+ge+datetime%272026-06-25%27&%24orderby=EventDate+desc&%24top=1000"
+},
+{
+"run_at": "2027-01-02T13:10:43+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "robots.txt disallows https://webapi.legistar.com/v1/allentownpa/events?%24filter=EventDate+ge+datetime%272026-06-26%27&%24orderby=EventDate+desc&%24top=1000"
 }
 ]
