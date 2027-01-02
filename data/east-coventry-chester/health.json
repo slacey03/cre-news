@@ -516,5 +516,12 @@
 "found": null,
 "new": null,
 "error": "https://eastcoventry-pa.gov/index.asp?SEC=24FBE1B1-A02D-42B0-AACF-63FAD9363A4F: 404 Client Error: Not Found for url: https://eastcoventry-pa.gov/index.asp?SEC=24FBE1B1-A02D-42B0-AACF-63FAD9363A4F; https://eastcoventry-pa.gov/index.asp?SEC=0068F9CF-3D14-42B2-9D4A-519A3F4AF5EB: 404 Client Error: Not F"
+},
+{
+"run_at": "2027-01-02T13:12:34+00:00",
+"status": "ok",
+"found": 367,
+"new": 7,
+"error": null
 }
 ]
