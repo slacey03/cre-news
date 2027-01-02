@@ -1224,27 +1224,14 @@
   "population": "6745",
   "pages": [
    [
-    "https://eastcoventry-pa.gov/index.asp?SEC=24FBE1B1-A02D-42B0-AACF-63FAD9363A4F",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://eastcoventry-pa.gov/index.asp?SEC=0068F9CF-3D14-42B2-9D4A-519A3F4AF5EB",
-    "Township Meetings",
-    {}
-   ],
-   [
-    "https://eastcoventry-pa.gov/index.asp?SEC=4797BE6D-8A28-4EFD-BC1C-54698388698C",
+    "https://www.eastcoventry-pa.gov/agendasandminutes",
     "Township Meetings",
     {
-     "kind": "minutes"
-    }
-   ],
-   [
-    "https://eastcoventry-pa.gov/index.asp?SEC=57A3B5D7-59C4-4BE6-A8AF-575A74A0AC9F",
-    "Township Meetings",
-    {
-     "kind": "minutes"
+     "munibit": true,
+     "boards": "supervisors|planning|zoning",
+     "since": {
+      "Governing Body": "2026-12-15"
+     }
     }
    ]
   ]

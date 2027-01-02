@@ -275,7 +275,10 @@ SITES = [
     ("jefferson-berks", "Jefferson Township", "Berks", [
         ("https://jeffersontwpbc.com/meet-dates/", None, {"default": "Board of Supervisors"})]),
     ("north-heidelberg-berks", "North Heidelberg Township", "Berks", [
-        ("https://northheidelbergtwp.org/board-of-supervisors-agenda/", None, {"default": "Board of Supervisors"}),   # back since Dec 2026
+        # the agenda page comes and goes (404 again Jan 1, 2027); each agenda is also posted on the home page as its own
+        # post ("Reorganization Agenda"), whose file carries the meeting date
+        ("https://northheidelbergtwp.org/", None, {"default": "Board of Supervisors",
+                                                   "follow": r"northheidelbergtwp\.org/[a-z0-9-]*agenda[a-z0-9-]*/?$", "undated_pages": 5}),
         ("https://northheidelbergtwp.org/board-of-supervisors-meetings/", None, {"default": "Board of Supervisors"}),   # old agenda page 404s (Dec 2026)
         ("https://northheidelbergtwp.org/planning-commission/", PC),
         ("https://northheidelbergtwp.org/zoning-hearing-board/", ZHB)]),
@@ -599,6 +602,51 @@ def archive_docs(html, page_url, only=None):
     return docs
 
 
+def munibit_docs(html, page_url, get, only=None, since=None):
+    """Munibit sites (East Coventry, Jan 2027): the Agendas & Minutes page loads its file lists with a script from
+    app.membershipware.com. Each script carries the town's whole file list as JSON (title, meeting date, folder tags);
+    the folder path names the board ("Planning Commission / Meetings / Agendas"). The file itself is served from the
+    town's own domain at /api/blob/viewBlob?i=... (the fileUrl link opens a viewer page instead)."""
+    m = re.search(r'import mwjsResources from "([^"]+)"', html)
+    if not m:
+        return []
+    js = get(htmllib.unescape(m.group(1))).text
+    start = re.search(r"var mwjsMemberData\d+=", js)
+    if not start:
+        return []
+    data = json.JSONDecoder().raw_decode(js, start.end())[0]
+    cats = {c["catId"]: c for c in data.get("categories", [])}
+
+    def path(cid):
+        out, n = [], 0
+        while cid in cats and n < 10:
+            out.insert(0, cats[cid]["name"]); cid = cats[cid].get("parentId"); n += 1
+        return out
+
+    host = "https://" + urlparse(page_url).netloc
+    docs = []
+    for f in data.get("files", []):
+        if f.get("hidden") or (f.get("fileType") or "").lower() not in ("pdf", "docx"):
+            continue
+        folders = [path(re.sub(r"-\d{4}$", "", t.get("eItemId") or "")) for t in f.get("tags") or []]
+        folders = [p for p in folders if p]
+        if not folders:
+            continue
+        head, title = " / ".join(folders[0]), " ".join((f.get("fileTitle") or "").split())
+        if OFF_BOARD.search(folders[0][0]) or (only and not re.search(only, folders[0][0], re.I)):
+            continue
+        board = next((b for b, rx in BOARD_FROM_TEXT if rx.search(folders[0][0])), None)
+        meeting = parse_date((f.get("dispDate") or "")[:10], title)
+        i = re.search(r"[?&]i=([^&]+)", f.get("fileUrl") or "")
+        if not board or not meeting or not i or meeting.isoformat() < (since or {}).get(board, ""):
+            continue
+        url = f"{host}/api/blob/viewBlob?i={i.group(1)}"
+        kind = kind_of(head + " " + title, f.get("fileName") or "") or "agenda"
+        docs.append({"doc_id": kind + hashlib.sha1(url.encode()).hexdigest()[:12], "board": board, "kind": kind,
+                     "title": title, "meeting_date": meeting.isoformat(), "url": url, "source_page": page_url})
+    return docs
+
+
 PLAN_POST_DAYS = 730   # plan postings stay up while a project is active: keep those posted in the last 24 months
 
 
@@ -809,10 +857,14 @@ def collect(site):
                 raise RuntimeError("the site answered with a bot check instead of the page")
             # "undated": plan postings (pending-plans pages) often carry no date; they take the day we first see them
             first_seen = date.today() if (opts or {}).get("undated") else None
-            found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
-                find_docs(resp.text, page_url, board, opts, fallback_date=first_seen)
+            if (opts or {}).get("munibit"):   # its file server sends the PDF only to a visitor coming from the town's page
+                session_for(page_url).s.headers["Referer"] = page_url
+                found = munibit_docs(resp.text, page_url, lambda u: session_for(u).get(u), opts.get("boards"), opts.get("since"))
+            else:
+                found = follow(resp, page_url, board, opts) if (opts or {}).get("follow") else \
+                    find_docs(resp.text, page_url, board, opts, fallback_date=first_seen)
             # the year's minutes moved to a year page ('2026boc-minutes') when next year's schedule went up: read it too
-            if not (opts or {}).get("follow") and not (opts or {}).get("year_page"):
+            if not (opts or {}).get("follow") and not (opts or {}).get("year_page") and not (opts or {}).get("munibit"):
                 for extra in year_archive_pages(resp.text, page_url):
                     if extra not in have:
                         have.add(extra); expanded.append((extra, board, dict(opts or {}, guess=True, year_page=True)))
