@@ -523,5 +523,12 @@
 "found": 18,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2027-01-02T16:59:51+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.lehightonborough.org/council-minutes: the site answered with a bot check instead of the page"
 }
 ]

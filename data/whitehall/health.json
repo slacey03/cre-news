@@ -614,5 +614,12 @@
 "found": 12,
 "new": 0,
 "error": null
+},
+{
+"run_at": "2027-01-02T16:58:33+00:00",
+"status": "error",
+"found": null,
+"new": null,
+"error": "https://www.whitehalltownship.org/boc-minutes: the site answered with a bot check instead of the page"
 }
 ]
