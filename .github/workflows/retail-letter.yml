@@ -1,0 +1,22 @@
+name: Retail Update (owner copy)
+# Seth's personal weekly Lehigh Valley Retail Update: built from the week's projects and retail news, emailed ONLY to
+# the owner's own sign-in address, which he copies into his own email. Unbranded; separate from ZoningTrack.
+on:
+  workflow_dispatch:
+    inputs:
+      days: { description: "Days to cover", default: "7" }
+  schedule:
+    - cron: "23 21 * * 0"   # Sundays ~4:23 PM ET (GitHub often starts late), ready before Monday morning
+jobs:
+  letter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q "psycopg[binary]"
+      - run: python tools/retail_letter.py "${{ github.event.inputs.days || '7' }}" --send
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
