@@ -234,12 +234,16 @@ If any of these sites or projects are on your radar, I'm happy to talk through t
             to = (row[0] if row and not isinstance(row, dict) else (row or {}).get("email", "")) or ""
         key = os.environ.get("RESEND_API_KEY", "").strip()
         if to and key:
-            import urllib.request
+            import urllib.request, urllib.error
             payload = {"from": os.environ.get("MAIL_FROM", "alerts@zoningtrack.com"), "to": [to],
                        "subject": "[Your copy to forward] " + title, "html": doc}
             req = urllib.request.Request("https://api.resend.com/emails", data=json.dumps(payload).encode(),
-                                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-            urllib.request.urlopen(req, timeout=30).read()
+                                         headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                                                  "User-Agent": "zoningtrack-retail-letter/1.0"})
+            try:
+                urllib.request.urlopen(req, timeout=30).read()
+            except urllib.error.HTTPError as e:   # say why, without the address
+                sys.exit(f"retail_letter: send failed {e.code}: {e.read()[:300]!r}")
             print("retail_letter: sent to owner")
         else:
             print("retail_letter: not sent (OWNER_EMAIL or RESEND_API_KEY missing)")
