@@ -779,6 +779,21 @@
   "title": "April 22, 2025",
   "url": "https://claytwp.com/wp-content/uploads/2025/04/Agenda-April-22-2025.pdf"
  },
+ "agenda7c1fc51004d0": {
+  "board": "Board of Supervisors",
+  "chars": 2026,
+  "collected_at": "2027-01-02T17:00:51+00:00",
+  "county": "Lancaster",
+  "kind": "agenda",
+  "meeting_date": "2027-01-01",
+  "municipality": "Clay Township",
+  "needs_ocr": false,
+  "ocr": false,
+  "pages": 1,
+  "source_page": "https://claytwp.com/agenda-board-of-supervisors/",
+  "title": "Reorganization January, 4, 2027",
+  "url": "https://claytwp.com/wp-content/uploads/2027/01/BOS-Org.-Jan-2027.pdf"
+ },
  "agenda7c88cb80b5d7": {
   "board": "Board of Supervisors",
   "chars": 1052,
